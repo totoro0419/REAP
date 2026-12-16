@@ -44,7 +44,7 @@ for (const name of await readdir(file('app/src/'))) assets[name] = await read(`a
 const html = await read('app/index.html');
 const worker = await read('app/sw.js');
 const manifest = await read('app/manifest.webmanifest');
-const icons = await readdir(file('app/icons/'));
+const icons = [];
 const hash = createHash('sha256');
 for (const [key, data] of Object.entries(assets)) hash.update(key).update(data);
 hash.update(html).update(manifest).update(worker).update(String(fixture));
@@ -60,7 +60,7 @@ for (const [name, content] of Object.entries(assets)) {
   paths.push(path);
   await writeFile(new URL(path, out), content);
 }
-await cp(file('app/icons/'), new URL('icons/', out), { recursive: true });
+
 await writeFile(new URL('index.html', out), html.replaceAll('__ASSETS__', directory)
   .replace('<body>', fixture ? '<body data-fixture="1">' : '<body>'));
 await writeFile(new URL('manifest.webmanifest', out), manifest);
