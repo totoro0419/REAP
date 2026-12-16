@@ -1,55 +1,41 @@
-name: Publish Vault Pages
+name: Publish REAP Pages
 on:
   push:
     branches: [gh-pages]
-    paths-ignore: ['.github/ISSUE_TEMPLATE/**']
   workflow_dispatch:
 permissions:
   contents: read
   pages: write
   id-token: write
 concurrency:
-  group: vault-pages
+  group: reap-pages
   cancel-in-progress: false
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        with:
-          persist-credentials: false
-      - name: Prepare and verify the Vault release
+      - name: Validate REAP release
         run: |
-          mkdir -p /tmp/vault-pages
-          git archive HEAD | tar -x -C /tmp/vault-pages
-          rm -rf /tmp/vault-pages/.github
           node --input-type=module <<'JS'
           import assert from 'node:assert/strict';
-          import { readFileSync } from 'node:fs';
-          for (const folder of ['', 'core-preview/']) {
-            const dir = '/tmp/vault-pages/' + folder;
-            const read = file => readFileSync(dir + file, 'utf8');
-            const { build, sourceCommit } = JSON.parse(read('release.json'));
-            assert.match(build, /^[a-f0-9]{20}$/);
-            assert.match(sourceCommit, /^[a-f0-9]{40}$/);
-            const assets = 'assets/' + build + '/';
-            assert.ok(read('index.html').includes(assets + 'main.js'));
-            assert.ok(read('sw.js').includes(assets + 'data/taxonomy.json'));
-            const catalog = JSON.parse(read(assets + 'data/catalog.json'));
-            const lessons = JSON.parse(read(assets + 'data/lessons.json'));
-            const taxonomy = JSON.parse(read(assets + 'data/taxonomy.json'));
-            const ids = new Set(catalog.map(entry => entry.id));
-            assert.equal(catalog.length, 3016);
-            assert.equal(ids.size, 3016);
-            assert.equal(new Set(catalog.map(entry => entry.semanticOrder)).size, 3016);
-            assert.ok(taxonomy.partsOfSpeech.length);
-            assert.ok(lessons.words.every(word => ids.has(word.id)));
-          }
+          import {readFileSync,existsSync} from 'node:fs';
+          const base='assets/reap-20261216/';
+          const html=readFileSync('index.html','utf8');
+          assert.ok(html.includes(base+'main.js'));
+          assert.ok(html.includes(base+'styles.css'));
+          for(const file of ['main.js','styles.css','catalog.js','data/catalog.json','data/lessons.json'])assert.ok(existsSync(base+file),file);
+          const words=JSON.parse(readFileSync(base+'data/catalog.json','utf8'));
+          assert.equal(words.length,3016);
+          assert.equal(words.filter(x=>x.book==='main').length,2300);
+          assert.equal(words.filter(x=>x.book==='basic').length,716);
+          console.log('REAP release validation passed');
           JS
+          node --check assets/reap-20261216/main.js
+          node --check assets/reap-20261216/catalog.js
       - uses: actions/upload-pages-artifact@v3
         with:
-          name: vault-pages-${{ github.run_id }}-${{ github.run_attempt }}
-          path: /tmp/vault-pages
+          path: .
   publish:
     needs: build
     runs-on: ubuntu-latest
@@ -59,5 +45,3 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
-        with:
-          artifact_name: vault-pages-${{ github.run_id }}-${{ github.run_attempt }}
