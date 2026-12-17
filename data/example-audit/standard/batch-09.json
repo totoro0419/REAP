@@ -275,7 +275,7 @@
     ],
     "omitted": [],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 408,
@@ -464,7 +464,8 @@
     "number": 410,
     "headword": "demand",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/demand"
+      "https://www.merriam-webster.com/dictionary/demand",
+      "https://www.merriam-webster.com/dictionary/on%20demand"
     ],
     "included": [
       {
@@ -526,8 +527,19 @@
         "reason": "Archaic."
       }
     ],
-    "supplemental": [],
-    "status": "draft"
+    "supplemental": [
+      {
+        "usage": "on demand (upon request)",
+        "source": "https://www.merriam-webster.com/dictionary/on%20demand",
+        "example": 14
+      },
+      {
+        "usage": "on demand (available when requested)",
+        "source": "https://www.merriam-webster.com/dictionary/on%20demand",
+        "example": 15
+      }
+    ],
+    "status": "verified"
   },
   {
     "number": 411,
@@ -616,16 +628,16 @@
       {
         "sense": "2 noun 1b",
         "example": 5
-      },
-      {
-        "sense": "2 noun 2a",
-        "example": 6
       }
     ],
     "omitted": [
       {
         "sense": "2 noun 2b",
         "reason": "Archaic."
+      },
+      {
+        "sense": "2 noun 2a",
+        "reason": "Rare evaluative noun usage; seldom used in contemporary general English."
       }
     ],
     "supplemental": [],
@@ -635,7 +647,8 @@
     "number": 413,
     "headword": "honor",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/honor"
+      "https://www.merriam-webster.com/dictionary/honor",
+      "https://www.merriam-webster.com/dictionary/in%20honor%20of"
     ],
     "included": [
       {
@@ -744,11 +757,11 @@
     "supplemental": [
       {
         "usage": "in honor of",
-        "source": "https://www.merriam-webster.com/dictionary/honor",
+        "source": "https://www.merriam-webster.com/dictionary/in%20honor%20of",
         "example": 20
       }
     ],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 414,
@@ -803,7 +816,8 @@
     "number": 415,
     "headword": "refer",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/refer"
+      "https://www.merriam-webster.com/dictionary/refer",
+      "https://dictionary.cambridge.org/dictionary/english/refer-to"
     ],
     "included": [
       {
@@ -847,17 +861,19 @@
     "supplemental": [
       {
         "usage": "refer to X as Y",
-        "source": "https://www.merriam-webster.com/dictionary/refer",
+        "source": "https://dictionary.cambridge.org/dictionary/english/refer-to",
         "example": 10
       }
     ],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 416,
     "headword": "mention",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/mention"
+      "https://www.merriam-webster.com/dictionary/mention",
+      "https://www.merriam-webster.com/dictionary/don%27t%20mention%20it",
+      "https://www.merriam-webster.com/dictionary/not%20to%20mention"
     ],
     "included": [
       {
@@ -882,8 +898,19 @@
       }
     ],
     "omitted": [],
-    "supplemental": [],
-    "status": "draft"
+    "supplemental": [
+      {
+        "usage": "don't mention it",
+        "source": "https://www.merriam-webster.com/dictionary/don%27t%20mention%20it",
+        "example": 6
+      },
+      {
+        "usage": "not to mention",
+        "source": "https://www.merriam-webster.com/dictionary/not%20to%20mention",
+        "example": 7
+      }
+    ],
+    "status": "verified"
   },
   {
     "number": 417,
@@ -988,7 +1015,7 @@
         "example": 2
       }
     ],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 420,
@@ -1057,7 +1084,7 @@
       }
     ],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 422,
@@ -1116,31 +1143,32 @@
         "example": 2
       },
       {
-        "sense": "1 verb transitive 1",
+        "sense": "1 verb transitive 2",
         "example": 3
       },
       {
-        "sense": "1 verb transitive 2",
+        "sense": "2 noun 1",
         "example": 4
       },
       {
-        "sense": "2 noun 1",
+        "sense": "2 noun 2a",
         "example": 5
       },
       {
-        "sense": "2 noun 2a",
+        "sense": "2 noun 2b",
         "example": 6
       },
       {
-        "sense": "2 noun 2b",
-        "example": 7
-      },
-      {
         "sense": "2 noun 3",
-        "example": 8
+        "example": 7
       }
     ],
-    "omitted": [],
+    "omitted": [
+      {
+        "sense": "1 verb transitive 1",
+        "reason": "Rare direct-object-person construction, seldom used in contemporary general English."
+      }
+    ],
     "supplemental": [],
     "status": "draft"
   },
@@ -1230,7 +1258,7 @@
     ],
     "omitted": [],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 426,
@@ -1331,7 +1359,7 @@
       }
     ],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 428,
@@ -1416,7 +1444,7 @@
       }
     ],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 430,
@@ -1453,13 +1481,14 @@
       }
     ],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 431,
     "headword": "chemical",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/chemical"
+      "https://www.merriam-webster.com/dictionary/chemical",
+      "https://www.merriam-webster.com/dictionary/drug"
     ],
     "included": [
       {
@@ -1537,7 +1566,9 @@
     "number": 433,
     "headword": "nuclear",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/nuclear"
+      "https://www.merriam-webster.com/dictionary/nuclear",
+      "https://www.merriam-webster.com/dictionary/nuclear%20family",
+      "https://www.merriam-webster.com/dictionary/go%20nuclear"
     ],
     "included": [
       {
@@ -1570,8 +1601,19 @@
       }
     ],
     "omitted": [],
-    "supplemental": [],
-    "status": "draft"
+    "supplemental": [
+      {
+        "usage": "nuclear family",
+        "source": "https://www.merriam-webster.com/dictionary/nuclear%20family",
+        "example": 8
+      },
+      {
+        "usage": "go nuclear",
+        "source": "https://www.merriam-webster.com/dictionary/go%20nuclear",
+        "example": 9
+      }
+    ],
+    "status": "verified"
   },
   {
     "number": 434,
@@ -1597,7 +1639,8 @@
     "number": 435,
     "headword": "pursue",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/pursue"
+      "https://www.merriam-webster.com/dictionary/pursue",
+      "https://www.merriam-webster.com/dictionary/chase"
     ],
     "included": [
       {
@@ -1635,7 +1678,7 @@
     ],
     "omitted": [],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 436,
@@ -1692,7 +1735,7 @@
     ],
     "omitted": [],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 438,
@@ -1733,7 +1776,7 @@
       }
     ],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 439,
@@ -1791,7 +1834,8 @@
     "number": 441,
     "headword": "aim",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/aim"
+      "https://www.merriam-webster.com/dictionary/aim",
+      "https://www.merriam-webster.com/dictionary/take%20aim%20at"
     ],
     "included": [
       {
@@ -1853,8 +1897,14 @@
         "reason": "Separate capitalized acronym, not the lowercase headword."
       }
     ],
-    "supplemental": [],
-    "status": "draft"
+    "supplemental": [
+      {
+        "usage": "take aim at (figurative)",
+        "source": "https://www.merriam-webster.com/dictionary/take%20aim%20at",
+        "example": 10
+      }
+    ],
+    "status": "verified"
   },
   {
     "number": 442,
@@ -1900,70 +1950,70 @@
         "example": 9
       },
       {
-        "sense": "1 verb intransitive 1",
+        "sense": "1 verb intransitive 2",
         "example": 10
       },
       {
-        "sense": "1 verb intransitive 2",
+        "sense": "2 noun 1a",
         "example": 11
       },
       {
-        "sense": "2 noun 1a",
+        "sense": "2 noun 1b",
         "example": 12
       },
       {
-        "sense": "2 noun 1b",
+        "sense": "2 noun 1b (also)",
         "example": 13
       },
       {
-        "sense": "2 noun 1b (also)",
+        "sense": "2 noun 2a",
         "example": 14
       },
       {
-        "sense": "2 noun 2a",
+        "sense": "2 noun 2a (specifically)",
         "example": 15
       },
       {
-        "sense": "2 noun 2a (specifically)",
+        "sense": "2 noun 2b",
         "example": 16
       },
       {
-        "sense": "2 noun 2b",
+        "sense": "2 noun 2c",
         "example": 17
       },
       {
-        "sense": "2 noun 2c",
+        "sense": "2 noun 2d",
         "example": 18
       },
       {
-        "sense": "2 noun 2d",
+        "sense": "2 noun 3a",
         "example": 19
       },
       {
-        "sense": "2 noun 3a",
+        "sense": "2 noun 3b",
         "example": 20
       },
       {
-        "sense": "2 noun 3b",
+        "sense": "2 noun 3c",
         "example": 21
       },
       {
-        "sense": "2 noun 3c",
+        "sense": "2 noun 3c (specifically)",
         "example": 22
       },
       {
-        "sense": "2 noun 3c (specifically)",
-        "example": 23
-      },
-      {
         "sense": "2 noun 4",
-        "example": 24
+        "example": 23
       }
     ],
     "omitted": [
       {
         "sense": "1 verb transitive 7",
         "reason": "Specialized experimental immunology."
+      },
+      {
+        "sense": "1 verb intransitive 1",
+        "reason": "Rare intransitive use without an expressed object; uncommon in modern general English."
       }
     ],
     "supplemental": [],
@@ -1973,7 +2023,8 @@
     "number": 443,
     "headword": "trial",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/trial"
+      "https://www.merriam-webster.com/dictionary/trial",
+      "https://www.merriam-webster.com/dictionary/trial%20and%20error"
     ],
     "included": [
       {
@@ -2026,8 +2077,14 @@
       }
     ],
     "omitted": [],
-    "supplemental": [],
-    "status": "draft"
+    "supplemental": [
+      {
+        "usage": "trial and error",
+        "source": "https://www.merriam-webster.com/dictionary/trial%20and%20error",
+        "example": 13
+      }
+    ],
+    "status": "verified"
   },
   {
     "number": 444,
@@ -2071,7 +2128,7 @@
     ],
     "omitted": [],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 445,
@@ -2211,13 +2268,16 @@
       }
     ],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 448,
     "headword": "rest",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/rest"
+      "https://www.merriam-webster.com/dictionary/rest",
+      "https://www.merriam-webster.com/dictionary/lay%20to%20rest",
+      "https://www.merriam-webster.com/dictionary/give%20it%20a%20rest",
+      "https://www.merriam-webster.com/dictionary/rest%20assured"
     ],
     "included": [
       {
@@ -2241,108 +2301,125 @@
         "example": 5
       },
       {
-        "sense": "1 noun 3b",
+        "sense": "1 noun 4",
         "example": 6
       },
       {
-        "sense": "1 noun 4",
+        "sense": "1 noun 5a(1)",
         "example": 7
       },
       {
-        "sense": "1 noun 5a(1)",
+        "sense": "1 noun 5a(2)",
         "example": 8
       },
       {
-        "sense": "1 noun 5a(2)",
+        "sense": "1 noun 5b",
         "example": 9
       },
       {
-        "sense": "1 noun 5b",
+        "sense": "1 noun 6",
         "example": 10
       },
       {
-        "sense": "1 noun 6",
+        "sense": "2 verb intransitive 1a",
         "example": 11
       },
       {
-        "sense": "2 verb intransitive 1a",
+        "sense": "2 verb intransitive 1b",
         "example": 12
       },
       {
-        "sense": "2 verb intransitive 1b",
+        "sense": "2 verb intransitive 2",
         "example": 13
       },
       {
-        "sense": "2 verb intransitive 2",
+        "sense": "2 verb intransitive 3",
         "example": 14
       },
       {
-        "sense": "2 verb intransitive 3",
+        "sense": "2 verb intransitive 4",
         "example": 15
       },
       {
-        "sense": "2 verb intransitive 4",
+        "sense": "2 verb intransitive 5a",
         "example": 16
       },
       {
-        "sense": "2 verb intransitive 5a",
+        "sense": "2 verb intransitive 5b",
         "example": 17
       },
       {
-        "sense": "2 verb intransitive 5b",
+        "sense": "2 verb intransitive 6",
         "example": 18
       },
       {
-        "sense": "2 verb intransitive 6",
+        "sense": "2 verb intransitive 7",
         "example": 19
       },
       {
-        "sense": "2 verb intransitive 7",
+        "sense": "2 verb intransitive 8",
         "example": 20
       },
       {
-        "sense": "2 verb intransitive 8",
+        "sense": "2 verb transitive 1",
         "example": 21
       },
       {
-        "sense": "2 verb transitive 1",
+        "sense": "2 verb transitive 2",
         "example": 22
       },
       {
-        "sense": "2 verb transitive 2",
+        "sense": "2 verb transitive 3",
         "example": 23
       },
       {
-        "sense": "2 verb transitive 3",
+        "sense": "2 verb transitive 4",
         "example": 24
       },
       {
-        "sense": "2 verb transitive 4",
+        "sense": "2 verb transitive 5",
         "example": 25
       },
       {
-        "sense": "2 verb transitive 5",
-        "example": 26
-      },
-      {
         "sense": "4 noun",
-        "example": 27
+        "example": 26
       }
     ],
     "omitted": [
       {
         "sense": "3 noun",
         "reason": "Obsolete equipment-specific medieval armor terminology."
+      },
+      {
+        "sense": "1 noun 3b",
+        "reason": "Rare architectural use for a staircase landing."
       }
     ],
-    "supplemental": [],
+    "supplemental": [
+      {
+        "usage": "lay to rest",
+        "source": "https://www.merriam-webster.com/dictionary/lay%20to%20rest",
+        "example": 27
+      },
+      {
+        "usage": "give it a rest",
+        "source": "https://www.merriam-webster.com/dictionary/give%20it%20a%20rest",
+        "example": 28
+      },
+      {
+        "usage": "rest assured",
+        "source": "https://www.merriam-webster.com/dictionary/rest%20assured",
+        "example": 29
+      }
+    ],
     "status": "draft"
   },
   {
     "number": 449,
     "headword": "surgery",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/surgery"
+      "https://www.merriam-webster.com/dictionary/surgery",
+      "https://www.collinsdictionary.com/dictionary/english/surgery"
     ],
     "included": [
       {
@@ -2371,8 +2448,19 @@
       }
     ],
     "omitted": [],
-    "supplemental": [],
-    "status": "draft"
+    "supplemental": [
+      {
+        "usage": "British consultation hours",
+        "source": "https://www.collinsdictionary.com/dictionary/english/surgery",
+        "example": 7
+      },
+      {
+        "usage": "British elected representative's consultation",
+        "source": "https://www.collinsdictionary.com/dictionary/english/surgery",
+        "example": 8
+      }
+    ],
+    "status": "verified"
   },
   {
     "number": 450,
