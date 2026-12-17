@@ -3,7 +3,8 @@
     "number": 1251,
     "headword": "prime",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/prime"
+      "https://www.merriam-webster.com/dictionary/prime",
+      "https://www.merriam-webster.com/dictionary/prime%20the%20pump"
     ],
     "included": [
       {
@@ -125,7 +126,13 @@
         "reason": "rare usage"
       }
     ],
-    "supplemental": [],
+    "supplemental": [
+      {
+        "usage": "prime the pump",
+        "source": "https://www.merriam-webster.com/dictionary/prime%20the%20pump",
+        "example": 22
+      }
+    ],
     "status": "draft"
   },
   {
@@ -311,7 +318,9 @@
     "number": 1256,
     "headword": "grace",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/grace"
+      "https://www.merriam-webster.com/dictionary/grace",
+      "https://www.merriam-webster.com/dictionary/saving%20grace",
+      "https://www.merriam-webster.com/dictionary/fall%20from%20grace"
     ],
     "included": [
       {
@@ -393,7 +402,18 @@
         "reason": "specialized music terminology"
       }
     ],
-    "supplemental": [],
+    "supplemental": [
+      {
+        "usage": "saving grace",
+        "source": "https://www.merriam-webster.com/dictionary/saving%20grace",
+        "example": 17
+      },
+      {
+        "usage": "fall from grace",
+        "source": "https://www.merriam-webster.com/dictionary/fall%20from%20grace",
+        "example": 18
+      }
+    ],
     "status": "verified"
   },
   {
@@ -1235,27 +1255,29 @@
     "number": 1273,
     "headword": "vast",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/vast"
+      "https://www.merriam-webster.com/dictionary/vast",
+      "https://www.ahdictionary.com/word/search.html?q=vast"
     ],
     "included": [
       {
         "sense": "1 adjective unnumbered",
         "example": 1
-      },
-      {
-        "sense": "2 noun unnumbered",
-        "example": 2
       }
     ],
-    "omitted": [],
+    "omitted": [
+      {
+        "sense": "2 noun unnumbered",
+        "reason": "Archaic noun usage according to American Heritage Dictionary; the Merriam-Webster citation is historical poetry."
+      }
+    ],
     "supplemental": [
       {
         "usage": "vast majority",
         "source": "https://www.merriam-webster.com/dictionary/vast",
-        "example": 3
+        "example": 2
       }
     ],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 1274,
@@ -1824,7 +1846,9 @@
     "number": 1285,
     "headword": "brief",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/brief"
+      "https://www.merriam-webster.com/dictionary/brief",
+      "https://www.merriam-webster.com/dictionary/in%20brief",
+      "https://www.merriam-webster.com/dictionary/hold%20a%20brief%20for"
     ],
     "included": [
       {
@@ -1896,8 +1920,13 @@
     "supplemental": [
       {
         "usage": "in brief",
-        "source": "https://www.merriam-webster.com/dictionary/brief",
+        "source": "https://www.merriam-webster.com/dictionary/in%20brief",
         "example": 17
+      },
+      {
+        "usage": "hold a brief for",
+        "source": "https://www.merriam-webster.com/dictionary/hold%20a%20brief%20for",
+        "example": 18
       }
     ],
     "status": "draft"
@@ -1971,7 +2000,8 @@
     "number": 1287,
     "headword": "mutual",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/mutual"
+      "https://www.merriam-webster.com/dictionary/mutual",
+      "https://www.merriam-webster.com/dictionary/mutual%20aid"
     ],
     "included": [
       {
@@ -2013,6 +2043,11 @@
         "usage": "mutual benefit",
         "source": "https://www.merriam-webster.com/dictionary/mutual",
         "example": 9
+      },
+      {
+        "usage": "mutual aid",
+        "source": "https://www.merriam-webster.com/dictionary/mutual%20aid",
+        "example": 10
       }
     ],
     "status": "draft"
@@ -2147,7 +2182,8 @@
     "number": 1290,
     "headword": "conventional",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/conventional"
+      "https://www.merriam-webster.com/dictionary/conventional",
+      "https://www.merriam-webster.com/dictionary/conventional%20wisdom"
     ],
     "included": [
       {
@@ -2187,7 +2223,7 @@
     "supplemental": [
       {
         "usage": "conventional wisdom",
-        "source": "https://www.merriam-webster.com/dictionary/conventional",
+        "source": "https://www.merriam-webster.com/dictionary/conventional%20wisdom",
         "example": 9
       }
     ],
@@ -2414,7 +2450,8 @@
     "headword": "given",
     "sources": [
       "https://www.merriam-webster.com/dictionary/given",
-      "https://www.merriam-webster.com/dictionary/give"
+      "https://www.merriam-webster.com/dictionary/give",
+      "https://www.merriam-webster.com/dictionary/given%20name"
     ],
     "included": [
       {
@@ -2639,7 +2676,7 @@
     "supplemental": [
       {
         "usage": "given name",
-        "source": "https://www.merriam-webster.com/dictionary/given",
+        "source": "https://www.merriam-webster.com/dictionary/given%20name",
         "example": 53
       }
     ],
