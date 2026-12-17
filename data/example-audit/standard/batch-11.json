@@ -3,7 +3,8 @@
     "number": 501,
     "headword": "volunteer",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/volunteer"
+      "https://www.merriam-webster.com/dictionary/volunteer",
+      "https://www.collinsdictionary.com/us/dictionary/english/volunteer"
     ],
     "included": [
       {
@@ -49,7 +50,13 @@
         "reason": "Specific organization name."
       }
     ],
-    "supplemental": [],
+    "supplemental": [
+      {
+        "usage": "transitive volunteer one's time or services",
+        "source": "https://www.collinsdictionary.com/us/dictionary/english/volunteer",
+        "example": 8
+      }
+    ],
     "status": "verified"
   },
   {
@@ -65,7 +72,13 @@
       }
     ],
     "omitted": [],
-    "supplemental": [],
+    "supplemental": [
+      {
+        "usage": "interact with (physical processes)",
+        "source": "https://www.merriam-webster.com/dictionary/interact",
+        "example": 2
+      }
+    ],
     "status": "verified"
   },
   {
@@ -89,7 +102,13 @@
       }
     ],
     "omitted": [],
-    "supplemental": [],
+    "supplemental": [
+      {
+        "usage": "intransitive contribute to a discussion",
+        "source": "https://www.merriam-webster.com/dictionary/contribute",
+        "example": 4
+      }
+    ],
     "status": "verified"
   },
   {
@@ -206,7 +225,10 @@
     "number": 507,
     "headword": "duty",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/duty"
+      "https://www.merriam-webster.com/dictionary/duty",
+      "https://www.merriam-webster.com/dictionary/work",
+      "https://www.merriam-webster.com/dictionary/on%20duty",
+      "https://www.merriam-webster.com/dictionary/off%20duty"
     ],
     "included": [
       {
@@ -261,7 +283,7 @@
     "omitted": [
       {
         "sense": "1 noun 5a",
-        "reason": "Technical measure of work."
+        "reason": "Rare modern standalone usage for sustained effort; normally expressed as work."
       },
       {
         "sense": "1 noun 5b(1)",
@@ -271,16 +293,16 @@
     "supplemental": [
       {
         "usage": "on duty",
-        "source": "https://www.merriam-webster.com/dictionary/duty",
+        "source": "https://www.merriam-webster.com/dictionary/on%20duty",
         "example": 13
       },
       {
         "usage": "off duty",
-        "source": "https://www.merriam-webster.com/dictionary/duty",
+        "source": "https://www.merriam-webster.com/dictionary/off%20duty",
         "example": 14
       }
     ],
-    "status": "verified"
+    "status": "draft"
   },
   {
     "number": 508,
@@ -527,7 +549,7 @@
     ],
     "omitted": [],
     "supplemental": [],
-    "status": "verified"
+    "status": "draft"
   },
   {
     "number": 514,
@@ -636,7 +658,7 @@
         "example": 10
       }
     ],
-    "status": "verified"
+    "status": "draft"
   },
   {
     "number": 516,
@@ -671,7 +693,7 @@
         "example": 4
       }
     ],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 517,
@@ -685,40 +707,44 @@
         "example": 1
       },
       {
-        "sense": "1 verb transitive 2a",
+        "sense": "1 verb transitive 1 (especially banking)",
         "example": 2
       },
       {
-        "sense": "1 verb transitive 2b",
+        "sense": "1 verb transitive 2a",
         "example": 3
       },
       {
-        "sense": "1 verb intransitive",
+        "sense": "1 verb transitive 2b",
         "example": 4
       },
       {
-        "sense": "2 noun 1",
+        "sense": "1 verb intransitive",
         "example": 5
       },
       {
-        "sense": "2 noun 2a",
+        "sense": "2 noun 1",
         "example": 6
       },
       {
-        "sense": "2 noun 2b",
+        "sense": "2 noun 2a",
         "example": 7
       },
       {
-        "sense": "2 noun 4",
+        "sense": "2 noun 2b",
         "example": 8
       },
       {
-        "sense": "2 noun 5a",
+        "sense": "2 noun 4",
         "example": 9
       },
       {
-        "sense": "2 noun 5b",
+        "sense": "2 noun 5a",
         "example": 10
+      },
+      {
+        "sense": "2 noun 5b",
+        "example": 11
       }
     ],
     "omitted": [
@@ -728,13 +754,16 @@
       }
     ],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 518,
     "headword": "charge",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/charge"
+      "https://www.merriam-webster.com/dictionary/charge",
+      "https://www.merriam-webster.com/dictionary/in%20charge",
+      "https://www.merriam-webster.com/dictionary/free%20of%20charge",
+      "https://www.merriam-webster.com/dictionary/take%20charge"
     ],
     "included": [
       {
@@ -782,120 +811,124 @@
         "example": 11
       },
       {
-        "sense": "1 verb transitive 4a",
+        "sense": "1 verb transitive 3a (also sports)",
         "example": 12
       },
       {
-        "sense": "1 verb transitive 4b",
+        "sense": "1 verb transitive 4a",
         "example": 13
       },
       {
-        "sense": "1 verb transitive 4c",
+        "sense": "1 verb transitive 4b",
         "example": 14
       },
       {
-        "sense": "1 verb transitive 5a",
+        "sense": "1 verb transitive 4c",
         "example": 15
       },
       {
-        "sense": "1 verb transitive 5b",
+        "sense": "1 verb transitive 5a",
         "example": 16
       },
       {
-        "sense": "1 verb transitive 5c",
+        "sense": "1 verb transitive 5b",
         "example": 17
       },
       {
-        "sense": "1 verb intransitive 1",
+        "sense": "1 verb transitive 5c",
         "example": 18
       },
       {
-        "sense": "1 verb intransitive 2",
+        "sense": "1 verb intransitive 1",
         "example": 19
       },
       {
-        "sense": "1 verb intransitive 3",
+        "sense": "1 verb intransitive 2",
         "example": 20
       },
       {
-        "sense": "1 verb intransitive 4",
+        "sense": "1 verb intransitive 3",
         "example": 21
       },
       {
-        "sense": "2 noun 1a",
+        "sense": "1 verb intransitive 4",
         "example": 22
       },
       {
-        "sense": "2 noun 1b",
+        "sense": "2 noun 1a",
         "example": 23
       },
       {
-        "sense": "2 noun 1c",
+        "sense": "2 noun 1b",
         "example": 24
       },
       {
-        "sense": "2 noun 1e",
+        "sense": "2 noun 1c",
         "example": 25
       },
       {
-        "sense": "2 noun 2a",
+        "sense": "2 noun 1e",
         "example": 26
       },
       {
-        "sense": "2 noun 2c",
+        "sense": "2 noun 2a",
         "example": 27
       },
       {
-        "sense": "2 noun 2d",
+        "sense": "2 noun 2c",
         "example": 28
       },
       {
-        "sense": "2 noun 2e",
+        "sense": "2 noun 2d",
         "example": 29
       },
       {
-        "sense": "2 noun 3a",
+        "sense": "2 noun 2e",
         "example": 30
       },
       {
-        "sense": "2 noun 3b",
+        "sense": "2 noun 3a",
         "example": 31
       },
       {
-        "sense": "2 noun 3c",
+        "sense": "2 noun 3b",
         "example": 32
       },
       {
-        "sense": "2 noun 3d",
+        "sense": "2 noun 3c",
         "example": 33
       },
       {
-        "sense": "2 noun 4a",
+        "sense": "2 noun 3d",
         "example": 34
       },
       {
-        "sense": "2 noun 4b",
+        "sense": "2 noun 4a",
         "example": 35
       },
       {
-        "sense": "2 noun 5a(1)",
+        "sense": "2 noun 4b",
         "example": 36
       },
       {
-        "sense": "2 noun 5a(2)",
+        "sense": "2 noun 5a(1)",
         "example": 37
       },
       {
-        "sense": "2 noun 5b",
+        "sense": "2 noun 5a(2)",
         "example": 38
       },
       {
-        "sense": "2 noun 6a",
+        "sense": "2 noun 5b",
         "example": 39
       },
       {
-        "sense": "2 noun 6b",
+        "sense": "2 noun 6a",
         "example": 40
+      },
+      {
+        "sense": "2 noun 6b",
+        "example": 41
       }
     ],
     "omitted": [
@@ -939,13 +972,18 @@
     "supplemental": [
       {
         "usage": "free of charge",
-        "source": "https://www.merriam-webster.com/dictionary/charge",
-        "example": 41
+        "source": "https://www.merriam-webster.com/dictionary/free%20of%20charge",
+        "example": 42
       },
       {
         "usage": "take charge",
+        "source": "https://www.merriam-webster.com/dictionary/take%20charge",
+        "example": 43
+      },
+      {
+        "usage": "battery charge",
         "source": "https://www.merriam-webster.com/dictionary/charge",
-        "example": 42
+        "example": 44
       }
     ],
     "status": "draft"
@@ -981,7 +1019,7 @@
       }
     ],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 520,
@@ -1010,7 +1048,7 @@
       }
     ],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 521,
@@ -1065,7 +1103,8 @@
     "headword": "waste",
     "sources": [
       "https://www.merriam-webster.com/dictionary/waste",
-      "https://www.merriam-webster.com/dictionary/wasted"
+      "https://www.merriam-webster.com/dictionary/wasted",
+      "https://www.merriam-webster.com/dictionary/waste%20one%27s%20breath"
     ],
     "included": [
       {
@@ -1198,7 +1237,7 @@
     "supplemental": [
       {
         "usage": "waste one's breath",
-        "source": "https://www.merriam-webster.com/dictionary/waste",
+        "source": "https://www.merriam-webster.com/dictionary/waste%20one%27s%20breath",
         "example": 30
       }
     ],
@@ -1258,7 +1297,7 @@
     ],
     "omitted": [],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 524,
@@ -1331,13 +1370,14 @@
     ],
     "omitted": [],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 526,
     "headword": "hire",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/hire"
+      "https://www.merriam-webster.com/dictionary/hire",
+      "https://www.merriam-webster.com/dictionary/for%20hire"
     ],
     "included": [
       {
@@ -1389,11 +1429,11 @@
     "supplemental": [
       {
         "usage": "for hire",
-        "source": "https://www.merriam-webster.com/dictionary/hire",
+        "source": "https://www.merriam-webster.com/dictionary/for%20hire",
         "example": 12
       }
     ],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 527,
@@ -1438,7 +1478,7 @@
       }
     ],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 528,
@@ -1474,7 +1514,7 @@
     ],
     "omitted": [],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 529,
@@ -1581,7 +1621,7 @@
     ],
     "omitted": [],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 531,
@@ -1621,7 +1661,7 @@
     ],
     "omitted": [],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 532,
@@ -1658,7 +1698,7 @@
       }
     ],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 533,
@@ -1694,7 +1734,7 @@
     ],
     "omitted": [],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 534,
@@ -1708,19 +1748,17 @@
         "example": 1
       },
       {
-        "sense": "noun 2",
+        "sense": "noun 1 also (rate)",
         "example": 2
-      }
-    ],
-    "omitted": [],
-    "supplemental": [
+      },
       {
-        "usage": "noun 1 also (rate)",
-        "source": "https://www.merriam-webster.com/dictionary/unemployment",
+        "sense": "noun 2",
         "example": 3
       }
     ],
-    "status": "draft"
+    "omitted": [],
+    "supplemental": [],
+    "status": "verified"
   },
   {
     "number": 535,
@@ -1830,7 +1868,7 @@
       }
     ],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 537,
@@ -1919,13 +1957,14 @@
       }
     ],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 538,
     "headword": "retail",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/retail"
+      "https://www.merriam-webster.com/dictionary/retail",
+      "https://www.merriam-webster.com/dictionary/at%20retail"
     ],
     "included": [
       {
@@ -1957,11 +1996,11 @@
     "supplemental": [
       {
         "usage": "at retail",
-        "source": "https://www.merriam-webster.com/dictionary/retail",
+        "source": "https://www.merriam-webster.com/dictionary/at%20retail",
         "example": 7
       }
     ],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 539,
@@ -1977,7 +2016,7 @@
     ],
     "omitted": [],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 540,
@@ -2042,7 +2081,7 @@
       }
     ],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 541,
@@ -2130,13 +2169,14 @@
     ],
     "omitted": [],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 543,
     "headword": "construction",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/construction"
+      "https://www.merriam-webster.com/dictionary/construction",
+      "https://www.merriam-webster.com/dictionary/under%20construction"
     ],
     "included": [
       {
@@ -2148,32 +2188,31 @@
         "example": 2
       },
       {
-        "sense": "noun 2b",
+        "sense": "noun 2a also (constructed object)",
         "example": 3
       },
       {
-        "sense": "noun 3",
+        "sense": "noun 2b",
         "example": 4
       },
       {
-        "sense": "noun 4",
+        "sense": "noun 3",
         "example": 5
+      },
+      {
+        "sense": "noun 4",
+        "example": 6
       }
     ],
     "omitted": [],
     "supplemental": [
       {
         "usage": "under construction",
-        "source": "https://www.merriam-webster.com/dictionary/construction",
-        "example": 6
-      },
-      {
-        "usage": "noun 2a also (constructed object)",
-        "source": "https://www.merriam-webster.com/dictionary/construction",
+        "source": "https://www.merriam-webster.com/dictionary/under%20construction",
         "example": 7
       }
     ],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 544,
@@ -2226,13 +2265,15 @@
       }
     ],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 545,
     "headword": "surface",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/surface"
+      "https://www.merriam-webster.com/dictionary/surface",
+      "https://www.merriam-webster.com/dictionary/on%20the%20surface",
+      "https://www.merriam-webster.com/dictionary/scratch%20the%20surface"
     ],
     "included": [
       {
@@ -2293,16 +2334,16 @@
     "supplemental": [
       {
         "usage": "on the surface",
-        "source": "https://www.merriam-webster.com/dictionary/surface",
+        "source": "https://www.merriam-webster.com/dictionary/on%20the%20surface",
         "example": 13
       },
       {
         "usage": "scratch the surface",
-        "source": "https://www.merriam-webster.com/dictionary/surface",
+        "source": "https://www.merriam-webster.com/dictionary/scratch%20the%20surface",
         "example": 14
       }
     ],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 546,
@@ -2351,13 +2392,15 @@
       }
     ],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 547,
     "headword": "edge",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/edge"
+      "https://www.merriam-webster.com/dictionary/edge",
+      "https://www.merriam-webster.com/dictionary/on%20edge",
+      "https://www.merriam-webster.com/dictionary/set%20one%27s%20teeth%20on%20edge"
     ],
     "included": [
       {
@@ -2450,12 +2493,12 @@
     "supplemental": [
       {
         "usage": "on edge",
-        "source": "https://www.merriam-webster.com/dictionary/edge",
+        "source": "https://www.merriam-webster.com/dictionary/on%20edge",
         "example": 21
       },
       {
         "usage": "set one's teeth on edge",
-        "source": "https://www.merriam-webster.com/dictionary/edge",
+        "source": "https://www.merriam-webster.com/dictionary/set%20one%27s%20teeth%20on%20edge",
         "example": 22
       }
     ],
@@ -2465,7 +2508,8 @@
     "number": 548,
     "headword": "makeup",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/makeup"
+      "https://www.merriam-webster.com/dictionary/makeup",
+      "https://www.merriam-webster.com/dictionary/make%20it%20up%20to"
     ],
     "included": [
       {
@@ -2578,7 +2622,13 @@
       }
     ],
     "omitted": [],
-    "supplemental": [],
+    "supplemental": [
+      {
+        "usage": "make it up to someone",
+        "source": "https://www.merriam-webster.com/dictionary/make%20it%20up%20to",
+        "example": 28
+      }
+    ],
     "status": "draft"
   },
   {
@@ -2616,7 +2666,7 @@
       }
     ],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 550,
@@ -2669,6 +2719,6 @@
       }
     ],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   }
 ]
