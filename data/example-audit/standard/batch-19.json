@@ -236,7 +236,11 @@
       "https://www.merriam-webster.com/dictionary/track",
       "https://www.merriam-webster.com/dictionary/on%20track",
       "https://www.merriam-webster.com/dictionary/off%20the%20beaten%20track",
-      "https://www.merriam-webster.com/dictionary/in%20one%27s%20tracks"
+      "https://www.merriam-webster.com/dictionary/in%20one%27s%20tracks",
+      "https://www.merriam-webster.com/dictionary/on%20the%20right%20track",
+      "https://www.merriam-webster.com/dictionary/make%20tracks",
+      "https://www.merriam-webster.com/dictionary/wrong%20side%20of%20the%20tracks",
+      "https://www.merriam-webster.com/dictionary/cover%20one%27s%20tracks"
     ],
     "included": [
       {
@@ -389,9 +393,34 @@
         "usage": "in one's tracks",
         "source": "https://www.merriam-webster.com/dictionary/in%20one%27s%20tracks",
         "example": 30
+      },
+      {
+        "usage": "lose track of",
+        "source": "https://www.merriam-webster.com/dictionary/track",
+        "example": 31
+      },
+      {
+        "usage": "on the right track",
+        "source": "https://www.merriam-webster.com/dictionary/on%20the%20right%20track",
+        "example": 32
+      },
+      {
+        "usage": "make tracks",
+        "source": "https://www.merriam-webster.com/dictionary/make%20tracks",
+        "example": 33
+      },
+      {
+        "usage": "wrong side of the tracks",
+        "source": "https://www.merriam-webster.com/dictionary/wrong%20side%20of%20the%20tracks",
+        "example": 34
+      },
+      {
+        "usage": "cover one's tracks",
+        "source": "https://www.merriam-webster.com/dictionary/cover%20one%27s%20tracks",
+        "example": 35
       }
     ],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 907,
@@ -455,7 +484,7 @@
     ],
     "omitted": [],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 909,
@@ -837,7 +866,7 @@
         "example": 11
       },
       {
-        "sense": "n3 unnumbered",
+        "sense": "n entry 3 (noun 2) unnumbered",
         "example": 12
       }
     ],
@@ -849,7 +878,7 @@
         "example": 13
       }
     ],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 918,
@@ -1039,7 +1068,8 @@
     "sources": [
       "https://www.merriam-webster.com/dictionary/term",
       "https://www.merriam-webster.com/dictionary/in%20terms%20of",
-      "https://www.merriam-webster.com/dictionary/on%20one%27s%20own%20terms"
+      "https://www.merriam-webster.com/dictionary/on%20one%27s%20own%20terms",
+      "https://www.merriam-webster.com/dictionary/bring%20to%20terms"
     ],
     "included": [
       {
@@ -1131,9 +1161,19 @@
         "usage": "on one's own terms",
         "source": "https://www.merriam-webster.com/dictionary/on%20one%27s%20own%20terms",
         "example": 19
+      },
+      {
+        "usage": "in the short/long term",
+        "source": "https://www.merriam-webster.com/dictionary/term",
+        "example": 20
+      },
+      {
+        "usage": "bring to terms",
+        "source": "https://www.merriam-webster.com/dictionary/bring%20to%20terms",
+        "example": 21
       }
     ],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 924,
@@ -1208,7 +1248,7 @@
     ],
     "omitted": [],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 926,
@@ -1309,7 +1349,7 @@
       }
     ],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 928,
@@ -1348,8 +1388,14 @@
       }
     ],
     "omitted": [],
-    "supplemental": [],
-    "status": "draft"
+    "supplemental": [
+      {
+        "usage": "define something in terms of something",
+        "source": "https://www.merriam-webster.com/dictionary/define",
+        "example": 8
+      }
+    ],
+    "status": "verified"
   },
   {
     "number": 929,
@@ -1384,7 +1430,8 @@
     "headword": "quote",
     "sources": [
       "https://www.merriam-webster.com/dictionary/quote",
-      "https://www.merriam-webster.com/dictionary/quotation"
+      "https://www.merriam-webster.com/dictionary/quotation",
+      "https://www.collinsdictionary.com/us/dictionary/english/quote"
     ],
     "included": [
       {
@@ -1432,16 +1479,26 @@
     "supplemental": [
       {
         "usage": "price estimate",
-        "source": "https://www.merriam-webster.com/dictionary/quotation",
+        "source": "https://www.collinsdictionary.com/us/dictionary/english/quote",
         "example": 11
       },
       {
         "usage": "quote someone as saying (main entry usage)",
         "source": "https://www.merriam-webster.com/dictionary/quote",
         "example": 12
+      },
+      {
+        "usage": "stock quote",
+        "source": "https://www.merriam-webster.com/dictionary/quotation",
+        "example": 13
+      },
+      {
+        "usage": "quote from a source (intransitive)",
+        "source": "https://www.collinsdictionary.com/us/dictionary/english/quote",
+        "example": 14
       }
     ],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 931,
@@ -1479,7 +1536,8 @@
     "number": 932,
     "headword": "indicate",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/indicate"
+      "https://www.merriam-webster.com/dictionary/indicate",
+      "https://www.collinsdictionary.com/us/dictionary/english/indicate"
     ],
     "included": [
       {
@@ -1504,8 +1562,14 @@
       }
     ],
     "omitted": [],
-    "supplemental": [],
-    "status": "draft"
+    "supplemental": [
+      {
+        "usage": "indicate a turn (British English)",
+        "source": "https://www.collinsdictionary.com/us/dictionary/english/indicate",
+        "example": 6
+      }
+    ],
+    "status": "verified"
   },
   {
     "number": 933,
@@ -1638,13 +1702,14 @@
     ],
     "omitted": [],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 936,
     "headword": "prove",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/prove"
+      "https://www.merriam-webster.com/dictionary/prove",
+      "https://www.collinsdictionary.com/us/dictionary/english/prove"
     ],
     "included": [
       {
@@ -1682,8 +1747,24 @@
         "reason": "archaic"
       }
     ],
-    "supplemental": [],
-    "status": "draft"
+    "supplemental": [
+      {
+        "usage": "prove (dough, intransitive)",
+        "source": "https://www.collinsdictionary.com/us/dictionary/english/prove",
+        "example": 8
+      },
+      {
+        "usage": "prove (dough, transitive)",
+        "source": "https://www.collinsdictionary.com/us/dictionary/english/prove",
+        "example": 9
+      },
+      {
+        "usage": "prove to be",
+        "source": "https://www.collinsdictionary.com/us/dictionary/english/prove",
+        "example": 10
+      }
+    ],
+    "status": "verified"
   },
   {
     "number": 937,
@@ -2111,7 +2192,8 @@
     "number": 947,
     "headword": "alarm",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/alarm"
+      "https://www.merriam-webster.com/dictionary/alarm",
+      "https://www.merriam-webster.com/dictionary/sound%20the%20alarm"
     ],
     "included": [
       {
@@ -2153,8 +2235,14 @@
         "reason": "archaic"
       }
     ],
-    "supplemental": [],
-    "status": "draft"
+    "supplemental": [
+      {
+        "usage": "raise/sound the alarm",
+        "source": "https://www.merriam-webster.com/dictionary/sound%20the%20alarm",
+        "example": 9
+      }
+    ],
+    "status": "verified"
   },
   {
     "number": 948,
@@ -2299,6 +2387,6 @@
         "example": 16
       }
     ],
-    "status": "draft"
+    "status": "verified"
   }
 ]
