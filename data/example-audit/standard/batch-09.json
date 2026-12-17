@@ -50,7 +50,7 @@
       }
     ],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 402,
@@ -390,7 +390,7 @@
         "example": 22
       }
     ],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 409,
@@ -458,7 +458,7 @@
         "example": 12
       }
     ],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 410,
@@ -606,7 +606,8 @@
     "number": 412,
     "headword": "praise",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/praise"
+      "https://www.merriam-webster.com/dictionary/praise",
+      "https://www.merriam-webster.com/dictionary/damn%20with%20faint%20praise"
     ],
     "included": [
       {
@@ -640,8 +641,14 @@
         "reason": "Rare evaluative noun usage; seldom used in contemporary general English."
       }
     ],
-    "supplemental": [],
-    "status": "draft"
+    "supplemental": [
+      {
+        "usage": "damn with faint praise",
+        "source": "https://www.merriam-webster.com/dictionary/damn%20with%20faint%20praise",
+        "example": 6
+      }
+    ],
+    "status": "verified"
   },
   {
     "number": 413,
@@ -1151,16 +1158,20 @@
         "example": 4
       },
       {
-        "sense": "2 noun 2a",
+        "sense": "2 noun 1 (especially)",
         "example": 5
       },
       {
-        "sense": "2 noun 2b",
+        "sense": "2 noun 2a",
         "example": 6
       },
       {
-        "sense": "2 noun 3",
+        "sense": "2 noun 2b",
         "example": 7
+      },
+      {
+        "sense": "2 noun 3",
+        "example": 8
       }
     ],
     "omitted": [
@@ -1170,7 +1181,7 @@
       }
     ],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 424,
@@ -1206,7 +1217,7 @@
     ],
     "omitted": [],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 425,
@@ -1514,7 +1525,7 @@
     ],
     "omitted": [],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 432,
@@ -1711,7 +1722,7 @@
       }
     ],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 437,
@@ -2017,7 +2028,7 @@
       }
     ],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 443,
@@ -2170,34 +2181,34 @@
         "example": 2
       },
       {
-        "sense": "verb intransitive 3",
+        "sense": "verb intransitive 2b",
         "example": 3
       },
       {
-        "sense": "verb transitive 1a",
+        "sense": "verb intransitive 3",
         "example": 4
       },
       {
-        "sense": "verb transitive 1b",
+        "sense": "verb transitive 1a",
         "example": 5
       },
       {
-        "sense": "verb transitive 1c",
+        "sense": "verb transitive 1b",
         "example": 6
       },
       {
-        "sense": "verb transitive 2",
+        "sense": "verb transitive 1c",
         "example": 7
+      },
+      {
+        "sense": "verb transitive 2",
+        "example": 8
       }
     ],
     "omitted": [
       {
         "sense": "verb intransitive 2a",
         "reason": "Archaic."
-      },
-      {
-        "sense": "verb intransitive 2b",
-        "reason": "Rare British regional usage for suffering from cold."
       },
       {
         "sense": "verb transitive 3",
@@ -2208,10 +2219,10 @@
       {
         "usage": "I'm starving (informal hyperbole)",
         "source": "https://www.merriam-webster.com/dictionary/starve",
-        "example": 8
+        "example": 9
       }
     ],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 447,
@@ -2277,7 +2288,9 @@
       "https://www.merriam-webster.com/dictionary/rest",
       "https://www.merriam-webster.com/dictionary/lay%20to%20rest",
       "https://www.merriam-webster.com/dictionary/give%20it%20a%20rest",
-      "https://www.merriam-webster.com/dictionary/rest%20assured"
+      "https://www.merriam-webster.com/dictionary/rest%20assured",
+      "https://www.merriam-webster.com/dictionary/at%20rest",
+      "https://www.merriam-webster.com/dictionary/for%20the%20rest"
     ],
     "included": [
       {
@@ -2410,9 +2423,24 @@
         "usage": "rest assured",
         "source": "https://www.merriam-webster.com/dictionary/rest%20assured",
         "example": 29
+      },
+      {
+        "usage": "at rest (motionless)",
+        "source": "https://www.merriam-webster.com/dictionary/at%20rest",
+        "example": 30
+      },
+      {
+        "usage": "at rest (free of anxiety)",
+        "source": "https://www.merriam-webster.com/dictionary/at%20rest",
+        "example": 31
+      },
+      {
+        "usage": "for the rest",
+        "source": "https://www.merriam-webster.com/dictionary/for%20the%20rest",
+        "example": 32
       }
     ],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 449,
