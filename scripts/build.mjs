@@ -2,7 +2,6 @@ import { cp, mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { resolve } from 'node:path';
 import { books, parseWordlist, adaptContent } from '../app/src/catalog.js';
-import { prepareClassification } from '../app/src/classification.js';
 
 const root = new URL('../', import.meta.url);
 const file = (relative) => new URL(relative, root);
@@ -28,15 +27,11 @@ if (fixture) {
     pack = gettingStarted;
   }
 }
-const classificationDir = 'content/semantic-classification-v1/';
-const taxonomy = JSON.parse(await read(classificationDir + 'taxonomy.json'));
-catalog = prepareClassification(JSON.parse(await read(classificationDir + 'words.json')), taxonomy, catalog);
 adaptContent(pack, catalog);
 
 const assets = {
   'data/catalog.json': JSON.stringify(catalog),
   'data/lessons.json': JSON.stringify(pack),
-  'data/taxonomy.json': JSON.stringify(taxonomy),
   'data/SOURCES.md': await read('data/SOURCES.md'),
 };
 for (const name of await readdir(file('app/src/'))) assets[name] = await read(`app/src/${name}`);
