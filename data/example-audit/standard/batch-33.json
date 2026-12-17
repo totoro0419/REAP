@@ -207,48 +207,49 @@
         "example": 2
       },
       {
-        "sense": "n1 2a",
+        "sense": "n1 2 general",
         "example": 3
       },
       {
-        "sense": "n1 2b",
+        "sense": "n1 2a",
         "example": 4
       },
       {
-        "sense": "n1 2c",
+        "sense": "n1 2b",
         "example": 5
       },
       {
-        "sense": "n1 2c also",
+        "sense": "n1 2c",
         "example": 6
       },
       {
-        "sense": "n1 3",
+        "sense": "n1 2c also",
         "example": 7
       },
       {
-        "sense": "n1 4",
+        "sense": "n1 3",
         "example": 8
       },
       {
-        "sense": "v2 1a",
+        "sense": "n1 4",
         "example": 9
       },
       {
-        "sense": "v2 1b",
+        "sense": "v2 1a",
         "example": 10
       },
       {
-        "sense": "v2 2",
+        "sense": "v2 1b",
         "example": 11
+      },
+      {
+        "sense": "v2 2",
+        "example": 12
       }
     ],
     "omitted": [],
     "supplemental": [],
-    "status": "draft",
-    "review_notes": [
-      "名詞2の一般的な接続部分と下位分類の境界を再点検。"
-    ]
+    "status": "verified"
   },
   {
     "number": 1603,
@@ -286,8 +287,12 @@
         "example": 3
       },
       {
-        "sense": "v i unnumbered",
+        "sense": "v t3 also",
         "example": 4
+      },
+      {
+        "sense": "v i unnumbered",
+        "example": 5
       }
     ],
     "omitted": [],
@@ -295,13 +300,10 @@
       {
         "usage": "reinforce t1 abstract",
         "source": "https://www.merriam-webster.com/dictionary/reinforce",
-        "example": 5
+        "example": 6
       }
     ],
-    "status": "draft",
-    "review_notes": [
-      "自動詞の自然さと3の被験体・反応の区別を再点検。"
-    ]
+    "status": "verified"
   },
   {
     "number": 1605,
@@ -430,10 +432,7 @@
       }
     ],
     "supplemental": [],
-    "status": "draft",
-    "review_notes": [
-      "名詞・動詞の表記範囲を再点検。"
-    ]
+    "status": "verified"
   },
   {
     "number": 1607,
@@ -734,10 +733,7 @@
       }
     ],
     "supplemental": [],
-    "status": "draft",
-    "review_notes": [
-      "名詞2aおよび競争用法の自然さを再点検。"
-    ]
+    "status": "verified"
   },
   {
     "number": 1612,
@@ -1057,10 +1053,7 @@
       }
     ],
     "supplemental": [],
-    "status": "draft",
-    "review_notes": [
-      "verb(2)の現代的な自然さを再点検。"
-    ]
+    "status": "verified"
   },
   {
     "number": 1620,
@@ -1172,10 +1165,7 @@
     ],
     "omitted": [],
     "supplemental": [],
-    "status": "draft",
-    "review_notes": [
-      "形容詞2・3と動詞1の自然さを再点検。"
-    ]
+    "status": "verified"
   },
   {
     "number": 1623,
@@ -1259,16 +1249,14 @@
         "example": 14
       }
     ],
-    "status": "draft",
-    "review_notes": [
-      "verb 3の具体的対象と自然さを再点検。"
-    ]
+    "status": "verified"
   },
   {
     "number": 1624,
     "headword": "urge",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/urge"
+      "https://www.merriam-webster.com/dictionary/urge",
+      "https://www.merriam-webster.com/dictionary/urge%20on"
     ],
     "included": [
       {
@@ -1315,6 +1303,11 @@
         "usage": "urge t1 that-clause",
         "source": "https://www.merriam-webster.com/dictionary/urge",
         "example": 9
+      },
+      {
+        "usage": "urge on (phrasal verb)",
+        "source": "https://www.merriam-webster.com/dictionary/urge%20on",
+        "example": 10
       }
     ],
     "status": "draft",
@@ -1997,7 +1990,8 @@
     "sources": [
       "https://www.merriam-webster.com/dictionary/rub",
       "https://www.merriam-webster.com/dictionary/rub%20elbows",
-      "https://www.merriam-webster.com/dictionary/rub%20the%20wrong%20way"
+      "https://www.merriam-webster.com/dictionary/rub%20the%20wrong%20way",
+      "https://www.merriam-webster.com/dictionary/rub%20off"
     ],
     "included": [
       {
@@ -2077,6 +2071,11 @@
         "usage": "rub the wrong way phrase",
         "source": "https://www.merriam-webster.com/dictionary/rub%20the%20wrong%20way",
         "example": 17
+      },
+      {
+        "usage": "rub off on (phrasal verb)",
+        "source": "https://www.merriam-webster.com/dictionary/rub%20off",
+        "example": 18
       }
     ],
     "status": "draft",
@@ -2673,32 +2672,36 @@
         "example": 21
       },
       {
-        "sense": "n3 2a",
+        "sense": "n3 1 general",
         "example": 22
       },
       {
-        "sense": "n3 2b",
+        "sense": "n3 2a",
         "example": 23
       },
       {
-        "sense": "n3 2c(1)",
+        "sense": "n3 2b",
         "example": 24
       },
       {
-        "sense": "n3 2c(2)",
+        "sense": "n3 2c(1)",
         "example": 25
       },
       {
-        "sense": "n3 2d",
+        "sense": "n3 2c(2)",
         "example": 26
       },
       {
-        "sense": "n3 2e",
+        "sense": "n3 2d",
         "example": 27
       },
       {
-        "sense": "n3 3",
+        "sense": "n3 2e",
         "example": 28
+      },
+      {
+        "sense": "n3 3",
+        "example": 29
       }
     ],
     "omitted": [
