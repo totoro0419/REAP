@@ -93,7 +93,7 @@
         "example": 5
       }
     ],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 3,
@@ -135,13 +135,16 @@
         "example": 7
       }
     ],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 4,
     "headword": "tip",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/tip"
+      "https://www.merriam-webster.com/dictionary/tip",
+      "https://www.merriam-webster.com/dictionary/tip%20the%20scales",
+      "https://www.merriam-webster.com/dictionary/on%20the%20tip%20of%20one%27s%20tongue",
+      "https://www.merriam-webster.com/dictionary/tip%20one%27s%20hand"
     ],
     "included": [
       {
@@ -254,18 +257,28 @@
     "supplemental": [
       {
         "usage": "tip the scales",
-        "source": "https://www.merriam-webster.com/dictionary/tip",
+        "source": "https://www.merriam-webster.com/dictionary/tip%20the%20scales",
         "example": 25
       },
       {
         "usage": "on the tip of one's tongue",
-        "source": "https://www.merriam-webster.com/dictionary/tip",
+        "source": "https://www.merriam-webster.com/dictionary/on%20the%20tip%20of%20one%27s%20tongue",
         "example": 26
       },
       {
         "usage": "tip one's hand",
-        "source": "https://www.merriam-webster.com/dictionary/tip",
+        "source": "https://www.merriam-webster.com/dictionary/tip%20one%27s%20hand",
         "example": 27
+      },
+      {
+        "usage": "tip the scales (weight)",
+        "source": "https://www.merriam-webster.com/dictionary/tip%20the%20scales",
+        "example": 28
+      },
+      {
+        "usage": "on the tip of one's tongue (about to say)",
+        "source": "https://www.merriam-webster.com/dictionary/on%20the%20tip%20of%20one%27s%20tongue",
+        "example": 29
       }
     ],
     "status": "draft"
@@ -301,13 +314,14 @@
       }
     ],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 6,
     "headword": "blame",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/blame"
+      "https://www.merriam-webster.com/dictionary/blame",
+      "https://www.merriam-webster.com/dictionary/to%20blame"
     ],
     "included": [
       {
@@ -344,11 +358,11 @@
     "supplemental": [
       {
         "usage": "be to blame",
-        "source": "https://www.merriam-webster.com/dictionary/blame",
+        "source": "https://www.merriam-webster.com/dictionary/to%20blame",
         "example": 7
       }
     ],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 7,
@@ -390,13 +404,14 @@
         "example": 7
       }
     ],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 8,
     "headword": "claim",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/claim"
+      "https://www.merriam-webster.com/dictionary/claim",
+      "https://www.merriam-webster.com/dictionary/stake%20a%20claim"
     ],
     "included": [
       {
@@ -453,11 +468,11 @@
       },
       {
         "usage": "stake a claim",
-        "source": "https://www.merriam-webster.com/dictionary/claim",
+        "source": "https://www.merriam-webster.com/dictionary/stake%20a%20claim",
         "example": 13
       }
     ],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 9,
@@ -488,13 +503,14 @@
         "example": 4
       }
     ],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 10,
     "headword": "offer",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/offer"
+      "https://www.merriam-webster.com/dictionary/offer",
+      "https://www.merriam-webster.com/dictionary/on%20offer"
     ],
     "included": [
       {
@@ -592,7 +608,7 @@
       },
       {
         "usage": "on offer",
-        "source": "https://www.merriam-webster.com/dictionary/offer",
+        "source": "https://www.merriam-webster.com/dictionary/on%20offer",
         "example": 20
       }
     ],
@@ -643,7 +659,7 @@
         "example": 7
       }
     ],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 12,
@@ -681,7 +697,7 @@
         "example": 6
       }
     ],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 13,
@@ -731,7 +747,7 @@
     ],
     "omitted": [],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 15,
@@ -834,7 +850,7 @@
     ],
     "omitted": [],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 17,
@@ -863,7 +879,7 @@
       }
     ],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 18,
@@ -894,7 +910,7 @@
         "example": 2
       }
     ],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 19,
@@ -1018,7 +1034,7 @@
         "example": 6
       }
     ],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 21,
@@ -1068,7 +1084,7 @@
         "example": 8
       }
     ],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 22,
@@ -1107,7 +1123,7 @@
         "example": 4
       }
     ],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 23,
@@ -1148,7 +1164,7 @@
       }
     ],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 24,
@@ -1387,7 +1403,7 @@
         "example": 10
       }
     ],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 27,
@@ -1415,7 +1431,7 @@
     ],
     "omitted": [],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 28,
@@ -1451,7 +1467,7 @@
     ],
     "omitted": [],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 29,
@@ -1573,7 +1589,7 @@
       }
     ],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 31,
@@ -1619,7 +1635,7 @@
       }
     ],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 32,
@@ -1644,7 +1660,7 @@
       }
     ],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 33,
@@ -1817,7 +1833,7 @@
       }
     ],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 36,
@@ -1856,7 +1872,7 @@
         "example": 5
       }
     ],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 37,
@@ -1897,7 +1913,7 @@
       }
     ],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 38,
@@ -1935,7 +1951,7 @@
         "example": 6
       }
     ],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 39,
@@ -2050,7 +2066,7 @@
     ],
     "omitted": [],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 41,
@@ -2237,7 +2253,7 @@
     ],
     "omitted": [],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 44,
@@ -2286,7 +2302,7 @@
       }
     ],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 45,
@@ -2343,7 +2359,7 @@
       }
     ],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 46,
