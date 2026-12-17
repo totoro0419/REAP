@@ -5,7 +5,10 @@
     "sources": [
       "https://www.merriam-webster.com/dictionary/instance",
       "https://www.merriam-webster.com/dictionary/for%20instance",
-      "https://www.oxfordlearnersdictionaries.co.uk/us/definition/english/instance_1"
+      "https://www.oxfordlearnersdictionaries.co.uk/us/definition/english/instance_1",
+      "https://www.dictionary.com/browse/instance",
+      "https://dictionary.cambridge.org/dictionary/english/instance",
+      "https://graphsearch.epfl.ch/en/concept/1828160"
     ],
     "included": [
       {
@@ -58,9 +61,14 @@
         "usage": "in the first instance",
         "source": "https://www.oxfordlearnersdictionaries.co.uk/us/definition/english/instance_1",
         "example_number": 7
+      },
+      {
+        "usage": "software instance",
+        "source": "https://graphsearch.epfl.ch/en/concept/1828160",
+        "example_number": 8
       }
     ],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 1352,
@@ -404,7 +412,8 @@
     "headword": "temper",
     "sources": [
       "https://www.merriam-webster.com/dictionary/temper",
-      "https://www.kingarthurbaking.com/how-to-temper-chocolate"
+      "https://www.kingarthurbaking.com/how-to-temper-chocolate",
+      "https://dictionary.cambridge.org/dictionary/english/temper"
     ],
     "included": [
       {
@@ -503,19 +512,21 @@
     "number": 1361,
     "headword": "affection",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/affection"
+      "https://www.merriam-webster.com/dictionary/affection",
+      "https://www.collinsdictionary.com/dictionary/english/affection",
+      "https://ahdictionary.com/word/search.html?q=affection"
     ],
     "included": [
       {
         "sense": "noun 1",
         "example_number": 1
+      },
+      {
+        "sense": "noun 2",
+        "example_number": 2
       }
     ],
     "omitted": [
-      {
-        "sense": "noun 2",
-        "reason": "感情を一般的に表す古い用法で現在は極めてまれ"
-      },
       {
         "sense": "noun 3a(1)–(2)",
         "reason": "古い医学用語"
@@ -550,7 +561,7 @@
       }
     ],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 1362,
@@ -681,7 +692,8 @@
     "number": 1366,
     "headword": "dare",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/dare"
+      "https://www.merriam-webster.com/dictionary/dare",
+      "https://dictionary.cambridge.org/grammar/british-grammar/dare"
     ],
     "included": [
       {
@@ -719,8 +731,19 @@
         "reason": "特定辞書の固有略称で見出し語とは異なる"
       }
     ],
-    "supplemental": [],
-    "status": "draft"
+    "supplemental": [
+      {
+        "usage": "dare to + infinitive",
+        "source": "https://dictionary.cambridge.org/grammar/british-grammar/dare",
+        "example_number": 8
+      },
+      {
+        "usage": "modal dare not + bare infinitive",
+        "source": "https://dictionary.cambridge.org/grammar/british-grammar/dare",
+        "example_number": 9
+      }
+    ],
+    "status": "verified"
   },
   {
     "number": 1367,
@@ -985,7 +1008,8 @@
     "number": 1374,
     "headword": "sacrifice",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/sacrifice"
+      "https://www.merriam-webster.com/dictionary/sacrifice",
+      "https://www.ahdictionary.com/word/search.html?q=sacrifice"
     ],
     "included": [
       {
@@ -1036,7 +1060,7 @@
       }
     ],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 1375,
@@ -1213,7 +1237,7 @@
         "example_number": 20
       }
     ],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 1377,
@@ -1264,7 +1288,7 @@
         "example_number": 9
       }
     ],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 1378,
@@ -1396,7 +1420,7 @@
       }
     ],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 1380,
@@ -1575,7 +1599,8 @@
     "number": 1384,
     "headword": "absolute",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/absolute"
+      "https://www.merriam-webster.com/dictionary/absolute",
+      "https://www.oxfordlearnersdictionaries.com/definition/american_english/absolute_2"
     ],
     "included": [
       {
@@ -1650,7 +1675,7 @@
       }
     ],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 1385,
@@ -1693,7 +1718,8 @@
     "number": 1386,
     "headword": "altogether",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/altogether"
+      "https://www.merriam-webster.com/dictionary/altogether",
+      "https://www.oxfordlearnersdictionaries.co.uk/definition/english/altogether_2"
     ],
     "included": [
       {
@@ -1707,21 +1733,23 @@
       {
         "sense": "adverb 3",
         "example_number": 3
-      },
-      {
-        "sense": "noun informal",
-        "example_number": 4
       }
     ],
-    "omitted": [],
+    "omitted": [
+      {
+        "sense": "noun informal",
+        "reason": "Oxford Learner's Dictionaries で old-fashioned とされる、現在の一般学習における優先度が極めて低い用法。"
+      }
+    ],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 1387,
     "headword": "entire",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/entire"
+      "https://www.merriam-webster.com/dictionary/entire",
+      "https://www.dictionary.com/browse/entire"
     ],
     "included": [
       {
@@ -1737,12 +1765,8 @@
         "example_number": 3
       },
       {
-        "sense": "adjective 3b",
-        "example_number": 4
-      },
-      {
         "sense": "adjective 3c",
-        "example_number": 5
+        "example_number": 4
       }
     ],
     "omitted": [
@@ -1765,10 +1789,14 @@
       {
         "sense": "adverb unnumbered",
         "reason": "現在の一般的な英語では entirely が用いられ、entire の副詞用法は極めてまれ"
+      },
+      {
+        "sense": "adjective 3b",
+        "reason": "Dictionary.com では obsolete とされる純粋・非混合の形容詞用法。"
       }
     ],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 1388,
@@ -1798,7 +1826,8 @@
     "number": 1389,
     "headword": "sheer",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/sheer"
+      "https://www.merriam-webster.com/dictionary/sheer",
+      "https://daily.wordreference.com/2026/03/26/intermediate-word-of-the-day-sheer/"
     ],
     "included": [
       {
@@ -1861,7 +1890,7 @@
       }
     ],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 1390,
