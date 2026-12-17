@@ -96,12 +96,8 @@
     ],
     "included": [
       {
-        "sense": "n  unnumbered",
-        "example": 1
-      },
-      {
         "sense": "n unnumbered",
-        "example": 2
+        "example": 1
       }
     ],
     "omitted": [
@@ -113,8 +109,14 @@
         "sense": " noun normally used attributively"
       }
     ],
-    "supplemental": [],
-    "status": "draft"
+    "supplemental": [
+      {
+        "usage": "figurative ingredient in success or quality",
+        "source": "https://www.merriam-webster.com/dictionary/ingredient",
+        "example": 2
+      }
+    ],
+    "status": "verified"
   },
   {
     "number": 904,
@@ -192,7 +194,8 @@
     "number": 905,
     "headword": "aisle",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/aisle"
+      "https://www.merriam-webster.com/dictionary/aisle",
+      "https://www.merriam-webster.com/dictionary/walk%20down%20the%20aisle"
     ],
     "included": [
       {
@@ -217,14 +220,23 @@
       }
     ],
     "omitted": [],
-    "supplemental": [],
-    "status": "draft"
+    "supplemental": [
+      {
+        "usage": "walk down the aisle",
+        "source": "https://www.merriam-webster.com/dictionary/walk%20down%20the%20aisle",
+        "example": 6
+      }
+    ],
+    "status": "verified"
   },
   {
     "number": 906,
     "headword": "track",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/track"
+      "https://www.merriam-webster.com/dictionary/track",
+      "https://www.merriam-webster.com/dictionary/on%20track",
+      "https://www.merriam-webster.com/dictionary/off%20the%20beaten%20track",
+      "https://www.merriam-webster.com/dictionary/in%20one%27s%20tracks"
     ],
     "included": [
       {
@@ -362,7 +374,23 @@
         "reason": "specialized phonograph mechanics"
       }
     ],
-    "supplemental": [],
+    "supplemental": [
+      {
+        "usage": "on track",
+        "source": "https://www.merriam-webster.com/dictionary/on%20track",
+        "example": 28
+      },
+      {
+        "usage": "off the beaten track",
+        "source": "https://www.merriam-webster.com/dictionary/off%20the%20beaten%20track",
+        "example": 29
+      },
+      {
+        "usage": "in one's tracks",
+        "source": "https://www.merriam-webster.com/dictionary/in%20one%27s%20tracks",
+        "example": 30
+      }
+    ],
     "status": "draft"
   },
   {
@@ -523,8 +551,14 @@
       }
     ],
     "omitted": [],
-    "supplemental": [],
-    "status": "draft"
+    "supplemental": [
+      {
+        "usage": "distant in time (adj 2)",
+        "source": "https://www.merriam-webster.com/dictionary/distant",
+        "example": 10
+      }
+    ],
+    "status": "verified"
   },
   {
     "number": 911,
@@ -754,7 +788,8 @@
     "number": 917,
     "headword": "script",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/script"
+      "https://www.merriam-webster.com/dictionary/script",
+      "https://www.merriam-webster.com/dictionary/flip%20the%20script"
     ],
     "included": [
       {
@@ -807,7 +842,13 @@
       }
     ],
     "omitted": [],
-    "supplemental": [],
+    "supplemental": [
+      {
+        "usage": "flip the script",
+        "source": "https://www.merriam-webster.com/dictionary/flip%20the%20script",
+        "example": 13
+      }
+    ],
     "status": "draft"
   },
   {
@@ -1217,7 +1258,7 @@
         "example": 2
       },
       {
-        "sense": "v tr1c",
+        "sense": "v tr1c(1)",
         "example": 3
       },
       {
@@ -1812,5 +1853,452 @@
     ],
     "supplemental": [],
     "status": "verified"
+  },
+  {
+    "number": 941,
+    "headword": "amuse",
+    "sources": [
+      "https://www.merriam-webster.com/dictionary/amuse"
+    ],
+    "included": [
+      {
+        "sense": "v tr1a",
+        "example": 1
+      },
+      {
+        "sense": "v tr1b",
+        "example": 2
+      }
+    ],
+    "omitted": [
+      {
+        "sense": "v tr2a",
+        "reason": "archaic"
+      },
+      {
+        "sense": "v tr2b",
+        "reason": "obsolete"
+      },
+      {
+        "sense": "v tr2c",
+        "reason": "obsolete"
+      },
+      {
+        "sense": "v intr",
+        "reason": "obsolete"
+      }
+    ],
+    "supplemental": [],
+    "status": "verified"
+  },
+  {
+    "number": 942,
+    "headword": "attract",
+    "sources": [
+      "https://www.merriam-webster.com/dictionary/attract"
+    ],
+    "included": [
+      {
+        "sense": "v tr a",
+        "example": 1
+      },
+      {
+        "sense": "v tr b",
+        "example": 2
+      },
+      {
+        "sense": "v intr",
+        "example": 3
+      }
+    ],
+    "omitted": [],
+    "supplemental": [
+      {
+        "usage": "attract attention",
+        "source": "https://www.merriam-webster.com/dictionary/attract",
+        "example": 4
+      },
+      {
+        "usage": "attract someone to something",
+        "source": "https://www.merriam-webster.com/dictionary/attract",
+        "example": 5
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "number": 943,
+    "headword": "fascinate",
+    "sources": [
+      "https://www.merriam-webster.com/dictionary/fascinate"
+    ],
+    "included": [
+      {
+        "sense": "v tr1a",
+        "example": 1
+      },
+      {
+        "sense": "v tr1b",
+        "example": 2
+      },
+      {
+        "sense": "v intr",
+        "example": 3
+      }
+    ],
+    "omitted": [
+      {
+        "sense": "v tr2",
+        "reason": "obsolete"
+      }
+    ],
+    "supplemental": [],
+    "status": "verified"
+  },
+  {
+    "number": 944,
+    "headword": "absorb",
+    "sources": [
+      "https://www.merriam-webster.com/dictionary/absorb"
+    ],
+    "included": [
+      {
+        "sense": "v tr1a",
+        "example": 1
+      },
+      {
+        "sense": "v tr1b",
+        "example": 2
+      },
+      {
+        "sense": "v tr1c",
+        "example": 3
+      },
+      {
+        "sense": "v tr2",
+        "example": 4
+      },
+      {
+        "sense": "v tr3",
+        "example": 5
+      },
+      {
+        "sense": "v tr4a(1)",
+        "example": 6
+      },
+      {
+        "sense": "v tr4a(2)",
+        "example": 7
+      },
+      {
+        "sense": "v tr4a(3)",
+        "example": 8
+      },
+      {
+        "sense": "v tr4b",
+        "example": 9
+      }
+    ],
+    "omitted": [],
+    "supplemental": [
+      {
+        "usage": "be absorbed in",
+        "source": "https://www.merriam-webster.com/dictionary/absorb",
+        "example": 10
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "number": 945,
+    "headword": "fond",
+    "sources": [
+      "https://www.merriam-webster.com/dictionary/fond"
+    ],
+    "included": [
+      {
+        "sense": "adj1 1a",
+        "example": 1
+      },
+      {
+        "sense": "adj1 1b",
+        "example": 2
+      },
+      {
+        "sense": "adj1 2a",
+        "example": 3
+      },
+      {
+        "sense": "adj1 2b",
+        "example": 4
+      },
+      {
+        "sense": "adj1 3",
+        "example": 5
+      },
+      {
+        "sense": "adj1 4",
+        "example": 6
+      },
+      {
+        "sense": "n3 2",
+        "example": 7
+      }
+    ],
+    "omitted": [
+      {
+        "sense": "v2 intr",
+        "reason": "obsolete"
+      },
+      {
+        "sense": "n3 1",
+        "reason": "rare French-derived background or basis usage"
+      },
+      {
+        "sense": "n3 3",
+        "reason": "obsolete"
+      }
+    ],
+    "supplemental": [],
+    "status": "verified"
+  },
+  {
+    "number": 946,
+    "headword": "scare",
+    "sources": [
+      "https://www.merriam-webster.com/dictionary/scare",
+      "https://www.merriam-webster.com/dictionary/scare%20away",
+      "https://www.merriam-webster.com/dictionary/scare%20up"
+    ],
+    "included": [
+      {
+        "sense": "v1 tr",
+        "example": 1
+      },
+      {
+        "sense": "v1 intr",
+        "example": 2
+      },
+      {
+        "sense": "n2 1",
+        "example": 3
+      },
+      {
+        "sense": "n2 2",
+        "example": 4
+      },
+      {
+        "sense": "adj (unnumbered derivative)",
+        "example": 5
+      }
+    ],
+    "omitted": [],
+    "supplemental": [
+      {
+        "usage": "scare away/off",
+        "source": "https://www.merriam-webster.com/dictionary/scare%20away",
+        "example": 6
+      },
+      {
+        "usage": "scare up",
+        "source": "https://www.merriam-webster.com/dictionary/scare%20up",
+        "example": 7
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "number": 947,
+    "headword": "alarm",
+    "sources": [
+      "https://www.merriam-webster.com/dictionary/alarm"
+    ],
+    "included": [
+      {
+        "sense": "n1 2",
+        "example": 1
+      },
+      {
+        "sense": "n1 2 also",
+        "example": 2
+      },
+      {
+        "sense": "n1 3",
+        "example": 3
+      },
+      {
+        "sense": "n1 4",
+        "example": 4
+      },
+      {
+        "sense": "v2 tr1",
+        "example": 5
+      },
+      {
+        "sense": "v2 tr2",
+        "example": 6
+      },
+      {
+        "sense": "v2 tr3",
+        "example": 7
+      },
+      {
+        "sense": "v2 tr4",
+        "example": 8
+      }
+    ],
+    "omitted": [
+      {
+        "sense": "n1 1",
+        "reason": "archaic"
+      }
+    ],
+    "supplemental": [],
+    "status": "draft"
+  },
+  {
+    "number": 948,
+    "headword": "amaze",
+    "sources": [
+      "https://www.merriam-webster.com/dictionary/amaze"
+    ],
+    "included": [
+      {
+        "sense": "v1 tr1",
+        "example": 1
+      },
+      {
+        "sense": "v1 intr",
+        "example": 2
+      }
+    ],
+    "omitted": [
+      {
+        "sense": "v1 tr2",
+        "reason": "obsolete"
+      },
+      {
+        "sense": "n2 unnumbered",
+        "reason": "archaic"
+      }
+    ],
+    "supplemental": [],
+    "status": "verified"
+  },
+  {
+    "number": 949,
+    "headword": "irritate",
+    "sources": [
+      "https://www.merriam-webster.com/dictionary/irritate"
+    ],
+    "included": [
+      {
+        "sense": "v tr1",
+        "example": 1
+      },
+      {
+        "sense": "v tr2",
+        "example": 2
+      },
+      {
+        "sense": "v intr",
+        "example": 3
+      }
+    ],
+    "omitted": [],
+    "supplemental": [],
+    "status": "verified"
+  },
+  {
+    "number": 950,
+    "headword": "upset",
+    "sources": [
+      "https://www.merriam-webster.com/dictionary/upset",
+      "https://www.merriam-webster.com/dictionary/upset%20the%20apple%20cart"
+    ],
+    "included": [
+      {
+        "sense": "v1 tr1",
+        "example": 1
+      },
+      {
+        "sense": "v1 tr2a",
+        "example": 2
+      },
+      {
+        "sense": "v1 tr2b",
+        "example": 3
+      },
+      {
+        "sense": "v1 tr2c",
+        "example": 4
+      },
+      {
+        "sense": "v1 tr2d",
+        "example": 5
+      },
+      {
+        "sense": "v1 tr3",
+        "example": 6
+      },
+      {
+        "sense": "v1 intr",
+        "example": 7
+      },
+      {
+        "sense": "n2 1",
+        "example": 8
+      },
+      {
+        "sense": "n2 2a(1)",
+        "example": 9
+      },
+      {
+        "sense": "n2 2a(2)",
+        "example": 10
+      },
+      {
+        "sense": "n2 2b",
+        "example": 11
+      },
+      {
+        "sense": "n2 3a",
+        "example": 12
+      },
+      {
+        "sense": "n2 3b",
+        "example": 13
+      },
+      {
+        "sense": "adj3 1",
+        "example": 14
+      },
+      {
+        "sense": "adj3 2",
+        "example": 15
+      }
+    ],
+    "omitted": [
+      {
+        "sense": "v1 tr4",
+        "reason": "specialized metalworking"
+      },
+      {
+        "sense": "n2 4a",
+        "reason": "specialized metalworking"
+      },
+      {
+        "sense": "n2 4b",
+        "reason": "specialized ballistics"
+      }
+    ],
+    "supplemental": [
+      {
+        "usage": "upset the apple cart",
+        "source": "https://www.merriam-webster.com/dictionary/upset%20the%20apple%20cart",
+        "example": 16
+      }
+    ],
+    "status": "draft"
   }
 ]
