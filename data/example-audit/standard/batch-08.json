@@ -47,7 +47,8 @@
       "https://www.merriam-webster.com/dictionary/sign",
       "https://www.merriam-webster.com/dictionary/sign%20up",
       "https://www.merriam-webster.com/dictionary/sign%20in",
-      "https://www.merriam-webster.com/dictionary/sign%20off"
+      "https://www.merriam-webster.com/dictionary/sign%20off",
+      "https://www.merriam-webster.com/dictionary/sign%20out"
     ],
     "included": [
       {
@@ -202,6 +203,16 @@
         "usage": "sign off 2",
         "source": "https://www.merriam-webster.com/dictionary/sign%20off",
         "exampleNumber": 35
+      },
+      {
+        "usage": "sign out intransitive",
+        "source": "https://www.merriam-webster.com/dictionary/sign%20out",
+        "exampleNumber": 36
+      },
+      {
+        "usage": "sign out transitive",
+        "source": "https://www.merriam-webster.com/dictionary/sign%20out",
+        "exampleNumber": 37
       }
     ],
     "status": "draft"
@@ -210,7 +221,10 @@
     "number": 353,
     "headword": "mean",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/mean"
+      "https://www.merriam-webster.com/dictionary/mean",
+      "https://www.merriam-webster.com/dictionary/by%20means%20of",
+      "https://www.merriam-webster.com/dictionary/by%20all%20means",
+      "https://www.merriam-webster.com/dictionary/by%20no%20means"
     ],
     "included": [
       {
@@ -339,6 +353,21 @@
         "usage": "mean doing（結果・伴う事柄）",
         "source": "https://www.merriam-webster.com/dictionary/mean",
         "exampleNumber": 28
+      },
+      {
+        "usage": "by means of",
+        "source": "https://www.merriam-webster.com/dictionary/by%20means%20of",
+        "exampleNumber": 29
+      },
+      {
+        "usage": "by all means",
+        "source": "https://www.merriam-webster.com/dictionary/by%20all%20means",
+        "exampleNumber": 30
+      },
+      {
+        "usage": "by no means",
+        "source": "https://www.merriam-webster.com/dictionary/by%20no%20means",
+        "exampleNumber": 31
       }
     ],
     "status": "draft"
@@ -720,7 +749,9 @@
     "number": 361,
     "headword": "prefer",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/prefer"
+      "https://www.merriam-webster.com/dictionary/prefer",
+      "https://dictionary.cambridge.org/us/grammar/british-grammar/word-patterns-prefer",
+      "https://dictionary.cambridge.org/us/grammar/british-grammar/prefer-would-prefer"
     ],
     "included": [
       {
@@ -755,9 +786,24 @@
         "usage": "prefer to do",
         "source": "https://www.merriam-webster.com/dictionary/prefer",
         "exampleNumber": 6
+      },
+      {
+        "usage": "prefer doing to doing",
+        "source": "https://dictionary.cambridge.org/us/grammar/british-grammar/word-patterns-prefer",
+        "exampleNumber": 7
+      },
+      {
+        "usage": "would prefer + object + to-infinitive",
+        "source": "https://dictionary.cambridge.org/us/grammar/british-grammar/prefer-would-prefer",
+        "exampleNumber": 8
+      },
+      {
+        "usage": "would prefer it if + past simple",
+        "source": "https://dictionary.cambridge.org/us/grammar/british-grammar/prefer-would-prefer",
+        "exampleNumber": 9
       }
     ],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 362,
@@ -998,7 +1044,7 @@
     ],
     "omitted": [],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 367,
@@ -1728,7 +1774,8 @@
     "number": 379,
     "headword": "influence",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/influence"
+      "https://www.merriam-webster.com/dictionary/influence",
+      "https://www.merriam-webster.com/dictionary/under%20the%20influence"
     ],
     "included": [
       {
@@ -1770,7 +1817,13 @@
         "reason": "archaic"
       }
     ],
-    "supplemental": [],
+    "supplemental": [
+      {
+        "usage": "under the influence",
+        "source": "https://www.merriam-webster.com/dictionary/under%20the%20influence",
+        "exampleNumber": 8
+      }
+    ],
     "status": "draft"
   },
   {
@@ -2225,7 +2278,8 @@
     "number": 384,
     "headword": "manner",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/manner"
+      "https://www.merriam-webster.com/dictionary/manner",
+      "https://www.merriam-webster.com/dictionary/in%20a%20manner%20of%20speaking"
     ],
     "included": [
       {
@@ -2270,7 +2324,13 @@
       }
     ],
     "omitted": [],
-    "supplemental": [],
+    "supplemental": [
+      {
+        "usage": "in a manner of speaking",
+        "source": "https://www.merriam-webster.com/dictionary/in%20a%20manner%20of%20speaking",
+        "exampleNumber": 11
+      }
+    ],
     "status": "draft"
   },
   {
@@ -2323,7 +2383,8 @@
     "number": 386,
     "headword": "sake",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/sake"
+      "https://www.merriam-webster.com/dictionary/sake",
+      "https://www.merriam-webster.com/dictionary/for%20old%20times%27%20sake"
     ],
     "included": [
       {
@@ -2344,14 +2405,25 @@
       }
     ],
     "omitted": [],
-    "supplemental": [],
-    "status": "draft"
+    "supplemental": [
+      {
+        "usage": "for old times' sake",
+        "source": "https://www.merriam-webster.com/dictionary/for%20old%20times%27%20sake",
+        "exampleNumber": 5
+      }
+    ],
+    "status": "verified"
   },
   {
     "number": 387,
     "headword": "right",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/right"
+      "https://www.merriam-webster.com/dictionary/right",
+      "https://www.merriam-webster.com/dictionary/right%20away",
+      "https://www.merriam-webster.com/dictionary/all%20right",
+      "https://www.merriam-webster.com/dictionary/in%20one%27s%20own%20right",
+      "https://www.merriam-webster.com/dictionary/by%20rights",
+      "https://www.merriam-webster.com/dictionary/serve%20one%20right"
     ],
     "included": [
       {
@@ -2589,14 +2661,66 @@
         "reason": "straight の意味の right line は現代の一般英語で極めてまれ"
       }
     ],
-    "supplemental": [],
+    "supplemental": [
+      {
+        "usage": "right away",
+        "source": "https://www.merriam-webster.com/dictionary/right%20away",
+        "exampleNumber": 58
+      },
+      {
+        "usage": "all right adjective 1",
+        "source": "https://www.merriam-webster.com/dictionary/all%20right",
+        "exampleNumber": 59
+      },
+      {
+        "usage": "all right adjective 2",
+        "source": "https://www.merriam-webster.com/dictionary/all%20right",
+        "exampleNumber": 60
+      },
+      {
+        "usage": "all right adjective 3",
+        "source": "https://www.merriam-webster.com/dictionary/all%20right",
+        "exampleNumber": 61
+      },
+      {
+        "usage": "all right adverb 1",
+        "source": "https://www.merriam-webster.com/dictionary/all%20right",
+        "exampleNumber": 62
+      },
+      {
+        "usage": "all right adverb 2",
+        "source": "https://www.merriam-webster.com/dictionary/all%20right",
+        "exampleNumber": 63
+      },
+      {
+        "usage": "all right adverb 3",
+        "source": "https://www.merriam-webster.com/dictionary/all%20right",
+        "exampleNumber": 64
+      },
+      {
+        "usage": "in one's own right",
+        "source": "https://www.merriam-webster.com/dictionary/in%20one%27s%20own%20right",
+        "exampleNumber": 65
+      },
+      {
+        "usage": "by rights",
+        "source": "https://www.merriam-webster.com/dictionary/by%20rights",
+        "exampleNumber": 66
+      },
+      {
+        "usage": "serve one right",
+        "source": "https://www.merriam-webster.com/dictionary/serve%20one%20right",
+        "exampleNumber": 67
+      }
+    ],
     "status": "draft"
   },
   {
     "number": 388,
     "headword": "complete",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/complete"
+      "https://www.merriam-webster.com/dictionary/complete",
+      "https://www.merriam-webster.com/dictionary/complete%20with"
     ],
     "included": [
       {
@@ -2666,8 +2790,14 @@
         "reason": "距離空間の完備性に限定される専門数学用法"
       }
     ],
-    "supplemental": [],
-    "status": "draft"
+    "supplemental": [
+      {
+        "usage": "complete with",
+        "source": "https://www.merriam-webster.com/dictionary/complete%20with",
+        "exampleNumber": 16
+      }
+    ],
+    "status": "verified"
   },
   {
     "number": 389,
@@ -2796,7 +2926,9 @@
     "sources": [
       "https://www.merriam-webster.com/dictionary/even",
       "https://www.merriam-webster.com/dictionary/even%20if",
-      "https://www.merriam-webster.com/dictionary/even%20though"
+      "https://www.merriam-webster.com/dictionary/even%20though",
+      "https://www.merriam-webster.com/dictionary/break%20even",
+      "https://www.merriam-webster.com/dictionary/even%20out"
     ],
     "included": [
       {
@@ -2912,6 +3044,26 @@
         "usage": "even though",
         "source": "https://www.merriam-webster.com/dictionary/even%20though",
         "exampleNumber": 25
+      },
+      {
+        "usage": "break even",
+        "source": "https://www.merriam-webster.com/dictionary/break%20even",
+        "exampleNumber": 26
+      },
+      {
+        "usage": "even out 1",
+        "source": "https://www.merriam-webster.com/dictionary/even%20out",
+        "exampleNumber": 27
+      },
+      {
+        "usage": "even out 2",
+        "source": "https://www.merriam-webster.com/dictionary/even%20out",
+        "exampleNumber": 28
+      },
+      {
+        "usage": "even out 3",
+        "source": "https://www.merriam-webster.com/dictionary/even%20out",
+        "exampleNumber": 29
       }
     ],
     "status": "draft"
