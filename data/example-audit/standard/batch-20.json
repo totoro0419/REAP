@@ -46,7 +46,7 @@
       }
     ],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 952,
@@ -83,7 +83,7 @@
       }
     ],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 953,
@@ -137,11 +137,11 @@
         "example": 11
       },
       {
-        "sense": "5 n 3a",
+        "sense": "5 n a",
         "example": 12
       },
       {
-        "sense": "5 n 3b",
+        "sense": "5 n b",
         "example": 13
       },
       {
@@ -157,16 +157,21 @@
       {
         "sense": "2 n 3a",
         "reason": "銃器分野の専門用法"
+      },
+      {
+        "sense": "3 past tense of bear (scope)",
+        "reason": "bear の活用形として例示。bear の全語義の再収録は行わない。"
       }
     ],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 954,
     "headword": "frustrate",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/frustrate"
+      "https://www.merriam-webster.com/dictionary/frustrate",
+      "https://www.collinsdictionary.com/us/dictionary/english/frustrate"
     ],
     "included": [
       {
@@ -196,8 +201,14 @@
         "reason": "現代では極めてまれな形容詞用法"
       }
     ],
-    "supplemental": [],
-    "status": "draft"
+    "supplemental": [
+      {
+        "usage": "intransitive frustrate",
+        "source": "https://www.collinsdictionary.com/us/dictionary/english/frustrate",
+        "example": 6
+      }
+    ],
+    "status": "verified"
   },
   {
     "number": 955,
@@ -309,7 +320,8 @@
     "number": 958,
     "headword": "uneasy",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/uneasy"
+      "https://www.merriam-webster.com/dictionary/uneasy",
+      "https://www.collinsdictionary.com/us/dictionary/english/uneasy"
     ],
     "included": [
       {
@@ -641,7 +653,7 @@
         "example": 12
       }
     ],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 967,
@@ -761,7 +773,7 @@
         "example": 10
       }
     ],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 970,
@@ -1142,7 +1154,7 @@
         "example": 9
       }
     ],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 979,
@@ -1254,7 +1266,7 @@
     ],
     "omitted": [],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 981,
@@ -1358,7 +1370,8 @@
       "https://www.merriam-webster.com/dictionary/means",
       "https://www.merriam-webster.com/dictionary/by%20all%20means",
       "https://www.merriam-webster.com/dictionary/by%20means%20of",
-      "https://www.merriam-webster.com/dictionary/by%20no%20means"
+      "https://www.merriam-webster.com/dictionary/by%20no%20means",
+      "https://www.merriam-webster.com/dictionary/mean"
     ],
     "included": [
       {
@@ -1393,7 +1406,8 @@
         "example": 6
       }
     ],
-    "status": "draft"
+    "status": "verified",
+    "scopeNote": "Merriam-Webster の mean 第4見出しのうち means と明記された名詞語義2・3を収録。mean の他の品詞・語義は別見出しのため範囲外。 Standard 原本にも mean が独立収録されている。"
   },
   {
     "number": 983,
@@ -1471,7 +1485,8 @@
     "number": 985,
     "headword": "total",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/total"
+      "https://www.merriam-webster.com/dictionary/total",
+      "https://www.collinsdictionary.com/us/dictionary/english/total"
     ],
     "included": [
       {
@@ -1530,7 +1545,8 @@
     "number": 986,
     "headword": "largely",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/largely"
+      "https://www.merriam-webster.com/dictionary/largely",
+      "https://www.collinsdictionary.com/us/dictionary/english/largely"
     ],
     "included": [
       {
@@ -1619,7 +1635,7 @@
     "headword": "somewhat",
     "sources": [
       "https://www.merriam-webster.com/dictionary/somewhat",
-      "https://www.merriam-webster.com/dictionary/somewhat%20of"
+      "https://www.collinsdictionary.com/us/dictionary/english/somewhat"
     ],
     "included": [
       {
@@ -1632,14 +1648,8 @@
       }
     ],
     "omitted": [],
-    "supplemental": [
-      {
-        "usage": "somewhat of a",
-        "source": "https://www.merriam-webster.com/dictionary/somewhat%20of",
-        "example": 3
-      }
-    ],
-    "status": "draft"
+    "supplemental": [],
+    "status": "verified"
   },
   {
     "number": 989,
@@ -1687,7 +1697,7 @@
     ],
     "omitted": [],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 990,
@@ -1881,7 +1891,7 @@
         "example": 4
       }
     ],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 998,
@@ -1995,31 +2005,32 @@
     "number": 1000,
     "headword": "despite",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/despite"
+      "https://www.merriam-webster.com/dictionary/despite",
+      "https://www.dictionary.com/browse/despite"
     ],
     "included": [
       {
         "sense": "1 prep",
         "example": 1
-      },
-      {
-        "sense": "2 n 1",
-        "example": 2
-      },
-      {
-        "sense": "2 n 2",
-        "example": 3
-      },
-      {
-        "sense": "2 n 3a",
-        "example": 4
-      },
-      {
-        "sense": "2 n 3b",
-        "example": 5
       }
     ],
     "omitted": [
+      {
+        "sense": "2 n 1",
+        "reason": "現代英語でほぼ用いられない名詞用法（Dictionary.com の使用説明および Collins の古語表示参照）"
+      },
+      {
+        "sense": "2 n 2",
+        "reason": "現代英語でほぼ用いられない名詞用法（Dictionary.com の使用説明および Collins の古語表示参照）"
+      },
+      {
+        "sense": "2 n 3a",
+        "reason": "現代英語でほぼ用いられない名詞用法（Dictionary.com の使用説明および Collins の古語表示参照）"
+      },
+      {
+        "sense": "2 n 3b",
+        "reason": "現代英語でほぼ用いられない名詞用法（Dictionary.com の使用説明および Collins の古語表示参照）"
+      },
       {
         "sense": "3 v.tr 1",
         "reason": "古語"
@@ -2033,14 +2044,14 @@
       {
         "usage": "despite -ing",
         "source": "https://www.merriam-webster.com/dictionary/despite",
-        "example": 6
+        "example": 2
       },
       {
         "usage": "despite the fact that",
         "source": "https://www.merriam-webster.com/dictionary/despite",
-        "example": 7
+        "example": 3
       }
     ],
-    "status": "draft"
+    "status": "verified"
   }
 ]
