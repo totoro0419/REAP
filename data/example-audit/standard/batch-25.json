@@ -402,6 +402,16 @@
         "usage": "if you will",
         "source": "https://www.merriam-webster.com/dictionary/if%20you%20will",
         "example": 32
+      },
+      {
+        "usage": "request: Will you + verb?",
+        "source": "https://www.merriam-webster.com/dictionary/will",
+        "example": 33
+      },
+      {
+        "usage": "refusal: won't + verb",
+        "source": "https://www.merriam-webster.com/dictionary/will",
+        "example": 34
       }
     ],
     "status": "draft"
@@ -459,7 +469,13 @@
       }
     ],
     "omitted": [],
-    "supplemental": [],
+    "supplemental": [
+      {
+        "usage": "have no option but to + verb",
+        "source": "https://www.merriam-webster.com/dictionary/option",
+        "example": 12
+      }
+    ],
     "status": "draft"
   },
   {
@@ -553,7 +569,7 @@
         "example": 17
       }
     ],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 1211,
@@ -583,7 +599,8 @@
     "number": 1212,
     "headword": "intend",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/intend"
+      "https://www.merriam-webster.com/dictionary/intend",
+      "https://www.collinsdictionary.com/us/dictionary/english/intend"
     ],
     "included": [
       {
@@ -606,7 +623,7 @@
     "omitted": [
       {
         "sense": "v tr 3",
-        "reason": "現代英語で独立した用法としてほぼ見られない"
+        "reason": "Collins の American English 4・British English 5 で古語と明示。"
       },
       {
         "sense": "v tr 4",
@@ -617,8 +634,24 @@
         "reason": "archaic"
       }
     ],
-    "supplemental": [],
-    "status": "draft"
+    "supplemental": [
+      {
+        "usage": "intransitive: intend + adverb",
+        "source": "https://www.collinsdictionary.com/us/dictionary/english/intend",
+        "example": 5
+      },
+      {
+        "usage": "intend + object + to-infinitive",
+        "source": "https://www.merriam-webster.com/dictionary/intend",
+        "example": 6
+      },
+      {
+        "usage": "intend + that-clause",
+        "source": "https://www.merriam-webster.com/dictionary/intend",
+        "example": 7
+      }
+    ],
+    "status": "verified"
   },
   {
     "number": 1213,
@@ -1015,7 +1048,7 @@
         "example": 33
       }
     ],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 1221,
@@ -1507,7 +1540,7 @@
       }
     ],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 1228,
