@@ -27,7 +27,10 @@
     "number": 202,
     "headword": "sight",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/sight"
+      "https://www.merriam-webster.com/dictionary/sight",
+      "https://www.merriam-webster.com/dictionary/sight%20unseen",
+      "https://www.merriam-webster.com/dictionary/on%20sight",
+      "https://www.merriam-webster.com/dictionary/sight%20for%20sore%20eyes"
     ],
     "included": [
       {
@@ -140,17 +143,17 @@
     "supplemental": [
       {
         "usage": "sight unseen",
-        "source": "https://www.merriam-webster.com/dictionary/sight",
+        "source": "https://www.merriam-webster.com/dictionary/sight%20unseen",
         "example_number": 18
       },
       {
         "usage": "on sight",
-        "source": "https://www.merriam-webster.com/dictionary/sight",
+        "source": "https://www.merriam-webster.com/dictionary/on%20sight",
         "example_number": 19
       },
       {
         "usage": "sight for sore eyes",
-        "source": "https://www.merriam-webster.com/dictionary/sight",
+        "source": "https://www.merriam-webster.com/dictionary/sight%20for%20sore%20eyes",
         "example_number": 20
       }
     ],
@@ -160,7 +163,10 @@
     "number": 203,
     "headword": "view",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/view"
+      "https://www.merriam-webster.com/dictionary/view",
+      "https://www.merriam-webster.com/dictionary/in%20view%20of",
+      "https://www.merriam-webster.com/dictionary/on%20view",
+      "https://www.merriam-webster.com/dictionary/with%20a%20view%20to"
     ],
     "included": [
       {
@@ -212,17 +218,17 @@
     "supplemental": [
       {
         "usage": "in view of",
-        "source": "https://www.merriam-webster.com/dictionary/view",
+        "source": "https://www.merriam-webster.com/dictionary/in%20view%20of",
         "example_number": 12
       },
       {
         "usage": "on view",
-        "source": "https://www.merriam-webster.com/dictionary/view",
+        "source": "https://www.merriam-webster.com/dictionary/on%20view",
         "example_number": 13
       },
       {
         "usage": "with a view to",
-        "source": "https://www.merriam-webster.com/dictionary/view",
+        "source": "https://www.merriam-webster.com/dictionary/with%20a%20view%20to",
         "example_number": 14
       }
     ],
@@ -342,7 +348,9 @@
     "number": 206,
     "headword": "seed",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/seed"
+      "https://www.merriam-webster.com/dictionary/seed",
+      "https://www.merriam-webster.com/dictionary/go%20to%20seed",
+      "https://www.merriam-webster.com/dictionary/seed%20money"
     ],
     "included": [
       {
@@ -354,60 +362,64 @@
         "example_number": 2
       },
       {
-        "sense": "1 n:1c",
+        "sense": "1 n:1b(3)",
         "example_number": 3
       },
       {
-        "sense": "1 n:2",
+        "sense": "1 n:1c",
         "example_number": 4
       },
       {
-        "sense": "1 n:3",
+        "sense": "1 n:2",
         "example_number": 5
       },
       {
-        "sense": "1 n:5",
+        "sense": "1 n:3",
         "example_number": 6
       },
       {
-        "sense": "2 v.i.:1",
+        "sense": "1 n:5",
         "example_number": 7
       },
       {
-        "sense": "2 v.i.:2",
+        "sense": "2 v.i.:1",
         "example_number": 8
       },
       {
-        "sense": "2 v.t.:1a",
+        "sense": "2 v.i.:2",
         "example_number": 9
       },
       {
-        "sense": "2 v.t.:1b",
+        "sense": "2 v.t.:1a",
         "example_number": 10
       },
       {
-        "sense": "2 v.t.:1d",
+        "sense": "2 v.t.:1b",
         "example_number": 11
       },
       {
-        "sense": "2 v.t.:1e",
+        "sense": "2 v.t.:1d",
         "example_number": 12
       },
       {
-        "sense": "2 v.t.:2",
+        "sense": "2 v.t.:1e",
         "example_number": 13
       },
       {
-        "sense": "2 v.t.:3",
+        "sense": "2 v.t.:2",
         "example_number": 14
       },
       {
-        "sense": "2 v.t.:4a",
+        "sense": "2 v.t.:3",
         "example_number": 15
       },
       {
-        "sense": "2 v.t.:4b",
+        "sense": "2 v.t.:4a",
         "example_number": 16
+      },
+      {
+        "sense": "2 v.t.:4b",
+        "example_number": 17
       }
     ],
     "omitted": [
@@ -418,10 +430,6 @@
       {
         "sense": "1 n:1b(2)",
         "reason": "昆虫卵の限定的呼称"
-      },
-      {
-        "sense": "1 n:1b(3)",
-        "reason": "養殖の専門用語"
       },
       {
         "sense": "1 n:4",
@@ -435,16 +443,21 @@
     "supplemental": [
       {
         "usage": "go to seed",
-        "source": "https://www.merriam-webster.com/dictionary/seed",
-        "example_number": 17
+        "source": "https://www.merriam-webster.com/dictionary/go%20to%20seed",
+        "example_number": 18
       },
       {
-        "usage": "seed funding",
-        "source": "https://www.merriam-webster.com/dictionary/seed",
-        "example_number": 18
+        "usage": "seed money",
+        "source": "https://www.merriam-webster.com/dictionary/seed%20money",
+        "example_number": 19
+      },
+      {
+        "usage": "go to seed (deterioration)",
+        "source": "https://www.merriam-webster.com/dictionary/go%20to%20seed",
+        "example_number": 20
       }
     ],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 207,
@@ -793,7 +806,8 @@
     "number": 213,
     "headword": "degree",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/degree"
+      "https://www.merriam-webster.com/dictionary/degree",
+      "https://www.merriam-webster.com/dictionary/to%20a%20degree"
     ],
     "included": [
       {
@@ -898,7 +912,7 @@
     "supplemental": [
       {
         "usage": "to a degree",
-        "source": "https://www.merriam-webster.com/dictionary/degree",
+        "source": "https://www.merriam-webster.com/dictionary/to%20a%20degree",
         "example_number": 17
       }
     ],
@@ -908,7 +922,8 @@
     "number": 214,
     "headword": "flood",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/flood"
+      "https://www.merriam-webster.com/dictionary/flood",
+      "https://www.merriam-webster.com/dictionary/in%20full%20flood"
     ],
     "included": [
       {
@@ -956,22 +971,28 @@
     "supplemental": [
       {
         "usage": "in full flood",
-        "source": "https://www.merriam-webster.com/dictionary/flood",
+        "source": "https://www.merriam-webster.com/dictionary/in%20full%20flood",
         "example_number": 11
       },
       {
         "usage": "flood with",
         "source": "https://www.merriam-webster.com/dictionary/flood",
         "example_number": 12
+      },
+      {
+        "usage": "in flood (literal)",
+        "source": "https://www.merriam-webster.com/dictionary/in%20full%20flood",
+        "example_number": 13
       }
     ],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 215,
     "headword": "freeze",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/freeze"
+      "https://www.merriam-webster.com/dictionary/freeze",
+      "https://www.merriam-webster.com/dictionary/freeze%20over"
     ],
     "included": [
       {
@@ -1063,7 +1084,7 @@
     "supplemental": [
       {
         "usage": "freeze over",
-        "source": "https://www.merriam-webster.com/dictionary/freeze",
+        "source": "https://www.merriam-webster.com/dictionary/freeze%20over",
         "example_number": 22
       },
       {
@@ -1575,7 +1596,9 @@
     "number": 227,
     "headword": "alone",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/alone"
+      "https://www.merriam-webster.com/dictionary/alone",
+      "https://www.merriam-webster.com/dictionary/leave%20alone",
+      "https://www.merriam-webster.com/dictionary/let%20alone"
     ],
     "included": [
       {
@@ -1607,16 +1630,16 @@
     "supplemental": [
       {
         "usage": "leave alone",
-        "source": "https://www.merriam-webster.com/dictionary/alone",
+        "source": "https://www.merriam-webster.com/dictionary/leave%20alone",
         "example_number": 7
       },
       {
         "usage": "let alone",
-        "source": "https://www.merriam-webster.com/dictionary/alone",
+        "source": "https://www.merriam-webster.com/dictionary/let%20alone",
         "example_number": 8
       }
     ],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 228,
@@ -1667,7 +1690,9 @@
     "number": 229,
     "headword": "character",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/character"
+      "https://www.merriam-webster.com/dictionary/character",
+      "https://www.merriam-webster.com/dictionary/in%20character",
+      "https://www.merriam-webster.com/dictionary/out%20of%20character"
     ],
     "included": [
       {
@@ -1796,12 +1821,12 @@
     "supplemental": [
       {
         "usage": "in character",
-        "source": "https://www.merriam-webster.com/dictionary/character",
+        "source": "https://www.merriam-webster.com/dictionary/in%20character",
         "example_number": 29
       },
       {
         "usage": "out of character",
-        "source": "https://www.merriam-webster.com/dictionary/character",
+        "source": "https://www.merriam-webster.com/dictionary/out%20of%20character",
         "example_number": 30
       }
     ],
@@ -1981,7 +2006,9 @@
     "number": 233,
     "headword": "advantage",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/advantage"
+      "https://www.merriam-webster.com/dictionary/advantage",
+      "https://www.merriam-webster.com/dictionary/take%20advantage%20of",
+      "https://www.merriam-webster.com/dictionary/to%20advantage"
     ],
     "included": [
       {
@@ -2014,27 +2041,30 @@
     "supplemental": [
       {
         "usage": "take advantage of (opportunity)",
-        "source": "https://www.merriam-webster.com/dictionary/advantage",
+        "source": "https://www.merriam-webster.com/dictionary/take%20advantage%20of",
         "example_number": 6
       },
       {
         "usage": "take advantage of (person)",
-        "source": "https://www.merriam-webster.com/dictionary/advantage",
+        "source": "https://www.merriam-webster.com/dictionary/take%20advantage%20of",
         "example_number": 7
       },
       {
         "usage": "to advantage",
-        "source": "https://www.merriam-webster.com/dictionary/advantage",
+        "source": "https://www.merriam-webster.com/dictionary/to%20advantage",
         "example_number": 8
       }
     ],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 234,
     "headword": "fault",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/fault"
+      "https://www.merriam-webster.com/dictionary/fault",
+      "https://www.merriam-webster.com/dictionary/at%20fault",
+      "https://www.merriam-webster.com/dictionary/find%20fault",
+      "https://www.merriam-webster.com/dictionary/to%20a%20fault"
     ],
     "included": [
       {
@@ -2095,21 +2125,21 @@
     "supplemental": [
       {
         "usage": "at fault",
-        "source": "https://www.merriam-webster.com/dictionary/fault",
+        "source": "https://www.merriam-webster.com/dictionary/at%20fault",
         "example_number": 13
       },
       {
         "usage": "find fault with",
-        "source": "https://www.merriam-webster.com/dictionary/fault",
+        "source": "https://www.merriam-webster.com/dictionary/find%20fault",
         "example_number": 14
       },
       {
         "usage": "to a fault",
-        "source": "https://www.merriam-webster.com/dictionary/fault",
+        "source": "https://www.merriam-webster.com/dictionary/to%20a%20fault",
         "example_number": 15
       }
     ],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 235,
@@ -2289,7 +2319,8 @@
     "number": 238,
     "headword": "fair",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/fair"
+      "https://www.merriam-webster.com/dictionary/fair",
+      "https://www.merriam-webster.com/dictionary/no%20fair"
     ],
     "included": [
       {
@@ -2439,7 +2470,7 @@
       },
       {
         "usage": "no fair",
-        "source": "https://www.merriam-webster.com/dictionary/fair",
+        "source": "https://www.merriam-webster.com/dictionary/no%20fair",
         "example_number": 32
       }
     ],
@@ -2495,7 +2526,7 @@
     ],
     "omitted": [],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 241,
@@ -2524,7 +2555,7 @@
     ],
     "omitted": [],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 242,
@@ -2622,7 +2653,12 @@
     "number": 243,
     "headword": "matter",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/matter"
+      "https://www.merriam-webster.com/dictionary/matter",
+      "https://www.merriam-webster.com/dictionary/as%20a%20matter%20of%20fact",
+      "https://www.merriam-webster.com/dictionary/for%20that%20matter",
+      "https://www.merriam-webster.com/dictionary/no%20matter",
+      "https://www.merriam-webster.com/dictionary/no%20matter%20what",
+      "https://www.merriam-webster.com/dictionary/a%20matter%20of%20time"
     ],
     "included": [
       {
@@ -2723,27 +2759,27 @@
     "supplemental": [
       {
         "usage": "as a matter of fact",
-        "source": "https://www.merriam-webster.com/dictionary/matter",
+        "source": "https://www.merriam-webster.com/dictionary/as%20a%20matter%20of%20fact",
         "example_number": 19
       },
       {
         "usage": "for that matter",
-        "source": "https://www.merriam-webster.com/dictionary/matter",
+        "source": "https://www.merriam-webster.com/dictionary/for%20that%20matter",
         "example_number": 20
       },
       {
         "usage": "no matter how",
-        "source": "https://www.merriam-webster.com/dictionary/matter",
+        "source": "https://www.merriam-webster.com/dictionary/no%20matter",
         "example_number": 21
       },
       {
         "usage": "no matter what",
-        "source": "https://www.merriam-webster.com/dictionary/matter",
+        "source": "https://www.merriam-webster.com/dictionary/no%20matter%20what",
         "example_number": 22
       },
       {
         "usage": "a matter of time",
-        "source": "https://www.merriam-webster.com/dictionary/matter",
+        "source": "https://www.merriam-webster.com/dictionary/a%20matter%20of%20time",
         "example_number": 23
       }
     ],
@@ -2765,44 +2801,48 @@
         "example_number": 2
       },
       {
-        "sense": "1 adj:2",
+        "sense": "1 adj:1b (also)",
         "example_number": 3
       },
       {
-        "sense": "1 adj:3",
+        "sense": "1 adj:2",
         "example_number": 4
       },
       {
-        "sense": "1 adj:4",
+        "sense": "1 adj:3",
         "example_number": 5
       },
       {
-        "sense": "1 adj:5a",
+        "sense": "1 adj:4",
         "example_number": 6
       },
       {
-        "sense": "1 adj:5b",
+        "sense": "1 adj:5a",
         "example_number": 7
       },
       {
-        "sense": "1 adj:6",
+        "sense": "1 adj:5b",
         "example_number": 8
       },
       {
-        "sense": "1 adv:unnumbered",
+        "sense": "1 adj:6",
         "example_number": 9
       },
       {
-        "sense": "2 n:1",
+        "sense": "1 adv:unnumbered",
         "example_number": 10
       },
       {
-        "sense": "2 n:2",
+        "sense": "2 n:1",
         "example_number": 11
       },
       {
-        "sense": "2 n:3",
+        "sense": "2 n:2",
         "example_number": 12
+      },
+      {
+        "sense": "2 n:3",
+        "example_number": 13
       }
     ],
     "omitted": [],
@@ -2810,7 +2850,7 @@
       {
         "usage": "bright side",
         "source": "https://www.merriam-webster.com/dictionary/bright",
-        "example_number": 13
+        "example_number": 14
       }
     ],
     "status": "draft"
@@ -2895,7 +2935,7 @@
       }
     ],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 247,
@@ -3044,6 +3084,6 @@
     ],
     "omitted": [],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   }
 ]
