@@ -50,7 +50,7 @@
       }
     ],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 1202,
@@ -98,7 +98,7 @@
     ],
     "omitted": [],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 1203,
@@ -135,7 +135,7 @@
       }
     ],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 1204,
@@ -243,8 +243,14 @@
       }
     ],
     "omitted": [],
-    "supplemental": [],
-    "status": "draft"
+    "supplemental": [
+      {
+        "usage": "caution that + clause",
+        "source": "https://www.merriam-webster.com/dictionary/caution",
+        "example": 6
+      }
+    ],
+    "status": "verified"
   },
   {
     "number": 1208,
@@ -737,7 +743,7 @@
     ],
     "omitted": [],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 1216,
@@ -2085,7 +2091,7 @@
     ],
     "omitted": [],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 1238,
@@ -2187,7 +2193,7 @@
     ],
     "omitted": [],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 1242,
@@ -2227,13 +2233,14 @@
     ],
     "omitted": [],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 1243,
     "headword": "flock",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/flock"
+      "https://www.merriam-webster.com/dictionary/flock",
+      "https://www.merriam-webster.com/dictionary/floc"
     ],
     "included": [
       {
@@ -2284,13 +2291,14 @@
       }
     ],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 1244,
     "headword": "vein",
     "sources": [
-      "https://www.merriam-webster.com/dictionary/vein"
+      "https://www.merriam-webster.com/dictionary/vein",
+      "https://www.merriam-webster.com/dictionary/lode"
     ],
     "included": [
       {
@@ -2481,7 +2489,7 @@
     ],
     "omitted": [],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 1247,
@@ -2537,7 +2545,7 @@
     ],
     "omitted": [],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   },
   {
     "number": 1249,
@@ -2607,18 +2615,19 @@
       {
         "sense": "n 2a(2)",
         "example": 10
-      },
+      }
+    ],
+    "omitted": [
       {
         "sense": "n 2b",
-        "example": 11
+        "reason": "建築・木造架構に限定される専門用法"
       },
       {
         "sense": "n 2b broadly",
-        "example": 12
+        "reason": "建築・木造架構に限定される専門用法"
       }
     ],
-    "omitted": [],
     "supplemental": [],
-    "status": "draft"
+    "status": "verified"
   }
 ]
