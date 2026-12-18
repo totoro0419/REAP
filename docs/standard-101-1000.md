@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1430 保存済み。次は 1431。残り 870 語。Basic 0/716。未制作計 1586 語。
-Standard 全保存分の辞書対応 13841、補完 2377、計 16218 組。省略 1463。verified 1052 語、draft 378 語。
+Standard 1–1440 保存済み。次は 1441。残り 860 語。Basic 0/716。未制作計 1576 語。
+Standard 全保存分の辞書対応 13922、補完 2389、計 16311 組。省略 1465。verified 1060 語、draft 380 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -385,3 +385,5 @@ Standard 全保存分の辞書対応 13841、補完 2377、計 16218 組。省�
 - 1427 yield 他動詞3と名詞1の産物自体を指す用例を再確認
 - 1428 duplicate 動詞自動詞alsoの現代での自然な反復表現を確認
 - 1430 mold 第1項5のmolding参照範囲と第5項の文語例を確認
+- 1434 dose 動詞2・3の自然な対象と名詞4の使用域を再確認
+- 1438 stroke 名詞7a・8、動詞第3項1aと自動詞2の連語を再確認
