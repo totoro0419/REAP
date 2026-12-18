@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1150 保存済み。次は 1151。残り 1150 語。Basic 0/716。未制作計 1866 語。
-Standard 全保存分の辞書対応 11611、補完 1985、計 13596 組。省略 1183。verified 862 語、draft 288 語。
+Standard 1–1170 保存済み。次は 1171。残り 1130 語。Basic 0/716。未制作計 1846 語。
+Standard 全保存分の辞書対応 11866、補完 2027、計 13893 組。省略 1215。verified 871 語、draft 299 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -295,3 +295,14 @@ Standard 全保存分の辞書対応 11611、補完 1985、計 13596 組。省�
 - 1147 bounce 名詞4の旧来の用例と自動詞5の競技表現
 - 1149 shift 他動詞1・2bの目的語、自動詞2b・3bの使用域
 - 1150 modify 自動詞の現代の使用頻度
+- 1151 revise 名詞1の使用域とrevisionとの頻度差
+- 1153 lower 第1・2項の文語用例と第4項自動詞alsoの自然さ
+- 1157 address 名詞4・5a・6a・6bの文体と意味の区別
+- 1159 resolve 自動詞2のthat節と他動詞2の区別、自動詞4、名詞2・3の語域
+- 1160 settle 他動詞3bと5b、自動詞3aの意味対応
+- 1163 force 他動詞4の文脈上の曖昧さと6a・7aの差
+- 1166 leap 名詞1b(1)の使用域
+- 1167 grab 名詞1cの可算用例と形容詞2の専門性
+- 1168 seize 第1項1bの法律以外の使用と自動詞1の構文
+- 1169 cast 他動詞5〜8、自動詞4a・5・7、名詞5・7・9aの用例と省略範囲
+- 1170 stun 名詞の現代の使用域
