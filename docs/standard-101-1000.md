@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1120 保存済み。次は 1121。残り 1180 語。Basic 0/716。未制作計 1896 語。
-Standard 全保存分の辞書対応 11281、補完 1950、計 13231 組。省略 1147。verified 846 語、draft 274 語。
+Standard 1–1140 保存済み。次は 1141。残り 1160 語。Basic 0/716。未制作計 1876 語。
+Standard 全保存分の辞書対応 11427、補完 1970、計 13397 組。省略 1156。verified 860 語、draft 280 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -281,3 +281,9 @@ Standard 全保存分の辞書対応 11281、補完 1950、計 13231 組。省�
 - 1117 prison 他動詞の文語用法の使用域
 - 1118 vice 第2項の英式異綴りの範囲、名詞3・前置詞alsoの使用域
 - 1119 witness 他動詞1・3と自動詞1の現代での使用域
+- 1123 triumph 自動詞2aの歴史用法と2bの文体
+- 1129 rob 他動詞1cはMW Usage Guideにある低頻度・容認差のある用法。2bの目的語構文も再確認
+- 1133 hazard 名詞2a・2bの文体
+- 1136 slave 自動詞2の歴史的構文と機器を表す用語の使用域
+- 1138 merchant 他動詞の現代での用例と名詞3の語調
+- 1140 crew 名詞3b.alsoで個人を指すcrewの可算性
