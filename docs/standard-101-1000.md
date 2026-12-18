@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1480 保存済み。次は 1481。残り 820 語。Basic 0/716。未制作計 1536 語。
-Standard 全保存分の辞書対応 14237、補完 2445、計 16682 組。省略 1521。verified 1087 語、draft 393 語。
+Standard 1–1490 保存済み。次は 1491。残り 810 語。Basic 0/716。未制作計 1526 語。
+Standard 全保存分の辞書対応 14310、補完 2459、計 16769 組。省略 1531。verified 1092 語、draft 398 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -400,3 +400,8 @@ Standard 全保存分の辞書対応 14237、補完 2445、計 16682 組。省�
 - 1474 convention 1aと2aの公的文体での用例を再確認
 - 1475 conference 2の授与の用例と3bの採否を再確認
 - 1477 initiative 形容詞の現代用例を確認。initialとの混同に注意
+- 1481 treaty 名詞2の古い交渉表現の使用域を確認
+- 1483 pension 名詞2aのfull pensionの地域性を再確認
+- 1484 stake 名詞3a・3bの単数形の自然さと5の二義の範囲を確認
+- 1486 obligation 1と3bの自然な名詞句を再確認
+- 1490 patent 形容詞1b(1)・3、動詞1と3の区別、名詞5の単独用法を確認
