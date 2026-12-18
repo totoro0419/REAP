@@ -1,7 +1,7 @@
 # Standard 101–1000
 
-101–900 保存済み。次は901。残り100語。
-辞書対応 8652、補完 1577、省略 867。既存分込み900語11336組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
+101–927 保存済み。次は928。残り73語。
+辞書対応 8864、補完 1608、省略 884。既存分込み927語11579組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
 
 ## 再確認する語義
 
@@ -217,3 +217,9 @@
 - 893 subscribe 他動詞3の直接目的語と自動詞2b.alsoの構文
 - 895 wipe 名詞1a・1bの現代の使用域
 - 897 transfer 他動詞1cの変化用法の自然な構文
+- 906 track 他動詞5・自動詞3の使用域
+- 908 facility 名詞3の追従性を示す用例
+- 918 tale 名詞3a・3bの文語的な計数表現
+- 923 term 名詞6bの文語的な終止用法
+- 924 proverb 他動詞1の使用域と語法
+- 927 translate 他動詞3の陶酔と状態変化の区別
