@@ -1,7 +1,7 @@
 # Standard 101–1000
 
-101–185 保存済み。次は186。残り815語。
-辞書対応 1163、補完 179、省略 142。既存分込み185語2449組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
+101–200 保存済み。次は201。残り800語。
+辞書対応 1324、補完 223、省略 160。既存分込み200語2654組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
 
 ## 再確認する語義
 
@@ -23,3 +23,8 @@
 - 169 subject 名詞2a・2bの省略可否
 - 172 uniform vt1 現代の使用頻度
 - 184 expect vi2 単独での期待の用法
+- 189 appreciate vt2 地価を上げる他動詞用法
+- 192 mind vt9aの使用域
+- 195 compare 名詞のalsoと主定義の区別
+- 199 admit vi1 現代用法
+- 200 ground vi3の前置詞と使用域
