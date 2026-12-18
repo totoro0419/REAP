@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1050 保存済み。次は 1051。残り 1250 語。Basic 0/716。未制作計 1966 語。
-Standard 全保存分の辞書対応 10681、補完 1848、計 12529 組。省略 1066。verified 802 語、draft 248 語。
+Standard 1–1070 保存済み。次は 1071。残り 1230 語。Basic 0/716。未制作計 1946 語。
+Standard 全保存分の辞書対応 10808、補完 1883、計 12691 組。省略 1077。verified 817 語、draft 253 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -255,3 +255,8 @@ Standard 全保存分の辞書対応 10681、補完 1848、計 12529 組。省�
 - 1044 chin 他動詞1と自動詞の地域・文体
 - 1048 organ 第2項の造語要素の省略可否
 - 1049 vision 名詞2c・3cの区別と他動詞の使用域
+- 1056 humanity 名詞2b複数形の文学的用法
+- 1057 mankind 名詞2の歴史的な男女対比の使用域
+- 1066 proof 名詞7の試験用法と形容詞3の適用範囲
+- 1067 warranty 名詞2のwarrantとの使用域の違い
+- 1068 principle 名詞2と3aの区別
