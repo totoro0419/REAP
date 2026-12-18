@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1220 保存済み。次は 1221。残り 1080 語。Basic 0/716。未制作計 1796 語。
-Standard 全保存分の辞書対応 12275、補完 2101、計 14376 組。省略 1256。verified 895 語、draft 325 語。
+Standard 1–1230 保存済み。次は 1231。残り 1070 語。Basic 0/716。未制作計 1786 語。
+Standard 全保存分の辞書対応 12393、補完 2118、計 14511 組。省略 1275。verified 899 語、draft 331 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -332,3 +332,9 @@ Standard 全保存分の辞書対応 12275、補完 2101、計 14376 組。省�
 - 1215 permit 名詞2の不可算用法とpermit ofの辞書項目
 - 1219 cultivate 2bの培養用法についてcultureとの語法差を確認
 - 1220 shade 名詞7b・10、他動詞6、自動詞2の語法
+- 1225 damp 名詞3a・形容詞2bの自然さと派生語damperの補完範囲
+- 1226 path 第3項の造語成分の採否とpathを使った連語の自然さ
+- 1227 trail 第2項3a・3bとtrainの区別、他動詞1bの地域差
+- 1228 stream 他動詞2と名詞5aの現代語法
+- 1229 tide 名詞4a・4bと第2項動詞の文語的使用域
+- 1230 reef 第3項1bの比喩表現と第1項1・2の専門性
