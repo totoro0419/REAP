@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1550 保存済み。次は 1551。残り 750 語。Basic 0/716。未制作計 1466 語。
-Standard 全保存分の辞書対応 14641、補完 2521、計 17162 組。省略 1570。verified 1139 語、draft 411 語。
+Standard 1–1560 保存済み。次は 1561。残り 740 語。Basic 0/716。未制作計 1456 語。
+Standard 全保存分の辞書対応 14707、補完 2531、計 17238 組。省略 1575。verified 1145 語、draft 415 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -418,3 +418,7 @@ Standard 全保存分の辞書対応 14641、補完 2521、計 17162 組。省�
 - 1533 venture 他動詞2と名詞2の古い用法の自然さを確認
 - 1545 dimension 3.alsoの指数をdimensionで直接表せているか再確認
 - 1546 margin 4b〜4dと動詞2a〜2cの専門性、特に報道で使う名詞4cの採否を再確認
+- 1551 inequality 1cと1dで不均一・変動を表す自然な連語を確認
+- 1556 random 副詞単独の実例・文体を確認。randomlyと区別する
+- 1558 assault 自動詞の用例と辞書の限定的な法律語義の対応を確認
+- 1559 troop 自動詞3の時代性を確認
