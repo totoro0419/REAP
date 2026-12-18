@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1450 保存済み。次は 1451。残り 850 語。Basic 0/716。未制作計 1566 語。
-Standard 全保存分の辞書対応 14027、補完 2405、計 16432 組。省略 1478。verified 1066 語、draft 384 語。
+Standard 1–1460 保存済み。次は 1461。残り 840 語。Basic 0/716。未制作計 1556 語。
+Standard 全保存分の辞書対応 14102、補完 2416、計 16518 組。省略 1495。verified 1074 語、draft 386 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -391,3 +391,5 @@ Standard 全保存分の辞書対応 14027、補完 2405、計 16432 組。省�
 - 1448 sound 第1項1b、第2項3a、第6項自動詞1aの自然さを再確認
 - 1449 respiratory MW本文はrespirationの派生形で独立番号なし。親項目との対応の表し方を再確認
 - 1450 choke 他動詞4、名詞1.broadlyと3の自然な連語を確認
+- 1457 flesh 動詞3の使用域、名詞3bと自動詞2の語義の明確さを再確認
+- 1458 limb 名詞3〜5と動詞1の現代性・用例を確認
