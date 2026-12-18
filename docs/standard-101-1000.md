@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1600 保存済み。次は 1601。残り 700 語。Basic 0/716。未制作計 1416 語。
-Standard 全保存分の辞書対応 15008、補完 2574、計 17582 組。省略 1609。verified 1172 語、draft 428 語。
+Standard 1–1610 保存済み。次は 1611。残り 690 語。Basic 0/716。未制作計 1406 語。
+Standard 全保存分の辞書対応 15126、補完 2587、計 17713 組。省略 1616。verified 1179 語、draft 431 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -435,3 +435,6 @@ Standard 全保存分の辞書対応 15008、補完 2574、計 17582 組。省�
 - 1594 dispatch 名詞2c(2)の用例と2c(1)との差を再確認
 - 1595 shrink 名詞1と2の用例の自然さ・範囲を確認
 - 1599 fluctuate まれな他動詞の使用域と実例を確認
+- 1601 crack 他動詞5a〜5cと名詞4c・6の用例・使用域を確認
+- 1604 reinforce 自動詞の軍事用法の現代性、3の心理学用例を再確認
+- 1608 render 2aと3bの古い用例・1b(3)の写しと版の区別を再確認
