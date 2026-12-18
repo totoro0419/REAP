@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–970 保存済み。次は 971。残り 1330 語。Basic 0/716。未制作計 2046 語。
-Standard 全保存分の辞書対応 10143、補完 1747、計 11890 組。省略 1013。verified 745 語、draft 225 語。
+Standard 1–1010 保存済み。次は 1011。残り 1290 語。Basic 0/716。未制作計 2006 語。
+Standard 全保存分の辞書対応 10376、補完 1801、計 12177 組。省略 1038。verified 776 語、draft 234 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -232,3 +232,12 @@ Standard 全保存分の辞書対応 10143、補完 1747、計 11890 組。省�
 - 956 embarrass 他動詞2a・2b・3の現代での使用域と自然な構文
 - 958 uneasy 形容詞2と副詞の文体・使用域
 - 966 respect 名詞4・他動詞3の形式ばった用法の現代での自然さ
+- 982 means 辞書はmeanに転送。meansと明記された第4項2・3を収録。原形meanの別品詞と単数形語義の扱いを確認
+- 984 extremely 様態の1と程度の2を区別する自然な用例
+- 985 total 副詞totalの実例と使用域を再確認
+- 988 somewhat 代名詞の文語用法と現代のsomewhat of aの区別
+- 1000 despite 名詞1〜3bの文語用例、特に3aの行為と前置詞句の区別
+- 1005 compliment 他動詞2の現代の使用域
+- 1007 declare 自動詞1の単独用法を再確認
+- 1009 imply 他動詞3の潜在的に含む用法と2の区別
+- 1010 recite 自動詞2の学校での使用域
