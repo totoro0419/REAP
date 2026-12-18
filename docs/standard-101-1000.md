@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1340 保存済み。次は 1341。残り 960 語。Basic 0/716。未制作計 1676 語。
-Standard 全保存分の辞書対応 13209、補完 2257、計 15466 組。省略 1375。verified 988 語、draft 352 語。
+Standard 1–1350 保存済み。次は 1351。残り 950 語。Basic 0/716。未制作計 1666 語。
+Standard 全保存分の辞書対応 13295、補完 2273、計 15568 組。省略 1383。verified 994 語、draft 356 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -359,3 +359,7 @@ Standard 全保存分の辞書対応 13209、補完 2257、計 15466 組。省�
 - 1312 annual 名詞3一般の一年のみ続くものと1の用例の区別を再確認
 - 1328 cabinet 形容詞2の省略が妥当か、cabinet painting等を再確認
 - 1331 fetch 動詞1b・2c・3a・4b・自動詞2と名詞1の古い用法・文型を再確認
+- 1342 soul 8b・8d・8eで単独のsoulがその意味になる自然な文脈と時代性を要確認
+- 1346 divine 自動詞2で目的語を伴わない実例の再確認が必要
+- 1349 singular 形容詞1aと3の区別を再確認
+- 1350 command 自動詞4と名詞1b(2)の自然な用例を再確認
