@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1650 保存済み。次は 1651。残り 650 語。Basic 0/716。未制作計 1366 語。
-Standard 全保存分の辞書対応 15468、補完 2628、計 18096 組。省略 1645。verified 1207 語、draft 443 語。
+Standard 1–1660 保存済み。次は 1661。残り 640 語。Basic 0/716。未制作計 1356 語。
+Standard 全保存分の辞書対応 15619、補完 2639、計 18258 組。省略 1657。verified 1211 語、draft 449 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -450,3 +450,9 @@ Standard 全保存分の辞書対応 15468、補完 2628、計 18096 組。省�
 - 1647 implement 名詞3・動詞2の連語を再確認
 - 1649 host 第5項自動詞の歴史的文脈での用例確認
 - 1650 mount 名詞第1項3・動詞2aの連語、第3項1の競技の細分を再照合
+- 1651 discharge 自動詞2bと2cの区別、名詞1a・1bの連語を再確認
+- 1653 soak 自動詞3・他動詞3・名詞1b、3の使用域と自然さを確認
+- 1654 dip 他動詞3b・名詞5と6b・略語の実例と大文字表記を確認
+- 1655 suspend 自動詞1～3の実例、他動詞6a・6bでの形容詞との区別を再確認
+- 1658 embrace 他動詞4bの現代での使用域を再確認
+- 1659 embark 他動詞2の投資用法を再確認
