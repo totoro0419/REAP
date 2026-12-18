@@ -1,7 +1,7 @@
 # Standard 101–1000
 
-101–765 保存済み。次は766。残り235語。
-辞書対応 7219、補完 1363、省略 744。既存分込み765語9689組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
+101–785 保存済み。次は786。残り215語。
+辞書対応 7452、補完 1393、省略 764。既存分込み785語9952組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
 
 ## 再確認する語義
 
@@ -180,3 +180,9 @@
 - 751 indifferent 3・4・5bの現代における使用域を確認
 - 757 tidy 形容詞4の肉づきがよいという用例の自然さを再確認
 - 763 fundamental 形容詞2bの宗教上の用法を確認
+- 770 plain 名詞2の単独での用例と副詞第1項の文体を再確認
+- 774 various 形容詞4の多彩な色合いと代名詞用法の自然さを再確認
+- 776 sort vi2・3の現代での使用域を再確認
+- 779 positive 形容詞2b(1)・3a、名詞b・d.alsoの用例を再確認
+- 784 stable 自動詞と形容詞2aの文体を再確認
+- 785 negative 形容詞2a、名詞2a・7.also、動詞の使用域を確認
