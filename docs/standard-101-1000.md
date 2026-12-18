@@ -1,7 +1,7 @@
 # Standard 101–1000
 
-101–225 保存済み。次は226。残り775語。
-辞書対応 1579、補完 250、省略 202。既存分込み225語2936組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
+101–245 保存済み。次は246。残り755語。
+辞書対応 1789、補完 282、省略 236。既存分込み245語3178組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
 
 ## 再確認する語義
 
@@ -32,3 +32,9 @@
 - 207 plant 名詞3 植え付け以外の用例
 - 208 bloom 他動詞2の自然さ
 - 220 lazy 動詞の綴りと使用域
+- 229 character 名詞4eの対象、他動詞1aの使用域
+- 231 feature 名詞1a、他動詞2の自然さ
+- 235 quality 名詞3c・3dの歴史的文脈
+- 238 fair 最終名詞1の使用域
+- 241 elementary 3 文学的用法
+- 242 major 形容詞3と名詞2aの使用域
