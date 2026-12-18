@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1010 保存済み。次は 1011。残り 1290 語。Basic 0/716。未制作計 2006 語。
-Standard 全保存分の辞書対応 10376、補完 1801、計 12177 組。省略 1038。verified 776 語、draft 234 語。
+Standard 1–1030 保存済み。次は 1031。残り 1270 語。Basic 0/716。未制作計 1986 語。
+Standard 全保存分の辞書対応 10539、補完 1825、計 12364 組。省略 1053。verified 789 語、draft 241 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -241,3 +241,10 @@ Standard 全保存分の辞書対応 10376、補完 1801、計 12177 組。省�
 - 1007 declare 自動詞1の単独用法を再確認
 - 1009 imply 他動詞3の潜在的に含む用法と2の区別
 - 1010 recite 自動詞2の学校での使用域
+- 1011 ray 動詞の文語的用法と名詞1c(1)の採否
+- 1012 radiation 名詞2aの独立した用例と2bとの区別
+- 1016 compound 他動詞4a・自動詞2の債務和解の使用域、自動詞1の結合の意味
+- 1018 cell 第2項のcellと一般的な表記celの使用頻度
+- 1021 solid 形容詞5c・6b、副詞alsoの語域
+- 1029 desperate 形容詞6の現代の使用域と4の危険性との区別
+- 1030 dedicate 形容詞dedicateの文体と現代の使用域
