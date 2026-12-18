@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1680 保存済み。次は 1681。残り 620 語。Basic 0/716。未制作計 1336 語。
-Standard 全保存分の辞書対応 15814、補完 2661、計 18475 組。省略 1683。verified 1226 語、draft 454 語。
+Standard 1–1700 保存済み。次は 1701。残り 600 語。Basic 0/716。未制作計 1316 語。
+Standard 全保存分の辞書対応 15921、補完 2673、計 18594 組。省略 1690。verified 1241 語、draft 459 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -461,3 +461,8 @@ Standard 全保存分の辞書対応 15814、補完 2661、計 18475 組。省�
 - 1666 coordinate 形容詞2・他動詞1・名詞2の語法を再確認
 - 1672 snap 名詞2c・副詞、動詞3a・6aの用例を再照合
 - 1673 rattle 他動詞3で目を覚ます意味と揺れの区別を再確認
+- 1684 linger 他動詞1と自動詞4の用例の現代性を再確認
+- 1689 expedition 名詞3の発送を表す連語の使用域を再確認
+- 1690 enroll 他動詞3の実例と使用域を確認
+- 1699 grasp 名詞1aの取っ手の実例を再確認
+- 1700 anticipate 他動詞2と4の使用域を確認
