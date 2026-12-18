@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1090 保存済み。次は 1091。残り 1210 語。Basic 0/716。未制作計 1926 語。
-Standard 全保存分の辞書対応 10985、補完 1903、計 12888 組。省略 1097。verified 828 語、draft 262 語。
+Standard 1–1100 保存済み。次は 1101。残り 1200 語。Basic 0/716。未制作計 1916 語。
+Standard 全保存分の辞書対応 11120、補完 1918、計 13038 組。省略 1132。verified 832 語、draft 268 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -269,3 +269,9 @@ Standard 全保存分の辞書対応 10985、補完 1903、計 12888 組。省�
 - 1083 agency 名詞1aの代理業務を表す構文
 - 1084 council 名詞4のcounselとの区別と5cの使用域
 - 1088 aid 名詞2aのaid表記とaideの頻度、歴史用語3・4の採否
+- 1093 poll 名詞1・2bと他動詞1a・1bの省略範囲、投票する自動詞の文体
+- 1095 property 名詞1cの道徳的な美点と1aの性質の使い分け
+- 1096 fund 他動詞2の省略可否と略語表記
+- 1097 stock 名詞4d・14a(1)と省略した専門語義を再確認
+- 1098 labor 他動詞2・3の現代の使用域と自然な目的語
+- 1100 firm 名詞1の歴史的構文と名詞2の採否
