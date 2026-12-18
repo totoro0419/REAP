@@ -1,7 +1,7 @@
 # Standard 101–1000
 
-101–365 保存済み。次は366。残り635語。
-辞書対応 3376、補完 541、省略 430。既存分込み365語5024組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
+101–385 保存済み。次は386。残り615語。
+辞書対応 3592、補完 610、省略 453。既存分込み385語5309組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
 
 ## 再確認する語義
 
@@ -69,3 +69,6 @@
 - 357 depend 自動詞2・4の文語性
 - 361 prefer 他動詞1・6の歴史的な文体
 - 364 worry 自動詞2の目的語を伴わない用例を再確認
+- 371 regret 他動詞1bと自動詞の文体
+- 380 end 名詞1d・2c(2)と自動詞2の自然さ
+- 381 cause 名詞2b・3の現代的な用法
