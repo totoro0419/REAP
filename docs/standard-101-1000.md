@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1170 保存済み。次は 1171。残り 1130 語。Basic 0/716。未制作計 1846 語。
-Standard 全保存分の辞書対応 11866、補完 2027、計 13893 組。省略 1215。verified 871 語、draft 299 語。
+Standard 1–1180 保存済み。次は 1181。残り 1120 語。Basic 0/716。未制作計 1836 語。
+Standard 全保存分の辞書対応 11985、補完 2040、計 14025 組。省略 1233。verified 874 語、draft 306 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -306,3 +306,10 @@ Standard 全保存分の辞書対応 11866、補完 2027、計 13893 組。省�
 - 1168 seize 第1項1bの法律以外の使用と自動詞1の構文
 - 1169 cast 他動詞5〜8、自動詞4a・5・7、名詞5・7・9aの用例と省略範囲
 - 1170 stun 名詞の現代の使用域
+- 1171 illuminate 他動詞3の名声を高める用例と比喩との境界
+- 1172 uncover 自動詞1の自然な単独用例
+- 1173 mend 他動詞2と自動詞1・2の文体
+- 1176 bind 他動詞6の省略可否と名詞1a〜1cの実例
+- 1177 encounter まれな自動詞の単独用例と他動詞1a・1bの区別
+- 1178 trace 第2項他動詞1f・自動詞1、第1項5b.alsoの採否
+- 1180 seal 第1項2a・2b・3の素材名と色名の使用域
