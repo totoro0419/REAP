@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1590 保存済み。次は 1591。残り 710 語。Basic 0/716。未制作計 1426 語。
-Standard 全保存分の辞書対応 14927、補完 2566、計 17493 組。省略 1602。verified 1165 語、draft 425 語。
+Standard 1–1600 保存済み。次は 1601。残り 700 語。Basic 0/716。未制作計 1416 語。
+Standard 全保存分の辞書対応 15008、補完 2574、計 17582 組。省略 1609。verified 1172 語、draft 428 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -432,3 +432,6 @@ Standard 全保存分の辞書対応 14927、補完 2566、計 17493 組。省�
 - 1587 retreat 自動詞2は崖の経時変化と傾斜の区別、他動詞の軍事用例を確認
 - 1588 crawl 他動詞2の地域性と1の目的語、名詞1cの語義提示を再確認
 - 1590 drift 名詞1a・2c・2d、動詞3bと他動詞2bの自然さ・地域性を再確認
+- 1594 dispatch 名詞2c(2)の用例と2c(1)との差を再確認
+- 1595 shrink 名詞1と2の用例の自然さ・範囲を確認
+- 1599 fluctuate まれな他動詞の使用域と実例を確認
