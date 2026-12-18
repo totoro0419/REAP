@@ -1,7 +1,7 @@
 # Standard 101–1000
 
-101–485 保存済み。次は486。残り515語。
-辞書対応 4438、補完 779、省略 522。既存分込み485語6324組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
+101–505 保存済み。次は506。残り495語。
+辞書対応 4592、補完 822、省略 539。既存分込み505語6521組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
 
 ## 再確認する語義
 
@@ -98,3 +98,6 @@
 - 477 suburb 名詞2の比喩用法を再確認
 - 480 impact 他動詞1b.also・2aの技術的な用例を再確認
 - 482 equal 形容詞3a・3b、名詞2の低頻度用法
+- 486 service 形容詞3と動詞c、名詞4cの語義の示し方を再確認
+- 488 moral 名詞3の異綴りの使用域を確認
+- 494 charity 名詞3aの可算用法を再確認
