@@ -1,7 +1,7 @@
 # Standard 101–1000
 
-101–200 保存済み。次は201。残り800語。
-辞書対応 1324、補完 223、省略 160。既存分込み200語2654組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
+101–225 保存済み。次は226。残り775語。
+辞書対応 1579、補完 250、省略 202。既存分込み225語2936組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
 
 ## 再確認する語義
 
@@ -28,3 +28,7 @@
 - 195 compare 名詞のalsoと主定義の区別
 - 199 admit vi1 現代用法
 - 200 ground vi3の前置詞と使用域
+- 202 sight 動詞3–4bの使用域と名詞5a・6aの区別
+- 207 plant 名詞3 植え付け以外の用例
+- 208 bloom 他動詞2の自然さ
+- 220 lazy 動詞の綴りと使用域
