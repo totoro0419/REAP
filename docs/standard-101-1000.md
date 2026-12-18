@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1570 保存済み。次は 1571。残り 730 語。Basic 0/716。未制作計 1446 語。
-Standard 全保存分の辞書対応 14771、補完 2540、計 17311 組。省略 1583。verified 1152 語、draft 418 語。
+Standard 1–1580 保存済み。次は 1581。残り 720 語。Basic 0/716。未制作計 1436 語。
+Standard 全保存分の辞書対応 14829、補完 2549、計 17378 組。省略 1592。verified 1159 語、draft 421 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -425,3 +425,6 @@ Standard 全保存分の辞書対応 14771、補完 2540、計 17311 組。省�
 - 1561 torture 名詞3の文語表現の自然さを確認
 - 1563 combat 自動詞の文語性と他動詞1の用例を確認
 - 1566 contend 他動詞2の自然な用域を確認
+- 1571 wreck 他動詞3は辞書掲載と標準的な表現の違いを踏まえた独立用例、1・自動詞2の範囲を再検討
+- 1572 toll 第2項1a・1bの目的語、第5項1と2cの地域・時代性を検証
+- 1573 disrupt 1aで物理的な破断を表す自然な用例を確認
