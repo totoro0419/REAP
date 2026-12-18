@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1560 保存済み。次は 1561。残り 740 語。Basic 0/716。未制作計 1456 語。
-Standard 全保存分の辞書対応 14707、補完 2531、計 17238 組。省略 1575。verified 1145 語、draft 415 語。
+Standard 1–1570 保存済み。次は 1571。残り 730 語。Basic 0/716。未制作計 1446 語。
+Standard 全保存分の辞書対応 14771、補完 2540、計 17311 組。省略 1583。verified 1152 語、draft 418 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -422,3 +422,6 @@ Standard 全保存分の辞書対応 14707、補完 2531、計 17238 組。省�
 - 1556 random 副詞単独の実例・文体を確認。randomlyと区別する
 - 1558 assault 自動詞の用例と辞書の限定的な法律語義の対応を確認
 - 1559 troop 自動詞3の時代性を確認
+- 1561 torture 名詞3の文語表現の自然さを確認
+- 1563 combat 自動詞の文語性と他動詞1の用例を確認
+- 1566 contend 他動詞2の自然な用域を確認
