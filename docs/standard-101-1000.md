@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1350 保存済み。次は 1351。残り 950 語。Basic 0/716。未制作計 1666 語。
-Standard 全保存分の辞書対応 13295、補完 2273、計 15568 組。省略 1383。verified 994 語、draft 356 語。
+Standard 1–1360 保存済み。次は 1361。残り 940 語。Basic 0/716。未制作計 1656 語。
+Standard 全保存分の辞書対応 13374、補完 2287、計 15661 組。省略 1403。verified 1000 語、draft 360 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -363,3 +363,7 @@ Standard 全保存分の辞書対応 13295、補完 2273、計 15568 組。省�
 - 1346 divine 自動詞2で目的語を伴わない実例の再確認が必要
 - 1349 singular 形容詞1aと3の区別を再確認
 - 1350 command 自動詞4と名詞1b(2)の自然な用例を再確認
+- 1354 vowel 1.broadlyで音節主音となる子音の扱いと発音の条件を再確認
+- 1356 accent 名詞4bの活字用例、5b参照先内の下位語義の扱いを再確認
+- 1359 ambition まれな他動詞の使用域と自然さを再確認
+- 1360 temper 名詞2bと動詞5aの現代の用例を確認
