@@ -1,7 +1,7 @@
 # Standard 101–1000
 
-101–825 保存済み。次は826。残り175語。
-辞書対応 7855、補完 1450、省略 801。既存分込み825語10412組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
+101–845 保存済み。次は846。残り155語。
+辞書対応 8085、補完 1495、省略 820。既存分込み845語10687組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
 
 ## 再確認する語義
 
@@ -194,3 +194,13 @@
 - 820 alien 動詞1の現代の使用域を確認
 - 824 range 名詞1b・3a・4、自動詞2・3aの語義と自然さを再確認
 - 825 scale 第3項1c・5b、第6項vi1〜3とvt2c(1)の使用域を再確認
+- 828 typical 形容詞2の象徴的な用法を照合
+- 830 ordinary 名詞4a・4bの英国での歴史的用法を確認
+- 831 account vt2と名詞4b・6bの語法を再確認
+- 832 calculate vt3a・3b、vi2の地域と使用域を確認
+- 833 measure 名詞3・4a・4b(2)・5とvt1bの使用域を照合
+- 834 decline vt3・vi5bの文語用法を確認
+- 835 split vt5・vi4、名詞3b・5・6の用例を再確認
+- 836 volume 動詞の文学的語法と名詞3b・5を再確認
+- 839 amount 名詞2の使用域を確認
+- 843 spare vi1のsave and spareとvt2の語義適合を再確認
