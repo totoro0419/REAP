@@ -1,7 +1,7 @@
 # Standard 101–1000
 
-101–165 保存済み。次は166。残り835語。
-辞書対応 952、補完 147、省略 119。既存分込み165語2206組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
+101–185 保存済み。次は186。残り815語。
+辞書対応 1163、補完 179、省略 142。既存分込み185語2449組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
 
 ## 再確認する語義
 
@@ -19,3 +19,7 @@
 - 161 base 言語学4dと電子工学10の採否
 - 162 include vt3 現代の囲む用法
 - 163 contain vi 単独用法
+- 166 collect 名詞2の使用域
+- 169 subject 名詞2a・2bの省略可否
+- 172 uniform vt1 現代の使用頻度
+- 184 expect vi2 単独での期待の用法
