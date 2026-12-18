@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1200 保存済み。次は 1201。残り 1100 語。Basic 0/716。未制作計 1816 語。
-Standard 全保存分の辞書対応 12104、補完 2059、計 14163 組。省略 1244。verified 886 語、draft 314 語。
+Standard 1–1220 保存済み。次は 1221。残り 1080 語。Basic 0/716。未制作計 1796 語。
+Standard 全保存分の辞書対応 12275、補完 2101、計 14376 組。省略 1256。verified 895 語、draft 325 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -321,3 +321,14 @@ Standard 全保存分の辞書対応 12104、補完 2059、計 14163 組。省�
 - 1194 specialize 他動詞3・4の構文、特にdatedの4の用例
 - 1198 philosophy 1b(1)・1c(1)の範囲と4の文体
 - 1199 geography 名詞4a・4bの比喩的用例の差
+- 1201 faculty 名詞3aの旧来の職業集団の意味と4の教会用法
+- 1202 intermediate 名詞2と自動詞1の現代語法、形容詞2の学年範囲
+- 1206 insight MW同一ページ第1項は別表記in sight。見出し語insightとの収録範囲を再確認
+- 1207 caution 名詞2のprecautionとの使い分けと4の地域・文体
+- 1208 will 第1項の本動詞と第3項の区別、名詞2b・4bの用例
+- 1209 option 名詞1と2aの行為と権利の区別
+- 1210 prospect 名詞2a(2)・2b、他動詞broadlyの文語用法
+- 1212 intend 他動詞2bと3の現代の語法
+- 1215 permit 名詞2の不可算用法とpermit ofの辞書項目
+- 1219 cultivate 2bの培養用法についてcultureとの語法差を確認
+- 1220 shade 名詞7b・10、他動詞6、自動詞2の語法
