@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1230 保存済み。次は 1231。残り 1070 語。Basic 0/716。未制作計 1786 語。
-Standard 全保存分の辞書対応 12393、補完 2118、計 14511 組。省略 1275。verified 899 語、draft 331 語。
+Standard 1–1250 保存済み。次は 1251。残り 1050 語。Basic 0/716。未制作計 1766 語。
+Standard 全保存分の辞書対応 12524、補完 2145、計 14669 組。省略 1294。verified 910 語、draft 340 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -338,3 +338,12 @@ Standard 全保存分の辞書対応 12393、補完 2118、計 14511 組。省�
 - 1228 stream 他動詞2と名詞5aの現代語法
 - 1229 tide 名詞4a・4bと第2項動詞の文語的使用域
 - 1230 reef 第3項1bの比喩表現と第1項1・2の専門性
+- 1233 mine 第1項の文語例、第3項1bと第4項5bの使用域
+- 1234 swallow 第2項1・2の実際の使用域と第3項2の呼称
+- 1235 web 動詞各用法の自然さ、名詞6の専門性
+- 1238 kitten 自動詞kittenの現代の使用域
+- 1242 ape 名詞2aの文体と侮蔑的な2bの用例
+- 1244 vein 名詞6a・6bの使用域と6cの成句
+- 1245 breed 他動詞1・2a・5b・5cと自動詞1a・1bの訳し分け
+- 1246 reproduce 自動詞1の印刷用法と2の区別
+- 1248 earnest 第3項2の文語表現
