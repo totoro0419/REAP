@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1670 保存済み。次は 1671。残り 630 語。Basic 0/716。未制作計 1346 語。
-Standard 全保存分の辞書対応 15720、補完 2648、計 18368 組。省略 1672。verified 1218 語、draft 452 語。
+Standard 1–1680 保存済み。次は 1681。残り 620 語。Basic 0/716。未制作計 1336 語。
+Standard 全保存分の辞書対応 15814、補完 2661、計 18475 組。省略 1683。verified 1226 語、draft 454 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -459,3 +459,5 @@ Standard 全保存分の辞書対応 15720、補完 2648、計 18368 組。省�
 - 1661 penetrate 自動詞1bと2の自然な文脈を再確認
 - 1662 intrude 他動詞2の地質学以外の用例を再確認
 - 1666 coordinate 形容詞2・他動詞1・名詞2の語法を再確認
+- 1672 snap 名詞2c・副詞、動詞3a・6aの用例を再照合
+- 1673 rattle 他動詞3で目を覚ます意味と揺れの区別を再確認
