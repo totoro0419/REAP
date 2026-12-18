@@ -1,7 +1,7 @@
 # Standard 101–1000
 
-101–745 保存済み。次は746。残り255語。
-辞書対応 7100、補完 1335、省略 730。既存分込み745語9542組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
+101–765 保存済み。次は766。残り235語。
+辞書対応 7219、補完 1363、省略 744。既存分込み765語9689組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
 
 ## 再確認する語義
 
@@ -176,3 +176,7 @@
 - 713 layer vi1a・1bの自然な語法を照合
 - 716 soil 第2項名詞2a〜cの古い用法と省略理由を再確認
 - 717 weed 第3項1の古語指定の根拠とvt1b(1)の語法を照合
+- 748 sincere 1bの混じりけのない意味と1aの区別を再確認
+- 751 indifferent 3・4・5bの現代における使用域を確認
+- 757 tidy 形容詞4の肉づきがよいという用例の自然さを再確認
+- 763 fundamental 形容詞2bの宗教上の用法を確認
