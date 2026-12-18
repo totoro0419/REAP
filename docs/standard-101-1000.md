@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1140 保存済み。次は 1141。残り 1160 語。Basic 0/716。未制作計 1876 語。
-Standard 全保存分の辞書対応 11427、補完 1970、計 13397 組。省略 1156。verified 860 語、draft 280 語。
+Standard 1–1150 保存済み。次は 1151。残り 1150 語。Basic 0/716。未制作計 1866 語。
+Standard 全保存分の辞書対応 11611、補完 1985、計 13596 組。省略 1183。verified 862 語、draft 288 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -287,3 +287,11 @@ Standard 全保存分の辞書対応 11427、補完 1970、計 13397 組。省�
 - 1136 slave 自動詞2の歴史的構文と機器を表す用語の使用域
 - 1138 merchant 他動詞の現代での用例と名詞3の語調
 - 1140 crew 名詞3b.alsoで個人を指すcrewの可算性
+- 1141 chase 第1項2の文体と第4項1・3aの境界
+- 1143 fade 第3項形容詞の使用域・発音と現代の自然な用例
+- 1144 dissolve 他動詞2c・4の使用域
+- 1145 float 他動詞2の浸水用法、名詞6aと動詞3の採否
+- 1146 sink 他動詞2・5・6a・8の文体、名詞1a・1bの省略可否
+- 1147 bounce 名詞4の旧来の用例と自動詞5の競技表現
+- 1149 shift 他動詞1・2bの目的語、自動詞2b・3bの使用域
+- 1150 modify 自動詞の現代の使用頻度
