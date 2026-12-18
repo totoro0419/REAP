@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1520 保存済み。次は 1521。残り 780 語。Basic 0/716。未制作計 1496 語。
-Standard 全保存分の辞書対応 14488、補完 2484、計 16972 組。省略 1545。verified 1114 語、draft 406 語。
+Standard 1–1530 保存済み。次は 1531。残り 770 語。Basic 0/716。未制作計 1486 語。
+Standard 全保存分の辞書対応 14548、補完 2498、計 17046 組。省略 1547。verified 1123 語、draft 407 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -413,3 +413,4 @@ Standard 全保存分の辞書対応 14488、補完 2484、計 16972 組。省�
 - 1510 sanction 名詞1・2bと動詞3aの使用域および法律用語の再確認
 - 1518 federal 形容詞4と名詞2の歴史的表記、通常のFederalist・Fedsとの区別を確認
 - 1519 communist 2の参照先communardの範囲と歴史文献での用例を要確認
+- 1523 revenue 4の機関名以外の用法を確認
