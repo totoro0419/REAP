@@ -1,7 +1,7 @@
 # Standard 101–1000
 
-101–865 保存済み。次は866。残り135語。
-辞書対応 8245、補完 1532、省略 835。既存分込み865語10884組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
+101–885 保存済み。次は886。残り115語。
+辞書対応 8493、補完 1559、省略 855。既存分込み885語11159組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
 
 ## 再確認する語義
 
@@ -210,3 +210,7 @@
 - 860 decade 名詞1の十個一組の文献用例を確認
 - 861 supply 教会関連語義の採否と副詞supplyの綴りの使用域を照合
 - 863 exchange 名詞4b(2)・5bと自動詞2の意味を明確にする用例を再確認
+- 866 alternative 形容詞3の交替用法の現代での使用域
+- 870 trick 名詞5c・形容詞3の使用域と省略可否
+- 876 credit 他動詞2の掛け売り用法の使用域
+- 883 portion 他動詞2の歴史的な持参金用法
