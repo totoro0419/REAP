@@ -1,7 +1,7 @@
 # Standard 101–1000
 
-101–405 保存済み。次は406。残り595語。
-辞書対応 3754、補完 650、省略 464。既存分込み405語5511組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
+101–425 保存済み。次は426。残り575語。
+辞書対応 3915、補完 682、省略 484。既存分込み425語5704組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
 
 ## 再確認する語義
 
@@ -76,3 +76,8 @@
 - 389 hardly 副詞2・3の古風な用法
 - 393 even 副詞2cの文体と形容詞3cのコロケーション
 - 400 except 接続詞1の古風な例文の扱い
+- 408 bound 形容詞6と第7項他動詞2・3の文体
+- 409 bet 他動詞2cの直接目的語を取る地域用法
+- 412 praise 名詞2aの文体
+- 415 refer 他動詞1a・1b・1cの文体と主語
+- 423 whisper 他動詞1で人を直接目的語に取る構文
