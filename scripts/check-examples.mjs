@@ -2,9 +2,11 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 const read=p=>readFileSync(p,'utf8');
 const list=read('data/wordlist.txt').trim().split(/\s+/);
+assert(process.argv.length>2,'node scripts/check-examples.mjs data/examples/main/*.json');
 const seen=new Set(),ids=new Set();
 for(const file of process.argv.slice(2)){
  const {start,end,words}=JSON.parse(read(file));
+ assert(Number.isInteger(start)&&start>0&&Number.isInteger(end)&&end>=start&&end<=list.length);
  assert.equal(words.length,end-start+1);
  for(const [i,w] of words.entries()){
  const n=start+i;
@@ -15,9 +17,12 @@ for(const file of process.argv.slice(2)){
  assert.equal(w.headword,list[n-1]);
  assert.equal(w.url,'https://www.merriam-webster.com/dictionary/'+w.headword);
  assert(['draft','verified','published','pending'].includes(w.status));
+ assert(Array.isArray(w.senses)&&Array.isArray(w.extra));
+ if(w.remaining)assert(w.status==='draft'&&w.remaining.trim());
  const keys=new Set();
  for(const s of w.senses){
- assert(s.entry&&s.pos&&s.sense);
+ assert(Number.isInteger(s.entry)&&s.entry>0&&typeof s.pos==='string'&&s.pos.trim()&&typeof s.sense==='string'&&s.sense.trim());
+ assert(/^(?:—|(?:\d+[a-z]?|[a-z])(?:\(\d+\))?)(?:\.(?:also|broadly))?$/.test(s.sense));
  const k=[s.entry,s.pos,s.sense].join('/');
  assert(!keys.has(k),k); keys.add(k);
  if(s.omitted){assert(s.omitted.trim()&&!s.en&&!s.ja);continue}
