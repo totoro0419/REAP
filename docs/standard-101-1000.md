@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1730 保存済み。次は 1731。残り 570 語。Basic 0/716。未制作計 1286 語。
-Standard 全保存分の辞書対応 16104、補完 2701、計 18805 組。省略 1704。verified 1262 語、draft 468 語。
+Standard 1–1740 保存済み。次は 1741。残り 560 語。Basic 0/716。未制作計 1276 語。
+Standard 全保存分の辞書対応 16177、補完 2705、計 18882 組。省略 1711。verified 1268 語、draft 472 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -475,3 +475,7 @@ Standard 全保存分の辞書対応 16104、補完 2701、計 18805 組。省�
 - 1723 overlook 1と4は3aに誤読されやすいため歴史的用例と使用域を確認
 - 1727 subjective 形容詞5の実体のなさと個人的な感覚の区別を再確認
 - 1730 trim 動詞3a・自動詞1と名詞2dの使用域を確認
+- 1731 disposal 2bの管理と2cの分配の区別を再確認
+- 1732 scent 自動詞1と1.alsoの現代での自然さを確認
+- 1733 grain 他動詞1・4と名詞8bの実例を再確認
+- 1739 altitude 2aと3の連語を再確認
