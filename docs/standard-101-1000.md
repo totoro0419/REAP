@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1640 保存済み。次は 1641。残り 660 語。Basic 0/716。未制作計 1376 語。
-Standard 全保存分の辞書対応 15364、補完 2621、計 17985 組。省略 1641。verified 1200 語、draft 440 語。
+Standard 1–1650 保存済み。次は 1651。残り 650 語。Basic 0/716。未制作計 1366 語。
+Standard 全保存分の辞書対応 15468、補完 2628、計 18096 組。省略 1645。verified 1207 語、draft 443 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -447,3 +447,6 @@ Standard 全保存分の辞書対応 15364、補完 2621、計 17985 組。省�
 - 1635 betray 自動詞の単独使用と1.especiallyの使用域を再確認
 - 1638 squeeze 名詞2bと3の連語、他動詞2a(2)の解釈を再確認
 - 1639 rub 自動詞1b(2)と名詞1cの現代での自然さを確認
+- 1647 implement 名詞3・動詞2の連語を再確認
+- 1649 host 第5項自動詞の歴史的文脈での用例確認
+- 1650 mount 名詞第1項3・動詞2aの連語、第3項1の競技の細分を再照合
