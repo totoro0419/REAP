@@ -1,7 +1,7 @@
 # Standard 101–1000
 
-101–425 保存済み。次は426。残り575語。
-辞書対応 3915、補完 682、省略 484。既存分込み425語5704組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
+101–445 保存済み。次は446。残り555語。
+辞書対応 4049、補完 707、省略 497。既存分込み445語5863組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
 
 ## 再確認する語義
 
@@ -81,3 +81,4 @@
 - 412 praise 名詞2aの文体
 - 415 refer 他動詞1a・1b・1cの文体と主語
 - 423 whisper 他動詞1で人を直接目的語に取る構文
+- 442 challenge 動詞6と自動詞2の低頻度用法を再点検
