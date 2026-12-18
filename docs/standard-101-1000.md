@@ -1,10 +1,14 @@
-# Standard 101–1000
+# REAP 例文制作進捗
 
-101–927 保存済み。次は928。残り73語。
-辞書対応 8864、補完 1608、省略 884。既存分込み927語11579組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
+Standard 1–970 保存済み。次は 971。残り 1330 語。Basic 0/716。未制作計 2046 語。
+Standard 全保存分の辞書対応 10143、補完 1747、計 11890 組。省略 1013。verified 745 語、draft 225 語。
+既存分の状態はJSONから集計。全語義の再照合は未完了。
+構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
 ## 再確認する語義
 
+- 41 manage 1 vi 2b 操作可能性の用法
+- 62 rule 2 vt 4b 整列の用法
 - 126 solve vt2 債務弁済の歴史的用例
 - 128 issue 名詞4の使用域、動詞2の自然さ
 - 137 fail vt2 他動詞としての不足用法を再確認
@@ -223,3 +227,8 @@
 - 923 term 名詞6bの文語的な終止用法
 - 924 proverb 他動詞1の使用域と語法
 - 927 translate 他動詞3の陶酔と状態変化の区別
+- 939 seek 自動詞2bの文語的な不足用法
+- 954 frustrate 形容詞の文語的な用例と使用域
+- 956 embarrass 他動詞2a・2b・3の現代での使用域と自然な構文
+- 958 uneasy 形容詞2と副詞の文体・使用域
+- 966 respect 名詞4・他動詞3の形式ばった用法の現代での自然さ
