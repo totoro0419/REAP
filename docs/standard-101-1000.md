@@ -1,7 +1,7 @@
 # Standard 101–1000
 
-101–805 保存済み。次は806。残り195語。
-辞書対応 7624、補完 1420、省略 774。既存分込み805語10151組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
+101–825 保存済み。次は826。残り175語。
+辞書対応 7855、補完 1450、省略 801。既存分込み825語10412組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
 
 ## 再確認する語義
 
@@ -189,3 +189,8 @@
 - 787 weird 名詞1・2の古語扱いと補完の句動詞を照合
 - 788 rough 名詞3bのin the roughとin roughの用例を照合
 - 796 contrast 名詞2b第1定義の自然な用例を再確認
+- 808 sharp 形容詞3b・名詞a・d、動詞の使用域を再確認
+- 818 manual 名詞3bの一般機器での名詞用法を確認
+- 820 alien 動詞1の現代の使用域を確認
+- 824 range 名詞1b・3a・4、自動詞2・3aの語義と自然さを再確認
+- 825 scale 第3項1c・5b、第6項vi1〜3とvt2c(1)の使用域を再確認
