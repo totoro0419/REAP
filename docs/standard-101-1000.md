@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1260 保存済み。次は 1261。残り 1040 語。Basic 0/716。未制作計 1756 語。
-Standard 全保存分の辞書対応 12628、補完 2157、計 14785 組。省略 1308。verified 918 語、draft 342 語。
+Standard 1–1280 保存済み。次は 1281。残り 1020 語。Basic 0/716。未制作計 1736 語。
+Standard 全保存分の辞書対応 12795、補完 2177、計 14972 組。省略 1321。verified 937 語、draft 343 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -349,3 +349,4 @@ Standard 全保存分の辞書対応 12628、補完 2157、計 14785 組。省�
 - 1248 earnest 第3項2の文語表現
 - 1251 prime 名詞3b・動詞1と自動詞の用例、形容詞3cの連語を再照合
 - 1258 fancy 名詞6bの範囲、形容詞4a・6の独立した用例を再確認
+- 1276 sphere 動詞1の詩的用法、結合形の表示を再確認
