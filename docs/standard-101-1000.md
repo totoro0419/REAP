@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1100 保存済み。次は 1101。残り 1200 語。Basic 0/716。未制作計 1916 語。
-Standard 全保存分の辞書対応 11120、補完 1918、計 13038 組。省略 1132。verified 832 語、draft 268 語。
+Standard 1–1120 保存済み。次は 1121。残り 1180 語。Basic 0/716。未制作計 1896 語。
+Standard 全保存分の辞書対応 11281、補完 1950、計 13231 組。省略 1147。verified 846 語、draft 274 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -275,3 +275,9 @@ Standard 全保存分の辞書対応 11120、補完 1918、計 13038 組。省�
 - 1097 stock 名詞4d・14a(1)と省略した専門語義を再確認
 - 1098 labor 他動詞2・3の現代の使用域と自然な目的語
 - 1100 firm 名詞1の歴史的構文と名詞2の採否
+- 1106 recruit 他動詞1a(1)・1b・2・3と名詞1の歴史的用例
+- 1109 constitute 他動詞2a・2c(2)の省略可否と3の語法
+- 1114 relevant datedの2は古語指定ではないため採用可能な用例を要調査
+- 1117 prison 他動詞の文語用法の使用域
+- 1118 vice 第2項の英式異綴りの範囲、名詞3・前置詞alsoの使用域
+- 1119 witness 他動詞1・3と自動詞1の現代での使用域
