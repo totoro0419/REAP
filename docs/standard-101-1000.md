@@ -1,7 +1,7 @@
 # Standard 101–1000
 
-101–445 保存済み。次は446。残り555語。
-辞書対応 4049、補完 707、省略 497。既存分込み445語5863組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
+101–465 保存済み。次は466。残り535語。
+辞書対応 4256、補完 735、省略 511。既存分込み465語6098組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
 
 ## 再確認する語義
 
@@ -82,3 +82,11 @@
 - 415 refer 他動詞1a・1b・1cの文体と主語
 - 423 whisper 他動詞1で人を直接目的語に取る構文
 - 442 challenge 動詞6と自動詞2の低頻度用法を再点検
+- 448 rest 名詞3a・3bの場所用法を再確認
+- 452 symptom 2bの文語的な用例を再点検
+- 457 swell 自動詞2b・2cの古風な用例と形容詞1bを再確認
+- 459 bleed 自動詞5a・5bと名詞1の印刷用語を再点検
+- 460 faint 形容詞5の文語用法を再確認
+- 461 exhaust 名詞3の参照先 exhaustion の解釈および1aとの区別
+- 462 cure 名詞2dと自動詞2の用例を再点検
+- 464 stiff 形容詞1d・2cと名詞2aの口語用法を再確認
