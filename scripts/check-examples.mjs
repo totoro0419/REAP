@@ -35,7 +35,7 @@ for(const file of files){
  const keys=new Set();
  for(const s of w.senses){
  assert(Number.isInteger(s.entry)&&s.entry>0&&typeof s.pos==='string'&&s.pos.trim()&&typeof s.sense==='string'&&s.sense.trim());
- assert(/^(?:—|(?:\d+[a-z]?|[a-z])(?:\(\d+\))?)(?:\.(?:also|broadly))?$/.test(s.sense));
+ assert(/^(?:—|(?:\d+[a-z]?|[a-z])(?:\(\d+\))?)(?:\.(?:also|broadly|especially))?$/.test(s.sense));
  // Separate unnumbered definitions sharing one printed MW label (e.g. sign vt 2a).
  const label=[s.entry,s.pos,s.sense].join('/');
  const part=s.definitionIndex===undefined?1:s.definitionIndex;
