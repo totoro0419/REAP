@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1720 保存済み。次は 1721。残り 580 語。Basic 0/716。未制作計 1296 語。
-Standard 全保存分の辞書対応 16013、補完 2691、計 18704 組。省略 1694。verified 1255 語、draft 465 語。
+Standard 1–1730 保存済み。次は 1731。残り 570 語。Basic 0/716。未制作計 1286 語。
+Standard 全保存分の辞書対応 16104、補完 2701、計 18805 組。省略 1704。verified 1262 語、draft 468 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -472,3 +472,6 @@ Standard 全保存分の辞書対応 16013、補完 2691、計 18704 組。省�
 - 1711 reconcile 4bの主語と目的語の組み合わせを再確認
 - 1718 stereotype 動詞2aの自然な用例を再確認
 - 1719 illusion 1b(2)の幻覚の例と語法を確認
+- 1723 overlook 1と4は3aに誤読されやすいため歴史的用例と使用域を確認
+- 1727 subjective 形容詞5の実体のなさと個人的な感覚の区別を再確認
+- 1730 trim 動詞3a・自動詞1と名詞2dの使用域を確認
