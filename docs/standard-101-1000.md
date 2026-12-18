@@ -1,7 +1,7 @@
 # Standard 101–1000
 
-101–705 保存済み。次は706。残り295語。
-辞書対応 6851、補完 1282、省略 692。既存分込み705語9240組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
+101–725 保存済み。次は726。残り275語。
+辞書対応 6984、補完 1310、省略 712。既存分込み725語9401組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
 
 ## 再確認する語義
 
@@ -171,3 +171,8 @@
 - 693 regard 名詞5と自動詞1・2の現代の用例を再確認
 - 700 outlook 名詞3のkeep a sharp outlookの使用域を再確認
 - 705 remove vi1・2の区別を再照合、名詞1の使用域も確認
+- 706 resource 名詞2・3の区別と4の使用域を再確認
+- 710 planet 名詞3が純粋な比喩にとどまらず著名人の語義を示すか確認
+- 713 layer vi1a・1bの自然な語法を照合
+- 716 soil 第2項名詞2a〜cの古い用法と省略理由を再確認
+- 717 weed 第3項1の古語指定の根拠とvt1b(1)の語法を照合
