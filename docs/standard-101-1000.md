@@ -1,7 +1,7 @@
 # Standard 101–1000
 
-101–725 保存済み。次は726。残り275語。
-辞書対応 6984、補完 1310、省略 712。既存分込み725語9401組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
+101–745 保存済み。次は746。残り255語。
+辞書対応 7100、補完 1335、省略 730。既存分込み745語9542組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
 
 ## 再確認する語義
 
