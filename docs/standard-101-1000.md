@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1070 保存済み。次は 1071。残り 1230 語。Basic 0/716。未制作計 1946 語。
-Standard 全保存分の辞書対応 10808、補完 1883、計 12691 組。省略 1077。verified 817 語、draft 253 語。
+Standard 1–1090 保存済み。次は 1091。残り 1210 語。Basic 0/716。未制作計 1926 語。
+Standard 全保存分の辞書対応 10985、補完 1903、計 12888 組。省略 1097。verified 828 語、draft 262 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -260,3 +260,12 @@ Standard 全保存分の辞書対応 10808、補完 1883、計 12691 組。省�
 - 1066 proof 名詞7の試験用法と形容詞3の適用範囲
 - 1067 warranty 名詞2のwarrantとの使用域の違い
 - 1068 principle 名詞2と3aの区別
+- 1071 mission 動詞1と2の教会での使用範囲
+- 1072 project 他動詞1aと3の文体・使用域
+- 1073 monument 名詞3a(2)と8の文語的用法
+- 1074 revolution 名詞2b.alsoの時間周期を表す文語用例
+- 1075 contract 他動詞2a・2b・3cの語法と使用域
+- 1080 found 第3項の歴史的な賃金表現と第5項の省略可否
+- 1083 agency 名詞1aの代理業務を表す構文
+- 1084 council 名詞4のcounselとの区別と5cの使用域
+- 1088 aid 名詞2aのaid表記とaideの頻度、歴史用語3・4の採否
