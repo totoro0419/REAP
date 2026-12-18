@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1380 保存済み。次は 1381。残り 920 語。Basic 0/716。未制作計 1636 語。
-Standard 全保存分の辞書対応 13530、補完 2321、計 15851 組。省略 1429。verified 1013 語、draft 367 語。
+Standard 1–1390 保存済み。次は 1391。残り 910 語。Basic 0/716。未制作計 1626 語。
+Standard 全保存分の辞書対応 13599、補完 2332、計 15931 組。省略 1437。verified 1020 語、draft 370 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -374,3 +374,6 @@ Standard 全保存分の辞書対応 13530、補完 2321、計 15851 組。省�
 - 1377 trigger 自動詞の主語と他動詞1aでの自然な連語を再確認
 - 1379 process 名詞5の髪形の古い呼称、動詞2a・2bの採否、印刷語義を再確認
 - 1380 resort 名詞2a・2bの用例の現代性を確認
+- 1384 absolute 1b・7の用例が1a・1cと十分区別できるか、8cの用語を再確認
+- 1387 entire 3bと名詞1の使用域・省略可否を再確認
+- 1389 sheer 1bの物質の純粋さを示す現代の連語、副詞2の自然さを再確認
