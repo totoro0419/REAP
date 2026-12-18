@@ -1,7 +1,7 @@
 # Standard 101–1000
 
-101–685 保存済み。次は686。残り315語。
-辞書対応 6693、補完 1225、省略 679。既存分込み685語9025組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
+101–705 保存済み。次は706。残り295語。
+辞書対応 6851、補完 1282、省略 692。既存分込み705語9240組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
 
 ## 再確認する語義
 
@@ -166,3 +166,8 @@
 - 671 gain vt3とvi2cの語法再確認
 - 674 search 名詞3と3.alsoの低頻度の表現の再確認
 - 679 conclude vi2bのconclude onの自然さを再確認
+- 686 assume vt7bの共同経営者を迎える語法を再確認
+- 689 notice vt1・2b・3aの文体と掲載用例を再確認
+- 693 regard 名詞5と自動詞1・2の現代の用例を再確認
+- 700 outlook 名詞3のkeep a sharp outlookの使用域を再確認
+- 705 remove vi1・2の区別を再照合、名詞1の使用域も確認
