@@ -23,7 +23,12 @@ for(const file of process.argv.slice(2)){
  for(const s of w.senses){
  assert(Number.isInteger(s.entry)&&s.entry>0&&typeof s.pos==='string'&&s.pos.trim()&&typeof s.sense==='string'&&s.sense.trim());
  assert(/^(?:—|(?:\d+[a-z]?|[a-z])(?:\(\d+\))?)(?:\.(?:also|broadly))?$/.test(s.sense));
- const k=[s.entry,s.pos,s.sense].join('/');
+ // Separate unnumbered definitions sharing one printed MW label (e.g. sign vt 2a).
+ const label=[s.entry,s.pos,s.sense].join('/');
+ const part=s.definitionIndex===undefined?1:s.definitionIndex;
+ assert(Number.isInteger(part)&&part>=1);
+ if(part>1)assert(keys.has(label+'/'+(part-1)),label);
+ const k=label+'/'+part;
  assert(!keys.has(k),k); keys.add(k);
  if(s.omitted){assert(s.omitted.trim()&&!s.en&&!s.ja);continue}
  pair(s);
