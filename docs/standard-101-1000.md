@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1390 保存済み。次は 1391。残り 910 語。Basic 0/716。未制作計 1626 語。
-Standard 全保存分の辞書対応 13599、補完 2332、計 15931 組。省略 1437。verified 1020 語、draft 370 語。
+Standard 1–1400 保存済み。次は 1401。残り 900 語。Basic 0/716。未制作計 1616 語。
+Standard 全保存分の辞書対応 13615、補完 2350、計 15965 組。省略 1437。verified 1030 語、draft 370 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
