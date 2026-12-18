@@ -1,7 +1,7 @@
 # Standard 101–1000
 
-101–785 保存済み。次は786。残り215語。
-辞書対応 7452、補完 1393、省略 764。既存分込み785語9952組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
+101–805 保存済み。次は806。残り195語。
+辞書対応 7624、補完 1420、省略 774。既存分込み805語10151組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
 
 ## 再確認する語義
 
@@ -186,3 +186,6 @@
 - 779 positive 形容詞2b(1)・3a、名詞b・d.alsoの用例を再確認
 - 784 stable 自動詞と形容詞2aの文体を再確認
 - 785 negative 形容詞2a、名詞2a・7.also、動詞の使用域を確認
+- 787 weird 名詞1・2の古語扱いと補完の句動詞を照合
+- 788 rough 名詞3bのin the roughとin roughの用例を照合
+- 796 contrast 名詞2b第1定義の自然な用例を再確認
