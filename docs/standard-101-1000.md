@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1460 保存済み。次は 1461。残り 840 語。Basic 0/716。未制作計 1556 語。
-Standard 全保存分の辞書対応 14102、補完 2416、計 16518 組。省略 1495。verified 1074 語、draft 386 語。
+Standard 1–1470 保存済み。次は 1471。残り 830 語。Basic 0/716。未制作計 1546 語。
+Standard 全保存分の辞書対応 14168、補完 2433、計 16601 組。省略 1509。verified 1081 語、draft 389 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -393,3 +393,6 @@ Standard 全保存分の辞書対応 14102、補完 2416、計 16518 組。省�
 - 1450 choke 他動詞4、名詞1.broadlyと3の自然な連語を確認
 - 1457 flesh 動詞3の使用域、名詞3bと自動詞2の語義の明確さを再確認
 - 1458 limb 名詞3〜5と動詞1の現代性・用例を確認
+- 1463 compensate 他動詞1・3bでforを伴わない用法の自然さを要確認
+- 1465 bias 副詞1の現代性と専門用法の採否を確認
+- 1468 feat 2の一般的行為を表す用例の時代性を確認
