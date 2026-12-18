@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1440 保存済み。次は 1441。残り 860 語。Basic 0/716。未制作計 1576 語。
-Standard 全保存分の辞書対応 13922、補完 2389、計 16311 組。省略 1465。verified 1060 語、draft 380 語。
+Standard 1–1450 保存済み。次は 1451。残り 850 語。Basic 0/716。未制作計 1566 語。
+Standard 全保存分の辞書対応 14027、補完 2405、計 16432 組。省略 1478。verified 1066 語、draft 384 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -387,3 +387,7 @@ Standard 全保存分の辞書対応 13922、補完 2389、計 16311 組。省�
 - 1430 mold 第1項5のmolding参照範囲と第5項の文語例を確認
 - 1434 dose 動詞2・3の自然な対象と名詞4の使用域を再確認
 - 1438 stroke 名詞7a・8、動詞第3項1aと自動詞2の連語を再確認
+- 1443 mortality 4の文学的用法と5bの自然な対象を再確認
+- 1448 sound 第1項1b、第2項3a、第6項自動詞1aの自然さを再確認
+- 1449 respiratory MW本文はrespirationの派生形で独立番号なし。親項目との対応の表し方を再確認
+- 1450 choke 他動詞4、名詞1.broadlyと3の自然な連語を確認
