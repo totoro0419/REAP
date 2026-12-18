@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 const read=p=>readFileSync(p,'utf8');
-const list=read('data/wordlist.txt').trim().split(/\s+/);
+const list=read('data/wordlist.txt').trim().split(/\r?\n/);
 assert(process.argv.length>2,'node scripts/check-examples.mjs data/examples/main/*.json');
 const seen=new Set(),ids=new Set();
 for(const file of process.argv.slice(2)){
@@ -15,7 +15,7 @@ for(const file of process.argv.slice(2)){
  assert.equal(w.id,'main:'+n);
  assert(!ids.has(w.id)); ids.add(w.id);
  assert.equal(w.headword,list[n-1]);
- assert.equal(w.url,'https://www.merriam-webster.com/dictionary/'+w.headword);
+ assert.equal(w.url,'https://www.merriam-webster.com/dictionary/'+(w.headword==='brand new'?'brand-new':encodeURIComponent(w.headword)));
  assert(['draft','verified','published','pending'].includes(w.status));
  assert(Array.isArray(w.senses)&&Array.isArray(w.extra));
  if(w.remaining)assert(w.status==='draft'&&w.remaining.trim());
