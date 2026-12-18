@@ -1,7 +1,7 @@
 # Standard 101–1000
 
-101–145 保存済み。次は146。残り855語。
-辞書対応 685、補完 107、省略 86。既存分込み145語1899組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
+101–165 保存済み。次は166。残り835語。
+辞書対応 952、補完 147、省略 119。既存分込み165語2206組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
 
 ## 再確認する語義
 
@@ -12,3 +12,10 @@
 - 143 throw vt11・15aの語義対応
 - 144 operate vt3 演算用法の構文
 - 145 repair 第4項の名詞の歴史的用法
+- 147 raise 名詞2の地域差と競技用法の範囲
+- 148 serve vt1e 役職と任期の区別
+- 153 bear vi1d・4の方向と荷重の関係
+- 160 represent 演劇用法・自動詞の現代使用域
+- 161 base 言語学4dと電子工学10の採否
+- 162 include vt3 現代の囲む用法
+- 163 contain vi 単独用法
