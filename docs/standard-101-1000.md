@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1300 保存済み。次は 1301。残り 1000 語。Basic 0/716。未制作計 1716 語。
-Standard 全保存分の辞書対応 12941、補完 2207、計 15148 組。省略 1337。verified 952 語、draft 348 語。
+Standard 1–1310 保存済み。次は 1311。残り 990 語。Basic 0/716。未制作計 1706 語。
+Standard 全保存分の辞書対応 13001、補完 2220、計 15221 組。省略 1349。verified 961 語、draft 349 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -355,3 +355,4 @@ Standard 全保存分の辞書対応 12941、補完 2207、計 15148 組。省�
 - 1290 conventional 形容詞4の通用範囲を確認し省略判断を再検討
 - 1295 scope 名詞第1項1・第2項2の使用域を再確認
 - 1296 given 形容詞3の分詞との区別と4の公文書の表記を再確認
+- 1309 era 1bで出来事自体とそこから始まる時代の区別を再確認
