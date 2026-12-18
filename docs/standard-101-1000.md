@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1180 保存済み。次は 1181。残り 1120 語。Basic 0/716。未制作計 1836 語。
-Standard 全保存分の辞書対応 11985、補完 2040、計 14025 組。省略 1233。verified 874 語、draft 306 語。
+Standard 1–1200 保存済み。次は 1201。残り 1100 語。Basic 0/716。未制作計 1816 語。
+Standard 全保存分の辞書対応 12104、補完 2059、計 14163 組。省略 1244。verified 886 語、draft 314 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -313,3 +313,11 @@ Standard 全保存分の辞書対応 11985、補完 2040、計 14025 組。省�
 - 1177 encounter まれな自動詞の単独用例と他動詞1a・1bの区別
 - 1178 trace 第2項他動詞1f・自動詞1、第1項5b.alsoの採否
 - 1180 seal 第1項2a・2b・3の素材名と色名の使用域
+- 1181 incorporate 形容詞の歴史的な法文表現と自動詞1の自然さ
+- 1183 unfold 他動詞1bの取り出す対象を目的語に取る用法
+- 1185 generate 他動詞1aの現代の用例
+- 1190 monitor 名詞1bの文体、3aと3bの採否の整合性
+- 1192 detect 自動詞の有限動詞としての自然な用例
+- 1194 specialize 他動詞3・4の構文、特にdatedの4の用例
+- 1198 philosophy 1b(1)・1c(1)の範囲と4の文体
+- 1199 geography 名詞4a・4bの比喩的用例の差
