@@ -1,7 +1,7 @@
 # Standard 101–1000
 
-101–325 保存済み。次は326。残り675語。
-辞書対応 2864、補完 454、省略 363。既存分込み325語4425組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
+101–334 保存済み。次は335。残り666語。
+辞書対応 2980、補完 475、省略 386。既存分込み334語4562組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
 
 ## 再確認する語義
 
@@ -55,3 +55,6 @@
 - 319 diet 他動詞1・2の現代性を点検
 - 323 sell 他動詞7bの直接目的語、名詞1・2の語域
 - 324 pay 名詞3の可算性を再点検
+- 329 order 名詞1b・8a、自動詞1の語法
+- 330 room 名詞2bの現代性
+- 334 bottom 他動詞2・4と自動詞1の文体を確認
