@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1540 保存済み。次は 1541。残り 760 語。Basic 0/716。未制作計 1476 語。
-Standard 全保存分の辞書対応 14586、補完 2508、計 17094 組。省略 1557。verified 1131 語、draft 409 語。
+Standard 1–1550 保存済み。次は 1551。残り 750 語。Basic 0/716。未制作計 1466 語。
+Standard 全保存分の辞書対応 14641、補完 2521、計 17162 組。省略 1570。verified 1139 語、draft 411 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -416,3 +416,5 @@ Standard 全保存分の辞書対応 14586、補完 2508、計 17094 組。省�
 - 1523 revenue 4の機関名以外の用法を確認
 - 1531 corporation 4のユーモラスな古い呼称の使用域を確認
 - 1533 venture 他動詞2と名詞2の古い用法の自然さを確認
+- 1545 dimension 3.alsoの指数をdimensionで直接表せているか再確認
+- 1546 margin 4b〜4dと動詞2a〜2cの専門性、特に報道で使う名詞4cの採否を再確認
