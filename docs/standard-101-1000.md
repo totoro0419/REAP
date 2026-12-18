@@ -1,7 +1,7 @@
 # Standard 101–1000
 
-101–885 保存済み。次は886。残り115語。
-辞書対応 8493、補完 1559、省略 855。既存分込み885語11159組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
+101–900 保存済み。次は901。残り100語。
+辞書対応 8652、補完 1577、省略 867。既存分込み900語11336組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
 
 ## 再確認する語義
 
@@ -214,3 +214,6 @@
 - 870 trick 名詞5c・形容詞3の使用域と省略可否
 - 876 credit 他動詞2の掛け売り用法の使用域
 - 883 portion 他動詞2の歴史的な持参金用法
+- 893 subscribe 他動詞3の直接目的語と自動詞2b.alsoの構文
+- 895 wipe 名詞1a・1bの現代の使用域
+- 897 transfer 他動詞1cの変化用法の自然な構文
