@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1030 保存済み。次は 1031。残り 1270 語。Basic 0/716。未制作計 1986 語。
-Standard 全保存分の辞書対応 10539、補完 1825、計 12364 組。省略 1053。verified 789 語、draft 241 語。
+Standard 1–1050 保存済み。次は 1051。残り 1250 語。Basic 0/716。未制作計 1966 語。
+Standard 全保存分の辞書対応 10681、補完 1848、計 12529 組。省略 1066。verified 802 語、draft 248 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -248,3 +248,10 @@ Standard 全保存分の辞書対応 10539、補完 1825、計 12364 組。省�
 - 1021 solid 形容詞5c・6b、副詞alsoの語域
 - 1029 desperate 形容詞6の現代の使用域と4の危険性との区別
 - 1030 dedicate 形容詞dedicateの文体と現代の使用域
+- 1031 pain 自動詞1の現代の単独用法
+- 1032 strain 第1項3c、第2項他動詞3b・自動詞3、第3項2の文体と語法
+- 1037 pregnant 形容詞5の文語用法の使用域
+- 1043 forehead 名詞2の比喩的な地形描写の使用域
+- 1044 chin 他動詞1と自動詞の地域・文体
+- 1048 organ 第2項の造語要素の省略可否
+- 1049 vision 名詞2c・3cの区別と他動詞の使用域
