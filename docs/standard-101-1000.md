@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1500 保存済み。次は 1501。残り 800 語。Basic 0/716。未制作計 1516 語。
-Standard 全保存分の辞書対応 14375、補完 2467、計 16842 組。省略 1535。verified 1099 語、draft 401 語。
+Standard 1–1510 保存済み。次は 1511。残り 790 語。Basic 0/716。未制作計 1506 語。
+Standard 全保存分の辞書対応 14442、補完 2475、計 16917 組。省略 1544。verified 1106 語、draft 404 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -408,3 +408,6 @@ Standard 全保存分の辞書対応 14375、補完 2467、計 16842 組。省�
 - 1491 primitive 名詞1bと2a(2)の専門性、2cの歴史的な表記を再確認
 - 1492 ethnic 名詞の歴史的文脈と訳の再確認
 - 1498 flourish 自動詞3と名詞4a・4bの自然な連語を再確認
+- 1504 legitimate 形容詞1aと1bの区別と省略の妥当性を確認
+- 1505 enforce 1と2でreinforceやemphasizeとの使い分け、時代性を確認
+- 1510 sanction 名詞1・2bと動詞3aの使用域および法律用語の再確認
