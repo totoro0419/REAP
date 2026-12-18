@@ -1,7 +1,7 @@
 # Standard 101–1000
 
-101–845 保存済み。次は846。残り155語。
-辞書対応 8085、補完 1495、省略 820。既存分込み845語10687組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
+101–865 保存済み。次は866。残り135語。
+辞書対応 8245、補完 1532、省略 835。既存分込み865語10884組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
 
 ## 再確認する語義
 
@@ -204,3 +204,9 @@
 - 836 volume 動詞の文学的語法と名詞3b・5を再確認
 - 839 amount 名詞2の使用域を確認
 - 843 spare vi1のsave and spareとvt2の語義適合を再確認
+- 846 match vt5a・5bの硬貨を用いる表現の用例を確認
+- 849 occasion 名詞6の複数形で用事を指す用例を確認
+- 856 contemporary 形容詞2aの同時性が十分明確か確認
+- 860 decade 名詞1の十個一組の文献用例を確認
+- 861 supply 教会関連語義の採否と副詞supplyの綴りの使用域を照合
+- 863 exchange 名詞4b(2)・5bと自動詞2の意味を明確にする用例を再確認
