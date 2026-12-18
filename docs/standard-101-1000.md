@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1280 保存済み。次は 1281。残り 1020 語。Basic 0/716。未制作計 1736 語。
-Standard 全保存分の辞書対応 12795、補完 2177、計 14972 組。省略 1321。verified 937 語、draft 343 語。
+Standard 1–1290 保存済み。次は 1291。残り 1010 語。Basic 0/716。未制作計 1726 語。
+Standard 全保存分の辞書対応 12886、補完 2191、計 15077 組。省略 1329。verified 944 語、draft 346 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -350,3 +350,6 @@ Standard 全保存分の辞書対応 12795、補完 2177、計 14972 組。省�
 - 1251 prime 名詞3b・動詞1と自動詞の用例、形容詞3cの連語を再照合
 - 1258 fancy 名詞6bの範囲、形容詞4a・6の独立した用例を再確認
 - 1276 sphere 動詞1の詩的用法、結合形の表示を再確認
+- 1287 mutual 形容詞2で親密さがmutual単独でも伝わる用例を再確認
+- 1289 tough 形容詞9の現代用例と省略可否を再確認
+- 1290 conventional 形容詞4の通用範囲を確認し省略判断を再検討
