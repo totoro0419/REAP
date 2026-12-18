@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1420 保存済み。次は 1421。残り 880 語。Basic 0/716。未制作計 1596 語。
-Standard 全保存分の辞書対応 13732、補完 2366、計 16098 組。省略 1453。verified 1047 語、draft 373 語。
+Standard 1–1430 保存済み。次は 1431。残り 870 語。Basic 0/716。未制作計 1586 語。
+Standard 全保存分の辞書対応 13841、補完 2377、計 16218 組。省略 1463。verified 1052 語、draft 378 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -380,3 +380,8 @@ Standard 全保存分の辞書対応 13732、補完 2366、計 16098 組。省�
 - 1402 defy まれな名詞の使用時期と自然な文脈を再確認
 - 1408 articulate 形容詞2b、他動詞2bの連語を再確認
 - 1417 gravity 2cの可算形と3のweightに対応する現代の連語を再確認
+- 1422 acid 形容詞2dの範囲と、名詞1の酸の複数定義の補完を再確認
+- 1425 doom 2b(1)の呼称・大文字表記と2aの用域を確認
+- 1427 yield 他動詞3と名詞1の産物自体を指す用例を再確認
+- 1428 duplicate 動詞自動詞alsoの現代での自然な反復表現を確認
+- 1430 mold 第1項5のmolding参照範囲と第5項の文語例を確認
