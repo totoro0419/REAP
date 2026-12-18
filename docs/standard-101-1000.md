@@ -1,7 +1,7 @@
 # Standard 101–1000
 
-101–465 保存済み。次は466。残り535語。
-辞書対応 4256、補完 735、省略 511。既存分込み465語6098組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
+101–485 保存済み。次は486。残り515語。
+辞書対応 4438、補完 779、省略 522。既存分込み485語6324組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
 
 ## 再確認する語義
 
@@ -90,3 +90,11 @@
 - 461 exhaust 名詞3の参照先 exhaustion の解釈および1aとの区別
 - 462 cure 名詞2dと自動詞2の用例を再点検
 - 464 stiff 形容詞1d・2cと名詞2aの口語用法を再確認
+- 468 sweat 自動詞2cの省略可否、他動詞4・5a・7aの用法
+- 469 gender 第3項の古風な動詞と第2項3bの学術表現を再確認
+- 470 nationality 旧用法3〜5の自然さを再確認
+- 475 domestic 形容詞5の自然な連語を再確認
+- 476 global 形容詞4の球形の用法を再確認
+- 477 suburb 名詞2の比喩用法を再確認
+- 480 impact 他動詞1b.also・2aの技術的な用例を再確認
+- 482 equal 形容詞3a・3b、名詞2の低頻度用法
