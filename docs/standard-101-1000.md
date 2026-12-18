@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1320 保存済み。次は 1321。残り 980 語。Basic 0/716。未制作計 1696 語。
-Standard 全保存分の辞書対応 13063、補完 2231、計 15294 組。省略 1352。verified 970 語、draft 350 語。
+Standard 1–1330 保存済み。次は 1331。残り 970 語。Basic 0/716。未制作計 1686 語。
+Standard 全保存分の辞書対応 13134、補完 2244、計 15378 組。省略 1363。verified 979 語、draft 351 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -357,3 +357,4 @@ Standard 全保存分の辞書対応 13063、補完 2231、計 15294 組。省�
 - 1296 given 形容詞3の分詞との区別と4の公文書の表記を再確認
 - 1309 era 1bで出来事自体とそこから始まる時代の区別を再確認
 - 1312 annual 名詞3一般の一年のみ続くものと1の用例の区別を再確認
+- 1328 cabinet 形容詞2の省略が妥当か、cabinet painting等を再確認
