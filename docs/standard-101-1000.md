@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1470 保存済み。次は 1471。残り 830 語。Basic 0/716。未制作計 1546 語。
-Standard 全保存分の辞書対応 14168、補完 2433、計 16601 組。省略 1509。verified 1081 語、draft 389 語。
+Standard 1–1480 保存済み。次は 1481。残り 820 語。Basic 0/716。未制作計 1536 語。
+Standard 全保存分の辞書対応 14237、補完 2445、計 16682 組。省略 1521。verified 1087 語、draft 393 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -396,3 +396,7 @@ Standard 全保存分の辞書対応 14168、補完 2433、計 16601 組。省�
 - 1463 compensate 他動詞1・3bでforを伴わない用法の自然さを要確認
 - 1465 bias 副詞1の現代性と専門用法の採否を確認
 - 1468 feat 2の一般的行為を表す用例の時代性を確認
+- 1473 scheme 名詞3・4aと他動詞の使用域を確認
+- 1474 convention 1aと2aの公的文体での用例を再確認
+- 1475 conference 2の授与の用例と3bの採否を再確認
+- 1477 initiative 形容詞の現代用例を確認。initialとの混同に注意
