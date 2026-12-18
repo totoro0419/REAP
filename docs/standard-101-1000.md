@@ -1,7 +1,7 @@
 # Standard 101–1000
 
-101–245 保存済み。次は246。残り755語。
-辞書対応 1789、補完 282、省略 236。既存分込み245語3178組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
+101–265 保存済み。次は266。残り735語。
+辞書対応 2048、補完 312、省略 258。既存分込み265語3467組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
 
 ## 再確認する語義
 
@@ -38,3 +38,4 @@
 - 238 fair 最終名詞1の使用域
 - 241 elementary 3 文学的用法
 - 242 major 形容詞3と名詞2aの使用域
+- 260 familiar 形容詞3a・3bで家族に関する意味と既知の意味の区別を再点検
