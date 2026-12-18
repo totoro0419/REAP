@@ -1,7 +1,7 @@
 # Standard 101–1000
 
-101–665 保存済み。次は666。残り335語。
-辞書対応 6541、補完 1189、省略 669。既存分込み665語8837組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
+101–685 保存済み。次は686。残り315語。
+辞書対応 6693、補完 1225、省略 679。既存分込み685語9025組で node scripts/check-examples.mjs data/examples/main/*.json を実行。
 
 ## 再確認する語義
 
@@ -163,3 +163,6 @@
 - 648 skip 動詞1のvi3bとvt2a、名詞2の2の用法を再確認
 - 651 shake 名詞2b・3bの使用域と音楽用法の省略可否を再確認
 - 657 burn vi3b・vt3cの口語表現の自然さを再確認
+- 671 gain vt3とvi2cの語法再確認
+- 674 search 名詞3と3.alsoの低頻度の表現の再確認
+- 679 conclude vi2bのconclude onの自然さを再確認
