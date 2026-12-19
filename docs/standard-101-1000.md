@@ -1,8 +1,8 @@
 # REAP 例文制作進捗
 
 Standard 2300/2300 語。辞書対応 19399、補完 3187、計 22586 組。省略 2025。verified 1708 語、draft 592 語。
-Basic 501/716 語。辞書対応 8996、補完 4002、計 12998 組。省略 1010。verified 246 語、draft 255 語。
-合計 2801 語、35584 組。未制作 215 語。次は Basic 502。
+Basic 513/716 語。辞書対応 9165、補完 4056、計 13221 組。省略 1040。verified 251 語、draft 262 語。
+合計 2813 語、35807 組。未制作 203 語。次は Basic 514。
 状態はJSONの集計。全語義の再照合は未完了。構造検査は node scripts/check-examples.mjs data/examples/{main,basic}/*.json （両冊完成時は --complete を追加）。
 
 ## 再確認する語義（Standard）
@@ -857,3 +857,10 @@ Basic 501/716 語。辞書対応 8996、補完 4002、計 12998 組。省略 101
 - basic:494 drug 法令定義1b各項の採否、他動詞1と1.especiallyの違い、自動詞の語域。
 - basic:495 wall 名詞3と動詞第3項の時代・地域差と自然さ。
 - basic:501 race 第2項2aの文語性を確認。
+- basic:503 tree 動詞1bと特記の追い詰める用法、名詞3a(1)の採否。
+- basic:504 college 1eの地域差、4と6の一般的な用例の自然さ。
+- basic:506 mark 2e(1)・4a・4bと自動詞の語域、2b(3)と3gの使い分け。
+- basic:507 church 形容詞2を単独のChurchによる表現に調整できるか再確認。
+- basic:509 cent 中国の分と略号各項の採否。
+- basic:510 season 名詞3・4の文語性と6の熟語的な用法を再確認。
+- basic:511 floor 3aの床構造と階の区別、他動詞3.alsoのitの解釈。
