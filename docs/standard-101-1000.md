@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–2090 保存済み。次は 2091。残り 210 語。Basic 0/716。未制作計 926 語。
-Standard 全保存分の辞書対応 18504、補完 3014、計 21518 組。省略 1936。verified 1538 語、draft 552 語。
+Standard 1–2100 保存済み。次は 2101。残り 200 語。Basic 0/716。未制作計 916 語。
+Standard 全保存分の辞書対応 18527、補完 3021、計 21548 組。省略 1937。verified 1546 語、draft 554 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -559,3 +559,5 @@ Standard 全保存分の辞書対応 18504、補完 3014、計 21518 組。省�
 - 2076 gauge 名詞1bの車両寸法と軌間の区別を再確認。
 - 2087 heredity 1bと2aの現代での典型的な語の組み合わせを確認。
 - 2090 epidemic 形容詞2bの感情が伝わる意味での現代用例を確認。
+- 2093 dementia 2は旧来の意味。語の説明に偏らない自然な文脈での採否を検討。
+- 2098 abortion 2a・2bは侮蔑的な引用文脈。意味の違いと語調に注意して再確認。
