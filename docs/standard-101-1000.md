@@ -1,8 +1,8 @@
 # REAP 例文制作進捗
 
 Standard 2300/2300 語。辞書対応 19399、補完 3187、計 22586 組。省略 2025。verified 1708 語、draft 592 語。
-Basic 322/716 語。辞書対応 6461、補完 3027、計 9488 組。省略 692。verified 163 語、draft 159 語。
-合計 2622 語、32074 組。未制作 394 語。次は Basic 323。
+Basic 335/716 語。辞書対応 6648、補完 3105、計 9753 組。省略 726。verified 169 語、draft 166 語。
+合計 2635 語、32339 組。未制作 381 語。次は Basic 336。
 状態はJSONの集計。全語義の再照合は未完了。構造検査は node scripts/check-examples.mjs data/examples/{main,basic}/*.json （両冊完成時は --complete を追加）。
 
 ## 再確認する語義（Standard）
@@ -761,3 +761,10 @@ Basic 322/716 語。辞書対応 6461、補完 3027、計 9488 組。省略 692�
 - basic:319 easy 副詞4の参照先 easily 2a/b、第1項2e(3)の採否。
 - basic:320 full 副詞1bの自然な例、第4項の月の用例の現代性を確認。
 - basic:321 black 名詞4a/bは不快感を招きうる呼称のため言及例に限定。形容詞6c・10・15、動詞viの現代性と語域を確認。
+- basic:323 short 副詞1・2・3、形容詞7・11a、名詞6の用例と採否を確認。
+- basic:325 cover 名詞2d・2fと動詞6b、15の採否を確認。
+- basic:326 paper 形容詞1bと2の自然さ、名詞3・7・8と動詞2の採否。
+- basic:327 position 名詞1bの行為と配置結果、1aの省略範囲、4.alsoの採否。
+- basic:328 near 副詞3、形容詞4・5・6bの現代性を確認。
+- basic:331 situation 名詞3aは歴史的文体での採否を確認。
+- basic:332 activity 4の作用と1の活動の区別、6の組織単位の採否。
