@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–2220 保存済み。次は 2221。残り 80 語。Basic 0/716。未制作計 796 語。
-Standard 全保存分の辞書対応 19073、補完 3117、計 22190 組。省略 1998。verified 1640 語、draft 580 語。
+Standard 1–2230 保存済み。次は 2231。残り 70 語。Basic 0/716。未制作計 786 語。
+Standard 全保存分の辞書対応 19106、補完 3126、計 22232 組。省略 2003。verified 1648 語、draft 582 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -587,3 +587,5 @@ Standard 全保存分の辞書対応 19073、補完 3117、計 22190 組。省�
 - 2204 quest 名詞1b・他動詞1と2の現代での使用実態と採否を確認。
 - 2214 verge 第3項動詞と名詞1b(1)の文語的用法の自然さを確認。
 - 2218 vocal 形容詞1b・2c・2dと名詞1の非音楽的用例を確認。
+- 2224 imperial 名詞2・4の地域性や専門性の根拠と形容詞3aの用例を確認。
+- 2229 tentative 名詞tentativeの現代用法と複数形の典型的な文脈を再確認。
