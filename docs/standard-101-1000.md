@@ -1,8 +1,8 @@
 # REAP 例文制作進捗
 
 Standard 2300/2300 語。辞書対応 19399、補完 3187、計 22586 組。省略 2025。verified 1708 語、draft 592 語。
-Basic 76/716 語。辞書対応 1747、補完 1067、計 2814 組。省略 179。verified 45 語、draft 31 語。
-合計 2376 語、25400 組。未制作 640 語。次は Basic 77。
+Basic 79/716 語。辞書対応 1827、補完 1094、計 2921 組。省略 181。verified 46 語、draft 33 語。
+合計 2379 語、25507 組。未制作 637 語。次は Basic 80。
 状態はJSONの集計。全語義の再照合は未完了。構造検査は node scripts/check-examples.mjs data/examples/{main,basic}/*.json （両冊完成時は --complete を追加）。
 
 ## 再確認する語義（Standard）
@@ -633,3 +633,5 @@ Basic 76/716 語。辞書対応 1747、補完 1067、計 2814 組。省略 179�
 - basic:73 want 自動詞1・3、名詞3の使用域と形容詞wantingとの区別を再確認。
 - basic:74 give 他動詞9b・13a、自動詞4の語義対応を再確認。
 - basic:76 find 他動詞4aと2a、名詞1と2aの区別を再確認。
+- basic:77 over 形容詞1a〜cの独立用法、動詞の使用域。
+- basic:79 after アイルランドの助動詞用法の文脈と名詞2の地域限定性を確認。
