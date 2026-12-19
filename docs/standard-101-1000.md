@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1910 保存済み。次は 1911。残り 390 語。Basic 0/716。未制作計 1106 語。
-Standard 全保存分の辞書対応 17404、補完 2828、計 20232 組。省略 1810。verified 1394 語、draft 516 語。
+Standard 1–1920 保存済み。次は 1921。残り 380 語。Basic 0/716。未制作計 1096 語。
+Standard 全保存分の辞書対応 17476、補完 2835、計 20311 組。省略 1812。verified 1401 語、draft 519 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -523,3 +523,6 @@ Standard 全保存分の辞書対応 17404、補完 2828、計 20232 組。省�
 - 1904 chamber 他動詞1と2の歴史的・文学的な用例を確認
 - 1905 commodity 2a.alsoと2bの文脈と現代での使用域を確認
 - 1910 precede 1が単なる順序でなく地位を表す例か再確認
+- 1911 phase 2bの側面の用法と5.alsoの型・特徴の区別を確認
+- 1913 premise 他動詞1aと2の連語を再確認
+- 1914 tomb 動詞の文体・使用頻度を確認
