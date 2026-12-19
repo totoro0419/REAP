@@ -1,8 +1,8 @@
 # REAP 例文制作進捗
 
 Standard 2300/2300 語。辞書対応 19399、補完 3187、計 22586 組。省略 2025。verified 1708 語、draft 592 語。
-Basic 477/716 語。辞書対応 8731、補完 3909、計 12640 組。省略 973。verified 233 語、draft 244 語。
-合計 2777 語、35226 組。未制作 239 語。次は Basic 478。
+Basic 486/716 語。辞書対応 8865、補完 3949、計 12814 組。省略 985。verified 237 語、draft 249 語。
+合計 2786 語、35400 組。未制作 230 語。次は Basic 487。
 状態はJSONの集計。全語義の再照合は未完了。構造検査は node scripts/check-examples.mjs data/examples/{main,basic}/*.json （両冊完成時は --complete を追加）。
 
 ## 再確認する語義（Standard）
@@ -846,3 +846,8 @@ Basic 477/716 語。辞書対応 8731、補完 3909、計 12640 組。省略 973
 - basic:475 catch 2d・3d・4bと名詞6の現代的な用例。
 - basic:476 son 結合形の採否を確認。
 - basic:477 simple 名詞1a・1bの文語用例と訳、形容詞4a・5d・8の採否。
+- basic:478 average 名詞2a・自動詞1b・他動詞3aの用例を再確認。
+- basic:480 bed 自動詞2・3の専門性と他動詞1b・2c・3aの自然さを確認。
+- basic:481 hit 6aと6eの区別、名詞2a・3・5の自然さと語域。
+- basic:483 guy 第1項4と第4項の英国・時代的な使用域。
+- basic:485 image 他動詞1a・1b・2・3・4の文語性と現代に自然な使用域。
