@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–2000 保存済み。次は 2001。残り 300 語。Basic 0/716。未制作計 1016 語。
-Standard 全保存分の辞書対応 17980、補完 2925、計 20905 組。省略 1871。verified 1467 語、draft 533 語。
+Standard 1–2010 保存済み。次は 2011。残り 290 語。Basic 0/716。未制作計 1006 語。
+Standard 全保存分の辞書対応 18040、補完 2936、計 20976 組。省略 1875。verified 1474 語、draft 536 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -540,3 +540,6 @@ Standard 全保存分の辞書対応 17980、補完 2925、計 20905 組。省�
 - 1989 radical 名詞1・2と化学の基の採否、部首と語根の区別を照合。
 - 1999 allegedly MWはalleged（形容詞）項末の派生副詞。番号と品詞は親項のもの。副詞の独立番号なし。表示と参照の対応を確認。
 - 2000 whereas 譲歩の1bと名詞2の文体・自然さを再確認。
+- 2005 deteriorate 頻度の低い他動詞、とくに2の結果表現の自然さを確認。
+- 2008 cram 自動詞1と名詞1の自然な使用場面を確認。
+- 2010 evaporate 自動詞2で蒸気を出す側を主語にする自然な表現を確認。
