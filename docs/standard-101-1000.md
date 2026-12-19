@@ -1,8 +1,8 @@
 # REAP 例文制作進捗
 
 Standard 2300/2300 語。辞書対応 19399、補完 3187、計 22586 組。省略 2025。verified 1708 語、draft 592 語。
-Basic 199/716 語。辞書対応 4311、補完 2146、計 6457 組。省略 447。verified 106 語、draft 93 語。
-合計 2499 語、29043 組。未制作 517 語。次は Basic 200。
+Basic 201/716 語。辞書対応 4358、補完 2161、計 6519 組。省略 452。verified 106 語、draft 95 語。
+合計 2501 語、29105 組。未制作 515 語。次は Basic 202。
 状態はJSONの集計。全語義の再照合は未完了。構造検査は node scripts/check-examples.mjs data/examples/{main,basic}/*.json （両冊完成時は --complete を追加）。
 
 ## 再確認する語義（Standard）
@@ -695,3 +695,5 @@ Basic 199/716 語。辞書対応 4311、補完 2146、計 6457 組。省略 447�
 - basic:192 market viのto marketが名詞句とも読めるため再検討
 - basic:194 hold vi9の文脈、名詞1・2a・2b、vt4a.alsoとvi5の使用域を再確認
 - basic:197 second 第2項1b・2と第5項1aの用例、音楽用語の採否を再確認
+- basic:200 love vt2b(1)〜(3)の文脈と語義の識別を要確認
+- basic:201 job 第2項vi2・3、vt1〜3の現代性と形容詞3の使用場面を確認
