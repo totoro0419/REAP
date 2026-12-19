@@ -1,8 +1,8 @@
 # REAP 例文制作進捗
 
-Standard 2300/2300 語。辞書対応 19426、補完 3193、計 22619 組。省略 2006。verified 1887 語、draft 413 語。
+Standard 2300/2300 語。辞書対応 19432、補完 3193、計 22625 組。省略 2000。verified 1923 語、draft 377 語。
 Basic 716/716 語。辞書対応 11407、補完 4618、計 16025 組。省略 1220。verified 385 語、draft 331 語。
-合計 3016 語、38644 組。未制作 0 語。再確認対象 744 語。全件構造検査合格。
+合計 3016 語、38650 組。未制作 0 語。再確認対象 708 語。全件構造検査合格。
 JSONから集計。収録済み範囲の構造検査と意味検証は別。全件検査は node scripts/check-examples.mjs data/examples/{main,basic}/*.json --complete
 
 ## 再確認する語義（Standard）
@@ -119,46 +119,10 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - main:1032 strain 第1項3c、第2項他動詞3b・自動詞3、第3項2の文体と語法
 - main:1093 poll 名詞1・2bと他動詞1a・1bの省略範囲、投票する自動詞の文体
 - main:1097 stock 名詞4d・14a(1)と省略した専門語義を再確認
-- main:1106 recruit 他動詞1a(1)・1b・2・3と名詞1の歴史的用例
-- main:1109 constitute 他動詞2a・2c(2)の省略可否と3の語法
 - main:1114 relevant datedの2は古語指定ではないため採用可能な用例を要調査
-- main:1118 vice 第2項の英式異綴りの範囲、名詞3・前置詞alsoの使用域
-- main:1119 witness 他動詞1・3と自動詞1の現代での使用域
-- main:1123 triumph 自動詞2aの歴史用法と2bの文体
-- main:1129 rob 他動詞1cはMW Usage Guideにある低頻度・容認差のある用法。2bの目的語構文も再確認
-- main:1133 hazard 名詞2a・2bの文体
-- main:1136 slave 自動詞2の歴史的構文と機器を表す用語の使用域
-- main:1138 merchant 他動詞の現代での用例と名詞3の語調
-- main:1140 crew 名詞3b.alsoで個人を指すcrewの可算性
-- main:1141 chase 第1項2の文体と第4項1・3aの境界
-- main:1143 fade 第3項形容詞の使用域・発音と現代の自然な用例
-- main:1144 dissolve 他動詞2c・4の使用域
-- main:1145 float 他動詞2の浸水用法、名詞6aと動詞3の採否
-- main:1146 sink 他動詞2・5・6a・8の文体、名詞1a・1bの省略可否
-- main:1147 bounce 名詞4の旧来の用例と自動詞5の競技表現
-- main:1149 shift 他動詞1・2bの目的語、自動詞2b・3bの使用域
-- main:1150 modify 自動詞の現代の使用頻度
-- main:1151 revise 名詞1の使用域とrevisionとの頻度差
-- main:1153 lower 第1・2項の文語用例と第4項自動詞alsoの自然さ
-- main:1157 address 名詞4・5a・6a・6bの文体と意味の区別
-- main:1159 resolve 自動詞2のthat節と他動詞2の区別、自動詞4、名詞2・3の語域
-- main:1160 settle 他動詞3bと5b、自動詞3aの意味対応
 - main:1163 force 他動詞4の文脈上の曖昧さと6a・7aの差
-- main:1166 leap 名詞1b(1)の使用域
-- main:1167 grab 名詞1cの可算用例と形容詞2の専門性
-- main:1168 seize 第1項1bの法律以外の使用と自動詞1の構文
 - main:1169 cast 他動詞5〜8、自動詞4a・5・7、名詞5・7・9aの用例と省略範囲
-- main:1170 stun 名詞の現代の使用域
-- main:1171 illuminate 他動詞3の名声を高める用例と比喩との境界
 - main:1172 uncover 自動詞1の自然な単独用例
-- main:1173 mend 他動詞2と自動詞1・2の文体
-- main:1176 bind 他動詞6の省略可否と名詞1a〜1cの実例
-- main:1177 encounter まれな自動詞の単独用例と他動詞1a・1bの区別
-- main:1178 trace 第2項他動詞1f・自動詞1、第1項5b.alsoの採否
-- main:1180 seal 第1項2a・2b・3の素材名と色名の使用域
-- main:1181 incorporate 形容詞の歴史的な法文表現と自動詞1の自然さ
-- main:1183 unfold 他動詞1bの取り出す対象を目的語に取る用法
-- main:1185 generate 他動詞1aの現代の用例
 - main:1190 monitor 名詞1bの文体、3aと3bの採否の整合性
 - main:1192 detect 自動詞の有限動詞としての自然な用例
 - main:1194 specialize 他動詞3・4の構文、特にdatedの4の用例
