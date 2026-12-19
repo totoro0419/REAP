@@ -1,0 +1,783 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:259",
+      "headword": "direct",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/direct",
+        "https://www.merriam-webster.com/dictionary/direct"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "行き先へまっすぐ向ける",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 dis-（di-）",
+                "meaning": "分けて"
+              },
+              {
+                "form": "regere",
+                "meaning": "まっすぐ導く"
+              }
+            ],
+            "meaning": "進む方向を定める（dirigere、過去分詞 directus）"
+          },
+          "bridge": "動詞は何がどこへ進むかを定める。形容詞や副詞では、途中に回り道や仲介を挟まない点が際立つ。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "9387ba57e0550912883ffbba62681ea08bb8fdebed75fbe45ba1f426f2f7e8e1",
+          "core": "c1",
+          "interpretation": "レンズが光の通り道を筒の奥へまっすぐそろえる",
+          "gloss": "向ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "86d5d27a8e9174a9c2935c6d6bc41fbf48e9e7b5b2ed9e7fd3a38a325522a34e",
+          "core": "c1",
+          "interpretation": "懐中電灯の光が進む方向を天井に合わせる",
+          "gloss": "向ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3a/1",
+          "fingerprint": "44ea59b0702a993896a6bff89e22068209e907b76f058469913a78c5ca9d0f4c",
+          "core": "c1",
+          "interpretation": "警官が倒木を避ける方向に車の流れを整える",
+          "gloss": "誘導する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3b/1",
+          "fingerprint": "5197868ad49b48fe98b6aa5385173204592d0bf3397251f29d93882e5f6aceb9",
+          "core": "c1",
+          "interpretation": "救助に携わる人たちがどう動くかを一人が定める",
+          "gloss": "指揮する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3c/1",
+          "fingerprint": "1d9347cee213e8605dcd5aa2b36e9fb815fb2edef4f62fa788b7261c3a2a6b7d",
+          "core": "c1",
+          "interpretation": "合唱団の声を一つの演奏にまとめるよう導く",
+          "gloss": "指導・指揮する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3d/1",
+          "fingerprint": "090bdc433004e59eaac4a287ce8b491102985debf5aec3a420f242d8a21e17eb",
+          "core": "c1",
+          "interpretation": "失敗への恐怖が自分の決断の向かう先を毎回決めていた",
+          "gloss": "左右する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4a/1",
+          "fingerprint": "78033150c4fe02696a822815dabbd7ac40462a0cca361142f138a46c5827d384",
+          "core": "c1",
+          "interpretation": "最初の問いに答えてほしい相手を to 以下で指定する",
+          "gloss": "質問を向ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4b/1",
+          "fingerprint": "857fb1b1169b79a50351e4a3e50299d4ca721b639fa4fac3b566898e543882cb",
+          "core": "c1",
+          "interpretation": "封筒の宛先として以前の住所と私の名前が示されていた",
+          "gloss": "宛てる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4c/1",
+          "fingerprint": "569bdaff54fb1df727e491b22fbffcd4c66d52647965583c1e3084a63fe01e58",
+          "core": "c1",
+          "interpretation": "広告が働きかけようとする相手を at 以下の親たちに定める",
+          "gloss": "〜向けに作られる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5/1",
+          "fingerprint": "334f747e25d7143b693903b8a3d1ed70f5f9a2cd510de1d977250a84c576257a",
+          "core": "c1",
+          "interpretation": "私がバス停まで進むべき方向を示してほしいと頼む",
+          "gloss": "道を教える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6/1",
+          "fingerprint": "b671f68d13d48c6b963f9732e8150026a9ee78349d02402304c562f3e53949ac",
+          "core": "c1",
+          "interpretation": "校長が生徒全員の取るべき行動を to 以下で定めた",
+          "gloss": "指示する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "72b2bde549acdc6256b4c09192651aec2675700683bdeb95167874f2993017fe",
+          "core": "c1",
+          "interpretation": "今夜の舞台などで全員の動きや見せ方を決める人を尋ねる",
+          "gloss": "演出を担当する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "bda646c4d228e44e61e72a98d4d603d86b2459e8c4234a48fbb9d2363f97e8ef",
+          "core": "c1",
+          "interpretation": "舞台監督の示すやり方に合わせて椅子を配置する",
+          "gloss": "指図する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1a/1",
+          "fingerprint": "3b1ece051b5b707095aad22e78159f738e3c84ff15ae342d30181ce303fe6934",
+          "core": "c1",
+          "interpretation": "別の列車に乗り換えず空港まで行けることを示す",
+          "gloss": "直通の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1b/1",
+          "fingerprint": "349de92fa117c52a6ea821b3e3a0b9e1dea0e79845c81aae2746f42d38e87269",
+          "core": "c1",
+          "interpretation": "畑を横切れば周囲を回らず目的地へ向かえる",
+          "gloss": "最短の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/2a/1",
+          "fingerprint": "0ff106888d080f5e3693f6854335f9fd5d536b81d4953d156ba537c7a9e48134",
+          "core": "c1",
+          "interpretation": "ダムの決壊から洪水までが因果関係でじかにつながる",
+          "gloss": "直接の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/2b/1",
+          "fingerprint": "6fbaec27e432b7deb232b6635d541d8b1f8e49e565609bd61569bdaf05084d42",
+          "core": "c1",
+          "interpretation": "親子関係だけをたどって祖先につながる",
+          "gloss": "直系の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/2c/1",
+          "fingerprint": "2024da9e3e6c2a2d2b5cd3bfe92e5eaaec45dac4a77461cc512e037569948a62",
+          "core": "c1",
+          "interpretation": "遠回しな含みではなく自分に正面から向けられた侮辱と受け止めた",
+          "gloss": "あからさまな",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/3/1",
+          "fingerprint": "c244174477d5afaad886e24cc7df6ddb0a882ae5149de15a229a13e55c15f619",
+          "core": "c1",
+          "interpretation": "遠回りな説明を省き、辞めた理由そのものを述べようとする",
+          "gloss": "率直に話す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/4a/1",
+          "fingerprint": "84dba7d14e7be825eefc23aacb5db67c3559b4ffee6e466995645699dcef0a16",
+          "core": "c1",
+          "interpretation": "著者本人との間にほかの人を挟まない接触はなかった",
+          "gloss": "直接の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/4b/1",
+          "fingerprint": "2346d92794505710d41ffc36cb5c4360079c9d1e3a6b0d1dac6784920c092820",
+          "core": "c1",
+          "interpretation": "住民が代表者を介さず自ら市長を選んだ",
+          "gloss": "直接投票の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/4c/1",
+          "fingerprint": "6d174ff3fad592e1e57d8afe28f96bf99d3b1a305ec7b4f89e987616be7a0660",
+          "core": "c1",
+          "interpretation": "他人の発言を言い換えず、元の言葉のまま文章に入れる",
+          "gloss": "直接引用の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/5/1",
+          "fingerprint": "d282ef0c4011595f561c993316a37b84c56ac3e3111a9de3a19827cf8d5a6cfd",
+          "core": "c1",
+          "interpretation": "騒音と睡眠不足の間にじかにつながりが見えるという結果で、原因の断定まではしない",
+          "gloss": "直接の関連",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/a/1",
+          "fingerprint": "09cdbb9d31a1790bf46f6540c96e6b6e6791e60163cb8e07ee00f8903abeaa9c",
+          "core": "c1",
+          "interpretation": "バスがほかの目的地を経由せず競技場へ向かう",
+          "gloss": "直行で",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/b/1",
+          "fingerprint": "4e307fb56b66cfe7a4eb717e21dca1fb8f983de07c0b0c56c330f0aae4d653ff",
+          "core": "c1",
+          "interpretation": "写真がどこから来たかを示し、発信源と受け手の近さを強調する",
+          "gloss": "直接",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/c/1",
+          "fingerprint": "3e2af6ba9595a331a4d7c2ce80176e322fb603650f4f3f0339bb064fc91ecb08",
+          "core": "c1",
+          "interpretation": "店などの仲介を挟まず生産者から米を買う",
+          "gloss": "じかに",
+          "status": "verified"
+        },
+        {
+          "key": "extra/direct attention to",
+          "fingerprint": "3ed52383e8ce6fc4fe10afb984ca5beb0ac8159915086da33031941c7ea4da82",
+          "core": "c1",
+          "interpretation": "案内人が皆の視線を隅の小さな署名へ導いた",
+          "gloss": "注意を向ける",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:260",
+      "headword": "familiar",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/familiar",
+        "https://www.merriam-webster.com/dictionary/familiar"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "身近でなじんでいる",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 familia",
+                "meaning": "家族・家の者"
+              },
+              {
+                "form": "-aris",
+                "meaning": "〜に関する"
+              }
+            ],
+            "meaning": "家族に属する・親しい（familiaris）"
+          },
+          "bridge": "家族のように距離が近ければ、よく知っている感覚やかしこまらない態度が生まれる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "a761638931d874deb0ad46136345ef99b9be5ce1d73e3263d32285ee78d5d156",
+          "core": "c1",
+          "interpretation": "詩人の本名を知るほど近い付き合いをしていた人",
+          "gloss": "親しい友人",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "d188b84d61de38a3eb39c30030d95a9dd55f5e0f731bf7f2677d60944bbab92f",
+          "core": "c1",
+          "interpretation": "伝説で魔女のそばにいて仕える霊的な存在を指す名詞",
+          "gloss": "使い魔",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4a/1",
+          "fingerprint": "8993085a8ce1e976d7e741776305782edf72783c0b6755a9133caa628a64f51d",
+          "core": "c1",
+          "interpretation": "詩人の作品に以前から繰り返し親しんできた人たち",
+          "gloss": "長年の愛読者",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4b/1",
+          "fingerprint": "4d6577b2bc927758c4569a3f4ec3fa44a8dc311c559c3bc58b4e295625bee461",
+          "core": "c1",
+          "interpretation": "店に通い慣れ、自分の好きな席まで決まっている人たち",
+          "gloss": "常連客",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1/1",
+          "fingerprint": "952e9c5cd8b143451bf4297e28976f6cc19768dd9a29e3a8ee1e97f66cf5274e",
+          "core": "c1",
+          "interpretation": "何年も前から両家が気兼ねなく付き合える関係にある",
+          "gloss": "親しい間柄の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/3a/1",
+          "fingerprint": "b650812b554b0258b7e781857c639a90a1c483ea157502f093075855f8537a74",
+          "core": "c1",
+          "interpretation": "出産や結婚など家族の身近な出来事を指す",
+          "gloss": "家庭内の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/3b/1",
+          "fingerprint": "1efa664e0941273ab6599cd41ca7dd1175052e1f08127e2ee612abb39319e9c6",
+          "core": "c1",
+          "interpretation": "毎年家族が訪れることでよく知られている行楽地を指す",
+          "gloss": "なじみのある",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/4a/1",
+          "fingerprint": "ade93010afffac935c8d00ef7abb1a942e1000321fc7a43b99c919428050f14c",
+          "core": "c1",
+          "interpretation": "古い友人と何度も交わしてきた軽口の調子にすぐ戻った",
+          "gloss": "いつもの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/4b/1",
+          "fingerprint": "a453b07f0d37a2f86e14981423b05fb80c4aee82608c2ffbab344df0a9c9662e",
+          "core": "c1",
+          "interpretation": "お茶を飲みながら身近な人と話すように形式ばらない文体",
+          "gloss": "親しみやすい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/4c/1",
+          "fingerprint": "4ec19ae65a01c131307f2ac4cd9cedefe201eb4093ea7f1299fe9907ecb58f79",
+          "core": "c1",
+          "interpretation": "まだ親しくないのに愛称を使い、許された以上に距離を縮めた",
+          "gloss": "なれなれしい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/4d/1",
+          "fingerprint": "dae921a2d55e88e71e2e54645590ecd55144bc2443bbabec43c9d3f0ecfe90ef",
+          "core": "c1",
+          "interpretation": "スズメが手から食べられるほど人を警戒しなくなった",
+          "gloss": "人に慣れた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/5a/1",
+          "fingerprint": "162b389a97b4fdda0250b2c9bcf5261035a341fd7fe350991a19c0199a79a716",
+          "core": "c1",
+          "interpretation": "何度か耳にして知っている声が自分を呼んだ",
+          "gloss": "聞き覚えのある",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/5b/1",
+          "fingerprint": "c4f52719969ecffa58b75cfec52f5cba6f572bd5b8eb9053b3dae7ad4098e730",
+          "core": "c1",
+          "interpretation": "通勤中の遅れをいつも経験するので珍しく感じない",
+          "gloss": "よくある",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/5c/1",
+          "fingerprint": "ff7826ec154cec4591740eee417d3247ca1f1fde002c7f8af22c7e5e335e8f4a",
+          "core": "c1",
+          "interpretation": "曲の正体を特定できなくても、前に聞いた感覚は残っている",
+          "gloss": "聞いたことがある",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/6/1",
+          "fingerprint": "9e904326d295ca9ce028d13aee70e64633cd8d66fea8bf3427bbf0fbde7fec2c",
+          "core": "c1",
+          "interpretation": "知る側の人が主語で、なじんでいる知識の対象を with 以下に置く",
+          "gloss": "よく知っている",
+          "status": "verified"
+        },
+        {
+          "key": "extra/familiar to",
+          "fingerprint": "8cedf1ee63e90f90a4c00e6a7505d3788742d73a38ad748418a47f7ebdbb62f7",
+          "core": "c1",
+          "interpretation": "風景を主語にし、それを見慣れている人を to 以下で示す",
+          "gloss": "見覚えがある",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:261",
+      "headword": "similar",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/similar",
+        "https://www.merriam-webster.com/dictionary/similar"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "特徴が重なり合う",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 similis",
+                "meaning": "似ている・同じ種類の"
+              }
+            ],
+            "meaning": "共通する性質がある"
+          },
+          "bridge": "全部が同じとは限らない。何を比べ、どの特徴が重なっているかを見る。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1/1",
+          "fingerprint": "55232d131bc15fad849c2488040ad0041f4b4bea0b15e297843fe1da55d02734",
+          "core": "c1",
+          "interpretation": "比べる二人の筆跡のうち、姉妹の筆跡を to 以下で示す",
+          "gloss": "似ている",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "3b154feffd0045eb749038ace887cd1591db12d539a7d7293c66d55c088e15d7",
+          "core": "c1",
+          "interpretation": "途中の手順には違いがあるが、最後に出た結論の内容が重なる",
+          "gloss": "似通った",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3/1",
+          "fingerprint": "6f0bb6d416df96841c9e4d389ca32879a736fd6e9bdcf81eb37f709eeb04c555",
+          "core": "c1",
+          "interpretation": "拡大や縮小を許せば形が一致する数学用語で、対応する角が等しくなる",
+          "gloss": "相似である",
+          "status": "verified"
+        },
+        {
+          "key": "extra/similar in",
+          "fingerprint": "6f44abcdbc88be637d97cf34a4f5f37b05fd92cf93aaaf4df79393fc8566b54c",
+          "core": "c1",
+          "interpretation": "in size で重なる特徴を限定するので、価格が大きく違っても矛盾しない",
+          "gloss": "大きさが似ている",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:262",
+      "headword": "differ",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/differ",
+        "https://www.merriam-webster.com/dictionary/differ"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "比べると食い違う",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 dis-（dif-）",
+                "meaning": "離して"
+              },
+              {
+                "form": "ferre",
+                "meaning": "運ぶ"
+              }
+            ],
+            "meaning": "別々の方向へ運ぶ（differre）"
+          },
+          "bridge": "二つを照らし合わせると同じ所に収まらない。事物なら相違、人の考えなら意見の対立になる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vi/1a/1",
+          "fingerprint": "a44d6921583ace51f91ba21e86f81e818f7eb4dd325ab92df3e4723a8a088c72",
+          "core": "c1",
+          "interpretation": "from が比較相手の旧型を、in が違いを探すデザインという観点を示す",
+          "gloss": "異なる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1b/1",
+          "fingerprint": "b8abe9a5c40debe399e79a5a64e07694971b7f126f8b702904c56d294aed1127",
+          "core": "c1",
+          "interpretation": "別々の日の開店時間を並べると一致しない",
+          "gloss": "日によって違う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "4f02e2c9df2f632d6d0cb4944e43aac5a29d94f8677d6c9bf6ee43364e23d6de",
+          "core": "c1",
+          "interpretation": "with が意見の合わない相手を、on が食い違う論点を示す",
+          "gloss": "意見が違う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/agree to differ",
+          "fingerprint": "ca3f3b5a8baf0fe6552b886b2e9c2695803d764f6f333852a84efae3fbe33fc7",
+          "core": "c1",
+          "interpretation": "agree to differ は同じ結論を出さなくてよいという点だけで合意すること",
+          "gloss": "意見の相違を認め合う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/beg to differ",
+          "fingerprint": "11c6e9e3202424f48595df8785c94882fd6d512076bfc13fb33cb1cefa82d524",
+          "core": "c1",
+          "interpretation": "I beg to differ で意見が食い違うことを丁寧に切り出してから数字を示す",
+          "gloss": "失礼ながら反対です",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:263",
+      "headword": "vary",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/vary",
+        "https://www.merriam-webster.com/dictionary/vary"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "一つに固定せず変化する",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 varius",
+                "meaning": "さまざまな・異なる"
+              }
+            ],
+            "meaning": "変化させる・変わる（variare）"
+          },
+          "bridge": "同じものでも条件や時点によって値や形が動く幅に注目する。意図して変化をつけることもできる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "5592c6ad9ae125a14e06259b8aee3cff1eab06f50c40a2eaedd2b6dd6d55a89b",
+          "core": "c1",
+          "interpretation": "話す人が自分で速度を上げ下げし、単調さを避ける",
+          "gloss": "変化をつける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "34df61a954d1511823456de71e68df4bfb4dbc6709a28be18b92abecda9b6dfa",
+          "core": "c1",
+          "interpretation": "日によって献立を入れ替え、同じ食事が続かないようにする",
+          "gloss": "変える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "d726af489971ed9eb8e20c015022ef22cf2ea71ee12ac023a95373869aa32f10",
+          "core": "c1",
+          "interpretation": "with が、水位の上下と連動して変わる季節を示す",
+          "gloss": "変動する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "c97e73077a8f53d63ce1a7ca39961927f55628a50e551a82a510751537d1b3da",
+          "core": "c1",
+          "interpretation": "最初の絵を基準として、完成までに生じた形のずれがわずかだと示す",
+          "gloss": "少し違う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3/1",
+          "fingerprint": "0a555cbeabedfced8f2f3c746f1a5d46c584161b6b92f122e20b7e952ba6d1cf",
+          "core": "c1",
+          "interpretation": "変数が動く区間の始点と終点を from と to で示す",
+          "gloss": "変化する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/4/1",
+          "fingerprint": "b634c4f53f52bb29ece10bc7a53f8f8bbb13b8bbea4a0e6a2598273f84544899",
+          "core": "c1",
+          "interpretation": "標準的な姿から外れる部分をくちばしの形に絞っている",
+          "gloss": "異なる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/vary from ... to ...",
+          "fingerprint": "59933171429b04f61e6468e4cefffd199b387e5704a651e5525f48f12e6b70aa",
+          "core": "c1",
+          "interpretation": "待った人によって時間が違い、その広がりを最短と長い例で示す",
+          "gloss": "幅がある",
+          "status": "verified"
+        },
+        {
+          "key": "extra/vary according to",
+          "fingerprint": "1a19bde52a579c3ac536103276c3068ac37c263d2cd8ab1b032e340d96d6b8d6",
+          "core": "c1",
+          "interpretation": "組の人数という条件を決めると、それに対応する料金も変わる",
+          "gloss": "〜に応じて変わる",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:264",
+      "headword": "specific",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/specific",
+        "https://www.merriam-webster.com/dictionary/specific"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "ほかと区別できるまで絞る",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 species",
+                "meaning": "種類"
+              },
+              {
+                "form": "-ficus",
+                "meaning": "〜を作る"
+              }
+            ],
+            "meaning": "一つの種類を成り立たせる（specificus）"
+          },
+          "bridge": "何を指すか範囲を絞れば具体的になる。ある種類にだけ当てはまる性質や働きも表せる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "c7ce6532bc9288d89f2cc77cd11d057c04351f56bf752e8b2b036443d185979f",
+          "core": "c1",
+          "interpretation": "それぞれの出費を家賃や旅費などの一つの区分に絞り込める",
+          "gloss": "特定の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "53c19dddfe24d531071b93953a837eb2e093eda1b08a4ce23a5e9246cba48cee",
+          "core": "c1",
+          "interpretation": "ほかの鳥と見分ける決め手になる翼の模様を指す",
+          "gloss": "固有の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a/1",
+          "fingerprint": "98b3432e70bb45234217a497555281d23e7bac5c8802057066c4b52379a5f507",
+          "core": "c1",
+          "interpretation": "不具合が起きる範囲を to 以下のモバイル版だけに限る",
+          "gloss": "〜に特有の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2b/1",
+          "fingerprint": "23361b764b32545f23b64428d4583087b923552a6632895e8137b041b4811eb8",
+          "core": "c1",
+          "interpretation": "それぞれの抗体が結合する相手が限られている",
+          "gloss": "特定の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3/1",
+          "fingerprint": "8824665656aa03bcb15c66558e58c699cdca6d63ebf60fea197467f579b88c0f",
+          "core": "c1",
+          "interpretation": "何が起きたかをほかの状況と区別できるほど詳しく話すよう頼む",
+          "gloss": "具体的な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4/1",
+          "fingerprint": "a5c8422b0079f5b08b733d02d65fadb742ce5f09076acf783f6c406baf19e51c",
+          "core": "c1",
+          "interpretation": "属の中でどの種かを区別する部分が specific epithet に当たる",
+          "gloss": "種を示す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5a/1",
+          "fingerprint": "21c7d7f6396c8751a6a251b9a72a2becbedc0bfba286f688e5076951a8da5e2e",
+          "core": "c1",
+          "interpretation": "物質の量による違いを除き、単位質量当たりで温度を一度上げるのに必要な熱量を比べる",
+          "gloss": "単位質量当たりの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5b/1",
+          "fingerprint": "dbb82809045a3b9ec2ef57280fb06283bde1f9ea21fec45bfe5f64e0df682868",
+          "core": "c1",
+          "interpretation": "税額を価格の割合でなく、重さ一キロという決まった量ごとに設定する",
+          "gloss": "従量の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1a/1",
+          "fingerprint": "fbe07c540c32512fe170b058de00847f5669e0433be4b6616d18047162f65cdb",
+          "core": "c1",
+          "interpretation": "学校の過密という特定の問題にぴたりと効く単一の手段はないと述べる",
+          "gloss": "特効策",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b/1",
+          "fingerprint": "15d9752ce370877e2fcf8b332701c0f930b428c0342f963af229389a8da171a0",
+          "core": "c1",
+          "interpretation": "古い文献がマラリアという病気を指定して、それに効く薬を指す呼び名",
+          "gloss": "特効薬",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2a/1",
+          "fingerprint": "36e8d70334da3fe58dc515bc5aebeb1c6e8e1b4bae7a5445714d76e92961a14a",
+          "core": "c1",
+          "interpretation": "耳の形まで一人ひとりの顔を見分けられる点を描き出した",
+          "gloss": "細かな特徴",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2b/1",
+          "fingerprint": "de9acd3c8f7c5f4f64ce862534589c03c324ed9c221ab85b54a816e7969e10cb",
+          "core": "c1",
+          "interpretation": "日付という大枠以外の、個別に決めるべき内容を複数形で示す",
+          "gloss": "具体的な取り決め",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2c/1",
+          "fingerprint": "cf0e47b73f462099e3bee7da63379c3881686f8aa4055bae0b4b5fb2f2484a95",
+          "core": "c1",
+          "interpretation": "窓を発注できるよう、寸法など製品を特定する技術情報が必要だ",
+          "gloss": "詳細仕様",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/combining form/—/1",
+          "fingerprint": "5d031c954e1a0c50210ebb0a2758059ccc11f140b721f2c45b1c5279e27a15c0",
+          "core": "c1",
+          "interpretation": "旅行先の国を一つずつ指定し、その国の事情に合わせた助言を示す",
+          "gloss": "国別の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/to be specific",
+          "fingerprint": "c998cab6efd929526c9b940116bc2c2c9dd03c2be41f0fa3924cb496841786ff",
+          "core": "c1",
+          "interpretation": "必要な椅子を漠然とした追加分から六脚という正確な数に絞り直す",
+          "gloss": "具体的に言えば",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

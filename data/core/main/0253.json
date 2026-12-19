@@ -1,0 +1,726 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:253",
+      "headword": "thin",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/thin",
+        "https://www.merriam-webster.com/dictionary/thin"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "厚みや密度が少ない",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 þynne",
+                "meaning": "細い・まばらな・弱い"
+              }
+            ],
+            "meaning": "厚みや中身が乏しい"
+          },
+          "bridge": "紙なら厚み、集団なら密度、説明なら支える根拠に注目する。何が少ないかは名詞によって変わる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "a3b6412ba7597b8c85f840117c176affb38b44352e11e84c1df9f534a49421a9",
+          "core": "c1",
+          "interpretation": "紙の表から裏までの厚みが小さく、次のページまで透けている",
+          "gloss": "薄い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "13036f8211ee95988cb14c407f2726ed4d2e2f831c7a4a5d975049c959430412",
+          "core": "c1",
+          "interpretation": "長い線を横から見たときの太さが小さい",
+          "gloss": "細い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "5d3658eb02ee519420ee9a6cecd9e7f2e24ed1ffe3ee1ece4a9f884e2e303750",
+          "core": "c1",
+          "interpretation": "木の下では同じ面積に生える草の本数が少ない",
+          "gloss": "まばらな",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3/1",
+          "fingerprint": "b4d472af97f1d2d765050549763b55b6c1c59ee681e36a4234565e00369a73a9",
+          "core": "c1",
+          "interpretation": "猫の体に肉があまり付いておらず、肋骨の形が見える",
+          "gloss": "痩せた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4a/1",
+          "fingerprint": "861e056af3d00b30226b58a4200775e2025ab26a1a7535a6786447a2064b0c2a",
+          "core": "c1",
+          "interpretation": "高地では同じ体積の空気に含まれる酸素の量が少ない",
+          "gloss": "空気が薄い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4b/1",
+          "fingerprint": "7918a4039f4bb395ead0b13fbc21376558cf35aa148310515a5b7755dd2eaabc",
+          "core": "c1",
+          "interpretation": "客席を埋める観客の数が少なく、空きが目立つ",
+          "gloss": "まばらな",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4c/1",
+          "fingerprint": "c0e6861cd22ea1bb76051a14edd516ec7d5f774e839adfb30f6af0e4d230354e",
+          "core": "c1",
+          "interpretation": "その冬に得られる仕事の誘いがわずかだった",
+          "gloss": "少ない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4d/1",
+          "fingerprint": "d045bdadeba357c969da2793610dcd469493400f67f7b478a4c986600598f9a1",
+          "core": "c1",
+          "interpretation": "thin on で数が足りない分野を幼児向けの本に絞る",
+          "gloss": "品ぞろえが乏しい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4e/1",
+          "fingerprint": "cbbaf7935a7a2e4c9e72b762d1dfbeb71fe3eb4900bd56e5dc90f14531067e26",
+          "core": "c1",
+          "interpretation": "売買の注文が少ないため大口注文一つの影響が大きい",
+          "gloss": "取引の少ない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5a/1",
+          "fingerprint": "b6df568769cb5cf6fc689ddb771a77351a9d9a20f5bb83325acb65816e0ce885",
+          "core": "c1",
+          "interpretation": "長く煮ても口にしたときの味の厚みが足りない",
+          "gloss": "味が薄い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5b/1",
+          "fingerprint": "96a09b4586dbb86e6fa683aacde806faf503725c1fc9aedd2f8448232959b0b8",
+          "core": "c1",
+          "interpretation": "作物の成長を支える肥沃な土が乏しい",
+          "gloss": "やせた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/6a/1",
+          "fingerprint": "708f4fe5e810b583a2977f802d840ce1cdf1f346933db3491fdc1947980a8cfe",
+          "core": "c1",
+          "interpretation": "映像と照らすと弁解を支える根拠が薄く感じられた",
+          "gloss": "説得力が弱い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/6b/1",
+          "fingerprint": "fa0e19425bbde14f44e8873282a3cc75966361b82335361b83ea3e93d7e40900",
+          "core": "c1",
+          "interpretation": "劇場を維持する収入がわずかだった年月を指す",
+          "gloss": "苦しい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/7/1",
+          "fingerprint": "4a0f37dec466f3a0d12fab3759df95b2c8998b381f61470e3459b684ec3e9aac",
+          "core": "c1",
+          "interpretation": "笛の音に厚みや力強さがなく細く響く",
+          "gloss": "か細い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/8/1",
+          "fingerprint": "59a5007a9d6615d5c2e5fb90e056429da8247333f8f5bb49e0d1d15d80e4ca28",
+          "core": "c1",
+          "interpretation": "冬の日差しが差し込んでも光の強さが乏しい",
+          "gloss": "弱々しい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/a/1",
+          "fingerprint": "91cf1432d1f96239e864825f0b8e468af6059c9354b3595db9936ab2ca9deaa2",
+          "core": "c1",
+          "interpretation": "革の端から少し削り取り厚みを減らす",
+          "gloss": "薄く削る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/b/1",
+          "fingerprint": "e44f898a445d25b55623c1224bb2aeabbbc1a6ad8b79aa4bb8ed3b0563087990",
+          "core": "c1",
+          "interpretation": "牛乳を足してソースの粘りを減らし流れやすくする",
+          "gloss": "ゆるめる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/c/1",
+          "fingerprint": "4788de886d234840d353f7a832d02b4a0f74545aa154dcd9b8db3ab5cd2ef03f",
+          "core": "c1",
+          "interpretation": "氷が水になって加わりレモネードの濃度が下がる",
+          "gloss": "薄める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/d/1",
+          "fingerprint": "74dc2397f7ed961dbfccc3737465f127078f28bb13c0e55087a15f12708b8d30",
+          "core": "c1",
+          "interpretation": "病気が続き、顔についていた肉が落ちた",
+          "gloss": "ほっそりさせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/e/1",
+          "fingerprint": "4829d6d2190f2534d2c1d7aa9a40304c902ad9bef251c573b312bbf4a0a933ef",
+          "core": "c1",
+          "interpretation": "苗を部分的に抜いて、残した株同士の密度を下げる",
+          "gloss": "間引く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1/1",
+          "fingerprint": "b7cceedc82d14f698718af4b904d4a3dd658d009933e87915b648323684f6120",
+          "core": "c1",
+          "interpretation": "霧の粒がまばらになり少しずつ先が見えるようになる",
+          "gloss": "薄くなる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/2/1",
+          "fingerprint": "df3a5c285b7abf7e318ebf69d53d61a8bcee343fd4219446ca583f9b9b2be9bc",
+          "core": "c1",
+          "interpretation": "高音になるにつれて声の響きから厚みが失われた",
+          "gloss": "細くなる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/—/1",
+          "fingerprint": "fd622686100db630f8fbcbc902b3f5bb18837be45928a2b7fc26f651873ddd2a",
+          "core": "c1",
+          "interpretation": "切った後のタマネギ一枚ごとの厚みを小さくする",
+          "gloss": "薄く",
+          "status": "verified"
+        },
+        {
+          "key": "extra/wear thin",
+          "fingerprint": "ee6f9414e3ce70ed91a2033d245aa41928fa43fbfeec5e8f7d007ebf7c1cb78e",
+          "core": "c1",
+          "interpretation": "待たされるたびに我慢の余力がすり減って薄くなる",
+          "gloss": "尽きかけている",
+          "status": "verified"
+        },
+        {
+          "key": "extra/through thick and thin",
+          "fingerprint": "bf71037077a47097be0e9c6b74329469a224cbe6d9b7e5d243bef58980201763",
+          "core": "c1",
+          "interpretation": "through thick and thin は状況がよくても悪くても一緒にいるという慣用句",
+          "gloss": "どんな時も",
+          "status": "verified"
+        },
+        {
+          "key": "extra/out of thin air",
+          "fingerprint": "ee7ade2e16e0608630fdb14ed4fa15c7cae39b8c5d68446f80e8ac395ff959b6",
+          "core": "c1",
+          "interpretation": "out of thin air は何もない空中から取り出すかのように時間を生み出すたとえ",
+          "gloss": "何もないところから",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:254",
+      "headword": "tight",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/tight",
+        "https://www.merriam-webster.com/dictionary/tight"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "隙間も緩みもない",
+          "origin": {
+            "parts": [
+              {
+                "form": "古ノルド語 þéttr",
+                "meaning": "目が詰まった・水を通さない"
+              }
+            ],
+            "meaning": "密に詰まっている（古英語 -þiht も関係）"
+          },
+          "bridge": "動く余地が少ないと窮屈になる一方、ずれる余地がなければ安定したり息が合ったりする。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "b38445a86505302cbebaf19233d7d05f2ebe772b22bef82ad57991fb9431b8a8",
+          "core": "c1",
+          "interpretation": "織り糸の間に風が通るほどの隙間がない",
+          "gloss": "目の詰まった",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "f15fbb5a29f655d433f0c60f8e73b5af63afbda23ba761badbd7c8eb276d6d1c",
+          "core": "c1",
+          "interpretation": "水の通り道が残らないよう接合部が塞がっている",
+          "gloss": "密閉された",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1c/1",
+          "fingerprint": "7b6398ce109253a5b1c6ae3c1a66d9f480b74a08666a09a1074500b85d21c246",
+          "core": "c1",
+          "interpretation": "生地と体の間に余りがなく、風でばたつかない",
+          "gloss": "体にぴったりした",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1c.also/1",
+          "fingerprint": "7673ff85d267b96c69c5eb3255f25251a4b7860295ca63f3bfe30adc31bc41ee",
+          "core": "c1",
+          "interpretation": "つま先を動かすための横幅に余裕が足りない",
+          "gloss": "窮屈な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1d(1)/1",
+          "fingerprint": "f1feddffce2cfa38fd7050687351ba212bbda7096e5bb60d1533afcedba7f6e3",
+          "core": "c1",
+          "interpretation": "面接が六件も並び予定の合間に空きがほとんどない",
+          "gloss": "ぎっしり詰まった",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1d(2)/1",
+          "fingerprint": "a8985dda7a21166111baba104ee282f28530a78961c092e81d4a2b4c4a38165c",
+          "core": "c1",
+          "interpretation": "全面的に書き直すには金曜までの時間に余裕がない",
+          "gloss": "厳しい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1e/1",
+          "fingerprint": "f4083622d2a370177804ccbf5ded399c9b08b9a5b21424c5dae3f578d36ece52",
+          "core": "c1",
+          "interpretation": "車の周りに動かせる空間が少なく位置を合わせにくい",
+          "gloss": "狭い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1e.also/1",
+          "fingerprint": "a7b4f2fe9a38645502f44f1f0696da26b2b4b5b92c5b17a4f5f288e121d0629e",
+          "core": "c1",
+          "interpretation": "小さな半径で曲がるため進行方向が短い距離で大きく変わる",
+          "gloss": "急な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a/1",
+          "fingerprint": "469b26db7447a3f97038abf5d67bed49ef32cfb52218c6887382a4707270bc82",
+          "core": "c1",
+          "interpretation": "指と手すりの間を緩めず、船が曲がっても手を離さない",
+          "gloss": "しっかりした",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2b(1)/1",
+          "fingerprint": "4c97fdf2d26426e9f576043ba6d4bccc976d3f43fc37a5a3adb78e0f56938456",
+          "core": "c1",
+          "interpretation": "物干し綱にたるみがあるとシーツが地面に届いてしまう",
+          "gloss": "ぴんと張った",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2b(1).also/1",
+          "fingerprint": "32e70dafadaa5e191dad2944dd44f17142e3b2afaf1841a0232f17d022c7a8fc",
+          "core": "c1",
+          "interpretation": "泳ぎ続けたことで筋肉に張りがある",
+          "gloss": "引き締まった",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2b(2)/1",
+          "fingerprint": "4477e3ccbff0e1230815ac5f0bf9ec6515d63c9e4c3d5c608eb3bc494a218480",
+          "core": "c1",
+          "interpretation": "緊張であごの筋肉に力が入り、緩んでいない",
+          "gloss": "こわばった",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3a/1",
+          "fingerprint": "d19675b3a8a8130c1b4ad02b50fb85c89546d071c8155c99380a6a2205dc1a4c",
+          "core": "c1",
+          "interpretation": "運転できる人がほかにおらず、打てる手が限られる",
+          "gloss": "苦境",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3b/1",
+          "fingerprint": "80a8f605ef6d075ef25bf7508da2269eaffaeb239cc74081dffdaa0f95904435",
+          "core": "c1",
+          "interpretation": "収入の見通しが立たず、使えるお金が限られていた",
+          "gloss": "金銭的に余裕がない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3b.also/1",
+          "fingerprint": "8cabb63b540df35a119e19630bb6003c11a1e5051be55b3808d2c400a4be0f9a",
+          "core": "c1",
+          "interpretation": "借りたい人に比べて空き物件が少なく、すぐに埋まる",
+          "gloss": "物件の供給が少ない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3c/1",
+          "fingerprint": "549c30e5ed590bc655be4f2ec8bd3715b62dc7b3f9e16452ae479f217b4d3487",
+          "core": "c1",
+          "interpretation": "お金を手放すのを極端に渋り、わずかな出費も避ける",
+          "gloss": "金離れが悪い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4/1",
+          "fingerprint": "a69e8ad05a63d4fb503e9421dc59986146ca6a5a219b53600ad20ba3b31a0216",
+          "core": "c1",
+          "interpretation": "先頭を争う選手同士の差がほとんど開かない",
+          "gloss": "接戦の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5a/1",
+          "fingerprint": "696c1c658da3db6195419f602fe27acebfcbbb4e3441c6741ce832ccf3934d34",
+          "core": "c1",
+          "interpretation": "警備に侵入を許すような隙がない",
+          "gloss": "厳重な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5b/1",
+          "fingerprint": "b1511c97099fdeb3bf64df642511caed8cf3f23e8295b12fe28432a4b8f1d515",
+          "core": "c1",
+          "interpretation": "余分な言葉がなく、表現が引き締まっている",
+          "gloss": "無駄のない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5c/1",
+          "fingerprint": "d2f0f86728dcc6653fb17de86d2d75dbb3c2860dce4fa458f480291cead58e29",
+          "core": "c1",
+          "interpretation": "練習で演奏者同士のタイミングのずれがなくなった",
+          "gloss": "息がぴったりの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/6/1",
+          "fingerprint": "5085230c530835c37e8f63c1394c3b1ea094a4d25a812005965ec977e6da16fd",
+          "core": "c1",
+          "interpretation": "住む場所に隔たりがあっても心の距離が近い",
+          "gloss": "親密な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/7/1",
+          "fingerprint": "00d65a2145709d8a302db58eec7b39fb11123a56b21ffe03e8a100ec7dfd1524",
+          "core": "c1",
+          "interpretation": "画面の余白を減らして子どもの目に範囲を絞る",
+          "gloss": "大写しの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/8/1",
+          "fingerprint": "3b5785ed88e62b1faf86d3e89e3916c8f157e47737a0fec46b00c88935117993",
+          "core": "c1",
+          "interpretation": "この物語では a little tight が客の酔い具合を示す口語表現",
+          "gloss": "少し酔った",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/1/1",
+          "fingerprint": "ab815956fb513faf99cdf40c719cd1ac0f07e2088b4fb7f3935150c3be100fde",
+          "core": "c1",
+          "interpretation": "乗り物が動き出しても手が緩まないようにつかまる",
+          "gloss": "しっかりと",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/2/1",
+          "fingerprint": "5ac1c294c7870f318df566d0c9f5e484a0d348165790d35d9992be4b457c623b",
+          "core": "c1",
+          "interpretation": "Sleep tight はよく眠ってほしいと願う就寝時の決まり文句",
+          "gloss": "ぐっすり",
+          "status": "verified"
+        },
+        {
+          "key": "extra/sit tight",
+          "fingerprint": "6f81b459f6bf03d9f63f8c767ce2d2016a452eba1a508702c33c7f46f5ba2eb6",
+          "core": "c1",
+          "interpretation": "sit tight で部屋の確認が済むまで今の場所から動かないよう伝える",
+          "gloss": "そのまま待つ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/on a tight budget",
+          "fingerprint": "5cf8504394c109bef0c316972c495a6bed7dee13c8e17f0817c6611b55d010b3",
+          "core": "c1",
+          "interpretation": "家具に使える額に余裕がほとんどない",
+          "gloss": "限られた予算",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:255",
+      "headword": "loose",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/loose",
+        "https://www.merriam-webster.com/dictionary/loose"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "縛りが緩んで動ける",
+          "origin": {
+            "parts": [
+              {
+                "form": "古ノルド語 lauss",
+                "meaning": "固定されない・自由な"
+              }
+            ],
+            "meaning": "束縛や固定がない"
+          },
+          "bridge": "しっかり留められていなければ動く余地ができる。言葉や行動では制約の弱さとして表れる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "84c2c8ec499f109e1f4db7f5eba4bcc7213f75887f82e13315c55b4e77e9c17f",
+          "core": "c1",
+          "interpretation": "床板を支える固定が弱く、足を載せると動いて音がする",
+          "gloss": "がたつく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b(1)/1",
+          "fingerprint": "532ca2dc53aaff1c8d1cdfe5e76ed22047c80665670d8c5df5d78987399dca1e",
+          "core": "c1",
+          "interpretation": "come がねじの締まった状態から固定の弱い状態への変化を示す",
+          "gloss": "緩む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b(2)/1",
+          "fingerprint": "834ed96f9f28f8e53e5434994583e652c1e1b7da58b88488569c3c36a06f9388",
+          "core": "c1",
+          "interpretation": "関節に動ける余地があるため腕が自由に揺れる",
+          "gloss": "遊びのある",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1c/1",
+          "fingerprint": "8557dd14488db2ed06d5c882a91d598fe5e383d1a6db387566b36d9dde92fcb5",
+          "core": "c1",
+          "interpretation": "乾いたせきに対して、たんが動いて出るようになったせきをいう",
+          "gloss": "たんの絡む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1d/1",
+          "fingerprint": "e2ca5338717854d02fb856b2d7ed0aca58018c06a43279c99c2faf2d4a75f1c8",
+          "core": "c1",
+          "interpretation": "シャツが体に密着せず肌との間に空間がある",
+          "gloss": "ゆったりした",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a/1",
+          "fingerprint": "456fff73e0ae3f12fb79dc7ed1c02c6e83aef53f8a9c40e56001c9de4adfb323",
+          "core": "c1",
+          "interpretation": "ヤギを留めていたものが外れ自由に歩けるようになった",
+          "gloss": "逃げ出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2b/1",
+          "fingerprint": "b6d8c266532ecbb92dbbad53a79c160297b1095b474704a099271f7ecc9b8bfe",
+          "core": "c1",
+          "interpretation": "小銭が財布などにまとまらず、かばんの中に散らばっていた",
+          "gloss": "ばらの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3a/1",
+          "fingerprint": "5c0cef309b9430014894e29f3827b2ae7ec9129ecfafbc31621f2bc3046da45a",
+          "core": "c1",
+          "interpretation": "砂粒同士の結びつきが弱く足の重みでずれる",
+          "gloss": "固まっていない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3b/1",
+          "fingerprint": "b7f7da8650f1589b4fed97d47cb75aad3a285e3a8d19cbf97a9634650013ad10",
+          "core": "c1",
+          "interpretation": "便が固い形にまとまっているかどうかを尋ねている",
+          "gloss": "軟らかい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4a/1",
+          "fingerprint": "c010df7fe1a2b3770952ce3aa10c7a6ec1369a28aa2f746f6d6427965e24b71b",
+          "core": "c1",
+          "interpretation": "話してよい範囲の歯止めが利かず、奇襲の計画を漏らした",
+          "gloss": "口が軽い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4b/1",
+          "fingerprint": "71a0d5ead3e063ccb18c4b933d7dc33d5f4157ae99ebd8183f642d8963f46935",
+          "core": "c1",
+          "interpretation": "町の人々が女性の行動を規範に縛られていないと非難する偏見を含む呼び名",
+          "gloss": "ふしだらな",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4c/1",
+          "fingerprint": "afd679e82c34efc4637fc86ce9c99598f05ffe57126817009087106360c9ba91",
+          "core": "c1",
+          "interpretation": "loose bowels は便がゆるい状態を腸の具合として表す",
+          "gloss": "下痢",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5a/1",
+          "fingerprint": "d2f0027011b0130a9102f1a854ce2265211bc7cfcd3ebdfa363e6a5fdce3c3f8",
+          "core": "c1",
+          "interpretation": "チェーンに張りが足りず、歯から外れやすくなっている",
+          "gloss": "たるんだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5b/1",
+          "fingerprint": "a9a70ea7c6f9092f2db49c18c147c9442cd82ebb648964a2282f216c8786951e",
+          "core": "c1",
+          "interpretation": "手首の筋肉を固めず自由に動かせるようにする",
+          "gloss": "力を抜いた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/6a/1",
+          "fingerprint": "4422d4ba2c6d3e35bd475fab6206d7b88aac433d48267c031a706a222a13da22",
+          "core": "c1",
+          "interpretation": "家という言葉の定義を緩めて小屋まで範囲に入れている",
+          "gloss": "大ざっぱな",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/6b/1",
+          "fingerprint": "4ab21d60b1a91447421c890f5692fc198990ab51a15d5cffc8619aa930f3f58a",
+          "core": "c1",
+          "interpretation": "映画の筋が原作の神話に細部まで縛られていない",
+          "gloss": "自由な翻案の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/7/1",
+          "fingerprint": "afcc36358cccfc740272302525086c38fdf205bdf254ab40980a4d10ad155525",
+          "core": "c1",
+          "interpretation": "ボールが選手の支配を離れて誰でも取れる状態になった",
+          "gloss": "どちらのものでもない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1a/1",
+          "fingerprint": "bdd9e39b935d52cbcf1e62fb2eb44f935de785b61ac4f9e3ee70cdbdf0b10e4c",
+          "core": "c1",
+          "interpretation": "飼育係が鳥を閉じ込めていた場所から空へ出す",
+          "gloss": "放つ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1b/1",
+          "fingerprint": "40c40351796d0a870ad6e1f1792526a6860d9be01556172ac52554d4c4b72300",
+          "core": "c1",
+          "interpretation": "囚人を動けなくしていた鎖を外して自由にする",
+          "gloss": "解放する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "bf21c43f682ea9f197ef259ee9e6bb38af6164fcbdb1790e084ccb28a7a54f1c",
+          "core": "c1",
+          "interpretation": "結び目を締めている部分を歯で緩めて外す",
+          "gloss": "ほどく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3/1",
+          "fingerprint": "7f8ae3ce6f12a1e2d67cdad7bc71fbf8c22011b801b9a649a74e65827ec5bcd0",
+          "core": "c1",
+          "interpretation": "船をつなぎ留めていたものから離し、動けるようにする",
+          "gloss": "もやいを解く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/4/1",
+          "fingerprint": "4e1790f8f380144fa8f185ae3e665db02f2fbc890b9f8b3792439c2626c7b9c4",
+          "core": "c1",
+          "interpretation": "弓に引き留めていた矢を離して的へ飛ばす",
+          "gloss": "放つ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/5/1",
+          "fingerprint": "f244abfd1c1fe09b769a818138950c242991eede42267f1dc09b712c340f36a6",
+          "core": "c1",
+          "interpretation": "腕をつかむ手に込めていた力を徐々に弱める",
+          "gloss": "緩める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/—/1",
+          "fingerprint": "4e6be5890bbee1eda06b65f4efd834d335a78114ca9df6bd8b841f4dd7d40177",
+          "core": "c1",
+          "interpretation": "射手が弓を引いた後なので、目的語がなくても離すものが分かる",
+          "gloss": "矢を射る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/—/1",
+          "fingerprint": "5a4d86d67e75e99e48774b1daca3a62bdfb2f25c3505eb42129bb2ddb7130791",
+          "core": "c1",
+          "interpretation": "髪を結んで固定せず自然に垂らした状態で写真を撮った",
+          "gloss": "髪を下ろして",
+          "status": "verified"
+        },
+        {
+          "key": "extra/tie up loose ends",
+          "fingerprint": "d5da20f8df038052c2fe20fff4c3cfa7b9868fb46b94c3e2ae89c1523a6f0450",
+          "core": "c1",
+          "interpretation": "結ばれずに残った糸の端のような細かな仕事を tie up で片づける",
+          "gloss": "未処理の事柄",
+          "status": "verified"
+        },
+        {
+          "key": "extra/on the loose",
+          "fingerprint": "ee2e775c5a363b841100bfcaf010934834707f6085748096e209241e922963e8",
+          "core": "c1",
+          "interpretation": "飼い主の管理を離れて近所を自由に動いている",
+          "gloss": "逃げ回っている",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}
