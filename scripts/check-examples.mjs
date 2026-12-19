@@ -47,6 +47,8 @@ for(const file of files){
  if(part>1)assert(keys.has(label+'/'+(part-1)),label);
  const k=label+'/'+part;
  assert(!keys.has(k),k); keys.add(k);
+ if('exampleStatus' in s) assert(s.exampleStatus==='draft'&&w.status==='draft'&&!('omitted' in s),w.id);
+ if('usageNote' in s) assert(typeof s.usageNote==='string'&&s.usageNote.trim(),w.id);
  if('omitted' in s){assert(typeof s.omitted==='string'&&s.omitted.trim()&&!('en' in s)&&!('ja' in s),w.id);continue}
  pair(s);
  }
