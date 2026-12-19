@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1770 保存済み。次は 1771。残り 530 語。Basic 0/716。未制作計 1246 語。
-Standard 全保存分の辞書対応 16392、補完 2726、計 19118 組。省略 1731。verified 1290 語、draft 480 語。
+Standard 1–1790 保存済み。次は 1791。残り 510 語。Basic 0/716。未制作計 1226 語。
+Standard 全保存分の辞書対応 16504、補完 2746、計 19250 組。省略 1738。verified 1306 語、draft 484 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -487,3 +487,7 @@ Standard 全保存分の辞書対応 16392、補完 2726、計 19118 組。省�
 - 1766 fabric 2および3aの建築文脈を再確認
 - 1767 mill 名詞7a・第3項の表記と自動詞2の使用域を再確認
 - 1769 competent 1と3の区別を再確認
+- 1781 haunt 自動詞2の前置詞と自然な用例を再確認
+- 1784 flaw 自動詞と第3項の気象語義の使用域を確認
+- 1786 trait 2a・2bの現代での用例と自然さを再確認
+- 1788 parallel 形容詞2aと3b・他動詞3の実例と語法を再確認
