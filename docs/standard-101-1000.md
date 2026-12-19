@@ -1,8 +1,8 @@
 # REAP 例文制作進捗
 
 Standard 2300/2300 語。辞書対応 19399、補完 3187、計 22586 組。省略 2025。verified 1708 語、draft 592 語。
-Basic 189/716 語。辞書対応 4076、補完 2057、計 6133 組。省略 421。verified 101 語、draft 88 語。
-合計 2489 語、28719 組。未制作 527 語。次は Basic 190。
+Basic 193/716 語。辞書対応 4193、補完 2089、計 6282 組。省略 438。verified 102 語、draft 91 語。
+合計 2493 語、28868 組。未制作 523 語。次は Basic 194。
 状態はJSONの集計。全語義の再照合は未完了。構造検査は node scripts/check-examples.mjs data/examples/{main,basic}/*.json （両冊完成時は --complete を追加）。
 
 ## 再確認する語義（Standard）
@@ -690,3 +690,6 @@ Basic 189/716 語。辞書対応 4076、補完 2057、計 6133 組。省略 421�
 - basic:185 friend vt1の現代性、1bの知人と友人の近さを確認
 - basic:187 large 形容詞2cと3の自然さを確認
 - basic:188 business 5b・8a・8bの使用域、6の創作物としての語義を再確認
+- basic:190 open 形容詞15a、vi5とopen up、名詞1・2b、独立定義のない副詞の扱いを確認
+- basic:191 word 名詞9の現代性、12と婉曲用法の会話表記を確認
+- basic:192 market viのto marketが名詞句とも読めるため再検討
