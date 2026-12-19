@@ -1,0 +1,658 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:1208",
+      "headword": "will",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/will",
+        "https://www.merriam-webster.com/dictionary/will"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "そうしようと心が向く",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 willan",
+                "meaning": "望む、進んでする"
+              }
+            ],
+            "meaning": "そうしたいと望む"
+          },
+          "bridge": "主語の意向や、何かを実現しようとする心の働きを捉える。"
+        },
+        {
+          "id": "c2",
+          "image": "そうなると見込む",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 willan",
+                "meaning": "〜するつもりだ、〜しがちだ"
+              }
+            ],
+            "meaning": "しようとする、そうなる見込みがある"
+          },
+          "bridge": "古英語ですでに未来を表す助動詞の用法が発達し始めた。話し手の見通しを表すときは、主語の意思も未来の時点も必須ではない。"
+        },
+        {
+          "id": "c3",
+          "image": "死後にどうするか意思を残す",
+          "origin": {
+            "parts": [
+              {
+                "form": "英語 will",
+                "meaning": "意思、遺言"
+              }
+            ],
+            "meaning": "死後の処分についての意思"
+          },
+          "bridge": "本人の意思を死後にも反映させるための指示や文書に注目する。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/auxiliary/1/1",
+          "fingerprint": "68c53e220f71f71839b1507a33b4df621d0c149c45643be6ec623ec04225e574",
+          "core": "c2",
+          "interpretation": "今夜の時刻表から最終バスが出る時刻を述べる",
+          "gloss": "〜する予定だ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary/2/1",
+          "fingerprint": "619177f7fcca9445ec421f4cd6eb4db27b448a19960af7c6b5af9eb65b4db1ed",
+          "core": "c1",
+          "interpretation": "役割分担を提案し重い方を自分から引き受ける",
+          "gloss": "私が〜するよ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary/3/1",
+          "fingerprint": "9c1b5288c4ab74f438623e3ac31046e2a8ad40338bc93ac42533ffb1d26afc81",
+          "core": "c2",
+          "interpretation": "話し手が鍵を返すことをすでに決まった行動として相手に言い渡す",
+          "gloss": "必ず〜しなさい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary/4/1",
+          "fingerprint": "4b7d5bd474b769d18a6b481cb6dc34dd13d065ec4dbed67f3855e2f5f98900c9",
+          "core": "c2",
+          "interpretation": "雨の午後という条件でいつも予想できる過ごし方を描く",
+          "gloss": "よく〜する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary/5/1",
+          "fingerprint": "060984342e78b3b9bbc8a5f61bf6560bf63786b9f2769ffc908e6613d74308c9",
+          "core": "c2",
+          "interpretation": "配達予定を根拠に、今ドアの所にいる人を推測する",
+          "gloss": "〜だろう",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary/6a/1",
+          "fingerprint": "6198a90dc446b0bb277eb2c94373505bd4bf98610c2100d450a933ebbfc1c28b",
+          "core": "c2",
+          "interpretation": "よくできた計画にも起こり得る一般的な成り行きを述べる",
+          "gloss": "〜することもあるものだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary/6b/1",
+          "fingerprint": "dada8fae3bfa1353b33c50a2164b43b37f63cd6780b596a367f882865e1e1d42",
+          "core": "c1",
+          "interpretation": "何度注意されても本人がそうし続ける頑固さを強調する",
+          "gloss": "どうしても〜する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary/7/1",
+          "fingerprint": "94fa30baf1b375ed9ba2404025f446ee985ec888b3d59f0c5ec4041139b20435",
+          "core": "c2",
+          "interpretation": "大きさから見込める収容量を述べ、実際に詰める予定までは示さない",
+          "gloss": "〜だけ入る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/—/1",
+          "fingerprint": "3546ffadfcab941a652498100c5e30dec09ee6f0aacc7c49c9f3878d998c6e7f",
+          "core": "c1",
+          "interpretation": "what you will でメニューの中から本人が望むものを自由に選ばせる",
+          "gloss": "望むもの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/—/1",
+          "fingerprint": "d360e924f185c031ca1979544daaae47a4b7cf230267ac563867dcd39ce9ed33",
+          "core": "c1",
+          "interpretation": "if you will で今帰るかどうかを本人の希望に任せる",
+          "gloss": "お望みなら",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "595d09904b256ef4c451904b3e5cdb9fabaab7e33f112ee7999f034cedb7a864",
+          "core": "c3",
+          "interpretation": "死後に望む処分を書き残した文書を一通と数える",
+          "gloss": "遺言書",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2a/1",
+          "fingerprint": "c13b4255a00f46da49f9fafcce6a5af70ea262e6644319abe8334c3fd9250121",
+          "core": "c1",
+          "interpretation": "運動しようと気持ちが向くことが欠けている",
+          "gloss": "やる気",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2b/1",
+          "fingerprint": "d6b887997b2c67782b0543495119ccf150e05f5a17a5c8c57a3f56699d3c7808",
+          "core": "c1",
+          "interpretation": "to live が困難の中でも保ち続ける望みの内容だ",
+          "gloss": "生きる意志",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2c/1",
+          "fingerprint": "55292d13e6d28eef05225a4528011b59a8a3a1bb23f9a6aa989bcd1613727d27",
+          "core": "c1",
+          "interpretation": "of her own free will で外から強いられず自分で来ると決めたと示す",
+          "gloss": "自分の自由意思で",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3/1",
+          "fingerprint": "e9f3d79955d457e3dbac37899331d1f2a2f3da80a5232f9bd1de498233b40d6a",
+          "core": "c1",
+          "interpretation": "手を挙げる動作を意識的な選択が生み出したと見る",
+          "gloss": "意志",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4a/1",
+          "fingerprint": "2692abaf348877e2e85889b72dc985d8a2dd6b71f57c40db4b53bb6162f69b96",
+          "core": "c1",
+          "interpretation": "何をするかを決める心の働きを物事を理解する働きと区別する",
+          "gloss": "意志の働き",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4b/1",
+          "fingerprint": "3cc81b80101183d63cd2b9fade32e5d01c5dcfbb7f1b86f3b1bd87c626eb1940",
+          "core": "c1",
+          "interpretation": "手段があっても実行しようという政治の側の決意がない",
+          "gloss": "実行する意思",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4c/1",
+          "fingerprint": "1ead63e3ea147289dc5116dad1ede27fa3168cd446314296a6fe4de1ea82aaed",
+          "core": "c1",
+          "interpretation": "投票に示された人々の望みを一つにまとめる",
+          "gloss": "民意",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/5/1",
+          "fingerprint": "56fab48b99058789db924f2f04abd9352b429463deeecf8f81e76375f5463b9b",
+          "core": "c1",
+          "interpretation": "口を挟みたい衝動を抑えるために心の力を使い切る",
+          "gloss": "意志力",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/6a/1",
+          "fingerprint": "3135eaf42d51fe1669f0d718872bf7977bcd36f7ca48f74b2bebb480b05469df",
+          "core": "c1",
+          "interpretation": "門を開けておきたいという支配者の望みを that 節で示す",
+          "gloss": "意向",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/1a/1",
+          "fingerprint": "ab9c9694b1d95b449d291970719778d7aa71c243d7b8b17af7113765d86f39d7",
+          "core": "c1",
+          "interpretation": "away で強く念じた結果として痛みが去る様子を示す",
+          "gloss": "意志の力で消す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/1a.also/1",
+          "fingerprint": "2282d567fe589bbf24af2195d6a5e955669862a3af90c035eb1962902e6f264f",
+          "core": "c1",
+          "interpretation": "電話が鳴るよう強く願うが実現したかは述べていない",
+          "gloss": "〜するように念じる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/1b/1",
+          "fingerprint": "b4683c68f0c54a2f4e3cb97b90b29fa9bcfec4f7f27a2f1dcd3cbf58e219ce0e",
+          "core": "c1",
+          "interpretation": "否定とともに近所の人に害が及ぶことを望んだことはないと示す",
+          "gloss": "望む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/1c/1",
+          "fingerprint": "7c310b82ffbac36dbedf3bce69712e5dcae9aca9ab96794c536dec54fb726019",
+          "core": "c1",
+          "interpretation": "村人が干ばつを神々の意向で起きた出来事と見る",
+          "gloss": "意志によって定める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/1d/1",
+          "fingerprint": "50ce029704296a5203ed80297c2a6173a0ed5e0b2a0e1245da0487123d301f01",
+          "core": "c1",
+          "interpretation": "ourselves が意志を向ける対象で、自分の信念まで選べるかを問う",
+          "gloss": "意志の力で自分に〜させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/2a/1",
+          "fingerprint": "94d482c9c5681ace748370bdd37ac39f7c71154065aa3ee917ea726126e07c4d",
+          "core": "c3",
+          "interpretation": "地図の所蔵品を死後に誰に渡すかを to で示す",
+          "gloss": "遺贈する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/2b/1",
+          "fingerprint": "f02b4c7746fa97c485d441a76696c106bc8e1ebb4f3620279809f07cd3fd0b48",
+          "core": "c3",
+          "interpretation": "家を一族に残すという死後の取り決めを that 節で伝える",
+          "gloss": "遺言で指示する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vi/1/1",
+          "fingerprint": "8d359c3ea514d9609905104fb63e6df129343b3a746e2b7d4938abfce68625fb",
+          "core": "c1",
+          "interpretation": "何を選ぶかを自分で自由に決められるかという問いだ",
+          "gloss": "意志を働かせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vi/2/1",
+          "fingerprint": "79fbfcb88883762e30eabb170b4cb225ed9d6bfa07798f8a8e28cbbe9abbaea2",
+          "core": "c1",
+          "interpretation": "as you will で午後の過ごし方を自分の望みに合わせてよいとする",
+          "gloss": "好きなように",
+          "status": "verified"
+        },
+        {
+          "key": "extra/will you ...?",
+          "fingerprint": "89c7f492e23cbd795ad89bb5859dc60832ab0b430a675e4d42629506ea5a2e8e",
+          "core": "c1",
+          "interpretation": "相手にドアを支える意思があるかを尋ねる形で頼む",
+          "gloss": "〜してくれますか",
+          "status": "verified"
+        },
+        {
+          "key": "extra/won't (refusal)",
+          "fingerprint": "9c6a5ba39fd7f9a53715b5cf984d7dcab137a666c12ad536547ff0d6856bb997",
+          "core": "c1",
+          "interpretation": "二度頼んでも話す意思を示さない拒否を表す",
+          "gloss": "どうしても〜してくれない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/won't (inanimate subject)",
+          "fingerprint": "5ad9ea20d6a7e246634d22f8e09a60f67a935c1b0f162f6f93c8e0b3b90057ff",
+          "core": "c2",
+          "interpretation": "開けようと繰り返し働きかけても期待した動きが起こらない",
+          "gloss": "どうしても〜しない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/if you will (willingness)",
+          "fingerprint": "b2279a5d2b742a1ddb8048934ac4c44c73ab9307a96b9464e269f9fbd95896e0",
+          "core": "c1",
+          "interpretation": "if 節で待つことへの相手の同意を条件にしている",
+          "gloss": "〜してくださるなら",
+          "status": "verified"
+        },
+        {
+          "key": "extra/if you will (parenthetical)",
+          "fingerprint": "671cb9ee6cc6123012482b986d9b5a3dd7db1fa58e553be8374d93c5dab6ba52",
+          "core": "c1",
+          "interpretation": "if you will でこの比喩的な言い方を受け入れてもらえるならと断る",
+          "gloss": "いわば",
+          "status": "verified"
+        },
+        {
+          "key": "extra/will be doing",
+          "fingerprint": "27bbf6969beb6a0872b0bb06ced45a40a7d40c5200fe32f764ec829bcc5e7d17",
+          "core": "c2",
+          "interpretation": "明日の今頃という時点で飛行が進行中だと見込む",
+          "gloss": "〜しているだろう",
+          "status": "verified"
+        },
+        {
+          "key": "extra/will have done",
+          "fingerprint": "bbff8a2deaaa8be4b93eb045b9fc2a3ceaacc705f0c55accc2ba409cca5155da",
+          "core": "c2",
+          "interpretation": "相手が帰宅する時点までに調理が完了していると見込む",
+          "gloss": "〜し終えているだろう",
+          "status": "verified"
+        },
+        {
+          "key": "extra/at will",
+          "fingerprint": "385fc4e37e9ddd65e24ac5e941b039e22054c3042951ec88fdcdb0f8c2adf981",
+          "core": "c1",
+          "interpretation": "at will で変えたいと思ったときに自由に色を変えられると示す",
+          "gloss": "意のままに",
+          "status": "verified"
+        },
+        {
+          "key": "extra/against one's will",
+          "fingerprint": "fb03a36fde293dd6c46f63924c74b645ca5ec61c4ba92265812c92a7c155311b",
+          "core": "c1",
+          "interpretation": "against が異動の決定と本人の望みが逆向きだと示す",
+          "gloss": "本人の意思に反して",
+          "status": "verified"
+        },
+        {
+          "key": "extra/where there's a will, there's a way",
+          "fingerprint": "ee75c8142c6fa7b22b4c5d4056c5f716045218984b71dc59fe5c48fb292d7b77",
+          "core": "c1",
+          "interpretation": "実現しようとする強い気持ちがあれば方法も見つかると励ます",
+          "gloss": "意志あるところに道は開ける",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1209",
+      "headword": "option",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/option",
+        "https://www.merriam-webster.com/dictionary/option"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "選んでもよいという余地",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 optare",
+                "meaning": "望む、選ぶ"
+              },
+              {
+                "form": "-ion",
+                "meaning": "行為"
+              }
+            ],
+            "meaning": "自由に選ぶこと"
+          },
+          "bridge": "選ぶ行為、選べる権利、選べる対象のどれに焦点があるかを見る。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "8cacb22480c39ea61a33a146594f172830b9098ec32188ffed2f743371cd94ac",
+          "core": "c1",
+          "interpretation": "二案のうちどちらかに決める一回の行為を指す",
+          "gloss": "選択",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "f64c056e5ed21ca1590d16c4e4c4e303ba81329f83323ac2ab46ce3db2154479",
+          "core": "c1",
+          "interpretation": "オンライン受験を選んでもよいという自由が各学生にある",
+          "gloss": "〜する選択肢",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "9474be7754ef5328582a5fc8526986265aed5d5029a3130957b96982ac8f5878",
+          "core": "c1",
+          "interpretation": "三十日の間は借り手の判断で更新を選べる",
+          "gloss": "選択権",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2c/1",
+          "fingerprint": "f35dd27b1220670cc275b09ca97b902c71f045f629db27b436b52a313dfd1965",
+          "core": "c1",
+          "interpretation": "あらかじめ決まった条件で自社株を買うか選べる権利をいう",
+          "gloss": "ストックオプション",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2c.also/1",
+          "fingerprint": "660fee6d53a4ce8e9a586472b59a030609d9fb88e834e6acb24d39f92b227a4e",
+          "core": "c1",
+          "interpretation": "exercise で確保していた権利を実際に使って購入を選ぶ",
+          "gloss": "購入選択権",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "cc547d714f6688c88e319318c7c01aa5730566cd4c9a3f931387b39a21f5ad68",
+          "core": "c1",
+          "interpretation": "可能な対応を比べ、朝を待つ案が安全だと見る",
+          "gloss": "選択肢",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/1",
+          "fingerprint": "f68df448e0ff7e055f228f1ed91ce5db85d8bf59f774c6d16e082ddb5b06e0ab",
+          "core": "c1",
+          "interpretation": "購入時に希望すれば選べる装備だ",
+          "gloss": "追加装備",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1/1",
+          "fingerprint": "7a300c6ce3deee032374943acd641aceb3969872a430c3d250967952c6ae950b",
+          "core": "c1",
+          "interpretation": "土地そのものの購入に先立って買うか決められる権利を押さえる",
+          "gloss": "購入権を取得する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "d3306a71bfdaae763ea201c70ae463c4e2b6201bbf42c28064a979c04bb976eb",
+          "core": "c1",
+          "interpretation": "小説を映画にする権利の取得を一定期間優先して決められるようにする",
+          "gloss": "映画化の優先権を取得する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have no option but to",
+          "fingerprint": "f455f0ed9a82e2a5a679147716089bfa4977f5cfe6eeb89c0b373f4a52c173f8",
+          "core": "c1",
+          "interpretation": "no option but to で中止以外を選べる余地がないと示す",
+          "gloss": "〜するしかない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/keep one's options open",
+          "fingerprint": "0ef0877aa30e2efc6a88af5a53cca001278b64c4bd08047859fb76f21e918278",
+          "core": "c1",
+          "interpretation": "複数校に出願して後で選べる道を閉ざさないようにする",
+          "gloss": "選択肢を残す",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1210",
+      "headword": "prospect",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/prospect",
+        "https://www.merriam-webster.com/dictionary/prospect"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "前方を見渡して先を見通す",
+          "origin": {
+            "parts": [
+              {
+                "form": "pro-",
+                "meaning": "前へ"
+              },
+              {
+                "form": "spect（specere）",
+                "meaning": "見る"
+              }
+            ],
+            "meaning": "前方を見渡す"
+          },
+          "bridge": "目に入る景色から、将来見込まれる出来事や有望な人・場所に視点を移す。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "f005bc83cbc26329f9036b07fb1b76cc906bffca8dada7669ee5ca278393a4e0",
+          "core": "c1",
+          "interpretation": "家から見渡せる方向が南なので日が差し込む",
+          "gloss": "向き",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a(1)/1",
+          "fingerprint": "4cefead1f90cf3a9ddbb1e448c67d26964a877c06d37b5a663e6af25fc5de586",
+          "core": "c1",
+          "interpretation": "塔の上から谷全体を見渡せる",
+          "gloss": "眺望",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a(2)/1",
+          "fingerprint": "60335ae22e286b1ad86aaf6f44ab8f3c2b8ec4e777cd815adaf99f2d6d563c62",
+          "core": "c1",
+          "interpretation": "分野の全体像を高い所から見渡すように示す",
+          "gloss": "概観",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "defd6e7fdf3caea216f0eb9c2cb5f05ca028caa29cbc7bb3716655cfcc809bf0",
+          "core": "c1",
+          "interpretation": "画家が景色を見渡すために選ぶ地点を指す",
+          "gloss": "見晴らしのよい場所",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2c/1",
+          "fingerprint": "df0bb8589644ff4700ee60b7da51f3ce14bf53ebd15de3a4aa14d585846dd3a6",
+          "core": "c1",
+          "interpretation": "町に入って目の前に広がったのは無人の工場群だ",
+          "gloss": "光景",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4a/1",
+          "fingerprint": "c962c40a50a51dc1808b94fb3104134b09e2962f4bd395097faa6f6fc88426d4",
+          "core": "c1",
+          "interpretation": "大勢の前で話す先の場面が浮かんで震える",
+          "gloss": "〜することを思うと",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4b/1",
+          "fingerprint": "b4d64764e6c3d64eb80bc314b176399ce20cb989eb7b23dee82e1c1b02a17ce8",
+          "core": "c1",
+          "interpretation": "退職後の暮らしがどうなるかを明るい絵のように示す",
+          "gloss": "将来像",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4c/1",
+          "fingerprint": "61023b54c67998ee0d9b37be7c350c82049ed32ebfc9ed95af5cc5b281c7139d",
+          "core": "c1",
+          "interpretation": "早く回復する未来がほとんど見えない",
+          "gloss": "見込み",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4d(1)/1",
+          "fingerprint": "2c6669cbf4bbbe1acd9758b59cbbf992250fe875d82fb03fc36c40c504525cbc",
+          "core": "c1",
+          "interpretation": "青年が将来どれほど成功しそうかを親が評価している",
+          "gloss": "将来性",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4d(2)/1",
+          "fingerprint": "ed9b9b559c21a53a01bc99c2f7731a426b96dd544b7e0f2ddac86218e5246544",
+          "core": "c1",
+          "interpretation": "語学力が加わり仕事に就ける可能性が高まる",
+          "gloss": "就職の見通し",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5/1",
+          "fingerprint": "ccf6c0bb16f57c27abff9f1e34d82796060613e0dcb93c9338699f67fc99d636",
+          "core": "c1",
+          "interpretation": "銅が採れると見込んで調べる場所をいう",
+          "gloss": "有望な鉱区",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6a/1",
+          "fingerprint": "3951ea7b8ae9534a9bf8eadc9d5629167e107c72445e5280e4f60d39d2a6e91c",
+          "core": "c1",
+          "interpretation": "今後顧客になりそうな人を数える",
+          "gloss": "見込み客",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6b/1",
+          "fingerprint": "27e8bdb6a8e6dc3c0a75a6339d5f3a7bce60107a898eaf1d67c4b0efeacd0fd1",
+          "core": "c1",
+          "interpretation": "若い選手の先の活躍が大きく期待されている",
+          "gloss": "有望な選手",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/—/1",
+          "fingerprint": "abfc20b492bddd2869877d0bd3c29e8d25f87a19927af53c3f66be28fbfecaf2",
+          "core": "c1",
+          "interpretation": "for の後の金が採れそうな場所を探す",
+          "gloss": "探鉱する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/—/1",
+          "fingerprint": "d0d42d015436edcd7feb6f99f2e7d9b957706b10d517651356c0bebd720b499e",
+          "core": "c1",
+          "interpretation": "調べる地域を目的語に置き、銀が見つかる見込みを探る",
+          "gloss": "探査する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/—.broadly/1",
+          "fingerprint": "5019e80e491d79e8b31c6cf623e557eb786e31676cfa41aa0ddc394e8c92d765",
+          "core": "c1",
+          "interpretation": "鉱石を探すように記録保管所で未発見の航海記を探す",
+          "gloss": "探し回る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in prospect",
+          "fingerprint": "156354fc73cf4eef6bef96e48ee9918c40a812934f946db3efed2bd09bf5596c",
+          "core": "c1",
+          "interpretation": "連休がすぐ先に見えていることを in prospect で示す",
+          "gloss": "〜を間近に控えて",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}
