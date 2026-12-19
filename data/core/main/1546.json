@@ -1,0 +1,454 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:1546",
+      "headword": "margin",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/margin",
+        "https://www.merriam-webster.com/dictionary/margin"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "境目とそこまでの幅",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 margo",
+                "meaning": "縁・境界"
+              }
+            ],
+            "meaning": "ものの縁"
+          },
+          "bridge": "端そのものと、ある基準から端までに残る幅の両方を思い描く。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "793136e72be881f8798b18a2184681364a75c61c5ba1c94655e7f95de54af7ff",
+          "core": "c1",
+          "interpretation": "本文の端と紙の端の間に書き込める空間が残る",
+          "gloss": "余白",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "e7b8856990aeaf1b8272b8932450c635db35f3a6970278bdad83ce5e3dfa23d2",
+          "core": "c1",
+          "interpretation": "湖の水と陸が接する縁にアシが生える",
+          "gloss": "ほとり",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "13d5e6c76e44a72c278796327b2ce57c5be7cc34572e32cb2a2b93f8cccac248",
+          "core": "c1",
+          "interpretation": "予定時刻までに渋滞で失ってもよい時間を確保する",
+          "gloss": "余裕",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b(1)/1",
+          "fingerprint": "967199f27af3f7b19d89b54c6a794cf9e96c76f7d13b4bf96933646f24246e36",
+          "core": "c1",
+          "interpretation": "これ以上乏しくなると暮らしが成り立たない境目にいる",
+          "gloss": "ぎりぎりの線",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3c/1",
+          "fingerprint": "62b02b3e6433b3bb9481b7703c21b753fb4b580df013d848b14c5f0556ae2c49",
+          "core": "c1",
+          "interpretation": "社会の中心から離れ、声が届きにくい立場を外縁に重ねる",
+          "gloss": "周縁",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4a/1",
+          "fingerprint": "e678df254b7d5d872a89a7e123cb540f28b33aa4309c678c07fcf437238aa73f",
+          "core": "c1",
+          "interpretation": "売値から仕入れ値を引いて手元に残る幅が狭い",
+          "gloss": "利幅",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4c(1)/1",
+          "fingerprint": "ebd5c15bda7c3786421bb76d420eb58f58ffd0d90046ebe818354495db60e6a1",
+          "core": "c1",
+          "interpretation": "値下がりによる損失に備えて差し入れておく担保を指す",
+          "gloss": "保証金",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4c(2)/1",
+          "fingerprint": "d93fb6d56b0328466a053953b46e7b70be5944ff2a0fa324ecc8c6777159f57b",
+          "core": "c1",
+          "interpretation": "株の時価から借入分を差し引いた残りが値下がりで縮む",
+          "gloss": "自己資本部分",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5/1",
+          "fingerprint": "64176d39d0c2d38b96cca5ec27f172854c62a90dc7e0886e2cd87c01b523ab1a",
+          "core": "c1",
+          "interpretation": "当選者と対立候補の得票数の開きが六票しかない",
+          "gloss": "票差",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1a/1",
+          "fingerprint": "720eb0a4bf04d8b7fb4952e252d8a0be679451ece87c1c8961c792178788347c",
+          "core": "c1",
+          "interpretation": "本文の外側を飾りで囲んで輪郭を作る",
+          "gloss": "縁取りする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1b/1",
+          "fingerprint": "0078bbcb83dd34cf16fad73dd881f19e85ea3dfc423ad4fab2d5c52413f818a8",
+          "core": "c1",
+          "interpretation": "並木が道の両側の境界を描く",
+          "gloss": "縁に沿って並ぶ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/margin of error",
+          "fingerprint": "438f1da4446535e15447412fae9d71a774bf936bbb73cf6f6d3e8090478a22a4",
+          "core": "c1",
+          "interpretation": "調査の数値がずれうると見込んだ範囲に差が収まる",
+          "gloss": "誤差の幅",
+          "status": "verified"
+        },
+        {
+          "key": "extra/by a wide margin",
+          "fingerprint": "299edd136ee3e90fb6f1f9d20b6739443ed75babe9e67c2acf09990be0a11362",
+          "core": "c1",
+          "interpretation": "青のデザインとほかの案の支持の開きが大きい",
+          "gloss": "大差",
+          "status": "verified"
+        },
+        {
+          "key": "extra/leave little margin for error",
+          "fingerprint": "a041e444bc66618d2e6c00b631c9563688deb5d050e6e6107fdfe46554984e06",
+          "core": "c1",
+          "interpretation": "ミスをしても締切に間に合うだけの余裕がほとんど残らない",
+          "gloss": "失敗の余地",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1547",
+      "headword": "excel",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/excel",
+        "https://www.merriam-webster.com/dictionary/excel"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "一段高く抜き出る",
+          "origin": {
+            "parts": [
+              {
+                "form": "ex",
+                "meaning": "外へ"
+              },
+              {
+                "form": "ラテン語 -cellere",
+                "meaning": "高くそびえる"
+              }
+            ],
+            "meaning": "周囲より高くそびえる"
+          },
+          "bridge": "高さの差を能力や出来栄えの差として捉える。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/—/1",
+          "fingerprint": "f82902385010216054e4e091222bbeab7ae82e7a28b5087802ac6e413d0edee4",
+          "core": "c1",
+          "interpretation": "速さという尺度で新型が旧型より上に出る",
+          "gloss": "～を上回る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/—/1",
+          "fingerprint": "caf3713ca761c59d2b7c7d9f45b6abff7dd5b178102c84ce8fce40baab986809",
+          "core": "c1",
+          "interpretation": "in が周囲と比べて力の際立つ分野を示す",
+          "gloss": "～に秀でる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/excel at doing",
+          "fingerprint": "391fdd59f73d7d9b6a16f2bcb14a82c632b0b3c5d570140ede8e85e9e23f7c43",
+          "core": "c1",
+          "interpretation": "at の後でどんな動作に優れた力を発揮するかを示す",
+          "gloss": "～が抜群にうまい",
+          "status": "verified"
+        },
+        {
+          "key": "extra/excel oneself",
+          "fingerprint": "67aac97a63262e7b238d6a3fe311cffd4875978b35859525ef7b4ba9dcdbee2d",
+          "core": "c1",
+          "interpretation": "yourself を比較相手にして普段の自分さえ上回ったとほめる",
+          "gloss": "いつも以上の出来だ",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1548",
+      "headword": "contradict",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/contradict",
+        "https://www.merriam-webster.com/dictionary/contradict"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "ある言い分と反対のことを示す",
+          "origin": {
+            "parts": [
+              {
+                "form": "contra",
+                "meaning": "反対に"
+              },
+              {
+                "form": "dict",
+                "meaning": "言う"
+              }
+            ],
+            "meaning": "相手に反することを言う"
+          },
+          "bridge": "人が言い返す場合に加え、証拠が別の事実を示す場合にも使う。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "ce8eb024824d9fcb5eac0b2d4c07305e2582b100d7bbd447c24ebeda4a64d639",
+          "core": "c1",
+          "interpretation": "友人たちの前で彼女の言うことを違うと指摘する",
+          "gloss": "反論する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "c03f3dfecd0dc38101eb347edddb6e3a66ab6556b0c172acdc1433d7ac29e8e2",
+          "core": "c1",
+          "interpretation": "映像が運転手の説明とは両立しない事故の様子を示す",
+          "gloss": "～と食い違う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/contradict oneself",
+          "fingerprint": "c9896a095eb8bf22df0dedd15f3cd6f2e3ee9fc594474e7432fa0fce86c3fdbf",
+          "core": "c1",
+          "interpretation": "yourself が、今の発言とぶつかるのは自分の直前の発言だと示す",
+          "gloss": "矛盾したことを言う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/contradict each other",
+          "fingerprint": "c8e1e338823d2310a61567837f5fe805503d8f81f6dda2de563cafba6dce6819",
+          "core": "c1",
+          "interpretation": "同じ点について二つの報告が同時には成り立たない説明をしている",
+          "gloss": "互いに矛盾する",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1549",
+      "headword": "consensus",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/consensus",
+        "https://www.merriam-webster.com/dictionary/consensus"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "みんなの考えが大筋でそろう",
+          "origin": {
+            "parts": [
+              {
+                "form": "con",
+                "meaning": "共に"
+              },
+              {
+                "form": "ラテン語 sentire",
+                "meaning": "感じる・考える"
+              }
+            ],
+            "meaning": "同じように感じる"
+          },
+          "bridge": "個々の判断が同じ方向を向いた集団全体のまとまりを表す。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "4d416bc81888127251b142d8686446bf1053ca084cdb06723a2a22628a29e91d",
+          "core": "c1",
+          "interpretation": "議論を重ねて日程について皆が受け入れられるところに到達する",
+          "gloss": "合意",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "4304d238dafa75f06a11a83a8b56bc77c4ab6bfe0ef898d1cb37b98b6ceccec8",
+          "core": "c1",
+          "interpretation": "that 以下に皆の考えが落ち着いた先を示す",
+          "gloss": "大方の意見",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "a4b1539fa9092a47285de4683fb5b7cdc65ddfe3a4c31d7f7b5914f607a63537",
+          "core": "c1",
+          "interpretation": "平等を重んじる考えを共有し仲間と同じ方向を向いていると感じる",
+          "gloss": "一体感",
+          "status": "verified"
+        },
+        {
+          "key": "extra/build consensus",
+          "fingerprint": "3f677705ba67aeb2e653eb1c39f1326c576be22caed4a6541f1b2d669f12aa41",
+          "core": "c1",
+          "interpretation": "地区を回って計画への理解を広げ、意見をまとめていく",
+          "gloss": "合意を形成する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/by consensus",
+          "fingerprint": "c7a1d4314c70109bbe988883f1a09d61d0ad5e54a16d38916adae4b5c96ea1d1",
+          "core": "c1",
+          "interpretation": "票数で決める代わりに、皆が納得できる点を探して決める",
+          "gloss": "話し合いによる合意",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1550",
+      "headword": "converse",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/converse",
+        "https://www.merriam-webster.com/dictionary/converse"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "相手と言葉を交わす",
+          "origin": {
+            "parts": [
+              {
+                "form": "con",
+                "meaning": "共に"
+              },
+              {
+                "form": "ラテン語 versare",
+                "meaning": "繰り返し向きを変える"
+              }
+            ],
+            "meaning": "共に過ごし交際する"
+          },
+          "bridge": "人と交わる中でも、互いに話をやり取りする場面に絞る。"
+        },
+        {
+          "id": "c2",
+          "image": "向きを逆にした関係",
+          "origin": {
+            "parts": [
+              {
+                "form": "con",
+                "meaning": "共に"
+              },
+              {
+                "form": "ラテン語 vertere",
+                "meaning": "向きを変える"
+              }
+            ],
+            "meaning": "向きをくるりと変える"
+          },
+          "bridge": "二つのものの位置や関係をひっくり返して捉える。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "3c5d430e9023fdbe8b54619b6a92aec632d23fcbc3f317e06b52012214b5e113",
+          "core": "c1",
+          "interpretation": "二人が音声の代わりに手話で言葉を交わす",
+          "gloss": "会話する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "e670a0969284f43f3e1f410d9c3777ba8085361d449724dbb4a818aabb404256",
+          "core": "c1",
+          "interpretation": "旧友同士で話を交わして過ごすひとときを指す",
+          "gloss": "語らい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/a/1",
+          "fingerprint": "f3d475d70f83fee4a823002bc755137111d7fb9c8ea3c0f194e9c24cf46c8f19",
+          "core": "c2",
+          "interpretation": "直角なら三辺の等式が成り立つという方向を逆にし、等式から直角を示す",
+          "gloss": "逆",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/b/1",
+          "fingerprint": "db5f5a9207f45664ef0b454a09499363e536fb7e73d4139947dbfbadd7d1e3b3",
+          "core": "c2",
+          "interpretation": "猫と哺乳類の位置を入れ替えると元の命題が真でも逆は偽になる",
+          "gloss": "逆命題",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/1/1",
+          "fingerprint": "1f35abaed4132baffc407728e3758b227aaec5770b567daefe6a52954d1f5a90",
+          "core": "c2",
+          "interpretation": "住宅と仕事について有利な点と不利な点が前の町と入れ替わる",
+          "gloss": "正反対の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/2/1",
+          "fingerprint": "6fcc7641b74d93e363717e1b1bb99ccc6a73da29e27542a84d0644055eb39b26",
+          "core": "c2",
+          "interpretation": "仮定から結論への矢印を反対向きにした文を作る",
+          "gloss": "逆の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/converse with someone about",
+          "fingerprint": "3ad6f84b1b985027e5bc9e20639fae32cd8b93ad89266c527afbbdf515030e4e",
+          "core": "c1",
+          "interpretation": "with が話し相手、about が二人で取り上げる話題を示す",
+          "gloss": "話をする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/the converse is true",
+          "fingerprint": "b073ed36ec38b0cda9f56b44fc6efadffb9b15345fd599c046891d3d5e1f5a13",
+          "core": "c2",
+          "interpretation": "運動が睡眠を助ける関係を反転させ、睡眠も運動に役立つと述べる",
+          "gloss": "逆のこと",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}
