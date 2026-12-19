@@ -1,8 +1,8 @@
 # REAP 例文制作進捗
 
 Standard 2300/2300 語。辞書対応 19399、補完 3187、計 22586 組。省略 2025。verified 1708 語、draft 592 語。
-Basic 599/716 語。辞書対応 10318、補完 4371、計 14689 組。省略 1152。verified 290 語、draft 309 語。
-合計 2899 語、37275 組。未制作 117 語。次は Basic 600。
+Basic 636/716 語。辞書対応 10780、補完 4451、計 15231 組。省略 1184。verified 313 語、draft 323 語。
+合計 2936 語、37817 組。未制作 80 語。次は Basic 637。
 JSONから集計。収録済み範囲の構造検査と意味検証は別。全件検査は node scripts/check-examples.mjs data/examples/{main,basic}/*.json --complete
 
 ## 再確認する語義（Standard）
@@ -911,3 +911,17 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - basic:596 oil 名詞4と自動詞の現代での使用域。
 - basic:597 dress 他動詞1a・2・6cの対応と形容詞2の使用域。
 - basic:599 science 第4義のScience単独の宗教名としての用法。
+- basic:600 balance 自動詞3の現代での使用域。
+- basic:606 dark 形容詞4a・6と他動詞の使用域。
+- basic:608 daughter 名詞1cと2の現代用例。
+- basic:609 post 第2項2cの登録対象、第3項2b(2)・2c・2dの地域用例、第4項自動詞2・3と第5項の語域。
+- basic:610 newspaper 動詞の現代での使用頻度と語域。
+- basic:611 conclusion 2bの現代での使用域、2dと1aの区別。
+- basic:617 green 名詞2・5.especiallyと他動詞2の自然さ。
+- basic:618 song 5b・5cの文脈と6bの使用域。
+- basic:619 ring 第2項自動詞1a・1b・2と第3項他動詞4の自然さ。
+- basic:620 dead 形容詞4gの電気工学での限定義と6b(1)の用例。
+- basic:625 screen 他動詞5bの映画化と上映の区別、1の保護の用法。
+- basic:630 sister 3b.especiallyと6a・6bの語域。
+- basic:631 rock 第1項自動詞2、第3項4a(2)と5b単独用法。
+- basic:636 dollar 2aの歴史的呼称と3でマレーシア通貨を直接指す用例。
