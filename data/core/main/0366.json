@@ -1,0 +1,615 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:366",
+      "headword": "satisfy",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/satisfy",
+        "https://www.merriam-webster.com/dictionary/satisfy"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "求められた分を満たす",
+          "origin": {
+            "parts": [
+              {
+                "form": "satis",
+                "meaning": "十分に"
+              },
+              {
+                "form": "facere",
+                "meaning": "する"
+              }
+            ],
+            "meaning": "必要なだけのことをする"
+          },
+          "bridge": "足りない分がなくなるまで応じる。基準を持つのが人なら満足や納得、規則なら条件の成立になる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "9af4e94570286d296d76439b5a48873b0f6caedbf930f1f5801382875a9102d3",
+          "core": "c1",
+          "interpretation": "契約が双方に求めることをそれぞれ不足なく行った",
+          "gloss": "果たす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "afa6c1c360ef39ca0ad11269d1ba5181eeafd88d7c1dfaec95372d51c8f2753a",
+          "core": "c1",
+          "interpretation": "土地の売却で債権者が請求する分を払えるようにした",
+          "gloss": "債務を弁済する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "1aa63563a2421786aab253b3e6b7672e84a39cef1f92dc5d62f52e72b3061979",
+          "core": "c1",
+          "interpretation": "事故に遭った人が納得できるだけの償いを和解で目指した",
+          "gloss": "補償する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3a/1",
+          "fingerprint": "4504f59e97be571375cd1335936206ec267ca94fb623af920acee9ee752d00e1",
+          "core": "c1",
+          "interpretation": "食べる人それぞれの希望に十分応える献立を探している",
+          "gloss": "満足させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3b/1",
+          "fingerprint": "700bcbbc407abe32078639ec5db2804347e8725e07360d591400c7f438048ce8",
+          "core": "c1",
+          "interpretation": "空腹がなくなるほどの量にはサンドイッチ一つでは届かなかった",
+          "gloss": "満たす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4a/1",
+          "fingerprint": "71e0c272e06ae758ce237e65d8fc4ed71baec84fb3e6d48c1e9ccfc06ee6aa2a",
+          "core": "c1",
+          "interpretation": "写真が十分な証拠となり、修理完了を信じられるようになった",
+          "gloss": "納得させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4b/1",
+          "fingerprint": "d06d6315c9893dcfb3d961200731779ac0b546f301a44956f1ffc7115280c0b3",
+          "core": "c1",
+          "interpretation": "二回目の検査が残る疑問にも十分な答えを与えた",
+          "gloss": "解消する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5a/1",
+          "fingerprint": "db3eb14620d759fdcfa56f40fe3227f8094083be662034b93f72037e81337e43",
+          "core": "c1",
+          "interpretation": "設計が安全のために求められた条件をすべて備えるかを問う",
+          "gloss": "満たす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5b/1",
+          "fingerprint": "bd76cc782c2adddc23900ca631d7e3e005e5b42f155c929fb191de60bbe66725",
+          "core": "c1",
+          "interpretation": "どちらの値を代入しても二乗が四になるという条件が成立する",
+          "gloss": "満たす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/—/1",
+          "fingerprint": "643c2b8cd9e6458137c561f10d6133236dd0576ebe4db2419ff58cd37297d77a",
+          "core": "c1",
+          "interpretation": "ひどい喉の渇きに十分応えられるものを水だけに限っている",
+          "gloss": "渇きをいやす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/—.also/1",
+          "fingerprint": "77df7ea1315b692e0aaa345826de7c80b5c042ccf9ace4d48f038c28f0d42b51",
+          "core": "c1",
+          "interpretation": "驚きはあっても結末が読者の期待に十分には応えていない",
+          "gloss": "満足感を与える",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be satisfied with",
+          "fingerprint": "6fd0b57d8ea95223029ab490b5997f48d2be27de57d8b2b1e7d2e0bae30d5a53",
+          "core": "c1",
+          "interpretation": "最終結果が自分の期待に届いたと感じているかを尋ねる",
+          "gloss": "満足している",
+          "status": "verified"
+        },
+        {
+          "key": "extra/satisfy one's curiosity",
+          "fingerprint": "0937be50628eb4fd2d7b35dc87cfe8dc37573c79c97a39a1811a67cafd7e8a3d",
+          "core": "c1",
+          "interpretation": "封筒の中を見れば知りたい気持ちが収まると考えた",
+          "gloss": "好奇心を満たす",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:367",
+      "headword": "annoy",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/annoy",
+        "https://www.merriam-webster.com/dictionary/annoy"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "神経に障る",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 in",
+                "meaning": "～の中に"
+              },
+              {
+                "form": "odio",
+                "meaning": "嫌悪"
+              }
+            ],
+            "meaning": "in odio（嫌なものとして感じられる）"
+          },
+          "bridge": "嫌な刺激を受ける側のいら立ちに注目する。相手を実際に困らせる強い用法もある。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "a1141fdd5475f646a5eb30c4afe64e7cadd36134a61d2ae66d69dd0de7652224",
+          "core": "c1",
+          "interpretation": "ペンの音が何度も耳に入って我慢しづらくなった",
+          "gloss": "いら立たせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "e801a9885a0cdef6feccc5258f0a13c08cc5703e8fb9b155169cf65fbd3812d2",
+          "core": "c1",
+          "interpretation": "小部隊が急襲を繰り返し、撤退中の軍を休ませず消耗させた",
+          "gloss": "悩ませる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/—/1",
+          "fingerprint": "eeef38497e870831235b29634e4303fb9cfaa1087bf7900061cac399f115bba4",
+          "core": "c1",
+          "interpretation": "聞き手が不快になるようにわざと冗談を言う",
+          "gloss": "人を怒らせる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be annoyed with someone for",
+          "fingerprint": "6836ea86f51131e2686c17f462ec22ac1fce9c9684852b3889b57351d637d7bc",
+          "core": "c1",
+          "interpretation": "いら立ちの向く相手を with、原因となった行為を for で分けている",
+          "gloss": "腹を立てている",
+          "status": "verified"
+        },
+        {
+          "key": "extra/it annoys me that",
+          "fingerprint": "cbe1483de345e8a62af19fe956648ef455fc456f49568eab1f20ed16c296a0b6",
+          "core": "c1",
+          "interpretation": "誰も交換しないという繰り返す不満の中身を that 節で示す",
+          "gloss": "いらいらする",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:368",
+      "headword": "bother",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/bother",
+        "https://www.merriam-webster.com/dictionary/bother"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "気や手を取らせる",
+          "origin": {
+            "parts": [
+              {
+                "form": "18世紀の英語 bother",
+                "meaning": "まごつかせる・困らせる"
+              }
+            ],
+            "meaning": "人を困惑させる"
+          },
+          "bridge": "それ以前の由来は不確か。人の気を取ると気掛かりに、手を取ると面倒な用事になる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "d828778747d3df0b949c2faa598204d790e1d96aa97be66c9a745683571728fa",
+          "core": "c1",
+          "interpretation": "かむ音に注意を奪われて不快に感じるかを尋ねる",
+          "gloss": "気になる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "0287596eb997b28bdc1c475760c9147a98e3ee4acfc31c9425db465335774b44",
+          "core": "c1",
+          "interpretation": "声を掛けて相手の時間を少し取ることを先にわびる",
+          "gloss": "お手を煩わせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "85031ea5df6bc022e3befd2680cb2502a00cb7658c6218f96fddfe99f1dbeee2",
+          "core": "c1",
+          "interpretation": "突然の出発にどこか気持ちを落ち着かなくする点があった",
+          "gloss": "引っ掛かる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "e52e9d30b8967d167de3b2d5d4af8f4093f3169c45bb85a400e42f7077021183",
+          "core": "c1",
+          "interpretation": "費用に気を取られなくてよいように自分が払うと申し出る",
+          "gloss": "気にする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "824bc8af93a1dec1401b8c8943f6c791e313728b6d40c0daaaa648c668b47145",
+          "core": "c1",
+          "interpretation": "説明書を読む程度の手間さえかけなかったと even が強める",
+          "gloss": "わざわざ～する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1a/1",
+          "fingerprint": "e9e8a02d6166b10e1e3bd59a1f813a201d3e8640ec27624f031c949b5547c7fa",
+          "core": "c1",
+          "interpretation": "予約のことで余計な対応が必要な状態に陥った",
+          "gloss": "ちょっとしたごたごた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b/1",
+          "fingerprint": "8561ff2b3d6c05aefab0222c2a1c3ce8c9f5f52b6b8b6db748865f45afb75059",
+          "core": "c1",
+          "interpretation": "壊れた錠が何かと手間を生む原因になっている",
+          "gloss": "困りもの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "de68a0cd069dfe9d4123f0d3b39dfc00e5a941e9f478913a051b607ff6d88532",
+          "core": "c1",
+          "interpretation": "ネット予約で列に並ぶために取られる時間を省けた",
+          "gloss": "手間",
+          "status": "verified"
+        },
+        {
+          "key": "extra/can't be bothered to",
+          "fingerprint": "29299adaf0578ffe7b07bfda8d615d33749accd45f8e8164d4c3ab95081504f4",
+          "core": "c1",
+          "interpretation": "疲れて料理に労力を割く気が起きなかった",
+          "gloss": "～する気になれない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/don't bother doing",
+          "fingerprint": "c71254323ed04f2ff9d020a8b2ee06d52eeb09e3b4fc09a6f662fbd672001d2d",
+          "core": "c1",
+          "interpretation": "自分が引き受けて相手に洗い物の手間をかけさせない",
+          "gloss": "わざわざ～する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/no bother",
+          "fingerprint": "586877188c521cc1d8c77a3e438bb31f4a458e19ba183342f558ac43b3760823",
+          "core": "c1",
+          "interpretation": "もともと同じ方向へ行くので余計な労力は要らない",
+          "gloss": "負担",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:369",
+      "headword": "disturb",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/disturb",
+        "https://www.merriam-webster.com/dictionary/disturb"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "落ち着いた状態を乱す",
+          "origin": {
+            "parts": [
+              {
+                "form": "dis-",
+                "meaning": "すっかり"
+              },
+              {
+                "form": "turbare",
+                "meaning": "かき乱す"
+              }
+            ],
+            "meaning": "秩序を崩す"
+          },
+          "bridge": "静けさ、物の配置、心の安定など、それまで保たれていた状態が崩れる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "29c93ec49b6d2e10d5b9f0177603bb2c3a8404ffeafe694a1002d6c879b2a8d8",
+          "core": "c1",
+          "interpretation": "静まり返った試験室に着信音が割り込んだ",
+          "gloss": "静けさを破る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "08ba736480ecdb8d5d8cc5fcb70044ecc9fa387051edb0c9ab4f318e188fa7a2",
+          "core": "c1",
+          "interpretation": "机の書類を今ある並びのままにしてほしい",
+          "gloss": "位置を乱す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1c/1",
+          "fingerprint": "703ca0451014917088e3ec15655cc52541b684b7a94ccbe9ac33bdd78721996a",
+          "core": "c1",
+          "interpretation": "人工の光が野生動物の生活の周期を本来の状態からずらす",
+          "gloss": "乱す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "56057f3ff034f680993c7f20559c986bbab1ef6ec991e94eae14fb1ea19d8e9a",
+          "core": "c1",
+          "interpretation": "残酷な描写が心の平静を大きく揺さぶった",
+          "gloss": "動揺させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "9c3818d61acff18032bcfe2cf4d9d1ebb5c642985479e24cb46565653f543d68",
+          "core": "c1",
+          "interpretation": "突然の引っ越しでいつもどおりの生活の順序が崩れた",
+          "gloss": "狂わせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2c/1",
+          "fingerprint": "a20aa998e483cf05c5493c283d12d2027fc623ad9222a57faef0f3abc340103e",
+          "core": "c1",
+          "interpretation": "巣にいる鳥の落ち着いた行動を乱さないよう離れていた",
+          "gloss": "邪魔する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2d/1",
+          "fingerprint": "e61fa4038d05a0b668dd741030125c85842bdc7ac6c1a55e1e7a00e7e824d0ef",
+          "core": "c1",
+          "interpretation": "食事が続いているところに割って入ることをわびている",
+          "gloss": "お邪魔する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/—/1",
+          "fingerprint": "db9e131061b40e1caec1219a6d5103763b63b451f0f4b45840ccc7a15576872a",
+          "core": "c1",
+          "interpretation": "見た人が平静ではいられなくなることを映画が狙っている",
+          "gloss": "心をかき乱す",
+          "status": "verified"
+        },
+        {
+          "key": "extra/do not disturb",
+          "fingerprint": "a337ee5cc3602d80ce4dc0dada4bc265f79664133641ab7ec5b502beeb2eb47b",
+          "core": "c1",
+          "interpretation": "ドアの表示で、入室や声掛けによって室内の人の時間を中断しないよう求める",
+          "gloss": "起こさないで・入室お断り",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:370",
+      "headword": "frighten",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/frighten",
+        "https://www.merriam-webster.com/dictionary/frighten"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "恐怖でびくっとさせる",
+          "origin": {
+            "parts": [
+              {
+                "form": "fright",
+                "meaning": "恐怖"
+              },
+              {
+                "form": "-en",
+                "meaning": "～の状態にする"
+              }
+            ],
+            "meaning": "恐怖を感じさせる"
+          },
+          "bridge": "怖さが生じる瞬間から、怖さで人や動物がどう動くかにも注目できる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "b4514f4cf4b0612e1f732e6dc8482100df5cc2e39b0241916d9f425489ed2d0c",
+          "core": "c1",
+          "interpretation": "突然の大きな音が二人に同時に恐怖を起こした",
+          "gloss": "怖がらせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "5751162f8fc858d0af44a9bd558bacffb2586783a03265df9ab362b5c9e72def",
+          "core": "c1",
+          "interpretation": "脅しで恐怖を与え、into がその結果の沈黙を示す",
+          "gloss": "脅して黙らせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "70be52ba4d50c7e2dc03dca0444a4e8abd4a2f61395a4539ac8c6bb8151ba84f",
+          "core": "c1",
+          "interpretation": "光におびえたシカがその場を離れる動きを away が加える",
+          "gloss": "驚かせて追い払う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/—/1",
+          "fingerprint": "8dc80d1403300e82d943c2f26cc5768cd56efc961d8497c416298defc099bd04",
+          "core": "c1",
+          "interpretation": "怖がる馬自身を主語にし、きっかけの音を at で示す",
+          "gloss": "おびえる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be frightened of doing",
+          "fingerprint": "4c05fffdb6dacebf9ba7a99b2812d43a1aa9cd7ec3f6f4f01c648efd9b66a840",
+          "core": "c1",
+          "interpretation": "氷が割れて落ちる事態を思い描き、それに恐怖を感じる",
+          "gloss": "～が怖い",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be frightened to do",
+          "fingerprint": "1bf280c480a8c4332f43fda1ed70c14be6ff17db74d824cc038965f641c46aff",
+          "core": "c1",
+          "interpretation": "恐怖が強く、扉を開ける行動に移れない程度を too で示す",
+          "gloss": "怖くて～できない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/frighten someone to death",
+          "fingerprint": "2f31f3c79583924154853bc42276fb96de1649655a4ae0d64bee5b9c4ace13dc",
+          "core": "c1",
+          "interpretation": "忍び寄られた怖さの大きさを to death で誇張している",
+          "gloss": "死ぬほど驚かせる",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:371",
+      "headword": "regret",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/regret",
+        "https://www.merriam-webster.com/dictionary/regret"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "振り返って惜しむ",
+          "origin": {
+            "parts": [
+              {
+                "form": "古フランス語 regreter",
+                "meaning": "失った人を嘆く・恋しく思う"
+              }
+            ],
+            "meaning": "失われたものを思って悲しむ"
+          },
+          "bridge": "今は戻せないことを惜しむ。これから伝える知らせにも残念な気持ちを添えられる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "0d69a734e23ed394dd45ebd637ff8e3bb02468fd59edc582f831ad009c297316",
+          "core": "c1",
+          "interpretation": "村の人々が長老格の先生を失ったことを深く悲しんだ",
+          "gloss": "死を悼む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "9921fe203e660613553b176ecd7a42abfe240b4a69f5683c96d2e27e2fddbc47",
+          "core": "c1",
+          "interpretation": "都会では得られない山の家の静けさを懐かしみ惜しんだ",
+          "gloss": "恋しく思う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "2736308fe308af4aac45e495823b66b410ceefc2e4786ec99f7e6ab886613acf",
+          "core": "c1",
+          "interpretation": "すでに口にした言葉を saying で振り返り、言わなければよかったと思う",
+          "gloss": "～したことを後悔する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/—/1",
+          "fingerprint": "2af0e8a81a69c3cc7c38af26cb4ecb430dba5c7a8da8d4f58f7784be28328fbd",
+          "core": "c1",
+          "interpretation": "先に行動してからその選択を惜しむという時間順を表す",
+          "gloss": "後悔する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "89dd0b50ebad583f207f7e397fa598ada34b8dc788ad2580ff103e67e9c6ba41",
+          "core": "c1",
+          "interpretation": "もっと一緒に過ごせたらという実現しなかった願いが残る",
+          "gloss": "心残り",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2a/1",
+          "fingerprint": "02377368cb21ef76bd97229cf7c101e2b124e3f59280db28963870ca02393279",
+          "core": "c1",
+          "interpretation": "決定を残念に思う気持ちを言葉にして示した",
+          "gloss": "遺憾の意",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2b/1",
+          "fingerprint": "54af923dd1b94e5590c46a501526c1421e25225603a051e790954082b6dd0c56",
+          "core": "c1",
+          "interpretation": "複数形の regrets で招待に応じられない残念な気持ちを伝える返答を指す",
+          "gloss": "欠席の返事",
+          "status": "verified"
+        },
+        {
+          "key": "extra/regret to inform",
+          "fingerprint": "db620d2c0b2d1e4b0a07834c9627330a275832fc7dfece6ca1155f69ae62b60f",
+          "core": "c1",
+          "interpretation": "to inform はこれから行う通知で、中止を伝えねばならないことを残念に思っている",
+          "gloss": "残念ながら～をお知らせする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have no regrets about",
+          "fingerprint": "4eda576b160098e03a11e51ce3d12ab2f854aa56216d657b98ffd0d8f3a0f930",
+          "core": "c1",
+          "interpretation": "退職の決断を振り返ってもやめなければよかったという思いはない",
+          "gloss": "後悔",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}
