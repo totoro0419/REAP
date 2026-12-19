@@ -1,8 +1,8 @@
 # REAP 例文制作進捗
 
 Standard 2300/2300 語。辞書対応 19399、補完 3187、計 22586 組。省略 2025。verified 1708 語、draft 592 語。
-Basic 513/716 語。辞書対応 9165、補完 4056、計 13221 組。省略 1040。verified 251 語、draft 262 語。
-合計 2813 語、35807 組。未制作 203 語。次は Basic 514。
+Basic 525/716 語。辞書対応 9253、補完 4106、計 13359 組。省略 1044。verified 259 語、draft 266 語。
+合計 2825 語、35945 組。未制作 191 語。次は Basic 526。
 状態はJSONの集計。全語義の再照合は未完了。構造検査は node scripts/check-examples.mjs data/examples/{main,basic}/*.json （両冊完成時は --complete を追加）。
 
 ## 再確認する語義（Standard）
@@ -864,3 +864,7 @@ Basic 513/716 語。辞書対応 9165、補完 4056、計 13221 組。省略 104
 - basic:509 cent 中国の分と略号各項の採否。
 - basic:510 season 名詞3・4の文語性と6の熟語的な用法を再確認。
 - basic:511 floor 3aの床構造と階の区別、他動詞3.alsoのitの解釈。
+- basic:516 club 他動詞1b・2a・2bの現代用法を再確認。
+- basic:517 below 名詞・前置形容詞の事務文体での自然さ、2bの冥界の用法。
+- basic:518 movie 2.alsoの建物を指す地域・文脈。
+- basic:519 doctor 名詞1b・2bの採否と自動詞1の語域。
