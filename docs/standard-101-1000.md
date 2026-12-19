@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–2020 保存済み。次は 2021。残り 280 語。Basic 0/716。未制作計 996 語。
-Standard 全保存分の辞書対応 18128、補完 2948、計 21076 組。省略 1894。verified 1481 語、draft 539 語。
+Standard 1–2030 保存済み。次は 2031。残り 270 語。Basic 0/716。未制作計 986 語。
+Standard 全保存分の辞書対応 18181、補完 2958、計 21139 組。省略 1908。verified 1489 語、draft 541 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -546,3 +546,5 @@ Standard 全保存分の辞書対応 18128、補完 2948、計 21076 組。省�
 - 2013 hatch 第2項自動詞1・3の親鳥主語と第1項2d・3の採否を確認。
 - 2017 lag 第3項形容詞の現代的用例と英国俗語の範囲を確認。
 - 2019 flush 第4項他動詞1a・1bと第5項1の英語の自然さを確認。
+- 2026 forge 第2項自動詞2の目的語を伴わない実例の自然さを確認。
+- 2028 entail 比喩名詞2と動詞3の現代語としての採否を確認。
