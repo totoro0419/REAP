@@ -1,0 +1,692 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:836",
+      "headword": "volume",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/volume",
+        "https://www.merriam-webster.com/dictionary/volume"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "ひと巻きにまとめたものとそのかさ",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 volvere",
+                "meaning": "巻く"
+              }
+            ],
+            "meaning": "巻き取った書物（volumen）"
+          },
+          "bridge": "ひと巻きの書物から、一冊というまとまりやそのかさへ。空間を占める量や音の厚みも捉えられる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "23e12a8fa292d5a33e3be3d91acd498c6b7298cb8c7bd38e9ff160bcb83aee68",
+          "core": "c1",
+          "interpretation": "テレビから出て部屋を満たす音の大きさを下げる",
+          "gloss": "音量",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1.also/1",
+          "fingerprint": "4600597d0852a97acac25ac983d7aa98199aa1f3f34d5735a4fddcb182137468",
+          "core": "c1",
+          "interpretation": "機械で増幅しなくても声そのものに十分な厚みがある",
+          "gloss": "声量",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "a68782596944338c5cbf56e205867f6f4c95772303e6550ca640d3263009e488",
+          "core": "c1",
+          "interpretation": "縦横高さの三方向にそれぞれ二倍になり、占める空間は八倍になる",
+          "gloss": "体積",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a(1)/1",
+          "fingerprint": "7531e23816b9b0bb00e015cafb21e1c4b504bd1d99312ccbecfdd0fac541e05d",
+          "core": "c1",
+          "interpretation": "夏に道を行き交う車をまとめて数えると倍になる",
+          "gloss": "交通量",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a(1).also/1",
+          "fingerprint": "2ae0445a5225097ce845751ae599cacba0d183c4f2941b38bf3a9890ddea6104",
+          "core": "c1",
+          "interpretation": "蒸気によって布がふっくらし、見た目のかさが増した",
+          "gloss": "ふくらみ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a(2)/1",
+          "fingerprint": "ab0c7f7f264630f91cdcb87dc700378da5c446d7c7921b742ac5ee5b417f6582",
+          "core": "c1",
+          "interpretation": "届く郵便物をまとめると膨大な量になる",
+          "gloss": "大量",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/1",
+          "fingerprint": "8bcd9ab255b0ceb45db7dfd1e252efdfe757e4bcf8919bdf53a2f9152d90410b",
+          "core": "c1",
+          "interpretation": "牛乳と水が容器の中で同じかさになるよう量る",
+          "gloss": "体積",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3c/1",
+          "fingerprint": "d94af5e3535a41a6e899590ea990e32bce9aa2b28650f45b92bd168db08147bb",
+          "core": "c1",
+          "interpretation": "陰影で平面上の果物に空間を占める厚みを感じさせる",
+          "gloss": "立体感",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4a/1",
+          "fingerprint": "2bdffe0219e8ae343f04f6d800746653ea642f38f8a963328b690f663fd86f91",
+          "core": "c1",
+          "interpretation": "三部作を本一冊ずつに分けた最後のまとまり",
+          "gloss": "巻",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4b/1",
+          "fingerprint": "28ac7b109e2a54b7f0355e2a6e7c93e5401478cc6983a44282f5f3e22c63c5da",
+          "core": "c1",
+          "interpretation": "雑誌の六号分を一つにまとめた刊行単位",
+          "gloss": "巻",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4c/1",
+          "fingerprint": "c58e156d382d09c2935d66209fc914a12483254a9b0a965d6d021143c3d6fdf9",
+          "core": "c1",
+          "interpretation": "一連の録音を作品集にまとめたうちの第二弾",
+          "gloss": "巻",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5/1",
+          "fingerprint": "117a0f17e964eec494e1e5d0e56c745292390d7eb6ce5ebe2f6ac4d298bb18e4",
+          "core": "c1",
+          "interpretation": "文字を記すパピルスが巻いて保存されていたもの",
+          "gloss": "巻物",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/—/1",
+          "fingerprint": "562d50bb63e52848e9dc2bc0807a5a92948829ffc0f378d98c5208c2c96eb07c",
+          "core": "c1",
+          "interpretation": "煙突が黒い煙を大きな塊にして送り出す",
+          "gloss": "もくもくと吐き出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/—/1",
+          "fingerprint": "f7b1e16be00f491d65d37e0cffb8666372a002c89db244ec774f075fe595601c",
+          "core": "c1",
+          "interpretation": "蒸気がかさのある雲のように盛り上がる",
+          "gloss": "もくもくと立ち上る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/—/1",
+          "fingerprint": "b5f41457eb764a5fb30ec94ea8f1b9564c4a0ad096eb243d18cda57b21ab9d4d",
+          "core": "c1",
+          "interpretation": "一度に注文する量がまとまっていることが割引の条件になる",
+          "gloss": "大口の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/speak volumes about",
+          "fingerprint": "7e766aec7bff9254379ed327de2479087bd1a49e7c0f7709e3060da877dd69f7",
+          "core": "c1",
+          "interpretation": "speak volumes で、謝ろうとする態度だけで何冊分もの説明に匹敵するほど人柄が分かると表す",
+          "gloss": "多くを物語る",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:837",
+      "headword": "proportion",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/proportion",
+        "https://www.merriam-webster.com/dictionary/proportion"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "全体やほかの部分と比べた大きさ",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 pro",
+                "meaning": "〜に応じて"
+              },
+              {
+                "form": "portione",
+                "meaning": "取り分、割合"
+              }
+            ],
+            "meaning": "部分同士の割合に応じて"
+          },
+          "bridge": "全体のうちどれだけかを見たり、部分同士の大きさを比べて釣り合いを判断したりする。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "3591a57a1cb5e07d9efb31ba4f4be32f60c256bdf85d322f374d995282dad19b",
+          "core": "c1",
+          "interpretation": "建物の各部分の大きさが互いに心地よく釣り合っている",
+          "gloss": "均整",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "cbb62a5b814a020fb929c2a612409cae25d0e1f1df034053eb31bf81ac68e389",
+          "core": "c1",
+          "interpretation": "費用全体から各家庭が公平な割合で受け持つ分を指す",
+          "gloss": "負担分",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "23cf29a0bbec1123eb70ae3dadaf00c04edc45dee06e9110c7f1b4388d0ca83a",
+          "core": "c1",
+          "interpretation": "生徒全体の中で徒歩通学者の占める部分が大きい",
+          "gloss": "大きな割合",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "93fb83e8172f9a36a801411fc0758ebfb236d9d7b2f2cfb86c81b67a121df395",
+          "core": "c1",
+          "interpretation": "小麦粉の量を二としたとき水を一と決める",
+          "gloss": "比率",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "623872576c62192479e77324d65c3b82aae3813ce4be692e035ca3cc12b2b369",
+          "core": "c1",
+          "interpretation": "嵐の広がりを普段の大きさと比べ、並外れていると示す",
+          "gloss": "規模",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5/1",
+          "fingerprint": "b8518c4e65e41a1b94bbbfa512ac72b553cc7a350e60bc69b0cbfd942ede71dc",
+          "core": "c1",
+          "interpretation": "二つの比が等しい関係を使って未知の第四項を求める",
+          "gloss": "比例式",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1/1",
+          "fingerprint": "1d7969abc57624005579123ed07692cc1b1ef4d413d386fcc296ba247a257bdf",
+          "core": "c1",
+          "interpretation": "壁の高さを基準にして窓の寸法を決めた",
+          "gloss": "釣り合う大きさにする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "1203ca381295ea916780249a1e90a5f3aa1b507ebac428423641fc6111aef480",
+          "core": "c1",
+          "interpretation": "部屋の縦横や高さの比を考えて設計した",
+          "gloss": "均整の取れた寸法にする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3/1",
+          "fingerprint": "dbcd29b6a498938ecfecc45debc368bd5c32b3de619757d4ad7328b002952de7",
+          "core": "c1",
+          "interpretation": "班ごとの人数に見合うよう仕事全体を振り分けた",
+          "gloss": "割合に応じて分配する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in proportion to",
+          "fingerprint": "e9fa50787c9f277ad695993cc51d12b6fa58f5d9541ecc9eb9588962c254f067",
+          "core": "c1",
+          "interpretation": "柱の高さが何倍かになれば影の長さも同じ倍数になる",
+          "gloss": "比例して",
+          "status": "verified"
+        },
+        {
+          "key": "extra/out of proportion to",
+          "fingerprint": "e76d340e8ff28ca04a370fde8d45a3b874441e8713bbb2e6fd3fd9a3f2185699",
+          "core": "c1",
+          "interpretation": "違反の程度と罰の重さとの間に妥当な比が保たれていない",
+          "gloss": "釣り合わない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/blow out of proportion",
+          "fingerprint": "982d1c5c511343d404756b71380cd3e7e55f4f08e80ff7655ec7ba51c7aaccdd",
+          "core": "c1",
+          "interpretation": "blow A out of proportion で、小さな対立を実際の程度に釣り合わないほど大きく見せる",
+          "gloss": "大げさに取り上げる",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:838",
+      "headword": "dozen",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/dozen",
+        "https://www.merriam-webster.com/dictionary/dozen",
+        "https://folkways-media.si.edu/docs/folkways/artwork/BRI00006.pdf#page=7"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "十二をひと組にする",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 duo",
+                "meaning": "二"
+              },
+              {
+                "form": "decem",
+                "meaning": "十"
+              }
+            ],
+            "meaning": "十に二を足した十二"
+          },
+          "bridge": "十二個を単位にしたまとまりで数え、複数形では数の多さを大まかにも表す。"
+        },
+        {
+          "id": "c2",
+          "image": "言葉でからかい合う遊び",
+          "origin": {
+            "parts": [
+              {
+                "form": "英語 the dozens",
+                "meaning": "アフリカ系アメリカ人の言葉遊びの呼称"
+              }
+            ],
+            "meaning": "互いに悪口を競う遊び"
+          },
+          "bridge": "呼び名の由来はここでは確定できない。数から推測せず、遊びの名前として覚える。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "4b37153e9ba8fd351e25f386bc6ae1ba192cf6e6f8d76b8d6e7eedf168def838",
+          "core": "c1",
+          "interpretation": "卵を十二個ずつ二組、つまり二十四個用意する",
+          "gloss": "ダース",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "31b3de724e97b4146ae0f1f6b870dbac2e782097953916c0c10dc017288a4993",
+          "core": "c1",
+          "interpretation": "十二人の組がいくつもできるほどの人数を概数で示す",
+          "gloss": "何十人もの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "d7bcd35c51900dd341ff09f3c028c5bafc5320e3b4fd5f3f24c0c19e87533ed2",
+          "core": "c2",
+          "interpretation": "playing the dozens は決まった形式で互いをからかい、言葉の巧みさを競うことをいう",
+          "gloss": "悪口を競う遊び",
+          "status": "verified"
+        },
+        {
+          "key": "extra/by the dozen",
+          "fingerprint": "2c1b08ca1a85ca50d005d5dc64c9a2960f7d6b593d83f790d0c9e07e7460d291",
+          "core": "c1",
+          "interpretation": "by the dozen で鉛筆を十二本ひと組で売ることを示す",
+          "gloss": "ダース単位で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/a dime a dozen",
+          "fingerprint": "e826fa226f9f2429dce9a8706de125b1bf43ac1be7fee80c66bb885ac9d4eb19",
+          "core": "c1",
+          "interpretation": "a dime a dozen は十二個でも十セントという安さに重ね、案だけならいくらでもあると言う",
+          "gloss": "ありふれている",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:839",
+      "headword": "amount",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/amount",
+        "https://www.merriam-webster.com/dictionary/amount"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "積み上げてそこまで達する",
+          "origin": {
+            "parts": [
+              {
+                "form": "古フランス語 a",
+                "meaning": "〜へ"
+              },
+              {
+                "form": "mont",
+                "meaning": "山"
+              }
+            ],
+            "meaning": "山へ、上へと上る"
+          },
+          "bridge": "金額や量を積み上げた到達点と、事情を総合した末に行き着く意味を捉える。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vi/1a/1",
+          "fingerprint": "cbc9cd3bf2ff2ab7068b2b53197e0e3240a3ff3720b33edfc0d71fc4fad510b6",
+          "core": "c1",
+          "interpretation": "苦情を無視する行為が実質的には敗北を認めることと同じ結果になる",
+          "gloss": "〜に等しい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1b/1",
+          "fingerprint": "e6baedb1d494623ee391f72009cd3a7f614a0a97571f498cea48421c501adbd0",
+          "core": "c1",
+          "interpretation": "絵が将来価値のある成果にまで達する可能性を never で否定している",
+          "gloss": "ものになる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "9e1135097ee8e269aa31feefc4791523cc3a8955f1a445edc4cfa984a1d344ab",
+          "core": "c1",
+          "interpretation": "修理代を合計するとほぼ一か月分の給料に達した",
+          "gloss": "総額が〜になる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1a/1",
+          "fingerprint": "38795baf67eeda82e418a4b27e3c7959e7fce25d5511b4f650a8392351ba1ea6",
+          "core": "c1",
+          "interpretation": "支払い義務のある分をすべて足した金額を尋ねる",
+          "gloss": "総額",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b/1",
+          "fingerprint": "025fdc1986974c2289b5e559e63b1da55f3dd6ae631d07638f08759a3882c420",
+          "core": "c1",
+          "interpretation": "加える塩がごくわずかな分量でも味が変わる",
+          "gloss": "量",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "617e9358a8cf935071e498e84bf0988d25dffa88ed6085fa6d4cc437e1cfa4ed",
+          "core": "c1",
+          "interpretation": "議論を全部まとめると、待つべきだという一点に行き着く",
+          "gloss": "要旨",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3/1",
+          "fingerprint": "aa77020948ac0dbdad6c44da199015a828729ba4de21dac9549971ed5d7b8ac6",
+          "core": "c1",
+          "interpretation": "満期に支払われる元金と利息を合わせた金額を指す",
+          "gloss": "満期支払額",
+          "status": "verified"
+        },
+        {
+          "key": "extra/no amount of",
+          "fingerprint": "ec414370dce3376d5f7fa3e779b306648bdcdb5aefb288d3cb2e57a85f87efc3",
+          "core": "c1",
+          "interpretation": "no amount of で、どれだけお金を積んでも写真の代わりにならないと示す",
+          "gloss": "いくら〜があっても",
+          "status": "verified"
+        },
+        {
+          "key": "extra/any amount of",
+          "fingerprint": "b3eec56c6972f28b193d59469d4a182c8e1895f88fe6b8fd62d28c7b66b47018",
+          "core": "c1",
+          "interpretation": "any amount of で、必要な時間をいくらでも取れるほど余裕があると表す",
+          "gloss": "たっぷりの",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:840",
+      "headword": "mass",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/mass",
+        "https://www.merriam-webster.com/dictionary/mass",
+        "https://www.nlrb.gov/sites/default/files/attachments/pages/node-174/stylemanual.pdf#page=11"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "ミサの礼拝",
+          "origin": {
+            "parts": [
+              {
+                "form": "後期ラテン語 missa",
+                "meaning": "解散、送り出し"
+              }
+            ],
+            "meaning": "礼拝の終わりに人々を送り出すこと"
+          },
+          "bridge": "閉祭の言葉に由来するとみられ、礼拝全体やそこで使う音楽を指す。"
+        },
+        {
+          "id": "c2",
+          "image": "集まって一つの塊になる",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 massa",
+                "meaning": "こねた生地、塊"
+              }
+            ],
+            "meaning": "くっついて一つになったもの"
+          },
+          "bridge": "個々の境目が見えなくなるほどまとまった物や人を捉える。物理では物体の慣性の大きさを表す量を指す。"
+        },
+        {
+          "id": "c3",
+          "image": "米国の州名の略",
+          "origin": {
+            "parts": [
+              {
+                "form": "Massachusetts",
+                "meaning": "マサチューセッツ州"
+              }
+            ],
+            "meaning": "州名の冒頭を取った略記"
+          },
+          "bridge": "地名に続く Mass. は州名を縮めたもので、礼拝や塊とは別に読む。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "e0c93e46b45d797128189b1222c2d22f6b053813e7b830f0a184087d6e91db9c",
+          "core": "c1",
+          "interpretation": "ラテン語で行われる礼拝の歴史を扱う",
+          "gloss": "ミサ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "16a5389ce044b6402d2bf92e49fe0b3ff4231847071d2169dab7d1e5851842ae",
+          "core": "c1",
+          "interpretation": "日曜の朝に参列する礼拝を指す",
+          "gloss": "ミサ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "2fe61344d0753d81d8ba7c788d2ed7c7246c4908f42573dbbcd701aa119ed9da",
+          "core": "c1",
+          "interpretation": "礼拝の典礼文にモーツァルトが曲を付けた作品を指す",
+          "gloss": "ミサ曲",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1a/1",
+          "fingerprint": "d50a99a99d46d50bd76374bcda52cbe9dd18461acc092a1a122c813a2a2b1518",
+          "core": "c2",
+          "interpretation": "氷河から離れた氷が大きなひとまとまりになっている",
+          "gloss": "塊",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b(1)/1",
+          "fingerprint": "4222b2e3fa5681ee2a58de25f7e42d1f88942195231fb56996dec0f85d479f86",
+          "core": "c2",
+          "interpretation": "山の細部よりも窓いっぱいに広がる暗い一体の姿を捉える",
+          "gloss": "大きな塊",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b(2)/1",
+          "fingerprint": "975e519b5b07a8408ab4ce9f83d231bac184b7ea3ce4e7391b41113a72193501",
+          "core": "c2",
+          "interpretation": "分厚い壁が建物をどっしりした塊に感じさせる",
+          "gloss": "重厚感",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b(3)/1",
+          "fingerprint": "73f4171487a204e32bb2e4df674cce9e6ecbcf64651f6a5697ecd2936e7d25b5",
+          "core": "c2",
+          "interpretation": "軍の大部分がまとまって川の向こうに残っている",
+          "gloss": "主力部隊",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b(4)/1",
+          "fingerprint": "aa94df890dcb08e5e0973ccbcd52439212bb19139032012db050e304e4d30898",
+          "core": "c2",
+          "interpretation": "in the mass で個々の点を一緒に眺めると顔として見えてくる",
+          "gloss": "ひとまとまりで",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1c/1",
+          "fingerprint": "5deba4984e0c435efa18ba226fbaff5490e5fa195fc138a483426abbbc68889d",
+          "core": "c2",
+          "interpretation": "物体の動かしにくさを表す量は、重力の違う月でも変化しない",
+          "gloss": "質量",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "fd30f2d457d083eada190e76a87bc710eefe159ae1ac9d3cf4f842156efcb16a",
+          "core": "c2",
+          "interpretation": "一枚ずつ調べる必要がある書類が山のようにまとまっている",
+          "gloss": "大量",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3a/1",
+          "fingerprint": "056d6067356332f6a1c02d5dd9ed589e5ffb9b18fec084f2ed3f5f57731c6086",
+          "core": "c2",
+          "interpretation": "人々がすき間なく集まり出口をふさいでいる",
+          "gloss": "人の塊",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3b/1",
+          "fingerprint": "666636f05d1d62f12d658ad128eddd3d305c6d27d6d5d15504ff979e98eccb33",
+          "core": "c2",
+          "interpretation": "一般の多くの人を一つの大きな読者層と捉える",
+          "gloss": "大衆",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/—/1",
+          "fingerprint": "6c3b56bf3b5eb343e4231aa4cf122146c1f085cd9bab3c66ba0fc2e45d5545a5",
+          "core": "c2",
+          "interpretation": "演出家が踊り手を舞台奥の一か所にまとめる",
+          "gloss": "集結させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vi/—/1",
+          "fingerprint": "e9148cb4a8f9b4e1e2c2b767c5a2e0843685366f30f3e49a1548e86e570bdfbf",
+          "core": "c2",
+          "interpretation": "暗い雲が丘の上で次第に大きな塊を作る",
+          "gloss": "集まる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/1a/1",
+          "fingerprint": "1732b805a685100784c2394494db1e78c4de499b9a4926caa568093f7ba86eed",
+          "core": "c2",
+          "interpretation": "一度に多数の受け手へ情報を届ける通信を指す",
+          "gloss": "大衆向けの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/1a.also/1",
+          "fingerprint": "0b4fe320c1cadbfa7be5df2f86bcd23efd85bbacb1726403e1ff17b088901ef2",
+          "core": "c2",
+          "interpretation": "多数の消費者を一つの同じ買い手のように捉えている",
+          "gloss": "大衆としての",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/1b/1",
+          "fingerprint": "d7a0a4ce16ef841fd1dce6ea1f0ddbc3a9bdc580f5f781eef6aff9c1a7b51340",
+          "core": "c2",
+          "interpretation": "工場閉鎖で失業する人が一度に大勢出た",
+          "gloss": "大量の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/1c/1",
+          "fingerprint": "9cdb0f43f71c6505cc18aa04154be6fdabc4acc7cd25fb9f9adaeaab8f9dab70",
+          "core": "c2",
+          "interpretation": "同じおもちゃをまとめて多数作ることで価格を抑えた",
+          "gloss": "大量生産の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/2/1",
+          "fingerprint": "cca30af531560c9edf2d43764d051b7824ef6f7a71586c4ed3dda2c67a309571",
+          "core": "c2",
+          "interpretation": "小さな明かりが一緒に輝いて生む効果を指す",
+          "gloss": "全体としての",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/abbreviation/—/1",
+          "fingerprint": "3e9c77f831249d933627e0bc3f11825fe81ddd0f8199b3a839405680f7a58b37",
+          "core": "c3",
+          "interpretation": "ボストンの後の Mass. がその都市のある州を示す",
+          "gloss": "マサチューセッツ州",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}
