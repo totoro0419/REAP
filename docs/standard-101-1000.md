@@ -1,8 +1,8 @@
 # REAP 例文制作進捗
 
 Standard 2300/2300 語。辞書対応 19399、補完 3187、計 22586 組。省略 2025。verified 1708 語、draft 592 語。
-Basic 400/716 語。辞書対応 7640、補完 3472、計 11112 組。省略 848。verified 202 語、draft 198 語。
-合計 2700 語、33698 組。未制作 316 語。次は Basic 401。
+Basic 412/716 語。辞書対応 7782、補完 3535、計 11317 組。省略 858。verified 208 語、draft 204 語。
+合計 2712 語、33903 組。未制作 304 語。次は Basic 413。
 状態はJSONの集計。全語義の再照合は未完了。構造検査は node scripts/check-examples.mjs data/examples/{main,basic}/*.json （両冊完成時は --complete を追加）。
 
 ## 再確認する語義（Standard）
@@ -800,3 +800,9 @@ Basic 400/716 語。辞書対応 7640、補完 3472、計 11112 組。省略 848
 - basic:398 field 1c.alsoの戦闘そのものと場所の読み分け。
 - basic:399 security 2bの保証人と4aの防護物の現代的な語域。
 - basic:400 air 2b(2)の放送時間そのものと放送中の区別、1bと7の文語的語域。
+- basic:404 stage 5bの領域、第4項2の研修生を表す語義の採否、形容詞の典型表現。
+- basic:405 space 4と4.also、9の数学と一般空間の区別。
+- basic:408 single 形容詞5a・5b・7の文語性と7の自然な用例、名詞3bの例を確認。
+- basic:409 performance 語義6を用語説明から実際の使用例へ改善し、alsoとの区別を確認。
+- basic:410 choice 名詞3a・5が現代に残る語域を確認。
+- basic:412 wrong 動詞2の古さを再確認。
