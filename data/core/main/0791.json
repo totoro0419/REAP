@@ -1,0 +1,586 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:791",
+      "headword": "vain",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/vain",
+        "https://www.merriam-webster.com/dictionary/vain"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "中身や実りが伴わない",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 vanus",
+                "meaning": "空の、実を結ばない"
+              }
+            ],
+            "meaning": "中が空っぽの"
+          },
+          "bridge": "努力しても成果が残らないことと、自分の見栄えにばかり価値を置くことを、外と中の差で捉える。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1/1",
+          "fingerprint": "36dbe86e4846fd32a932248291769ab9f74def56fdf5b7442a1315fe9c1afd9e",
+          "core": "c1",
+          "interpretation": "髪の見栄えに気を取られ、鏡のたびに自分の姿を確かめる",
+          "gloss": "うぬぼれた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "abfc4af85da401c0172bd5c654ef8b311fa91e8728895376aa75378420ef31c2",
+          "core": "c1",
+          "interpretation": "最終バスに乗ろうと試みたが、望んだ結果が得られなかった",
+          "gloss": "むなしい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3/1",
+          "fingerprint": "898ac1d2e87c5494e2cbe3863e871e5a433dcd3097813b9f3fb68868ebfbf4e2",
+          "core": "c1",
+          "interpretation": "改革を語る言葉に、それを実現する行動が伴わなかった",
+          "gloss": "口先だけの",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in vain",
+          "fingerprint": "ebacd7f917917d9b6f93d6fb1351024e9b429faa5d2c615bd02f3dd4cd2e7e4b",
+          "core": "c1",
+          "interpretation": "in vain が捜索全体にかかり、渡る方法が見つからなかったと示す",
+          "gloss": "むだに",
+          "status": "verified"
+        },
+        {
+          "key": "extra/not be in vain",
+          "fingerprint": "18d39655f0874468eada7db15f5035e0def4e90fb654e8af6fce52d1e8de5d74",
+          "core": "c1",
+          "interpretation": "in vain を否定し、図書館の存続という成果が残ったことを伝える",
+          "gloss": "無駄ではなかった",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:792",
+      "headword": "fake",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/fake",
+        "https://www.merriam-webster.com/dictionary/fake"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "本物らしく見せかける",
+          "origin": {
+            "parts": [
+              {
+                "form": "英語の俗語 fake",
+                "meaning": "偽造の"
+              }
+            ],
+            "meaning": "本物を装った"
+          },
+          "bridge": "それ以前の由来は不明。実際とは違う印象を作る点で、偽物と人のふりを結びつける。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/—/1",
+          "fingerprint": "b2f375e6c65d09b8d68eb53d9189fcfa9beffead17432c4218bac7f674a94dcf",
+          "core": "c1",
+          "interpretation": "本物に見える果物に、実際の果物としての中身はない",
+          "gloss": "作り物の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/a/1",
+          "fingerprint": "a3e4b6ad1798c8eb0095e88f2de7cde31d612b61b7265c6c4e37261bcb405514",
+          "core": "c1",
+          "interpretation": "絵の中で真作に似せて作られた一点を指す",
+          "gloss": "偽物",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/b/1",
+          "fingerprint": "a1336702a3821c8c21facacd8689fee223a7cb6fc341ff764e990b4ee316edff",
+          "core": "c1",
+          "interpretation": "医者の身分を装っていた人物を指す",
+          "gloss": "偽者",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/c/1",
+          "fingerprint": "7f50892e29e0485d8ef85497c2c1ab66b193909dc289e8f5156a89b3803449d2",
+          "core": "c1",
+          "interpretation": "肩で一方向へ行くように見せて守備を逆に動かす",
+          "gloss": "フェイント",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/1/1",
+          "fingerprint": "cefc259a77ad85b046490589c01819449f41bde59d2de4be8035128371c865c5",
+          "core": "c1",
+          "interpretation": "写真に実際とは違う日付を本物らしく記す",
+          "gloss": "改ざんする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/2/1",
+          "fingerprint": "7a4f5b115b6bf39e4269069576cab16a163202a99b0c8e33861738b20556d41c",
+          "core": "c1",
+          "interpretation": "楽しい気持ちがなくても撮影用に笑顔を作る",
+          "gloss": "作り笑いをする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/3/1",
+          "fingerprint": "20931e987eaff99969f4c6971cdaaac1787fae82a3841d6c56d166376db37e71",
+          "core": "c1",
+          "interpretation": "動くふりでキーパーを惑わせ、out of position の示す結果に導く",
+          "gloss": "フェイントで誘い出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/4/1",
+          "fingerprint": "ed0b74242f345d916016c6bd4ca7f949155cac118d742e86ee646368713898d4",
+          "core": "c1",
+          "interpretation": "fake it で、歌詞を覚えているように即興で切り抜ける",
+          "gloss": "その場を取り繕う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vi/1/1",
+          "fingerprint": "eac8e7d40cea4235651d47f12efe30a93bf700c369b11b8aaa1d63f12ff96fe1",
+          "core": "c1",
+          "interpretation": "実際には起きたまま眠っているように見せている",
+          "gloss": "ふりをする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vi/2/1",
+          "fingerprint": "6896db5b31d27aa309f25af0317aa463c6bb8d918bac286c1b18b587f29af27f",
+          "core": "c1",
+          "interpretation": "right は見せかけた方向で、本当に進んだのは左",
+          "gloss": "右へ行くふりをする",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:793",
+      "headword": "risky",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/risky",
+        "https://www.merriam-webster.com/dictionary/risky"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "悪い結果を招くおそれがある",
+          "origin": {
+            "parts": [
+              {
+                "form": "risk",
+                "meaning": "危険の可能性"
+              },
+              {
+                "form": "-y",
+                "meaning": "〜を伴う"
+              }
+            ],
+            "meaning": "危険を伴う"
+          },
+          "bridge": "行動した場合に、望まないことが起こりうる点に目を向ける。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/—/1",
+          "fingerprint": "64867480dc6f2577e7044402c1f1082bda016c34d7403285dc0b363179df9e12",
+          "core": "c1",
+          "interpretation": "大雨の後に渡ると増水した川に流されるおそれがある",
+          "gloss": "危険を伴う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/too risky to",
+          "fingerprint": "9f3dfe2c60a2071b375907eea7818ec26e4701f10320d9cc15ec3509e370dd3e",
+          "core": "c1",
+          "interpretation": "厚く見えても氷が割れる危険があり、歩いて渡る判断をためらう",
+          "gloss": "危なすぎる",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:794",
+      "headword": "odd",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/odd",
+        "https://www.merriam-webster.com/dictionary/odd",
+        "https://www.aacap.org/App_Themes/AACAP/docs/resource_centers/Odd/odd_resource_center_odd_guide.pdf#page=3"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "そろいから一つ外れる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古ノルド語 oddi",
+                "meaning": "三つ目、余分な一つ"
+              }
+            ],
+            "meaning": "対にして余るもの"
+          },
+          "bridge": "二つずつ組んだ余りを出発点に、ほかと合わないものや、まとまらずに点在するものも捉える。"
+        },
+        {
+          "id": "c2",
+          "image": "診断名の頭文字",
+          "origin": {
+            "parts": [
+              {
+                "form": "Oppositional",
+                "meaning": "反抗する"
+              },
+              {
+                "form": "Defiant",
+                "meaning": "逆らう"
+              },
+              {
+                "form": "Disorder",
+                "meaning": "障害"
+              }
+            ],
+            "meaning": "Oppositional Defiant Disorder の略"
+          },
+          "bridge": "この大文字の ODD は三語の頭文字を並べた略称で、奇数や奇妙さとは別の成り立ちをもつ。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1/1",
+          "fingerprint": "6f41894a42e1ca3c3fe74185f0bcaf3e930b05f23aaa6139751e60451a71dd95",
+          "core": "c1",
+          "interpretation": "冷蔵庫から普段の食品とは違うにおいがする",
+          "gloss": "妙な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a/1",
+          "fingerprint": "f87bdf223e2fdbff7e40be4f4245ba994140c1a86489a39f7dcd8cc74579115c",
+          "core": "c1",
+          "interpretation": "仕事の時間帯が世間の通常の勤務時間から外れている",
+          "gloss": "変則的な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2b/1",
+          "fingerprint": "fe67c7d533f71bdf21917f4ca317713da55bbdd2d51fb0dab7a027ffb39f22d4",
+          "core": "c1",
+          "interpretation": "晴れ続きの中で例外的にぽつりと通り雨がある",
+          "gloss": "たまの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3a/1",
+          "fingerprint": "31da1e6b99a0e3eb8f1cca05e7cc8f56ac75eed8a3d1f5403ef4d3f9ddcfea59",
+          "core": "c1",
+          "interpretation": "対になる靴下が見つからず一枚だけ残る",
+          "gloss": "片方だけの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3b(1)/1",
+          "fingerprint": "3b389a919a540c0f11c6f56acb4961dc41ad850025d65de69ba1f10e2d8f4975",
+          "core": "c1",
+          "interpretation": "十一人で二人組を作ると一人が組に入れない",
+          "gloss": "余った",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3b(2)/1",
+          "fingerprint": "eeafb327958b0539b3579e5f281ee7e8c8523825019a552b0c45af4138c6b095",
+          "core": "c1",
+          "interpretation": "雑誌が全号そろわず、数号だけがばらばらにある",
+          "gloss": "ばらの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4a/1",
+          "fingerprint": "96dd1578109a20a2d1e130d261883d98cb0d68a9d73348d0c39832ac72dc9e7c",
+          "core": "c1",
+          "interpretation": "二つずつ組にすると一つ余る数を選ぶ",
+          "gloss": "奇数の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4b/1",
+          "fingerprint": "5bb5b127040028b63566d7c3d195248f1ff63f175d5884da428b1e3e5b49ebd9",
+          "core": "c1",
+          "interpretation": "審査員が二等分できない人数なら二択で同数にならない",
+          "gloss": "奇数の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4c/1",
+          "fingerprint": "5f8805dd785541d137c8ba06d8c4abf4ab01ee2d6bd6e97577870f8078d98d42",
+          "core": "c1",
+          "interpretation": "数学で入力の符号を逆にすると出力の符号も逆になる性質をこう呼ぶ",
+          "gloss": "奇関数の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5a/1",
+          "fingerprint": "5db9a5cd47918caa9dfdb79b727bf428843ada5a66a42226fa7773c9c06921a5",
+          "core": "c1",
+          "interpretation": "fifty の後に付き、五十という区切りを少し超えた端数があることを示す",
+          "gloss": "五十余りの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5b(1)/1",
+          "fingerprint": "43fd4f117b3d63aead447726a64515d33072f4e9123f841613d2dfaf1ffa5579",
+          "core": "c1",
+          "interpretation": "カーテンを作った後にまとまった布から切り離されて残った部分",
+          "gloss": "端切れの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5b(2)/1",
+          "fingerprint": "8c13b37d56d764ea47634cbdb51ad4ba4cc0c3b440d471afee1d77649a67a6db",
+          "core": "c1",
+          "interpretation": "まとまった金額の端にあるような細かい硬貨を指す",
+          "gloss": "小銭",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/6/1",
+          "fingerprint": "9ef370e47bea8e92359ebdc8a8b8640573fbc8cac60c99969bbf6016d09b3693",
+          "core": "c1",
+          "interpretation": "屋根裏でも普段は注意が向かない片隅を指す",
+          "gloss": "人目につかない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/abbreviation/—/1",
+          "fingerprint": "04fd7be4618679515826a53d416301473c90bdbb39fcb07b3377d723ce8d149e",
+          "core": "c2",
+          "interpretation": "記事では三語の名称を頭文字だけで表している",
+          "gloss": "反抗挑発症の略",
+          "status": "verified"
+        },
+        {
+          "key": "extra/the odd one out",
+          "fingerprint": "93412ce30e2408751c58449eaf49593a37fc806e0d5c96abdd1d2dc67b176275",
+          "core": "c1",
+          "interpretation": "odd one out で、二つの果物と同じ組に入らないニンジンを選ぶ",
+          "gloss": "仲間外れ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/odd jobs",
+          "fingerprint": "b37847db1d89b369292c39cba90129a95f2ea81735d4c405f4ab436d6913091b",
+          "core": "c1",
+          "interpretation": "定まった一つの仕事にまとまらない、こまごました用事を引き受ける",
+          "gloss": "雑用",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:795",
+      "headword": "ignorant",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/ignorant",
+        "https://www.merriam-webster.com/dictionary/ignorant"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "知識や情報が抜けている",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 ignorare",
+                "meaning": "知らない"
+              },
+              {
+                "form": "-ant",
+                "meaning": "〜している"
+              }
+            ],
+            "meaning": "知らずにいる"
+          },
+          "bridge": "広く知識を欠く場合も、特定の事実を知らされていないだけの場合も表せる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "42794d1176f945532561652f3538873b041cd514cf50bd29122dc2fe60c2943e",
+          "core": "c1",
+          "interpretation": "学校に通わなかっただけで知識全般が欠けているとは決められない",
+          "gloss": "無知な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1a.also/1",
+          "fingerprint": "881e1944193679d5a6d1dd6fcf72d38369ff36ad2e2ac1a46c097c329fa2526c",
+          "core": "c1",
+          "interpretation": "of が知らない範囲をラグビーの規則に絞る",
+          "gloss": "全く知らない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "2b724d3c242fe5bf27ef753e88b4d9b966512ff63e3a0c8bc96a0ffff6f82590",
+          "core": "c1",
+          "interpretation": "田舎の暮らしをよく知らずに書いたことが発言に表れている",
+          "gloss": "無知から来る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "738920ddb0cf279bbdc25707ab8eebf5aab2bf591fa3ad4cf24b16e3779e45c8",
+          "core": "c1",
+          "interpretation": "keep が、決定を知らない状態に私たちをとどめたことを示す",
+          "gloss": "知らせずにおく",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be ignorant of the fact that",
+          "fingerprint": "522d5c8642304742ca2ad25e58319e87d77edc22a3e6c5f3e8b82c6174364371",
+          "core": "c1",
+          "interpretation": "of the fact that 以下の国境閉鎖という情報が本人に届いていなかった",
+          "gloss": "知らなかった",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:796",
+      "headword": "contrast",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/contrast",
+        "https://www.merriam-webster.com/dictionary/contrast"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "並べて違いを際立たせる",
+          "origin": {
+            "parts": [
+              {
+                "form": "contra",
+                "meaning": "向かい合って"
+              },
+              {
+                "form": "ラテン語 stare",
+                "meaning": "立つ"
+              }
+            ],
+            "meaning": "向かい合って立つ"
+          },
+          "bridge": "二つを向かい合わせれば片方だけでは見えにくい差がはっきりする。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/—/1",
+          "fingerprint": "ef70927e6ef19773fb2bcc3cf75682dd2744868bf7dd2d276cfd7513c90371d1",
+          "core": "c1",
+          "interpretation": "映画が村と首都の生活を並べ、違いを見せる",
+          "gloss": "対比する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/—/1",
+          "fingerprint": "39db6fb2abc0e60471df8e838bfd3d7db040f8c18ac0ee7d5e99b80af6b86c8f",
+          "core": "c1",
+          "interpretation": "外の騒音を背景に彼女の声の静かさが引き立つ",
+          "gloss": "際立って対照をなす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1a/1",
+          "fingerprint": "8e1440f2df64fe44bacac24d2ea02fce103955986e6baa69345055e92464b93f",
+          "core": "c1",
+          "interpretation": "周囲との色などの差を利用して赤い花に目を引く",
+          "gloss": "対比",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b/1",
+          "fingerprint": "8e01a3bba0767768f6c1ba099676d004d9804e1453bb67c3f05a80a142618fc4",
+          "core": "c1",
+          "interpretation": "文字と背景の明るさの開きを大きくして読みやすくする",
+          "gloss": "明暗差",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2a/1",
+          "fingerprint": "4634ad24c67dd29decc2903ad496ccc7fdd6e542a2281dc34cfd1b32a034fa3d",
+          "core": "c1",
+          "interpretation": "姉妹を並べて見ると際立つ差そのものに驚く",
+          "gloss": "違い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2b/1",
+          "fingerprint": "e0fd28e46b67153e4f9ccbbc75824a948de67884dc70c36d548541e232383e19",
+          "core": "c1",
+          "interpretation": "二つの原稿を並べ、どこが削られたかを浮かび上がらせる",
+          "gloss": "対照して比べること",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2b/2",
+          "fingerprint": "f358e51f662eef851ae166b0bccffcd76da2e49e610594888c475b0f2c3bde01",
+          "core": "c1",
+          "interpretation": "昨日の混雑と向かい合わせると今日の無人の通りが際立つ",
+          "gloss": "好対照をなす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3/1",
+          "fingerprint": "47a7ca9437efaa032ffd07aa5b04a956a23c491f1c04ce957c1784721afc6ec2",
+          "core": "c1",
+          "interpretation": "運転手の陰気さのおかげでガイドの明るさがありがたく感じられる",
+          "gloss": "対照的な存在",
+          "status": "verified"
+        },
+        {
+          "key": "extra/by contrast",
+          "fingerprint": "e2119d7c252faabb4931d30a2b25e70d1bcfc198ae3536eaacb9979aa39ef099",
+          "core": "c1",
+          "interpretation": "by contrast が朝の涼しさを比較の背景にして午後の蒸し暑さを示す",
+          "gloss": "対照的に",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in contrast to",
+          "fingerprint": "96157450fbf42002d73c1795981e5d052af9984b52eec14ebb02cea4bf4a98ef",
+          "core": "c1",
+          "interpretation": "to の後の一作目を基準に、今作の結末の違いを示す",
+          "gloss": "〜と対照的に",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}
