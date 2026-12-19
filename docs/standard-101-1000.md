@@ -1,52 +1,19 @@
 # REAP 例文制作進捗
 
-Standard 2300/2300 語。辞書対応 19468、補完 3198、計 22666 組。省略 1973。verified 2247 語、draft 53 語。
+Standard 2300/2300 語。辞書対応 19471、補完 3200、計 22671 組。省略 1972。verified 2280 語、draft 20 語。
 Basic 716/716 語。辞書対応 11407、補完 4618、計 16025 組。省略 1220。verified 385 語、draft 331 語。
-合計 3016 語、38691 組。未制作 0 語。再確認対象 384 語。全件構造検査合格。
+合計 3016 語、38696 組。未制作 0 語。再確認対象 351 語。全件構造検査合格。
 JSONから集計。収録済み範囲の構造検査と意味検証は別。全件検査は node scripts/check-examples.mjs data/examples/{main,basic}/*.json --complete
 
 ## 再確認する語義（Standard）
 
 - main:41 manage 1 vi 2b 操作可能性の用法
 - main:353 mean 第3項3はMWで論理学限定の表示なし。省略を撤回し、仲介を表す文語の実例を再照合。
-- main:630 scratch 名詞2・4・5a・8b、形容詞3の使用域を照合
-- main:644 strike vi5・12・16〜18、vt4a・16・22の用例と語義の一致を再確認
-- main:645 beat vi1c・4と名詞4c.also・5b・6の語法再確認
-- main:651 shake 名詞2b・3bの使用域と音楽用法の省略可否を再確認
-- main:679 conclude vi2bのconclude onの自然さを再確認
-- main:686 assume vt7bの共同経営者を迎える語法を再確認
-- main:693 regard 名詞5と自動詞1・2の現代の用例を再確認
-- main:751 indifferent 3・4・5bの現代における使用域を確認
-- main:757 tidy 形容詞4の肉づきがよいという用例の自然さを再確認
-- main:770 plain 名詞2の単独での用例と副詞第1項の文体を再確認
-- main:776 sort vi2・3の現代での使用域を再確認
-- main:779 positive 形容詞2b(1)・3a、名詞b・d.alsoの用例を再確認
-- main:785 negative 形容詞2a、名詞2a・7.also、動詞の使用域を確認
-- main:808 sharp 形容詞3b・名詞a・d、動詞の使用域を再確認
-- main:820 alien 動詞1の現代の使用域を確認
-- main:824 range 名詞1b・3a・4、自動詞2・3aの語義と自然さを再確認
-- main:825 scale 第3項1c・5b、第6項vi1〜3とvt2c(1)の使用域を再確認
 - main:831 account vt2と名詞4b・6bの語法を再確認
-- main:833 measure 名詞3・4a・4b(2)・5とvt1bの使用域を照合
-- main:835 split vt5・vi4、名詞3b・5・6の用例を再確認
-- main:846 match vt5a・5bの硬貨を用いる表現の用例を確認
-- main:861 supply 教会関連語義の採否と副詞supplyの綴りの使用域を照合
-- main:863 exchange 名詞4b(2)はrate of exchangeからexchange単独のレート用例にできるか確認。
-- main:866 alternative 形容詞3の交替用法の現代での使用域
-- main:870 trick MWのtrig参照を確認し誤った地域限定を撤回。5cと形容詞3の用例の語域を調査。
-- main:893 subscribe 自動詞2b.alsoは目的語なしに訂正。vt3でsubscribe toを用いない語域を再確認。
-- main:895 wipe 名詞1a・1bの現代の使用域
 - main:897 transfer 他動詞1cの変化用法の自然な構文
-- main:924 proverb 他動詞1の使用域と語法
 - main:985 total 副詞totalの実例と使用域を再確認
-- main:1032 strain 第1項3c、第2項他動詞3b・自動詞3、第3項2の文体と語法
-- main:1093 poll 名詞1・2bと他動詞1a・1bの省略範囲、投票する自動詞の文体
-- main:1097 stock 名詞4d・14a(1)と省略した専門語義を再確認
 - main:1114 relevant datedの2は古語指定ではないため採用可能な用例を要調査
-- main:1163 force 他動詞4の文脈上の曖昧さと6a・7aの差
-- main:1169 cast 他動詞5〜8、自動詞4a・5・7、名詞5・7・9aの用例と省略範囲
 - main:1172 uncover 自動詞1の自然な単独用例
-- main:1287 mutual 形容詞2で親密さがmutual単独でも伝わる用例を再確認
 - main:1289 tough 形容詞9の現代用例と省略可否を再確認
 - main:1290 conventional 形容詞4の通用範囲を確認し省略判断を再検討
 - main:1342 soul 8b・8d・8eで単独のsoulがその意味になる自然な文脈と時代性を要確認
