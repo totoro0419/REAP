@@ -1,8 +1,8 @@
 # REAP 例文制作進捗
 
 Standard 2300/2300 語。辞書対応 19399、補完 3187、計 22586 組。省略 2025。verified 1708 語、draft 592 語。
-Basic 178/716 語。辞書対応 3948、補完 1971、計 5919 組。省略 405。verified 98 語、draft 80 語。
-合計 2478 語、28505 組。未制作 538 語。次は Basic 179。
+Basic 181/716 語。辞書対応 3969、補完 1994、計 5963 組。省略 409。verified 99 語、draft 82 語。
+合計 2481 語、28549 組。未制作 535 語。次は Basic 182。
 状態はJSONの集計。全語義の再照合は未完了。構造検査は node scripts/check-examples.mjs data/examples/{main,basic}/*.json （両冊完成時は --complete を追加）。
 
 ## 再確認する語義（Standard）
@@ -682,3 +682,5 @@ Basic 178/716 語。辞書対応 3948、補完 1971、計 5919 組。省略 405�
 - basic:174 turn vt2a(3)の比喩、9bの専門性、vi2b(2)・5a(3)、名詞2c・6b・14bと親区分を再確認
 - basic:177 hand 名詞1b(4)・10bの語感、4b・5bの区別とhand paintedの表記を確認
 - basic:178 move vt8の省略妥当性、vi6とvt7の構文分類を再確認
+- basic:179 money 名詞3、4a・4bの単独用例と場面を再確認
+- basic:181 however 接続詞1と副詞1aの区分・譲歩の用法を再確認
