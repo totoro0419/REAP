@@ -1,8 +1,8 @@
 # REAP 例文制作進捗
 
-Standard 2300/2300 語。辞書対応 19399、補完 3187、計 22586 組。省略 2025。verified 1708 語、draft 592 語。
-Basic 716/716 語。辞書対応 11393、補完 4619、計 16012 組。省略 1224。verified 362 語、draft 354 語。
-合計 3016 語、38598 組。未制作 0 語。次は Basic 717。
+Standard 2300/2300 語。辞書対応 19400、補完 3187、計 22587 組。省略 2024。verified 1712 語、draft 588 語。
+Basic 716/716 語。辞書対応 11393、補完 4619、計 16012 組。省略 1224。verified 363 語、draft 353 語。
+合計 3016 語、38599 組。未制作 0 語。再確認対象 941 語。全件構造検査合格。
 JSONから集計。収録済み範囲の構造検査と意味検証は別。全件検査は node scripts/check-examples.mjs data/examples/{main,basic}/*.json --complete
 
 ## 再確認する語義（Standard）
@@ -323,7 +323,6 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - main:1199 geography 名詞4a・4bの比喩的用例の差
 - main:1201 faculty 名詞3aの旧来の職業集団の意味と4の教会用法
 - main:1202 intermediate 名詞2と自動詞1の現代語法、形容詞2の学年範囲
-- main:1206 insight MW同一ページ第1項は別表記in sight。見出し語insightとの収録範囲を再確認
 - main:1207 caution 名詞2のprecautionとの使い分けと4の地域・文体
 - main:1208 will 第1項の本動詞と第3項の区別、名詞2b・4bの用例
 - main:1209 option 名詞1と2aの行為と権利の区別
@@ -494,7 +493,6 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - main:1791 grave 形容詞3cの扱いと第5項1bの現代用例を再確認
 - main:1792 primary 名詞1・5aと形容詞2eの適用範囲を再確認
 - main:1793 vital 1b(1)と1b(2)の歴史的な使用域・連語を確認
-- main:1801 misleading 辞書本文は原形misleadを表示。見出し語misleadingの形容詞の独立項目の有無を確認
 - main:1802 obscure 第3項で名詞と形容詞の名詞的用法を区別できる用例を確認
 - main:1804 neat 形容詞6・副詞1と2・家畜を指す名詞の使用域を確認
 - main:1806 straightforward 副詞の単独用法とstraightforwardlyの自然さを比較
@@ -579,7 +577,6 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - main:2186 appliance 第1義の適用を意味する名詞と2aの自然さを確認。
 - main:2189 staple 第3項2・5の採否を確認。
 - main:2191 autograph 動詞1の署名以外の自筆用法を確認。
-- main:2193 rhetoric 第2項はrhetoricalの低頻度異形。MWの用例に沿い一般形rhetoricalで制作。見出しの扱いを再検討。
 - main:2196 lord 英国称号の規則との対応と名詞1e・動詞の一般義を確認。
 - main:2197 saint 名詞2b・3b・5と動詞の文体・採否を確認。
 - main:2202 token 名詞6の識別特徴を指す古風な用法を再確認。
@@ -590,7 +587,6 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - main:2224 imperial 名詞2・4の地域性や専門性の根拠と形容詞3aの用例を確認。
 - main:2229 tentative 名詞tentativeの現代用法と複数形の典型的な文脈を再確認。
 - main:2235 future-oriented MWのハイフン形・空白形とも本文取得不可、サイト内検索該当なし。https://www.merriam-webster.com/dictionary/oriented と https://www.merriam-webster.com/dictionary/future を参照。独立項目の有無・語義番号未確認、補完例のみ。
-- main:2236 intact 2aの採否と第2義の親見出しの適用範囲を確認。
 - main:2243 dormant 3a・3bの区別と組み合わせを確認。
 - main:2254 vulgar 3aの普通分数という固定表現と5a〜cの時代・文体の適合性を確認。
 - main:2258 preoccupied 2bで物理的な場所が先に占有された意味の現代用例を確認。
@@ -811,7 +807,6 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - basic:417 pick 動詞6aの探る動きと2aの区別、名詞第2項1の一撃の用例。
 - basic:418 personal 5a・6の採否と名詞1の語域。
 - basic:419 animal 2bとbroadlyの対象範囲、5.alsoの実例を再照合。
-- basic:420 arrive 別見出しarrivéのアクセントと採用範囲。
 - basic:421 century 2のクリケットの用法と4の競走での自然な距離表現。
 - basic:422 fight 5bが自分で犬と戦ったとも読めるため文脈を確認。
 - basic:423 leader 1c(3)の議院全体を率いる役割と役職名、2bの採否。
