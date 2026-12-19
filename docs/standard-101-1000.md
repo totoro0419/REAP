@@ -1,9 +1,9 @@
 # REAP 例文制作進捗
 
 Standard 2300/2300 語。辞書対応 19471、補完 3200、計 22671 組。省略 1972。verified 2280 語、draft 20 語。
-Basic 716/716 語。辞書対応 11442、補完 4625、計 16067 組。省略 1187。verified 487 語、draft 229 語。
-合計 3016 語、38738 組。未制作 0 語。再確認対象 249 語。全件構造検査合格。
-JSONから集計。構造検査と意味検証は別。node scripts/check-examples.mjs data/examples/{main,basic}/*.json --complete は38,723組で合格。以降は実行環境の切断に伴い同スクリプトをV8で実行（ファイル読込・引数・assert・出力のみ代替）。
+Basic 716/716 語。辞書対応 11454、補完 4626、計 16080 組。省略 1177。verified 511 語、draft 205 語。
+合計 3016 語、38751 組。未制作 0 語。再確認対象 225 語。全件構造検査合格。
+JSONから集計。構造検査と意味検証は別。node scripts/check-examples.mjs data/examples/{main,basic}/*.json --complete で再検証済み。
 
 ## 再確認する語義（Standard）
 
@@ -34,30 +34,6 @@ JSONから集計。構造検査と意味検証は別。node scripts/check-exampl
 - basic:25 but 接続詞1dのunless相当の用例と1eの非標準性を再確認。
 - basic:27 by 形容詞1・2の独立した修飾例と複合語の区別、名詞の成句以外での使用域。
 - basic:99 down 自動詞、形容詞5a、名詞5のdowner参照先と語域、名詞8の標準的表現との関係を再確認。
-- basic:223 member 2a・2bの説明文から用例への改善、4a・4dの範囲を確認
-- basic:225 bad 副詞の非標準的な使用域と形容詞10の俗語での用例を確認
-- basic:226 city 1b・1eの制度的な語義、4のスラングの自然さを再確認
-- basic:230 side 第3項vt1は現代英語でwithが普通のため要修正。vt2・3の省略、名詞第4項を再確認
-- basic:235 low 9c の参照先 flat 8a の半音下げと音程のずれの区別、12b の単独用例を確認。
-- basic:236 speak vi 3b signal と vt 2 の例を再確認。
-- basic:239 train 他動詞5の現代性を再確認。
-- basic:242 rather 成句 the rather の識別表記を確認。
-- basic:245 hard 6b の植物、8b(2) の cases の自然さ、4b の金兌換の範囲を確認。
-- basic:247 control 名詞1a の行為と管制組織の区別を再点検。
-- basic:249 concern 名詞5 の器具を指す用法の現代性。
-- basic:253 stand 名詞1c(2)、2、5b の現代性と他動詞4bの採否。
-- basic:254 whole 形容詞1a(3) の古い表現の採否、1cと1a(1)の区別。
-- basic:258 fall 他動詞の fell 1 参照範囲、vi 6d、名詞9の省略と旧用法の再確認。
-- basic:259 water 名詞7 の単独使用、他動詞4の一般義と専門義を再検討。
-- basic:263 past 形容詞1a の後置用法の自然さを確認。
-- basic:264 power 名詞8と1aの区別、形容詞2.also、名詞9の狭義も採用できるか確認。
-- basic:265 test 名詞1bと3、略号の使用例を確認。
-- basic:270 return 他動詞3a、名詞2c(3)・4a/b・6b の現代性と訳し分け。
-- basic:271 mother 1b(1)・3・4の用例と動詞1bの現代性を確認。
-- basic:272 walk 名詞4・10・11b(2)の自然さと範囲を再確認。
-- basic:275 stay 第3項vi2・vt1、第4項1a・4、第6項の現代性と他動詞の構文を確認。
-- basic:276 stop 名詞3aの障害物と1aの停止、3b.also の目盛りと段数の区別を再確認。
-- basic:277 several 2a は法律文脈などで複数を表す自然な用例へ再検討。
 - basic:278 light 第1項6d・16、第4項6c・15、第6項1・3の語法と現代性を確認。
 - basic:279 bit 第1項3と第2項1bの比喩用法は現代性と自然な用例を重点再確認。
 - basic:282 sit vi9b・vt2と4・名詞1の現代語での用例を再点検。
