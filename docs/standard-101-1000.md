@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1810 保存済み。次は 1811。残り 490 語。Basic 0/716。未制作計 1206 語。
-Standard 全保存分の辞書対応 16680、補完 2760、計 19440 組。省略 1756。verified 1318 語、draft 492 語。
+Standard 1–1820 保存済み。次は 1821。残り 480 語。Basic 0/716。未制作計 1196 語。
+Standard 全保存分の辞書対応 16761、補完 2768、計 19529 組。省略 1763。verified 1325 語、draft 495 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -499,3 +499,6 @@ Standard 全保存分の辞書対応 16680、補完 2760、計 19440 組。省�
 - 1804 neat 形容詞6・副詞1と2・家畜を指す名詞の使用域を確認
 - 1806 straightforward 副詞の単独用法とstraightforwardlyの自然さを比較
 - 1808 elaborate 自動詞2と他動詞2の現代例を確認
+- 1814 wit 3bの語法を再確認
+- 1816 dim 名詞1の複数形と略語1の表記を確認
+- 1818 barren 名詞2の単数形の自然な用法を再確認
