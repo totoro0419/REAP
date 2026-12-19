@@ -184,6 +184,6 @@ REAPは、日本語訳の暗記だけではなく、英単語が実際にどの�
 
 短く具体的な核を仮定し、全用例に当てて見直す。異なる由来や独立した意味系統は分け、品詞だけでは分けない。originは資料に基づく由来、bridgeは理解のための見方で、歴史的な変化を主張しない。文脈で核がどう具体化するかを一例ずつ示し、構文や慣用表現の働きも扱う。表示は「解釈」→ 訳語。原文・対訳は既存教材を参照する。
 
-data/core/main/ の各JSON（schemaVersion 1）はwords内にid、headword、sources、cores、examples、statusを持つ。coreは語内のidを参照。例文は語IDとkey（辞書項目・品詞・語義・定義枝番、補完はusage）で結合し、英文・対訳・exampleStatusのSHA-256をfingerprintとして変更を検知する。配列順では結合しない。未確定例は再確認し、解決しなければpendingと理由を残し、解釈・訳語・核の参照をnullにする。保留を含む語はdraft。制作・内容確認済みはverifiedで、公開とは区別する。例文のnoteは原本との対応などに関する編集上の注意。verifiedは当該の文脈解釈についての判定で、元の語義番号の再認定ではない。
+Standard 1〜2300はdata/core/main/、Basic 1〜716はdata/core/basic/ に保存する。各JSON（schemaVersion 1）はwords内にid、headword、sources、cores、examples、statusを持つ。coreは語内のidを参照。例文は語IDとkey（辞書項目・品詞・語義・定義枝番、補完はusage）で結合し、英文・対訳・exampleStatusのSHA-256をfingerprintとして変更を検知する。配列順では結合しない。未確定例は再確認し、解決しなければpendingと理由を残し、解釈・訳語・核の参照をnullにする。保留を含む語はdraft。制作・内容確認済みはverifiedで、公開とは区別する。例文のnoteは原本との対応などに関する編集上の注意。verifiedは当該の文脈解釈についての判定で、元の語義番号の再認定ではない。
 
-node scripts/check-core.mjs で100語の構造・全対応を検証する。途中は末尾番号を引数にする。意味、自然さ、語源の妥当性は別に確認する。UI・公開は別工程とする。
+node scripts/check-core.mjs で両単語帳の全件を検査する。途中は `node scripts/check-core.mjs main 101 120` のように単語帳（main / basic）・開始番号・終了番号を指定する。数字1つならStandardの末尾番号とする。意味、自然さ、語源の妥当性は別に確認する。UI・公開は別工程とする。
