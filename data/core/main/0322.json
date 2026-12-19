@@ -1,0 +1,939 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:322",
+      "headword": "traffic",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/traffic",
+        "https://www.merriam-webster.com/dictionary/traffic"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "ある経路を行き交う流れ",
+          "origin": {
+            "parts": [
+              {
+                "form": "イタリア語 traffico",
+                "meaning": "商取引"
+              }
+            ],
+            "meaning": "商売のために品物を運び取引すること"
+          },
+          "bridge": "売買で何が行き交うかに注目すると、車や人の往来、情報のやり取りにも重なる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a(1)/1",
+          "fingerprint": "69a4e8e67df231289161ef941d3ccd0cb5958fb0a331c87ae831e36a9cb07e73",
+          "core": "c1",
+          "interpretation": "道を渡る人の前を次々と通過する車をまとめて見る",
+          "gloss": "車の流れ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1a(2)/1",
+          "fingerprint": "dd9837a1753b2e050d7b005082127001bcd8977ad65d7097c033f711bdf8b16a",
+          "core": "c1",
+          "interpretation": "車の流れの中に入ったまま抜け出せないことを stuck in が示す",
+          "gloss": "渋滞",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1a(3)/1",
+          "fingerprint": "bec9fde304440e453b4146debab97d0cdaddd0cc80b1b0adb4e619b32718b7a3",
+          "core": "c1",
+          "interpretation": "夜間に止められるのは橋を渡る車の往来だ",
+          "gloss": "車両の通行",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "0746d0f84af4a46699963de2b32fa93d163ec1ccdef7067eb72b6596b2a5aaeb",
+          "core": "c1",
+          "interpretation": "ネットワークを行き交うデータのうち映像通話の占める量を見る",
+          "gloss": "通信量",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "20e1d1c7c5363078f26a449a1b3a774685bb5be6dd7b6e29a48127f2b5150b8d",
+          "core": "c1",
+          "interpretation": "foot が店に足を運ぶ人の流れに絞り、その規模を比較する",
+          "gloss": "来店客数",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "321a13698780f827fb2f3c147072001b991f6cd5867983c597ecf09e99dcf70a",
+          "core": "c1",
+          "interpretation": "鉄道が運ぶ貨物全体のうち石炭の占めた割合を見る",
+          "gloss": "貨物輸送量",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/1",
+          "fingerprint": "41775d33f96d34510420d8935d34c5eb0ccd7cebba17d02866d1cc8f8d81951e",
+          "core": "c1",
+          "interpretation": "鉄道で移動していた人の流れが航空機へ移った",
+          "gloss": "旅客輸送",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4a/1",
+          "fingerprint": "823ea7af84130cd2c7db97145af6d10887a022d2b1aa84923a1f7545036f0631",
+          "core": "c1",
+          "interpretation": "香辛料が港を通じて海外と行き来し利益を生んだ",
+          "gloss": "貿易",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4b/1",
+          "fingerprint": "5c2a4568a89caf5a98cbe8719d4eae6dd80977ff22dc3a403769f5f14d5293a1",
+          "core": "c1",
+          "interpretation": "大学の近くで古本が人から人へ盛んに売買されていた",
+          "gloss": "取引",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4c/1",
+          "fingerprint": "6590457a538dc1ad933772e79a3074b9b6d76b4185e01d33da2076771186b994",
+          "core": "c1",
+          "interpretation": "象牙が法に反して取引される流れを問題にしている",
+          "gloss": "密売",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5a/1",
+          "fingerprint": "b05b725f4ba046fa2acb030e305c1ddc6b66d03a02aa18f7c75c743f3bc0aa7d",
+          "core": "c1",
+          "interpretation": "二つの共同体の間で人や物の行き来がほぼなかった",
+          "gloss": "交流",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5b/1",
+          "fingerprint": "4ed43e35ee05c06a69809c9662befc2b49f61e448afa252aacf8ab5223da1f77",
+          "core": "c1",
+          "interpretation": "手紙を通じて考えが一方から他方へ、また逆にも伝わった",
+          "gloss": "やり取り",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6/1",
+          "fingerprint": "6d449c4e4b8f7968573954c913415edac4542bc54f0065c26ce770f81dcce9c1",
+          "core": "c1",
+          "interpretation": "選手が行き交って進路が込み合う所をドリブルで抜けた",
+          "gloss": "選手の密集",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1/1",
+          "fingerprint": "77b612542ee809dab3ffd9dd937dc72867cbb7a14731ea47c1d5105db2fbc34b",
+          "core": "c1",
+          "interpretation": "in で取扱品を示し、盗品が売買されることを表す",
+          "gloss": "密売する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/2/1",
+          "fingerprint": "eb9cf107f22a963b88863070d6f05bda63bdacfe4195564b2e1e82f9133fdad4",
+          "core": "c1",
+          "interpretation": "家族の秘密を商売の品のように繰り返し作品で扱う",
+          "gloss": "題材にする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/2.broadly/1",
+          "fingerprint": "386a00d924c65f0828e74ec1c695a67852fb3df4c04d36559bbda7c14e95494f",
+          "core": "c1",
+          "interpretation": "うわさなどを持ちネタとして扱い、世間に出回らせる",
+          "gloss": "流布する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1a/1",
+          "fingerprint": "d6b2a19beddedcd90daf1358992630a8e602d153c52d83b4f327a02c083d0655",
+          "core": "c1",
+          "interpretation": "道路を通過する車の流れの大きさを heavily で示す",
+          "gloss": "通行量の多い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1b/1",
+          "fingerprint": "3e9a296ccdf68be9e6d5ac4ec47e1a9538a2c27f2ae566f0dbcadf985a43a057",
+          "core": "c1",
+          "interpretation": "店を行き来する客の多さを比べている",
+          "gloss": "客の出入りが多い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "f702c3d576648df06e8afcf45ba7b9236e45202f23ebb22297ec1ab44679f94d",
+          "core": "c1",
+          "interpretation": "珍しい鳥が取引のため不正に国境を越えて運ばれた",
+          "gloss": "密輸された",
+          "status": "verified"
+        },
+        {
+          "key": "extra/traffic jam",
+          "fingerprint": "9d3cba52d779dab0a46fc1f0c9a7850c9f39223d6e3b08fdbaf9a82b72a585e3",
+          "core": "c1",
+          "interpretation": "車の流れが詰まり、列がトンネルまで延びた",
+          "gloss": "交通渋滞",
+          "status": "verified"
+        },
+        {
+          "key": "extra/traffic lights",
+          "fingerprint": "161d0b5b3da21a2363e73e989ed6ce87d7a809753ae255caa7ff6cb7999f944a",
+          "core": "c1",
+          "interpretation": "道路の流れを制御する一組の信号を曲がる目印にする",
+          "gloss": "交通信号",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:323",
+      "headword": "sell",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/sell",
+        "https://www.merriam-webster.com/dictionary/sell"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "引き換えに相手へ渡す",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 sellan",
+                "meaning": "与える・引き渡す"
+              }
+            ],
+            "meaning": "手元のものを相手に渡す"
+          },
+          "bridge": "売買では対価を得て渡す。買い手が納得する面に注目すれば、案を受け入れさせることにもなる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "c404e0878902e245f77703556bf8ec5961ceac1b9d5ac3e75fc8e7f0a2904de7",
+          "core": "c1",
+          "interpretation": "自分の安全と引き換えに仲間を敵に差し出すのが sell out だ",
+          "gloss": "裏切る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a(1)/1",
+          "fingerprint": "f2d0efa81894055bd0a3ee50bdce29c655e00776cee4c4b809ad245202aa10e2",
+          "core": "c1",
+          "interpretation": "代金を受け取ってパソコンを同級生に渡した",
+          "gloss": "売る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a(2)/1",
+          "fingerprint": "0f5e7243c054b99b6239405e22c8f082eac98fe531b568c5e02e92c98a366bc5",
+          "core": "c1",
+          "interpretation": "切手を客に売り渡す店かどうかを尋ねる",
+          "gloss": "販売している",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "65def90f7ba5261df6aef8298aeab7917eea80921b956d4d0bf91eb5600e3074",
+          "core": "c1",
+          "interpretation": "名声を得る機会を対価にして大切な信念を手放した",
+          "gloss": "捨てる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2c/1",
+          "fingerprint": "a49d7e7a72a01ffce1be0dc9d477bd10c857faf6455a6f2594f0e8a833f26b10",
+          "core": "c1",
+          "interpretation": "命を高く売るとは、倒されるまでに敵にも大きな代償を払わせることだ",
+          "gloss": "命と引き換えに大きな犠牲を強いる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3a/1",
+          "fingerprint": "69b0636abe2a97c46da8e404a71e3e94fbbdee8088b4bd6350bc0af050c3b075",
+          "core": "c1",
+          "interpretation": "人が売買の対象にされ、into がその結果強いられた境遇を示す",
+          "gloss": "売り渡される",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3b/1",
+          "fingerprint": "b5c176164b2329afc3cb4b1facaf11ca41fb941c9d92ab09157b73bd4b32c06b",
+          "core": "c1",
+          "interpretation": "悪魔との取引で自分の魂を引き渡す伝説上の行為をいう",
+          "gloss": "魂を売る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3c/1",
+          "fingerprint": "07642e1dffec4dbd4bf4e5b162e3700d81ee626df620087fec9b105319ccfe39",
+          "core": "c1",
+          "interpretation": "クラブが対価を受けて選手を別のチームに移した",
+          "gloss": "移籍金を得て放出する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4/1",
+          "fingerprint": "fd18f2bbd105b8e34de0e7aa1d3e3c8dc00fd3438257912d9acdd712b5dfac8c",
+          "core": "c1",
+          "interpretation": "役人が便宜を商品同然に扱って見返りを得たとされる",
+          "gloss": "金品と引き換えに図る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5a/1",
+          "fingerprint": "8570d73ee2465626df06c61b54c75a66f768b671be44ed11b0e8f9b109d7535f",
+          "core": "c1",
+          "interpretation": "商品を買ってもらうように案の良さを伝え、採用を促す",
+          "gloss": "売り込む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5b/1",
+          "fingerprint": "fa1fdfba3d1cd30e3bf3ec4778df7b610f9e683b2a61ec8696f500ff0d0091c4",
+          "core": "c1",
+          "interpretation": "人を目的語に取り、on の先の鉄道旅行に乗り気にさせる",
+          "gloss": "その気にさせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6/1",
+          "fingerprint": "258d17830f9636e0d667c1d0ed3006bae5f508f65115a7fc61a0871f77236820",
+          "core": "c1",
+          "interpretation": "中身のないものをつかまされた側から、まんまと信じ込まされたことをいう",
+          "gloss": "だまされる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/7a/1",
+          "fingerprint": "7687d1188690fc17c94266c07e44ce9f4051d4e1abbd15ba268b09ade96828ab",
+          "core": "c1",
+          "interpretation": "表紙が読者に本を買う気を起こさせる",
+          "gloss": "売れ行きを伸ばす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/7b/1",
+          "fingerprint": "95c64a56861c7ed727e499db1e9c2b0561714a1b3ab6fc557adff90f59855905",
+          "core": "c1",
+          "interpretation": "商品を省き、営業担当者が売り込みに行く顧客を直接目的語にしている",
+          "gloss": "販売先とする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/7c/1",
+          "fingerprint": "a5f8a066e07fa8e582b921648756f0d2d2c90824631f1b7d8e5648da37e1a404",
+          "core": "c1",
+          "interpretation": "長期保証が自分にこの機種を選ばせる決め手になった",
+          "gloss": "購入を決心させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/8/1",
+          "fingerprint": "26061eeb47cd0fbf17b26c20947195ae17ba8de95a7b5b3f68817f8d761ef08e",
+          "core": "c1",
+          "interpretation": "商品を主語にして買い手に渡った枚数を示す",
+          "gloss": "～枚売れる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "81b87161e746d9f171a129435394eabf4bdda4f02b98ce77eb29f20704573821",
+          "core": "c1",
+          "interpretation": "所有者の側で売買に動く時期を選んでいる",
+          "gloss": "売りに出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "ef0e0b9ed94354fd1dd7db93b370c6f40339e0ddf6967e0cbb0242323ed9faaf",
+          "core": "c1",
+          "interpretation": "家を主語にして売買が成立した日を示す",
+          "gloss": "買い手がつく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2.also/1",
+          "fingerprint": "d2ec9df4651371ae4544ebd4d76ff7c05ca642f733e67366a7dee66e6d84ee5a",
+          "core": "c1",
+          "interpretation": "その題材の本に買い手が現れる見込みを問題にする",
+          "gloss": "売れる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3/1",
+          "fingerprint": "256f869cf2555e88ad90d9eea30af3d0752f9355fdc5de84f6196f66b91acac3",
+          "core": "c1",
+          "interpretation": "桃が買い手に渡るときの交換条件を for で示す",
+          "gloss": "～で売られている",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "6ae3fcb798cfbe8ee5cebcb2e0e65391fbffd4ff25bbe3a4c9d6a6e002bb9ecc",
+          "core": "c1",
+          "interpretation": "もっともらしい話を相手に信じ込ませる仕掛けだった",
+          "gloss": "だまし",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "6541d58c55b3b438380d5d553ff64abf3967788f2f5d1c598bb60f8d0c0771e0",
+          "core": "c1",
+          "interpretation": "売り込みから買い手の同意を得るところまでを一件と見る",
+          "gloss": "商談の成立",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3/1",
+          "fingerprint": "66519353d004aa2497293d062e3b219994579facfb088e1a0f49921dd2bb7f7b",
+          "core": "c1",
+          "interpretation": "売り込んでも受け入れてもらいにくい対象を指す",
+          "gloss": "賛同を得にくい案",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3.also/1",
+          "fingerprint": "ab72c228f1eff4bcda28c151bcaaed74e0aa6d5e387fc69bb90922dd7f904699",
+          "core": "c1",
+          "interpretation": "ここでは買い手に当たる校長の側がなかなか首を縦に振らない",
+          "gloss": "説得しにくい人",
+          "status": "verified"
+        },
+        {
+          "key": "extra/sell out",
+          "fingerprint": "0f0e05cd067667707b9bc522a1d225e46ad4967216201311bfd6063b57ca8270",
+          "core": "c1",
+          "interpretation": "用意した券がすべて買い手に渡って残りがなくなる",
+          "gloss": "売り切れる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/sell someone short",
+          "fingerprint": "2e4de153201228904db6bd0c7cbc6db159577701c7687a47f36b67fa9b639188",
+          "core": "c1",
+          "interpretation": "自分の働きに本来より安い値を付けるように価値を低く見る",
+          "gloss": "過小評価する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be sold on",
+          "fingerprint": "02ef03884ad677669d61c7152c0622b2412540a50cea7030fb6a8c785ae43ad2",
+          "core": "c1",
+          "interpretation": "売り込まれた側に立ち、新時間割の良さをまだ認めていないと示す",
+          "gloss": "納得していない",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:324",
+      "headword": "pay",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/pay",
+        "https://www.merriam-webster.com/dictionary/pay"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "見合うものを差し出す",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 pax（語幹 pac-）",
+                "meaning": "平和"
+              },
+              {
+                "form": "-are",
+                "meaning": "動詞を作る"
+              }
+            ],
+            "meaning": "pacare（なだめる・満足させる）"
+          },
+          "bridge": "請求する人を満足させるには相応のものを渡す。労力に対して戻ってくる報いにも向きが変わる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "e258d927d8655e3af468992b2df964ec6c174f55a349385bc90a04057fe66caf",
+          "core": "c1",
+          "interpretation": "運転の対価を受け取る人を直接目的語にしている",
+          "gloss": "料金を払う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "2063ef1cacb0b40d0b211dc8b55f9c1cf92bfaaad27857ca6bca0e3e476a6ade",
+          "core": "c1",
+          "interpretation": "地元の画家にお金を渡し、対価となる仕事を to 以下で示す",
+          "gloss": "報酬を払って頼む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "41712130be42cea6394871847f644798f1781eeea390ce93535a9320c9d87d9d",
+          "core": "c1",
+          "interpretation": "差し出した金額を先に置き、for で買った品を示す",
+          "gloss": "支払う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "f2b5bd19c14c87f1315d77d26917d6b76d9bd8d2f6209b3b5c17387978ecdd8c",
+          "core": "c1",
+          "interpretation": "請求書を目的語にして、そこに記された金銭上の義務を果たす",
+          "gloss": "支払いを済ませる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2c/1",
+          "fingerprint": "7085529fa6f5dd3cc33fbf9e5f69151ac2f013dfcfb243ef5c133860335ad4df",
+          "core": "c1",
+          "interpretation": "働いた分として会社が渡す給与の行き先を into で示す",
+          "gloss": "振り込む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "ddd901977dffa75153c515919b65bc3f384a218dd681730276649f3fe66b86d6",
+          "core": "c1",
+          "interpretation": "警告を無視した結果、金額にたとえるほどの大きな損失を負った",
+          "gloss": "高い代償を払う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4a/1",
+          "fingerprint": "9176cf1603109aa6e817035f5dca804563b1567648943f313a74163d3d017c9d",
+          "core": "c1",
+          "interpretation": "登る苦労に対して山頂の眺めがそれ以上の喜びを返してくれた",
+          "gloss": "十分に報いる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4b/1",
+          "fingerprint": "9bda522808534a7cf299e9d4bf98862432e24c430945408cf075156c7e02db45",
+          "core": "c1",
+          "interpretation": "受けた親切に見合うものを相手に返す方向を back で示す",
+          "gloss": "恩返しする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5/1",
+          "fingerprint": "832bb7907b7bc3ceb6e7304ea4e8c6a47124861579e3226f7c7c843d0b90e05a",
+          "core": "c1",
+          "interpretation": "スピーチを評価して、その気持ちを言葉にして相手へ向けた",
+          "gloss": "褒め言葉を贈る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6a/1",
+          "fingerprint": "5f0ac9f33b6ed51e1db772d17503104200140787e41df5b1d7cb6c62782cc6b8",
+          "core": "c1",
+          "interpretation": "延長営業にかかる手間に見合う利益が店側に戻るかを問う",
+          "gloss": "割に合う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6b/1",
+          "fingerprint": "24d504be9791dc3979c30524b4752c20200503342b15f67429622b9d4a054690",
+          "core": "c1",
+          "interpretation": "預けたお金に対する見返りが口座から毎月生じる",
+          "gloss": "利息が付く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/7/1",
+          "fingerprint": "d6af466a3df6839522b3aa25fec9ab8eb0665faea0049f5ae0548415eef403ed",
+          "core": "c1",
+          "interpretation": "pay out は綱を手元から必要な分ずつ外へ送り出すこともいう",
+          "gloss": "繰り出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "c40edeb8d2fbf281ecc2ba3bb1c91a61b2f04be2f29f3dfdc3bd3ad2e91e751f",
+          "core": "c1",
+          "interpretation": "代金を渡す手段としてカードを使えるかを by で尋ねる",
+          "gloss": "支払う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "a1e40108861d5deae2b316f449c00c45c61d6ecb0052c29cde3ceedcc9262072",
+          "core": "c1",
+          "interpretation": "天気を確認するひと手間に見合う利点がある",
+          "gloss": "～しておくと得だ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3/1",
+          "fingerprint": "4e592537e4b18b842d5e7178a372e7a51f5e7404c488011cf38a45a214a0a2cb",
+          "core": "c1",
+          "interpretation": "夜更かしで得た時間の代わりに翌朝つらい思いをした",
+          "gloss": "つけが回る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "9282bfdf305ef74a1be558c23f827d2ff34498b5a01883966861c9d5d8f17f80",
+          "core": "c1",
+          "interpretation": "長い労働時間に対して受け取る金額を評価している",
+          "gloss": "給料",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2a/1",
+          "fingerprint": "c7933bd5abfd6fa12d99a6ca758c98ceaecb5bba3484f1c7ec5dca3b20e94dd0",
+          "core": "c1",
+          "interpretation": "働いた分として渡されるはずのお金が三週間なかった",
+          "gloss": "賃金",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2b/1",
+          "fingerprint": "788faa75bfb6ef3205878dbdf1900b660d0619a51d1c1913a74e28b45f1f3585",
+          "core": "c1",
+          "interpretation": "in the pay of で報酬の出どころを示し、誰のために動くかを表す",
+          "gloss": "～に雇われている",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3/1",
+          "fingerprint": "0ab9b587850ce1db72ac37328d9451e5c617bc0ece94258f68770bdba766efbe",
+          "core": "c1",
+          "interpretation": "毎回きちんと払うという習慣で借り手を評価する言い方",
+          "gloss": "支払いのよい人",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/1/1",
+          "fingerprint": "9311bc532eb4a6747f019c8376a1feb6c2de020f5076c4f4cc2dabf8f5e372a6",
+          "core": "c1",
+          "interpretation": "掘り出したものが採掘の労力に見合う利益を生む地層を指す",
+          "gloss": "採算の取れる鉱床",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/2/1",
+          "fingerprint": "a942d85f6025d9ad9a6d90176af08872ac260abb7593f3543f2873fef5196561",
+          "core": "c1",
+          "interpretation": "料金を払うことで使える電話を指す",
+          "gloss": "有料の公衆電話",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/3/1",
+          "fingerprint": "fcdc290b22494d0c5051ede3c54822daf03c5d1f6778f5852ba64cffc42da3b9",
+          "core": "c1",
+          "interpretation": "料金を払った視聴者に番組が提供される",
+          "gloss": "有料放送",
+          "status": "verified"
+        },
+        {
+          "key": "extra/pay attention to",
+          "fingerprint": "ae7d9d428f3abffea29114a63ef6e8a5ab2fb0e93825f832e91c36f39fd4bd27",
+          "core": "c1",
+          "interpretation": "足の動きに向けるものが金銭ではなく集中力になっている",
+          "gloss": "細心の注意を払う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/pay off",
+          "fingerprint": "7911117e549f988a39803cbf31386e32dc011002cb6a31c6e798e3666eff90c6",
+          "core": "c1",
+          "interpretation": "積み重ねた練習がついに成果となって返ってきた",
+          "gloss": "報われる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/pay off a debt",
+          "fingerprint": "bf267e314e9a4363a67b20f10494dfb50f4f384b297eaf0a7e257bd84aadb108",
+          "core": "c1",
+          "interpretation": "返済で借金の残りをなくすところまでを off が示す",
+          "gloss": "完済する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/pay back",
+          "fingerprint": "fb57649b4e4728de9e5ad7a19cd00a01c50dec22714662be1bec1b20e1fb2d54",
+          "core": "c1",
+          "interpretation": "借りた十ドルを元の持ち主へ戻す向きを back で表す",
+          "gloss": "返す",
+          "status": "verified"
+        },
+        {
+          "key": "extra/pay a visit to",
+          "fingerprint": "642b3f04b5bc84032e0136451b994c2876607c7c5829bdaeb3ee62e047081ff1",
+          "core": "c1",
+          "interpretation": "pay a visit to 全体で相手や場所に足を運ぶ行為を表す",
+          "gloss": "訪問する",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:325",
+      "headword": "wear",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/wear",
+        "https://www.merriam-webster.com/dictionary/wear"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "身にまとっている",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 werian",
+                "meaning": "身に着ける・覆う"
+              }
+            ],
+            "meaning": "体を覆い、身に帯びる"
+          },
+          "bridge": "外から見える姿として、衣類のほか表情や身分のしるしも捉えられる。"
+        },
+        {
+          "id": "c2",
+          "image": "使い続けて少しずつ変わる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 werian",
+                "meaning": "身に着ける"
+              }
+            ],
+            "meaning": "衣類を身に着けて使う"
+          },
+          "bridge": "繰り返し着るうちに布が薄くなるように、使用や時間が積み重なった結果を見る。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "de344173be4ab58819ee0b2fae6a011311754efb784a06ccea16784b4b7dd1fc",
+          "core": "c1",
+          "interpretation": "スカーフを首に着けた状態で会場に行った",
+          "gloss": "巻いていた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "3b93f332cf930345ea3a1f61800d6afb0a40272c0d53e3e886dac2648599838e",
+          "core": "c1",
+          "interpretation": "コンタクトを目に着ける習慣があるかを尋ねる",
+          "gloss": "使っている",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "022b9a842fdee9a301bfdab60f5039fad50f1672871cc9c9fdaf5c4ef573f8cd",
+          "core": "c1",
+          "interpretation": "無線機をベルトに留めて携帯していた",
+          "gloss": "身に付けていた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3a/1",
+          "fingerprint": "1e62239f0b9b58bff103252e2a9fe317276402fd75dc0ab210493092bae9cddc",
+          "core": "c1",
+          "interpretation": "王冠を身に帯びる姿で君主の地位にあることを示す",
+          "gloss": "王位に就く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3b/1",
+          "fingerprint": "e818bdf101c1d2fef22da2323737dbb15219d41abd72adadf3651b66321f20b6",
+          "core": "c1",
+          "interpretation": "困惑が顔の表面に見える表情として現れた",
+          "gloss": "浮かべていた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3c/1",
+          "fingerprint": "4e836b2e2dbad0a3752460112728f516b464eca3e4da9d18521760337d61e06d",
+          "core": "c1",
+          "interpretation": "人が身に着ける印のように船が国旗を外から見えるようにしていた",
+          "gloss": "掲げていた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4a/1",
+          "fingerprint": "9be40412706dd9f88100f4197917ce114e86336675d73475b63f8287f37edce4",
+          "core": "c2",
+          "interpretation": "悪路との摩擦が重なってタイヤの表面が削れる",
+          "gloss": "すり減らす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4b/1",
+          "fingerprint": "46c0e832007457c3fb919333f02f5807a2294e05d3120bd8920ba796cacb1dc1",
+          "core": "c2",
+          "interpretation": "波が当たり続けて崖の一部が削り取られたことを away が示す",
+          "gloss": "侵食する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5/1",
+          "fingerprint": "c56baa66898be879ca74df361a15ed22e85676cf68e43b8b5934d9d6dc2f0539",
+          "core": "c2",
+          "interpretation": "足が繰り返し草をすり減らし、その跡に道ができた",
+          "gloss": "踏み固めて作る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6/1",
+          "fingerprint": "d161accc6f1bb92d4a4111c308b86852551c06bfa788238cd80dd716728cfc7e",
+          "core": "c2",
+          "interpretation": "続く音が気力を少しずつ削り、out が余力の尽きた状態を示す",
+          "gloss": "疲れ果てさせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/8/1",
+          "fingerprint": "3b6122cc52f6f7ef8489997efe1c94be1805c5dd0d1c6c3ca38adcdf49cc8499",
+          "core": "c1",
+          "interpretation": "負担を身に引き受けるように、ここではさらに減給されることを我慢するかが問題だ",
+          "gloss": "受け入れる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/9/1",
+          "fingerprint": "4bfbd92d837f40c63e27c4a7184326fcbc25a46f327cfca3647912a33e1d1319",
+          "core": "c1",
+          "interpretation": "夕暮れの町が昼間とは別の外観をまとった",
+          "gloss": "様相を呈する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1a/1",
+          "fingerprint": "198eb89960a7a600de35cf0e8e39acbc81a3cde93f778d35976720b1dd86266c",
+          "core": "c2",
+          "interpretation": "毎日使っても生地の傷みが少ないことを well で評価する",
+          "gloss": "長持ちする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1b/1",
+          "fingerprint": "91e2a041c8ed14daded37a3bf9c181137c568d275050c617e47e7fd54ec84483",
+          "core": "c2",
+          "interpretation": "繰り返し時を経ても面白さを保てるかを布の耐久性のように捉える",
+          "gloss": "長く通用する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2a/1",
+          "fingerprint": "451854b2964332e8b9b3aef98b765b0a109e3d74e5743d56f6cf48d6c5549393",
+          "core": "c2",
+          "interpretation": "出入りする人の足でじゅうたんの同じ場所が傷み始める",
+          "gloss": "すり切れる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2b/1",
+          "fingerprint": "eb7979d00a8e524fd74bce82a315c73aa72156f90ddf1acd3979a6a3fb4341b3",
+          "core": "c2",
+          "interpretation": "時間とともに興奮が弱まり、off が消えていく方向を示す",
+          "gloss": "薄れる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2c/1",
+          "fingerprint": "1b7b1f1ddd12329f2c6102776802f0da22f0f8f88d1857dee58e34c57d85c434",
+          "core": "c2",
+          "interpretation": "使い続けた結果どんな表面になったかを smooth が示す",
+          "gloss": "すり減って滑らかになる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "a0e61f958e56e3498c1b94cde398c0827e7bc0b46e5838b7572b08c4e064ef08",
+          "core": "c1",
+          "interpretation": "靴を日々身に着ける行為を指す",
+          "gloss": "着用",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2a/1",
+          "fingerprint": "91fdb1feb9f8cca648c1d32db687e2dafca97daf18fb4cd12504e3f1408bf2b0",
+          "core": "c1",
+          "interpretation": "正式な場で身にまとう衣服をひとまとめにする",
+          "gloss": "服装",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2b/1",
+          "fingerprint": "ceb1f6eb057770e28b88024e265ae266da5138d22978cdb11bf0d616cb2e2af2",
+          "core": "c1",
+          "interpretation": "皆がこぞって身に着けるほど流行した型を表す",
+          "gloss": "流行",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3/1",
+          "fingerprint": "9d7ccdf3680068a00de32fa658746094e87ffe0fe3eb9de73fa8473050e8a33a",
+          "core": "c2",
+          "interpretation": "コートを使い続けて傷むまでどれだけもつかを年数で示す",
+          "gloss": "使える期間",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4/1",
+          "fingerprint": "80c88759641eceb2ca30c5c8df3ba4dc254cd8d26a0657f9835f1ba5b131e1b3",
+          "core": "c2",
+          "interpretation": "タイヤの表面に残る使用の跡を調べる",
+          "gloss": "摩耗",
+          "status": "verified"
+        },
+        {
+          "key": "extra/wear out",
+          "fingerprint": "671829ae30bbc3c048a7c2f0d97ab07bffed53074375ddd4b3258ee8cee49604",
+          "core": "c2",
+          "interpretation": "履き続けて二足とも使えなくなったところまでを out で示す",
+          "gloss": "履きつぶす",
+          "status": "verified"
+        },
+        {
+          "key": "extra/wear on",
+          "fingerprint": "80ffdee1c7e8ac0b2046e1f4de5e58258da0245b0073b4ae5a41368104fa21f5",
+          "core": "c2",
+          "interpretation": "午後の時間が少しずつ過ぎていく経過を on とともに表す",
+          "gloss": "次第に更ける",
+          "status": "verified"
+        },
+        {
+          "key": "extra/wear and tear",
+          "fingerprint": "1e8908e091ef6f7f6625eb0c81f1ef39a1ad5e8a5015b0db0e6aa1be8087cd8c",
+          "core": "c2",
+          "interpretation": "wear and tear で日常的な使用の積み重ねによる傷みをまとめていう",
+          "gloss": "使用に伴う損耗",
+          "status": "verified"
+        },
+        {
+          "key": "extra/wear one's hair",
+          "fingerprint": "55c98bca40fb49bd9b03bff7dff7ca7783f983bfcfc67dda7ecfffeab607f294",
+          "core": "c1",
+          "interpretation": "髪をどんな姿に整えているかを in a braid で示す",
+          "gloss": "～の髪形にしている",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}
