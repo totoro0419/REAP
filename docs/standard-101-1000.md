@@ -1,8 +1,8 @@
 # REAP 例文制作進捗
 
 Standard 2300/2300 語。辞書対応 19399、補完 3187、計 22586 組。省略 2025。verified 1708 語、draft 592 語。
-Basic 538/716 語。辞書対応 9390、補完 4165、計 13555 組。省略 1064。verified 267 語、draft 271 語。
-合計 2838 語、36141 組。未制作 178 語。次は Basic 539。
+Basic 551/716 語。辞書対応 9549、補完 4237、計 13786 組。省略 1088。verified 273 語、draft 278 語。
+合計 2851 語、36372 組。未制作 165 語。次は Basic 552。
 状態はJSONの集計。全語義の再照合は未完了。構造検査は node scripts/check-examples.mjs data/examples/{main,basic}/*.json （両冊完成時は --complete を追加）。
 
 ## 再確認する語義（Standard）
@@ -873,3 +873,10 @@ Basic 538/716 語。辞書対応 9390、補完 4165、計 13555 組。省略 106
 - basic:536 pull 自動詞1c(1)・2・3と名詞2aの自然さ、他動詞9bの固有名代用。
 - basic:537 red 形容詞2a(4)の歴史的文脈と4a・4b、名詞5a・5bの区別。
 - basic:538 husband 名詞2・3の現代での使用域と採否。
+- basic:539 movement 5bと6bの自然な使用例と採否。
+- basic:542 pressure 動詞2・3は現代の一般用例の有無を再確認。
+- basic:543 bus 1bの自動車の俗称と2の手押し車の採否。
+- basic:547 brother 4・5aの自然さと5b.especiallyの文脈、3と6aの呼称。
+- basic:548 investment 第2項1・2の歴史的な使用域と3aの採否。
+- basic:549 score 2b(1)・3a・他動詞3の語域、自動詞3cと評価の対応。
+- basic:550 trip 自動詞5・6a、名詞4・6・7の現代的な用例。
