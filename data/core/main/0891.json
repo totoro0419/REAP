@@ -1,0 +1,393 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:891",
+      "headword": "register",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/register",
+        "https://www.merriam-webster.com/dictionary/register"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "記録にとどめる",
+          "origin": {
+            "parts": [
+              {
+                "form": "re-",
+                "meaning": "戻して"
+              },
+              {
+                "form": "ラテン語 gerere",
+                "meaning": "運ぶ"
+              }
+            ],
+            "meaning": "持ち帰って書き留める、記録する"
+          },
+          "bridge": "台帳に残すことから、計器の表示や意識に刻まれる印象も捉える。"
+        },
+        {
+          "id": "c2",
+          "image": "ひとまとまりの音や表現の幅",
+          "origin": {
+            "parts": [
+              {
+                "form": "英語 register",
+                "meaning": "声や楽器の音域"
+              }
+            ],
+            "meaning": "一定の範囲の音や同じ音質の集まり"
+          },
+          "bridge": "音楽で範囲や音質を区別するように、ことばも場面に合う調子ごとに捉える。"
+        },
+        {
+          "id": "c3",
+          "image": "基準の位置にぴたりと合う",
+          "origin": {
+            "parts": [
+              {
+                "form": "英語 register",
+                "meaning": "印刷の見当合わせ"
+              }
+            ],
+            "meaning": "印刷を重ねる際の正確な位置合わせ"
+          },
+          "bridge": "印刷で異なる色の版を合わせるように、二つの物の対応箇所をそろえる。"
+        },
+        {
+          "id": "c4",
+          "image": "空気を通す調節口",
+          "origin": {
+            "parts": [
+              {
+                "form": "英語 register",
+                "meaning": "通風を調節する装置"
+              }
+            ],
+            "meaning": "空気の出入りを調節する設備"
+          },
+          "bridge": "記録簿との歴史的な結びつきは断定せず、室内設備の名称として捉える。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "368c2b29d7769926b0dcbc0a2e0096077cdc71da1fdfd46b1d6aed17edf63e24",
+          "core": "c1",
+          "interpretation": "保健室に人が来るたび、その利用を一件ずつ残す帳面",
+          "gloss": "記録簿",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "7bb4552517508450eaf3351649e13b2aa333d0eec6add640203a11f75eef6286",
+          "core": "c1",
+          "interpretation": "教区で結婚などの事実を公式に記録した帳面",
+          "gloss": "公簿",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "ef2f7374c114ec124cb67a7dd596178137c68bad5e62d74bee6c573344a83ac2",
+          "core": "c1",
+          "interpretation": "夜勤に入れる人を後から参照できるよう名前をまとめてある",
+          "gloss": "名簿",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4a/1",
+          "fingerprint": "604c82ac2daedddb39c43ece46ab9f3c225f0f04ad2cadcc8491fdc171cac808",
+          "core": "c2",
+          "interpretation": "同じフルート風の音色を出す一群を選び、冒頭の響きを決める",
+          "gloss": "音栓で選ぶパイプ列",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4b(1)/1",
+          "fingerprint": "838dc25bdb4e7a9cbd72f3cd65943e4575fe6ef811b0a76f83c0b1562b877d9c",
+          "core": "c2",
+          "interpretation": "チェロで出せる音の低い端から高い端近くまで曲が広がる",
+          "gloss": "音域",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4b(2)/1",
+          "fingerprint": "6ef53a2b7bf2e34746f20de1e2d96da2aa0354957b7cecd7715aba1b4d6af29e",
+          "core": "c2",
+          "interpretation": "声の高さを範囲に分け、低い側の響きに注目する",
+          "gloss": "低音域",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4c/1",
+          "fingerprint": "9bbbd95679c6f0b55b76769c01029deeccc948163ab702f188f8fd96d911b75d",
+          "core": "c2",
+          "interpretation": "相手や場面で言い方の調子を変え、面接では改まった表現を選ぶ",
+          "gloss": "言葉遣い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5/1",
+          "fingerprint": "d3e03e40149ff97e0e91f4daaf3afb6bfecc8dd999ee41b3c231061263c93195",
+          "core": "c4",
+          "interpretation": "床にある空気の通り道から暖房の風が出てくる",
+          "gloss": "通風口",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6/1",
+          "fingerprint": "37e7a6c1a6df48fc91d32ba74fcff436f3ed9736e840c9af042e372b39aced1f",
+          "core": "c1",
+          "interpretation": "port of register はその船が公的な記録に載っている港をいう",
+          "gloss": "船籍登録",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/7a/1",
+          "fingerprint": "7c557930ffd31772f75cd8a4219182d35b1a5e0d52ce2aced68cad2fd03b9d87",
+          "core": "c1",
+          "interpretation": "夜間に使った分だけを分けて数値で残す装置",
+          "gloss": "記録計",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/7c/1",
+          "fingerprint": "45cd66f4b3c4fd4c0563cee126bb13cdc983b8cce67d6625866883eda335f1cc",
+          "core": "c1",
+          "interpretation": "店で代金のやり取りを記録する cash register を短く呼ぶ",
+          "gloss": "レジ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/8/1",
+          "fingerprint": "12f57c972e3729463f88c01f67297f5fbcf345b55692738d0a00e454bda8d53a",
+          "core": "c3",
+          "interpretation": "out of register で、赤い版がほかの色と正しく重なっていない",
+          "gloss": "版の位置合わせ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/9/1",
+          "fingerprint": "ec66aed2d5a572093f9460dbbf9cec86406084db9d1406715bdb74e84834fc99",
+          "core": "c1",
+          "interpretation": "計算結果を次の処理ですぐ使えるように一時的に保持する場所",
+          "gloss": "レジスター",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1a/1",
+          "fingerprint": "7fa318b762db6fa461b3aa1fbd296fe7fab9be3d0eafd3fc908ba24bec8f960e",
+          "core": "c1",
+          "interpretation": "出生の事実を市の正式な記録に載せてもらった",
+          "gloss": "届け出る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1b/1",
+          "fingerprint": "c4360631920b76c74b3a771435f7dae76553ddb9b4bb88bb03542a83dede4632",
+          "core": "c1",
+          "interpretation": "息子の名前を水泳教室の参加者名簿に入れる",
+          "gloss": "申し込む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1c/1",
+          "fingerprint": "952a8627c68147217d91f6e7e47b08729696de771217feb8047bd3ddcd8bc303",
+          "core": "c1",
+          "interpretation": "温度計が捉えた気温を三十度という値で表示する",
+          "gloss": "示す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1d/1",
+          "fingerprint": "8049aad39ec198fcd21ae6e397993bb299b93467c95d80454c429caba741d0a1",
+          "core": "c1",
+          "interpretation": "保護者が苦情を関係者の記録に残る形で伝えた",
+          "gloss": "正式に申し立てる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1e/1",
+          "fingerprint": "ae3dd72a4fdabcdbe76423204bc0305ace5bf7a407728973decc18890e5cac2f",
+          "core": "c1",
+          "interpretation": "耳に届いた音が意識に残るかどうかのぎりぎりだった",
+          "gloss": "かすかに気づく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1e.also/1",
+          "fingerprint": "f167bd4eb90ee50cfd6df16b8a08387f6624b6b17fec449b628d235287ebe3e2",
+          "core": "c1",
+          "interpretation": "聞いた言葉の意味がはっきり意識に入るまで少しかかった",
+          "gloss": "理解する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "a68793df65adbf257f51c1a8678b64c5d74cfda9ee3ea2014da8567508b95ee1",
+          "core": "c3",
+          "interpretation": "隅の印を基準に二枚の画像を正しく重ねる",
+          "gloss": "位置を合わせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3/1",
+          "fingerprint": "ded2ef689099e6d37acc5b7d9bf37ddb13cda0115a61107d8ca8ee989a33f9d9",
+          "core": "c1",
+          "interpretation": "郵便物の引き受けなどの記録が残る扱いにしてもらう",
+          "gloss": "書留にする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/4/1",
+          "fingerprint": "116b66d4549e35b0ee33dfb0f2d517721f50b1237297843b5abb03e83d773727",
+          "core": "c1",
+          "interpretation": "心に生じた驚きが顔に読み取れる形で現れた",
+          "gloss": "表情に示す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/5/1",
+          "fingerprint": "fd0482f4e7bcf21fdef2152c18db620c99b4a325bfea26093c03f5ba2278b05c",
+          "core": "c1",
+          "interpretation": "訪問チームの今季の成績に初めて勝ちが記された",
+          "gloss": "記録する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1a/1",
+          "fingerprint": "c34476ba2b83b89e08d1104338f8a9456c5ccbfc97fab61ae6bd7c29be7527d0",
+          "core": "c1",
+          "interpretation": "来訪した記録として受付で自分の名前を残す",
+          "gloss": "記名する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1b/1",
+          "fingerprint": "beee6b49ff4c5cb1b46a0c7568b43fee039848df8212e10e2e59b3dff92200fc",
+          "core": "c1",
+          "interpretation": "投票するために自分の名前を選挙人の名簿に載せる",
+          "gloss": "有権者登録をする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1c/1",
+          "fingerprint": "e4cc6308051b967c8019e049fcaccc5586e8c426aba5cb8295fa17d7bc2f3311",
+          "core": "c1",
+          "interpretation": "受けたい授業の受講者として自分を記録してもらう",
+          "gloss": "履修登録する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/2a/1",
+          "fingerprint": "2474a6e4a93ced8e2819a2b42b9ab4855e1f5741ce5c1994e186a8180f81b8e4",
+          "core": "c3",
+          "interpretation": "カバーを重ねたとき穴の中心が土台の穴と一致する必要がある",
+          "gloss": "ぴったり合う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/2b/1",
+          "fingerprint": "d70628f7860aec32ccb6249258e25d4573077970cd6f13ed25d5dd1e0e3c4d9d",
+          "core": "c3",
+          "interpretation": "紙が動いたため二色の印刷が同じ位置に重ならなかった",
+          "gloss": "版が合う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/3/1",
+          "fingerprint": "936496d6f7b572ab5782d78dd6fd372ebaaa9d49476aa30dd441844d51f393aa",
+          "core": "c1",
+          "interpretation": "音は耳に入っても自分への呼びかけだという認識がすぐには生まれなかった",
+          "gloss": "意識に届く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/—/1",
+          "fingerprint": "5b1e7362fb2a7b7a03ba465ce4f58618820bef917eea4a07e6c71f93a35d452a",
+          "core": "c1",
+          "interpretation": "土地に関する公式記録をつけて管理する人を指す",
+          "gloss": "登記官",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:892",
+      "headword": "dye",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/dye",
+        "https://www.merriam-webster.com/dictionary/dye"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "素材に色を染み込ませる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 deag",
+                "meaning": "色、色合い"
+              }
+            ],
+            "meaning": "染めて付ける色"
+          },
+          "bridge": "布に残る色を中心に、色を付ける材料、染める動作、素材の染まり方を捉える。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "a9edcc99eb14b39272aa3298301d9afd58e36bd00bc067930f1f1338d177ce5d",
+          "core": "c1",
+          "interpretation": "布に入っていた深い青の色合いが日光で薄くなる",
+          "gloss": "染め色",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "f48b51e458a19d225553d1cc7bc54bbf64b36c0ddcbd6343ebe6d55832db9a0c",
+          "core": "c1",
+          "interpretation": "皮から取り出した黄色を糸などに移すための材料",
+          "gloss": "染料",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1/1",
+          "fingerprint": "cf8226b2c2497c3c916be62921118ea36a862d6cc7c85eeed3a6399e18d22b32",
+          "core": "c1",
+          "interpretation": "ジーンズに染み込ませた色を目的語の後の black で示す",
+          "gloss": "染める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "8688e9a91010f60092d7374ba41bff3f497e233b6c865e2242dfabe8c2a6db4f",
+          "core": "c1",
+          "interpretation": "絹の端の一部に色を入れて赤い帯模様を作った",
+          "gloss": "染め出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/—/1",
+          "fingerprint": "8c0b8eb8150cf20d95ef9a8b13a3ca34d61298f45370de703023a7cbd71f9d08",
+          "core": "c1",
+          "interpretation": "布そのものを主語にして、染料がどれだけ均一に入るかを比べる",
+          "gloss": "染まる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/dyed-in-the-wool",
+          "fingerprint": "f966cf2581e35243bf617e3f6a442580958841774a4f1410f87cf2396a395f58",
+          "core": "c1",
+          "interpretation": "dyed-in-the-wool は糸にする前の羊毛から染めるように都会育ちの気質が芯まで染みついていることを表す",
+          "gloss": "根っからの",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}
