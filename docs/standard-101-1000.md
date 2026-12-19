@@ -1,11 +1,11 @@
 # REAP 例文制作進捗
 
-Standard 1–2290 保存済み。次は 2291。残り 10 語。Basic 0/716。未制作計 726 語。
-Standard 全保存分の辞書対応 19337、補完 3180、計 22517 組。省略 2024。verified 1698 語、draft 592 語。
-既存分の状態はJSONから集計。全語義の再照合は未完了。
-構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
+Standard 2300/2300 語。辞書対応 19399、補完 3187、計 22586 組。省略 2025。verified 1708 語、draft 592 語。
+Basic 0/716 語。辞書対応 0、補完 0、計 0 組。省略 0。verified 0 語、draft 0 語。
+合計 2300 語、22586 組。未制作 716 語。次は Basic 1。
+状態はJSONの集計。全語義の再照合は未完了。構造検査は node scripts/check-examples.mjs data/examples/{main,basic}/*.json （両冊完成時は --complete を追加）。
 
-## 再確認する語義
+## 再確認する語義（Standard）
 
 - 41 manage 1 vi 2b 操作可能性の用法
 - 62 rule 2 vt 4b 整列の用法
@@ -599,3 +599,7 @@ Standard 全保存分の辞書対応 19337、補完 3180、計 22517 組。省�
 - 2280 detrimental 第2項名詞の複数形・現代用例を確認。
 - 2282 cynical 第2義の粗探しをする意味と現代の一般的な意味との区別を確認。
 - 2286 crude 名詞一般義で粗糖をcrude単独で指す用例を再確認。
+
+## 再確認する語義（Basic）
+
+
