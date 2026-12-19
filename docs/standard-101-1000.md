@@ -1,8 +1,8 @@
 # REAP 例文制作進捗
 
 Standard 2300/2300 語。辞書対応 19399、補完 3187、計 22586 組。省略 2025。verified 1708 語、draft 592 語。
-Basic 231/716 語。辞書対応 4701、補完 2383、計 7084 組。省略 496。verified 121 語、draft 110 語。
-合計 2531 語、29670 組。未制作 485 語。次は Basic 232。
+Basic 243/716 語。辞書対応 4832、補完 2460、計 7292 組。省略 506。verified 129 語、draft 114 語。
+合計 2543 語、29878 組。未制作 473 語。次は Basic 244。
 状態はJSONの集計。全語義の再照合は未完了。構造検査は node scripts/check-examples.mjs data/examples/{main,basic}/*.json （両冊完成時は --complete を追加）。
 
 ## 再確認する語義（Standard）
@@ -712,3 +712,7 @@ Basic 231/716 語。辞書対応 4701、補完 2383、計 7084 組。省略 496�
 - basic:225 bad 副詞の非標準的な使用域と形容詞10の俗語での用例を確認
 - basic:226 city 1b・1eの制度的な語義、4のスラングの自然さを再確認
 - basic:230 side 第3項vt1は現代英語でwithが普通のため要修正。vt2・3の省略、名詞第4項を再確認
+- basic:235 low 9c の参照先 flat 8a の半音下げと音程のずれの区別、12b の単独用例を確認。
+- basic:236 speak vi 3b signal と vt 2 の例を再確認。
+- basic:239 train 他動詞5の現代性を再確認。
+- basic:242 rather 成句 the rather の識別表記を確認。
