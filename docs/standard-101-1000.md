@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1890 保存済み。次は 1891。残り 410 語。Basic 0/716。未制作計 1126 語。
-Standard 全保存分の辞書対応 17279、補完 2820、計 20099 組。省略 1804。verified 1380 語、draft 510 語。
+Standard 1–1900 保存済み。次は 1901。残り 400 語。Basic 0/716。未制作計 1116 語。
+Standard 全保存分の辞書対応 17329、補完 2825、計 20154 組。省略 1805。verified 1388 語、draft 512 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -517,3 +517,5 @@ Standard 全保存分の辞書対応 17279、補完 2820、計 20099 組。省�
 - 1877 array 名詞3a・4の使用域を再確認
 - 1888 bond 名詞3a・5bの実例と建築用語6の和訳を確認
 - 1890 certificate 名詞2の比喩と動詞certificateの一般的な文体を確認
+- 1893 accommodation 1bと1cの歴史的な使用域を確認
+- 1900 shipping 1aの船便を指す現代用例を再確認
