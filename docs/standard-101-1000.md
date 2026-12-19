@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–2240 保存済み。次は 2241。残り 60 語。Basic 0/716。未制作計 776 語。
-Standard 全保存分の辞書対応 19140、補完 3135、計 22275 組。省略 2010。verified 1656 語、draft 584 語。
+Standard 1–2250 保存済み。次は 2251。残り 50 語。Basic 0/716。未制作計 766 語。
+Standard 全保存分の辞書対応 19185、補完 3144、計 22329 組。省略 2014。verified 1665 語、draft 585 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -591,3 +591,4 @@ Standard 全保存分の辞書対応 19140、補完 3135、計 22275 組。省�
 - 2229 tentative 名詞tentativeの現代用法と複数形の典型的な文脈を再確認。
 - 2235 future-oriented MWのハイフン形・空白形とも本文取得不可、サイト内検索該当なし。https://www.merriam-webster.com/dictionary/oriented と https://www.merriam-webster.com/dictionary/future を参照。独立項目の有無・語義番号未確認、補完例のみ。
 - 2236 intact 2aの採否と第2義の親見出しの適用範囲を確認。
+- 2243 dormant 3a・3bの区別と組み合わせを確認。
