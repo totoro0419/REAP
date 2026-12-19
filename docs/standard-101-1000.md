@@ -1,8 +1,8 @@
 # REAP 例文制作進捗
 
 Standard 2300/2300 語。辞書対応 19399、補完 3187、計 22586 組。省略 2025。verified 1708 語、draft 592 語。
-Basic 221/716 語。辞書対応 4597、補完 2306、計 6903 組。省略 486。verified 116 語、draft 105 語。
-合計 2521 語、29489 組。未制作 495 語。次は Basic 222。
+Basic 224/716 語。辞書対応 4615、補完 2332、計 6947 組。省略 489。verified 117 語、draft 107 語。
+合計 2524 語、29533 組。未制作 492 語。次は Basic 225。
 状態はJSONの集計。全語義の再照合は未完了。構造検査は node scripts/check-examples.mjs data/examples/{main,basic}/*.json （両冊完成時は --complete を追加）。
 
 ## 再確認する語義（Standard）
@@ -707,3 +707,5 @@ Basic 221/716 語。辞書対応 4597、補完 2306、計 6903 組。省略 486�
 - basic:216 idea 5a・5bの哲学史の言い回しを再確認
 - basic:217 less 形容詞1の品詞と接尾辞2の例が否定可能性を示すか再確認
 - basic:220 level 名詞4b、vt2a・5、vi3と形容詞2c・3の語義対応を確認
+- basic:222 once 形容詞once単独の現代性と副詞4の訳語を確認
+- basic:223 member 2a・2bの説明文から用例への改善、4a・4dの範囲を確認
