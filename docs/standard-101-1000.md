@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–2040 保存済み。次は 2041。残り 260 語。Basic 0/716。未制作計 976 語。
-Standard 全保存分の辞書対応 18219、補完 2965、計 21184 組。省略 1912。verified 1497 語、draft 543 語。
+Standard 1–2050 保存済み。次は 2051。残り 250 語。Basic 0/716。未制作計 966 語。
+Standard 全保存分の辞書対応 18261、補完 2976、計 21237 組。省略 1919。verified 1506 語、draft 544 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -550,3 +550,4 @@ Standard 全保存分の辞書対応 18219、補完 2965、計 21184 組。省�
 - 2028 entail 比喩名詞2と動詞3の現代語としての採否を確認。
 - 2031 transcend 自動詞の自然な文脈と他動詞2の比較表現を確認。
 - 2039 inflict 2はafflictとの混用とされやすい。現代の使用例と採否を再確認。
+- 2043 omit 補完omit doingの構文の自然さと重要性を再確認。
