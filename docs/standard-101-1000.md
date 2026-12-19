@@ -1,8 +1,8 @@
 # REAP 例文制作進捗
 
 Standard 2300/2300 語。辞書対応 19471、補完 3200、計 22671 組。省略 1972。verified 2280 語、draft 20 語。
-Basic 716/716 語。辞書対応 11454、補完 4626、計 16080 組。省略 1177。verified 511 語、draft 205 語。
-合計 3016 語、38751 組。未制作 0 語。再確認対象 225 語。全件構造検査合格。
+Basic 716/716 語。辞書対応 11472、補完 4626、計 16098 組。省略 1163。verified 556 語、draft 160 語。
+合計 3016 語、38769 組。未制作 0 語。再確認対象 180 語。全件構造検査合格。
 JSONから集計。構造検査と意味検証は別。node scripts/check-examples.mjs data/examples/{main,basic}/*.json --complete で再検証済み。
 
 ## 再確認する語義（Standard）
@@ -34,53 +34,8 @@ JSONから集計。構造検査と意味検証は別。node scripts/check-exampl
 - basic:25 but 接続詞1dのunless相当の用例と1eの非標準性を再確認。
 - basic:27 by 形容詞1・2の独立した修飾例と複合語の区別、名詞の成句以外での使用域。
 - basic:99 down 自動詞、形容詞5a、名詞5のdowner参照先と語域、名詞8の標準的表現との関係を再確認。
-- basic:278 light 第1項6d・16、第4項6c・15、第6項1・3の語法と現代性を確認。
-- basic:279 bit 第1項3と第2項1bの比喩用法は現代性と自然な用例を重点再確認。
-- basic:282 sit vi9b・vt2と4・名詞1の現代語での用例を再点検。
-- basic:283 letter 第3項の貸主の用例と第1項3b・5bの現代性。
-- basic:288 half 名詞2bの学期と一般の半分の区別、4の採否。
-- basic:290 break vt 6c(2)・9b・12、vi 15b、名詞4b・5f(3)・8a、競技用語の採否と自然さを再確認。
-- basic:291 clear 他動詞3a・4e・5b、vi1cの用法と採否。
-- basic:293 either 副詞2の文体と自然さを確認。
-- basic:295 per 略語1・2、接頭辞1の扱いと前置詞1の文体。
-- basic:296 top 名詞3a(2)・6・8、動詞1c・vi1の自然さを確認。
-- basic:298 win vt5とvi2の文体、3bの結婚相手を目的語とする用例の扱い。
-- basic:299 color 名詞11a・11c、他動詞2c の用例と文体を確認。
-- basic:300 reach vt2b、vi1b、名詞2a(2)の自然さを確認。
 - basic:301 social 形容詞4cのformalと1cの区別、名詞2の自然な口語使用例。
-- basic:302 period 名詞1、2a、3a/bは文語と句点の意味の切り分けを確認。
-- basic:304 drive 名詞1b.also、3、vi1a・2b の解釈と自然さを確認。
-- basic:306 type 名詞3・動詞3a/bの省略判断と2bの語法、名詞4aの採否を確認。
-- basic:307 eye 名詞3の慣用性と動詞2の範囲を確認。
-- basic:309 game 名詞1a(5)・(6)、2b、第4項の文体を確認。
-- basic:310 free 9b、11a(1)の範囲と15の現代性、10e/fの文体を確認。
-- basic:313 sale 2a の sale for の頻度、3に競売が明示される場面を確認。
-- basic:314 further 第4項far比較級の参照行の扱いを確認。
-- basic:315 body 第1項2aの総義の独立性、動詞1・2の文体と語法。
-- basic:316 wait 他動詞2の地域・文体と名詞1bの現代性。
-- basic:317 toward 形容詞1a/b・2bの現代性を点検。古い語法なら省略記録に変更。
-- basic:318 team 名詞2a.also、2b、動詞の運送用法の現代性を確認。
-- basic:319 easy 副詞4の参照先 easily 2a/b、第1項2e(3)の採否。
-- basic:320 full 副詞1bの自然な例、第4項の月の用例の現代性を確認。
-- basic:321 black 名詞4a/bは不快感を招きうる呼称のため言及例に限定。形容詞6c・10・15、動詞viの現代性と語域を確認。
-- basic:323 short 副詞1・2・3、形容詞7・11a、名詞6の用例と採否を確認。
-- basic:325 cover 名詞2d・2fと動詞6b、15の採否を確認。
-- basic:326 paper 形容詞1bと2の自然さ、名詞3・7・8と動詞2の採否。
-- basic:327 position 名詞1bの行為と配置結果、1aの省略範囲、4.alsoの採否。
-- basic:328 near 副詞3、形容詞4・5・6bの現代性を確認。
-- basic:331 situation 名詞3aは歴史的文体での採否を確認。
-- basic:332 activity 4の作用と1の活動の区別、6の組織単位の採否。
-- basic:339 design 動詞2bの補文の現代性、名詞1a・2・3aの語域を確認。
 - basic:342 sometimes 参照先 sometime 形容詞1の former も sometimes に使えるか確認。
-- basic:343 carry vi1の単独用法、vt12・17a・19b・20、名詞1の自然さと採否を確認。
-- basic:344 father 動詞3、vi、名詞3bの現代性と語義境界を再確認。
-- basic:345 decision 名詞4aの勝利一般と判定勝ちの用例の区別。
-- basic:346 table 名詞4a・6b(1)と動詞1c・2の語域を確認。
-- basic:347 forward 形容詞2a・3・5a/bと動詞1の現代性を確認。
-- basic:348 main 名詞2a/b、5a/bと形容詞4の採否。
-- basic:349 die vi3a の比喩義と1の区別、名詞3aの細区分を確認。
-- basic:350 cut vt8、vi1g・2b、名詞1g・2b・4・7bと形容詞の自然さを確認。
-- basic:352 especially 1の特別な方法を表す単独用例で specially に偏らない自然さを確認。
 - basic:354 girl 1dと3aの区別、5の雌の家畜全般の補足を確認。
 - basic:359 difference 名詞2と動詞の文語性。動詞は現代の数学用法との区別も確認。
 - basic:360 action 8b・9の語域と用例、7cの弦高と抵抗の対応を確認。
