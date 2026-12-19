@@ -1,8 +1,8 @@
 # REAP 例文制作進捗
 
 Standard 2300/2300 語。辞書対応 19399、補完 3187、計 22586 組。省略 2025。verified 1708 語、draft 592 語。
-Basic 525/716 語。辞書対応 9253、補完 4106、計 13359 組。省略 1044。verified 259 語、draft 266 語。
-合計 2825 語、35945 組。未制作 191 語。次は Basic 526。
+Basic 538/716 語。辞書対応 9390、補完 4165、計 13555 組。省略 1064。verified 267 語、draft 271 語。
+合計 2838 語、36141 組。未制作 178 語。次は Basic 539。
 状態はJSONの集計。全語義の再照合は未完了。構造検査は node scripts/check-examples.mjs data/examples/{main,basic}/*.json （両冊完成時は --complete を追加）。
 
 ## 再確認する語義（Standard）
@@ -868,3 +868,8 @@ Basic 525/716 語。辞書対応 9253、補完 4106、計 13359 組。省略 104
 - basic:517 below 名詞・前置形容詞の事務文体での自然さ、2bの冥界の用法。
 - basic:518 movie 2.alsoの建物を指す地域・文脈。
 - basic:519 doctor 名詞1b・2bの採否と自動詞1の語域。
+- basic:526 card 8bと第2項4の採否、第4項1の専門性。
+- basic:531 solution 3bの中断と解体の対応、2bの名詞表現の自然さ。
+- basic:536 pull 自動詞1c(1)・2・3と名詞2aの自然さ、他動詞9bの固有名代用。
+- basic:537 red 形容詞2a(4)の歴史的文脈と4a・4b、名詞5a・5bの区別。
+- basic:538 husband 名詞2・3の現代での使用域と採否。
