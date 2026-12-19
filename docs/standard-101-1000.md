@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–2110 保存済み。次は 2111。残り 190 語。Basic 0/716。未制作計 906 語。
-Standard 全保存分の辞書対応 18568、補完 3027、計 21595 組。省略 1946。verified 1555 語、draft 555 語。
+Standard 1–2120 保存済み。次は 2121。残り 180 語。Basic 0/716。未制作計 896 語。
+Standard 全保存分の辞書対応 18612、補完 3036、計 21648 組。省略 1947。verified 1563 語、draft 557 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -562,3 +562,5 @@ Standard 全保存分の辞書対応 18568、補完 3027、計 21595 組。省�
 - 2093 dementia 2は旧来の意味。語の説明に偏らない自然な文脈での採否を検討。
 - 2098 abortion 2a・2bは侮蔑的な引用文脈。意味の違いと語調に注意して再確認。
 - 2103 posture 他動詞の用例と名詞2の自然な組み合わせを再確認。
+- 2111 autonomy 可算名詞2で自治政体自体を指す現代の用例を確認。
+- 2113 congress 1a・1bの旧来の語法と3b下位定義の下院会期の扱いを確認。
