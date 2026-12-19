@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1940 保存済み。次は 1941。残り 360 語。Basic 0/716。未制作計 1076 語。
-Standard 全保存分の辞書対応 17637、補完 2848、計 20485 組。省略 1818。verified 1416 語、draft 524 語。
+Standard 1–1950 保存済み。次は 1951。残り 350 語。Basic 0/716。未制作計 1066 語。
+Standard 全保存分の辞書対応 17698、補完 2858、計 20556 組。省略 1825。verified 1425 語、draft 525 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -531,3 +531,4 @@ Standard 全保存分の辞書対応 17637、補完 2848、計 20485 組。省�
 - 1934 draft 名詞1a・3b・4b・7a・9a(2)と他動詞3の用例を確認
 - 1937 slang 動詞の使用地域と自動詞の俗語を使う意味の補完を確認
 - 1938 riddle 第2項の自動詞と他動詞1の現代例を確認
+- 1947 attribute 動詞2cの時代区分と2bの制作起源の境界を再確認。
