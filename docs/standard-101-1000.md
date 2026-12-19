@@ -1,8 +1,8 @@
 # REAP 例文制作進捗
 
 Standard 2300/2300 語。辞書対応 19399、補完 3187、計 22586 組。省略 2025。verified 1708 語、draft 592 語。
-Basic 314/716 語。辞書対応 6312、補完 2980、計 9292 組。省略 678。verified 162 語、draft 152 語。
-合計 2614 語、31878 組。未制作 402 語。次は Basic 315。
+Basic 322/716 語。辞書対応 6461、補完 3027、計 9488 組。省略 692。verified 163 語、draft 159 語。
+合計 2622 語、32074 組。未制作 394 語。次は Basic 323。
 状態はJSONの集計。全語義の再照合は未完了。構造検査は node scripts/check-examples.mjs data/examples/{main,basic}/*.json （両冊完成時は --complete を追加）。
 
 ## 再確認する語義（Standard）
@@ -754,3 +754,10 @@ Basic 314/716 語。辞書対応 6312、補完 2980、計 9292 組。省略 678�
 - basic:310 free 9b、11a(1)の範囲と15の現代性、10e/fの文体を確認。
 - basic:313 sale 2a の sale for の頻度、3に競売が明示される場面を確認。
 - basic:314 further 第4項far比較級の参照行の扱いを確認。
+- basic:315 body 第1項2aの総義の独立性、動詞1・2の文体と語法。
+- basic:316 wait 他動詞2の地域・文体と名詞1bの現代性。
+- basic:317 toward 形容詞1a/b・2bの現代性を点検。古い語法なら省略記録に変更。
+- basic:318 team 名詞2a.also、2b、動詞の運送用法の現代性を確認。
+- basic:319 easy 副詞4の参照先 easily 2a/b、第1項2e(3)の採否。
+- basic:320 full 副詞1bの自然な例、第4項の月の用例の現代性を確認。
+- basic:321 black 名詞4a/bは不快感を招きうる呼称のため言及例に限定。形容詞6c・10・15、動詞viの現代性と語域を確認。
