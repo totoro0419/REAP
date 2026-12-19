@@ -1,8 +1,8 @@
 # REAP 例文制作進捗
 
 Standard 2300/2300 語。辞書対応 19399、補完 3187、計 22586 組。省略 2025。verified 1708 語、draft 592 語。
-Basic 345/716 語。辞書対応 6794、補完 3158、計 9952 組。省略 741。verified 174 語、draft 171 語。
-合計 2645 語、32538 組。未制作 371 語。次は Basic 346。
+Basic 350/716 語。辞書対応 6937、補完 3204、計 10141 組。省略 757。verified 174 語、draft 176 語。
+合計 2650 語、32727 組。未制作 366 語。次は Basic 351。
 状態はJSONの集計。全語義の再照合は未完了。構造検査は node scripts/check-examples.mjs data/examples/{main,basic}/*.json （両冊完成時は --complete を追加）。
 
 ## 再確認する語義（Standard）
@@ -773,3 +773,8 @@ Basic 345/716 語。辞書対応 6794、補完 3158、計 9952 組。省略 741�
 - basic:343 carry vi1の単独用法、vt12・17a・19b・20、名詞1の自然さと採否を確認。
 - basic:344 father 動詞3、vi、名詞3bの現代性と語義境界を再確認。
 - basic:345 decision 名詞4aの勝利一般と判定勝ちの用例の区別。
+- basic:346 table 名詞4a・6b(1)と動詞1c・2の語域を確認。
+- basic:347 forward 形容詞2a・3・5a/bと動詞1の現代性を確認。
+- basic:348 main 名詞2a/b、5a/bと形容詞4の採否。
+- basic:349 die vi3a の比喩義と1の区別、名詞3aの細区分を確認。
+- basic:350 cut vt8、vi1g・2b、名詞1g・2b・4・7bと形容詞の自然さを確認。
