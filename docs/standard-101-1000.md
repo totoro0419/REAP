@@ -1,8 +1,8 @@
 # REAP 例文制作進捗
 
-Standard 2300/2300 語。辞書対応 19432、補完 3193、計 22625 組。省略 2000。verified 1923 語、draft 377 語。
+Standard 2300/2300 語。辞書対応 19440、補完 3193、計 22633 組。省略 1996。verified 1959 語、draft 341 語。
 Basic 716/716 語。辞書対応 11407、補完 4618、計 16025 組。省略 1220。verified 385 語、draft 331 語。
-合計 3016 語、38650 組。未制作 0 語。再確認対象 708 語。全件構造検査合格。
+合計 3016 語、38658 組。未制作 0 語。再確認対象 672 語。全件構造検査合格。
 JSONから集計。収録済み範囲の構造検査と意味検証は別。全件検査は node scripts/check-examples.mjs data/examples/{main,basic}/*.json --complete
 
 ## 再確認する語義（Standard）
@@ -123,45 +123,9 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - main:1163 force 他動詞4の文脈上の曖昧さと6a・7aの差
 - main:1169 cast 他動詞5〜8、自動詞4a・5・7、名詞5・7・9aの用例と省略範囲
 - main:1172 uncover 自動詞1の自然な単独用例
-- main:1190 monitor 名詞1bの文体、3aと3bの採否の整合性
-- main:1192 detect 自動詞の有限動詞としての自然な用例
-- main:1194 specialize 他動詞3・4の構文、特にdatedの4の用例
-- main:1198 philosophy 1b(1)・1c(1)の範囲と4の文体
-- main:1199 geography 名詞4a・4bの比喩的用例の差
-- main:1201 faculty 名詞3aの旧来の職業集団の意味と4の教会用法
-- main:1202 intermediate 名詞2と自動詞1の現代語法、形容詞2の学年範囲
-- main:1207 caution 名詞2のprecautionとの使い分けと4の地域・文体
-- main:1208 will 第1項の本動詞と第3項の区別、名詞2b・4bの用例
-- main:1209 option 名詞1と2aの行為と権利の区別
-- main:1210 prospect 名詞2a(2)・2b、他動詞broadlyの文語用法
-- main:1212 intend 他動詞2bと3の現代の語法
-- main:1215 permit 名詞2の不可算用法とpermit ofの辞書項目
-- main:1219 cultivate 2bの培養用法についてcultureとの語法差を確認
-- main:1220 shade 名詞7b・10、他動詞6、自動詞2の語法
-- main:1225 damp 名詞3a・形容詞2bの自然さと派生語damperの補完範囲
-- main:1226 path 第3項の造語成分の採否とpathを使った連語の自然さ
-- main:1227 trail 第2項3a・3bとtrainの区別、他動詞1bの地域差
-- main:1228 stream 他動詞2と名詞5aの現代語法
-- main:1229 tide 名詞4a・4bと第2項動詞の文語的使用域
-- main:1230 reef 第3項1bの比喩表現と第1項1・2の専門性
-- main:1233 mine 第1項の文語例、第3項1bと第4項5bの使用域
-- main:1234 swallow 第2項1・2の実際の使用域と第3項2の呼称
-- main:1235 web 動詞各用法の自然さ、名詞6の専門性
-- main:1242 ape 名詞2aの文体と侮蔑的な2bの用例
-- main:1244 vein 名詞6a・6bの使用域と6cの成句
-- main:1245 breed 他動詞1・2a・5b・5cと自動詞1a・1bの訳し分け
-- main:1246 reproduce 自動詞1の印刷用法と2の区別
-- main:1248 earnest 第3項2の文語表現
-- main:1251 prime 名詞3b・動詞1と自動詞の用例、形容詞3cの連語を再照合
-- main:1258 fancy 名詞6bの範囲、形容詞4a・6の独立した用例を再確認
-- main:1276 sphere 動詞1の詩的用法、結合形の表示を再確認
 - main:1287 mutual 形容詞2で親密さがmutual単独でも伝わる用例を再確認
 - main:1289 tough 形容詞9の現代用例と省略可否を再確認
 - main:1290 conventional 形容詞4の通用範囲を確認し省略判断を再検討
-- main:1295 scope 名詞第1項1・第2項2の使用域を再確認
-- main:1309 era 1bで出来事自体とそこから始まる時代の区別を再確認
-- main:1312 annual 名詞3一般の一年のみ続くものと1の用例の区別を再確認
-- main:1328 cabinet 形容詞2の省略が妥当か、cabinet painting等を再確認
 - main:1331 fetch 動詞1b・2c・3a・4b・自動詞2と名詞1の古い用法・文型を再確認
 - main:1342 soul 8b・8d・8eで単独のsoulがその意味になる自然な文脈と時代性を要確認
 - main:1346 divine 自動詞2で目的語を伴わない実例の再確認が必要
