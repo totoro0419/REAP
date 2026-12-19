@@ -1,0 +1,458 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:1011",
+      "headword": "ray",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/ray",
+        "https://www.merriam-webster.com/dictionary/ray"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "平たい体のエイ",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 raia",
+                "meaning": "エイ"
+              }
+            ],
+            "meaning": "魚のエイ"
+          },
+          "bridge": "魚を指す古い名称。「光線」とは由来を分ける。"
+        },
+        {
+          "id": "c2",
+          "image": "一点から伸びる筋",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 radius",
+                "meaning": "光線、車輪のスポーク"
+              }
+            ],
+            "meaning": "中心から伸びる光や棒"
+          },
+          "bridge": "光の筋を形の似た線や、暗い状況に差し込むわずかな明るさに重ねる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/—/1",
+          "fingerprint": "e965f52d96ce08146622f12d02596fe88a376f9550da24486e7856d7539413ff",
+          "core": "c1",
+          "interpretation": "水槽の底を滑るように泳ぐ平たい魚を指す",
+          "gloss": "エイ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1a/1",
+          "fingerprint": "d19cd9ceab34ded008a4629a31080a3e4284e00ee8e1a033c6b1eddb77672a37",
+          "core": "c2",
+          "interpretation": "太陽の絵から外へ長く伸びる線を描く",
+          "gloss": "光の筋",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b/1",
+          "fingerprint": "0b6bd5ed6acaa6e250ed1398c3edcf1567e71ada45ec4d7aeac1cdb339134113",
+          "core": "c2",
+          "interpretation": "細い隙間を抜けてスクリーンまで光が一本の筋を作る",
+          "gloss": "光線",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1c(1)/1",
+          "fingerprint": "c341c5deb9b8dc6f5e79031fa410e6ff0c9ebc85efd030aef9a3648a08e19081",
+          "core": "c2",
+          "interpretation": "陰極から出る電子の流れを光線に似た筋として捉える",
+          "gloss": "陰極線",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1c(2)/1",
+          "fingerprint": "b0ae3f88bd966200661bad92cdec77df5672259a42f1414cf5034e4074f5422c",
+          "core": "c2",
+          "interpretation": "宇宙から飛来して検出器に当たった粒子一つを指す",
+          "gloss": "宇宙線",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2a/1",
+          "fingerprint": "d22c048def103a406178d6e0b174ae5be584827a0ea600514e949c784c84281f",
+          "core": "c2",
+          "interpretation": "夕日から届く最後の光を身に受けて楽しむ",
+          "gloss": "日差し",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2b/1",
+          "fingerprint": "d24e78986366f8aeb2f8e345f43565817dad42503dbed6274320593acf0d1366",
+          "core": "c2",
+          "interpretation": "図を見て分かりかけた様子が一瞬の光のように顔に現れる",
+          "gloss": "かすかな兆し",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3a/1",
+          "fingerprint": "c3fd9b670006b7450df8303c95150d1aad14bde5ab4a5f78b41af3a508d7f9d0",
+          "core": "c2",
+          "interpretation": "模様の中心の点から何本も筋が延びる",
+          "gloss": "放射状の線",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3b/1",
+          "fingerprint": "2b4b51a54dc6af77ecc2ba0480f98c58c491f742ddf9fd78728d66b658d1a7cd",
+          "core": "c2",
+          "interpretation": "一つの端点から一方向へ限りなく伸びる線を指す",
+          "gloss": "半直線",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4b/1",
+          "fingerprint": "2b11c4ff83297481243344112e01d0fa7dde19cbd73a199cc88bf6c7dfd988f2",
+          "core": "c2",
+          "interpretation": "ヒトデの中心から外に突き出た部分を一本ずつ数える",
+          "gloss": "腕",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/6/1",
+          "fingerprint": "dc4f170247cfc6b3c500f53ec07e3eeb06deb76e8e2b94882c1416451c52520b",
+          "core": "c2",
+          "interpretation": "長い沈黙の後の返事を暗がりに差し込む小さな光に見立てる",
+          "gloss": "一筋の希望",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vi/1a/1",
+          "fingerprint": "75ac79b0f2a20e3efde13fe69600d38f1bcbd53f346adc2d45e47b3bdf6a2147",
+          "core": "c2",
+          "interpretation": "雲の切れ間を通って太陽が筋状に照らす",
+          "gloss": "光を差し込ませる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vi/1b/1",
+          "fingerprint": "48ba4a03ae996bdfd276e5703b02963219c2fd5b21623adadd6fb5b31ec55385",
+          "core": "c2",
+          "interpretation": "ドアの下から外へ光が伸びる様子を out で示す",
+          "gloss": "筋になって漏れ出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vi/2/1",
+          "fingerprint": "3bb6ce810e79ab41d17f9b39d7d592d00607b07fee526c74fb5dbb51690fef2c",
+          "core": "c2",
+          "interpretation": "広場を中心に細い道が各方向に伸びる",
+          "gloss": "放射状に延びる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/1/1",
+          "fingerprint": "93a120e8b200ac8b29ffe95f3ba801bdd5f854b5bdf91c0d2b440b4a840b1808",
+          "core": "c2",
+          "interpretation": "灯台が光の筋を湾の向こうまで送る",
+          "gloss": "光を放つ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/2/1",
+          "fingerprint": "7d8d76d6e3602a9f6d490199571c955147c6d01a74296b88116cc544db57d452",
+          "core": "c2",
+          "interpretation": "円盤に赤い細線を中心から外へ向けて描き加える",
+          "gloss": "放射状の線で飾る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/a ray of sunshine",
+          "fingerprint": "32b23e0b13b9749e1482800e21ff17590029f762860b8d64e3dbc8c31c137f3a",
+          "core": "c2",
+          "interpretation": "孤独な冬を照らす日差しのように手紙が心を明るくする",
+          "gloss": "明るい慰め",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1012",
+      "headword": "radiation",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/radiation",
+        "https://www.merriam-webster.com/dictionary/radiation"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "源から外へ広がる",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 radiare",
+                "meaning": "光を放つ"
+              },
+              {
+                "form": "-ion",
+                "meaning": "作用"
+              }
+            ],
+            "meaning": "光を放つこと"
+          },
+          "bridge": "光源から出る筋を手掛かりに、放出とその広がり、出たもの自体を区別する。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "9e2cd448d74786415cdd462eab982ffb218a46c2e987ae23a2ea7d7ad1510030",
+          "core": "c1",
+          "interpretation": "痛みが肩を起点に腕の先へ及ぶ",
+          "gloss": "痛みの広がり",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "8c2baa5aa5e0f576e56e1a86fc59270bcd70765c884b797bd1fc8e762cfe8eb9",
+          "core": "c1",
+          "interpretation": "星が外にエネルギーを送り出す働きを時間当たりで見る",
+          "gloss": "放出",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c(1)/1",
+          "fingerprint": "c3f83233203e3374a72dbda92b7bae9cc7f4bf739d85c4e461aedbab9594db05",
+          "core": "c1",
+          "interpretation": "エネルギーが源を出て吸収先へ届く過程全体を追う",
+          "gloss": "放射",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c(2)/1",
+          "fingerprint": "2be0997a7dc9983fcd5e49af1e201591e066fbf76b7ee0a76bd2b1df55c4b5de",
+          "core": "c1",
+          "interpretation": "太陽から出た電磁波が宇宙空間を通って熱を伝える",
+          "gloss": "熱放射",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "0eb77eb0806a77d2176654f6f5c1c48a7e774c474d8094ae90ee29a48c0db01f",
+          "core": "c1",
+          "interpretation": "星から放たれたものを種類別に捉えるため複数形になる",
+          "gloss": "各種の放射",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "9c48cf24b70e9e17c5ebfb34379a492c4fc10ee91b9b8d8b31a3efa2c22bab80",
+          "core": "c1",
+          "interpretation": "太陽が放つ電磁波のうち ultraviolet で種類を絞る",
+          "gloss": "紫外線",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "2918bd1cf18f1937bda80e62f7be488b36a74a46b9593e3287447c126e780331",
+          "core": "c1",
+          "interpretation": "門を起点に道がいくつもの方向へ延びる",
+          "gloss": "放射状の広がり",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "8da5ca52bf71de6b111f37e35e48b5300feee8718b6f41f2d634947e6f0f5dba",
+          "core": "c1",
+          "interpretation": "共通の祖先から異なる環境に適した種が枝分かれしていく",
+          "gloss": "適応放散",
+          "status": "verified"
+        },
+        {
+          "key": "extra/exposure to radiation",
+          "fingerprint": "ce0145cffdeb0156a4193182e36f989dfb60d93fe6118b892f107727d8a77726",
+          "core": "c1",
+          "interpretation": "発生源から出て作業者が浴びる線に注目する",
+          "gloss": "放射線",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1013",
+      "headword": "laboratory",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/laboratory",
+        "https://www.merriam-webster.com/dictionary/laboratory"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "実際に試して調べる場",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 laborare",
+                "meaning": "作業する"
+              },
+              {
+                "form": "-torium",
+                "meaning": "場所"
+              }
+            ],
+            "meaning": "作業をする所"
+          },
+          "bridge": "科学の作業に使う部屋を中心に、試みを実地に検証する場へ広げる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "611f7b3692d72bace5397cb5308bc6c67f72e3bb6260254fccc4bbbf547289ff",
+          "core": "c1",
+          "interpretation": "塗料を機器などで調べられる施設に試料を送る",
+          "gloss": "分析機関",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1a.broadly/1",
+          "fingerprint": "cd02690a7f76ce1af1e461e38f2c9afd62d07caddd47d02609ffc22ef2d74fa8",
+          "core": "c1",
+          "interpretation": "学生が生物を直接調べられる潮だまりを実験室に見立てる",
+          "gloss": "野外実験室",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "c52ed8bc57ccd1989b292c94a3fb6dec7b8995bd5fb5a0a634a3151296a50637",
+          "core": "c1",
+          "interpretation": "交通の新しい仕組みを町そのもので試す",
+          "gloss": "実験の場",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "f4fffbbf862b9e4a2bfea0561be2f3d67a0e6534e77f57795a99503229277c6c",
+          "core": "c1",
+          "interpretation": "時間割では実験室で作業する授業の時間を指す",
+          "gloss": "実験実習",
+          "status": "verified"
+        },
+        {
+          "key": "extra/laboratory tests",
+          "fingerprint": "03bb0df1e93b59b8e8b93df55db7bccfa97ad6a2146fb85451892ff5710370d4",
+          "core": "c1",
+          "interpretation": "石の正体を施設で検査して突き止めたと示す",
+          "gloss": "実験室での",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1014",
+      "headword": "oxygen",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/oxygen",
+        "https://www.merriam-webster.com/dictionary/oxygen"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "呼吸を支える酸素",
+          "origin": {
+            "parts": [
+              {
+                "form": "ギリシャ語 oxys",
+                "meaning": "酸っぱい、酸の"
+              },
+              {
+                "form": "-gen",
+                "meaning": "生じさせるもの"
+              }
+            ],
+            "meaning": "酸を生じさせるもの"
+          },
+          "bridge": "すべての酸に必要と考えられた時代の命名。現代の比喩では呼吸に欠かせない点が生きる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "8c8e693c63088c0cc94a8f3a5e139d80a8e20a2aee1f666d5f9e041ff25d1a9a",
+          "core": "c1",
+          "interpretation": "水中に溶けていて魚が呼吸のために取り込む気体を指す",
+          "gloss": "酸素",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "0eaed16f364db699e05ec44da739624fe0f99bc5990931785dad0be360c9d255",
+          "core": "c1",
+          "interpretation": "活動を生き物に見立て、世間の関心をその呼吸に必要なものと見る",
+          "gloss": "生命線",
+          "status": "verified"
+        },
+        {
+          "key": "extra/run low on oxygen",
+          "fingerprint": "aceffa612e4cfc4d27d7f346a59f4db9eed2225ea2dbffe61841a58cd9b6f8f9",
+          "core": "c1",
+          "interpretation": "登山中の呼吸を助けるために携行した酸素の残量をいう",
+          "gloss": "酸素",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1015",
+      "headword": "molecule",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/molecule",
+        "https://www.merriam-webster.com/dictionary/molecule"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "物質を作る小さなまとまり",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 moles",
+                "meaning": "かたまり"
+              },
+              {
+                "form": "-cule",
+                "meaning": "小さいもの"
+              }
+            ],
+            "meaning": "ごく小さなかたまり"
+          },
+          "bridge": "化学でいう分子と、その小ささを借りた比喩を結ぶ。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "8757098f0f586bc62be249afd0bb5ba2be3584b24e38509f0e7a577625c68b8e",
+          "core": "c1",
+          "interpretation": "炭素原子一つと酸素原子二つが結びついたひとまとまりを数える",
+          "gloss": "分子",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "3be134b211cf3b7f3f33c11a15228eb4427f5ce4b9974ed0a3b21091c97d2953",
+          "core": "c1",
+          "interpretation": "真実をごく小さい粒に見立て、否定でその一粒さえないと強調する",
+          "gloss": "ほんのかけら",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}
