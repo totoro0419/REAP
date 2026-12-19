@@ -1,38 +1,13 @@
 # REAP 例文制作進捗
 
-Standard 2300/2300 語。辞書対応 19460、補完 3198、計 22658 組。省略 1981。verified 2149 語、draft 151 語。
+Standard 2300/2300 語。辞書対応 19466、補完 3198、計 22664 組。省略 1975。verified 2195 語、draft 105 語。
 Basic 716/716 語。辞書対応 11407、補完 4618、計 16025 組。省略 1220。verified 385 語、draft 331 語。
-合計 3016 語、38683 組。未制作 0 語。再確認対象 482 語。全件構造検査合格。
+合計 3016 語、38689 組。未制作 0 語。再確認対象 436 語。全件構造検査合格。
 JSONから集計。収録済み範囲の構造検査と意味検証は別。全件検査は node scripts/check-examples.mjs data/examples/{main,basic}/*.json --complete
 
 ## 再確認する語義（Standard）
 
 - main:41 manage 1 vi 2b 操作可能性の用法
-- main:62 rule 2 vt 4b 整列の用法
-- main:128 issue 名詞4の使用域、動詞2の自然さ
-- main:137 fail vt2はMWの歴史的用例に沿う欠如の意味に変更。現代の語域を再確認。
-- main:141 draw 専門用法の省略範囲、vi5b
-- main:143 throw vt11・15aの語義対応
-- main:144 operate vt3の一般の操作・演算とoperate onの構文を再検討。手術のespeciallyは追加済み。
-- main:145 repair 第4項の名詞の歴史的用法
-- main:147 raise 名詞2の地域差と競技用法の範囲
-- main:153 bear vi1d・4の方向と荷重の関係
-- main:160 represent 演劇用法・自動詞の現代使用域
-- main:161 base 言語学4dと電子工学10の採否
-- main:162 include vt3 現代の囲む用法
-- main:163 contain vi 単独用法
-- main:166 collect 名詞2の使用域
-- main:169 subject 名詞2a・2bの省略可否
-- main:172 uniform vt1 現代の使用頻度
-- main:184 expect vi2 単独での期待の用法
-- main:189 appreciate vt2の他動詞で財産を直接目的語とする歴史的・現代的用例を再確認。
-- main:192 mind vt9aの使用域
-- main:195 compare 名詞のalsoと主定義の区別
-- main:199 admit vi1 現代用法
-- main:200 ground vi3の前置詞と使用域
-- main:202 sight 動詞3–4bの使用域と名詞5a・6aの区別
-- main:207 plant 名詞3 植え付け以外の用例
-- main:229 character 名詞4eの省略誤りを修正。他動詞1aの現代での語域。
 - main:260 familiar 形容詞3a・3bで家族に関する意味と既知の意味の区別を再点検
 - main:270 divide 名詞1の動作名詞としての自然さを再確認
 - main:272 weigh 他動詞2a・2bの古風な語法と意味の区別
@@ -132,30 +107,9 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - main:1556 random 副詞単独の実例・文体を確認。randomlyと区別する
 - main:1802 obscure 第3項で名詞と形容詞の名詞的用法を区別できる用例を確認
 - main:2039 inflict 2はafflictとの混用とされやすい。現代の使用例と採否を再確認。
-- main:2135 peril 動詞用法の文体と現代英語での実例を確認。
-- main:2155 precipitation 1・2と3bのまれな名詞用法について実際のコロケーションを再確認。
-- main:2157 asteroid 形容詞1の星形を指す用例が小惑星の意味と混同されないか確認。
-- main:2161 hemisphere 1c・2の比喩と4の地図を指す用例を再確認。
-- main:2162 lump 名詞2および第2項の動詞2・3と自動詞2の地域性・自然さを再確認。
-- main:2167 vertebrate 形容詞2の非生物学的な文芸用法を再確認。
-- main:2176 fallacy 2aのdeceptionを表す用例と補完の連語を確認。
-- main:2186 appliance 第1義の適用を意味する名詞と2aの自然さを確認。
-- main:2189 staple 第3項2・5の採否を確認。
-- main:2191 autograph 動詞1の署名以外の自筆用法を確認。
-- main:2196 lord 英国称号の規則との対応と名詞1e・動詞の一般義を確認。
-- main:2197 saint 名詞2b・3b・5と動詞の文体・採否を確認。
-- main:2202 token 名詞6の識別特徴を指す古風な用法を再確認。
 - main:2203 cue 第4項2と第5項1はqueue参照。通常の綴りを使用したのでcueの異綴りとしての掲載方法を確認。
-- main:2204 quest 名詞1b・他動詞1と2の現代での使用実態と採否を確認。
-- main:2214 verge 第3項動詞と名詞1b(1)の文語的用法の自然さを確認。
-- main:2218 vocal 形容詞1b・2c・2dと名詞1の非音楽的用例を確認。
 - main:2224 imperial 名詞2・4の地域性や専門性の根拠と形容詞3aの用例を確認。
-- main:2229 tentative 名詞tentativeの現代用法と複数形の典型的な文脈を再確認。
 - main:2235 future-oriented MWのハイフン形・空白形とも本文取得不可、サイト内検索該当なし。https://www.merriam-webster.com/dictionary/oriented と https://www.merriam-webster.com/dictionary/future を参照。独立項目の有無・語義番号未確認、補完例のみ。
-- main:2243 dormant 3a・3bの区別と組み合わせを確認。
-- main:2254 vulgar 3aの普通分数という固定表現と5a〜cの時代・文体の適合性を確認。
-- main:2258 preoccupied 2bで物理的な場所が先に占有された意味の現代用例を確認。
-- main:2268 affluent 形容詞2と名詞1の現代での文体、名詞2の集合用法の対応を再確認。
 - main:2280 detrimental 第2項名詞の複数形・現代用例を確認。
 - main:2286 crude 名詞一般義で粗糖をcrude単独で指す用例を再確認。
 
