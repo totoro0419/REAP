@@ -1,8 +1,8 @@
 # REAP 例文制作進捗
 
 Standard 2300/2300 語。辞書対応 19399、補完 3187、計 22586 組。省略 2025。verified 1708 語、draft 592 語。
-Basic 106/716 語。辞書対応 2388、補完 1324、計 3712 組。省略 221。verified 61 語、draft 45 語。
-合計 2406 語、26298 組。未制作 610 語。次は Basic 107。
+Basic 114/716 語。辞書対応 2510、補完 1374、計 3884 組。省略 229。verified 67 語、draft 47 語。
+合計 2414 語、26470 組。未制作 602 語。次は Basic 115。
 状態はJSONの集計。全語義の再照合は未完了。構造検査は node scripts/check-examples.mjs data/examples/{main,basic}/*.json （両冊完成時は --complete を追加）。
 
 ## 再確認する語義（Standard）
@@ -647,3 +647,5 @@ Basic 106/716 語。辞書対応 2388、補完 1324、計 3712 組。省略 221�
 - basic:102 man 動詞3、名詞3b・3c・7・8の使用域と語義対応を再確認。
 - basic:103 change 名詞1eと4の語域・省略区分を再確認。
 - basic:104 place 名詞1a〜c・10、他動詞6bの例が用法を十分に分けているか確認。
+- basic:108 still 形容詞1b、名詞第6項1と動詞第5項の使用域を再確認。
+- basic:113 try vt2d prove の現代用例と使用域を再確認
