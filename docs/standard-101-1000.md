@@ -1,8 +1,8 @@
 # REAP 例文制作進捗
 
 Standard 2300/2300 語。辞書対応 19399、補完 3187、計 22586 組。省略 2025。verified 1708 語、draft 592 語。
-Basic 174/716 語。辞書対応 3857、補完 1913、計 5770 組。省略 393。verified 96 語、draft 78 語。
-合計 2474 語、28356 組。未制作 542 語。次は Basic 175。
+Basic 178/716 語。辞書対応 3948、補完 1971、計 5919 組。省略 405。verified 98 語、draft 80 語。
+合計 2478 語、28505 組。未制作 538 語。次は Basic 179。
 状態はJSONの集計。全語義の再照合は未完了。構造検査は node scripts/check-examples.mjs data/examples/{main,basic}/*.json （両冊完成時は --complete を追加）。
 
 ## 再確認する語義（Standard）
@@ -680,3 +680,5 @@ Basic 174/716 語。辞書対応 3857、補完 1913、計 5770 組。省略 393�
 - basic:172 run vt13b(2)の辞書上の品詞と例文、vi12b、vt7a、名詞1f、形容詞3、名詞4の親区分を要確認
 - basic:173 under 形容詞1aの分かち書き、1b・3の複合語内での品詞を確認
 - basic:174 turn vt2a(3)の比喩、9bの専門性、vi2b(2)・5a(3)、名詞2c・6b・14bと親区分を再確認
+- basic:177 hand 名詞1b(4)・10bの語感、4b・5bの区別とhand paintedの表記を確認
+- basic:178 move vt8の省略妥当性、vi6とvt7の構文分類を再確認
