@@ -1,8 +1,8 @@
 # REAP 例文制作進捗
 
 Standard 2300/2300 語。辞書対応 19399、補完 3187、計 22586 組。省略 2025。verified 1708 語、draft 592 語。
-Basic 243/716 語。辞書対応 4832、補完 2460、計 7292 組。省略 506。verified 129 語、draft 114 語。
-合計 2543 語、29878 組。未制作 473 語。次は Basic 244。
+Basic 252/716 語。辞書対応 4974、補完 2511、計 7485 組。省略 515。verified 135 語、draft 117 語。
+合計 2552 語、30071 組。未制作 464 語。次は Basic 253。
 状態はJSONの集計。全語義の再照合は未完了。構造検査は node scripts/check-examples.mjs data/examples/{main,basic}/*.json （両冊完成時は --complete を追加）。
 
 ## 再確認する語義（Standard）
@@ -716,3 +716,6 @@ Basic 243/716 語。辞書対応 4832、補完 2460、計 7292 組。省略 506�
 - basic:236 speak vi 3b signal と vt 2 の例を再確認。
 - basic:239 train 他動詞5の現代性を再確認。
 - basic:242 rather 成句 the rather の識別表記を確認。
+- basic:245 hard 6b の植物、8b(2) の cases の自然さ、4b の金兌換の範囲を確認。
+- basic:247 control 名詞1a の行為と管制組織の区別を再点検。
+- basic:249 concern 名詞5 の器具を指す用法の現代性。
