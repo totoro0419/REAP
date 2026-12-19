@@ -71,9 +71,10 @@
           "key": "mw/1/noun/1c(1)/1",
           "fingerprint": "3afec2bc5169964435444ae4bad35ab30df7e6593a1170ccf884aac5afff5352",
           "core": "c1",
-          "interpretation": "パルスが伝える選択肢の違いをビット単位で測る",
+          "interpretation": "一つのパルスで二つの可能性を区別できることを一ビットと表す",
           "gloss": "情報量",
-          "status": "verified"
+          "status": "verified",
+          "note": "原本の1c(1)はデータを表す信号や文字。英文は伝わる情報量にも焦点があり、1dとの区別は原本の再点検対象。"
         },
         {
           "key": "mw/1/noun/1c(2)/1",
@@ -81,7 +82,8 @@
           "core": "c1",
           "interpretation": "内容を機械が保持できる数の列に置き換える",
           "gloss": "データ",
-          "status": "verified"
+          "status": "verified",
+          "note": "原本の1c(2)は考えやモデルの修正を促す情報。英文だけではその働きまで示さず、数値として保存する内容を表す。原本の枝番を要再点検。"
         },
         {
           "key": "mw/1/noun/2/1",
@@ -278,7 +280,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "形を作るもとになるもの",
+          "image": "実体や中身をなすもの",
           "origin": {
             "parts": [
               {
@@ -795,7 +797,7 @@
           "fingerprint": "3a0565d20c3c1194b6d57c26addfbb392d6c473377adfcb92846302756edb062",
           "core": "c1",
           "interpretation": "物語の中で対立の構図を少しずつ明確にする",
-          "gloss": "描き深める",
+          "gloss": "徐々に描く",
           "status": "verified"
         },
         {
@@ -1137,7 +1139,7 @@
           "fingerprint": "cf8c9e21bba826f9847bf86710f85350501dc1c003a045199a0fd808fc7c4ada",
           "core": "c1",
           "interpretation": "制作会社が探すのは優れた力を備えた人そのもの",
-          "gloss": "新人の逸材",
+          "gloss": "有望な新人",
           "status": "verified"
         },
         {
@@ -1470,7 +1472,7 @@
                 "meaning": "動作を表す"
               }
             ],
-            "meaning": "手で扱う、馬を操る（maneggiare、フランス語manègeを経由）"
+            "meaning": "手で扱う、馬を操る（maneggiare）。馬術をいうmaneggioや仏語manègeと同系"
           },
           "bridge": "手綱を取るように状況を制御し、難しいことも切り抜ける。"
         }
