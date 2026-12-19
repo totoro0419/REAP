@@ -1,0 +1,644 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:595",
+      "headword": "restrict",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/restrict",
+        "https://www.merriam-webster.com/dictionary/restrict"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "動ける範囲を締めて狭める",
+          "origin": {
+            "parts": [
+              {
+                "form": "re-",
+                "meaning": "後ろへ"
+              },
+              {
+                "form": "strict（stringere）",
+                "meaning": "きつく引く"
+              }
+            ],
+            "meaning": "引き締めて押さえる"
+          },
+          "bridge": "自由に動ける幅を締めるように、行動や対象の範囲を狭くする。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "04e0abc51b360f5bc200005a0b8ff134974fe1ef2fd6138d590ac2e7b67b1b92",
+          "core": "c1",
+          "interpretation": "けがで手首を動かせる範囲が狭くなった",
+          "gloss": "制限した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "b2deabf306c894bb28493a99e90d69a6774a31bc1fae74829de5afe3c2db76bb",
+          "core": "c1",
+          "interpretation": "貴重書を自由には利用できないようにする",
+          "gloss": "閲覧を制限する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be restricted to",
+          "fingerprint": "2504874b664b179892f5e30e2437c793c72a36cc0ea54242a18503c2f75b3332",
+          "core": "c1",
+          "interpretation": "to の後に入場を許される人だけを示す",
+          "gloss": "職員に限られる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/restrict oneself to",
+          "fingerprint": "93854a4e2ab9c29c8a8cc1b2f8135b4bb47e9d1b8ff4da6e2cdac9fea9693409",
+          "core": "c1",
+          "interpretation": "自分の発言に自分で枠を設け、短い意見二つにとどめる",
+          "gloss": "〜だけにしておく",
+          "status": "verified"
+        },
+        {
+          "key": "extra/restrict someone from doing",
+          "fingerprint": "ad29cdd37965e911af8469cede5395c2119febf8794711acf6e9479f8fdc5265",
+          "core": "c1",
+          "interpretation": "from の後に従業員が自由に行えない情報共有を示す",
+          "gloss": "〜するのを制限する",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:596",
+      "headword": "limit",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/limit",
+        "https://www.merriam-webster.com/dictionary/limit"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "ここまでという境",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 limes（limit-）",
+                "meaning": "土地の境界・限界"
+              }
+            ],
+            "meaning": "土地を区切る境目"
+          },
+          "bridge": "土地の境界線を、時間や数量、能力が及ぶ範囲にも置いてみる。"
+        },
+        {
+          "id": "c2",
+          "image": "限りなく近づく先",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 limes",
+                "meaning": "境界"
+              }
+            ],
+            "meaning": "境目・限界"
+          },
+          "bridge": "数学では近づいていく先の値に注目する。値がそこを越えないという意味ではない。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "5a372eef304296761b83104db77a4f9f9e376d98e498345dbff8f5b52b40ea44",
+          "core": "c1",
+          "interpretation": "一人の発表に使ってよい時間の終点をいう",
+          "gloss": "制限時間",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "4f29937afd4864c71f941bbcc659e8929a9d65aac77a9815fafc7ee0c84ba2fd",
+          "core": "c1",
+          "interpretation": "救助作業で力を出せるぎりぎりのところまで追い込まれた",
+          "gloss": "限界",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "906bf402c93a9571a3a15beebce84a949fd769f29667ac70484642fa2b6e49de",
+          "core": "c1",
+          "interpretation": "川を越えると公園の外になる東側の境を示す",
+          "gloss": "境界",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "ca4f86b6de8332ac523d6a845b4c2d75cc6e3650746c6ba1a6a62c20931a7815",
+          "core": "c1",
+          "interpretation": "市の行政区域を囲む境のすぐ内側に住んでいる",
+          "gloss": "市境",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "db607ef9df77d789984cd5853dcd419908affb49c35c65df21b876cda06d2fdd",
+          "core": "c1",
+          "interpretation": "辛抱強い人でも耐えられる範囲に終わりがある",
+          "gloss": "我慢の限度",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5a/1",
+          "fingerprint": "014874abfdaa023a55b02e8af2c1283ad91c8903d66a8f2829445b593cfad0e0",
+          "core": "c1",
+          "interpretation": "一日に捕ってよい数は一人二匹までと線を引く",
+          "gloss": "上限",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5b/1",
+          "fingerprint": "2aaaf0a373e1b66e1ac4d5a549576e72631a4f728372736dd3bd583a9838c939",
+          "core": "c1",
+          "interpretation": "小説中で争点になっているのは金額に設けられた境だと示す",
+          "gloss": "上限額",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6a/1",
+          "fingerprint": "992a6d276e974ca735458ccc726381ffa957c5e75c52b4503a70e9f53aa647bc",
+          "core": "c2",
+          "interpretation": "変数をゼロに近づけたとき関数の値が限りなく一に近づく",
+          "gloss": "極限値",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6b/1",
+          "fingerprint": "2e38658cbb4a32778cb275c054283a17071bee4a6e89ff93436551fb3c8ec286",
+          "core": "c2",
+          "interpretation": "項の番号を大きくしていくと値がゼロに近づいていく",
+          "gloss": "極限",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/7/1",
+          "fingerprint": "3bdb395bd1d23a82185a169578c176fc5c75d126fecffc206fd10f8ae6658890",
+          "core": "c1",
+          "interpretation": "That's the limit! で相手の行動が許せる境を越えたと伝える",
+          "gloss": "もう我慢ならない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1/1",
+          "fingerprint": "89e1bebd4f9ab7ade9d4bf24f4a48c15cb6168c2eed1e7ea165fb2b3b73dbe82",
+          "core": "c1",
+          "interpretation": "to の後に各チームの人数が越えてはいけない数を置く",
+          "gloss": "六人までにする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2a/1",
+          "fingerprint": "04a59d1ed0ca4f7b58d4a20637c195d57ca4baefbaef8c80c1e638c6f8ef3c54",
+          "core": "c1",
+          "interpretation": "駅の近くの通りを捜索範囲の境とし、その外を除いた",
+          "gloss": "〜に限定した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2b/1",
+          "fingerprint": "aad2961b7a7e6d79e1541935a70230847b855beda40fb1b878a1c1ff6790e657",
+          "core": "c1",
+          "interpretation": "扉を閉めて煙が広がる範囲を小さくとどめる",
+          "gloss": "抑える",
+          "status": "verified"
+        },
+        {
+          "key": "extra/set a limit on",
+          "fingerprint": "c842916dc3a2d5da7967a2c7e06038ca5a921b11d5ea32bfe372c683a9c37649",
+          "core": "c1",
+          "interpretation": "出費をどこまで認めるか金額に線を引いた",
+          "gloss": "限度を設けた",
+          "status": "verified"
+        },
+        {
+          "key": "extra/off limits",
+          "fingerprint": "b490e70da71e2c6b9f5602f5dce5c4892900aacdc440a37008fc1422365ceed8",
+          "core": "c1",
+          "interpretation": "off limits で屋上を生徒が入ってよい範囲の外に置く",
+          "gloss": "立入禁止の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/within limits",
+          "fingerprint": "64334d98671dd3d53596eeec9c016512dca6e808fc3fd197f6e76bc503fad108",
+          "core": "c1",
+          "interpretation": "within で許された変更の枠から出ないようにする",
+          "gloss": "一定の範囲内で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/the sky's the limit",
+          "fingerprint": "ed45e1ca1bf40d4beeb77e18a1d5fe5402936b49c6c3d5637f44ccd6b8a12dca",
+          "core": "c1",
+          "interpretation": "空が上限だと言って、実際にはどこまでも伸びられると励ます",
+          "gloss": "可能性は無限だ",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:597",
+      "headword": "forbid",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/forbid",
+        "https://www.merriam-webster.com/dictionary/forbid"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "してはならないと止める",
+          "origin": {
+            "parts": [
+              {
+                "form": "for-",
+                "meaning": "反対して"
+              },
+              {
+                "form": "古英語 beodan",
+                "meaning": "命じる"
+              }
+            ],
+            "meaning": "しないように命じる"
+          },
+          "bridge": "人や規則が行為を禁じるほか、事情が実行を許さないことも表す。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "ca740da5a35e0cf42cc97cb8df37e7a901176acb03495ef180f3965d9df31019",
+          "core": "c1",
+          "interpretation": "監督が私たちに対し、ぬれた競技場での練習をしないよう命じた",
+          "gloss": "禁止した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "b28c8c0eeb70563d90e3a9ccd5be200b15359fc1a81aafa25457a0aafdc61b4f",
+          "core": "c1",
+          "interpretation": "時間の不足が十分な議論をできなくしている",
+          "gloss": "許さない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/forbid doing",
+          "fingerprint": "709528c528b246968cb54a49c0ef12da755a4f6a38830abdcb7442d81144bae9",
+          "core": "c1",
+          "interpretation": "taking 以下の撮影という行為そのものを規則で止める",
+          "gloss": "禁じる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be forbidden from doing",
+          "fingerprint": "e288fdb6cb67462a1dd3e87db33ae540b603e258c0373bd31a346cc7a251280c",
+          "core": "c1",
+          "interpretation": "職員を主語にして from 以下に許されない行動を示す",
+          "gloss": "禁止されている",
+          "status": "verified"
+        },
+        {
+          "key": "extra/heaven forbid",
+          "fingerprint": "2fbc75ad0209f5aeb4d37aab65dcbc20f90547fd78e27283fbb7dc66cbfac970",
+          "core": "c1",
+          "interpretation": "heaven forbid は天に災いを止めてほしいと願う形で仮定の実現を強く否む",
+          "gloss": "そんなことが起きませんように",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:598",
+      "headword": "ban",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/ban",
+        "https://www.merriam-webster.com/dictionary/ban",
+        "https://www.ahdictionary.com/word/search.html?id=B5052900"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "認めないと公に告げる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 bannan",
+                "meaning": "命じる・布告する"
+              }
+            ],
+            "meaning": "公に命令を出す"
+          },
+          "bridge": "権威をもって行動を禁じたり、集団から人を締め出したりする働きに注目する。"
+        },
+        {
+          "id": "c2",
+          "image": "小額通貨の単位",
+          "origin": {
+            "parts": [
+              {
+                "form": "ルーマニア語 ban",
+                "meaning": "小銭"
+              }
+            ],
+            "meaning": "小額の硬貨"
+          },
+          "bridge": "ルーマニア語の通貨名で、さらに古い由来には諸説がある。禁止の意味とは分けて覚える。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "5307be227b7225cc8d41b2a0f630c44f1fd5dde2d92508c18c51e230fe87de75",
+          "core": "c1",
+          "interpretation": "市が通学路での駐車を認めないと定めた",
+          "gloss": "禁止した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1.also/1",
+          "fingerprint": "96429581dd003d56e4ed0ce0ed8015ce44a4c989c672eafcb61ef082f7ba8786",
+          "core": "c1",
+          "interpretation": "複数の国がその映画を公に見せることを認めなかった",
+          "gloss": "上映禁止になった",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "17185848ad0b9cc0554b7655eee17e005e51eee2826c00b86c6c5f921aabe0c8",
+          "core": "c1",
+          "interpretation": "from で一年間入ることを許されない場所を示す",
+          "gloss": "出入りを禁じられた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "2f242de6e869966273897c007f30096774e1d52cdf4493f3be27008cd7b04a67",
+          "core": "c1",
+          "interpretation": "雨の後、町が屋外での火の使用を禁じる決まりを取り除いた",
+          "gloss": "禁止令",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "7e3c045bea311b7777eec788f13293629663ac37849c8ee2d7d011b534053f32",
+          "core": "c1",
+          "interpretation": "率直な発言を理由に周囲から交際を拒まれた",
+          "gloss": "社会的な締め出し",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3/1",
+          "fingerprint": "4b3b8e7ffb8ea483972a83feccae2e8a35c4fc2453b6ca2e1f34c18612d68010",
+          "core": "c1",
+          "interpretation": "司教がその司祭を教会の交わりから除く処分を下した",
+          "gloss": "破門",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4/1",
+          "fingerprint": "5019538edc6b851689702307526a2cd8a01696f0614e9ba1a2e8abb42a904a8b",
+          "core": "c1",
+          "interpretation": "伝説で魔女が一家に災いを宣告する古い用法",
+          "gloss": "呪い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/—/1",
+          "fingerprint": "d9fbdede68896e41580f1df226ae9fb69bb7c8c9f57865c95249a22c3c11f220",
+          "core": "c2",
+          "interpretation": "硬貨の額面をルーマニアの補助通貨一単位で示す",
+          "gloss": "バン",
+          "status": "verified"
+        },
+        {
+          "key": "extra/ban someone from doing",
+          "fingerprint": "1d5512bb12be0a838029a36caf0b618cc20b57590dd5b627b04ad9ae3275ad4c",
+          "core": "c1",
+          "interpretation": "リーグが半年間、選手に試合への参加を認めないと決めた",
+          "gloss": "出場を禁止した",
+          "status": "verified"
+        },
+        {
+          "key": "extra/impose a ban on",
+          "fingerprint": "c19551555c38063d9b481d39c3acb5e06bd701f1b3fdb45fc4d54aaa8dd3e24f",
+          "core": "c1",
+          "interpretation": "議会が崖の近くでの工事を当面認めないと定めた",
+          "gloss": "一時的な禁止",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:599",
+      "headword": "refuse",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/refuse",
+        "https://www.merriam-webster.com/dictionary/refuse"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "受け入れずに返す",
+          "origin": {
+            "parts": [
+              {
+                "form": "re-",
+                "meaning": "戻して"
+              },
+              {
+                "form": "fus（fundere）",
+                "meaning": "注ぐ"
+              }
+            ],
+            "meaning": "注ぎ返す・返す"
+          },
+          "bridge": "差し出されたものを押し戻すように断る。受け入れられず残ったものが名詞のくずやごみになる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "6ac2c259bc7e1c03b8530a283b79ab716720097764d2bc4a432c567f8584931d",
+          "core": "c1",
+          "interpretation": "高い給与の申し出を受け入れず、今の職場に残った",
+          "gloss": "断った",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "779862f46192c534fa75b2fa3c2a3cffd39dc9b8bb3ae50e16d6086cc30c9670",
+          "core": "c1",
+          "interpretation": "手を放すという行動を本人がかたくなに拒んだ",
+          "gloss": "〜しようとしなかった",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "6b8af040ad63154ea510e9563fdb25d0883768607fe6d4d063949a0c24cd90e8",
+          "core": "c1",
+          "interpretation": "私たちが求めた入場を警備員が認めなかった",
+          "gloss": "入場を断った",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4/1",
+          "fingerprint": "b260d7ce2372f6b433e3fa6778283b75f3c7bdcb071fbc8368c612e827284372",
+          "core": "c1",
+          "interpretation": "馬が最後の柵を前にして跳ぼうとしなかった",
+          "gloss": "飛越を拒んだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/—/1",
+          "fingerprint": "56d68308dcd2a437548367c6e9c959a64c8f93f7a88bf5edb47d6591e52a37f5",
+          "core": "c1",
+          "interpretation": "謝るよう求められたが、その要求に応じなかった",
+          "gloss": "拒んだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "b05f8b0d57b32a92e75c9e0f0d9ae08fab5dac2e59f174970a6f7e5aec026ab5",
+          "core": "c1",
+          "interpretation": "製粉時に製品に使わず取り分けた残りを指す",
+          "gloss": "穀物のくず",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "328a139d174624c38d4b20a1806d53c2bcb77a7d98a779bbb1ef6ff05b2ed228",
+          "core": "c1",
+          "interpretation": "家庭で不要とされて回収に出されたものを指す",
+          "gloss": "家庭ごみ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/—/1",
+          "fingerprint": "e59924f6e66e2383c1fdf0624bad18520f1fc527e02acab46ce933cb20d7fad7",
+          "core": "c1",
+          "interpretation": "建材として選ばれずに残っていた石を穴埋めに回す",
+          "gloss": "廃材の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/refuse to work",
+          "fingerprint": "e51191497c2b6597056c0dc7083487b6fb216f3035aa60ebffefc16518f6d34c",
+          "core": "c1",
+          "interpretation": "機械がこちらの求めを拒んでいるかのように表す",
+          "gloss": "どうしても動かない",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:600",
+      "headword": "reject",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/reject",
+        "https://www.merriam-webster.com/dictionary/reject"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "受け入れず外へ押し返す",
+          "origin": {
+            "parts": [
+              {
+                "form": "re-",
+                "meaning": "戻して"
+              },
+              {
+                "form": "ject",
+                "meaning": "投げる"
+              }
+            ],
+            "meaning": "投げ返す"
+          },
+          "bridge": "入ってこようとするものを外へ押し返すように、提案や人、異物を退ける。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "7013cb5453fd2b8b5414fdb12a12b8b8a5da8aefa5c6925e0349bd4acae621da",
+          "core": "c1",
+          "interpretation": "委員会が一票差で提案を採用の枠から外した",
+          "gloss": "否決した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "b6ff57482a0d83c86ef64116d2b5853b5174f56821443e072ae3df4d24360466",
+          "core": "c1",
+          "interpretation": "加わろうとした人を集団の外に押し返した",
+          "gloss": "仲間に入れなかった",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1c/1",
+          "fingerprint": "cbdc1c42b603072d697e1c8d0c32bcf2712685a65238ff208490c24750236cb9",
+          "core": "c1",
+          "interpretation": "彼を結婚相手として受け入れず申し出を退けた",
+          "gloss": "求婚を断った",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "2e872c1a2c459e5fa40583679517b5cee3d5ca6b7483a5675ea117b47475a80f",
+          "core": "c1",
+          "interpretation": "街に攻め込もうとした勢力を防衛側が押し返した",
+          "gloss": "撃退した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4/1",
+          "fingerprint": "8891c3400d689123242eeea797cee128531d2de4dce8278ca74a9a3ade4f3fdd",
+          "core": "c1",
+          "interpretation": "胃が少しの水さえ受け付けず外へ戻した",
+          "gloss": "吐き戻した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5/1",
+          "fingerprint": "9d06f74e04165791e23f9769218eba0c161fb092f9cfed203b22f23a51aef203",
+          "core": "c1",
+          "interpretation": "体が移植された腎臓を異物として排除しようとする",
+          "gloss": "拒絶反応を示す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/—/1",
+          "fingerprint": "12744fd1eb7e9344e8f66251598cdcd90cc0ccb4129b60ad6e56d6f818c124ee",
+          "core": "c1",
+          "interpretation": "小さな傷で工場の検査からはねられた製品を指す",
+          "gloss": "規格外品",
+          "status": "verified"
+        },
+        {
+          "key": "extra/reject something as",
+          "fingerprint": "1bcf0393cd61c8a2d3d31623860407154b362e6c9786a9c833b8010155cc98b3",
+          "core": "c1",
+          "interpretation": "編集者が原稿を誌面に受け入れず、as 以下で長すぎるという判断を示す",
+          "gloss": "不採用にした",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}
