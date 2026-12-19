@@ -1,8 +1,8 @@
 # REAP 例文制作進捗
 
-Standard 2300/2300 語。辞書対応 19414、補完 3192、計 22606 組。省略 2017。verified 1801 語、draft 499 語。
+Standard 2300/2300 語。辞書対応 19422、補完 3193、計 22615 組。省略 2010。verified 1852 語、draft 448 語。
 Basic 716/716 語。辞書対応 11407、補完 4618、計 16025 組。省略 1220。verified 385 語、draft 331 語。
-合計 3016 語、38631 組。未制作 0 語。再確認対象 830 語。全件構造検査合格。
+合計 3016 語、38640 組。未制作 0 語。再確認対象 779 語。全件構造検査合格。
 JSONから集計。収録済み範囲の構造検査と意味検証は別。全件検査は node scripts/check-examples.mjs data/examples/{main,basic}/*.json --complete
 
 ## 再確認する語義（Standard）
@@ -55,24 +55,11 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - main:510 elect 名詞2の複数形表示と実際の集合用法を照合
 - main:515 expense 他動詞2の請求先を目的語にする用例
 - main:517 deposit 名詞3の保管場所を単独で示す用例を確認
-- main:522 waste 名詞3、動詞5.also・自動詞3、形容詞5の低頻度用例
-- main:524 import 動詞2a・2bと自動詞の文語用法を確認
-- main:526 hire 名詞2bと他動詞3の用法
-- main:527 employ 名詞1a・1bの歴史的な連語
+- main:522 waste 形容詞5はwasted 4と照合。waste effortの現代での用例を確認。
 - main:528 resign 自動詞2で再帰代名詞なしの構文を要確認
-- main:529 qualify 他動詞1c・2の語法を再確認
-- main:532 career 名詞4の歴史的な馬上試合の文脈を再確認
-- main:535 document 動詞2・3b(1)の書類交付と創作資料の用法
-- main:537 branch 他動詞1の省略範囲と2の構文を再確認
-- main:541 structure 名詞1で建築行為を明確に示せているか再確認
-- main:545 surface 自動詞1の地表で作業する用法と浮上の区別
-- main:550 compose 他動詞2b(2)で作品自体を目的語に取る構文を再確認
+- main:550 compose 他動詞2b(2)で詩そのものを目的語とする用例を追加調査。
 - main:555 stick 第1項12の直接用例、第3項7b・8、第4項2a・2bの希少用法を再確認
-- main:558 motive 名詞3の異綴りと動詞の使用域
-- main:561 legal 名詞の漁業での可算用法を照合
 - main:572 spoil 略奪に関する旧用法と名詞2b・5の使用域を再確認
-- main:576 destination 名詞3・4の歴史的な目的指定の構文
-- main:579 baggage 第2項の旧用法2で侮蔑と区別できるか確認
 - main:581 lead 名詞第2項2aの参照先、鉛の名詞2b・3b・5と動詞4の採否・用例を確認
 - main:582 rise 自動詞4・11a・12での一般性と用例を点検
 - main:583 flow 自動詞8・他動詞1と名詞2aの自然さを再確認
@@ -102,70 +89,32 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - main:642 hang vi1c・7a(2)と名詞2・4の低頻度の語法を再確認
 - main:644 strike vi5・12・16〜18、vt4a・16・22の用例と語義の一致を再確認
 - main:645 beat vi1c・4と名詞4c.also・5b・6の語法再確認
-- main:647 twist 名詞3b・4cの用例を再確認
-- main:648 skip 動詞1のvi3bとvt2a、名詞2の2の用法を再確認
 - main:651 shake 名詞2b・3bの使用域と音楽用法の省略可否を再確認
-- main:657 burn vi3b・vt3cの口語表現の自然さを再確認
-- main:671 gain vt3とvi2cの語法再確認
-- main:674 search 名詞3と3.alsoの低頻度の表現の再確認
 - main:679 conclude vi2bのconclude onの自然さを再確認
 - main:686 assume vt7bの共同経営者を迎える語法を再確認
-- main:689 notice vt1・2b・3aの文体と掲載用例を再確認
 - main:693 regard 名詞5と自動詞1・2の現代の用例を再確認
-- main:700 outlook 名詞3のkeep a sharp outlookの使用域を再確認
-- main:705 remove vi1・2の区別を再照合、名詞1の使用域も確認
-- main:706 resource 名詞2・3の区別と4の使用域を再確認
-- main:710 planet 名詞3が純粋な比喩にとどまらず著名人の語義を示すか確認
-- main:713 layer vi1a・1bの自然な語法を照合
-- main:716 soil 第2項名詞2a〜cの古い用法と省略理由を再確認
-- main:717 weed 第3項1の古語指定の根拠とvt1b(1)の語法を照合
 - main:751 indifferent 3・4・5bの現代における使用域を確認
 - main:757 tidy 形容詞4の肉づきがよいという用例の自然さを再確認
-- main:763 fundamental 形容詞2bの宗教上の用法を確認
 - main:770 plain 名詞2の単独での用例と副詞第1項の文体を再確認
-- main:774 various 形容詞4の多彩な色合いと代名詞用法の自然さを再確認
 - main:776 sort vi2・3の現代での使用域を再確認
 - main:779 positive 形容詞2b(1)・3a、名詞b・d.alsoの用例を再確認
-- main:784 stable 自動詞と形容詞2aの文体を再確認
 - main:785 negative 形容詞2a、名詞2a・7.also、動詞の使用域を確認
-- main:787 weird 名詞1・2の古語扱いと補完の句動詞を照合
-- main:788 rough 名詞3bのin the roughとin roughの用例を照合
-- main:796 contrast 名詞2b第1定義の自然な用例を再確認
 - main:808 sharp 形容詞3b・名詞a・d、動詞の使用域を再確認
-- main:818 manual 名詞3bの一般機器での名詞用法を確認
 - main:820 alien 動詞1の現代の使用域を確認
 - main:824 range 名詞1b・3a・4、自動詞2・3aの語義と自然さを再確認
 - main:825 scale 第3項1c・5b、第6項vi1〜3とvt2c(1)の使用域を再確認
-- main:830 ordinary 名詞4a・4bの英国での歴史的用法を確認
 - main:831 account vt2と名詞4b・6bの語法を再確認
-- main:832 calculate vt3a・3b、vi2の地域と使用域を確認
 - main:833 measure 名詞3・4a・4b(2)・5とvt1bの使用域を照合
-- main:834 decline vt3・vi5bの文語用法を確認
 - main:835 split vt5・vi4、名詞3b・5・6の用例を再確認
-- main:836 volume 動詞の文学的語法と名詞3b・5を再確認
-- main:839 amount 名詞2の使用域を確認
-- main:843 spare vi1のsave and spareとvt2の語義適合を再確認
 - main:846 match vt5a・5bの硬貨を用いる表現の用例を確認
-- main:849 occasion 名詞6の複数形で用事を指す用例を確認
-- main:856 contemporary 形容詞2aの同時性が十分明確か確認
-- main:860 decade 名詞1の十個一組の文献用例を確認
 - main:861 supply 教会関連語義の採否と副詞supplyの綴りの使用域を照合
-- main:863 exchange 名詞4b(2)・5bと自動詞2の意味を明確にする用例を再確認
+- main:863 exchange 名詞4b(2)はrate of exchangeからexchange単独のレート用例にできるか確認。
 - main:866 alternative 形容詞3の交替用法の現代での使用域
-- main:870 trick 名詞5c・形容詞3の使用域と省略可否
-- main:876 credit 他動詞2の掛け売り用法の使用域
-- main:883 portion 他動詞2の歴史的な持参金用法
-- main:893 subscribe 他動詞3の直接目的語と自動詞2b.alsoの構文
+- main:870 trick MWのtrig参照を確認し誤った地域限定を撤回。5cと形容詞3の用例の語域を調査。
+- main:893 subscribe 自動詞2b.alsoは目的語なしに訂正。vt3でsubscribe toを用いない語域を再確認。
 - main:895 wipe 名詞1a・1bの現代の使用域
 - main:897 transfer 他動詞1cの変化用法の自然な構文
-- main:906 track 他動詞5・自動詞3の使用域
-- main:908 facility 名詞3の追従性を示す用例
-- main:918 tale 名詞3a・3bの文語的な計数表現
-- main:923 term 名詞6bの文語的な終止用法
 - main:924 proverb 他動詞1の使用域と語法
-- main:927 translate 他動詞3の陶酔と状態変化の区別
-- main:939 seek 自動詞2bの文語的な不足用法
-- main:954 frustrate 形容詞の文語的な用例と使用域
 - main:956 embarrass 他動詞2a・2b・3の現代での使用域と自然な構文
 - main:958 uneasy 形容詞2と副詞の文体・使用域
 - main:966 respect 名詞4・他動詞3の形式ばった用法の現代での自然さ
