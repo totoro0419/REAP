@@ -1,0 +1,664 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:271",
+      "headword": "count",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/count",
+        "https://www.merriam-webster.com/dictionary/count"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "一つずつ数に入れる",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 com-",
+                "meaning": "一緒に"
+              },
+              {
+                "form": "putare",
+                "meaning": "計算する"
+              }
+            ],
+            "meaning": "まとめて数える（computare）"
+          },
+          "bridge": "一つと認めて計算に入れることから、仲間に含めることや結果を左右する重みも捉えられる。"
+        },
+        {
+          "id": "c2",
+          "image": "伯爵",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 com-",
+                "meaning": "一緒に"
+              },
+              {
+                "form": "ire の語幹",
+                "meaning": "行く"
+              }
+            ],
+            "meaning": "同行者・従者（comes）、ローマの官職名"
+          },
+          "bridge": "人に付き従う立場を表した語が官職や爵位の名称になった。数とは別の語。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "d016626b6a428bf663beeded1af64be57eae6701e8cc5230153aaa7f7c567924",
+          "core": "c1",
+          "interpretation": "追加注文の前に椅子を一脚ずつ数に入れて総数を出す",
+          "gloss": "数える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "482f5da695bb309b1eb3524ed11a752dbe84baa92736341372ef376f2432035c",
+          "core": "c1",
+          "interpretation": "目を閉じたまま数字を順に唱え、十を区切りにする",
+          "gloss": "十数える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1c/1",
+          "fingerprint": "d33d583051ad98fdd533e33561c5206392e53e32ad428e92523912e8951e0b35",
+          "core": "c1",
+          "interpretation": "六人という合計に運転手も一人として入っている",
+          "gloss": "含める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1d/1",
+          "fingerprint": "78e53f06ce402a4c02e6752b45a3d626ed2f531784a9146d4355d7e094252552",
+          "core": "c1",
+          "interpretation": "音楽の拍に一つずつ番号を当てて声に出す",
+          "gloss": "拍を数える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "fc0d071d8159d493505559057acbb94d1b95fa2af69316c1e3bf4baf95114350",
+          "core": "c1",
+          "interpretation": "自分を運のよい人の中に数え入れることで出会えた幸運を評価する",
+          "gloss": "〜だと思う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "5a867bbae2201374de16607bcafeafbd44cf046a70a54a3735a2afea322ae8be",
+          "core": "c1",
+          "interpretation": "反対意見を持つ人たちの集計に私も加えるよう頼む",
+          "gloss": "〜の一人に数える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "8cd47b68ea89971171d05a48aaf662d949c26db29a3c7b4577f7732b60f2608a",
+          "core": "c1",
+          "interpretation": "count me in で参加者の人数に自分も足すよう伝える",
+          "gloss": "仲間に入れる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1a/1",
+          "fingerprint": "1f985077c72f6d9268ffdf1b95e4184fa0c3643fcfc9a414e0eaa4d140961866",
+          "core": "c1",
+          "interpretation": "物を数える代わりに二十を起点に数を逆順に唱える",
+          "gloss": "数を数える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1b/1",
+          "fingerprint": "b9aae0e9f3560e4d4f61f2db535e7b36839617b10deb5983f022cb560ef57815",
+          "core": "c1",
+          "interpretation": "羊が動きどこまで数に入れたか分からなくなったので最初に戻る",
+          "gloss": "数え直す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "35ff0a0d79e874b78c35c5a7a8f020736a18461a2be1edc94875316e66444990",
+          "core": "c1",
+          "interpretation": "私が秘密を守ることを確実なものとして計算に入れてよいと請け合う",
+          "gloss": "当てにする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3/1",
+          "fingerprint": "5c8caa7f2e5fecbd2b72add7e0c704d34eb496447a49c6e460f276b8b7b80639",
+          "core": "c1",
+          "interpretation": "少額の手数料も一件ずつ加えると無視できない総額に達する",
+          "gloss": "合計で〜になる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/4a/1",
+          "fingerprint": "0135725369e57050dbbf18f7d329368934b09f45de3ee9b24f485549690c2322",
+          "core": "c1",
+          "interpretation": "接戦では一秒でも勝敗を左右するだけの重みがある",
+          "gloss": "重要になる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/4b/1",
+          "fingerprint": "c3f5fc65bd690231b7c405c33a6a17d10a136467100bee8d90a0bfec268e7d70",
+          "core": "c1",
+          "interpretation": "徒歩通学を運動という範囲に含めてよいかを問う",
+          "gloss": "〜に数えられる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1a/1",
+          "fingerprint": "45efd724a17c8dd1f39efb9a8f4f87340d4c3783b237a1fc75dbc78c02c8e788",
+          "core": "c1",
+          "interpretation": "投じられた票を一票ずつ集計する作業にかかった時間を示す",
+          "gloss": "開票作業",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b/1",
+          "fingerprint": "d69b2d58ab050cb704e283c601e7791ea2b3cd8ab60a61c857b1f252a0a5f8fb",
+          "core": "c1",
+          "interpretation": "自分で出した数を基準に、あるはずの枚数との差を求めた",
+          "gloss": "私の数えたところでは",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3a/1",
+          "fingerprint": "ad45081bf3306096ac03779fe44becb25163bff4b4db7e26ed65dbf5bc4ebf82",
+          "core": "c1",
+          "interpretation": "起訴内容を一つずつ区別したうち窃盗一件について有罪とした",
+          "gloss": "訴因",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3b/1",
+          "fingerprint": "c0dcbbd6aaf27af040a5ac7c418fc39e7536a0f2b4ecf16849d24e66be274246",
+          "core": "c1",
+          "interpretation": "いくつかある論点の一つを取り出し、その範囲では同意すると示す",
+          "gloss": "点",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4/1",
+          "fingerprint": "5be58c82ade9fcc2f7c9cec0272b1ad2e393d870282c5672c46bde3c5ea193aa",
+          "core": "c1",
+          "interpretation": "一定の範囲で数えた花粉の粒の多さを示す",
+          "gloss": "飛散量",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/5a/1",
+          "fingerprint": "3f8e324ee02ad9907e153ce4be65d2efe6abfade97e31d1f25f499030baa2815",
+          "core": "c1",
+          "interpretation": "倒れた選手が立てるかどうかを見るため審判が数を進めている",
+          "gloss": "カウント",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/5b/1",
+          "fingerprint": "7c3f2dbb07f4ee8e3d125ae9ef6614621f180d45a865090e78038aa6c792d4ac",
+          "core": "c1",
+          "interpretation": "ボールとストライクを数え、次の一球で結果が決まり得る三ボール二ストライクの状態",
+          "gloss": "ボールカウント",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/5c/1",
+          "fingerprint": "472247cdfe961ae2c5ba3e0b8173feb74cbbb8f6e5d5b8781899da4e074b889e",
+          "core": "c1",
+          "interpretation": "両チームが積み上げてきたゴール数が二点ずつに並んだ",
+          "gloss": "得点",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/6b/1",
+          "fingerprint": "55b5b05329dde5e80eefdf8917de8db14dc4be6f0d2f19993e79811f8dc7f2b0",
+          "core": "c1",
+          "interpretation": "一定面積の織物に使われた縦糸と横糸の本数で生地の細かさを示す",
+          "gloss": "糸密度",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/—/1",
+          "fingerprint": "a536482a5f89d70dee49d8ab96e61520726f563872e405215c1a25c2a73b3631",
+          "core": "c2",
+          "interpretation": "城に村人を招いた人物を爵位で呼んでいる",
+          "gloss": "伯爵",
+          "status": "verified"
+        },
+        {
+          "key": "extra/lose count of",
+          "fingerprint": "08b67241f022079329399337b37eaeac1c9cbecd86acf91cb597cc41ac6406d8",
+          "core": "c1",
+          "interpretation": "回数が多く、これまでの合計を追えなくなった",
+          "gloss": "何度か分からなくなる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/and counting",
+          "fingerprint": "fffd26d873c29c59b9f48346ba064a71b01cbf15a95b774e0f6f7d5651749156",
+          "core": "c1",
+          "interpretation": "千枚に達してもまだ数え終わらず販売枚数が伸びている",
+          "gloss": "なお増加中",
+          "status": "verified"
+        },
+        {
+          "key": "extra/count against",
+          "fingerprint": "bfe02437cc16aba138837afd8fffc82dd495a89537bd563e299495aa4cafe312",
+          "core": "c1",
+          "interpretation": "審査で提出の遅れが自分にとってマイナスの材料に数えられるかを問う",
+          "gloss": "不利に働く",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:272",
+      "headword": "weigh",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/weigh",
+        "https://www.merriam-webster.com/dictionary/weigh"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "重みを量る・受ける",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 wegan",
+                "meaning": "重さを量る・持ち上げる"
+              }
+            ],
+            "meaning": "物を持ち上げて重さを確かめる"
+          },
+          "bridge": "手にかかる重さと同じように、判断への影響や心の負担も重いか軽いかで捉える。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "b9410d08b25fa17a2d39f7b2c96e31844bc31294be9fba45d999d02b23284c6f",
+          "core": "c1",
+          "interpretation": "荷物を持って出る前にどれだけの重さか数値で確かめる",
+          "gloss": "重さを量る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "7895e5ac5b03cbd2d68f05646765499c18e38e6a9ee07610813ac17fe0773137",
+          "core": "c1",
+          "interpretation": "彼女の評価では一度の親切の重みが多くの欠点を上回る",
+          "gloss": "〜に勝る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "8bb07c1a2bd72d0d65dbb0c154f4a482db5e3869f76049dc89fd1ae66905be19",
+          "core": "c1",
+          "interpretation": "豊作と損失を両側に載せると一年分の収穫ではつり合いが取れない",
+          "gloss": "埋め合わせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2c/1",
+          "fingerprint": "4bfa4e0879cbdef6c35809730de66187b15a80f1c2cd785bb431b98231dff0bc",
+          "core": "c1",
+          "interpretation": "枝に雪の重さがかかり、down の方向へしなる",
+          "gloss": "重みで押し下げる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "75a82a2ba92c6a19ba5c3758a73e7962e94ab5c0ce5d7018b15ed54880d0859b",
+          "core": "c1",
+          "interpretation": "利点を一方に、against 以下のリスクをもう一方に置いて重みを比べる",
+          "gloss": "比較検討する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4/1",
+          "fingerprint": "75bdd537006e1ed4043e40f67465c09aa788b6c0264bb526c198427c1f732e35",
+          "core": "c1",
+          "interpretation": "船を出すため海底から重いいかりを引き上げる古い動作の意味",
+          "gloss": "いかりを上げる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5/1",
+          "fingerprint": "0efaac5b2db27b17fa0a708a98d510b612f75d4aa38d6aeee3767c344c6d0cc0",
+          "core": "c1",
+          "interpretation": "小麦粉の山から重さを確かめて必要な分だけ取り分ける",
+          "gloss": "量り取る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1a/1",
+          "fingerprint": "c49cd79a076cd44854e4806e1f8946cc7de1c88c65e58d5008fa507683507081",
+          "core": "c1",
+          "interpretation": "量る人ではなく子ゾウを主語にし、体重をそのまま後ろに置く",
+          "gloss": "重さが〜ある",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1b/1",
+          "fingerprint": "ce0e4e2055956381634c0818f6436b52275b5e6a719fef68c701ff38bc19e5a2",
+          "core": "c1",
+          "interpretation": "weigh in at で公式に量ったときの体重を示す",
+          "gloss": "計量で〜を記録する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "4df678bbc959dedfc2bb24d37bae00ec03114dc91418850311704af137b9ba9a",
+          "core": "c1",
+          "interpretation": "判断材料の中で彼女の経験が特に大きな重みを持った",
+          "gloss": "大きく影響する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3a/1",
+          "fingerprint": "1750ba2ef0cefdb46f155b5eaa60e7ccc923b623f4110b6d73ad944b219b4962",
+          "core": "c1",
+          "interpretation": "リュックの重量を受け止めている場所が両肩だ",
+          "gloss": "重くのしかかる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3b/1",
+          "fingerprint": "3e5552803e9b6be85762b4dfee76c6d0af7c2def3ac95063555c293b9f67d0b7",
+          "core": "c1",
+          "interpretation": "口論の記憶を心から下ろせない荷物に見立てている",
+          "gloss": "気にかかる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/weigh in on",
+          "fingerprint": "a99e622848517eaab8d0804b29e2aab95ab15f3eac3760d50c643aeba27d47ab",
+          "core": "c1",
+          "interpretation": "weigh in on で進行中の議論に自分の意見も判断材料として加える",
+          "gloss": "意見を述べる",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:273",
+      "headword": "quarter",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/quarter",
+        "https://www.merriam-webster.com/dictionary/quarter"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "全体を四つに分けた一つ",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 quartus",
+                "meaning": "第四の"
+              }
+            ],
+            "meaning": "四分の一（quartarius）"
+          },
+          "bridge": "何を四つに分けたかを見る。時間、お金、競技の一区切りにも同じ考え方が使える。"
+        },
+        {
+          "id": "c2",
+          "image": "区切られた一角",
+          "origin": {
+            "parts": [
+              {
+                "form": "古仏語 quartier",
+                "meaning": "四分の一・区画"
+              }
+            ],
+            "meaning": "全体を分けた一区画"
+          },
+          "bridge": "場所に注目すると方角や地区になり、誰かに割り当てた場所なら持ち場や宿舎になる。"
+        },
+        {
+          "id": "c3",
+          "image": "相手にかける情け",
+          "origin": {
+            "parts": [
+              {
+                "form": "英語 quarter",
+                "meaning": "敗者への寛大な扱い"
+              }
+            ],
+            "meaning": "戦いに敗れた相手を助けること。由来の細部は不詳"
+          },
+          "bridge": "争いで相手をどこまで追い詰めるかという場面で、手加減や容赦を表す。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "092828fc4c1e88956264a8e19d0563268d5567a97c08a3c1a1fb04534b8833fc",
+          "core": "c1",
+          "interpretation": "すべての席を四等分するとその一つ分が空いていた",
+          "gloss": "四分の一",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4a/1",
+          "fingerprint": "a39ef4185eec64fab8dd555ac54bb2daa8025563128e40d2b96447ab18595cee",
+          "core": "c1",
+          "interpretation": "一年を四つに区切った最後の三か月を指す",
+          "gloss": "四半期",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4b/1",
+          "fingerprint": "1ba4578e4c8d77d5ed544978a59e1c53b340d5eb4f27fd77c49dddc5b4782dae",
+          "core": "c1",
+          "interpretation": "学年暦を四期に分ける制度で次の授業期間を指す",
+          "gloss": "学期",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4c/1",
+          "fingerprint": "13a2eb01cd2231e2e7fb8d875c934215264ef561074f74b90ad5b437d4324905",
+          "core": "c1",
+          "interpretation": "一時間の四分の一が十五分で、to six が六時までの残り時間を表す",
+          "gloss": "十五分前",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5a/1",
+          "fingerprint": "0024a346fc57375841e264c5be29cc80695e80fbeeb256382c7eca0668eb96da",
+          "core": "c1",
+          "interpretation": "一ドルの四分の一に当たる硬貨を機械に入れた",
+          "gloss": "二十五セント硬貨",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5b/1",
+          "fingerprint": "9759bb84adf3839d53ae39d1d3502b2bf4f27dcaa6d0708ca8979ec32bae8f79",
+          "core": "c1",
+          "interpretation": "リンゴ一個の値段が一ドルを四つに分けたうちの一つ分",
+          "gloss": "二十五セント",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6a/1",
+          "fingerprint": "df8f79db85b5c6abd5d11b1750e7aac5c7b4c1c32ec3216c14d912d37099131e",
+          "core": "c1",
+          "interpretation": "肉屋が一つの大きな肉を四つの部分に分けた",
+          "gloss": "四等分した肉",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6b/1",
+          "fingerprint": "b07e0b4ff790a73c6ccfcf121c5114fde5369019b256390bd19b802260719465",
+          "core": "c2",
+          "interpretation": "馬の体を部分に分けて見たとき、尻から後ろ脚にかけての部分を指す",
+          "gloss": "後躯",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/7a/1",
+          "fingerprint": "42fb5ccfb716b74f42ce9f15831525f15477ea7464d8e130b0970795f2d58fd0",
+          "core": "c2",
+          "interpretation": "空を方位で区切った西側の一帯に雲が集まる",
+          "gloss": "方角",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/7d(1)/1",
+          "fingerprint": "79499227c1fc857d9d490596730393883c49a958c83c45d739b6a97ef850b400",
+          "core": "c2",
+          "interpretation": "支援の出どころを、予想していなかった方向にたとえる",
+          "gloss": "方面",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/7d(2)/1",
+          "fingerprint": "cabddc09fb96d15ab224d0a487a478855defb20b4d6324ede6a21c0aabbf40ae",
+          "core": "c2",
+          "interpretation": "広間をどの区画に分けて見てもそこから声が聞こえる",
+          "gloss": "隅々",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/8a/1",
+          "fingerprint": "c348e04cb21fbd7b4e38c2d9bfb21c506a4f11bcf903b36e79a10cc00011ad4d",
+          "core": "c2",
+          "interpretation": "市内のいくつかの区域から古い街並みの残る一角を取り出す",
+          "gloss": "地区",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/8b/1",
+          "fingerprint": "abeca39e250b57dced56d6d5bb9452a53f69a5f1839b22d763f7e9c54a9d7662",
+          "core": "c2",
+          "interpretation": "場所の名前でその中に住む人々をまとめて指す",
+          "gloss": "地区の住民",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/9a/1",
+          "fingerprint": "d7bb3ac6bf83f25046c5317a2e57b7d3dfa8732828ec5f7046f21af1c47a7f71",
+          "core": "c2",
+          "interpretation": "戦いに備えて各船員が向かうよう割り当てられた持ち場",
+          "gloss": "戦闘配置",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/9c/1",
+          "fingerprint": "619001004ca300e5fbb1dda60630e2ecb8fd8995a53c7f709c59962aa1f07a8a",
+          "core": "c2",
+          "interpretation": "ホテルの職員が寝泊まりするために設けた区画を指す",
+          "gloss": "職員宿舎",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/10/1",
+          "fingerprint": "112ad4003fa4acebdef5b5a86d6e778e79dd13feed56bf0be9251237448a0cea",
+          "core": "c3",
+          "interpretation": "どちらも相手への追及を緩めず、議論で手加減をしなかった",
+          "gloss": "容赦",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/11a/1",
+          "fingerprint": "9e82573713f991e454bc088ef2eb19143ebca64c68ebdeac535452f5bd86ecca",
+          "core": "c1",
+          "interpretation": "新月から次の新月までを四等分した時間がおよそ一週間になる",
+          "gloss": "周期の四分の一",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/11b/1",
+          "fingerprint": "0350c4ffcc74c78bf2b7f0f7be1bd81203986405c7416292c3a8f921a7f4ad56",
+          "core": "c1",
+          "interpretation": "新月から周期の四分の一が過ぎた時点で、見える月面の半分が明るくなる",
+          "gloss": "上弦",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/14/1",
+          "fingerprint": "7355a4eb328215dfc8ac3cf876136300eaeb6c4c96f9e063a55dc523206fac16",
+          "core": "c2",
+          "interpretation": "船を前後左右に分けたときの左後ろの一角を示す",
+          "gloss": "左舷後部",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/16/1",
+          "fingerprint": "894597e52bb3f3aca98fd9b2cf2932dd5582f27cc3e5a2de732af3c100c28098",
+          "core": "c1",
+          "interpretation": "四つに区切った試合のうち最後の時間帯を指す",
+          "gloss": "第4クォーター",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1a/1",
+          "fingerprint": "4fa2c52b01e487d1b2ac151f4fe2574d0a3a4d5eaecebda6617e43ab67f236a4",
+          "core": "c1",
+          "interpretation": "トマト一個ずつを四つの部分に切り分ける",
+          "gloss": "四つ切りにする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "bfd7fef3d43bb5f9a863cebc2a3a63b9ff80456069fc308bd40eb71c2c6fa09a",
+          "core": "c2",
+          "interpretation": "兵士の寝泊まりする場所として空いた学校を割り当てた",
+          "gloss": "宿泊させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3/1",
+          "fingerprint": "69d5a980b3647cdee3a7cbef7f870250565c6a5fef57657066f48e3777b99371",
+          "core": "c2",
+          "interpretation": "犬が野原を区画ごとに横切るように動いて見落としを防ぐ",
+          "gloss": "くまなく捜す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1/1",
+          "fingerprint": "c923ae879bb6c36a4edd5d7f82e742ee907f3cd489cbf0d83ea3b59eae0a79fc",
+          "core": "c2",
+          "interpretation": "部隊が冬を過ごすため村を滞在場所にする",
+          "gloss": "宿営する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/2/1",
+          "fingerprint": "b854549786f8f92762e1190c4e58f960220df35f8062afc25ebfb1fe1408e65c",
+          "core": "c2",
+          "interpretation": "タカが湿地の上を端から端へ折り返すように低く飛ぶ",
+          "gloss": "行き来しながら飛ぶ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/—/1",
+          "fingerprint": "9471e27191a58799edd31319277a15c3317fee04ce8c8f8859b5997f0e94ae5b",
+          "core": "c1",
+          "interpretation": "一マイルを四等分した一つ分が海岸までの距離",
+          "gloss": "四分の一の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/at close quarters",
+          "fingerprint": "8995ce9c360286eb68e9e888973017d0e8a833ff20c267d89a74bd5cde495ca1",
+          "core": "c2",
+          "interpretation": "at close quarters で同じ狭い場所に居合わせるほどゾウとの距離が近いと示す",
+          "gloss": "間近で",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}
