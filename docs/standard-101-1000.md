@@ -1,8 +1,8 @@
 # REAP 例文制作進捗
 
 Standard 2300/2300 語。辞書対応 19399、補完 3187、計 22586 組。省略 2025。verified 1708 語、draft 592 語。
-Basic 412/716 語。辞書対応 7782、補完 3535、計 11317 組。省略 858。verified 208 語、draft 204 語。
-合計 2712 語、33903 組。未制作 304 語。次は Basic 413。
+Basic 421/716 語。辞書対応 7900、補完 3610、計 11510 組。省略 883。verified 210 語、draft 211 語。
+合計 2721 語、34096 組。未制作 295 語。次は Basic 422。
 状態はJSONの集計。全語義の再照合は未完了。構造検査は node scripts/check-examples.mjs data/examples/{main,basic}/*.json （両冊完成時は --complete を追加）。
 
 ## 再確認する語義（Standard）
@@ -806,3 +806,10 @@ Basic 412/716 語。辞書対応 7782、補完 3535、計 11317 組。省略 858
 - basic:409 performance 語義6を用語説明から実際の使用例へ改善し、alsoとの区別を確認。
 - basic:410 choice 名詞3a・5が現代に残る語域を確認。
 - basic:412 wrong 動詞2の古さを再確認。
+- basic:413 foot foot itの自他の分類、他動詞1a・1bと名詞7の歴史的語域。
+- basic:416 lie 第2項4はlie-downと別の名詞単体用例を再確認。第4項3の古風な用法。
+- basic:417 pick 動詞6aの探る動きと2aの区別、名詞第2項1の一撃の用例。
+- basic:418 personal 5a・6の採否と名詞1の語域。
+- basic:419 animal 2bとbroadlyの対象範囲、5.alsoの実例を再照合。
+- basic:420 arrive 別見出しarrivéのアクセントと採用範囲。
+- basic:421 century 2のクリケットの用法と4の競走での自然な距離表現。
