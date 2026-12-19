@@ -1,0 +1,589 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:628",
+      "headword": "drag",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/drag",
+        "https://www.merriam-webster.com/dictionary/drag"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "抵抗を受けながら引く",
+          "origin": {
+            "parts": [
+              {
+                "form": "中英語 draggen",
+                "meaning": "底をさらう・強く引く"
+              }
+            ],
+            "meaning": "物を引きずる"
+          },
+          "bridge": "重い物を引く力と、引きずられて動きが鈍る様子の両方に注目する。"
+        },
+        {
+          "id": "c2",
+          "image": "通りや車に関わる俗称",
+          "origin": {
+            "parts": [
+              {
+                "form": "英語 drag",
+                "meaning": "馬が引く車の俗称"
+              }
+            ],
+            "meaning": "馬車や車を指す語"
+          },
+          "bridge": "馬車や街路を指す俗用があり、自動車競走の名がどちらを経て生じたかは定かでない。"
+        },
+        {
+          "id": "c3",
+          "image": "衣装で別の姿を演じる",
+          "origin": {
+            "parts": [
+              {
+                "form": "英語 drag",
+                "meaning": "舞台などで身にまとう扮装"
+              }
+            ],
+            "meaning": "扮装を指す俗称"
+          },
+          "bridge": "長い裾を引く姿に由来する説などがあるが未確定。衣装や化粧を使った表現として捉える。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a(1)/1",
+          "fingerprint": "df8361832b18ec67c4949920d43406e23fb39cab9c50ad3c53a4bbe21f2f8fcd",
+          "core": "c1",
+          "interpretation": "重い机を床に触れたまま壁から引き離した",
+          "gloss": "引きずった",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1a(2)/1",
+          "fingerprint": "d51ae5256ea15a2393a5f61a2cfb766eedb01460b946d93df3fd943772f69acd",
+          "core": "c1",
+          "interpretation": "体が動きたがらず、自分で自分をベッドから引き出す感覚を表す",
+          "gloss": "やっと起き出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1a(3)/1",
+          "fingerprint": "e058961f217d3f3214508373b83a66397a5c96904f998b9aed91f50f4810f81a",
+          "core": "c1",
+          "interpretation": "毛布の一部を床にこすりながら進んだ",
+          "gloss": "引きずって運んだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b(1)/1",
+          "fingerprint": "c263189f0979086c421cd9ac504a190ad0b9b7955ac6394e76619113c1f19747",
+          "core": "c1",
+          "interpretation": "私の意思に反して into の先の口論へ引っ張り込む",
+          "gloss": "巻き込む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b(2)/1",
+          "fingerprint": "86928dd922fbd3b9f7de26d6404edadc985c6e6e6a4a91405b75fae234abfa08",
+          "core": "c1",
+          "interpretation": "相手が進んで話さない情報を一つずつ引き出した",
+          "gloss": "聞き出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1c/1",
+          "fingerprint": "5b652baefc051ec490c05dde2d73a18462fe482eb81d12d958c48730fd11467e",
+          "core": "c1",
+          "interpretation": "out で会議を本来の終わりより先まで引き伸ばす",
+          "gloss": "長引かせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "a148eda1ff5a335b481287f37b5620f2c9d68339c9bd9c9f2bca4c36e104b997",
+          "core": "c1",
+          "interpretation": "道具を内野の土の上に引いて表面を整えた",
+          "gloss": "ならした",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "ed8ee0ce8f9b502a7f2372b6d28f286e7376a0409547d09837a6760e910dce72",
+          "core": "c1",
+          "interpretation": "運河の底に沿って道具を引き、自転車を捜す",
+          "gloss": "底をさらう",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "9b3537ad08fbe8130771e5e56fbe09a48c4fec013e3a54a0353a686a981cdc9d",
+          "core": "c1",
+          "interpretation": "走り出す動きに合わせてバットを引くように球を転がした",
+          "gloss": "ドラッグバントをした",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4/1",
+          "fingerprint": "7e188e8db77db7fbeedd7b48fa576ae51e51100892ee7b0365ef0b3c3abe8b72",
+          "core": "c1",
+          "interpretation": "画面上の写真をつかんだまま目的の場所まで引いていく",
+          "gloss": "ドラッグする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "8a2a56c2a881ea845c7062cae1403f63e92f9322bd3b0af3fc05f092106e5753",
+          "core": "c1",
+          "interpretation": "足取りが重く、ほかの人の後ろに取り残される",
+          "gloss": "遅れがちになる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "5de6ddb72c7ddb2887fdbdbbe64b48f437475acbc8911bda742ac4e7e56d4e4d",
+          "core": "c1",
+          "interpretation": "水底に道具を引き、for 以下のいかりを捜す",
+          "gloss": "底をさらって捜す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3/1",
+          "fingerprint": "f31139d64c4fc08694058de9576e2a780ea1664dab157d92a2026dc5b8326b0a",
+          "core": "c1",
+          "interpretation": "裾が地面に触れたまま歩く人に引かれていく",
+          "gloss": "裾を引きずる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/4a/1",
+          "fingerprint": "4fbfa0687f8b4654263bf5cbf511ebc984b3fe676927f235618feb4fc9f58802",
+          "core": "c1",
+          "interpretation": "疲れて自分の足を引きずるように進む",
+          "gloss": "足取りが重くなる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/4b/1",
+          "fingerprint": "599596d3597df5e6633cce27d51df000e428d7eba7f969df6396ba895a317e57",
+          "core": "c1",
+          "interpretation": "時間の進みが何かに引き止められたように遅く感じる",
+          "gloss": "長く感じられた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/5/1",
+          "fingerprint": "26f7705c7b53c12a279ca0ca26738c03e35d6dd062808415bd0fab700774e235",
+          "core": "c1",
+          "interpretation": "映画の描写で、煙を吸い込む動作を drag on で表す",
+          "gloss": "たばこを吸う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/6/1",
+          "fingerprint": "ea5720a308f713adc48d54bf520e28c1128ee3e608dc02630038c1f355ee8c1f",
+          "core": "c1",
+          "interpretation": "at が袖に繰り返し引く力を加える様子を示す",
+          "gloss": "引っ張った",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/7/1",
+          "fingerprint": "fdcc04f3163bd65e22511dcc37ff94909116f19908366ce4c923a7f67933775f",
+          "core": "c2",
+          "interpretation": "車の直線加速を競うレースに参加するという動詞の俗用",
+          "gloss": "ドラッグレースに出る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "2e1b60982fdb8dbb58d18bd2b3eee987752c11e01670898cc7a120309a67829b",
+          "core": "c1",
+          "interpretation": "水底に沿って引き、鎖を引っかけて回収する道具",
+          "gloss": "引っかき具",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2a/1",
+          "fingerprint": "af041b93f806a9447adbe6516b9fcd52cc93d2f19eabe703ce361581dda218fa",
+          "core": "c1",
+          "interpretation": "耕した土の上を引いて整える農具を指す",
+          "gloss": "まぐわ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2b/1",
+          "fingerprint": "c5e0894663419394da6210aaf521c3e9b7b6af1ecc6c8e7343d0cc9634a117e1",
+          "core": "c1",
+          "interpretation": "丸太を載せて地面の上を引く木製の運搬具",
+          "gloss": "木ぞり",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2c/1",
+          "fingerprint": "ec788e7a35351385f257e18b8da6ea7ba19201399d0cbb5606f44ed14c163fa9",
+          "core": "c2",
+          "interpretation": "馬の力で引いて人を運ぶ車を指す",
+          "gloss": "馬車",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3a(1)/1",
+          "fingerprint": "4d23c50e791d461aa31bfa47baaca64c390551ec00a8837b644d48cdac04af6d",
+          "core": "c1",
+          "interpretation": "網を一度強く手前へ引き寄せる動作",
+          "gloss": "ひと引き",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3a(2)/1",
+          "fingerprint": "eac863aada2d1c1eeb057bd8f5ae9cf76c782be6135a43bfdcd5b843a8d7f0ae",
+          "core": "c1",
+          "interpretation": "左足が少し地面に残るような歩き方をいう",
+          "gloss": "足を引きずる様子",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3a(2).also/1",
+          "fingerprint": "72aa572ad18b5d919822c4479f2d265888608916062c89cc73a5055dac47e96d",
+          "core": "c1",
+          "interpretation": "場面の進みが引き止められたように遅く感じることをいう",
+          "gloss": "間延び",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3a(3)/1",
+          "fingerprint": "a284b6ccefe162e39540dd8bde527601ebb8cc3a1fb6be18684799545189f582",
+          "core": "c1",
+          "interpretation": "喫煙を描く場面で吸う動作一回を数えている",
+          "gloss": "一服",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3a(3).also/1",
+          "fingerprint": "07ada7262dba26413ce2052e9238e608f70f763a40690990020dff9dc675db33",
+          "core": "c1",
+          "interpretation": "水筒から水を続けて口へ引き込むひと続きの動作",
+          "gloss": "長いひと飲み",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3b/1",
+          "fingerprint": "5c4afa45f815709c3953e4620261796a02bec1bf329003d1df7ac1c442c68ae7",
+          "core": "c1",
+          "interpretation": "重い裏地が裾を下方へ引っ張っている",
+          "gloss": "下へ引く力",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3c/1",
+          "fingerprint": "665d343fa8ed03617178dca20f5834f17760db6314ae297af72d7feba332940f",
+          "core": "c1",
+          "interpretation": "人脈を通して市役所の判断を自分の望む方へ引ける影響力を指す",
+          "gloss": "顔が利くこと",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4a/1",
+          "fingerprint": "8f155b6743f406e2db3f0f7046d6bcdf8933ba550824237c0b67bc9e6c652cd1",
+          "core": "c1",
+          "interpretation": "いかりが船の移動と逆向きに引いて流れを遅くする",
+          "gloss": "抵抗",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4b(1)/1",
+          "fingerprint": "0c77f0539cdbbe9f3513a5db0f0abbe027596e6b580d7e3fb02da5a76ba63806",
+          "core": "c1",
+          "interpretation": "空気が進む物体を後ろに引き戻すように働く力",
+          "gloss": "空気抵抗",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4b(2)/1",
+          "fingerprint": "f72105c53ac617c71c2b1342a2e860c7716f7792d94fbecabe6a3337ba72f9ae",
+          "core": "c1",
+          "interpretation": "動く部品同士がこすれて動きにくくなる力をいう",
+          "gloss": "摩擦抵抗",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4b(2).also/1",
+          "fingerprint": "7f811f1ca3851b305530440ee9c36c672c27ec60478dfa81a68bf60fac14836e",
+          "core": "c1",
+          "interpretation": "ブレーキが車輪を引き止め、回転を妨げる",
+          "gloss": "回転の抵抗",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4c/1",
+          "fingerprint": "567059977d29af53ccc4e5f21026cfec1fcc5b3a151d75635078caa4936f9be6",
+          "core": "c1",
+          "interpretation": "高い固定費が事業の前進を妨げる重荷になる",
+          "gloss": "足かせ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4d/1",
+          "fingerprint": "60940c4d3bd6bbe5b0e9cc04485dabbe139985b739e489f33fea71ba152b718e",
+          "core": "c1",
+          "interpretation": "一日中待たされる負担を引きずって歩く重荷に重ねる",
+          "gloss": "うんざりすること",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/6/1",
+          "fingerprint": "ca1127c2d37aa8add409bdbf65a46833152c0250eb9c81f26a0cce23835dcab8",
+          "core": "c2",
+          "interpretation": "main drag で町の主な通りを指す口語表現",
+          "gloss": "目抜き通り",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/7/1",
+          "fingerprint": "1be750e4c6e8b4f7f4c0b9023fb2dac691ec7d5b9980f1d08e0aa1af9c276a63",
+          "core": "c2",
+          "interpretation": "その日の最後に行われる直線の加速競走を指す",
+          "gloss": "ドラッグレース",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/1/1",
+          "fingerprint": "e9615832653cdcad2a06d5e04ce80f0def7844e0ca3917d8915138a9539f0dab",
+          "core": "c3",
+          "interpretation": "衣装や化粧で人物像や性別の表現を演出する舞台芸術を指す",
+          "gloss": "ドラァグ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/2a/1",
+          "fingerprint": "8ea3fa7e6165131deb14a983f2a6b46c3f3bcb6e5722284bb7e3f81c5f05ca2a",
+          "core": "c3",
+          "interpretation": "演じるための装いをすべて整えた状態をいう",
+          "gloss": "ドラァグの扮装",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/2a.also/1",
+          "fingerprint": "2a536bf494a8e8b85918cb26133fbf6e5be4322ed8874fc3d7534f2874ebd691",
+          "core": "c3",
+          "interpretation": "男性俳優が年配のおばを演じるための装いを示す",
+          "gloss": "女装して",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/2b/1",
+          "fingerprint": "f3db67923c75fc17cbe6849ceabaa71c9fc159a5b6a866e8fc98b097c92191f7",
+          "core": "c3",
+          "interpretation": "カウボーイになりきるために身につけた衣装一式を指す",
+          "gloss": "扮装",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/—/1",
+          "fingerprint": "ec37c262ea215073cc12f44aba17f5f8d5fb79d048175a6da1eecae369105200",
+          "core": "c3",
+          "interpretation": "華やかな扮装や演技を中心にした舞台をいう",
+          "gloss": "ドラァグショー",
+          "status": "verified"
+        },
+        {
+          "key": "extra/drag one's feet",
+          "fingerprint": "68bbe05f1075de29cdb8a94154639e42a325e6a95c0c7fc8da3a56d23377e94b",
+          "core": "c1",
+          "interpretation": "足を引きずるように大家が修理をなかなか進めない",
+          "gloss": "ぐずぐず先延ばしにする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/drag on",
+          "fingerprint": "bd2fca32f7e8d6cbaa676ff3aea615c118e1534cb383a81955a25af8a0b939c5",
+          "core": "c1",
+          "interpretation": "on で交渉がなかなか終わらず深夜まで続く様子を示す",
+          "gloss": "長引いた",
+          "status": "verified"
+        },
+        {
+          "key": "extra/drag down",
+          "fingerprint": "836ec71784f4f4dd0bb4184fd079532f58edf09520958ba6d24de08021346bee",
+          "core": "c1",
+          "interpretation": "一つの低い点数が全体の平均を下へ引っ張った",
+          "gloss": "引き下げた",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:629",
+      "headword": "lean",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/lean",
+        "https://www.merriam-webster.com/dictionary/lean"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "重心を片方に寄せる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 hlinian",
+                "meaning": "もたれる・傾く"
+              }
+            ],
+            "meaning": "体を一方へ傾ける"
+          },
+          "bridge": "重みを預ける相手を考えると頼る意味に、傾く方向を考えると好みや意見に通じる。"
+        },
+        {
+          "id": "c2",
+          "image": "余分な肉付きが少ない",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 hlæne",
+                "meaning": "肉や脂肪の少ない"
+              }
+            ],
+            "meaning": "やせている"
+          },
+          "bridge": "脂肪の少なさを、余裕や特定の成分の少なさ、表現の無駄のなさにも重ねる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vi/1a/1",
+          "fingerprint": "e30698a41f16a395ac95e6c4db866fa24657b654276aa766e2e77c4fb0e8485e",
+          "core": "c1",
+          "interpretation": "塔の上部が垂直から東に少しずれている",
+          "gloss": "傾いている",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1b/1",
+          "fingerprint": "75cfe644f3b0b7929cc4f7a722203c32cd126095f01e2c2f5c21807985dddc1b",
+          "core": "c1",
+          "interpretation": "体重の一部を壁に預けて休んだ",
+          "gloss": "もたれた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "98cc805eb4c4d3087f25e82b6ed87ee5b00f67d6c6ab672ca26480f61bfea5fd",
+          "core": "c1",
+          "interpretation": "体を支えてもらうように困ったときに友人の助けを借りる",
+          "gloss": "頼る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3/1",
+          "fingerprint": "d803158bdf3795d4a85058f74d2571204eb6b1dd1c1474adf182ddc3af1a69d0",
+          "core": "c1",
+          "interpretation": "二つの候補のうち安い方が気持ちの中で優勢になっている",
+          "gloss": "〜に気持ちが傾いている",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/—/1",
+          "fingerprint": "ea6f21eb303dff54f0a5441925c81015ce15b2a2f5318e3ebefa0b30f7404ee3",
+          "core": "c1",
+          "interpretation": "自転車を傾けて重みを柵に預けた",
+          "gloss": "立てかけた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/—/1",
+          "fingerprint": "635906a31d6938ea63d7bb4af4fbbb424eeab72fa443922ea820246946f6a90a",
+          "core": "c1",
+          "interpretation": "嵐のあとに木が片方へ寄った状態が目立つようになった",
+          "gloss": "傾き",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/1a/1",
+          "fingerprint": "d5366c9636611e88fa187ea7c688d19c94467276978a44918a32096550d8b557",
+          "core": "c2",
+          "interpretation": "背が高く余分な肉付きが少ない体形をいう",
+          "gloss": "引き締まった",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/1b/1",
+          "fingerprint": "a2389693546e6a6dbd3f45f4a8b3c2c799b11c4cb90899f758a52d1e4b5eade4",
+          "core": "c2",
+          "interpretation": "牛肉の中でも脂肪が少ない部位を指す",
+          "gloss": "赤身の多い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/2/1",
+          "fingerprint": "77c13e17ffaba78ca11896f816819890414e2450083c90f6274a3ea905790c77",
+          "core": "c2",
+          "interpretation": "豊かな年と比べて収入や蓄えに余裕がない年をいう",
+          "gloss": "暮らしの苦しい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/3a/1",
+          "fingerprint": "2dfd8300ab6c02b3e4b00536c8fe01ab1a9405cab09ee137938627435876e7fa",
+          "core": "c2",
+          "interpretation": "鉱石中に目的の有用成分が少なすぎる",
+          "gloss": "品位の低い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/3b/1",
+          "fingerprint": "7bda4ae4b12a49489a1d7911dca6f668147966871f9431bc62dfb0461a58fa0a",
+          "core": "c2",
+          "interpretation": "混合気の中で空気に対する燃料の割合が少ない",
+          "gloss": "燃料の薄い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/4/1",
+          "fingerprint": "4b60f5111f2f100ef7be5d218b17a32ebe5a1062f561c6aa28ad7e736acff00c",
+          "core": "c2",
+          "interpretation": "文章から余計な細部がそぎ落とされている",
+          "gloss": "無駄のない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/vt/—/1",
+          "fingerprint": "fb5d5db31c658b5c1962475920c566bad26c617cf5e07d2485f8289df1eb8b95",
+          "core": "c2",
+          "interpretation": "混合気中の燃料を相対的に少なくした",
+          "gloss": "燃料の割合を下げた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/noun/—/1",
+          "fingerprint": "320951cbbb0047a9ccf9093d1b6f717e11e70e3c61eaa798ea4d784781605a24",
+          "core": "c2",
+          "interpretation": "肉のうち脂肪を除いた部分を名詞で指す",
+          "gloss": "赤身",
+          "status": "verified"
+        },
+        {
+          "key": "extra/lean forward",
+          "fingerprint": "ec9a44b0ca4ca070254b5deb131d1539b02dbe065c6c86a61c07f81572c6d543",
+          "core": "c1",
+          "interpretation": "答えを聞こうとして皆が上体を前へ傾けた",
+          "gloss": "身を乗り出した",
+          "status": "verified"
+        },
+        {
+          "key": "extra/lean on someone to do",
+          "fingerprint": "b8ff048e349659feae9fa0f289d48e909374170a31a7a3ac7917bd2712360a79",
+          "core": "c1",
+          "interpretation": "相手に体重をかけるように上司が残業を強く迫った",
+          "gloss": "圧力をかけた",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}
