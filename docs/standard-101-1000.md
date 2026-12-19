@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–2070 保存済み。次は 2071。残り 230 語。Basic 0/716。未制作計 946 語。
-Standard 全保存分の辞書対応 18394、補完 2994、計 21388 組。省略 1927。verified 1522 語、draft 548 語。
+Standard 1–2080 保存済み。次は 2081。残り 220 語。Basic 0/716。未制作計 936 語。
+Standard 全保存分の辞書対応 18460、補完 3006、計 21466 組。省略 1934。verified 1530 語、draft 550 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -555,3 +555,5 @@ Standard 全保存分の辞書対応 18394、補完 2994、計 21388 組。省�
 - 2062 thrust 他動詞4の採否と3・5bの例文の自然さを確認。
 - 2066 evade 自動詞1・2の実例と目的語省略の自然さを確認。
 - 2068 assimilate 名詞の適用範囲と自動詞1の用例を再確認。
+- 2071 streamline 名詞2a・2bの可算性と典型的な用例を確認。
+- 2076 gauge 名詞1bの車両寸法と軌間の区別を再確認。
