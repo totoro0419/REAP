@@ -1,8 +1,8 @@
 # REAP 例文制作進捗
 
-Standard 2300/2300 語。辞書対応 19453、補完 3195、計 22648 組。省略 1987。verified 2047 語、draft 253 語。
+Standard 2300/2300 語。辞書対応 19454、補完 3197、計 22651 組。省略 1987。verified 2099 語、draft 201 語。
 Basic 716/716 語。辞書対応 11407、補完 4618、計 16025 組。省略 1220。verified 385 語、draft 331 語。
-合計 3016 語、38673 組。未制作 0 語。再確認対象 584 語。全件構造検査合格。
+合計 3016 語、38676 組。未制作 0 語。再確認対象 532 語。全件構造検査合格。
 JSONから集計。収録済み範囲の構造検査と意味検証は別。全件検査は node scripts/check-examples.mjs data/examples/{main,basic}/*.json --complete
 
 ## 再確認する語義（Standard）
@@ -130,59 +130,7 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - main:1376 stem 第4項自動詞1は再帰形を避けた実例が必要。第5項1の省略可否と第1項4.alsoの用域を再確認
 - main:1477 initiative 形容詞の現代用例を確認。initialとの混同に注意
 - main:1556 random 副詞単独の実例・文体を確認。randomlyと区別する
-- main:1655 suspend 自動詞1～3の実例、他動詞6a・6bでの形容詞との区別を再確認
-- main:1658 embrace 他動詞4bの現代での使用域を再確認
-- main:1659 embark 他動詞2の投資用法を再確認
-- main:1661 penetrate 自動詞1bと2の自然な文脈を再確認
-- main:1662 intrude 他動詞2の地質学以外の用例を再確認
-- main:1666 coordinate 形容詞2・他動詞1・名詞2の語法を再確認
-- main:1672 snap 名詞2c・副詞、動詞3a・6aの用例を再照合
-- main:1673 rattle 他動詞3で目を覚ます意味と揺れの区別を再確認
-- main:1684 linger 他動詞1と自動詞4の用例の現代性を再確認
-- main:1689 expedition 名詞3の発送を表す連語の使用域を再確認
-- main:1690 enroll 他動詞3の実例と使用域を確認
-- main:1699 grasp 名詞1aの取っ手の実例を再確認
-- main:1700 anticipate 他動詞2と4の使用域を確認
-- main:1702 infer 3a～4はimplyとの混用とされる用法。使用域と入試向けの扱いを再確認
-- main:1709 compromise 他動詞2の法律文脈での自然さを再確認
-- main:1718 stereotype 動詞2aの自然な用例を再確認
-- main:1719 illusion 1b(2)の幻覚の例と語法を確認
-- main:1723 overlook 1と4は3aに誤読されやすいため歴史的用例と使用域を確認
-- main:1727 subjective 形容詞5の実体のなさと個人的な感覚の区別を再確認
-- main:1730 trim 動詞3a・自動詞1と名詞2dの使用域を確認
-- main:1731 disposal 2bの管理と2cの分配の区別を再確認
-- main:1732 scent 自動詞1と1.alsoの現代での自然さを確認
-- main:1733 grain 他動詞1・4と名詞8bの実例を再確認
-- main:1739 altitude 2aと3の連語を再確認
-- main:1744 flame 他動詞1と名詞5.broadlyの自然な使用域を再確認
-- main:1746 chill 形容詞2・4と自動詞1bの使用域を確認
-- main:1759 anatomy 3と7aの歴史的な使用域と実例を再確認
-- main:1763 skull 他動詞1の地域・使用域を確認
-- main:1764 timber 4の素材の比喩的な用例を再確認
-- main:1766 fabric 2および3aの建築文脈を再確認
-- main:1767 mill 名詞7a・第3項の表記と自動詞2の使用域を再確認
-- main:1769 competent 1と3の区別を再確認
-- main:1781 haunt 自動詞2の前置詞と自然な用例を再確認
-- main:1784 flaw 自動詞と第3項の気象語義の使用域を確認
-- main:1786 trait 2a・2bの現代での用例と自然さを再確認
-- main:1788 parallel 形容詞2aと3b・他動詞3の実例と語法を再確認
-- main:1791 grave 形容詞3cの扱いと第5項1bの現代用例を再確認
-- main:1792 primary 名詞1・5aと形容詞2eの適用範囲を再確認
-- main:1793 vital 1b(1)と1b(2)の歴史的な使用域・連語を確認
 - main:1802 obscure 第3項で名詞と形容詞の名詞的用法を区別できる用例を確認
-- main:1804 neat 形容詞6・副詞1と2・家畜を指す名詞の使用域を確認
-- main:1806 straightforward 副詞の単独用法とstraightforwardlyの自然さを比較
-- main:1808 elaborate 自動詞2と他動詞2の現代例を確認
-- main:1814 wit 3bの語法を再確認
-- main:1816 dim 名詞1の複数形と略語1の表記を確認
-- main:1818 barren 名詞2の単数形の自然な用法を再確認
-- main:1823 foul 名詞1bと3の競技・釣りでの連語、他動詞2を再確認
-- main:1833 manifest 名詞1・2でmanifestation・manifestoが通常の文脈との違いと実例を確認
-- main:1838 universal 形容詞4bと名詞2bの語義範囲を確認
-- main:1841 mock 第2項1～4の名詞、とくに4aの実例を再確認
-- main:1845 tender 第6項の動詞と形容詞5a・6aを現代の用例で再照合
-- main:1847 ease 名詞4・自動詞1の実例を確認
-- main:1848 rust 1cの比喩と動詞3の実例を確認
 - main:1851 texture 4aの織物自体、3aと5aの抽象義の用例を再確認
 - main:1857 soar 名詞1と2の詩的な用例を確認
 - main:1860 exceed 自動詞1の現代での自然な実例を再確認
