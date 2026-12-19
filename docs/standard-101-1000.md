@@ -1,8 +1,8 @@
 # REAP 例文制作進捗
 
 Standard 2300/2300 語。辞書対応 19399、補完 3187、計 22586 組。省略 2025。verified 1708 語、draft 592 語。
-Basic 10/716 語。辞書対応 220、補完 202、計 422 組。省略 38。verified 6 語、draft 4 語。
-合計 2310 語、23008 組。未制作 706 語。次は Basic 11。
+Basic 18/716 語。辞書対応 372、補完 297、計 669 組。省略 52。verified 14 語、draft 4 語。
+合計 2318 語、23255 組。未制作 698 語。次は Basic 19。
 状態はJSONの集計。全語義の再照合は未完了。構造検査は node scripts/check-examples.mjs data/examples/{main,basic}/*.json （両冊完成時は --complete を追加）。
 
 ## 再確認する語義（Standard）
