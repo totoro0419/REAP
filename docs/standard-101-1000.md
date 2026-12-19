@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1830 保存済み。次は 1831。残り 470 語。Basic 0/716。未制作計 1186 語。
-Standard 全保存分の辞書対応 16832、補完 2775、計 19607 組。省略 1769。verified 1334 語、draft 496 語。
+Standard 1–1840 保存済み。次は 1841。残り 460 語。Basic 0/716。未制作計 1176 語。
+Standard 全保存分の辞書対応 16901、補完 2778、計 19679 組。省略 1773。verified 1342 語、draft 498 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -503,3 +503,5 @@ Standard 全保存分の辞書対応 16832、補完 2775、計 19607 組。省�
 - 1816 dim 名詞1の複数形と略語1の表記を確認
 - 1818 barren 名詞2の単数形の自然な用法を再確認
 - 1823 foul 名詞1bと3の競技・釣りでの連語、他動詞2を再確認
+- 1833 manifest 名詞1・2でmanifestation・manifestoが通常の文脈との違いと実例を確認
+- 1838 universal 形容詞4bと名詞2bの語義範囲を確認
