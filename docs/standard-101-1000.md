@@ -1,8 +1,8 @@
 # REAP 例文制作進捗
 
 Standard 2300/2300 語。辞書対応 19471、補完 3200、計 22671 組。省略 1972。verified 2280 語、draft 20 語。
-Basic 716/716 語。辞書対応 11481、補完 4629、計 16110 組。省略 1154。verified 603 語、draft 113 語。
-合計 3016 語、38781 組。未制作 0 語。再確認対象 133 語。全件構造検査合格。
+Basic 716/716 語。辞書対応 11495、補完 4630、計 16125 組。省略 1140。verified 653 語、draft 63 語。
+合計 3016 語、38796 組。未制作 0 語。再確認対象 83 語。全件構造検査合格。
 JSONから集計。構造検査と意味検証は別。node scripts/check-examples.mjs data/examples/{main,basic}/*.json --complete で再検証済み。
 
 ## 再確認する語義（Standard）
@@ -36,56 +36,6 @@ JSONから集計。構造検査と意味検証は別。node scripts/check-exampl
 - basic:99 down 自動詞、形容詞5a、名詞5のdowner参照先と語域、名詞8の標準的表現との関係を再確認。
 - basic:301 social 形容詞4cのformalと1cの区別、名詞2の自然な口語使用例。
 - basic:342 sometimes 参照先 sometime 形容詞1の former も sometimes に使えるか確認。
-- basic:446 bank 第4項自動詞1は顧客の解釈も可能。第1項4の縁、第3項2の用例を再確認。
-- basic:447 fast 形容詞1c(2)、2b・2c・5bの時代性、8の複合語と6の区別。
-- basic:450 surprise 名詞1aの単独用法と動詞1.alsoの占領の含意。
-- basic:451 pretty 形容詞1a・1b、名詞1の古さと用例の区別。
-- basic:452 drop 名詞3c.also・3dと6d、他動詞6cの語義境界。
-- basic:455 private 1e(2)・2bの採否と名詞2の説明的な用例。
-- basic:458 page 3bの記録と3aの歴史的な一時期との区別、動詞第3項3の採否。
-- basic:459 summer 名詞2の暖かい半年間を単独で表す例、動詞の植物への適用。
-- basic:460 drink 名詞1bの不可算用法、自動詞1bの文語表現。
-- basic:462 park 他動詞1の囲猟地に入れる歴史的用例と3bの単独使用。
-- basic:463 key 自動詞1・3、名詞6b・第5項の語域と用例、他動詞1・2・4の採否。
-- basic:464 inside 名詞3bと副詞1・3の用法を確認。
-- basic:466 international 名詞の代表選手と国際組織の用例の地域・語域。
-- basic:467 section 自動詞の自然さ、1a・5・6の専門性と採否。
-- basic:469 paint 自動詞2と名詞1・2の語域、3a(2)の顔料と絵の具の区別。
-- basic:473 growth 1a(1)の到達した大きさ、2c・2dの区別、3の現代的な用例。
-- basic:475 catch 2d・3d・4bと名詞6の現代的な用例。
-- basic:476 son 結合形の採否を確認。
-- basic:477 simple 名詞1a・1bの文語用例と訳、形容詞4a・5d・8の採否。
-- basic:478 average 名詞2a・自動詞1b・他動詞3aの用例を再確認。
-- basic:480 bed 自動詞2・3の専門性と他動詞1b・2c・3aの自然さを確認。
-- basic:481 hit 6aと6eの区別、名詞2a・3・5の自然さと語域。
-- basic:483 guy 第1項4と第4項の英国・時代的な使用域。
-- basic:485 image 他動詞1a・1b・2・3・4の文語性と現代に自然な使用域。
-- basic:489 station 3の姿勢の採否と4a・9aの使用域。
-- basic:490 production 1a・1b(1)の現代で自然な名詞の組み合わせを確認。
-- basic:493 enter 第1項自動詞2の集団への加入、5aのト書きと第2項結合形の扱い。
-- basic:494 drug 法令定義1b各項の採否、他動詞1と1.especiallyの違い、自動詞の語域。
-- basic:495 wall 名詞3と動詞第3項の時代・地域差と自然さ。
-- basic:501 race 第2項2aの文語性を確認。
-- basic:503 tree 動詞1bと特記の追い詰める用法、名詞3a(1)の採否。
-- basic:504 college 1eの地域差、4と6の一般的な用例の自然さ。
-- basic:506 mark 2e(1)・4a・4bと自動詞の語域、2b(3)と3gの使い分け。
-- basic:507 church 形容詞2を単独のChurchによる表現に調整できるか再確認。
-- basic:509 cent 中国の分と略号各項の採否。
-- basic:510 season 名詞3・4の文語性と6の熟語的な用法を再確認。
-- basic:511 floor 3aの床構造と階の区別、他動詞3.alsoのitの解釈。
-- basic:516 club 他動詞1b・2a・2bの現代用法を再確認。
-- basic:517 below 名詞・前置形容詞の事務文体での自然さ、2bの冥界の用法。
-- basic:518 movie 2.alsoの建物を指す地域・文脈。
-- basic:519 doctor 名詞1b・2bの採否と自動詞1の語域。
-- basic:526 card 8bと第2項4の採否、第4項1の専門性。
-- basic:531 solution 3bの中断と解体の対応、2bの名詞表現の自然さ。
-- basic:536 pull 名詞2aの優位を示す用例の語域。
-- basic:537 red 形容詞2a(4)の歴史的文脈と4a・4b、名詞5a・5bの区別。
-- basic:542 pressure 他動詞3は省略を撤回。現代の地域用例とpressure-cookとの使い分けを確認。
-- basic:547 brother 4・5aの自然さと5b.especiallyの文脈、3と6aの呼称。
-- basic:549 score 2b(1)・3a・他動詞3の語域、自動詞3cと評価の対応。
-- basic:550 trip 自動詞5・6a、名詞4・6・7の現代的な用例。
-- basic:552 sleep 名詞2b.also・2c・3cの用例と語域。
 - basic:556 touch 名詞9bの欠点そのものを表す用例と動詞11の確認
 - basic:570 blue 形容詞5・6と名詞4a・7の歴史的語域、名詞9の魚名の訳を再確認。
 - basic:571 box 名詞1の親区分と4fの単独用例、第6項の比喩用法を再確認。
