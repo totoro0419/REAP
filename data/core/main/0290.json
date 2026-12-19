@@ -1,0 +1,470 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:290",
+      "headword": "time",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/time",
+        "https://www.merriam-webster.com/dictionary/time"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "流れていく時間を区切る",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 tīma",
+                "meaning": "時間の長さ・限られた期間"
+              }
+            ],
+            "meaning": "ひと区切りの時間"
+          },
+          "bridge": "流れ全体を見るか、区間の長さを見るか、一点を指定するかを区別する。動詞なら区切る位置や長さを調整できる。"
+        },
+        {
+          "id": "c2",
+          "image": "一度を一単位に数える",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 tīma",
+                "meaning": "限られた時間"
+              }
+            ],
+            "meaning": "一つの時間の区切り"
+          },
+          "bridge": "ある出来事が起きるひと区切りを一回と数える。同じ量を何回分取るかで倍数も表せる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "6cd0c6b5f7ef6a2a9f10bd30adb22a5cb777fca64fc8ec0e6c66d0dbeb12e2b4",
+          "core": "c1",
+          "interpretation": "出発から到着までの長さを以前の半分と比べる",
+          "gloss": "所要時間",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "aa81e9c4469f1264b8b4399e4c96587ff25e5eda603c6dcc5ab9941d6257fb9e",
+          "core": "c1",
+          "interpretation": "空間と対にし、過去から未来へ続く流れ全体を指す",
+          "gloss": "時間",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c/1",
+          "fingerprint": "1eec2a7573fa43e877a7c701f71602f04b076bdb6c7eb32d50a049a9667a3f19",
+          "core": "c1",
+          "interpretation": "生活の中に趣味の読書に使える空きができた",
+          "gloss": "暇",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "67316f9486f12a8c1e06f44731bf364720144680f4f323a70f39a151ee4475a4",
+          "core": "c1",
+          "interpretation": "事故が発生した瞬間を指定してそのときの居場所を問う",
+          "gloss": "時点",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "febad8738e579ae2027517bc03aa1921e1ad8cc3523abfffd00ed1e8a85e8b68",
+          "core": "c1",
+          "interpretation": "一日の中で昼食を取る頃が近づいている",
+          "gloss": "時刻",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/1",
+          "fingerprint": "566b6ddf487e1180efde632125f1a396d4568cb5f0bab2112bbe2efb5f3e58b5",
+          "core": "c1",
+          "interpretation": "助けを求めるのに都合のよい時点として今を選ぶ",
+          "gloss": "頃合い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4a/1",
+          "fingerprint": "a024a36b6146c2f8e17355539202d43940e38b46cf0e89569160ac89bfedd7e6",
+          "core": "c1",
+          "interpretation": "シェイクスピアが生きていた期間を歴史の一区切りにする",
+          "gloss": "時代",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4b/1",
+          "fingerprint": "6a4295ae2aaa4e6b0d9888539153707d2fd34d02af8a1d7cfcabe15da34ac13f",
+          "core": "c1",
+          "interpretation": "地球の歴史という長い時間をさらに複数の代に分ける",
+          "gloss": "地質時代",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4c/1",
+          "fingerprint": "4ee91727d1e573a0fc6c6242e9297db9d1940ad4a4b6a60ed359351ebcdf33af",
+          "core": "c1",
+          "interpretation": "社会の状況が厳しい期間を複数形で広く捉える",
+          "gloss": "時期",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4d/1",
+          "fingerprint": "769faaea1ddf1824045633ab7c0626353cf9e3f9367c7129899c0c459eabc218",
+          "core": "c1",
+          "interpretation": "私たちが生きている時代を共有の時間として表す",
+          "gloss": "現代",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5a/1",
+          "fingerprint": "18191eba64a73b1f67374bd854af362736630c4836923e326fd472483443aaf8",
+          "core": "c1",
+          "interpretation": "祖父自身が生きてきた期間を基準に変化を数える",
+          "gloss": "これまでの人生",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5b/1",
+          "fingerprint": "cc3011aad60897889e3f3a051a024948017391cbd2731a464fae32ceba4e6824",
+          "core": "c1",
+          "interpretation": "印刷職人になるため見習いとして過ごすべき一定の長さを指す",
+          "gloss": "見習い期間",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5c/1",
+          "fingerprint": "a0ba480d4e2a6c90945269b7bd33db4c33e1c8fa441bd1a6769b1ad476fdcddb",
+          "core": "c1",
+          "interpretation": "海軍で求められた勤務の期間を一区切り終えた",
+          "gloss": "任期",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5d/1",
+          "fingerprint": "1e48bd820bc05443581f92a06009d572fa7642d1d27e7dfbfb3b19343c3eb430",
+          "core": "c1",
+          "interpretation": "do time は刑として決められた時間を刑務所で過ごすこと",
+          "gloss": "服役する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6/1",
+          "fingerprint": "86bee596032800974a1caf8fe8e37d61b5a882cb4016d62663b2470551fc8122",
+          "core": "c1",
+          "interpretation": "一年のうち作物を取り入れる作業で区切られる時期を示す",
+          "gloss": "収穫期",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/7a/1",
+          "fingerprint": "67bac278b133162308d4a8cbf7657bc3bc548008053724fac6787fceee0f9ceb",
+          "core": "c1",
+          "interpretation": "同じ長さの中に入るリズムの刻みを倍にして演奏する",
+          "gloss": "倍のテンポ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/7b/1",
+          "fingerprint": "6076f33c16c263fd651592dbd757b9cbba4224f8c3abbb85a39198bb88949b57",
+          "core": "c1",
+          "interpretation": "四分音符三つ分の長さで音楽を一小節ずつ区切る",
+          "gloss": "拍子",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/8a/1",
+          "fingerprint": "0f8a0bf5bb061023dd44ebea7786b750ad52bc390d5e55566c7791d8c2e8a1bf",
+          "core": "c1",
+          "interpretation": "終電の出発が時計のどの位置に当たるかを尋ねる",
+          "gloss": "何時",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/8b/1",
+          "fingerprint": "dd41c56a41b45d31e1e844fcded5155bfaf849691aa1957f7bf7d9dbb1022b4d",
+          "core": "c1",
+          "interpretation": "正午という時刻を決める際の共通の基準を日本のものに指定する",
+          "gloss": "標準時",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/9a/1",
+          "fingerprint": "c6d951e81e543a1907cfa6cf1f033e0ebb5bffbcae7c7e337d5840cf1451e179",
+          "core": "c2",
+          "interpretation": "映画を見始めて見終えるまでを一単位にして三度数える",
+          "gloss": "回",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/9b(1)/1",
+          "fingerprint": "83b3ecfff1fa5e9b1bc5c293338dd6d8ef7a38d0169785f2ca88f38e06c47ec8",
+          "core": "c2",
+          "interpretation": "比較相手の箱一杯を一単位にして四つ分が入る",
+          "gloss": "倍",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/9b(2)/1",
+          "fingerprint": "ca511992845764cb4552671af672a8abf471490f39f9ac0aabeae0bacc6b753d",
+          "core": "c2",
+          "interpretation": "ten times smaller はここでは元を十で割った大きさを表す。one tenth the size とも言える",
+          "gloss": "十分の一",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/9c/1",
+          "fingerprint": "7655740de111c392fc0dd2b291651d2a48f2b638a998ce4cf7416c4e696c051b",
+          "core": "c2",
+          "interpretation": "バットを持って打つ機会を一回ずつ数え、最初の機会を示す",
+          "gloss": "打席の一回",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/10/1",
+          "fingerprint": "b290f507a764569c4aa06f67723be6e77d37cfbcf0b8228abd0991276f2d45f1",
+          "core": "c1",
+          "interpretation": "始まりと終わりのある人の一生を、終わりのない永遠と対照させる",
+          "gloss": "限られた時間",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/11/1",
+          "fingerprint": "fd20b5500765e507f6653b733b32e0884fb80cbdd5e03c7d110d663b5f076f9d",
+          "core": "c1",
+          "interpretation": "湖で過ごした期間をその間の体験のよさで評価する",
+          "gloss": "楽しいひととき",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/12a/1",
+          "fingerprint": "ff644bfab334266f1dd2e9e42a36116f73ec4eef9f8926f405885cd6d26e60bc",
+          "core": "c1",
+          "interpretation": "勤務先に割り当てた時間の外で自分が使い方を決められる時間",
+          "gloss": "自分の自由時間",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/12b/1",
+          "fingerprint": "f694a6ce0b1f406c6282103a101192e9fb3e0d2a49de1bee5765758a724102b7",
+          "core": "c1",
+          "interpretation": "time and a half は同じ勤務時間に対し通常分にその半分を上乗せした賃金",
+          "gloss": "通常の一・五倍の賃金",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/13a/1",
+          "fingerprint": "1af202855caa7781af851a7dbe184b972bdf51bcafff8a04ac7792b3df2708a3",
+          "core": "c1",
+          "interpretation": "試合を行うと決められた長さにさらに三分を加えた",
+          "gloss": "延長分の時間",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/13b/1",
+          "fingerprint": "1f9b62331f84830410ecd7cdfeba0453fc5e085fc62a0a8725f79c0b800d0a2d",
+          "core": "c1",
+          "interpretation": "call time で競技の進行を一時的に区切るよう求める",
+          "gloss": "タイムを取る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/14/1",
+          "fingerprint": "97640f69fb28368ad97cae264c287ead4d6094d75835b3ca229c795322912013",
+          "core": "c1",
+          "interpretation": "スタジオを自分たちが使える時間枠の長さを予約する",
+          "gloss": "利用時間",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1a/1",
+          "fingerprint": "ef2a2324cebab2775033513e9234860c31425797da5a3d026657a193ff7a6b8f",
+          "core": "c1",
+          "interpretation": "祭りと重なるように訪問の時点を選んだ",
+          "gloss": "時期を合わせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "331243f6d1c1c31c6614d9da7ddc8ffea4641d4495431a4c5bd544f6935a847a",
+          "core": "c1",
+          "interpretation": "場面に効果が出るように沈黙を入れる時点や長さを選んだ",
+          "gloss": "間を調整する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3/1",
+          "fingerprint": "dcc1e0e5866751a73a3fc06fd6cfb7feb0c2ed42624d850c1e1c63d1b1f3796b",
+          "core": "c1",
+          "interpretation": "一歩ごとに足を出す時点を太鼓の刻みにそろえた",
+          "gloss": "タイミングを合わせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/4/1",
+          "fingerprint": "fb9c4d67ac47b98cf8115ce4d0f0bcccde65c464f810483e093d2cb3de145161",
+          "core": "c1",
+          "interpretation": "泳ぎ始めと終わりを区切ってその間の長さを測る",
+          "gloss": "時間を計る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/5/1",
+          "fingerprint": "dfcd79c05e9dc3f26b46633902cd15b6e27024238b7b25ddcd97797f3d2c98e5",
+          "core": "c1",
+          "interpretation": "各信号が同じ瞬間に青になるよう切り替えの時機をそろえてある",
+          "gloss": "時刻を設定する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/1a/1",
+          "fingerprint": "15c6ccc34508b470852abb14a3ed78b07d5c64105fbb46f45177b73ce60c182b",
+          "core": "c1",
+          "interpretation": "続けられる期間に限りがあることを constraints の前で示す",
+          "gloss": "時間上の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/1b/1",
+          "fingerprint": "b0794dac3741c84c9c0c14b5b2ca47672c62c38e845a3473c9dd634ab6a4b111",
+          "core": "c1",
+          "interpretation": "出勤と退勤の時点を記録して労働時間を把握する時計を指す",
+          "gloss": "勤務時刻を記録する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/2/1",
+          "fingerprint": "9dc49136e7f6f0ac346e7f30101442ec4905500011c938ee1baac207ed767c92",
+          "core": "c1",
+          "interpretation": "time bomb は作動の時点があらかじめ決まっていることを表す名称",
+          "gloss": "時限式の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/3a/1",
+          "fingerprint": "742c6b1fab9f5a17be01d1937ca1504f8a498ce705874231780da2c7efa946d1",
+          "core": "c1",
+          "interpretation": "預け入れの期間を先に半年と定める種類の預金だ",
+          "gloss": "定期の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/on time",
+          "fingerprint": "03bf065788d359d3dc07256b843cd0d83ae5b69da9c5e68c657e44d140dd2214",
+          "core": "c1",
+          "interpretation": "列車が実際に着いた時刻が予定の時刻と重なる",
+          "gloss": "定刻どおりに",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in time to",
+          "fingerprint": "b762931498edb7b5b991dab86692c69fbfb533adbbe27f65b93e181e516fcc6e",
+          "core": "c1",
+          "interpretation": "日の出を見ることができる時間の範囲に何とか入った",
+          "gloss": "ぎりぎり間に合って",
+          "status": "verified"
+        },
+        {
+          "key": "extra/by the time",
+          "fingerprint": "1212b5592ec36a713b4833397d4004b51a06902811a62594a9540ac7da53a85b",
+          "core": "c1",
+          "interpretation": "電話をかけ直した時点を区切りに、それより前に帰宅が済んだと述べる",
+          "gloss": "〜した時には",
+          "status": "verified"
+        },
+        {
+          "key": "extra/it takes time to",
+          "fingerprint": "7fe4868b7f0b4797e4db924bbfd3e05237b04728992fdca5b7e7e28e3a410e2f",
+          "core": "c1",
+          "interpretation": "信頼が育つまでには一定の長さの積み重ねが必要だ",
+          "gloss": "時間がかかる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/take one's time",
+          "fingerprint": "ce2ba144ab7960e1cc6c4c6d630be69f883be75fa0e3cb872135412c77d63b67",
+          "core": "c1",
+          "interpretation": "色を決めるまでに自分が必要なだけ時間を使ってよいと伝える",
+          "gloss": "ゆっくり〜する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/for the time being",
+          "fingerprint": "6d24225411fe7c8b7676686f95628cb96bcc9d2d979ac5b69dfb5e1f24a86f32",
+          "core": "c1",
+          "interpretation": "今から状況が変わるまでを暫定的な一期間として扱う",
+          "gloss": "当面の間",
+          "status": "verified"
+        },
+        {
+          "key": "extra/at a time",
+          "fingerprint": "20d37fbee14f48b616561253735dff3fc9d65519e8e8a9ee7be2e093c3193a29",
+          "core": "c2",
+          "interpretation": "エレベーターが一回の運転で運べる人数を六人と示す",
+          "gloss": "一度に",
+          "status": "verified"
+        },
+        {
+          "key": "extra/from time to time",
+          "fingerprint": "dffab3ebc3ace00f46b2495b5cbecb1b21bdcc9548da915143f701b21f4a929d",
+          "core": "c2",
+          "interpretation": "ある一回から次の一回へ間を空けながら手紙のやり取りが続く",
+          "gloss": "時々",
+          "status": "verified"
+        },
+        {
+          "key": "extra/it's time + past",
+          "fingerprint": "f2871b268e02ed70433a1e2d61d83414a4338be069771c0042fef9fda9c4bef2",
+          "core": "c1",
+          "interpretation": "帰るべき時点が今来ていると示し、過去形 went でまだ帰っていない現状からの変化を促す",
+          "gloss": "もう〜する時間だ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have a hard time doing",
+          "fingerprint": "73710b6727757379e98a41f40c43374660ef875e31d4eb128b28c20d0cb65b14",
+          "core": "c1",
+          "interpretation": "入り口を探す間を、目的がなかなか達成できないつらい時間として捉える",
+          "gloss": "苦労する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/at the same time",
+          "fingerprint": "1da16d73db31f4fc79d9ace96f2ba049945f606663f179789fa3fa83175678ac",
+          "core": "c1",
+          "interpretation": "同じ時点に併存する二つの気持ちとして、評価と注文を並べる",
+          "gloss": "その一方で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in no time",
+          "fingerprint": "4f75ac293de255d87dd1b4d2024505ded22f47858eeecdddec2be667ebf631c3",
+          "core": "c1",
+          "interpretation": "友達になるまでの時間がほとんどゼロに感じられるほど短い",
+          "gloss": "あっという間に",
+          "status": "verified"
+        },
+        {
+          "key": "extra/the first time",
+          "fingerprint": "0510e481e8fb14a82129ca246c1e4a4e6a910a0b3ca8dff8392f03d6f63eef7a",
+          "core": "c2",
+          "interpretation": "この曲を聞いた複数の機会から最初の一回を取り出し、後の出来事の時を示す",
+          "gloss": "初めて〜したとき",
+          "status": "verified"
+        },
+        {
+          "key": "extra/make time for",
+          "fingerprint": "43defc61ffb32ddaa7d559128cac19da29e82c788cfb2fbfcb513383475202a9",
+          "core": "c1",
+          "interpretation": "予定を動かして子どもに使う時間を意識的に確保する",
+          "gloss": "時間を作る",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}
