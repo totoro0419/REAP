@@ -1,23 +1,21 @@
 # REAP 例文制作進捗
 
-Standard 2300/2300 語。辞書対応 19400、補完 3187、計 22587 組。省略 2024。verified 1712 語、draft 588 語。
-Basic 716/716 語。辞書対応 11393、補完 4619、計 16012 組。省略 1224。verified 363 語、draft 353 語。
-合計 3016 語、38599 組。未制作 0 語。再確認対象 941 語。全件構造検査合格。
+Standard 2300/2300 語。辞書対応 19402、補完 3191、計 22593 組。省略 2024。verified 1729 語、draft 571 語。
+Basic 716/716 語。辞書対応 11407、補完 4618、計 16025 組。省略 1220。verified 385 語、draft 331 語。
+合計 3016 語、38618 組。未制作 0 語。再確認対象 902 語。全件構造検査合格。
 JSONから集計。収録済み範囲の構造検査と意味検証は別。全件検査は node scripts/check-examples.mjs data/examples/{main,basic}/*.json --complete
 
 ## 再確認する語義（Standard）
 
 - main:41 manage 1 vi 2b 操作可能性の用法
 - main:62 rule 2 vt 4b 整列の用法
-- main:126 solve vt2 債務弁済の歴史的用例
 - main:128 issue 名詞4の使用域、動詞2の自然さ
-- main:137 fail vt2 他動詞としての不足用法を再確認
+- main:137 fail vt2はMWの歴史的用例に沿う欠如の意味に変更。現代の語域を再確認。
 - main:141 draw 専門用法の省略範囲、vi5b
 - main:143 throw vt11・15aの語義対応
-- main:144 operate vt3 演算用法の構文
+- main:144 operate vt3の一般の操作・演算とoperate onの構文を再検討。手術のespeciallyは追加済み。
 - main:145 repair 第4項の名詞の歴史的用法
 - main:147 raise 名詞2の地域差と競技用法の範囲
-- main:148 serve vt1e 役職と任期の区別
 - main:153 bear vi1d・4の方向と荷重の関係
 - main:160 represent 演劇用法・自動詞の現代使用域
 - main:161 base 言語学4dと電子工学10の採否
@@ -27,7 +25,7 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - main:169 subject 名詞2a・2bの省略可否
 - main:172 uniform vt1 現代の使用頻度
 - main:184 expect vi2 単独での期待の用法
-- main:189 appreciate vt2 地価を上げる他動詞用法
+- main:189 appreciate vt2の他動詞で財産を直接目的語とする歴史的・現代的用例を再確認。
 - main:192 mind vt9aの使用域
 - main:195 compare 名詞のalsoと主定義の区別
 - main:199 admit vi1 現代用法
@@ -48,7 +46,6 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - main:274 lot 名詞3a・動詞1の分配を表す用例を再確認
 - main:276 rate 名詞3aと第3項自動詞の用法
 - main:277 figure 他動詞1・3の現代的な用例を点検
-- main:279 extra 形容詞2と名詞2の等級表現の品詞と用例
 - main:291 spring 他動詞1・2a・3b・3cの低頻度用法
 - main:293 age 名詞1dの生涯と年齢の区別、接尾辞2c・4の用例
 - main:303 spend 自動詞2の再帰形を使わない用例と3の語法
@@ -68,7 +65,6 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - main:344 tune 名詞1bと自動詞1の連語を点検
 - main:347 passage 名詞5b・自動詞の現代的な使用場面
 - main:350 spell 第5項自動詞1の他動詞との区別・豪州用法
-- main:352 sign 他動詞1cの目的語と主語を再点検
 - main:353 mean 第3項形容詞3の範囲・第4項名詞1a(1)の自然さ
 - main:357 depend 自動詞2・4の文語性
 - main:361 prefer 他動詞1・6の歴史的な文体
@@ -83,7 +79,6 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - main:408 bound 形容詞6と第7項他動詞2・3の文体
 - main:409 bet 他動詞2cの直接目的語を取る地域用法
 - main:412 praise 名詞2aの文体
-- main:415 refer 他動詞1a・1b・1cの文体と主語
 - main:423 whisper 他動詞1で人を直接目的語に取る構文
 - main:442 challenge 動詞6と自動詞2の低頻度用法を再点検
 - main:448 rest 名詞3a・3bの場所用法を再確認
@@ -150,7 +145,6 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - main:617 engage 自動詞1と第2項engagéの使用域を再点検
 - main:618 bump 名詞2bの降格の連語を再確認
 - main:619 bend 他動詞4c・自動詞3の使用域
-- main:621 stare 自動詞3と3.alsoの動物の毛を主語にした用例
 - main:623 glance 名詞2a・3aの稀な連語と自動詞3aを確認
 - main:625 stretch 名詞1b・5と他動詞4の用法を再確認
 - main:626 stumble 他動詞1・2と自動詞1cの使用域
@@ -232,7 +226,6 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - main:956 embarrass 他動詞2a・2b・3の現代での使用域と自然な構文
 - main:958 uneasy 形容詞2と副詞の文体・使用域
 - main:966 respect 名詞4・他動詞3の形式ばった用法の現代での自然さ
-- main:982 means 辞書はmeanに転送。meansと明記された第4項2・3を収録。原形meanの別品詞と単数形語義の扱いを確認
 - main:984 extremely 様態の1と程度の2を区別する自然な用例
 - main:985 total 副詞totalの実例と使用域を再確認
 - main:988 somewhat 代名詞の文語用法と現代のsomewhat of aの区別
@@ -244,7 +237,6 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - main:1011 ray 動詞の文語的用法と名詞1c(1)の採否
 - main:1012 radiation 名詞2aの独立した用例と2bとの区別
 - main:1016 compound 他動詞4a・自動詞2の債務和解の使用域、自動詞1の結合の意味
-- main:1018 cell 第2項のcellと一般的な表記celの使用頻度
 - main:1021 solid 形容詞5c・6b、副詞alsoの語域
 - main:1029 desperate 形容詞6の現代の使用域と4の危険性との区別
 - main:1030 dedicate 形容詞dedicateの文体と現代の使用域
@@ -353,7 +345,6 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - main:1289 tough 形容詞9の現代用例と省略可否を再確認
 - main:1290 conventional 形容詞4の通用範囲を確認し省略判断を再検討
 - main:1295 scope 名詞第1項1・第2項2の使用域を再確認
-- main:1296 given 形容詞3の分詞との区別と4の公文書の表記を再確認
 - main:1309 era 1bで出来事自体とそこから始まる時代の区別を再確認
 - main:1312 annual 名詞3一般の一年のみ続くものと1の用例の区別を再確認
 - main:1328 cabinet 形容詞2の省略が妥当か、cabinet painting等を再確認
@@ -370,7 +361,6 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - main:1366 dare 名詞2、他動詞1b・2の使用域を確認
 - main:1370 scold 名詞2の地域性・自然さを再確認
 - main:1376 stem 第4項自動詞1は再帰形を避けた実例が必要。第5項1の省略可否と第1項4.alsoの用域を再確認
-- main:1377 trigger 自動詞の主語と他動詞1aでの自然な連語を再確認
 - main:1379 process 名詞5の髪形の古い呼称、動詞2a・2bの採否、印刷語義を再確認
 - main:1380 resort 名詞2a・2bの用例の現代性を確認
 - main:1384 absolute 1b・7の用例が1a・1cと十分区別できるか、8cの用語を再確認
@@ -388,7 +378,6 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - main:1438 stroke 名詞7a・8、動詞第3項1aと自動詞2の連語を再確認
 - main:1443 mortality 4の文学的用法と5bの自然な対象を再確認
 - main:1448 sound 第1項1b、第2項3a、第6項自動詞1aの自然さを再確認
-- main:1449 respiratory MW本文はrespirationの派生形で独立番号なし。親項目との対応の表し方を再確認
 - main:1450 choke 他動詞4、名詞1.broadlyと3の自然な連語を確認
 - main:1457 flesh 動詞3の使用域、名詞3bと自動詞2の語義の明確さを再確認
 - main:1458 limb 名詞3〜5と動詞1の現代性・用例を確認
@@ -411,7 +400,7 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - main:1505 enforce 1と2でreinforceやemphasizeとの使い分け、時代性を確認
 - main:1510 sanction 名詞1・2bと動詞3aの使用域および法律用語の再確認
 - main:1518 federal 形容詞4と名詞2の歴史的表記、通常のFederalist・Fedsとの区別を確認
-- main:1519 communist 2の参照先communardの範囲と歴史文献での用例を要確認
+- main:1519 communist 第2義の大文字CommunistはCommunard 1と照合。現代の共同生活者を指す小文字communardの第2義への適用は未確認。
 - main:1523 revenue 4の機関名以外の用法を確認
 - main:1531 corporation 4のユーモラスな古い呼称の使用域を確認
 - main:1533 venture 他動詞2と名詞2の古い用法の自然さを確認
@@ -468,7 +457,6 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - main:1702 infer 3a～4はimplyとの混用とされる用法。使用域と入試向けの扱いを再確認
 - main:1703 deduce 2の系譜をたどる用法と推論の区別を再確認
 - main:1709 compromise 他動詞2の法律文脈での自然さを再確認
-- main:1711 reconcile 4bの主語と目的語の組み合わせを再確認
 - main:1718 stereotype 動詞2aの自然な用例を再確認
 - main:1719 illusion 1b(2)の幻覚の例と語法を確認
 - main:1723 overlook 1と4は3aに誤読されやすいため歴史的用例と使用域を確認
@@ -520,7 +508,6 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - main:1901 thread 2a(1)と2bの区別・自動詞2の用例を再確認
 - main:1904 chamber 他動詞1と2の歴史的・文学的な用例を確認
 - main:1905 commodity 2a.alsoと2bの文脈と現代での使用域を確認
-- main:1910 precede 1が単なる順序でなく地位を表す例か再確認
 - main:1911 phase 2bの側面の用法と5.alsoの型・特徴の区別を確認
 - main:1913 premise 他動詞1aと2の連語を再確認
 - main:1914 tomb 動詞の文体・使用頻度を確認
@@ -536,7 +523,6 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - main:1972 impulse 名詞2b・2c・4bの力と運動の違い、第2項動詞の採否を確認。
 - main:1986 ultimate 第2項1・especiallyの区別と第3項動詞の現代での使用実態を確認。
 - main:1989 radical 名詞1・2と化学の基の採否、部首と語根の区別を照合。
-- main:1999 allegedly MWはalleged（形容詞）項末の派生副詞。番号と品詞は親項のもの。副詞の独立番号なし。表示と参照の対応を確認。
 - main:2000 whereas 譲歩の1bと名詞2の文体・自然さを再確認。
 - main:2005 deteriorate 頻度の低い他動詞、とくに2の結果表現の自然さを確認。
 - main:2008 cram 自動詞1と名詞1の自然な使用場面を確認。
@@ -564,16 +550,13 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - main:2113 congress 1a・1bの旧来の語法と3b下位定義の下院会期の扱いを確認。
 - main:2135 peril 動詞用法の文体と現代英語での実例を確認。
 - main:2137 itinerary 2・3を歴史的資料の文脈に置いた用例を確認。
-- main:2146 internship MWはintern第1項の派生名詞として掲載。独立した番号付き定義なし。親項との対応を確認。
 - main:2155 precipitation 1・2と3bのまれな名詞用法について実際のコロケーションを再確認。
 - main:2157 asteroid 形容詞1の星形を指す用例が小惑星の意味と混同されないか確認。
 - main:2161 hemisphere 1c・2の比喩と4の地図を指す用例を再確認。
 - main:2162 lump 名詞2および第2項の動詞2・3と自動詞2の地域性・自然さを再確認。
-- main:2163 cluster 他動詞2の主語と目的語の自然な組み合わせを確認。
 - main:2167 vertebrate 形容詞2の非生物学的な文芸用法を再確認。
 - main:2174 plight 第2項の誓約を意味する名詞の単独使用と文語性を確認。
 - main:2176 fallacy 2aのdeceptionを表す用例と補完の連語を確認。
-- main:2178 congestion MWはcongestの派生名詞。番号と品詞は親動詞に対応。名詞での重複と表現を確認。
 - main:2186 appliance 第1義の適用を意味する名詞と2aの自然さを確認。
 - main:2189 staple 第3項2・5の採否を確認。
 - main:2191 autograph 動詞1の署名以外の自筆用法を確認。
@@ -865,35 +848,20 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - basic:519 doctor 名詞1b・2bの採否と自動詞1の語域。
 - basic:526 card 8bと第2項4の採否、第4項1の専門性。
 - basic:531 solution 3bの中断と解体の対応、2bの名詞表現の自然さ。
-- basic:536 pull 自動詞1c(1)・2・3と名詞2aの自然さ、他動詞9bの固有名代用。
+- basic:536 pull 名詞2aの優位を示す用例の語域。
 - basic:537 red 形容詞2a(4)の歴史的文脈と4a・4b、名詞5a・5bの区別。
-- basic:538 husband 名詞2・3の現代での使用域と採否。
-- basic:539 movement 5bと6bの自然な使用例と採否。
-- basic:542 pressure 動詞2・3は現代の一般用例の有無を再確認。
-- basic:543 bus 1bの自動車の俗称と2の手押し車の採否。
+- basic:542 pressure 他動詞3は省略を撤回。現代の地域用例とpressure-cookとの使い分けを確認。
 - basic:547 brother 4・5aの自然さと5b.especiallyの文脈、3と6aの呼称。
-- basic:548 investment 第2項1・2の歴史的な使用域と3aの採否。
 - basic:549 score 2b(1)・3a・他動詞3の語域、自動詞3cと評価の対応。
 - basic:550 trip 自動詞5・6a、名詞4・6・7の現代的な用例。
 - basic:552 sleep 名詞2b.also・2c・3cの用例と語域。
-- basic:553 fish 3cの語域、4a.alsoの単複、他動詞2aの自然さ。
-- basic:555 relation 名詞1の時代性と6・7a・7bの文脈の違い。
 - basic:556 touch 名詞9bの欠点そのものを表す用例と動詞11の確認
-- basic:559 bar 動詞3bの自然さと略記の採否
-- basic:561 clean 副詞1aと形容詞8aの文脈を再確認
-- basic:562 fill 名詞1の自然さを再検討
-- basic:567 seat 名詞5aの土台を表す用例
-- basic:568 normal 名詞2の人に対する古い呼称を避けられる用例を再検討
 - basic:570 blue 形容詞5・6と名詞4a・7の歴史的語域、名詞9の魚名の訳を再確認。
 - basic:571 box 名詞1の親区分と4fの単独用例、第6項の比喩用法を再確認。
 - basic:572 message 名詞2の現代の地域的な使用範囲。
-- basic:573 style 名詞5aの現代での使用域を確認。
-- basic:574 cold 形容詞2cのdownの有無と3bの参照先を確認。
 - basic:575 push 名詞2・3cの語域と第3項の略称の採否。
 - basic:576 baby 名詞3a・3bの時代性と呼びかけの自然さ。
-- basic:578 sing 自動詞3bの詩作と3aの区別を再確認。
 - basic:580 reference 他動詞2の表形式に整理する用例と名詞1・3cの違い。
-- basic:581 argument 名詞3・4の文学用語としての使用域。
 - basic:583 fly 他動詞2bの文語性と第4項1の複合語の扱い。
 - basic:584 pattern 名詞5の布の単位、9の単独用法、自動詞の自然さ。
 - basic:585 application 名詞5の薬剤そのものを表す自然な用例。
@@ -902,9 +870,8 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - basic:590 central 形容詞5の中道と名詞2の用例。
 - basic:591 anyway 副詞1の一語表記と通常のany wayの使い分け。
 - basic:593 dog 名詞1b、形容詞2の自然さと名詞9の侮蔑表現の文脈。
-- basic:594 officer 動詞1と2の配置と指揮の区別。
 - basic:596 oil 名詞4と自動詞の現代での使用域。
-- basic:597 dress 他動詞1a・2・6cの対応と形容詞2の使用域。
+- basic:597 dress 他動詞2の調理以外の準備用例と形容詞2の現代の使用域。
 - basic:599 science 第4義のScience単独の宗教名としての用法。
 - basic:600 balance 自動詞3の現代での使用域。
 - basic:606 dark 形容詞4a・6と他動詞の使用域。
@@ -912,10 +879,10 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - basic:609 post 第2項2cの登録対象、第3項2b(2)・2c・2dの地域用例、第4項自動詞2・3と第5項の語域。
 - basic:610 newspaper 動詞の現代での使用頻度と語域。
 - basic:611 conclusion 2bの現代での使用域、2dと1aの区別。
+- basic:612 clock 名詞2の計器一般に使うclockの語域を再確認。
 - basic:617 green 名詞2・5.especiallyと他動詞2の自然さ。
 - basic:618 song 5b・5cの文脈と6bの使用域。
 - basic:619 ring 第2項自動詞1a・1b・2と第3項他動詞4の自然さ。
-- basic:620 dead 形容詞4gの電気工学での限定義と6b(1)の用例。
 - basic:625 screen 他動詞5bの映画化と上映の区別、1の保護の用法。
 - basic:630 sister 3b.especiallyと6a・6bの語域。
 - basic:631 rock 第1項自動詞2、第3項4a(2)と5b単独用法。
@@ -929,19 +896,14 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - basic:650 smile 他動詞1の結果構文と名詞2の比喩表現。
 - basic:651 communication 名詞2a・3b・3cの自然さと5の使用域。
 - basic:654 herself 3の有力な女性一般と3.especiallyの女主人を区別する地域用例。
-- basic:659 five 6のテニスでの略した得点の呼び方。
 - basic:663 six 3aのチームそのものを指すsixの現代用例。
 - basic:673 breath 4bの呼気による曇り自体と5・6の比喩。
-- basic:674 basically 2の質素に暮らす意味の語域。
-- basic:684 somewhere 名詞の冠詞と形容詞を伴う文体。
 - basic:686 bloody 形容詞1bの歴史的用例と4a・4bの区別。
 - basic:691 dear 第1項2、第2項2、第5項の歴史的使用域と自然さ。
 - basic:694 till 第4項1b・2bの使用域。
 - basic:695 million 3のthe millionの現代での使用域。
 - basic:698 straight 形容詞2c・6、第4項1a・1c・2aの自然さ。
-- basic:699 ought 第4項の品詞なし異綴りの記録方法。
 - basic:701 unless 接続詞2と1の違い、前置詞の使用域。
-- basic:702 cool 形容詞4の厚かましさと6bの音色の用例。
 - basic:703 text 名詞4・9の使用域と2cの楽譜そのものの例。
 - basic:704 fairly 1・5の現代用例と6との曖昧さ。
 - basic:706 noise 名詞6のジャンルと両自動詞の現代語域。
@@ -950,4 +912,3 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - basic:710 plus 形容詞2・3c、名詞2・4と前置詞2の自然さ。
 - basic:711 quick 形容詞3と名詞2の品詞区別、形容詞4aの語域。
 - basic:712 lady 5aの爵位別用例と5bの称号、4a・4bの語域。
-- basic:713 copy 自動詞1の複写行為と模倣の違い。
