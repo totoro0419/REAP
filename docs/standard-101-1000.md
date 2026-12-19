@@ -1,8 +1,8 @@
 # REAP 例文制作進捗
 
 Standard 2300/2300 語。辞書対応 19471、補完 3200、計 22671 組。省略 1972。verified 2280 語、draft 20 語。
-Basic 716/716 語。辞書対応 11472、補完 4626、計 16098 組。省略 1163。verified 556 語、draft 160 語。
-合計 3016 語、38769 組。未制作 0 語。再確認対象 180 語。全件構造検査合格。
+Basic 716/716 語。辞書対応 11481、補完 4629、計 16110 組。省略 1154。verified 603 語、draft 113 語。
+合計 3016 語、38781 組。未制作 0 語。再確認対象 133 語。全件構造検査合格。
 JSONから集計。構造検査と意味検証は別。node scripts/check-examples.mjs data/examples/{main,basic}/*.json --complete で再検証済み。
 
 ## 再確認する語義（Standard）
@@ -36,53 +36,6 @@ JSONから集計。構造検査と意味検証は別。node scripts/check-exampl
 - basic:99 down 自動詞、形容詞5a、名詞5のdowner参照先と語域、名詞8の標準的表現との関係を再確認。
 - basic:301 social 形容詞4cのformalと1cの区別、名詞2の自然な口語使用例。
 - basic:342 sometimes 参照先 sometime 形容詞1の former も sometimes に使えるか確認。
-- basic:354 girl 1dと3aの区別、5の雌の家畜全般の補足を確認。
-- basic:359 difference 名詞2と動詞の文語性。動詞は現代の数学用法との区別も確認。
-- basic:360 action 8b・9の語域と用例、7cの弦高と抵抗の対応を確認。
-- basic:362 eat vt5は用語への言及例。扱いと採否を再確認。
-- basic:363 step 名詞2b、動詞vi2c/d、vt2b・3・6aの自然さと採否。
-- basic:364 TRUE 1a(2)、2b(2)、3bと9の表現を再確認。原本の大文字を維持し辞書URLは小文字。
-- basic:367 white 名詞4a(3)はwhite単独で駒を指す例にし、1d.alsoの銀製と銀白色の区別を確認。
-- basic:368 date 第1項2の単独形、名詞2の文体とvi1の自然さを確認。
-- basic:370 front 1a(1)の文語的な額・顔と2b(1)の方針、動詞1bの自然な用例を再確認。
-- basic:380 nice 古風な5a・5bの自然さと4との区別。
-- basic:382 boy 1dの時代・地域差と5aの訳の補足範囲。
-- basic:385 couple 他動詞3の婚姻を表す文語用例を再確認。
-- basic:386 act 他動詞1b・1cの自然さ、略号の範囲と名詞7の歴史的用法。
-- basic:387 round 形容詞3b・5・6a、名詞1b・5、他動詞3の用例と語域を再照合。
-- basic:388 road 4の鉄道を指す歴史的語域を確認。
-- basic:390 list 第5項の3の現代性、第3・4項の船以外の用例。
-- basic:391 wish 3aの同族目的語の自然さと3bの意向表明を確認。
-- basic:393 kill 4の他動詞の自然さと2d・3aの区別を再確認。
-- basic:398 field 1c.alsoの戦闘そのものと場所の読み分け。
-- basic:399 security 2bの保証人と4aの防護物の現代的な語域。
-- basic:400 air 2b(2)の放送時間そのものと放送中の区別、1bと7の文語的語域。
-- basic:404 stage 5bの領域、第4項2の研修生を表す語義の採否、形容詞の典型表現。
-- basic:405 space 4と4.also、9の数学と一般空間の区別。
-- basic:408 single 形容詞5a・5b・7の文語性と7の自然な用例、名詞3bの例を確認。
-- basic:409 performance 語義6を用語説明から実際の使用例へ改善し、alsoとの区別を確認。
-- basic:410 choice 名詞3a・5が現代に残る語域を確認。
-- basic:412 wrong 動詞2の古さを再確認。
-- basic:413 foot foot itの自他の分類、他動詞1a・1bと名詞7の歴史的語域。
-- basic:416 lie 第2項4はlie-downと別の名詞単体用例を再確認。第4項3の古風な用法。
-- basic:417 pick 動詞6aの探る動きと2aの区別、名詞第2項1の一撃の用例。
-- basic:418 personal 5a・6の採否と名詞1の語域。
-- basic:419 animal 2bとbroadlyの対象範囲、5.alsoの実例を再照合。
-- basic:421 century 2のクリケットの用法と4の競走での自然な距離表現。
-- basic:422 fight 5bが自分で犬と戦ったとも読めるため文脈を確認。
-- basic:423 leader 1c(3)の議院全体を率いる役割と役職名、2bの採否。
-- basic:424 fine 形容詞3bの仕上がり、第5項の細かくする用例、音楽記号の扱い。
-- basic:426 contact 他動詞1の採否、形容詞の接触による作動と起因の補完。
-- basic:429 sport 自動詞1b・2a・2b、名詞1b・3・4aの文語性と現代用例。
-- basic:431 voice 1cの音声学用例と1b(2)の和訳範囲。
-- basic:432 piece 名詞7.alsoの一般物との区別、10a・10bの俗語を説明的に扱う妥当性、他動詞1。
-- basic:435 fire 名詞5c・他動詞2a・自動詞4の用例と採否。3bのキックと投球の区別。
-- basic:436 court 名詞1e、他動詞1b(1)の文語例と2a.especiallyの結婚の申し込みとの区別。
-- basic:437 police 3bの人数を伴う用法、1a・5b・6aと動詞4の採否の整合性。
-- basic:438 store 動詞2と2.especiallyの現代性、6bの採用可否。
-- basic:439 poor 5は形容詞が直接やせた動物を修飾する例と比較。4cの語域。
-- basic:440 laugh 他動詞2の発話表現の自然さを確認。
-- basic:441 arm 第3項3aの戦闘と武器の読み分け、3bの軍務の語域。
 - basic:446 bank 第4項自動詞1は顧客の解釈も可能。第1項4の縁、第3項2の用例を再確認。
 - basic:447 fast 形容詞1c(2)、2b・2c・5bの時代性、8の複合語と6の区別。
 - basic:450 surprise 名詞1aの単独用法と動詞1.alsoの占領の含意。
