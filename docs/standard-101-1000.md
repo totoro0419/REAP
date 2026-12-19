@@ -1,8 +1,8 @@
 # REAP 例文制作進捗
 
-Standard 2300/2300 語。辞書対応 19448、補完 3193、計 22641 組。省略 1990。verified 2001 語、draft 299 語。
+Standard 2300/2300 語。辞書対応 19453、補完 3195、計 22648 組。省略 1987。verified 2047 語、draft 253 語。
 Basic 716/716 語。辞書対応 11407、補完 4618、計 16025 組。省略 1220。verified 385 語、draft 331 語。
-合計 3016 語、38666 組。未制作 0 語。再確認対象 630 語。全件構造検査合格。
+合計 3016 語、38673 組。未制作 0 語。再確認対象 584 語。全件構造検査合格。
 JSONから集計。収録済み範囲の構造検査と意味検証は別。全件検査は node scripts/check-examples.mjs data/examples/{main,basic}/*.json --complete
 
 ## 再確認する語義（Standard）
@@ -129,53 +129,7 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - main:1342 soul 8b・8d・8eで単独のsoulがその意味になる自然な文脈と時代性を要確認
 - main:1376 stem 第4項自動詞1は再帰形を避けた実例が必要。第5項1の省略可否と第1項4.alsoの用域を再確認
 - main:1477 initiative 形容詞の現代用例を確認。initialとの混同に注意
-- main:1492 ethnic 名詞の歴史的文脈と訳の再確認
-- main:1498 flourish 自動詞3と名詞4a・4bの自然な連語を再確認
-- main:1504 legitimate 形容詞1aと1bの区別と省略の妥当性を確認
-- main:1505 enforce 1と2でreinforceやemphasizeとの使い分け、時代性を確認
-- main:1510 sanction 名詞1・2bと動詞3aの使用域および法律用語の再確認
-- main:1518 federal 形容詞4と名詞2の歴史的表記、通常のFederalist・Fedsとの区別を確認
-- main:1519 communist 第2義の大文字CommunistはCommunard 1と照合。現代の共同生活者を指す小文字communardの第2義への適用は未確認。
-- main:1523 revenue 4の機関名以外の用法を確認
-- main:1531 corporation 4のユーモラスな古い呼称の使用域を確認
-- main:1533 venture 他動詞2と名詞2の古い用法の自然さを確認
-- main:1545 dimension 3.alsoの指数をdimensionで直接表せているか再確認
-- main:1546 margin 4b〜4dと動詞2a〜2cの専門性、特に報道で使う名詞4cの採否を再確認
-- main:1551 inequality 1cと1dで不均一・変動を表す自然な連語を確認
 - main:1556 random 副詞単独の実例・文体を確認。randomlyと区別する
-- main:1558 assault 自動詞の用例と辞書の限定的な法律語義の対応を確認
-- main:1559 troop 自動詞3の時代性を確認
-- main:1561 torture 名詞3の文語表現の自然さを確認
-- main:1563 combat 自動詞の文語性と他動詞1の用例を確認
-- main:1566 contend 他動詞2の自然な用域を確認
-- main:1571 wreck 他動詞3は辞書掲載と標準的な表現の違いを踏まえた独立用例、1・自動詞2の範囲を再検討
-- main:1572 toll 第2項1a・1bの目的語、第5項1と2cの地域・時代性を検証
-- main:1573 disrupt 1aで物理的な破断を表す自然な用例を確認
-- main:1581 heir 他動詞の地域性・時代性と実例を再確認
-- main:1587 retreat 自動詞2は崖の経時変化と傾斜の区別、他動詞の軍事用例を確認
-- main:1588 crawl 他動詞2の地域性と1の目的語、名詞1cの語義提示を再確認
-- main:1590 drift 名詞1a・2c・2d、動詞3bと他動詞2bの自然さ・地域性を再確認
-- main:1594 dispatch 名詞2c(2)の用例と2c(1)との差を再確認
-- main:1595 shrink 名詞1と2の用例の自然さ・範囲を確認
-- main:1599 fluctuate まれな他動詞の使用域と実例を確認
-- main:1601 crack 他動詞5a〜5cと名詞4c・6の用例・使用域を確認
-- main:1604 reinforce 自動詞の軍事用法の現代性、3の心理学用例を再確認
-- main:1608 render 2aと3bの古い用例・1b(3)の写しと版の区別を再確認
-- main:1611 cope 第2項2aの文語性、第3項が建築以外にも使えるかを確認
-- main:1619 halt 第3項1〜3の現代の使用域と歩様の表現を確認
-- main:1622 animate 形容詞3の動植物の対比での自然な連語を再確認
-- main:1624 urge 動詞2・5と名詞1の用例を再照合
-- main:1628 reverse 動詞自動詞2の機構切替と単なる後退の区別を再確認
-- main:1633 pose 第3項の他動詞の現代での使用域を再確認
-- main:1635 betray 自動詞の単独使用と1.especiallyの使用域を再確認
-- main:1638 squeeze 名詞2bと3の連語、他動詞2a(2)の解釈を再確認
-- main:1639 rub 自動詞1b(2)と名詞1cの現代での自然さを確認
-- main:1647 implement 名詞3・動詞2の連語を再確認
-- main:1649 host 第5項自動詞の歴史的文脈での用例確認
-- main:1650 mount 名詞第1項3・動詞2aの連語、第3項1の競技の細分を再照合
-- main:1651 discharge 自動詞2bと2cの区別、名詞1a・1bの連語を再確認
-- main:1653 soak 自動詞3・他動詞3・名詞1b、3の使用域と自然さを確認
-- main:1654 dip 他動詞3b・名詞5と6b・略語の実例と大文字表記を確認
 - main:1655 suspend 自動詞1～3の実例、他動詞6a・6bでの形容詞との区別を再確認
 - main:1658 embrace 他動詞4bの現代での使用域を再確認
 - main:1659 embark 他動詞2の投資用法を再確認
