@@ -1,8 +1,8 @@
 # REAP 例文制作進捗
 
 Standard 2300/2300 語。辞書対応 19399、補完 3187、計 22586 組。省略 2025。verified 1708 語、draft 592 語。
-Basic 290/716 語。辞書対応 5861、補完 2823、計 8684 組。省略 622。verified 154 語、draft 136 語。
-合計 2590 語、31270 組。未制作 426 語。次は Basic 291。
+Basic 300/716 語。辞書対応 6046、補完 2883、計 8929 組。省略 648。verified 157 語、draft 143 語。
+合計 2600 語、31515 組。未制作 416 語。次は Basic 301。
 状態はJSONの集計。全語義の再照合は未完了。構造検査は node scripts/check-examples.mjs data/examples/{main,basic}/*.json （両冊完成時は --complete を追加）。
 
 ## 再確認する語義（Standard）
@@ -738,3 +738,10 @@ Basic 290/716 語。辞書対応 5861、補完 2823、計 8684 組。省略 622�
 - basic:283 letter 第3項の貸主の用例と第1項3b・5bの現代性。
 - basic:288 half 名詞2bの学期と一般の半分の区別、4の採否。
 - basic:290 break vt 6c(2)・9b・12、vi 15b、名詞4b・5f(3)・8a、競技用語の採否と自然さを再確認。
+- basic:291 clear 他動詞3a・4e・5b、vi1cの用法と採否。
+- basic:293 either 副詞2の文体と自然さを確認。
+- basic:295 per 略語1・2、接頭辞1の扱いと前置詞1の文体。
+- basic:296 top 名詞3a(2)・6・8、動詞1c・vi1の自然さを確認。
+- basic:298 win vt5とvi2の文体、3bの結婚相手を目的語とする用例の扱い。
+- basic:299 color 名詞11a・11c、他動詞2c の用例と文体を確認。
+- basic:300 reach vt2b、vi1b、名詞2a(2)の自然さを確認。
