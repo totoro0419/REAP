@@ -1,0 +1,44 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+import {execFileSync} from 'node:child_process';
+import {createHash} from 'node:crypto';
+const run=(...a)=>execFileSync(process.execPath,a,{stdio:'inherit'});
+const read=p=>fs.readFileSync(p,'utf8');
+const files=p=>fs.readdirSync(p).filter(f=>/^\d+\.json$/.test(f)).sort().map(f=>p+'/'+f);
+run('scripts/check-examples.mjs',...files('data/examples/main'),...files('data/examples/basic'),'--complete');
+run('scripts/check-core.mjs');
+const index={},catalog=[],stats={words:0,examples:0,drafts:0,cores:0,interpreted:0};
+for(const book of ['basic','main']){
+ const names=read(book==='basic'?'data/basic_wordlist.txt':'data/wordlist.txt').trim().split(/\r?\n/).map(s=>s.split('\t').at(-1));
+ index[book]=[];
+ for(const path of files('data/examples/'+book)){
+  const pack=JSON.parse(read(path));
+  index[book].push([pack.words[0].number,path.slice(5)]);
+  for(const w of pack.words){
+   assert.equal(w.headword,names[w.number-1]);
+   assert.equal(w.id,book+':'+w.number);
+   catalog.push({id:w.id,book,number:w.number,headword:w.headword});
+   stats.words++;
+   for(const e of [...w.senses,...w.extra])if(e.en){stats.examples++;if(e.exampleStatus==='draft')stats.drafts++}
+  }
+ }
+ assert.deepEqual(catalog.filter(x=>x.book===book).map(x=>x.number),names.map((_,i)=>i+1));
+}
+index.core=files('data/core/main').map(path=>{
+ const {words}=JSON.parse(read(path));
+ for(const w of words){stats.cores+=w.cores.length;stats.interpreted+=w.examples.filter(e=>e.gloss).length}
+ return [+words[0].id.split(':')[1],path.slice(5)];
+});
+const source=execFileSync('git',['rev-parse','HEAD:data'],{encoding:'utf8'}).trim();
+execFileSync('git',['diff','--exit-code','HEAD','--','data']);
+const build=createHash('sha256').update(source+read('app/main.js')+read('app/styles.css')+read('app/catalog.js')+read('app/index.html')+JSON.stringify(index)).digest('hex').slice(0,12);
+const out=process.argv[2]||'dist',base=out+'/assets/reap-20261216';
+fs.mkdirSync(base+'/data',{recursive:true});
+const save=(path,obj)=>fs.writeFileSync(path,JSON.stringify(obj));
+fs.cpSync('data',base+'/data/source',{recursive:true});
+for(const f of ['styles.css','main.js','catalog.js','index.html','manifest.webmanifest'])
+ fs.writeFileSync((f==='index.html'||f.endsWith('webmanifest')?out:base)+'/'+f,read('app/'+f).replaceAll('__BUILD__',build));
+save(base+'/data/catalog.json',catalog);
+save(base+'/data/lessons.json',{build,index,stats});
+save(out+'/release.json',{build,source, ...stats});
+console.log({build,source,...stats});
