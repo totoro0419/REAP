@@ -1,8 +1,8 @@
 # REAP 例文制作進捗
 
-Standard 2300/2300 語。辞書対応 19402、補完 3191、計 22593 組。省略 2024。verified 1729 語、draft 571 語。
+Standard 2300/2300 語。辞書対応 19403、補完 3192、計 22595 組。省略 2024。verified 1746 語、draft 554 語。
 Basic 716/716 語。辞書対応 11407、補完 4618、計 16025 組。省略 1220。verified 385 語、draft 331 語。
-合計 3016 語、38618 組。未制作 0 語。再確認対象 902 語。全件構造検査合格。
+合計 3016 語、38620 組。未制作 0 語。再確認対象 885 語。全件構造検査合格。
 JSONから集計。収録済み範囲の構造検査と意味検証は別。全件検査は node scripts/check-examples.mjs data/examples/{main,basic}/*.json --complete
 
 ## 再確認する語義（Standard）
@@ -174,7 +174,6 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - main:713 layer vi1a・1bの自然な語法を照合
 - main:716 soil 第2項名詞2a〜cの古い用法と省略理由を再確認
 - main:717 weed 第3項1の古語指定の根拠とvt1b(1)の語法を照合
-- main:748 sincere 1bの混じりけのない意味と1aの区別を再確認
 - main:751 indifferent 3・4・5bの現代における使用域を確認
 - main:757 tidy 形容詞4の肉づきがよいという用例の自然さを再確認
 - main:763 fundamental 形容詞2bの宗教上の用法を確認
@@ -192,7 +191,6 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - main:820 alien 動詞1の現代の使用域を確認
 - main:824 range 名詞1b・3a・4、自動詞2・3aの語義と自然さを再確認
 - main:825 scale 第3項1c・5b、第6項vi1〜3とvt2c(1)の使用域を再確認
-- main:828 typical 形容詞2の象徴的な用法を照合
 - main:830 ordinary 名詞4a・4bの英国での歴史的用法を確認
 - main:831 account vt2と名詞4b・6bの語法を再確認
 - main:832 calculate vt3a・3b、vi2の地域と使用域を確認
@@ -226,9 +224,7 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - main:956 embarrass 他動詞2a・2b・3の現代での使用域と自然な構文
 - main:958 uneasy 形容詞2と副詞の文体・使用域
 - main:966 respect 名詞4・他動詞3の形式ばった用法の現代での自然さ
-- main:984 extremely 様態の1と程度の2を区別する自然な用例
 - main:985 total 副詞totalの実例と使用域を再確認
-- main:988 somewhat 代名詞の文語用法と現代のsomewhat of aの区別
 - main:1000 despite 名詞1〜3bの文語用例、特に3aの行為と前置詞句の区別
 - main:1005 compliment 他動詞2の現代の使用域
 - main:1007 declare 自動詞1の単独用法を再確認
@@ -236,19 +232,16 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - main:1010 recite 自動詞2の学校での使用域
 - main:1011 ray 動詞の文語的用法と名詞1c(1)の採否
 - main:1012 radiation 名詞2aの独立した用例と2bとの区別
-- main:1016 compound 他動詞4a・自動詞2の債務和解の使用域、自動詞1の結合の意味
 - main:1021 solid 形容詞5c・6b、副詞alsoの語域
 - main:1029 desperate 形容詞6の現代の使用域と4の危険性との区別
 - main:1030 dedicate 形容詞dedicateの文体と現代の使用域
 - main:1031 pain 自動詞1の現代の単独用法
 - main:1032 strain 第1項3c、第2項他動詞3b・自動詞3、第3項2の文体と語法
 - main:1037 pregnant 形容詞5の文語用法の使用域
-- main:1043 forehead 名詞2の比喩的な地形描写の使用域
 - main:1044 chin 他動詞1と自動詞の地域・文体
 - main:1048 organ 第2項の造語要素の省略可否
 - main:1049 vision 名詞2c・3cの区別と他動詞の使用域
 - main:1056 humanity 名詞2b複数形の文学的用法
-- main:1057 mankind 名詞2の歴史的な男女対比の使用域
 - main:1066 proof 名詞7の試験用法と形容詞3の適用範囲
 - main:1067 warranty 名詞2のwarrantとの使用域の違い
 - main:1068 principle 名詞2と3aの区別
@@ -270,7 +263,6 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - main:1106 recruit 他動詞1a(1)・1b・2・3と名詞1の歴史的用例
 - main:1109 constitute 他動詞2a・2c(2)の省略可否と3の語法
 - main:1114 relevant datedの2は古語指定ではないため採用可能な用例を要調査
-- main:1117 prison 他動詞の文語用法の使用域
 - main:1118 vice 第2項の英式異綴りの範囲、名詞3・前置詞alsoの使用域
 - main:1119 witness 他動詞1・3と自動詞1の現代での使用域
 - main:1123 triumph 自動詞2aの歴史用法と2bの文体
@@ -332,7 +324,6 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - main:1233 mine 第1項の文語例、第3項1bと第4項5bの使用域
 - main:1234 swallow 第2項1・2の実際の使用域と第3項2の呼称
 - main:1235 web 動詞各用法の自然さ、名詞6の専門性
-- main:1238 kitten 自動詞kittenの現代の使用域
 - main:1242 ape 名詞2aの文体と侮蔑的な2bの用例
 - main:1244 vein 名詞6a・6bの使用域と6cの成句
 - main:1245 breed 他動詞1・2a・5b・5cと自動詞1a・1bの訳し分け
@@ -353,7 +344,6 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - main:1346 divine 自動詞2で目的語を伴わない実例の再確認が必要
 - main:1349 singular 形容詞1aと3の区別を再確認
 - main:1350 command 自動詞4と名詞1b(2)の自然な用例を再確認
-- main:1354 vowel 1.broadlyで音節主音となる子音の扱いと発音の条件を再確認
 - main:1356 accent 名詞4bの活字用例、5b参照先内の下位語義の扱いを再確認
 - main:1359 ambition まれな他動詞の使用域と自然さを再確認
 - main:1360 temper 名詞2bと動詞5aの現代の用例を確認
@@ -455,7 +445,6 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - main:1699 grasp 名詞1aの取っ手の実例を再確認
 - main:1700 anticipate 他動詞2と4の使用域を確認
 - main:1702 infer 3a～4はimplyとの混用とされる用法。使用域と入試向けの扱いを再確認
-- main:1703 deduce 2の系譜をたどる用法と推論の区別を再確認
 - main:1709 compromise 他動詞2の法律文脈での自然さを再確認
 - main:1718 stereotype 動詞2aの自然な用例を再確認
 - main:1719 illusion 1b(2)の幻覚の例と語法を確認
@@ -499,7 +488,6 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - main:1857 soar 名詞1と2の詩的な用例を確認
 - main:1860 exceed 自動詞1の現代での自然な実例を再確認
 - main:1863 gross 形容詞4b・5・6の文体と用例を再確認
-- main:1875 postpone 2bの古風な語法と2aの文法例を確認
 - main:1877 array 名詞3a・4の使用域を再確認
 - main:1888 bond 名詞3a・5bの実例と建築用語6の和訳を確認
 - main:1890 certificate 名詞2の比喩と動詞certificateの一般的な文体を確認
@@ -543,19 +531,16 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - main:2076 gauge 名詞1bの車両寸法と軌間の区別を再確認。
 - main:2087 heredity 1bと2aの現代での典型的な語の組み合わせを確認。
 - main:2090 epidemic 形容詞2bの感情が伝わる意味での現代用例を確認。
-- main:2093 dementia 2は旧来の意味。語の説明に偏らない自然な文脈での採否を検討。
 - main:2098 abortion 2a・2bは侮蔑的な引用文脈。意味の違いと語調に注意して再確認。
 - main:2103 posture 他動詞の用例と名詞2の自然な組み合わせを再確認。
 - main:2111 autonomy 可算名詞2で自治政体自体を指す現代の用例を確認。
 - main:2113 congress 1a・1bの旧来の語法と3b下位定義の下院会期の扱いを確認。
 - main:2135 peril 動詞用法の文体と現代英語での実例を確認。
-- main:2137 itinerary 2・3を歴史的資料の文脈に置いた用例を確認。
 - main:2155 precipitation 1・2と3bのまれな名詞用法について実際のコロケーションを再確認。
 - main:2157 asteroid 形容詞1の星形を指す用例が小惑星の意味と混同されないか確認。
 - main:2161 hemisphere 1c・2の比喩と4の地図を指す用例を再確認。
 - main:2162 lump 名詞2および第2項の動詞2・3と自動詞2の地域性・自然さを再確認。
 - main:2167 vertebrate 形容詞2の非生物学的な文芸用法を再確認。
-- main:2174 plight 第2項の誓約を意味する名詞の単独使用と文語性を確認。
 - main:2176 fallacy 2aのdeceptionを表す用例と補完の連語を確認。
 - main:2186 appliance 第1義の適用を意味する名詞と2aの自然さを確認。
 - main:2189 staple 第3項2・5の採否を確認。
@@ -574,9 +559,7 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - main:2254 vulgar 3aの普通分数という固定表現と5a〜cの時代・文体の適合性を確認。
 - main:2258 preoccupied 2bで物理的な場所が先に占有された意味の現代用例を確認。
 - main:2268 affluent 形容詞2と名詞1の現代での文体、名詞2の集合用法の対応を再確認。
-- main:2270 eminent 3の物理的突出を表す専門用法の採否を再確認。
 - main:2280 detrimental 第2項名詞の複数形・現代用例を確認。
-- main:2282 cynical 第2義の粗探しをする意味と現代の一般的な意味との区別を確認。
 - main:2286 crude 名詞一般義で粗糖をcrude単独で指す用例を再確認。
 
 ## 再確認する語義（Basic）
