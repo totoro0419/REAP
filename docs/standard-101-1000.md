@@ -1,8 +1,8 @@
 # REAP 例文制作進捗
 
 Standard 2300/2300 語。辞書対応 19399、補完 3187、計 22586 組。省略 2025。verified 1708 語、draft 592 語。
-Basic 350/716 語。辞書対応 6937、補完 3204、計 10141 組。省略 757。verified 174 語、draft 176 語。
-合計 2650 語、32727 組。未制作 366 語。次は Basic 351。
+Basic 365/716 語。辞書対応 7118、補完 3300、計 10418 組。省略 775。verified 182 語、draft 183 語。
+合計 2665 語、33004 組。未制作 351 語。次は Basic 366。
 状態はJSONの集計。全語義の再照合は未完了。構造検査は node scripts/check-examples.mjs data/examples/{main,basic}/*.json （両冊完成時は --complete を追加）。
 
 ## 再確認する語義（Standard）
@@ -778,3 +778,10 @@ Basic 350/716 語。辞書対応 6937、補完 3204、計 10141 組。省略 757
 - basic:348 main 名詞2a/b、5a/bと形容詞4の採否。
 - basic:349 die vi3a の比喩義と1の区別、名詞3aの細区分を確認。
 - basic:350 cut vt8、vi1g・2b、名詞1g・2b・4・7bと形容詞の自然さを確認。
+- basic:352 especially 1の特別な方法を表す単独用例で specially に偏らない自然さを確認。
+- basic:354 girl 1dと3aの区別、5の雌の家畜全般の補足を確認。
+- basic:359 difference 名詞2と動詞の文語性。動詞は現代の数学用法との区別も確認。
+- basic:360 action 8b・9の語域と用例、7cの弦高と抵抗の対応を確認。
+- basic:362 eat vt5は用語への言及例。扱いと採否を再確認。
+- basic:363 step 名詞2b、動詞vi2c/d、vt2b・3・6aの自然さと採否。
+- basic:364 TRUE 1a(2)、2b(2)、3bと9の表現を再確認。原本の大文字を維持し辞書URLは小文字。
