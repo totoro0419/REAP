@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–1970 保存済み。次は 1971。残り 330 語。Basic 0/716。未制作計 1046 語。
-Standard 全保存分の辞書対応 17833、補完 2893、計 20726 組。省略 1843。verified 1442 語、draft 528 語。
+Standard 1–1980 保存済み。次は 1981。残り 320 語。Basic 0/716。未制作計 1036 語。
+Standard 全保存分の辞書対応 17877、補完 2910、計 20787 組。省略 1854。verified 1451 語、draft 529 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -535,3 +535,4 @@ Standard 全保存分の辞書対応 17833、補完 2893、計 20726 組。省�
 - 1955 utter 動詞3と自動詞の文語的な使用例、通貨の一般義の扱いを再確認。
 - 1957 shed 自動詞2・3と第4項の動詞の用例を再照合。
 - 1961 long 形容詞4c・7・8bと副詞2・6の区別、専門義の採否を再照合。
+- 1972 impulse 名詞2b・2c・4bの力と運動の違い、第2項動詞の採否を確認。
