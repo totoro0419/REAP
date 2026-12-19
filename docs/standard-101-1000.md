@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–2150 保存済み。次は 2151。残り 150 語。Basic 0/716。未制作計 866 語。
-Standard 全保存分の辞書対応 18700、補完 3064、計 21764 組。省略 1947。verified 1590 語、draft 560 語。
+Standard 1–2160 保存済み。次は 2161。残り 140 語。Basic 0/716。未制作計 856 語。
+Standard 全保存分の辞書対応 18733、補完 3071、計 21804 組。省略 1954。verified 1598 語、draft 562 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -567,3 +567,5 @@ Standard 全保存分の辞書対応 18700、補完 3064、計 21764 組。省�
 - 2135 peril 動詞用法の文体と現代英語での実例を確認。
 - 2137 itinerary 2・3を歴史的資料の文脈に置いた用例を確認。
 - 2146 internship MWはintern第1項の派生名詞として掲載。独立した番号付き定義なし。親項との対応を確認。
+- 2155 precipitation 1・2と3bのまれな名詞用法について実際のコロケーションを再確認。
+- 2157 asteroid 形容詞1の星形を指す用例が小惑星の意味と混同されないか確認。
