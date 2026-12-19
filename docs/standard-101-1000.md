@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–2190 保存済み。次は 2191。残り 110 語。Basic 0/716。未制作計 826 語。
-Standard 全保存分の辞書対応 18882、補完 3091、計 21973 組。省略 1973。verified 1619 語、draft 571 語。
+Standard 1–2200 保存済み。次は 2201。残り 100 語。Basic 0/716。未制作計 816 語。
+Standard 全保存分の辞書対応 18949、補完 3096、計 22045 組。省略 1979。verified 1625 語、draft 575 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -578,3 +578,7 @@ Standard 全保存分の辞書対応 18882、補完 3091、計 21973 組。省�
 - 2178 congestion MWはcongestの派生名詞。番号と品詞は親動詞に対応。名詞での重複と表現を確認。
 - 2186 appliance 第1義の適用を意味する名詞と2aの自然さを確認。
 - 2189 staple 第3項2・5の採否を確認。
+- 2191 autograph 動詞1の署名以外の自筆用法を確認。
+- 2193 rhetoric 第2項はrhetoricalの低頻度異形。MWの用例に沿い一般形rhetoricalで制作。見出しの扱いを再検討。
+- 2196 lord 英国称号の規則との対応と名詞1e・動詞の一般義を確認。
+- 2197 saint 名詞2b・3b・5と動詞の文体・採否を確認。
