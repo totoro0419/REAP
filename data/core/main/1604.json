@@ -1,0 +1,531 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:1604",
+      "headword": "reinforce",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/reinforce",
+        "https://www.merriam-webster.com/dictionary/reinforce"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "力を上乗せする",
+          "origin": {
+            "parts": [
+              {
+                "form": "re",
+                "meaning": "もう一度"
+              },
+              {
+                "form": "inforce（enforceの異形）",
+                "meaning": "強くする"
+              }
+            ],
+            "meaning": "さらに強くする"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "6b534c380ff9b86a97cfadee54eb795348e7fe9c74d2527a80c9eda72e426cc1",
+          "core": "c1",
+          "interpretation": "鉄筋で壁の強度を上げる",
+          "gloss": "補強する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "c3cf8bfab74e2b2cda7749d3de53ce0e6a957c3f8b23595e8d0ce7b183b2e1fc",
+          "core": "c1",
+          "interpretation": "人手を足して対応力を上げる",
+          "gloss": "増強する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "1e986c7d66ccd40614c98b3a36da6900806af70945fdfcdac37cf3a8ea9adafe",
+          "core": "c1",
+          "interpretation": "褒美で同じ行動を促す",
+          "gloss": "行動を強化する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3.also/1",
+          "fingerprint": "c8934eef3d1a1472e60126abc6c48993912865b25fcfd48253f03a2de645a621",
+          "core": "c1",
+          "interpretation": "直後の称賛で行動が定着する",
+          "gloss": "行動を促す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/—/1",
+          "fingerprint": "747f08808e3f26919fa8f521b6543577f99b588fb139421bfa3e88f279470c9c",
+          "core": "c1",
+          "interpretation": "進軍に備えて兵力を補う",
+          "gloss": "兵力を増強する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/reinforce the idea that",
+          "fingerprint": "92427560501dde3f338da9b062862e19dca85c2588372639a5ff2a8a207e0d5f",
+          "core": "c1",
+          "interpretation": "証拠が説の説得力を増す",
+          "gloss": "裏づける",
+          "status": "verified"
+        },
+        {
+          "key": "extra/mutually reinforcing",
+          "fingerprint": "f969cb252cb58dc43c939f9cec91b5b77f17d7a2b20ad716e17f1bdf635d866f",
+          "core": "c1",
+          "interpretation": "一方が育つと他方も育つ",
+          "gloss": "強め合う",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1605",
+      "headword": "foster",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/foster",
+        "https://www.merriam-webster.com/dictionary/foster"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "成長を支える",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 fostor",
+                "meaning": "養育"
+              },
+              {
+                "form": "-ian",
+                "meaning": "動詞を作る"
+              }
+            ],
+            "meaning": "食べ物を与えて養う"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1/1",
+          "fingerprint": "25a76c2b00fbb47a1e8d30995d282cc66ff5dccfcc50be46b30bb81057bb9a08",
+          "core": "c1",
+          "interpretation": "実親に代わって子を育てる",
+          "gloss": "里親の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "c34fa958ca5a112cbb860bfe3a8c7b62726e3b7c7888804a315a653066f6e79c",
+          "core": "c1",
+          "interpretation": "引き取り先が決まるまで世話する",
+          "gloss": "一時預かりの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1a/1",
+          "fingerprint": "f8d2238f4824c18ce3fefdb5883215e4515a8bf77e636380485324339cabfb53",
+          "core": "c1",
+          "interpretation": "親に代わり家庭に迎えて育てる",
+          "gloss": "里親として育てる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1b/1",
+          "fingerprint": "020a47dd4d8ca232becdd9998fbe2858f0caec9acb040dae267d9239b701ccf7",
+          "core": "c1",
+          "interpretation": "飼い主が決まるまで世話をする",
+          "gloss": "一時的に預かる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "c136a129befc00893c4f2b90052b709cc4fecfc25058e7b20722e5c63db3a1e0",
+          "core": "c1",
+          "interpretation": "経験を通して心の中に育てる",
+          "gloss": "育む",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in foster care",
+          "fingerprint": "f8b539dc6a4b0b4946a453ec2d314da801d871734199a0176aec3cd6a50304e9",
+          "core": "c1",
+          "interpretation": "実親に代わる家庭などでの養育",
+          "gloss": "里親養育など",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1606",
+      "headword": "breakdown",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/breakdown",
+        "https://www.merriam-webster.com/dictionary/breakdown"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "まとまりが崩れる",
+          "origin": {
+            "parts": [
+              {
+                "form": "break",
+                "meaning": "壊れる"
+              },
+              {
+                "form": "down",
+                "meaning": "下へ"
+              }
+            ],
+            "meaning": "壊れて崩れ落ちる"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "足を刻む速い踊り",
+          "origin": {
+            "parts": [
+              {
+                "form": "break",
+                "meaning": "壊れる"
+              },
+              {
+                "form": "down",
+                "meaning": "下へ"
+              }
+            ],
+            "meaning": "break downからできた名詞"
+          },
+          "bridge": "踊りとその伴奏曲は独立した名称として覚える。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "4d3cf1130a9510843f8d6056254f1ae82f5d4cef581fe15cd8d69f716e0bad0b",
+          "core": "c1",
+          "interpretation": "部品が働かず車が動かなくなる",
+          "gloss": "故障",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "0ae8d45aa29f91981cd55e437d422ecae80875dc886ec6dad98b3beaaf4b2838",
+          "core": "c1",
+          "interpretation": "話し合いを続ける土台が崩れる",
+          "gloss": "決裂",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c/1",
+          "fingerprint": "9a10fe0cd091c8d942cfc065e415abe6b936323c5101289c0cb89fc78303fb57",
+          "core": "c1",
+          "interpretation": "心の均衡を保てなくなる",
+          "gloss": "精神的な不調",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1d/1",
+          "fingerprint": "fabb9a45e85df11584c4e9a85d56af7b246318c78e3e08bcb865911453ef1e17",
+          "core": "c1",
+          "interpretation": "葉が細かな物質にほどける",
+          "gloss": "分解",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1e/1",
+          "fingerprint": "2d17b2e8bffe70920b299767d6a8cf1586451f474a9b9752e775922edd022ef4",
+          "core": "c1",
+          "interpretation": "一まとまりの数値を分類すること",
+          "gloss": "年齢別の集計",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1e.also/1",
+          "fingerprint": "c42ed0fd7046bc7557782c39ff7c4a89dd32cef46b3b51c524b8ce9df804aa23",
+          "core": "c1",
+          "interpretation": "総額を項目ごとに分けたもの",
+          "gloss": "内訳",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "126771a686670abd88534e56c503540dd25169e8f088ec20bd06f4a00e76fd8b",
+          "core": "c2",
+          "interpretation": "足を細かく動かす軽快な踊り",
+          "gloss": "ブレイクダウン",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2.also/1",
+          "fingerprint": "b45f8c178e72ca53afabe5eaf02be206478e13ed2eaee3c7a3fbe9592fe9223d",
+          "core": "c2",
+          "interpretation": "速い足運びに合わせた曲",
+          "gloss": "舞踊曲",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1a/1",
+          "fingerprint": "b5b1f3f6a0ea38fae0596f2510f7d435c4cd399a491dfc4b8755396c97719316",
+          "core": "c1",
+          "interpretation": "通り道をふさぐ扉を壊す",
+          "gloss": "打ち破る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1b/1",
+          "fingerprint": "66eb4eee5b2d26a4ea479d782faf595934a1ff6ce7603b3a45f16769fc52f678",
+          "core": "c1",
+          "interpretation": "交流を妨げる壁を崩す",
+          "gloss": "取り払う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2a/1",
+          "fingerprint": "e79d0845101b533d4bbf116e1a3d31f2baef57b87087c035d942edb29a6271ec",
+          "core": "c1",
+          "interpretation": "全体を扱いやすい単位にする",
+          "gloss": "細分化する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2b/1",
+          "fingerprint": "c2f274085b9c2e06ef0302b747119ca24c6e1eab1134fdab0c0e35c736a650f0",
+          "core": "c1",
+          "interpretation": "複雑な物質を単純な成分にする",
+          "gloss": "分解する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2c/1",
+          "fingerprint": "efbc6c34a8b4a6d15a55b59e8ee1db117ffc4c9a915f1d4487e1071ba1b02058",
+          "core": "c1",
+          "interpretation": "組み上げたものを部品に戻す",
+          "gloss": "解体する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1a/1",
+          "fingerprint": "c90fe76101608b2a5bba713ef4e190a7d73180a28269849dbbb36b0ce624fc7f",
+          "core": "c1",
+          "interpretation": "車の機能が失われて止まる",
+          "gloss": "故障する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1b/1",
+          "fingerprint": "b96f117e86025467b9120cbc45a82492c8e03c7ec3e8cfee67f6f3772b6eece8",
+          "core": "c1",
+          "interpretation": "情報のやり取りが途絶える",
+          "gloss": "機能しなくなる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1c/1",
+          "fingerprint": "db155c8fca40ef14f46255b4a87a3f48c83bbe845682f743951e515f685bc92b",
+          "core": "c1",
+          "interpretation": "無理が重なり健康を保てなくなる",
+          "gloss": "体を壊す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1d/1",
+          "fingerprint": "1a7ada2e8e7a674d3998945a244aff89a04966978f7292287e50e933c646f8d8",
+          "core": "c1",
+          "interpretation": "感情を抑える力が崩れる",
+          "gloss": "泣き出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1e/1",
+          "fingerprint": "255f28fa781b165e1c2ba117772dd2b6f25eb4efcf377fd8f4459bbe0f8dc35e",
+          "core": "c1",
+          "interpretation": "買うまいという決意が崩れる",
+          "gloss": "ついに折れる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/3a/1",
+          "fingerprint": "1c4c5e6f1f0db450f1cb228abeb537769f91ace5465ce4973ce50852f6c8890f",
+          "core": "c1",
+          "interpretation": "全体がいくつかの群に分かれる",
+          "gloss": "分類できる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/3b/1",
+          "fingerprint": "7d6a58defaa60fd53198df7008f77c9a1b63180a5d15fe9e3470230ed0b9778f",
+          "core": "c1",
+          "interpretation": "素材の結びつきが自然にほどける",
+          "gloss": "分解する",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1607",
+      "headword": "collapse",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/collapse",
+        "https://www.merriam-webster.com/dictionary/collapse"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "支えを失い崩れる",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 col-",
+                "meaning": "一緒に"
+              },
+              {
+                "form": "labi",
+                "meaning": "滑り落ちる"
+              }
+            ],
+            "meaning": "一緒に崩れ落ちる"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "731e7f938d27e3d1f060404b117f8fea703665a957b0c1afbf6b9fa3030568c0",
+          "core": "c1",
+          "interpretation": "外から押され形を保てなくなる",
+          "gloss": "ぺしゃんこになる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "702661655044f0b65082892914dc636fa005b76957cb043a9145bf10b0413f2f",
+          "core": "c1",
+          "interpretation": "動力を失い全体が止まる",
+          "gloss": "機能停止する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3/1",
+          "fingerprint": "106e8a116ebeba2dce8424d9b0b2b2e335c4342edd4889f20d782a81038b0712",
+          "core": "c1",
+          "interpretation": "重さを支えきれず落ちる",
+          "gloss": "崩れ落ちる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/4/1",
+          "fingerprint": "42a3a60e44dc1e95a7324238d4769823285478916d68aa1572943c118db55dc4",
+          "core": "c1",
+          "interpretation": "需要を支えていた勢いが消える",
+          "gloss": "急落する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/5/1",
+          "fingerprint": "46cafa0ec997e321de7f00f4449e96b1b59c1f14f50727b7c9020f2859f8e0ce",
+          "core": "c1",
+          "interpretation": "感情を支えきれず涙があふれる",
+          "gloss": "泣き崩れる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/5/2",
+          "fingerprint": "927b16e5e1ee2907b2d6155da8ce68505d78809bf47204ad192b8a32b5efee1b",
+          "core": "c1",
+          "interpretation": "体を支える力が尽きる",
+          "gloss": "倒れる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/6/1",
+          "fingerprint": "6a36279a2331b3691b7594d59fbae04f0ce934647e1b7f94e41aafb388496d7c",
+          "core": "c1",
+          "interpretation": "広げた骨組みが小さくまとまる",
+          "gloss": "折り畳める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "4e997c314ead60377f10daebae1abe8f04ec58c34cdbdb95ec91555cae9697b6",
+          "core": "c1",
+          "interpretation": "骨組みを縮めて小さくする",
+          "gloss": "畳む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "a4fb272e0e8549153d9f42b8e7fd6196394d56b887730e8f9963defbcfe51269",
+          "core": "c1",
+          "interpretation": "章の区切りをなくして一つにする",
+          "gloss": "統合する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1a/1",
+          "fingerprint": "d9c6cf251bc09424458501f4744706c3a89a9b958c811e01f8d456861e18587f",
+          "core": "c1",
+          "interpretation": "立っていられる限界に達すること",
+          "gloss": "倒れること",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1c/1",
+          "fingerprint": "47d0701b60b28008a4dd5f441026a51c3badaeae97380cb2a871e56ef6deee55",
+          "core": "c1",
+          "interpretation": "肺が膨らみを保てなくなること",
+          "gloss": "虚脱",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "24b3542a54f11be2adbd36e4752276438fe6628e7bebdbab9bd169c0bbee3ae4",
+          "core": "c1",
+          "interpretation": "橋が重さを支えきれず落ちること",
+          "gloss": "崩落",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3/1",
+          "fingerprint": "3539819ad5e5c9d1eb14e24eb3b1ce07aa7f446a9b61423a221470af63df484a",
+          "core": "c1",
+          "interpretation": "事業を維持する力が尽きること",
+          "gloss": "倒産",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4/1",
+          "fingerprint": "f2639a50fa88fe5f0a55be8d151017c2415fc0f0bc5917439eddad7c20255cd5",
+          "core": "c1",
+          "interpretation": "価格の水準が一気に崩れること",
+          "gloss": "暴落",
+          "status": "verified"
+        },
+        {
+          "key": "extra/on the verge of collapse",
+          "fingerprint": "8d9b00dcf1c6d01ff3952f07565287188489e2024daeae4f78acd9dc6bf7e279",
+          "core": "c1",
+          "interpretation": "協議を続ける土台が崩れること",
+          "gloss": "決裂",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}
