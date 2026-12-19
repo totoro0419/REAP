@@ -1,8 +1,8 @@
 # REAP 例文制作進捗
 
 Standard 2300/2300 語。辞書対応 19399、補完 3187、計 22586 組。省略 2025。verified 1708 語、draft 592 語。
-Basic 636/716 語。辞書対応 10780、補完 4451、計 15231 組。省略 1184。verified 313 語、draft 323 語。
-合計 2936 語、37817 組。未制作 80 語。次は Basic 637。
+Basic 716/716 語。辞書対応 11393、補完 4619、計 16012 組。省略 1224。verified 362 語、draft 354 語。
+合計 3016 語、38598 組。未制作 0 語。次は Basic 717。
 JSONから集計。収録済み範囲の構造検査と意味検証は別。全件検査は node scripts/check-examples.mjs data/examples/{main,basic}/*.json --complete
 
 ## 再確認する語義（Standard）
@@ -925,3 +925,34 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - basic:630 sister 3b.especiallyと6a・6bの語域。
 - basic:631 rock 第1項自動詞2、第3項4a(2)と5b単独用法。
 - basic:636 dollar 2aの歴史的呼称と3でマレーシア通貨を直接指す用例。
+- basic:637 garden 名詞2cの固有名例と他動詞1・2の自然さ。
+- basic:639 cross 名詞2a・8・9・11、他動詞5a(2)・5b、形容詞2a・6、前置詞と副詞の使用域。
+- basic:641 weight 他動詞3a・3bのweighとの違いと2bの省略範囲、名詞3aの単位自体の例。
+- basic:645 pound 第1項2dのlira参照先と第2項2の監禁の比喩。
+- basic:646 magazine 名詞2・4bの現代での使用域。
+- basic:647 shape 自動詞1と名詞6の用例・省略範囲。
+- basic:650 smile 他動詞1の結果構文と名詞2の比喩表現。
+- basic:651 communication 名詞2a・3b・3cの自然さと5の使用域。
+- basic:654 herself 3の有力な女性一般と3.especiallyの女主人を区別する地域用例。
+- basic:659 five 6のテニスでの略した得点の呼び方。
+- basic:663 six 3aのチームそのものを指すsixの現代用例。
+- basic:673 breath 4bの呼気による曇り自体と5・6の比喩。
+- basic:674 basically 2の質素に暮らす意味の語域。
+- basic:684 somewhere 名詞の冠詞と形容詞を伴う文体。
+- basic:686 bloody 形容詞1bの歴史的用例と4a・4bの区別。
+- basic:691 dear 第1項2、第2項2、第5項の歴史的使用域と自然さ。
+- basic:694 till 第4項1b・2bの使用域。
+- basic:695 million 3のthe millionの現代での使用域。
+- basic:698 straight 形容詞2c・6、第4項1a・1c・2aの自然さ。
+- basic:699 ought 第4項の品詞なし異綴りの記録方法。
+- basic:701 unless 接続詞2と1の違い、前置詞の使用域。
+- basic:702 cool 形容詞4の厚かましさと6bの音色の用例。
+- basic:703 text 名詞4・9の使用域と2cの楽譜そのものの例。
+- basic:704 fairly 1・5の現代用例と6との曖昧さ。
+- basic:706 noise 名詞6のジャンルと両自動詞の現代語域。
+- basic:707 tea 5の俗語としての使用時期と語を説明する形の例文。
+- basic:708 bag 名詞2a(1)と4a.alsoの範囲、他動詞1・5bの自然さ。
+- basic:710 plus 形容詞2・3c、名詞2・4と前置詞2の自然さ。
+- basic:711 quick 形容詞3と名詞2の品詞区別、形容詞4aの語域。
+- basic:712 lady 5aの爵位別用例と5bの称号、4a・4bの語域。
+- basic:713 copy 自動詞1の複写行為と模倣の違い。
