@@ -1,8 +1,8 @@
 # REAP 例文制作進捗
 
 Standard 2300/2300 語。辞書対応 19399、補完 3187、計 22586 組。省略 2025。verified 1708 語、draft 592 語。
-Basic 214/716 語。辞書対応 4522、補完 2252、計 6774 組。省略 469。verified 112 語、draft 102 語。
-合計 2514 語、29360 組。未制作 502 語。次は Basic 215。
+Basic 218/716 語。辞書対応 4551、補完 2286、計 6837 組。省略 476。verified 114 語、draft 104 語。
+合計 2518 語、29423 組。未制作 498 語。次は Basic 219。
 状態はJSONの集計。全語義の再照合は未完了。構造検査は node scripts/check-examples.mjs data/examples/{main,basic}/*.json （両冊完成時は --complete を追加）。
 
 ## 再確認する語義（Standard）
@@ -704,3 +704,5 @@ Basic 214/716 語。辞書対応 4522、補完 2252、計 6774 組。省略 469�
 - basic:207 program 名詞1と5、動詞3bと3cの自然な用例を再確認
 - basic:211 far 形容詞2a・2bと副詞5の自然な使用域を確認
 - basic:212 today 第3項の形容詞todayの用例・表記と頻度を再確認
+- basic:216 idea 5a・5bの哲学史の言い回しを再確認
+- basic:217 less 形容詞1の品詞と接尾辞2の例が否定可能性を示すか再確認
