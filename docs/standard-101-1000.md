@@ -1,8 +1,8 @@
 # REAP 例文制作進捗
 
 Standard 2300/2300 語。辞書対応 19399、補完 3187、計 22586 組。省略 2025。verified 1708 語、draft 592 語。
-Basic 307/716 語。辞書対応 6197、補完 2933、計 9130 組。省略 667。verified 159 語、draft 148 語。
-合計 2607 語、31716 組。未制作 409 語。次は Basic 308。
+Basic 314/716 語。辞書対応 6312、補完 2980、計 9292 組。省略 678。verified 162 語、draft 152 語。
+合計 2614 語、31878 組。未制作 402 語。次は Basic 315。
 状態はJSONの集計。全語義の再照合は未完了。構造検査は node scripts/check-examples.mjs data/examples/{main,basic}/*.json （両冊完成時は --complete を追加）。
 
 ## 再確認する語義（Standard）
@@ -750,3 +750,7 @@ Basic 307/716 語。辞書対応 6197、補完 2933、計 9130 組。省略 667�
 - basic:304 drive 名詞1b.also、3、vi1a・2b の解釈と自然さを確認。
 - basic:306 type 名詞3・動詞3a/bの省略判断と2bの語法、名詞4aの採否を確認。
 - basic:307 eye 名詞3の慣用性と動詞2の範囲を確認。
+- basic:309 game 名詞1a(5)・(6)、2b、第4項の文体を確認。
+- basic:310 free 9b、11a(1)の範囲と15の現代性、10e/fの文体を確認。
+- basic:313 sale 2a の sale for の頻度、3に競売が明示される場面を確認。
+- basic:314 further 第4項far比較級の参照行の扱いを確認。
