@@ -1,8 +1,8 @@
 # REAP 例文制作進捗
 
-Standard 2300/2300 語。辞書対応 19422、補完 3193、計 22615 組。省略 2010。verified 1852 語、draft 448 語。
+Standard 2300/2300 語。辞書対応 19426、補完 3193、計 22619 組。省略 2006。verified 1887 語、draft 413 語。
 Basic 716/716 語。辞書対応 11407、補完 4618、計 16025 組。省略 1220。verified 385 語、draft 331 語。
-合計 3016 語、38640 組。未制作 0 語。再確認対象 779 語。全件構造検査合格。
+合計 3016 語、38644 組。未制作 0 語。再確認対象 744 語。全件構造検査合格。
 JSONから集計。収録済み範囲の構造検査と意味検証は別。全件検査は node scripts/check-examples.mjs data/examples/{main,basic}/*.json --complete
 
 ## 再確認する語義（Standard）
@@ -115,45 +115,10 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - main:895 wipe 名詞1a・1bの現代の使用域
 - main:897 transfer 他動詞1cの変化用法の自然な構文
 - main:924 proverb 他動詞1の使用域と語法
-- main:956 embarrass 他動詞2a・2b・3の現代での使用域と自然な構文
-- main:958 uneasy 形容詞2と副詞の文体・使用域
-- main:966 respect 名詞4・他動詞3の形式ばった用法の現代での自然さ
 - main:985 total 副詞totalの実例と使用域を再確認
-- main:1000 despite 名詞1〜3bの文語用例、特に3aの行為と前置詞句の区別
-- main:1005 compliment 他動詞2の現代の使用域
-- main:1007 declare 自動詞1の単独用法を再確認
-- main:1009 imply 他動詞3の潜在的に含む用法と2の区別
-- main:1010 recite 自動詞2の学校での使用域
-- main:1011 ray 動詞の文語的用法と名詞1c(1)の採否
-- main:1012 radiation 名詞2aの独立した用例と2bとの区別
-- main:1021 solid 形容詞5c・6b、副詞alsoの語域
-- main:1029 desperate 形容詞6の現代の使用域と4の危険性との区別
-- main:1030 dedicate 形容詞dedicateの文体と現代の使用域
-- main:1031 pain 自動詞1の現代の単独用法
 - main:1032 strain 第1項3c、第2項他動詞3b・自動詞3、第3項2の文体と語法
-- main:1037 pregnant 形容詞5の文語用法の使用域
-- main:1044 chin 他動詞1と自動詞の地域・文体
-- main:1048 organ 第2項の造語要素の省略可否
-- main:1049 vision 名詞2c・3cの区別と他動詞の使用域
-- main:1056 humanity 名詞2b複数形の文学的用法
-- main:1066 proof 名詞7の試験用法と形容詞3の適用範囲
-- main:1067 warranty 名詞2のwarrantとの使用域の違い
-- main:1068 principle 名詞2と3aの区別
-- main:1071 mission 動詞1と2の教会での使用範囲
-- main:1072 project 他動詞1aと3の文体・使用域
-- main:1073 monument 名詞3a(2)と8の文語的用法
-- main:1074 revolution 名詞2b.alsoの時間周期を表す文語用例
-- main:1075 contract 他動詞2a・2b・3cの語法と使用域
-- main:1080 found 第3項の歴史的な賃金表現と第5項の省略可否
-- main:1083 agency 名詞1aの代理業務を表す構文
-- main:1084 council 名詞4のcounselとの区別と5cの使用域
-- main:1088 aid 名詞2aのaid表記とaideの頻度、歴史用語3・4の採否
 - main:1093 poll 名詞1・2bと他動詞1a・1bの省略範囲、投票する自動詞の文体
-- main:1095 property 名詞1cの道徳的な美点と1aの性質の使い分け
-- main:1096 fund 他動詞2の省略可否と略語表記
 - main:1097 stock 名詞4d・14a(1)と省略した専門語義を再確認
-- main:1098 labor 他動詞2・3の現代の使用域と自然な目的語
-- main:1100 firm 名詞1の歴史的構文と名詞2の採否
 - main:1106 recruit 他動詞1a(1)・1b・2・3と名詞1の歴史的用例
 - main:1109 constitute 他動詞2a・2c(2)の省略可否と3の語法
 - main:1114 relevant datedの2は古語指定ではないため採用可能な用例を要調査
