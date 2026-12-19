@@ -1,0 +1,468 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:1258",
+      "headword": "fancy",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/fancy",
+        "https://www.merriam-webster.com/dictionary/fancy"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "心に思い描く",
+          "origin": {
+            "parts": [
+              {
+                "form": "ギリシャ語 phantasia",
+                "meaning": "心に浮かぶ像・想像力"
+              }
+            ],
+            "meaning": "想像に浮かぶもの"
+          },
+          "bridge": "fantasy の縮まった形。目の前の事実を超えて思い浮かべる働きを捉える。"
+        },
+        {
+          "id": "c2",
+          "image": "ふと心が向く",
+          "origin": {
+            "parts": [
+              {
+                "form": "英語 fantasy",
+                "meaning": "好み・気まぐれ"
+              }
+            ],
+            "meaning": "心の向くままの好み"
+          },
+          "bridge": "短縮前の語にもあった好みの意味。欲しいという気分から、共通の趣味を持つ人々まで指す。"
+        },
+        {
+          "id": "c3",
+          "image": "凝っていて並外れている",
+          "origin": {
+            "parts": [
+              {
+                "form": "英語 fancy",
+                "meaning": "想像力・好み"
+              }
+            ],
+            "meaning": "趣向を凝らしたもの"
+          },
+          "bridge": "同じ語の形容詞用法。趣向を凝らした装飾や、普通の水準を超えた質や程度に注目する。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "d8480787ab6772359c87797b6231f0cc22c7a81bb9e6476b5b77d5600f4d0f81",
+          "core": "c2",
+          "interpretation": "紅茶に今気が向くかを尋ねて勧める",
+          "gloss": "いかがですか",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "2691bb376ec6561fa95a8700aeac909d8a5cee160cba8cc78a9a27d1971082cf",
+          "core": "c1",
+          "interpretation": "聞き慣れた電車の音がない生活を心に描く",
+          "gloss": "想像する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3a/1",
+          "fingerprint": "e48ec04a2037e7127ee9743f7bb8530f8c4d6cf503f430f37a601280dc0e67b5",
+          "core": "c1",
+          "interpretation": "自分を専門家として思い描き、実力以上に見積もっている",
+          "gloss": "〜のつもりでいる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3b/1",
+          "fingerprint": "dda892c98575d65749204efeed4c32c3de67494a71b9b458c9f6dda6ff775ee1",
+          "core": "c1",
+          "interpretation": "以前会った場面がぼんやり浮かぶ程度の確信で述べる",
+          "gloss": "〜という気がする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4/1",
+          "fingerprint": "2b2e46728a4858e3c20fe982a7f9fb88b86b31f51602ff6a15c40c90a718e17e",
+          "core": "c1",
+          "interpretation": "丘の姿に眠る巨人のイメージを重ねる",
+          "gloss": "〜と見立てる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1a/1",
+          "fingerprint": "a3af595019da97e824dd83ed7bb4c436043df532165e987051687237367709ea",
+          "core": "c2",
+          "interpretation": "take a fancy to で、目に入った赤い帽子に心が引かれ始める",
+          "gloss": "ふと気に入る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b/1",
+          "fingerprint": "5e3b0ea5778aa15bf7de59e198a20a86e443c52a4752cdcf4f13156d4c6e247d",
+          "core": "c2",
+          "interpretation": "have a fancy for の対象が隣の女の子で、恋愛感情を指す",
+          "gloss": "好意を抱く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2a/1",
+          "fingerprint": "9940889fa0470aaadfe4535ea7e2e414e228e442c45decdcdd7ef95fd4569a6d",
+          "core": "c2",
+          "interpretation": "移住に心が向いたものの passing がその短さを示す",
+          "gloss": "気まぐれ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2b/1",
+          "fingerprint": "63fe7c61010148265356004c7d6569f5ff33aa7fd0fccdaf97c5a0af73c31bf0",
+          "core": "c1",
+          "interpretation": "実際は空の家に音楽が満ちる光景を心の中に描く",
+          "gloss": "想像の中",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4a/1",
+          "fingerprint": "b0b84ea48fa3bde20dc784ebc4ddb213d9e16f445d4ad90134ee487ae2af9b9e",
+          "core": "c1",
+          "interpretation": "暗闇で浮かぶイメージを抑えず自由に広げる",
+          "gloss": "空想",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4b/1",
+          "fingerprint": "68427b3aa030540a1ef8bb1713553bb97a77f02b84a055a9b1d825a83bd94ab7",
+          "core": "c1",
+          "interpretation": "水たまりに映る空から、空をのぞく窓という像を作り出す",
+          "gloss": "想像力",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/5/1",
+          "fingerprint": "74d904710ba58dd35cf3beac928d79f4328fd7123e19090808b120c7d4c870bb",
+          "core": "c2",
+          "interpretation": "どの生地に心が引かれるかを選ぶ基準にする",
+          "gloss": "好み",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/6a/1",
+          "fingerprint": "d71d5b65be3af0d82b7fbe24ea23bedc866877534251121774d6d9c9eede0efe",
+          "core": "c2",
+          "interpretation": "犬という共通の対象に心を寄せる人々をまとめて指す",
+          "gloss": "愛好家たち",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/6b/1",
+          "fingerprint": "b0fd120e3aa54db7480dc38822cae40c38fb0969b2468391eb30734fb85a1cdb",
+          "core": "c2",
+          "interpretation": "古いスポーツ欄で the fancy が愛好家の集う特定の競技を指す慣用",
+          "gloss": "ボクシング",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/1/1",
+          "fingerprint": "006c369a43ee24907f3203cec5d660b70c285c3a7e02df17e8d94a72f01311ab",
+          "core": "c1",
+          "interpretation": "子どもが想像を働かせて雲に独創的な名前を作る",
+          "gloss": "奇抜な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/2a(1)/1",
+          "fingerprint": "49988e08dc599f8df1ea8c9ccdb57ae17c1899bf16ebdd1d9e0bbd0df52c05f3",
+          "core": "c3",
+          "interpretation": "招待状の縁に手の込んだ飾りを描く",
+          "gloss": "凝った",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/2a(2)/1",
+          "fingerprint": "f2f9b5cfe02ac933edb1de518d9fea54fdd3d76f03a6a39eeda1ab552a7230ac",
+          "core": "c3",
+          "interpretation": "食事のために貯金が要るほど上等な店をいう",
+          "gloss": "高級な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/2b(1)/1",
+          "fingerprint": "e4121e3521faeb00aeba119c6c5b3c5c7f58779231a08b9f8f714c37f86c9af0",
+          "core": "c3",
+          "interpretation": "とりわけ良質なリンゴに付く等級の名称として使う",
+          "gloss": "特選の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/2b(2)/1",
+          "fingerprint": "d983e7fa89c1db824648c73ef8c49c14867b29c63b4b857d8265f3edaee0e104",
+          "core": "c3",
+          "interpretation": "新人に普通期待する水準を成績が大きく上回る",
+          "gloss": "立派な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/2c/1",
+          "fingerprint": "58696d50473fdb179d0534cbd67775317524f4bdc8c966f148f91b3dc94b26c1",
+          "core": "c3",
+          "interpretation": "足の羽毛のような特徴を楽しむために飼育される品種をいう",
+          "gloss": "観賞用の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/3/1",
+          "fingerprint": "630e8199b56f0ec52c2ca54b7e2a912c23fa7763948af82557182116a12b8632",
+          "core": "c1",
+          "interpretation": "実在の人物と対照的に妖精の国は心の中で作り上げたものだ",
+          "gloss": "空想で描いた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/4a/1",
+          "fingerprint": "014ef3204901846fc65daa7c46ca5e916dbecfe4f41dd63978297e0b775ce582",
+          "core": "c3",
+          "interpretation": "fancy shop で、装いに趣向を添えるリボンなどを売る店をいう",
+          "gloss": "服飾雑貨を扱う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/4b/1",
+          "fingerprint": "e379319a927a7372f48789cb8168babfcbe0ae3b21751472ed827010f5bb7713",
+          "core": "c3",
+          "interpretation": "珍しい切手に支払う額が普通の相場を大きく超える",
+          "gloss": "法外に高い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/5/1",
+          "fingerprint": "5382a9516d00ef4b9fec4e4602e69870356cc01395fcbd84639b5f1c6299b69e",
+          "core": "c3",
+          "interpretation": "守備をかわす足さばきに一段上の技が光る",
+          "gloss": "技巧を凝らした",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/6/1",
+          "fingerprint": "2a0eba9355f3acb0cea63e390305ccea4db8b0879f410c5e613ca424046baf2e",
+          "core": "c3",
+          "interpretation": "花びらに異なる色の筋が入り、凝った模様を見せる",
+          "gloss": "絞り咲きの",
+          "status": "verified"
+        },
+        {
+          "key": "extra/fancy doing",
+          "fingerprint": "fbb230f831ff7fcdbcb25d22d2e393f1eba0d344651dadbf1c8a2f18c8bbf675",
+          "core": "c2",
+          "interpretation": "動名詞を続け、昼食後の散歩に気が向くか尋ねる",
+          "gloss": "〜したい気分だ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/fancy someone",
+          "fingerprint": "27842af5bd86a15024a54b5009d7a861606f7e2d3b8fdc6b8712704e2baaad89",
+          "core": "c2",
+          "interpretation": "人を直接目的語にして、その人に恋心を寄せていることを表す",
+          "gloss": "恋愛相手として好きだ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/Fancy meeting you here!",
+          "fingerprint": "a87576b3088b2eed26d63fb88174608225f2533682764905c64bfb3c0467ea5f",
+          "core": "c1",
+          "interpretation": "Fancy に動名詞を続け、ここで会うなど想像できたかと驚きを表す",
+          "gloss": "まさか〜とは",
+          "status": "verified"
+        },
+        {
+          "key": "extra/take someone's fancy",
+          "fingerprint": "8e357c98603c04487b655cdbc57a9b2d7bc29bcf1e6a6bdf317c0b6223e3bf94",
+          "core": "c2",
+          "interpretation": "商品が主語となり、見る人の好みを捉えて心を引く",
+          "gloss": "気に入る",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1259",
+      "headword": "rational",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/rational",
+        "https://www.merriam-webster.com/dictionary/rational"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "筋道を立てて考える",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 ratio",
+                "meaning": "計算・理性"
+              },
+              {
+                "form": "-alis",
+                "meaning": "〜に関する"
+              }
+            ],
+            "meaning": "理性に基づく"
+          },
+          "bridge": "根拠をたどって判断する力と、その力にかなう考えを表す。"
+        },
+        {
+          "id": "c2",
+          "image": "比の形で表せる",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 ratio",
+                "meaning": "計算・比"
+              },
+              {
+                "form": "-alis",
+                "meaning": "〜に関する"
+              }
+            ],
+            "meaning": "比に関する"
+          },
+          "bridge": "数学では二つの数や式の比として書けるかに注目する。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "afa7bd8578093168d07bc28c7e08e86c6a04ce3fb600772299f27b4eed0e8530",
+          "core": "c1",
+          "interpretation": "人間のように筋道を立てて判断する能力を備えている",
+          "gloss": "理性のある",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "31e60c9e28270e16c9a33b436e5bb4d8bb1d76d0d8c5525b8716b022c5223c43",
+          "core": "c1",
+          "interpretation": "物音が生じた理由を無理なく説明できる",
+          "gloss": "筋の通った",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "0399d236d5fd454bb35cf176c34955c81ca703929d22cf6594badeec31b5e36a",
+          "core": "c2",
+          "interpretation": "x の多項式どうしの比という形では平方根の関数を表せない",
+          "gloss": "有理関数の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3/1",
+          "fingerprint": "73b10956b7e3e9e7f1258ec4bc4c42bbdc29e05612e1ec8f4f06eed08aa4d435",
+          "core": "c2",
+          "interpretation": "分母を0以外とした整数どうしの比で書けることをいう",
+          "gloss": "有理数の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/—/1",
+          "fingerprint": "84f8c1837f545ff2b8e4c37411d63b5f64929f13c08b70da36c44b017e715749",
+          "core": "c1",
+          "interpretation": "the を付け、理性で筋道を立てられるものを一括して指す",
+          "gloss": "合理的なもの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/—/2",
+          "fingerprint": "f75ece2cdae39fb09c08c89edf8ac5a403c8a87ae1e805b028b1c391d2aabd24",
+          "core": "c2",
+          "interpretation": "整数の比で書ける数そのものを数えられる名詞として扱う",
+          "gloss": "有理数",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1260",
+      "headword": "magnificent",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/magnificent",
+        "https://www.merriam-webster.com/dictionary/magnificent"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "圧倒されるほど見事な",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 magnus",
+                "meaning": "大きい"
+              },
+              {
+                "form": "facere",
+                "meaning": "なす"
+              }
+            ],
+            "meaning": "偉大なことをなす"
+          },
+          "bridge": "人の偉業にも、見る人を圧倒する豪華さや美しさにも大きさを感じ取る。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1/1",
+          "fingerprint": "18752c48c2c181fdc1e825ebfdb5c5c4eaebd8743d3f1050dd8cced4a2f8d448",
+          "core": "c1",
+          "interpretation": "君主の偉大さをたたえる異名として人名の後に置かれる",
+          "gloss": "壮麗帝",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "58111295a86537e19fc9945aad13761859b95dc291f73e786c71cbd4f7e8cd18",
+          "core": "c1",
+          "interpretation": "王の行列が規模や華やかさで客を圧倒する",
+          "gloss": "豪華な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3/1",
+          "fingerprint": "2e8d9ac734ee201b1c825c39b7d5c35e35eaa70e2d64d13d0f51bb643c68e9e1",
+          "core": "c1",
+          "interpretation": "金箔の天井を備えた宮殿の堂々とした美しさが際立つ",
+          "gloss": "壮麗な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3.broadly/1",
+          "fingerprint": "9678e4db3e407561a8cf2db8ec7e5fccfa57d84c92a7c0f0f0e9a41592fe16b6",
+          "core": "c1",
+          "interpretation": "テントから見渡す湾の景色に思わず見とれる",
+          "gloss": "素晴らしい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4/1",
+          "fingerprint": "2a8802b3f0f6e1fc7918474772de373475db3bbf95023c7081be1b107c23b80c",
+          "core": "c1",
+          "interpretation": "皆が黙る中で発言した勇気の大きさに敬意を示す",
+          "gloss": "実に立派な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5/1",
+          "fingerprint": "dd675931c69b7d23d545653a1ce104d06a8333d608b2bad6ac7d7a8816faae5f",
+          "core": "c1",
+          "interpretation": "終了間際にシュートを止めた技のすばらしさをたたえる",
+          "gloss": "見事な",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}
