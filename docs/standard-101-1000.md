@@ -1,8 +1,8 @@
 # REAP 例文制作進捗
 
 Standard 2300/2300 語。辞書対応 19399、補完 3187、計 22586 組。省略 2025。verified 1708 語、draft 592 語。
-Basic 335/716 語。辞書対応 6648、補完 3105、計 9753 組。省略 726。verified 169 語、draft 166 語。
-合計 2635 語、32339 組。未制作 381 語。次は Basic 336。
+Basic 345/716 語。辞書対応 6794、補完 3158、計 9952 組。省略 741。verified 174 語、draft 171 語。
+合計 2645 語、32538 組。未制作 371 語。次は Basic 346。
 状態はJSONの集計。全語義の再照合は未完了。構造検査は node scripts/check-examples.mjs data/examples/{main,basic}/*.json （両冊完成時は --complete を追加）。
 
 ## 再確認する語義（Standard）
@@ -768,3 +768,8 @@ Basic 335/716 語。辞書対応 6648、補完 3105、計 9753 組。省略 726�
 - basic:328 near 副詞3、形容詞4・5・6bの現代性を確認。
 - basic:331 situation 名詞3aは歴史的文体での採否を確認。
 - basic:332 activity 4の作用と1の活動の区別、6の組織単位の採否。
+- basic:339 design 動詞2bの補文の現代性、名詞1a・2・3aの語域を確認。
+- basic:342 sometimes 参照先 sometime 形容詞1の former も sometimes に使えるか確認。
+- basic:343 carry vi1の単独用法、vt12・17a・19b・20、名詞1の自然さと採否を確認。
+- basic:344 father 動詞3、vi、名詞3bの現代性と語義境界を再確認。
+- basic:345 decision 名詞4aの勝利一般と判定勝ちの用例の区別。
