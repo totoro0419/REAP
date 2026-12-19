@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–2270 保存済み。次は 2271。残り 30 語。Basic 0/716。未制作計 746 語。
-Standard 全保存分の辞書対応 19267、補完 3163、計 22430 組。省略 2017。verified 1681 語、draft 589 語。
+Standard 1–2280 保存済み。次は 2281。残り 20 語。Basic 0/716。未制作計 736 語。
+Standard 全保存分の辞書対応 19290、補完 3173、計 22463 組。省略 2019。verified 1690 語、draft 590 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -596,3 +596,4 @@ Standard 全保存分の辞書対応 19267、補完 3163、計 22430 組。省�
 - 2258 preoccupied 2bで物理的な場所が先に占有された意味の現代用例を確認。
 - 2268 affluent 形容詞2と名詞1の現代での文体、名詞2の集合用法の対応を再確認。
 - 2270 eminent 3の物理的突出を表す専門用法の採否を再確認。
+- 2280 detrimental 第2項名詞の複数形・現代用例を確認。
