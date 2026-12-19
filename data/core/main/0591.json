@@ -1,0 +1,713 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:591",
+      "headword": "deal",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/deal",
+        "https://www.merriam-webster.com/dictionary/deal"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "分けて渡す・割り当てられた分",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 dæl ／ dælan",
+                "meaning": "取り分／分配する"
+              }
+            ],
+            "meaning": "全体の中の一部分・分け与える"
+          },
+          "bridge": "分ける動作のほか、分けた量や一巡分にも注目する。"
+        },
+        {
+          "id": "c2",
+          "image": "相手や物事と関わる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 dælan",
+                "meaning": "分け合う・関わる"
+              }
+            ],
+            "meaning": "人と分け合い、関わりを持つ"
+          },
+          "bridge": "相手とのやり取りから、取引や合意、問題に向き合うことを捉える。"
+        },
+        {
+          "id": "c3",
+          "image": "針葉樹の板材",
+          "origin": {
+            "parts": [
+              {
+                "form": "中低ドイツ語 dele",
+                "meaning": "板"
+              }
+            ],
+            "meaning": "製材した板"
+          },
+          "bridge": "分ける意味とは別の語源で、板そのものにも材料にも使う。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "aa577d6a913351cd6f4d1b6b0fa8b0c84121ec7858795af0c4ba6b856b03ba73",
+          "core": "c2",
+          "interpretation": "章の中で取り上げて論じる対象を with が示す",
+          "gloss": "扱う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2a/1",
+          "fingerprint": "a4a8848649878c3f3c8ce5704fcedbe81d6567f106cfeb1e7e1ec4904e92daa6",
+          "core": "c2",
+          "interpretation": "待とうとしない客にどう接してやり取りを進めるかを問う",
+          "gloss": "対応する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2b/1",
+          "fingerprint": "19727cd7939343c70507857a37d87108651d9e6b71fdea5e56e4abc434787e99",
+          "core": "c2",
+          "interpretation": "父を失った現実にどう折り合いをつけるかを身につけている",
+          "gloss": "向き合う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3/1",
+          "fingerprint": "ab4cf62b72c8e642a723979646da6f8cd8f0e7ff3a90603979d615c48e28a172",
+          "core": "c1",
+          "interpretation": "手札を各人に分ける役を交代でする",
+          "gloss": "カードを配る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/4a/1",
+          "fingerprint": "a3854a3e891e4de7faca6e61f98bddce26c05519621200e88647ad6b28d3f0d2",
+          "core": "c2",
+          "interpretation": "in の先の珍しい古書を普段から取引の対象とする",
+          "gloss": "商う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/4b/1",
+          "fingerprint": "197e2a2794456fed9602f47ec609772ee1b1a36629c2ce54b6841d71132c19a2",
+          "core": "c2",
+          "interpretation": "with で仲介を挟まずにやり取りする相手を示す",
+          "gloss": "取引する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "c5f08696625c2ea75127e4514eb69475526f27b9a56e14c7c1d18e6d1c7814b0",
+          "core": "c1",
+          "interpretation": "カードを裏向きのまま一人分ずつに分けて渡した",
+          "gloss": "五枚ずつ配った",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "b98dc4a599ddb21d1413b730e9bf9feaa3df5333594d3e74f13c48a1a074c2c4",
+          "core": "c1",
+          "interpretation": "out で画材を全員の手に行き渡らせる",
+          "gloss": "分配した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "7cc8ea5167af3ef04c8e0e7ef9414972019193edc87fa4153551b19d5d359696",
+          "core": "c1",
+          "interpretation": "悪い影響を一撃に見立て、それを受けたのが地元経済だと示す",
+          "gloss": "打撃を与えた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3a/1",
+          "fingerprint": "df6e23d3cfdc4f8e80f0d3d74fd938c4140ea9be4a515d845928f854af79ecbe",
+          "core": "c2",
+          "interpretation": "現代美術の作品を目的語にして商取引の対象を示す",
+          "gloss": "売買する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3b/1",
+          "fingerprint": "21c5a4be7251c7213bc809d4a7b7b041f1206dae1c06fa342407d7cdaedb5e82",
+          "core": "c2",
+          "interpretation": "球団間の取引でエースを相手球団に移した",
+          "gloss": "トレードした",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1a/1",
+          "fingerprint": "5bb02e2004e74177a2ee0f6d07f604d12ce326462df6554bb838ec288a104270",
+          "core": "c2",
+          "interpretation": "土地をめぐって双方が進めていた売買の話をいう",
+          "gloss": "土地取引",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b/1",
+          "fingerprint": "99726812bd3bf1e4548e3b5db98714aeda4d71ff7d53ad3be81eec8d0fc14758",
+          "core": "c2",
+          "interpretation": "監督と映画会社が取り決めた条件を書面にして署名した",
+          "gloss": "契約",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1c/1",
+          "fingerprint": "1234e30bda4009be9012b12abb96f82153cd01c1c6fd11e02bf3d1c0b15de56c",
+          "core": "c2",
+          "interpretation": "取引の条件が買い手にとってとても有利だった",
+          "gloss": "お得な買い物",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "8674374dbb5dd6ac44ec6ca912e871a5fa015ddaf0de6debb1eb4bc32a4056a0",
+          "core": "c2",
+          "interpretation": "家事をどう分担するか二人で合意していた内容を示す",
+          "gloss": "約束",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3/1",
+          "fingerprint": "4e9526c654357a50cefa7e98b033bde1164cdf69c9e7e3b8c89b8111a017a83c",
+          "core": "c2",
+          "interpretation": "a raw deal で小規模校に一方的に不利な条件が課されたと表す",
+          "gloss": "不公平な扱い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4/1",
+          "fingerprint": "436f0bc8dd5ef203af89bf6029a5e061cb716436ae8e37fe787493dd676c27a7",
+          "core": "c2",
+          "interpretation": "What's the deal with ...? で目の前の事態にどんな背景があるかを尋ねる",
+          "gloss": "どういう事情か",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/5/1",
+          "fingerprint": "88e32ee7b358f8a4827e6a181131eb39faa0fa8cf75f3f8de1ecc8267949ac64",
+          "core": "c2",
+          "interpretation": "the real deal は実際に期待どおりの実力がある人や物をいう決まり文句",
+          "gloss": "本物",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/6/1",
+          "fingerprint": "3248ec544daacf9ffa9ecbb436a5b26a86aa57eb9dafb5b7a39ad3f8dcf6a513",
+          "core": "c2",
+          "interpretation": "結婚式という一件をくだけた言い方でまとめて指す",
+          "gloss": "催し",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/7/1",
+          "fingerprint": "2045c87c02bfd3438d5ac7989048711326c4f367485276e1d23c4d83d12753dc",
+          "core": "c2",
+          "interpretation": "航空券と宿泊を一回の取引にまとめたもの",
+          "gloss": "セット商品",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/1/1",
+          "fingerprint": "d0e3db3d5375ea390d0c49f6952a1d13b9e6de620e27fb170a02e2fb4d0a9dff",
+          "core": "c1",
+          "interpretation": "時間の量を一まとまりで捉え、great でその大きさを示す",
+          "gloss": "非常に多くの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/2a/1",
+          "fingerprint": "43a55d18c74889c749134028e21ab9d2f74feac227abe61d30ef699773a3a66f",
+          "core": "c1",
+          "interpretation": "一回分のカードを分ける役目が誰に回ったかを尋ねる",
+          "gloss": "配る番",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/2b/1",
+          "fingerprint": "db5be1d73fc034949588941068c2741a1b21f25a464365be0ad3fdf156bcfc81",
+          "core": "c1",
+          "interpretation": "一度カードを配ってからのプレーをひと区切りとして数える",
+          "gloss": "一回の勝負",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/1/1",
+          "fingerprint": "be97b4e2d3f4cc8cfdd5960decb7ffa41efb8a09a35ed11326b3e7f442004b08",
+          "core": "c3",
+          "interpretation": "切り分ける前の木の板を一枚と数える",
+          "gloss": "板一枚",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/2/1",
+          "fingerprint": "1643092fcef30c6b8831c78ac51aade8138fb54869c48722faefd9dc3df6f49d",
+          "core": "c3",
+          "interpretation": "テーブルに使った木材を量として捉える",
+          "gloss": "針葉樹材",
+          "status": "verified"
+        },
+        {
+          "key": "extra/a good deal better",
+          "fingerprint": "c62f39a18e04f9e955f1d11b040ac9b69e58e967b8305ef9b46590c67c4dc545",
+          "core": "c1",
+          "interpretation": "a good deal で一晩寝た後の改善の幅が大きいと示す",
+          "gloss": "かなり",
+          "status": "verified"
+        },
+        {
+          "key": "extra/no big deal",
+          "fingerprint": "447b2e45a4c1006c635eb59b18bf0668724c42d1f827a0483cfdcb3ad9193760",
+          "core": "c2",
+          "interpretation": "数分の遅刻を大きく扱うほどの一件ではないと伝える",
+          "gloss": "たいしたことではない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/strike a deal",
+          "fingerprint": "20cf4b472fb772d095d28f44a281e8da2261f8679577d20f0ad5d99b008f6d10",
+          "core": "c2",
+          "interpretation": "strike a deal で交渉の末に双方の条件がまとまったと表す",
+          "gloss": "合意に達した",
+          "status": "verified"
+        },
+        {
+          "key": "extra/deal with it",
+          "fingerprint": "23e276f19ae698fb18f9f147b023a1a102f5b52900b9665ae62d2a781b277ded",
+          "core": "c2",
+          "interpretation": "運休という変えられない状況を引き受けて対応する",
+          "gloss": "対処する",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:592",
+      "headword": "handle",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/handle",
+        "https://www.merriam-webster.com/dictionary/handle"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "手でつかんで扱う",
+          "origin": {
+            "parts": [
+              {
+                "form": "hand",
+                "meaning": "手"
+              },
+              {
+                "form": "-el",
+                "meaning": "道具"
+              }
+            ],
+            "meaning": "手でつかむための部分"
+          },
+          "bridge": "手をかけるところから、物を動かすことや、仕事を自分の手で処理することへ広げる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "2a753dcad87fc24ef30de00e986a7d60d862068ff69aa166b6dd47bd8f3ad026",
+          "core": "c1",
+          "interpretation": "スーツケースを持ち上げるときに握る部分が外れた",
+          "gloss": "取っ手",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "400ba5166abe90987941280097c695642a5df2846c811bcef2af033d275459d7",
+          "core": "c1",
+          "interpretation": "星の並びをひしゃくに見立てたときの手で持つ部分",
+          "gloss": "柄",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "3ee02d00d878fd93f36796c5caebc5cba768969cbd930b734fd95aca8365474f",
+          "core": "c1",
+          "interpretation": "名前の前に付いて人を呼ぶときの手掛かりになる称号",
+          "gloss": "敬称",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/1",
+          "fingerprint": "7e535854e1b619e7653ce4098d56c88fdd1127fc95cc9c3f34628b39a35635c3",
+          "core": "c1",
+          "interpretation": "掲示板で本人を識別し呼びかけるための名前をいう",
+          "gloss": "ユーザー名",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b.also/1",
+          "fingerprint": "4772f8a09dfe687c4781d671374a5b5d3b55723c15b54697a66263375d8fc0b2",
+          "core": "c1",
+          "interpretation": "仲間が子どもの頃から呼び名として使っている名前を指す",
+          "gloss": "あだ名",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "d505c758175e4fc943cf7f8801c208b062aaa64a40c0c81cad400372ed4ddf58",
+          "core": "c1",
+          "interpretation": "布を実際に手に取ったときの柔らかな感触をいう",
+          "gloss": "手触り",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5/1",
+          "fingerprint": "ff44f1c7f2f9146fda68bb76a1e5d3f7637dd01cfc7edb73519a1dc50a260ef6",
+          "core": "c1",
+          "interpretation": "競馬場で取り扱われた金額全体をまとめて指す",
+          "gloss": "総取扱額",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6/1",
+          "fingerprint": "104567e49f42589166159c3c54469d7c739b16927ddd9324de5816b82b67b45a",
+          "core": "c1",
+          "interpretation": "取っ手をつかむように新しい整理法を使いこなす糸口を得る",
+          "gloss": "要領をつかむ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1a/1",
+          "fingerprint": "e139d00f764e25eee462b584fedddfb57adab90c770404f0b29452d64f2ea329",
+          "core": "c1",
+          "interpretation": "重さを確かめるために複製品に直接手を触れる",
+          "gloss": "手に取る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1b/1",
+          "fingerprint": "9560e17a9fd422e086b9f91866d5a4be8fbe9662eebba1782899a82a1529a1f8",
+          "core": "c1",
+          "interpretation": "重い機材を片手で支えながら使いこなす",
+          "gloss": "操作する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2a/1",
+          "fingerprint": "4c6e7c2a7b5893bfde52a249b074f65b20b8dd70f4e9263e70ecff5772c5c4f6",
+          "core": "c1",
+          "interpretation": "悲しみを映画の中でどう表現するかに注目する",
+          "gloss": "題材として扱う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2b/1",
+          "fingerprint": "f49d2d73da5a26479106215eab9a3f90fce7d9f76a2db4ae268a549f568a388d",
+          "core": "c1",
+          "interpretation": "事業のうちお金に関わる仕事を引き受けて処理する",
+          "gloss": "担当する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2c/1",
+          "fingerprint": "26806f1da5d51f711aa4ec3c1a9ee671552a6637a3577738e22e7c623aa7786c",
+          "core": "c1",
+          "interpretation": "若い選手の練習や試合の面倒を見る",
+          "gloss": "指導する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2d/1",
+          "fingerprint": "2f4d420dfd343331ccc33e7386538dc835c200264ee637fd6765007d3dfbcda4",
+          "core": "c1",
+          "interpretation": "もう一晩眠れない状況を自分の力で乗り切れるかを表す",
+          "gloss": "耐えられる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3/1",
+          "fingerprint": "c887a0c9dc3e554568732410a5bdadfffcf69b71f9a2412f9715f0ef0d79a7f4",
+          "core": "c1",
+          "interpretation": "機械が次々と受け取る要求をさばく",
+          "gloss": "処理する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/4/1",
+          "fingerprint": "9665a581b3d69870a29ed5422d1b6947fd273d555ea37251dcbc04e39ca13792",
+          "core": "c1",
+          "interpretation": "店が売り物として扱う範囲を地元製の家具に絞っている",
+          "gloss": "取り扱う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/—/1",
+          "fingerprint": "29c4dac034bcd50bb9d6bcec9d795eda298c4be5c2d89b4b5185fcb7ddd57145",
+          "core": "c1",
+          "interpretation": "車を主語にしてぬれた路面での運転のしやすさを問う",
+          "gloss": "操作に反応する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/handle with care",
+          "fingerprint": "5ad50d7d978fe2fb28f523544dd43160dff844ed47a2d6e1f8a30468ba1263f0",
+          "core": "c1",
+          "interpretation": "荷物に手をかけて動かすときに慎重さを求める",
+          "gloss": "取り扱い注意",
+          "status": "verified"
+        },
+        {
+          "key": "extra/fly off the handle",
+          "fingerprint": "e68f123545fead5a97505d1712b6a43d8fa34fee21891c6a299ac244b7d78735",
+          "core": "c1",
+          "interpretation": "fly off the handle は急に自制を失って怒り出す決まり文句",
+          "gloss": "かっとなった",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:593",
+      "headword": "treat",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/treat",
+        "https://www.merriam-webster.com/dictionary/treat"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "対象に応じて手をかける",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 tractare",
+                "meaning": "手で扱う・対処する"
+              }
+            ],
+            "meaning": "物事を扱い、人に接する"
+          },
+          "bridge": "対象にどう接するかが中心。けがなら手当てをし、客なら喜ぶようにもてなす。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "a1e75daa0867ca4332f080396ca95e30c44b432f6e7d3fedad03693825261c40",
+          "core": "c1",
+          "interpretation": "不足の原因を報告書で検討する対象にする",
+          "gloss": "論じる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "145ed3199526272abdb14c32d78ec0482cdfc261831adea0842c0693254623b0",
+          "core": "c1",
+          "interpretation": "画家が街という題材を光と色のぼんやりした重なりとして表現する",
+          "gloss": "描く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1c/1",
+          "fingerprint": "4557497d354c3998c7913a53cb47a9afb01a4c2cf0327e4d1f14b5497e147b57",
+          "core": "c1",
+          "interpretation": "一つ一つの苦情にどんな姿勢で対応するかを seriously が示す",
+          "gloss": "真剣に受け止める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "5cb7bd497fabf9b50ada05dde5a30da5703df211e1b9272303a961bc74228747",
+          "core": "c1",
+          "interpretation": "経験の違いによって指導の態度を変えない",
+          "gloss": "接する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "f0445bfbaeb6518e7b6f7374f0bacb6f385425c6b50b18fa6e788e9b646a65af",
+          "core": "c1",
+          "interpretation": "as 以下でこのメールに正式な依頼という位置付けを与える",
+          "gloss": "〜として扱う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3a/1",
+          "fingerprint": "54130565e1ef8b95e4792dfb78db42d080ae1186a24bba0c5804dc34bb5bb778",
+          "core": "c1",
+          "interpretation": "初給料で食事代を負担し、家族をもてなした",
+          "gloss": "ごちそうした",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3b/1",
+          "fingerprint": "bf0186eed7bbb853052cd4211d141cd93b0b2e9e0178720e3d8067480af6b441",
+          "core": "c1",
+          "interpretation": "to の先に聴衆への思いがけない贈り物となったアンコールを置く",
+          "gloss": "楽しませてくれた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4/1",
+          "fingerprint": "d0b9c85dc7bb01fdcd02fb5a0fc927e7ecce0ccbf5e83adc5b617b4fa0d8c145",
+          "core": "c1",
+          "interpretation": "切り傷に対して必要な医療処置をした",
+          "gloss": "手当てした",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5/1",
+          "fingerprint": "75fb11aa495bd13e45f7b25795f02198b658f862128f9bd7b9d376c9440dfded",
+          "core": "c1",
+          "interpretation": "木材に湿気に耐えられるような処理を施した",
+          "gloss": "加工された",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "53d948a10b7c4e5a5972d0565e43ddeb305772b57054f06d4de3d30747d18b63",
+          "core": "c1",
+          "interpretation": "前回の相手に代わって今日は自分が代金を持つ",
+          "gloss": "おごる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "454a2d624438051f3e87c48c8ca89bdf6440c80f089fd8160309d45e55dd2fe5",
+          "core": "c1",
+          "interpretation": "反乱側を話し合いの相手として条件を調整する",
+          "gloss": "交渉する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3/1",
+          "fingerprint": "27af90e767d161ed25d9f6b20cd953c52931153d1f1488fe5e8cb740d77dec97",
+          "core": "c1",
+          "interpretation": "古い言い方の treat of で章が取り上げる話題を示す",
+          "gloss": "〜について述べる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1a/1",
+          "fingerprint": "7d1d34c4109ddb3ca4ea9b323577a7c2d046763f210faa7c96ac5a2d2a74ff7a",
+          "core": "c1",
+          "interpretation": "相手をもてなすために自分が代金を負担すると伝える",
+          "gloss": "私のおごり",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b/1",
+          "fingerprint": "7f4571bc2ec129922045a01d152e781ecbb69adb2d0950313652d65b2bc5b435",
+          "core": "c1",
+          "interpretation": "子どもたちをもてなすために用意した催しをいう",
+          "gloss": "お楽しみ会",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "d251fb1a7fef2dacb716f57e655686f227eb232f1c7e6e22ef7a6f67b223c6d5",
+          "core": "c1",
+          "interpretation": "歌声を直接聞けた体験そのものを特別な贈り物のように感じている",
+          "gloss": "格別の喜び",
+          "status": "verified"
+        },
+        {
+          "key": "extra/treat oneself to",
+          "fingerprint": "136e54ae4f701f511e0a94f286f17994a8545a62ed5248215fb77c177b3cb6bd",
+          "core": "c1",
+          "interpretation": "myself で自分をもてなす側と受ける側が同じになり、品物を to で示す",
+          "gloss": "自分へのご褒美に買った",
+          "status": "verified"
+        },
+        {
+          "key": "extra/treat someone for",
+          "fingerprint": "482e8dea241258c315bb2413c632a12c790d7d9641fda449a33dc67b3d5db00e",
+          "core": "c1",
+          "interpretation": "手当てを受けた人を主語にし、for 以下でその対象のけがを示す",
+          "gloss": "治療を受けた",
+          "status": "verified"
+        },
+        {
+          "key": "extra/treat someone like",
+          "fingerprint": "95375a48a8c619b31740cde6ea0a77e378ec28735859aed7e03a41af622d9130",
+          "core": "c1",
+          "interpretation": "私への接し方を家族の一員への態度と重ねる",
+          "gloss": "家族のように接した",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:594",
+      "headword": "clue",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/clue",
+        "https://www.merriam-webster.com/dictionary/clue"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "たどれば答えにつながる糸口",
+          "origin": {
+            "parts": [
+              {
+                "form": "中英語 clewe",
+                "meaning": "糸の玉"
+              }
+            ],
+            "meaning": "ひと玉の糸"
+          },
+          "bridge": "迷路で糸をたどるように、わずかな情報を頼りに未知の答えへ近づく。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "d8c87bd858ba6f912a0a03240d661d940ed798e2c01d24da37c9f207004e50f2",
+          "core": "c1",
+          "interpretation": "泥の足跡をたどることで犬の居場所を絞り込める",
+          "gloss": "手掛かり",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "f2b1e127abda72264e8a7873f033dbda3eb60b7b07d7fc4a1ca34e698c323c1f",
+          "core": "c1",
+          "interpretation": "仕組みを理解する糸口が一つもないと表す",
+          "gloss": "見当もつかない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1/1",
+          "fingerprint": "6bcb599bd3040f4b1fe200e440b567bf69ecbf44f4f417ec17afb5100ff26d38",
+          "core": "c1",
+          "interpretation": "かすかなにおいが糸口となり、最近の修理を察した",
+          "gloss": "気付かせた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "e56923196e8bf6bd8067182446e89c2dcbc64a9633ca9866e4b9645cbbbe05a0",
+          "core": "c1",
+          "interpretation": "clue 人 in on で会議の流れをつかむのに必要な情報を人に伝える",
+          "gloss": "事情を教える",
+          "status": "verified"
+        },
+        {
+          "key": "extra/crossword clue",
+          "fingerprint": "458390ecc926904af82c17c4b98e6bb92b8db6b4f62aef1e296b3eb6b51538d4",
+          "core": "c1",
+          "interpretation": "マスに入れる語を導くために示された短い手掛かりを指す",
+          "gloss": "ヒント",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}
