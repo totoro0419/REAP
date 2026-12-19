@@ -1,0 +1,591 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:1391",
+      "headword": "barely",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/barely",
+        "https://www.merriam-webster.com/dictionary/barely"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "余裕がほとんどない境目",
+          "origin": {
+            "parts": [
+              {
+                "form": "bare",
+                "meaning": "最低限の・むき出しの"
+              },
+              {
+                "form": "-ly",
+                "meaning": "〜の状態で"
+              }
+            ],
+            "meaning": "余分がない状態で"
+          },
+          "bridge": "成立する最低線にどうにか届く見方と、ほぼゼロに近い見方がある。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adverb/1/1",
+          "fingerprint": "0ce88b52e6b0602484db01f12519302a26949840a25bfdc6ca3ff4a71ab1e10b",
+          "core": "c1",
+          "interpretation": "家具と呼べるものがベッドと椅子の最低限しかない",
+          "gloss": "ほとんど〜ない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2/1",
+          "fingerprint": "eea42a22065ea626f4d27e0c6837687f32778b769c258581817bf9003b7c51c4",
+          "core": "c1",
+          "interpretation": "乗り遅れる寸前だったが最終バスには間に合った",
+          "gloss": "ぎりぎりで",
+          "status": "verified"
+        },
+        {
+          "key": "extra/can barely do",
+          "fingerprint": "59f22f52edb128fdb84725e0317a070416ee50eec3396bea61da81abef774984",
+          "core": "c1",
+          "interpretation": "車の音にかき消されそうな声が聞こえる限界にある",
+          "gloss": "かろうじて",
+          "status": "verified"
+        },
+        {
+          "key": "extra/barely ... when",
+          "fingerprint": "682fcaebef30530b0cee25465d6799bbe2aefbd87d7b6392ff5cf8f7bd6785b4",
+          "core": "c1",
+          "interpretation": "座ってからベルが鳴るまでほぼ間がなく、否定に近い語を文頭に置くため had I と倒置する",
+          "gloss": "〜するやいなや",
+          "status": "verified"
+        },
+        {
+          "key": "extra/barely old enough to do",
+          "fingerprint": "17289d2a13e4987c3ae62b01d4c6edd22101bb6e6ff955c371be8326b6c2f8c9",
+          "core": "c1",
+          "interpretation": "運転できる最低年齢をほんの少し超えたところだった",
+          "gloss": "やっと〜できる年齢で",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1392",
+      "headword": "approximately",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/approximately",
+        "https://www.merriam-webster.com/dictionary/approximately"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "ぴったりの値の近くに",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 ad-（ap-）",
+                "meaning": "〜へ"
+              },
+              {
+                "form": "proximare",
+                "meaning": "近づく"
+              },
+              {
+                "form": "-ly",
+                "meaning": "〜のように"
+              }
+            ],
+            "meaning": "近いところで"
+          },
+          "bridge": "正確な数値から大きく離れない目安を示す。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adverb/—/1",
+          "fingerprint": "74a031c6aaac13cc8f538c4cb664c04931b3c141e10fdac42c0511f543986348",
+          "core": "c1",
+          "interpretation": "歩く時間を十五分に近い見積もりで示す",
+          "gloss": "約",
+          "status": "verified"
+        },
+        {
+          "key": "extra/approximately equal to",
+          "fingerprint": "5ce86898a50e19bb3d430234e38feb31f4cf29d12c50fad1e817858915f72ddf",
+          "core": "c1",
+          "interpretation": "換算した距離が正確には一致しなくても1.6キロに近いと示す",
+          "gloss": "およそ",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1393",
+      "headword": "frequently",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/frequently",
+        "https://www.merriam-webster.com/dictionary/frequently"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "繰り返す回数が多い",
+          "origin": {
+            "parts": [
+              {
+                "form": "frequent",
+                "meaning": "何度も起こる"
+              },
+              {
+                "form": "-ly",
+                "meaning": "〜のように"
+              }
+            ],
+            "meaning": "しばしば繰り返して"
+          },
+          "bridge": "同じ時間や状況の中である出来事が何度も起こる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adverb/—/1",
+          "fingerprint": "16a1e4e04094ba1ff08067d1c959488fed4ecdfc7866fa81af7646f9a832255c",
+          "core": "c1",
+          "interpretation": "more が同じ時間内に来るバスの本数が増えることを示す",
+          "gloss": "より頻繁に",
+          "status": "verified"
+        },
+        {
+          "key": "extra/frequently asked questions",
+          "fingerprint": "b66a3ae4efc1d31f1ea703bc8ca4efe698eed3e11f913f779a7ae58de9ae373d",
+          "core": "c1",
+          "interpretation": "多くの利用者が繰り返し尋ねる質問をまとめた欄を指す",
+          "gloss": "よくある",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1394",
+      "headword": "apparently",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/apparently",
+        "https://www.merriam-webster.com/dictionary/apparently"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "見聞きした限りでは",
+          "origin": {
+            "parts": [
+              {
+                "form": "apparent",
+                "meaning": "見て取れる"
+              },
+              {
+                "form": "-ly",
+                "meaning": "〜のように"
+              }
+            ],
+            "meaning": "外から見えるところでは"
+          },
+          "bridge": "手元の情報からの判断を示し、実際は違う可能性を残す。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adverb/—/1",
+          "fingerprint": "6a4264e50e0579b08fdeaa8a133e44c43975fcf91de909a5c6fda556e8a7cd12",
+          "core": "c1",
+          "interpretation": "伝わってきた情報をもとに会議の変更を述べる",
+          "gloss": "どうやら〜らしい",
+          "status": "verified"
+        },
+        {
+          "key": "extra/apparently + adjective",
+          "fingerprint": "461364bbaded27dae9859240620f2a3abb725b6d0459dbf567c65137df117ca5",
+          "core": "c1",
+          "interpretation": "表面上はつながりが見えなかった二つの出来事を修飾する",
+          "gloss": "一見",
+          "status": "verified"
+        },
+        {
+          "key": "extra/apparently not",
+          "fingerprint": "0ae688ec77df388ce0978d560e88a000667dbe319fa47ad0e1950d4cfa9dd7aa",
+          "core": "c1",
+          "interpretation": "目の前の手掛かりから、誰も施錠しなかったようだと答える",
+          "gloss": "どうやら違うようだ",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1395",
+      "headword": "merely",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/merely",
+        "https://www.merriam-webster.com/dictionary/merely"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "それだけに限る",
+          "origin": {
+            "parts": [
+              {
+                "form": "mere",
+                "meaning": "それだけの"
+              },
+              {
+                "form": "-ly",
+                "meaning": "〜のように"
+              }
+            ],
+            "meaning": "ただそれだけ"
+          },
+          "bridge": "ほかの目的や追加の条件を考えに入れないよう範囲を絞る。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adverb/—/1",
+          "fingerprint": "b6f7fab64edc77ec559087e0cfce9d56bc4c8703b8cc5a8f303b829a208fd5f6",
+          "core": "c1",
+          "interpretation": "批判という意図を除き、したことを質問だけに限る",
+          "gloss": "ただ〜だけ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/not merely ... but also",
+          "fingerprint": "da67f4a8f59cb1f0b87804661ae686e8e51f74c5fa9780ec637e2eb8a9453279",
+          "core": "c1",
+          "interpretation": "not が役割を読む場所だけに限る見方を否定し、交流の場も加える",
+          "gloss": "単に〜だけ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/merely by doing",
+          "fingerprint": "a041623ed4d3441655b372acbb94dbee199fb5cea680d760579664b9074cce4f",
+          "core": "c1",
+          "interpretation": "ドラッグ以外の操作を加えなくても並び順を変えられる",
+          "gloss": "〜するだけで",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1396",
+      "headword": "nevertheless",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/nevertheless",
+        "https://www.merriam-webster.com/dictionary/nevertheless"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "それでも変わらず成り立つ",
+          "origin": {
+            "parts": [
+              {
+                "form": "never",
+                "meaning": "少しも〜ない"
+              },
+              {
+                "form": "the",
+                "meaning": "その分だけ"
+              },
+              {
+                "form": "less",
+                "meaning": "より少なく"
+              }
+            ],
+            "meaning": "その分だけ弱まることはない"
+          },
+          "bridge": "先の事情があっても後の事実や判断は揺らがないと示す。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adverb/—/1",
+          "fingerprint": "d7ec3e0492edf3a82f612d3a13f4e1bb281426dcedb009d1fadf44bdc02a6330",
+          "core": "c1",
+          "interpretation": "遠回りで遅れるという予想に反して日暮れ前に着いた",
+          "gloss": "それにもかかわらず",
+          "status": "verified"
+        },
+        {
+          "key": "extra/mid-clause nevertheless",
+          "fingerprint": "215e402e4cb49ab3e8bb6ba77cbbe8e9c7c6239eb7fb45a0558e223546bee560",
+          "core": "c1",
+          "interpretation": "危険があると認めた上で、試す価値が残ると考える",
+          "gloss": "それでもなお",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1397",
+      "headword": "somehow",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/somehow",
+        "https://www.merriam-webster.com/dictionary/somehow"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "どういうわけかは特定せずに",
+          "origin": {
+            "parts": [
+              {
+                "form": "some",
+                "meaning": "何らかの"
+              },
+              {
+                "form": "how",
+                "meaning": "どのように"
+              }
+            ],
+            "meaning": "何らかの仕方で"
+          },
+          "bridge": "方法がはっきりしなくても結果を述べられ、理由のわからない感覚にも使える。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adverb/—/1",
+          "fingerprint": "b1c9ed2c4781213d4023d1fc2cdec5c4586c2f7760db973ddfea425db97bb468",
+          "core": "c1",
+          "interpretation": "どんな工夫かは示さず、六つとも積めたという結果に目を向ける",
+          "gloss": "どうにかして",
+          "status": "verified"
+        },
+        {
+          "key": "extra/somehow (for some reason)",
+          "fingerprint": "0162d6579eef62ff10b5bcd9acd33fb26b511760e8b2c06261db1b346204e5f4",
+          "core": "c1",
+          "interpretation": "小さく感じる理由を説明できないまま印象を伝える",
+          "gloss": "なぜか",
+          "status": "verified"
+        },
+        {
+          "key": "extra/somehow or other",
+          "fingerprint": "28b817acacebe1cf7ab61d09bc5ab55730f3c99bf0dc4f06f122f1ab680ef502",
+          "core": "c1",
+          "interpretation": "or other を添え、どんな方法であれ家に帰る手段を見つけると強調する",
+          "gloss": "何とかして",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1398",
+      "headword": "thus",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/thus",
+        "https://www.merriam-webster.com/dictionary/thus"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "このようにと指し示す",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 þus",
+                "meaning": "このように"
+              }
+            ],
+            "meaning": "今示しているやり方で"
+          },
+          "bridge": "説明したやり方や到達点を指し、前の事実から導く結果にも読み手を向ける。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adverb/1/1",
+          "fingerprint": "7329e3042845f6fb200460b143907f1a19934ab8bd2862e91487d8142e28eb91",
+          "core": "c1",
+          "interpretation": "この後に示す正式な挨拶を手紙の始め方として指す",
+          "gloss": "次のように",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2/1",
+          "fingerprint": "5917611c304b50b68ea589340c532cb048f67347e81cbdb8fa198b7b8bf42d8c",
+          "core": "c1",
+          "interpretation": "far と組み合わせ、一緒に進んで到達した地点を示す",
+          "gloss": "ここまで",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/3/1",
+          "fingerprint": "92bde6a954f08cbf0c283cb1707fb8ec2f3132899e7243693bbd5f8e443df702",
+          "core": "c1",
+          "interpretation": "道が塞がれた事実から村の孤立という結果を導く",
+          "gloss": "したがって",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/4/1",
+          "fingerprint": "47fd9756e1757996dcdfc9e2093093a868a1711c080ed5d2b6c27e69ee47b823",
+          "core": "c1",
+          "interpretation": "鳥の道具使用という一般論をカラスの具体的な行動で示す",
+          "gloss": "例えばこのように",
+          "status": "verified"
+        },
+        {
+          "key": "extra/thus doing",
+          "fingerprint": "ad3fad9159e19f657f599282df127cf245476888c37c7e0403b3e10ac3d4f79e",
+          "core": "c1",
+          "interpretation": "水を再利用する行為を指し、続く分詞でその結果を示す",
+          "gloss": "そうすることで",
+          "status": "verified"
+        },
+        {
+          "key": "extra/thus far (until now)",
+          "fingerprint": "3197bc5fd98bf6991be8ade5f9ed417bd68606a6ee9dd2a6c5657369c474c520",
+          "core": "c1",
+          "interpretation": "thus far で、今という時点までを否定の範囲にする",
+          "gloss": "これまでのところ",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1399",
+      "headword": "afterward(s)",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/afterward",
+        "https://www.merriam-webster.com/dictionary/afterward"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "基準の出来事より後に",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 æft",
+                "meaning": "後に"
+              },
+              {
+                "form": "-weard",
+                "meaning": "方向を表す"
+              }
+            ],
+            "meaning": "後ろの方へ"
+          },
+          "bridge": "時間の並びで先の出来事より後を指す。末尾に副詞の -s が付く形でも同じ関係になる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adverb/—/1",
+          "fingerprint": "8bac0a5007d000aa3ef924a3da61b250a862cf6d969a872d23c7953691225f1c",
+          "core": "c1",
+          "interpretation": "観劇を基準に、その後に夕食へ向かったと示す",
+          "gloss": "その後で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/shortly afterwards",
+          "fingerprint": "b76c3018111270832b166b2a08b578c9f5764b277a95b63318ddc9d821c03b8f",
+          "core": "c1",
+          "interpretation": "直前の出来事から消灯までの間隔を shortly が短く絞る",
+          "gloss": "その後まもなく",
+          "status": "verified"
+        },
+        {
+          "key": "extra/for years afterward",
+          "fingerprint": "364a68d3ce9a90de945da324bdbfb1dbb53dbc935b03083d0cad66dad36997ca",
+          "core": "c1",
+          "interpretation": "基準となる出来事の後まで声の記憶が何年も続いた",
+          "gloss": "その後",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1400",
+      "headword": "on behalf of ～",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/behalf",
+        "https://www.merriam-webster.com/dictionary/on%20behalf%20of"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "その人の側に立って",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 be",
+                "meaning": "そばに"
+              },
+              {
+                "form": "healfe",
+                "meaning": "側"
+              }
+            ],
+            "meaning": "その人の側で"
+          },
+          "bridge": "on ... behalf で立場を引き受ける。誰かの代理になる場合と、その人の利益を図る場合がある。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/phrase/1/1",
+          "fingerprint": "9b61f05c75226f0623f81878d4e80eeb2ca4a1611adf0c99f7e22d06c83fc9eb",
+          "core": "c1",
+          "interpretation": "クラス全員の立場から一人が感謝を伝える",
+          "gloss": "〜を代表して",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/phrase/2/1",
+          "fingerprint": "9fd15040f88a00e895b6d1c18a770e132fcb32a590d1837c0a1906ffd7e96af5",
+          "core": "c1",
+          "interpretation": "教育を受けられない子どもたちの利益を求めて活動する",
+          "gloss": "〜のために",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/phrase/3/1",
+          "fingerprint": "a38e9be94c14d71c7adf4bc192a960de9c74d91c5a9270e3aa45882292d576d5",
+          "core": "c1",
+          "interpretation": "私の都合を気遣って予定を変える必要はないと伝える",
+          "gloss": "私のために",
+          "status": "verified"
+        },
+        {
+          "key": "extra/on someone's behalf",
+          "fingerprint": "810f4d64e753189fa51a39fa184d4947c483cf45a04531ea5a5c91e6f2bd2a49",
+          "core": "c1",
+          "interpretation": "会議に出られない自分の発言を相手に託す",
+          "gloss": "私の代わりに",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in behalf of",
+          "fingerprint": "22d17acde3349ec796c55ee31777f4fa0fb8b150a7649dbd7c4cfbf2f216ebf3",
+          "core": "c1",
+          "interpretation": "in behalf of で立ち退きに直面する家族の利益を守る側に立つ",
+          "gloss": "〜を擁護して",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}
