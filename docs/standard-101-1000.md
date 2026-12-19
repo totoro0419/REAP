@@ -1,8 +1,8 @@
 # REAP 例文制作進捗
 
 Standard 2300/2300 語。辞書対応 19399、補完 3187、計 22586 組。省略 2025。verified 1708 語、draft 592 語。
-Basic 143/716 語。辞書対応 3128、補完 1620、計 4748 組。省略 289。verified 81 語、draft 62 語。
-合計 2443 語、27334 組。未制作 573 語。次は Basic 144。
+Basic 145/716 語。辞書対応 3154、補完 1642、計 4796 組。省略 294。verified 82 語、draft 63 語。
+合計 2445 語、27382 組。未制作 571 語。次は Basic 146。
 状態はJSONの集計。全語義の再照合は未完了。構造検査は node scripts/check-examples.mjs data/examples/{main,basic}/*.json （両冊完成時は --complete を追加）。
 
 ## 再確認する語義（Standard）
@@ -664,3 +664,4 @@ Basic 143/716 語。辞書対応 3128、補完 1620、計 4748 組。省略 289�
 - basic:139 why 名詞2と1の区別を再確認
 - basic:141 world 名詞3 begin the world の歴史的用法、8と10の区別を再検討
 - basic:143 play vi1b(5)と1b(1)の差、vt5aの省略、名詞7bの自然さを要確認
+- basic:145 must 第4項名詞1 muskの使用域と名詞2の自然な現代用例を確認
