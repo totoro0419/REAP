@@ -1,8 +1,8 @@
 # REAP 例文制作進捗
 
 Standard 2300/2300 語。辞書対応 19399、補完 3187、計 22586 組。省略 2025。verified 1708 語、draft 592 語。
-Basic 300/716 語。辞書対応 6046、補完 2883、計 8929 組。省略 648。verified 157 語、draft 143 語。
-合計 2600 語、31515 組。未制作 416 語。次は Basic 301。
+Basic 307/716 語。辞書対応 6197、補完 2933、計 9130 組。省略 667。verified 159 語、draft 148 語。
+合計 2607 語、31716 組。未制作 409 語。次は Basic 308。
 状態はJSONの集計。全語義の再照合は未完了。構造検査は node scripts/check-examples.mjs data/examples/{main,basic}/*.json （両冊完成時は --complete を追加）。
 
 ## 再確認する語義（Standard）
@@ -745,3 +745,8 @@ Basic 300/716 語。辞書対応 6046、補完 2883、計 8929 組。省略 648�
 - basic:298 win vt5とvi2の文体、3bの結婚相手を目的語とする用例の扱い。
 - basic:299 color 名詞11a・11c、他動詞2c の用例と文体を確認。
 - basic:300 reach vt2b、vi1b、名詞2a(2)の自然さを確認。
+- basic:301 social 形容詞4cのformalと1cの区別、名詞2の自然な口語使用例。
+- basic:302 period 名詞1、2a、3a/bは文語と句点の意味の切り分けを確認。
+- basic:304 drive 名詞1b.also、3、vi1a・2b の解釈と自然さを確認。
+- basic:306 type 名詞3・動詞3a/bの省略判断と2bの語法、名詞4aの採否を確認。
+- basic:307 eye 名詞3の慣用性と動詞2の範囲を確認。
