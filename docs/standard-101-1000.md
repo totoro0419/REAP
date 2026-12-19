@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–2260 保存済み。次は 2261。残り 40 語。Basic 0/716。未制作計 756 語。
-Standard 全保存分の辞書対応 19239、補完 3152、計 22391 組。省略 2016。verified 1673 語、draft 587 語。
+Standard 1–2270 保存済み。次は 2271。残り 30 語。Basic 0/716。未制作計 746 語。
+Standard 全保存分の辞書対応 19267、補完 3163、計 22430 組。省略 2017。verified 1681 語、draft 589 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -594,3 +594,5 @@ Standard 全保存分の辞書対応 19239、補完 3152、計 22391 組。省�
 - 2243 dormant 3a・3bの区別と組み合わせを確認。
 - 2254 vulgar 3aの普通分数という固定表現と5a〜cの時代・文体の適合性を確認。
 - 2258 preoccupied 2bで物理的な場所が先に占有された意味の現代用例を確認。
+- 2268 affluent 形容詞2と名詞1の現代での文体、名詞2の集合用法の対応を再確認。
+- 2270 eminent 3の物理的突出を表す専門用法の採否を再確認。
