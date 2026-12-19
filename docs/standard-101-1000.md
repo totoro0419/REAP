@@ -1,8 +1,8 @@
 # REAP 例文制作進捗
 
 Standard 2300/2300 語。辞書対応 19399、補完 3187、計 22586 組。省略 2025。verified 1708 語、draft 592 語。
-Basic 421/716 語。辞書対応 7900、補完 3610、計 11510 組。省略 883。verified 210 語、draft 211 語。
-合計 2721 語、34096 組。未制作 295 語。次は Basic 422。
+Basic 433/716 語。辞書対応 8075、補完 3672、計 11747 組。省略 902。verified 215 語、draft 218 語。
+合計 2733 語、34333 組。未制作 283 語。次は Basic 434。
 状態はJSONの集計。全語義の再照合は未完了。構造検査は node scripts/check-examples.mjs data/examples/{main,basic}/*.json （両冊完成時は --complete を追加）。
 
 ## 再確認する語義（Standard）
@@ -813,3 +813,10 @@ Basic 421/716 語。辞書対応 7900、補完 3610、計 11510 組。省略 883
 - basic:419 animal 2bとbroadlyの対象範囲、5.alsoの実例を再照合。
 - basic:420 arrive 別見出しarrivéのアクセントと採用範囲。
 - basic:421 century 2のクリケットの用法と4の競走での自然な距離表現。
+- basic:422 fight 5bが自分で犬と戦ったとも読めるため文脈を確認。
+- basic:423 leader 1c(3)の議院全体を率いる役割と役職名、2bの採否。
+- basic:424 fine 形容詞3bの仕上がり、第5項の細かくする用例、音楽記号の扱い。
+- basic:426 contact 他動詞1の採否、形容詞の接触による作動と起因の補完。
+- basic:429 sport 自動詞1b・2a・2b、名詞1b・3・4aの文語性と現代用例。
+- basic:431 voice 1cの音声学用例と1b(2)の和訳範囲。
+- basic:432 piece 名詞7.alsoの一般物との区別、10a・10bの俗語を説明的に扱う妥当性、他動詞1。
