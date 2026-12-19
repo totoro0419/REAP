@@ -1,28 +1,187 @@
-import {books,parseWordlist,plainText} from './catalog.js';
-const root=document.getElementById('app');
-const base=new URL('.',import.meta.url);
-const data=async name=>{const r=await fetch(new URL('data/'+name,base));if(!r.ok)throw Error(name+' の取得に失敗');return r.json()};
-const state={book:localStorage.getItem('reap-book')==='basic'?'basic':'main',number:null,query:'',catalog:[],lessons:new Map(),scroll:{main:0,basic:0}};
-const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const rich=v=>esc(plainText(v??''));
-const items=()=>state.catalog.filter(w=>w.book===state.book);
-const entry=()=>items()[state.number-1];
-const header=()=>'<header class="top"><div class="brand">REAP<small>VOCABULARY LIBRARY</small></div><div class="topright">WORDS, IN DEPTH.</div></header>';
-const shell=inner=>'<div class="app"><div class="shell">'+header()+inner+'</div></div>';
-function go(book,number){state.scroll[state.book]=window.scrollY;state.book=book;state.number=Math.min(Math.max(1,number),books[book].count);localStorage.setItem('reap-book',book);history.pushState({},'', '#/'+book+'/'+state.number);render();window.scrollTo(0,0)}
-function list(book=state.book){state.book=book;state.number=null;localStorage.setItem('reap-book',book);history.pushState({},'','#/'+book);render();requestAnimationFrame(()=>window.scrollTo(0,state.scroll[book]||0))}
-function renderList(){const words=items();const query=state.query.trim().toLowerCase();const found=words.filter(w=>!query||w.headword.toLowerCase().includes(query)||String(w.number)===query);root.innerHTML=shell('<nav class="books"><button class="book '+(state.book==='main'?'active':'')+'" data-book="main">STANDARD <span>2300</span></button><button class="book '+(state.book==='basic'?'active':'')+'" data-book="basic">BASIC <span>716</span></button></nav><div class="heading"><div><div class="eyebrow">THE WORD COLLECTION</div><h1>'+ (state.book==='main'?'Standard':'Basic') +'</h1></div><span class="count">'+found.length+' WORDS</span></div><input id="search" class="search" placeholder="単語または番号で検索" aria-label="単語検索" value="'+esc(state.query)+'"><div class="rows" id="rows">'+rows(found)+'</div>');}
-function rows(found){return found.length?found.map(w=>'<button class="wordrow" data-number="'+w.number+'"><span class="number">'+String(w.number).padStart(4,'0')+'</span><strong>'+esc(w.headword)+'</strong><span class="arrow">↗</span></button>').join(''):'<div class="empty">該当する単語はありません。</div>'}
-function section(k,title,html){return html?'<section class="section"><div class="eyebrow">'+k+'</div><h2>'+title+'</h2>'+html+'</section>':''}
-function textBlock(v){return '<div class="bodytext">'+rich(v)+'</div>'}
-function senseHTML(s,i){let examples=(s.examples||[]).map(e=>'<div class="example"><div class="example-en">'+rich(e.en)+'</div><div class="example-ja">'+rich(e.ja)+'</div><div class="explanation">'+rich(e.explanation)+'</div><button class="back" data-speak="'+esc(plainText(e.en))+'" aria-label="例文を読み上げる">▶ 発音</button></div>').join('');return '<div class="sense"><h3>'+String(i+1).padStart(2,'0')+'　'+esc(s.meaning)+'</h3>'+(s.relation?textBlock(s.relation):'')+(s.note?textBlock(s.note):'')+examples+(s.children||[]).map(senseHTML).join('')+'</div>'}
-function terms(arr){return (arr||[]).map(v=>'<div class="term"><strong>'+esc(v.term)+'</strong>　'+(v.note?rich(v.note):'')+'</div>').join('')}
-function renderDetail(){const w=entry();if(!w)return list();const lesson=state.lessons.get(w.id);let body;if(!lesson){body='<div class="empty"><strong>この単語の詳しい解説は準備中です。</strong><p>語源・コアイメージ・例文を確認した教材から順次追加します。未確認の内容は表示しません。</p></div>'}else{body=section('01 / ORIGIN','語源',lesson.origin&&textBlock(lesson.origin))+section('02 / CORE','コアイメージ',lesson.core&&textBlock(lesson.core))+section('03 / USAGE','意味と例文',(lesson.senses||[]).map(senseHTML).join(''))+section('04 / WORD FAMILY','派生語・関連語',terms(lesson.derivatives)+terms(lesson.relatives))+section('05 / COMPARISON','類義語・対義語',terms(lesson.synonyms)+terms(lesson.antonyms));if(!body)body='<div class="empty">解説は準備中です。</div>'}root.innerHTML=shell('<div class="detail"><div class="toolbar"><button class="back" id="back">← 単語一覧</button><span class="muted">'+(state.book==='main'?'STANDARD':'BASIC')+' / '+String(w.number).padStart(4,'0')+'</span></div><div class="wordhead"><div class="eyebrow">VOCABULARY / '+w.number+'</div><div class="headrow"><h1>'+esc(w.headword)+'</h1><button class="sound" data-speak="'+esc(w.headword)+'" aria-label="単語を読み上げる">▶</button></div></div>'+body+'</div></div><div class="navigator"><div class="navinner"><div class="navbuttons"><button id="prev" '+(w.number===1?'disabled':'')+'>← 前へ</button><button class="navnum" id="jump">'+w.number+' / '+books[state.book].count+'</button><button id="next" '+(w.number===books[state.book].count?'disabled':'')+'>次へ →</button></div><input id="slider" class="slider" aria-label="単語番号" type="range" min="1" max="'+books[state.book].count+'" value="'+w.number+'"><div class="ends"><span>No. 1</span><span>No. '+books[state.book].count+'</span></div></div></div>')}
-function render(){if(state.number)renderDetail();else renderList()}
-root.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;if(t.dataset.book){state.query='';state.scroll[t.dataset.book]=0;list(t.dataset.book)}else if(t.dataset.number)go(state.book,Number(t.dataset.number));else if(t.id==='back')list();else if(t.id==='prev')go(state.book,state.number-1);else if(t.id==='next')go(state.book,state.number+1);else if(t.id==='jump'){const raw=prompt('移動する単語番号（1〜'+books[state.book].count+'）',state.number);if(raw!==null&&/^\d+$/.test(raw.trim())&&Number(raw)>=1&&Number(raw)<=books[state.book].count)go(state.book,Number(raw))}else if(t.dataset.speak){if('speechSynthesis'in window){speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t.dataset.speak);u.lang='en-US';speechSynthesis.speak(u)}}});
-root.addEventListener('input',e=>{if(e.target.id==='search'){state.query=e.target.value;const el=document.getElementById('rows');const q=state.query.trim().toLowerCase();const found=items().filter(w=>!q||w.headword.toLowerCase().includes(q)||String(w.number)===q);el.innerHTML=rows(found);document.querySelector('.count').textContent=found.length+' WORDS'}else if(e.target.id==='slider'){document.querySelector('.navnum').textContent=e.target.value+' / '+books[state.book].count}});
-root.addEventListener('change',e=>{if(e.target.id==='slider')go(state.book,Number(e.target.value))});
-window.addEventListener('popstate',()=>{parseRoute();render()});
-function parseRoute(){const m=location.hash.match(/^#\/(main|basic)(?:\/(\d+))?/);if(m){state.book=m[1];state.number=m[2]?Math.min(books[state.book].count,Math.max(1,Number(m[2]))):null}else state.number=null}
-async function init(){root.innerHTML='<div class="shell status">REAP を読み込んでいます…</div>';try{const [catalog,pack]=await Promise.all([data('catalog.json'),data('lessons.json')]);state.catalog=catalog;state.lessons=new Map((pack.words||[]).map(w=>[w.id,w]));parseRoute();render()}catch(e){root.innerHTML='<div class="shell status">読み込みに失敗しました。ページを再読み込みしてください。<p>'+esc(e.message)+'</p></div>'}}
+import {catalog,lesson} from './catalog.js?v=b03847132e3c';
+const $=s=>document.querySelector(s);
+const list=$('#list'),article=$('article'),search=$('#search'),range=$('#range'),dialog=$('dialog');
+const wide=matchMedia('(min-width: 860px)');
+const paths={
+ sound:'M11 4 5 9H2v6h3l6 5z M15 8q4 4 0 8 M18 5q7 7 0 14',
+ search:'M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15 15l6 6',
+ left:'M15 5l-7 7 7 7',right:'M9 5l7 7-7 7',
+ list:'M8 5h13M8 12h13M8 19h13M3 5h.5M3 12h.5M3 19h.5',
+ down:'M5 9l7 7 7-7',edit:'M4 20l4-1L21 6l-3-3L5 16zM15 6l3 3'
+};
+const icon=k=>'<svg aria-hidden="true" viewBox="0 0 24 24"><path d="'+paths[k]+'"/></svg>';
+const esc=x=>String(x??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const pad=n=>String(n).padStart(4,'0');
+const name=b=>b==='basic'?'Basic':'Standard';
+const sound=t=>'<button class="sound" data-say="'+esc(t)+'" aria-label="読み上げ '+esc(t)+'">'+icon('sound')+'</button>';
+const storage={get(k){try{return localStorage.getItem('reap-'+k)}catch{}},set(k,v){try{localStorage.setItem('reap-'+k,v)}catch{}}};
+const books={main:[],basic:[]},views={main:{q:'',y:0},basic:{q:'',y:0}};
+let book,number,index,current,filtered=[],epoch=0,translations=storage.get('ja')!=='off',timer;
+const words=()=>books[book];
+const last=()=>Number(storage.get('last-'+book))||1;
+function toast(t){clearTimeout(timer);$('#toast').textContent=t;$('#toast').hidden=false;timer=setTimeout(()=>$('#toast').hidden=true,2100)}
+function resume(){
+ const w=words()[last()-1];
+ $('#resume').hidden=!w||!storage.get('last-'+book);
+ if(w)$('#resume').innerHTML='続きから　'+esc(w.headword)+icon('right');
+}
+function rows(){
+ const q=search.value.trim().toLowerCase();
+ filtered=words().filter(w=>/^\d+$/.test(q)?w.number===+q:w.headword.toLowerCase().includes(q));
+ list.innerHTML=filtered.map(w=>'<div class="row" id="r'+w.number+'"><button data-n="'+w.number+'"><small>'+pad(w.number)+'</small><b lang="en">'+esc(w.headword)+'</b></button>'+sound(w.headword)+'</div>').join('')||'<p>該当する単語がありません</p>';
+ highlight();
+}
+function highlight(){
+ $('.active')?.classList.remove('active');
+ $('#r'+number)?.classList.add('active');
+}
+function route(b,n,mode='pushState'){
+ if(!books[b])return;
+ const changed=book!==b;
+ if(book&&changed)views[book]={q:search.value,y:list.scrollTop};
+ book=b;
+ number=n?Math.max(1,Math.min(words().length,n)):null;
+ if(mode)history[mode]({},'','#/'+b+(number?'/'+number:''));
+ if(!number&&wide.matches)number=words()[last()-1]?last():1;
+ storage.set('book',b);
+ document.body.classList.toggle('reading',!!number);
+ if(changed){
+  search.value=views[b].q;
+  document.querySelectorAll('[data-book]').forEach(el=>el.setAttribute('aria-pressed',el.dataset.book===b));
+  rows();list.scrollTop=views[b].y;
+ }
+ highlight();resume();dialog.close();window.speechSynthesis?.cancel();epoch++;
+ if(number){
+  if(wide.matches)$('#r'+number)?.scrollIntoView({block:'nearest'});
+  show(words()[number-1],epoch);
+ }else{
+  document.title='REAP｜'+name(book);
+  if(!changed)list.scrollTop=views[b].y;
+ }
+}
+function openWord(n){
+ if(!number||wide.matches)views[book].y=list.scrollTop;
+ search.blur();route(book,n,number?'replaceState':'pushState');
+}
+function parse(){
+ const m=location.hash.match(/^#\/(main|basic)(?:\/(\d+))?/);
+ route(m?.[1]||(storage.get('book')==='basic'?'basic':'main'),+m?.[2],null);
+}
+function back(){
+ if(wide.matches){search.focus();return}
+ route(book,null,'replaceState');
+}
+const pos={noun:'名詞',vi:'自動詞',vt:'他動詞',adjective:'形容詞',adverb:'副詞',preposition:'前置詞',pronoun:'代名詞',conjunction:'接続詞','auxiliary verb':'助動詞',verb:'動詞',abbreviation:'略語',interjection:'間投詞','definite article':'定冠詞','indefinite article':'不定冠詞',prefix:'接頭辞',suffix:'接尾辞'};
+function label(e){return e.usage?'補完 · '+e.usage:(pos[e.examplePos||e.pos]||e.examplePos||e.pos)+'　'+e.entry+'–'+e.sense+(e.definitionIndex?' ('+e.definitionIndex+')':'')}
+function marked(text,head,e){
+ const h=head.toLowerCase(),forms=new Set([h,h+'s',h+'ed',h+'ing',h+'es',h+'d']);
+ if(h.endsWith('e'))forms.add(h.slice(0,-1)+'ing');
+ if(h.endsWith('y'))for(const s of ['ies','ied'])forms.add(h.slice(0,-1)+s);
+ if(/[aeiou][bdfgmnprst]$/.test(h))for(const s of ['ed','ing'])forms.add(h+h.at(-1)+s);
+ if(h.length<3||['preposition','pronoun','conjunction','definite article','indefinite article','adverb'].includes(e.pos)){forms.clear();forms.add(h)}
+ const irregular={be:'is are am was were been being',have:'has had',do:'did done',go:'went gone',take:'took taken',get:'got gotten',make:'made',give:'gave given',see:'saw seen',say:'said',think:'thought',come:'came',write:'wrote written',know:'knew known',find:'found',buy:'bought',teach:'taught',bring:'brought',feel:'felt',pay:'paid',tell:'told',leave:'left'};
+ irregular[h]?.split(' ').forEach(s=>forms.add(s));
+ return text.split(/([a-z]+(?:-[a-z]+)*)/i).map(s=>forms.has(s.toLowerCase())?'<mark>'+esc(s)+'</mark>':esc(s)).join('');
+}
+function coreHTML(c,i){
+ const parts=c.origin.parts.map(p=>'<b>'+esc(p.form)+'</b>（'+esc(p.meaning)+'）').join(' ＋ ');
+ if(current.cores.length>1)return '<details><summary><span>'+(i+1)+'</span>'+esc(c.image)+icon('down')+'</summary><div>語源　'+parts+'<br>→ '+esc(c.origin.meaning)+'</div><p>'+esc(c.bridge)+'</p></details>';
+ return '<section class="core"><div class="kicker">コアイメージ'+(current.cores.length>1?'　'+(i+1):'')+'</div><h2>'+esc(c.image)+'</h2><details '+(current.cores.length===1?'open':'')+'><summary>語源とつながり'+icon('down')+'</summary><div>'+parts+'<br>→ '+esc(c.origin.meaning)+'</div><p>'+esc(c.bridge)+'</p></details></section>';
+}
+function example(e,i){
+ const c=current.cores.find(c=>c.id===e.core);
+ const note=[e.usageNote,e.note,e.review,e.reason].filter(Boolean).map(t=>'<p class="note">'+esc(t)+'</p>').join('');
+ const content='<div class="meta"><span>'+String(i+1).padStart(2,'0')+'</span>'+esc(label(e))+(c&&current.cores.length>1?' · '+esc(c.image):'')+'</div>'+
+ (e.gloss?'<div class="meaning">'+esc(e.interpretation)+' <strong>→ '+esc(e.gloss)+'</strong></div>':'')+
+ '<div class="sentence"><div lang="en">'+marked(e.en,e.derivedForm||current.headword,e)+'</div>'+sound(e.en)+'</div><div class="ja">'+esc(e.ja)+'</div>'+note;
+ return '<section id="ex'+i+'" class="example">'+(e.exampleStatus==='draft'?'<details class="draft"><summary>確認中の例文を表示</summary>'+content+'</details>':content)+'</section>';
+}
+function toggleText(){
+ article.classList.toggle('hide',!translations);
+ $('#translate').textContent=translations?'和訳を隠す':'和訳を表示';
+}
+async function show(w,id){
+ current=null;article.scrollTop=0;
+ const heading=name(book)+'   /   '+pad(number);
+ $('#location').textContent=heading;
+ article.onscroll=()=>{$('#location').textContent=article.scrollTop>85?w.headword+'  ·  '+pad(w.number):heading};
+ $('#jumpIndex').disabled=true;
+ $('#prev').disabled=number===1;$('#next').disabled=number===words().length;
+ range.max=words().length;range.value=number;slider(false);
+ $('#jump').innerHTML=number+' / '+words().length+icon('edit');
+ document.title=w.headword+' · REAP';
+ article.innerHTML='<div class="title"><h1 lang="en">'+esc(w.headword)+'</h1>'+sound(w.headword)+'</div><div id="body">読み込み中…</div>';
+ try{
+  const data=await lesson(index,w);
+  if(epoch!==id)return;
+  current=data;storage.set('last-'+book,number);resume();
+  $('#body').innerHTML=(current.cores.length>1?'<section class="core multi"><div class="kicker">コアイメージ · タップで語源を表示</div>'+current.cores.map(coreHTML).join('')+'</section>':current.cores.map(coreHTML).join(''))+
+   '<div class="sub"><h3>'+(data.cores.length?'意味と例文':'例文')+' <small>'+data.examples.length+'</small></h3><button id="translate"></button></div>'+
+   data.examples.map(example).join('')+
+   '<details class="sources"><summary>出典・参考資料</summary>'+data.sources.map(url=>'<a rel="noopener" target="_blank" href="'+esc(url)+'">'+esc(decodeURI(url))+'</a>').join('')+'<a href="./assets/reap-20261216/data/source/SOURCES.md">Basic 単語リストの出典</a></details>';
+  toggleText();$('#jumpIndex').disabled=false;
+ }catch(err){
+  if(epoch===id)$('#body').innerHTML='教材を読み込めませんでした。<button id="retry">再読み込み</button>';
+  console.error(err);
+ }
+}
+function sheet(jump){
+ if(!jump&&!current)return;
+ $('dialog strong').textContent=jump?'番号で移動':current.headword+' の索引';
+ $('#sheet').innerHTML=jump?'<form><input aria-label="番号" type="number" inputmode="numeric" min="1" max="'+words().length+'" required placeholder="1〜'+words().length+'"><button>移動</button></form>':
+ '<button data-link="top">先頭に戻る</button>'+current.examples.map((e,i)=>'<button data-link="ex'+i+'"><small>'+(i+1)+'　'+esc(label(e))+'</small>'+esc(e.exampleStatus==='draft'?'確認中':e.gloss||e.en)+'</button>').join('');
+ dialog.showModal();$('#sheet').scrollTop=0;
+ if(jump){$('form input').focus();$('form').onsubmit=e=>{e.preventDefault();openWord(+$('form input').value)}}
+}
+function slider(preview){
+ range.style.setProperty('--fill',100*(range.value-1)/(range.max-1)+'%');
+ $('output').hidden=!preview;
+ $('output').textContent=range.value+'　'+words()[range.value-1].headword;
+}
+function speak(t){
+ if(!window.speechSynthesis)return toast('この端末では読み上げが使えません');
+ speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-US';
+ u.onerror=e=>{if(!['interrupted','canceled'].includes(e.error))toast('英語の音声を再生できませんでした')};
+ speechSynthesis.speak(u);
+}
+const actions={resume:()=>openWord(last()),prev:()=>openWord(number-1),next:()=>openWord(number+1),back,jump:()=>sheet(true),jumpIndex:()=>sheet(false),close:()=>dialog.close(),retry:()=>openWord(number),translate:()=>{translations=!translations;storage.set('ja',translations?'on':'off');toggleText()}};
+document.onclick=e=>{
+ const b=e.target.closest('button');
+ if(!b){if(e.target===dialog)dialog.close();return}
+ const {say,n,book:dest,link}=b.dataset;
+ if(say)speak(say);
+ else if(n)openWord(+n);
+ else if(dest&&dest!==book&&index)route(dest,null);
+ else if(link){dialog.close();if(link==='top')article.scrollTop=0;else $('#'+link).scrollIntoView({block:'start'})}
+ else actions[b.id]?.();
+};
+search.oninput=()=>{list.scrollTop=0;rows()};
+search.onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing&&filtered.length)openWord((filtered.find(w=>w.headword.toLowerCase()===search.value.trim().toLowerCase())||filtered[0]).number)};
+range.oninput=()=>slider(true);range.onchange=()=>openWord(+range.value);
+range.onpointerup=()=>slider(false);range.onpointercancel=()=>{range.value=number;slider(false)};
+document.onkeydown=e=>{
+ if(!number||dialog.open||e.target.matches('input')||e.altKey||e.ctrlKey||e.metaKey)return;
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight')openWord(number+(e.key==='ArrowLeft'?-1:1));
+ if(e.key==='Escape')back();
+};
+let start;
+article.ontouchstart=e=>{const t=e.touches[0];start=e.touches.length===1&&t.clientX>28&&t.clientX<innerWidth-28?[t.clientX,t.clientY,Date.now()]:null};
+article.ontouchcancel=()=>start=null;
+article.ontouchend=e=>{
+ if(!start||getSelection().toString())return;
+ const t=e.changedTouches[0],x=t.clientX-start[0],y=t.clientY-start[1];
+ if(Math.abs(x)>85&&Math.abs(x)>3*Math.abs(y)&&Date.now()-start[2]<550)openWord(number+(x<0?1:-1));
+ start=null;
+};
+for(const [id,k] of [['#prev','left'],['#back','left'],['#jumpIndex','list'],['#find','search']])$(id).insertAdjacentHTML('afterbegin',icon(k));
+$('#next').insertAdjacentHTML('beforeend',icon('right'));
+async function init(){
+ try{
+  const [all,pack]=await catalog();
+  if(pack.build!=='b03847132e3c')throw Error('version');
+  index=pack.index;
+  for(const w of all)books[w.book].push(w);
+  parse();window.onpopstate=parse;wide.onchange=parse;
+ }catch{list.innerHTML='<p>単語帳を読み込めませんでした。</p><button id="reload">再読み込み</button>';$('#reload').onclick=()=>location.reload()}
+}
 init();

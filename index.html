@@ -1,1 +1,23 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#111b25"><title>REAP — Vocabulary</title><link rel="manifest" href="./manifest.webmanifest"><link rel="stylesheet" href="./assets/reap-20261216/styles.css"></head><body><div id="app"></div><script type="module" src="./assets/reap-20261216/main.js"></script></body></html>
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff"><title>REAP｜英単語帳</title>
+<link rel="manifest" href="./manifest.webmanifest?v=b03847132e3c">
+<link rel="stylesheet" href="./assets/reap-20261216/styles.css?v=b03847132e3c">
+<script type="module" src="./assets/reap-20261216/main.js?v=b03847132e3c"></script>
+</head><body>
+<aside>
+<header><div class="logo"><svg viewBox="0 0 34 34" fill="currentColor"><path d="M3 4Q16 4 16 17Q3 17 3 4M31 1Q31 17 18 17Q18 1 31 1M3 17Q16 17 16 31Q3 31 3 17M31 17Q31 31 18 31Q18 17 31 17"/></svg>REAP</div><button id="resume" hidden></button></header>
+<div id="books"><button data-book="main">Standard <small>2,300</small></button><button data-book="basic">Basic <small>716</small></button></div>
+<label id="find"><input type="search" id="search" autocomplete="off" placeholder="英単語・番号で検索" aria-label="英単語・番号で検索"></label>
+<div id="list" tabindex="0">読み込み中…</div>
+</aside>
+<main>
+<div id="bar"><button id="back">一覧</button><span id="location"></span><button id="jumpIndex">索引</button></div>
+<article tabindex="-1"></article>
+<nav><div><button id="prev">前へ</button><button id="jump"></button><button id="next">次へ</button></div>
+<input type="range" id="range" min="1" aria-label="単語番号"><output hidden></output></nav>
+</main>
+<dialog><header><strong></strong><button id="close" aria-label="閉じる">✕</button></header><div id="sheet"></div></dialog>
+<div id="toast" role="status" hidden></div>
+</body></html>

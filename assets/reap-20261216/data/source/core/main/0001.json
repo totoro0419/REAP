@@ -1,0 +1,676 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:1",
+      "headword": "agree",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/agree",
+        "https://www.merriam-webster.com/dictionary/agree"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "かみ合う",
+          "origin": {
+            "parts": [
+              {
+                "form": "古仏語 a",
+                "meaning": "〜に"
+              },
+              {
+                "form": "gré",
+                "meaning": "気に入ること"
+              }
+            ],
+            "meaning": "意にかなう（古仏語 agreer）"
+          },
+          "bridge": "「意にかなう」のは、相手の望みとこちらの気持ちが合うとき。物同士なら、性質や情報が合うことに注目する。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "2beebd44f77e74b894d91c7c15e8577661092fea29f291d7f74789f5af264869",
+          "core": "c1",
+          "interpretation": "最後の場面の長さについて全員が同じ判断に至り、that以下にその中身が来る",
+          "gloss": "意見が一致する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "0ed3b3ba2b70c1112d186ef7ee6a40af0ef9e738bd4824a26bcbb9a716a4c72a",
+          "core": "c1",
+          "interpretation": "頼まれたことに自分の意思を合わせ、to以下を自分がすることに決める",
+          "gloss": "引き受ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "5d2ec4d46697f8f163c2595769a66126868015cf7828f36de267a5b3c404ab4e",
+          "core": "c1",
+          "interpretation": "双方の希望をすり合わせて金額を決める。主に英国では金額を前置詞なしで直接続けられる",
+          "gloss": "話し合って決める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "16d821ab6afb20e0f6dc3847235904ba4f9b7769085c985e231e7c069b0d882f",
+          "core": "c1",
+          "interpretation": "toの先にある頼みに持ち主がようやく首を縦に振る",
+          "gloss": "聞き入れる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2a/1",
+          "fingerprint": "84edf130244f5fafcfbe738d84008bf27c98af4f7978fc5015766761759da781",
+          "core": "c1",
+          "interpretation": "結末という話題について、withの相手と同じ見方をしている",
+          "gloss": "同じ意見だ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2b/1",
+          "fingerprint": "32f1c74d24a71deb0e53146e9927c27040352610f85484b7e50f25fc4dd07d11",
+          "core": "c1",
+          "interpretation": "部屋を分けたことで互いの生活のペースがぶつかりにくくなった",
+          "gloss": "仲よくやる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2c/1",
+          "fingerprint": "08557ffa8ad1d6358aeec31a75f2226ea8a715c9a20669ae4dcb7677bd045d52",
+          "core": "c1",
+          "interpretation": "各自の都合をすり合わせ、onの後の日程を一つに絞る",
+          "gloss": "合意する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3a/1",
+          "fingerprint": "f8ad6626433e42db217c08deb6b2a46b2845d94a8e64d702155632443664c21a",
+          "core": "c1",
+          "interpretation": "別々の地図を重ねてみても細部までずれがない",
+          "gloss": "一致する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3b/1",
+          "fingerprint": "9afd3b468950a354a36f52835c85eeceb733d77f880af859943479ca25c3816f",
+          "core": "c1",
+          "interpretation": "話の内容を映像に照らしても食い違う点がない",
+          "gloss": "矛盾しない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/4/1",
+          "fingerprint": "fe6fb1d15abf3ca77d1afd1e59028eb84f7f669154cfbcc7d409bd2ac8b59a36",
+          "core": "c1",
+          "interpretation": "生の玉ねぎと自分の体質の相性が悪い",
+          "gloss": "体に合わない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/5/1",
+          "fingerprint": "808900e5a7cd9c393c584563ac1226178c63aed89b4ff83a85dc39a0e356075b",
+          "core": "c1",
+          "interpretation": "主語が単数か複数かに応じて動詞も対応する形を取る",
+          "gloss": "数が一致する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/agree to disagree",
+          "fingerprint": "55a61cb9106b064fda32ee3bcb38b1b342cb3499d6d9e868a50e2d67fed65ca6",
+          "core": "c1",
+          "interpretation": "意見は違ったままでも、これ以上争わないという点では折り合う",
+          "gloss": "意見の違いを認め合う",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:2",
+      "headword": "oppose",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/oppose",
+        "https://www.merriam-webster.com/dictionary/oppose"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "向かい合う位置に置く",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 ob-（op-）",
+                "meaning": "向かいに"
+              },
+              {
+                "form": "仏語 poser",
+                "meaning": "置く"
+              }
+            ],
+            "meaning": "向かい合わせに置く（古仏語oposer）。ラテン語opponereの意味も重なった"
+          },
+          "bridge": "向かい合えば違いが際立ち、進む方向がぶつかれば抵抗になる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "0a78f58c286c0e2392fbdcbb866025fddb03cddaff9ade55b53ca1a4c987d46a",
+          "core": "c1",
+          "interpretation": "冬の静けさの向かいに春の騒がしさを置いて違いを際立たせる",
+          "gloss": "対比する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "60cb9d9a9d4068348bdc1c128fc2407b1fa85100ebe97cc4c3ecc0610b3690a2",
+          "core": "c1",
+          "interpretation": "親指を小指の方へ回し、指の腹同士が向き合うようにする",
+          "gloss": "向かい合わせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "8042cf4162dd3a9ea1fb00d1e9e78f35ca1d453aa75c786db2fc6571404b5775",
+          "core": "c1",
+          "interpretation": "決勝で王者の向かいに立ち、勝敗を争う",
+          "gloss": "対戦する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "e0f9a0a1ba001b012595f80d7fb824ceee0121765aae35c73d187fac8ca68752",
+          "core": "c1",
+          "interpretation": "閉館へ進む計画の前に住民が立ちはだかる",
+          "gloss": "反対する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be opposed to",
+          "fingerprint": "a5a76d8ee1e7e57cc2edc87a37b59a2e18bbf1c3f76a5c1f554f5c32a4204806",
+          "core": "c1",
+          "interpretation": "be opposed toは案に反対する立場を表し、ここではその立場を否定している",
+          "gloss": "反対ではない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as opposed to",
+          "fingerprint": "5ff180bb7a71e2a81da2c5699d57387c6503a6bd1d5c1e8c31a7e8a69db53bfe",
+          "core": "c1",
+          "interpretation": "as opposed toで予定額を対照に置き、尋ねるのは実際の支出だと絞る",
+          "gloss": "〜ではなく",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:3",
+      "headword": "advise",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/advise",
+        "https://www.merriam-webster.com/dictionary/advise"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "判断の材料を伝える",
+          "origin": {
+            "parts": [
+              {
+                "form": "古仏語 avis",
+                "meaning": "意見・見立て"
+              },
+              {
+                "form": "-er",
+                "meaning": "動詞にする"
+              }
+            ],
+            "meaning": "よく考える（aviser）。avisの背景には「私にはこう見える」という表現がある。英語のdは後から加わった"
+          },
+          "bridge": "自分にどう見えるかを、相手の判断に役立つ形で伝えると考える。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "d3d7595e66c625204f5d0c184a031c646aa799dcbf271f0e5741249f7407837d",
+          "core": "c1",
+          "interpretation": "先生が読書の進め方を考え、私が取るとよい行動をto以下で示す",
+          "gloss": "勧める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "f7bbbe1230b45eea91214b3988f8b653d9b453a6385834696f274508e7343ed9",
+          "core": "c1",
+          "interpretation": "運転の判断に関わる落石の危険を標識が前もって伝える",
+          "gloss": "注意を促す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1c/1",
+          "fingerprint": "dba2437383b95b0046b331e8ff93d5b159737d6aa681e1e20cbba03ef5c7df5b",
+          "core": "c1",
+          "interpretation": "暑さを避けるのに適した選択肢として早い出発を示す",
+          "gloss": "勧める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "51c3b59ea5106dc05a026b6fdd73e2052d181b8a67c89dfb00670e8c5ffdfe44",
+          "core": "c1",
+          "interpretation": "of以下は相手が把握しておくべき変更点で、意見を求めているわけではない",
+          "gloss": "通知する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "a4ddea8ae4c239161b165e8a35693ec1e07ca696f25dffcd2431b8df62772cf9",
+          "core": "c1",
+          "interpretation": "契約条件をどう判断すべきか、専門家が見解を示す",
+          "gloss": "助言する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "7e3024f08fd56a17ae3befa280efdc2a50e40680e54d86bd07dea100a3e70210",
+          "core": "c1",
+          "interpretation": "古風なadvise withでは、王が返答を決めるために顧問たちと意見を交わす",
+          "gloss": "相談する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/advise against",
+          "fingerprint": "03ded7655bac9e92f55fc60fe9c942c5e1801e5838341a53f2a861aea94f1fa8",
+          "core": "c1",
+          "interpretation": "againstが避けるべき行動を示し、増水時の渡河を思いとどまらせる",
+          "gloss": "しないよう忠告する",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:4",
+      "headword": "tip",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/tip",
+        "https://www.merriam-webster.com/dictionary/tip"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "一方へ傾く・傾ける",
+          "origin": {
+            "parts": [
+              {
+                "form": "中英語 tippen",
+                "meaning": "倒す"
+              }
+            ],
+            "meaning": "ひっくり返す。さらに古い由来は不詳"
+          },
+          "bridge": "傾きの途中と、支えを失って倒れた結果の両方を表せる。"
+        },
+        {
+          "id": "c2",
+          "image": "突き出た先",
+          "origin": {
+            "parts": [
+              {
+                "form": "中英語 tippe",
+                "meaning": "細い物の端"
+              }
+            ],
+            "meaning": "先端。低地ドイツ語・オランダ語系や北欧系など諸説"
+          },
+          "bridge": "端そのものに加え、そこに施す加工にも目を向ける。"
+        },
+        {
+          "id": "c3",
+          "image": "ちょんと触れる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古い英語の tip",
+                "meaning": "打つ"
+              }
+            ],
+            "meaning": "軽く打つ。起源は不詳"
+          },
+          "bridge": "触れる時間や力の小ささに注目する。"
+        },
+        {
+          "id": "c4",
+          "image": "ちょっと渡す",
+          "origin": {
+            "parts": [
+              {
+                "form": "英語の俗語 tip",
+                "meaning": "手渡す"
+              }
+            ],
+            "meaning": "人に渡す。さらに古い由来は不詳。情報を表す名詞も起源は確定していない"
+          },
+          "bridge": "心付け、合図、役に立つ情報など、相手にちょっと渡すものを考える。"
+        },
+        {
+          "id": "c5",
+          "image": "そっと歩く",
+          "origin": {
+            "parts": [
+              {
+                "form": "英語 tip（MWの動詞第3項）",
+                "meaning": "つま先で歩く"
+              }
+            ],
+            "meaning": "「軽く打つ」と同じ項の自動詞。歩く意味への経緯は不詳"
+          },
+          "bridge": "ここでは歩き方を独立して覚える。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "8ba79a8a469031d6731827e43b39e694d71e21a3848040c2233a43998280acd1",
+          "core": "c1",
+          "interpretation": "犬がごみ箱のバランスを崩し、overの示すところまで倒す",
+          "gloss": "ひっくり返す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "3aa4b7e41997d9f103686d2dbe4200aff51f86612918306e1a6e897ea772a10b",
+          "core": "c1",
+          "interpretation": "ボウルの手前側を低くして角度をつける",
+          "gloss": "傾ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "db4cf89a0436cb7d5e747b31aafa5beec00588927321cf209240c38e3a06a2a8",
+          "core": "c1",
+          "interpretation": "帽子を軽く持ち上げ、前に傾けて挨拶する",
+          "gloss": "帽子を軽く上げる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "67b8b31e0b1c7b33c82715945fa4f26c9e153b835059222eeea939db9c7bf842",
+          "core": "c1",
+          "interpretation": "カヌー自体が傾き、overで乗り手が落ちるほど裏返る",
+          "gloss": "転覆する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "64f2b4055882eb4a083aa9c03b19b45ac76ce8037de6caa4add028aa915d0d12",
+          "core": "c1",
+          "interpretation": "排水口に近い側ほど床が低くなっている",
+          "gloss": "傾斜する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "6951ca9138c212782be428469c1b0e61cbeb7d7af195fb0d1df505e2e73b1481",
+          "core": "c1",
+          "interpretation": "頭を少し傾ける一動作が招き入れる合図になる",
+          "gloss": "軽く頭を傾けること",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "8012cf61cf3894331e03c425a6295d48a88df93dd8399f8ffcfb5b2ee0ab73b2",
+          "core": "c1",
+          "interpretation": "荷台を傾けて不要品をあける先を場所の名で呼ぶ",
+          "gloss": "ごみ処分場",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/1/1",
+          "fingerprint": "5723c467bf8c72f23b6f60af97641f4707de414d46deb765de1f2cbce1b2849d",
+          "core": "c2",
+          "interpretation": "ペンの軸をたどったいちばん先にしずくが残る",
+          "gloss": "先端",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/2/1",
+          "fingerprint": "f0f91c9ac977f89512d81f571e7410fb8ffa0a4bc69d8a76870942ecf129c107",
+          "core": "c2",
+          "interpretation": "つえの地面に当たる端を覆う部品を指す",
+          "gloss": "先ゴム",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/vt/1a/1",
+          "fingerprint": "373f821e8cb737976c0457f741f84a89cf191a8b959a28246294f668d0e378a6",
+          "core": "c2",
+          "interpretation": "矢の先に付ける材料をwith以下で示す",
+          "gloss": "先端に取り付ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/vt/1b(1)/1",
+          "fingerprint": "eb42bebc70da441ec3fc047830b7839c68867bea9c765fa207bb37b05b33de04",
+          "core": "c2",
+          "interpretation": "花びら全体のうち先だけにピンク色がのっている",
+          "gloss": "先が染まっている",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/vt/3/1",
+          "fingerprint": "3554e332d1308dee44a15f2059a2ea1c7d7dad6faea951e00399fe06226b1738",
+          "core": "c2",
+          "interpretation": "新芽のどこを摘むかが動詞自体に含まれている",
+          "gloss": "先を摘む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/vt/1/1",
+          "fingerprint": "b660e9fcc7c222132e911b6b500104fd3c89e2fd5a8abfcfdf8add5a59dea918",
+          "core": "c3",
+          "interpretation": "ベルが鳴る程度にスプーンをちょんと当てる",
+          "gloss": "軽くたたく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/vt/2/1",
+          "fingerprint": "fe465bdabe59f43e33b6d8a541e214617eb4627613d0a7cbfb5e6b5d7415ff3a",
+          "core": "c3",
+          "interpretation": "バットに球がほんの少し触れ、軌道がそれる",
+          "gloss": "かすめる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/vi/—/1",
+          "fingerprint": "a4467a06a57833246a8cbe4f3c249105fbb81363765958a0c337ee40e5568647",
+          "core": "c5",
+          "interpretation": "眠る犬を起こさないように足音を抑えて通る",
+          "gloss": "抜き足で歩く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/6/noun/—/1",
+          "fingerprint": "edd1c9f443fff045d44dd855eed0e6af3d6cb403588468a023873169c4db7e0f",
+          "core": "c3",
+          "interpretation": "肩への一瞬の軽い接触が注意を引く",
+          "gloss": "軽いひと突き",
+          "status": "verified"
+        },
+        {
+          "key": "mw/7/noun/1/1",
+          "fingerprint": "3668e2b2563a1d1d28d6d5d4b7f9cc14276e7cb3dd34eec5c5385d55f30b7bde",
+          "core": "c4",
+          "interpretation": "ハーブの保存にすぐ使える小さな知恵を相手に渡す",
+          "gloss": "こつ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/7/noun/2/1",
+          "fingerprint": "26daee24a3412d356ac0d3b5eaebd050a23d4b5afe89db14113489d8dad1d36b",
+          "core": "c4",
+          "interpretation": "匿名の人から警察へ捜索を進める情報が渡る",
+          "gloss": "情報提供",
+          "status": "verified"
+        },
+        {
+          "key": "mw/8/vt/1/1",
+          "fingerprint": "daa084b6edac4fb6a528508fbc4fce755b3c0a3ebe27a15860e5fb1c40448df4",
+          "core": "c4",
+          "interpretation": "tip offで警察に手掛かりをそっと渡し、注意を向けさせる",
+          "gloss": "そっと知らせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/8/vt/2/1",
+          "fingerprint": "47be9f45de63a06f6f3066303b591d54480f18b33b219ee6b4488f049232e58f",
+          "core": "c4",
+          "interpretation": "有力候補の情報を人に教える用法で、受け身の主語が次期主将の予想に挙がる",
+          "gloss": "有力視される",
+          "status": "verified"
+        },
+        {
+          "key": "mw/9/vt/1/1",
+          "fingerprint": "32090e0024f907805a4761daa3802a01de721a24cfdae851a5f6adb4d0349c80",
+          "core": "c4",
+          "interpretation": "運賃とは別に運転手に謝礼を渡す",
+          "gloss": "チップを渡す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/9/vt/2/1",
+          "fingerprint": "1afe844e7ee96d47f7cd0091a260efab51fd5833da6cc737f4be52ddaad54d87",
+          "core": "c4",
+          "interpretation": "渡すものがa winkなので、相手にだけ通じる目の合図を送る",
+          "gloss": "目配せする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/9/vi/—/1",
+          "fingerprint": "566cbccb20a80d6f7eabbae7cabe7f0b8f0b9ce34cbd37e3c9403eff094a7aa8",
+          "core": "c4",
+          "interpretation": "受け手を言わず、謝礼を渡す習慣そのものを尋ねている",
+          "gloss": "チップを払う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/10/noun/—/1",
+          "fingerprint": "b7aa46a38fa9faf9be3894c787be4c51a11e36cceb04153440bdf1cf8be1c062",
+          "core": "c4",
+          "interpretation": "サービスへのお礼に置いていく少額のお金を指す",
+          "gloss": "チップ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/on the tip of my tongue",
+          "fingerprint": "405aba111626ae34f0ab5482b4ec5f30efce963f3994a9b013a5899332345523",
+          "core": "c2",
+          "interpretation": "名前が舌先まで来ていて、あと少しで口に出せそうだ",
+          "gloss": "喉まで出かかっている",
+          "status": "verified"
+        },
+        {
+          "key": "extra/tip the scales",
+          "fingerprint": "9301d85d3af78ccc27c8280df6354b841d44bf85168cdf7dec88b3bbd0a4e28b",
+          "core": "c1",
+          "interpretation": "通勤の短さが天秤の片側に重みを足し、二つ目の仕事を優勢にする",
+          "gloss": "決め手になる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/tip of the iceberg",
+          "fingerprint": "f65dce744008ede69251c93248f17b1d5099ef700945753a876b636f903b3fc6",
+          "core": "c2",
+          "interpretation": "水面から出た氷山の先のように、見つかった誤りは全体の一部かもしれない",
+          "gloss": "氷山の一角",
+          "status": "verified"
+        },
+        {
+          "key": "extra/tip your hand",
+          "fingerprint": "a5004c489dcda51188ae2932fe908f64231c1a060aa514fcb9bc9604bd4be0df",
+          "core": "c2",
+          "interpretation": "手札を傾けて相手に見せるように、交渉の狙いを悟らせる",
+          "gloss": "手の内を明かす",
+          "status": "verified"
+        },
+        {
+          "key": "extra/tip into",
+          "fingerprint": "b7077b3624e2b1fcc084c7c703295a106098dde30acd751473115fe863812fbe",
+          "core": "c2",
+          "interpretation": "容器を傾け、中の玉ねぎをintoの先の鍋へ移す",
+          "gloss": "傾けて入れる",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:5",
+      "headword": "discuss",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/discuss",
+        "https://www.merriam-webster.com/dictionary/discuss"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "話題を掘り下げる",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 dis-",
+                "meaning": "ばらばらに"
+              },
+              {
+                "form": "quatere",
+                "meaning": "振る"
+              }
+            ],
+            "meaning": "振ってばらばらにする・打ち砕く。discutereの過去分詞語幹がdiscuss-。後に吟味する意もある"
+          },
+          "bridge": "問題をいくつかの点に分けて吟味する姿を思い浮かべる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "738706261731e8ae5f674c72b4e88edbb3a2a55f05b90d012f14441e8842d8a9",
+          "core": "c1",
+          "interpretation": "集合場所を一つの議題にして候補を出し合う",
+          "gloss": "話し合う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "fa38584acdeb9467fc5a7bc3a35aeccd4863d1365edf8ecf96d06b7772fb55f6",
+          "core": "c1",
+          "interpretation": "whether以下の主張を取り上げ、成り立つかを根拠とともに検討する",
+          "gloss": "論じる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1c/1",
+          "fingerprint": "82ad135fe01e56d663d16cf75cdd9f8cec87baec3f1ebeced4a458946a7cbb67",
+          "core": "c1",
+          "interpretation": "章を主語にして、調査の設計にどんな点があるかを詳しく扱う",
+          "gloss": "詳しく述べる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/discuss something with",
+          "fingerprint": "55371973fe14e865d1f3444452e79db1d199d5e12c7af17c54da26add1702aec",
+          "core": "c1",
+          "interpretation": "検討する対象を直接目的語に、意見を交わす相手をwithの後に置く",
+          "gloss": "話し合う",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}
