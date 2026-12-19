@@ -1,0 +1,597 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:380",
+      "headword": "end",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/end",
+        "https://www.merriam-webster.com/dictionary/end",
+        "https://www.etymonline.com/word/endo-"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "そこまでで区切られる端",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 ende",
+                "meaning": "端・境界・結末"
+              }
+            ],
+            "meaning": "それより先へは続かない境"
+          },
+          "bridge": "空間なら端、時間なら終わり。そこに向かって行動するなら目的になる。"
+        },
+        {
+          "id": "c2",
+          "image": "内側に",
+          "origin": {
+            "parts": [
+              {
+                "form": "ギリシャ語 endon",
+                "meaning": "内部に"
+              }
+            ],
+            "meaning": "内側にあることを表す endo-"
+          },
+          "bridge": "接頭要素 endo- は「終わり」の end と別系統で、どちら側にあるかを示す。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "bf8e3d361d7e5dfc9b6063bc6a14c27575a3ef95552184a19489981a88d2b063",
+          "core": "c1",
+          "interpretation": "町を北へたどった一番端に住んでいる",
+          "gloss": "北端",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b(1)/1",
+          "fingerprint": "e1141f7f384c666e78b6d76757f9014f6eb3ef08f9990e9836c6919c1c9bb3be",
+          "core": "c1",
+          "interpretation": "コースを進む人にここまでだと旗で知らせる",
+          "gloss": "終点",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b(2)/1",
+          "fingerprint": "7b7d9935999958eeae0d47ca19a1ffaead2a8f8340207938fd3d6ff610a0207d",
+          "core": "c1",
+          "interpretation": "宇宙がどこかで途切れる境界を持つかを問う",
+          "gloss": "果て",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c/1",
+          "fingerprint": "0d66402d7a4273669a9da0b5d9fd9257eb66f42f6d5c2c9281dbfc5a8e48c679",
+          "core": "c1",
+          "interpretation": "筆の両端のうち水に浸す毛の側を指す",
+          "gloss": "先端",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1d/1",
+          "fingerprint": "851510b31747c0f0a460900545e3f29ac2dfb16e114a34297a1f39eb68adf23a",
+          "core": "c1",
+          "interpretation": "パンを切ったとき左右の端に当たる二切れを取っておいた",
+          "gloss": "両端の部分",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1e/1",
+          "fingerprint": "b5f9091eae9ec71deb8561d7d5ea0f20f904c143305fd3259da51dd0707dbb0b",
+          "core": "c1",
+          "interpretation": "守備の最前列の端を受け持つ選手のポジションだ",
+          "gloss": "ディフェンシブエンド",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "0ef3cce3c14a8bf0f365e89bdbbfe57b996579f522dc487de22151cad8c25b77",
+          "core": "c1",
+          "interpretation": "発表が会議の続く時間に区切りを付けた",
+          "gloss": "終わり",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "b914199f9be9892d2e7b7c7706b99183c304d11920eb10cb69ead68069c0c312",
+          "core": "c1",
+          "interpretation": "岩礁に乗り上げて船としての生涯が終わった",
+          "gloss": "最期",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2c(1)/1",
+          "fingerprint": "95b3f7a9773e296bd33b36caa73a2fa63e31fdd6cd948cc865ac88d0c13d95e6",
+          "core": "c1",
+          "interpretation": "立派だった家が最後にどんな姿に行き着いたかを見ている",
+          "gloss": "末路",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2c(2)/1",
+          "fingerprint": "ded0ca9b8d907d1037c7010400b6201e867992bd49086e17421999ce7953032e",
+          "core": "c1",
+          "interpretation": "努力を重ねた先に何が残ったかを尋ねる",
+          "gloss": "結果",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "cb84dd400f2f978ee364bc8f8e546e9e7c4821b1a356fe9886bf53b282702ab8",
+          "core": "c1",
+          "interpretation": "巻いた布を使っていって最後に残る短い部分を指す",
+          "gloss": "端切れ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4a/1",
+          "fingerprint": "7f6c1052cdcdec84f360d684fb878033c020621e1e3087a70fa1bafe35476e01",
+          "core": "c1",
+          "interpretation": "道筋は異なっても二人が到達したい地点は同じだ",
+          "gloss": "目的",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4b/1",
+          "fingerprint": "7537715fb788c590e9418665ff999f038cdb17a15fba9bd301b1bb2250876c2d",
+          "core": "c1",
+          "interpretation": "学ぶことが別の何かに至る手段ではなく、それで目標に達する",
+          "gloss": "それ自体が目的",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5a/1",
+          "fingerprint": "197f710b7ad1646a169bd7699ed78c89fd91c14c972a39c54ca3b0bdfcf29b62",
+          "core": "c1",
+          "interpretation": "取り決めを両端で支える二者のうち自分の側が担う約束だ",
+          "gloss": "自分の分担",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5b/1",
+          "fingerprint": "db6d0caa70b8df13ca63980aacb3f541e0cf9d189dd0946c5022267351163588",
+          "core": "c1",
+          "interpretation": "事業のいくつかの側面から財務にかかわる部分を取り出す",
+          "gloss": "担当分野",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6/1",
+          "fingerprint": "50c54866b4d928327b13731493598c42de2dfcdd3ea1b10cd42bb78d87087e21",
+          "core": "c1",
+          "interpretation": "これ以上は耐えられない所まで来たと再度の中止に憤っている",
+          "gloss": "もう限界だ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/7/1",
+          "fingerprint": "ee0df4186393b60afdf96a71b84fee58b394134244a435e90caf54d3616db443",
+          "core": "c1",
+          "interpretation": "カーリングで両チームが持ち石を投げ終えるまでを一区切りと数える",
+          "gloss": "エンド",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1a/1",
+          "fingerprint": "e3a1dad1b650ec5de22bcfc0825576e3d6f56f7a7a1596ec5f444839e32c8e73",
+          "core": "c1",
+          "interpretation": "当事者がストライキに区切りを付けることで合意した",
+          "gloss": "終わらせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1b/1",
+          "fingerprint": "d8da91d3b93e9debea4ac4ff5841d1f3f89a25c9029d2fef8fb8c4213092f8ff",
+          "core": "c1",
+          "interpretation": "転倒を境に選手生活を続けられなくなった",
+          "gloss": "終止符を打つ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "8d5a6aecd1a9c6b4c209cb9cf289c24ed13f2d27e451ab04bef8bba990e5f6aa",
+          "core": "c1",
+          "interpretation": "疑問符が文をここで区切る目印になる",
+          "gloss": "～の末尾に来る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1a/1",
+          "fingerprint": "afcfb90d390241964df93d4ec0f6c10db561e1133232ed8b9fe083e3fd4774ed",
+          "core": "c1",
+          "interpretation": "公演が最後に達する時刻を聞いている",
+          "gloss": "終演する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1b/1",
+          "fingerprint": "7200dbf86bc813d628ccdfed2d46221c0541a6c9d24094f10f14e82683bb58d1",
+          "core": "c1",
+          "interpretation": "道をたどると滝の所でそれ以上先がなくなる",
+          "gloss": "途切れる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/2/1",
+          "fingerprint": "efa1134ed5044ee3d50b1e70000de10c857b297b9a929dd5f86d95e09e441123",
+          "core": "c1",
+          "interpretation": "王を主語にしてその人生が終わったと語る",
+          "gloss": "生涯を終える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/—/1",
+          "fingerprint": "faba6b4cc9319568b02600b09886d568455f397b45ab924f170cce21700b5f7d",
+          "core": "c1",
+          "interpretation": "制作過程のいちばん最後に出来上がった品を指す",
+          "gloss": "最終的な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/combining form/1/1",
+          "fingerprint": "d92e1e3c9a17f81ec471a7b5e0716e32a6fe3da0d06ef9ee9110987d8a90d9f3",
+          "core": "c2",
+          "interpretation": "endo- が骨格の位置を体の内側と示す",
+          "gloss": "内部の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/combining form/2/1",
+          "fingerprint": "594aa0d7b02498ca2c424821897b99666b73af1f5eb703ba79807644201a0024",
+          "core": "c2",
+          "interpretation": "endo- が熱の移る方向を周囲から反応系の中へと示す",
+          "gloss": "内に取り込む",
+          "status": "verified"
+        },
+        {
+          "key": "extra/end up doing",
+          "fingerprint": "602af72ab1ad01b64f888a65b278c36ddfcd2e7d9f1cc4815183fe751c53de13",
+          "core": "c1",
+          "interpretation": "いろいろな経緯の末に行き着いた行動を walking 以下で示す",
+          "gloss": "結局～することになる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in the end",
+          "fingerprint": "3d5d03a95a16a887c39a05517cbc1a713a4498dc98f1f2c836928844ab162fe0",
+          "core": "c1",
+          "interpretation": "検討を重ねた過程の最後に出た決断に注目する",
+          "gloss": "結局",
+          "status": "verified"
+        },
+        {
+          "key": "extra/at the end of",
+          "fingerprint": "0dfc111ae210d5c3c247adfe372d8ceec62fb8ae849fd70c7b38188c09ba1478",
+          "core": "c1",
+          "interpretation": "授業の終わる位置に小テストを置く",
+          "gloss": "～の最後に",
+          "status": "verified"
+        },
+        {
+          "key": "extra/by the end of",
+          "fingerprint": "8bbd82b44974dae28599ac1a2e2293eb484b731a148f3923b743f8d1cbc7f69e",
+          "core": "c1",
+          "interpretation": "六月の終わりを期限の境界とし、その時点ですでに完売していた",
+          "gloss": "～の終わりまでに",
+          "status": "verified"
+        },
+        {
+          "key": "extra/make ends meet",
+          "fingerprint": "01c2eff96cb18251d4a7ba84463f20c7b57a318de5c25717c2baef9213ca1847",
+          "core": "c1",
+          "interpretation": "収入の届く端と支出に必要な額が何とか重なるようにする",
+          "gloss": "収支を合わせる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/put an end to",
+          "fingerprint": "bbbf43ae6b2582bb4304a8967e19efca37b4435944c4c33cf3e2ef6892ff0b92",
+          "core": "c1",
+          "interpretation": "put an end to で続いているいじめを止めることを表す",
+          "gloss": "終止符を打つ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/on end",
+          "fingerprint": "5d2f5d62560c3d454fc4d9dfc6ede0a6f94c011c9cf15797954c44debbeef4e0",
+          "core": "c1",
+          "interpretation": "hours on end で一時間の終わりに次が続くように途切れない長さを示す",
+          "gloss": "何時間も続けて",
+          "status": "verified"
+        },
+        {
+          "key": "extra/to that end",
+          "fingerprint": "a817bbaac805f5f366f423508a98523fcc22bed04dec7abdda26d673ca782070",
+          "core": "c1",
+          "interpretation": "先に述べた車の削減を目指す到達点として増便につなぐ",
+          "gloss": "その目的のために",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:381",
+      "headword": "cause",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/cause",
+        "https://www.merriam-webster.com/dictionary/cause"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "物事を起こすもと",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 causa",
+                "meaning": "理由・動機"
+              }
+            ],
+            "meaning": "行動や判断の根拠"
+          },
+          "bridge": "何があって結果が生じたか、何を根拠に行動するかを見る。"
+        },
+        {
+          "id": "c2",
+          "image": "人が取り上げて訴える事柄",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 causa",
+                "meaning": "訴訟・利害"
+              }
+            ],
+            "meaning": "裁判などで取り上げる案件"
+          },
+          "bridge": "審理する事柄にも、人々が支持し働きかける主張や活動にも使う。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "3bf3a17ca20d01efe058a2a61fe01dd26eac7f5de3b7d0fd2fb0ea796dfb31ea",
+          "core": "c1",
+          "interpretation": "突然立ち去る行動に本人を駆り立てた事情が見当たらない",
+          "gloss": "動機",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "15d7017393fd90c696a1e7dd5e175f28f812afcb17f3f62eb48da278fbeff7bc",
+          "core": "c1",
+          "interpretation": "火災を引き起こしたもとを暖房器具の故障に特定する",
+          "gloss": "原因",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c/1",
+          "fingerprint": "525319fb9ee5897a1dd16f00d04e1d6ae610106caa33bb77df2e04633f481a98",
+          "core": "c1",
+          "interpretation": "チームが戻ったことで祝うきっかけができた",
+          "gloss": "理由",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1d/1",
+          "fingerprint": "40bddfdd1dfa375a7f7ef3c6b5325b72e04484b4147b9b1730a95b989c356c3f",
+          "core": "c1",
+          "interpretation": "不安という反応を引き起こすだけの事情はない",
+          "gloss": "理由",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "9ad047a90b5c68d348fedf1745a2c50a4ba34b2fd04ca887c8dc9ec33744ad26",
+          "core": "c1",
+          "interpretation": "訴えを起こすことを正当化できる法律上の理由を探した",
+          "gloss": "法的根拠",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "c23183c40678f5fec8e18ba5519220c15149c34914e510b2d79c84a7fa631c3d",
+          "core": "c2",
+          "interpretation": "裁判官が法廷で取り上げた争いを一件ずつ数える",
+          "gloss": "訴訟",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "66f2b930505d502a709545ddd4ed11ddbee825e5ad6040a4fb867a896301cd8c",
+          "core": "c2",
+          "interpretation": "議会で検討するために持ち込まれた地域の問題を指す",
+          "gloss": "案件",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4a/1",
+          "fingerprint": "5a16474f8ad22359077f769a1be687255824f6b6a8852ee763084edca5dff9eb",
+          "core": "c2",
+          "interpretation": "平等な権利という主張を実現しようと力を注ぐ活動だ",
+          "gloss": "運動",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4b/1",
+          "fingerprint": "6bc5f7a824b2fc1b92092a798468204de6291e06401ae8a4c4ad871d138707ee",
+          "core": "c2",
+          "interpretation": "寄付で支えるだけの価値があると認められた活動を指す",
+          "gloss": "公益のための活動",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1/1",
+          "fingerprint": "74ef123719a9b60672d1553eaa083c3e4d38eb51510ca63ca2d6fe1fd1d6a9c6",
+          "core": "c1",
+          "interpretation": "水道管の破裂が出発点となって図書館に損害が生じた",
+          "gloss": "引き起こす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "f16db4488ebb8050a06651efa74fa9a6617a57646964b959933e539aa42c042a",
+          "core": "c1",
+          "interpretation": "世論の圧力を原因に、大臣に生じた行動を to resign で示す",
+          "gloss": "～を余儀なくさせる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/cause someone trouble",
+          "fingerprint": "3df81456c19331178b7a3ca03b52a9d98e785f30473db7fdfe61fe6a77c52ff9",
+          "core": "c1",
+          "interpretation": "自分が原因となり、相手が迷惑を受ける側になった",
+          "gloss": "かける",
+          "status": "verified"
+        },
+        {
+          "key": "extra/cause and effect",
+          "fingerprint": "620ccc762128696e90df5b9b738350ed794dd3efb6cbc8d1cd814d5db650cf5c",
+          "core": "c1",
+          "interpretation": "一緒に変わる二つの事柄の一方がもう一方を生むとまでは言えない",
+          "gloss": "原因と結果の関係",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:382",
+      "headword": "affect",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/affect",
+        "https://www.merriam-webster.com/dictionary/affect"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "働きかけを受けて状態が変わる",
+          "origin": {
+            "parts": [
+              {
+                "form": "af-（ad-）",
+                "meaning": "～に向けて"
+              },
+              {
+                "form": "facere",
+                "meaning": "する"
+              }
+            ],
+            "meaning": "ラテン語 afficere（～に作用する）"
+          },
+          "bridge": "力が及ぶ相手に注目する。心に及んだときの状態を指す名詞にもなる。"
+        },
+        {
+          "id": "c2",
+          "image": "意識してある姿を取る",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 affectare",
+                "meaning": "～を目指す・求める"
+              }
+            ],
+            "meaning": "あるあり方を目指す"
+          },
+          "bridge": "目指す姿に合わせて振る舞う。好んで選ぶ場合も、実際とは違う姿を装う場合もある。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/a/1",
+          "fingerprint": "a61c9a25b665547c8010c46ffc0642f292e1af81456c23bc0b200d7e42d229b2",
+          "core": "c1",
+          "interpretation": "熱が直接働きかける先がプラスチックの形だ",
+          "gloss": "変化を与える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/b/1",
+          "fingerprint": "810735d5fbf5c7ea3fe99bb6eccee5215241c6c2636368ff81a89331aa5eb42d",
+          "core": "c1",
+          "interpretation": "病気の作用を特に受けやすい相手が若い木だ",
+          "gloss": "侵す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/c/1",
+          "fingerprint": "af6396061138facbb0132dfc0d667823040da9bc392f731b9fbf73346ad4ab30",
+          "core": "c1",
+          "interpretation": "別れの言葉を受けて自分の感情が大きく動いた",
+          "gloss": "心を動かす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/d/1",
+          "fingerprint": "c7d7b5ee4dbad129d2562fdf157f4565c7a1aabe7a9ea86feffcf92f78fdc6cc",
+          "core": "c1",
+          "interpretation": "運行時間の変更で通勤者の生活がどう変わるかを問う",
+          "gloss": "影響する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1/1",
+          "fingerprint": "636b245d414af951aba5aa33cb05e97c07ca8fc22e4cd215d123044c8bdc19bb",
+          "core": "c2",
+          "interpretation": "結果を知っているのに驚いた表情を意識して作った",
+          "gloss": "～を装う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2a/1",
+          "fingerprint": "4718a734169decc534817e18eb404ac36407cab954050d611eb7304373a10286",
+          "core": "c2",
+          "interpretation": "つばの広い帽子を自分らしい装いとして選んだ",
+          "gloss": "好んで身に着ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2a/2",
+          "fingerprint": "3c06ddd5ed1459d9adaf2c6877c331367733d4b227729da29c09fc1bfbea2690",
+          "core": "c2",
+          "interpretation": "自宅でもわざわざ改まった話し方を選んでいる",
+          "gloss": "好んで用いる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2b/1",
+          "fingerprint": "a8748944119ea22b2ab171b615650eeecef7de1bcc4627a242e47420f8271f87",
+          "core": "c2",
+          "interpretation": "友人に見せたい自分の姿に合わせて興味があるように振る舞う",
+          "gloss": "～のふりをする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/1a/1",
+          "fingerprint": "ed82fd49bea01dba56f3af412b5ae35c9b5b6fb8e9000a92656aa0e7076c38ee",
+          "core": "c1",
+          "interpretation": "内面の状態が表情や声にどう現れるかを医師が観察している",
+          "gloss": "感情表現",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/1b/1",
+          "fingerprint": "d59d01cb957b8d15e00b1c6d70f30c7324902551e2ec63962b9690efbf3267e4",
+          "core": "c1",
+          "interpretation": "心に生じた状態のうち快い側のものを研究対象にしている",
+          "gloss": "感情",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be affected by",
+          "fingerprint": "59907c569e18b380758c73e972fd4e124474a4ca3d0715fd2492af7f9636f53c",
+          "core": "c1",
+          "interpretation": "洪水の影響を受けた村を主語にし、badly で被害の大きさを示す",
+          "gloss": "被害を受ける",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}
