@@ -28,7 +28,7 @@ for(const file of files){
  assert.equal(w.id,book+':'+n);
  assert(!ids.has(w.id)); ids.add(w.id);
  assert.equal(w.headword,list[n-1]);
- assert.equal(w.url,'https://www.merriam-webster.com/dictionary/'+encodeURIComponent(({'I':'i','Antarctic':'antarctic','brand new':'brand-new','afterward(s)':'afterward','on behalf of ～':'on behalf of'}[w.headword]??w.headword)));
+ assert.equal(w.url,'https://www.merriam-webster.com/dictionary/'+encodeURIComponent(({'TRUE':'true','I':'i','Antarctic':'antarctic','brand new':'brand-new','afterward(s)':'afterward','on behalf of ～':'on behalf of'}[w.headword]??w.headword)));
  assert(['draft','verified','published','pending'].includes(w.status));
  assert(Array.isArray(w.senses)&&Array.isArray(w.extra));
  if(w.remaining)assert(w.status==='draft'&&w.remaining.trim());
