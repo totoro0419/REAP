@@ -31,27 +31,32 @@ for(const file of files){
  assert.equal(w.url,'https://www.merriam-webster.com/dictionary/'+encodeURIComponent(({'TRUE':'true','I':'i','Antarctic':'antarctic','brand new':'brand-new','afterward(s)':'afterward','on behalf of ～':'on behalf of'}[w.headword]??w.headword)));
  assert(['draft','verified','published','pending'].includes(w.status));
  assert(Array.isArray(w.senses)&&Array.isArray(w.extra));
- if(w.remaining)assert(w.status==='draft'&&w.remaining.trim());
+ if(w.status==='draft') assert(typeof w.remaining==='string'&&w.remaining.trim(),w.id);
+ else assert(w.remaining===undefined,w.id);
+ if(process.argv.includes('--complete')) assert(w.status!=='pending'&&(w.extra.length||w.senses.some(s=>s.en)),w.id);
+ let previousEntry=0;
  const keys=new Set();
  for(const s of w.senses){
  assert(Number.isInteger(s.entry)&&s.entry>0&&typeof s.pos==='string'&&s.pos.trim()&&typeof s.sense==='string'&&s.sense.trim());
  assert(/^(?:—|(?:\d+[a-z]?|[a-z])(?:\(\d+\))?)(?:\.(?:also|broadly|especially))?$/.test(s.sense));
  // Separate unnumbered definitions sharing one printed MW label (e.g. sign vt 2a).
+ assert(s.entry>=previousEntry, w.id+' entry order'); previousEntry=s.entry;
  const label=[s.entry,s.pos,s.sense].join('/');
  const part=s.definitionIndex===undefined?1:s.definitionIndex;
  assert(Number.isInteger(part)&&part>=1);
  if(part>1)assert(keys.has(label+'/'+(part-1)),label);
  const k=label+'/'+part;
  assert(!keys.has(k),k); keys.add(k);
- if(s.omitted){assert(s.omitted.trim()&&!s.en&&!s.ja);continue}
+ if('omitted' in s){assert(typeof s.omitted==='string'&&s.omitted.trim()&&!('en' in s)&&!('ja' in s),w.id);continue}
  pair(s);
  }
- for(const s of w.extra){assert(s.usage);pair(s)}
+ for(const s of w.extra){assert(typeof s.usage==='string'&&s.usage.trim()&&!('sense' in s)&&!('omitted' in s),w.id);pair(s)}
  if(w.status==='verified')assert(keys.size&&!w.remaining);
  }
 }
 function pair({en,ja}){
  assert(typeof en==='string'&&/[a-z]/i.test(en)&&/[.!?]$/.test(en),en);
+ assert(!/[ぁ-んァ-ヶ一-龯]/.test(en),en);
  assert(typeof ja==='string'&&/[ぁ-んァ-ヶ一-龯]/.test(ja),ja);
  const key=en.toLowerCase().replace(/\W/g,'');
  assert(!seen.has(key),en);seen.add(key);
