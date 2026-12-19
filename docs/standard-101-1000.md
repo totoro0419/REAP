@@ -1,8 +1,8 @@
 # REAP 例文制作進捗
 
 Standard 2300/2300 語。辞書対応 19399、補完 3187、計 22586 組。省略 2025。verified 1708 語、draft 592 語。
-Basic 486/716 語。辞書対応 8865、補完 3949、計 12814 組。省略 985。verified 237 語、draft 249 語。
-合計 2786 語、35400 組。未制作 230 語。次は Basic 487。
+Basic 501/716 語。辞書対応 8996、補完 4002、計 12998 組。省略 1010。verified 246 語、draft 255 語。
+合計 2801 語、35584 組。未制作 215 語。次は Basic 502。
 状態はJSONの集計。全語義の再照合は未完了。構造検査は node scripts/check-examples.mjs data/examples/{main,basic}/*.json （両冊完成時は --complete を追加）。
 
 ## 再確認する語義（Standard）
@@ -851,3 +851,9 @@ Basic 486/716 語。辞書対応 8865、補完 3949、計 12814 組。省略 985
 - basic:481 hit 6aと6eの区別、名詞2a・3・5の自然さと語域。
 - basic:483 guy 第1項4と第4項の英国・時代的な使用域。
 - basic:485 image 他動詞1a・1b・2・3・4の文語性と現代に自然な使用域。
+- basic:489 station 3の姿勢の採否と4a・9aの使用域。
+- basic:490 production 1a・1b(1)の現代で自然な名詞の組み合わせを確認。
+- basic:493 enter 第1項自動詞2の集団への加入、5aのト書きと第2項結合形の扱い。
+- basic:494 drug 法令定義1b各項の採否、他動詞1と1.especiallyの違い、自動詞の語域。
+- basic:495 wall 名詞3と動詞第3項の時代・地域差と自然さ。
+- basic:501 race 第2項2aの文語性を確認。
