@@ -1,8 +1,8 @@
 # REAP 例文制作進捗
 
-Standard 2300/2300 語。辞書対応 19440、補完 3193、計 22633 組。省略 1996。verified 1959 語、draft 341 語。
+Standard 2300/2300 語。辞書対応 19448、補完 3193、計 22641 組。省略 1990。verified 2001 語、draft 299 語。
 Basic 716/716 語。辞書対応 11407、補完 4618、計 16025 組。省略 1220。verified 385 語、draft 331 語。
-合計 3016 語、38658 組。未制作 0 語。再確認対象 672 語。全件構造検査合格。
+合計 3016 語、38666 組。未制作 0 語。再確認対象 630 語。全件構造検査合格。
 JSONから集計。収録済み範囲の構造検査と意味検証は別。全件検査は node scripts/check-examples.mjs data/examples/{main,basic}/*.json --complete
 
 ## 再確認する語義（Standard）
@@ -126,51 +126,9 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - main:1287 mutual 形容詞2で親密さがmutual単独でも伝わる用例を再確認
 - main:1289 tough 形容詞9の現代用例と省略可否を再確認
 - main:1290 conventional 形容詞4の通用範囲を確認し省略判断を再検討
-- main:1331 fetch 動詞1b・2c・3a・4b・自動詞2と名詞1の古い用法・文型を再確認
 - main:1342 soul 8b・8d・8eで単独のsoulがその意味になる自然な文脈と時代性を要確認
-- main:1346 divine 自動詞2で目的語を伴わない実例の再確認が必要
-- main:1349 singular 形容詞1aと3の区別を再確認
-- main:1350 command 自動詞4と名詞1b(2)の自然な用例を再確認
-- main:1356 accent 名詞4bの活字用例、5b参照先内の下位語義の扱いを再確認
-- main:1359 ambition まれな他動詞の使用域と自然さを再確認
-- main:1360 temper 名詞2bと動詞5aの現代の用例を確認
-- main:1361 affection 6aと1の文脈上の区別、7の省略範囲を再確認
-- main:1366 dare 名詞2、他動詞1b・2の使用域を確認
-- main:1370 scold 名詞2の地域性・自然さを再確認
 - main:1376 stem 第4項自動詞1は再帰形を避けた実例が必要。第5項1の省略可否と第1項4.alsoの用域を再確認
-- main:1379 process 名詞5の髪形の古い呼称、動詞2a・2bの採否、印刷語義を再確認
-- main:1380 resort 名詞2a・2bの用例の現代性を確認
-- main:1384 absolute 1b・7の用例が1a・1cと十分区別できるか、8cの用語を再確認
-- main:1387 entire 3bと名詞1の使用域・省略可否を再確認
-- main:1389 sheer 1bの物質の純粋さを示す現代の連語、副詞2の自然さを再確認
-- main:1402 defy まれな名詞の使用時期と自然な文脈を再確認
-- main:1408 articulate 形容詞2b、他動詞2bの連語を再確認
-- main:1417 gravity 2cの可算形と3のweightに対応する現代の連語を再確認
-- main:1422 acid 形容詞2dの範囲と、名詞1の酸の複数定義の補完を再確認
-- main:1425 doom 2b(1)の呼称・大文字表記と2aの用域を確認
-- main:1427 yield 他動詞3と名詞1の産物自体を指す用例を再確認
-- main:1428 duplicate 動詞自動詞alsoの現代での自然な反復表現を確認
-- main:1430 mold 第1項5のmolding参照範囲と第5項の文語例を確認
-- main:1434 dose 動詞2・3の自然な対象と名詞4の使用域を再確認
-- main:1438 stroke 名詞7a・8、動詞第3項1aと自動詞2の連語を再確認
-- main:1443 mortality 4の文学的用法と5bの自然な対象を再確認
-- main:1448 sound 第1項1b、第2項3a、第6項自動詞1aの自然さを再確認
-- main:1450 choke 他動詞4、名詞1.broadlyと3の自然な連語を確認
-- main:1457 flesh 動詞3の使用域、名詞3bと自動詞2の語義の明確さを再確認
-- main:1458 limb 名詞3〜5と動詞1の現代性・用例を確認
-- main:1463 compensate 他動詞1・3bでforを伴わない用法の自然さを要確認
-- main:1465 bias 副詞1の現代性と専門用法の採否を確認
-- main:1468 feat 2の一般的行為を表す用例の時代性を確認
-- main:1473 scheme 名詞3・4aと他動詞の使用域を確認
-- main:1474 convention 1aと2aの公的文体での用例を再確認
-- main:1475 conference 2の授与の用例と3bの採否を再確認
 - main:1477 initiative 形容詞の現代用例を確認。initialとの混同に注意
-- main:1481 treaty 名詞2の古い交渉表現の使用域を確認
-- main:1483 pension 名詞2aのfull pensionの地域性を再確認
-- main:1484 stake 名詞3a・3bの単数形の自然さと5の二義の範囲を確認
-- main:1486 obligation 1と3bの自然な名詞句を再確認
-- main:1490 patent 形容詞1b(1)・3、動詞1と3の区別、名詞5の単独用法を確認
-- main:1491 primitive 名詞1bと2a(2)の専門性、2cの歴史的な表記を再確認
 - main:1492 ethnic 名詞の歴史的文脈と訳の再確認
 - main:1498 flourish 自動詞3と名詞4a・4bの自然な連語を再確認
 - main:1504 legitimate 形容詞1aと1bの区別と省略の妥当性を確認
