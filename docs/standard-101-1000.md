@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–2130 保存済み。次は 2131。残り 170 語。Basic 0/716。未制作計 886 語。
-Standard 全保存分の辞書対応 18640、補完 3045、計 21685 組。省略 1947。verified 1573 語、draft 557 語。
+Standard 1–2140 保存済み。次は 2141。残り 160 語。Basic 0/716。未制作計 876 語。
+Standard 全保存分の辞書対応 18675、補完 3055、計 21730 組。省略 1947。verified 1581 語、draft 559 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -564,3 +564,5 @@ Standard 全保存分の辞書対応 18640、補完 3045、計 21685 組。省�
 - 2103 posture 他動詞の用例と名詞2の自然な組み合わせを再確認。
 - 2111 autonomy 可算名詞2で自治政体自体を指す現代の用例を確認。
 - 2113 congress 1a・1bの旧来の語法と3b下位定義の下院会期の扱いを確認。
+- 2135 peril 動詞用法の文体と現代英語での実例を確認。
+- 2137 itinerary 2・3を歴史的資料の文脈に置いた用例を確認。
