@@ -1,7 +1,7 @@
 # REAP 例文制作進捗
 
-Standard 1–2170 保存済み。次は 2171。残り 130 語。Basic 0/716。未制作計 846 語。
-Standard 全保存分の辞書対応 18787、補完 3075、計 21862 組。省略 1959。verified 1604 語、draft 566 語。
+Standard 1–2180 保存済み。次は 2181。残り 120 語。Basic 0/716。未制作計 836 語。
+Standard 全保存分の辞書対応 18830、補完 3083、計 21913 組。省略 1966。verified 1611 語、draft 569 語。
 既存分の状態はJSONから集計。全語義の再照合は未完了。
 構造検査は `node scripts/check-examples.mjs data/examples/main/*.json`。両冊完成時は `node scripts/check-examples.mjs --complete data/examples/{main,basic}/*.json` で欠番も検査する。
 
@@ -573,3 +573,6 @@ Standard 全保存分の辞書対応 18787、補完 3075、計 21862 組。省�
 - 2162 lump 名詞2および第2項の動詞2・3と自動詞2の地域性・自然さを再確認。
 - 2163 cluster 他動詞2の主語と目的語の自然な組み合わせを確認。
 - 2167 vertebrate 形容詞2の非生物学的な文芸用法を再確認。
+- 2174 plight 第2項の誓約を意味する名詞の単独使用と文語性を確認。
+- 2176 fallacy 2aのdeceptionを表す用例と補完の連語を確認。
+- 2178 congestion MWはcongestの派生名詞。番号と品詞は親動詞に対応。名詞での重複と表現を確認。
