@@ -1,8 +1,8 @@
 # REAP 例文制作進捗
 
 Standard 2300/2300 語。辞書対応 19471、補完 3200、計 22671 組。省略 1972。verified 2280 語、draft 20 語。
-Basic 716/716 語。辞書対応 11428、補完 4624、計 16052 組。省略 1201。verified 456 語、draft 260 語。
-合計 3016 語、38723 組。未制作 0 語。再確認対象 280 語。全件構造検査合格。
+Basic 716/716 語。辞書対応 11442、補完 4625、計 16067 組。省略 1187。verified 487 語、draft 229 語。
+合計 3016 語、38738 組。未制作 0 語。再確認対象 249 語。全件構造検査合格。
 JSONから集計。構造検査と意味検証は別。node scripts/check-examples.mjs data/examples/{main,basic}/*.json --complete は38,723組で合格。以降は実行環境の切断に伴い同スクリプトをV8で実行（ファイル読込・引数・assert・出力のみ代替）。
 
 ## 再確認する語義（Standard）
@@ -34,37 +34,6 @@ JSONから集計。構造検査と意味検証は別。node scripts/check-exampl
 - basic:25 but 接続詞1dのunless相当の用例と1eの非標準性を再確認。
 - basic:27 by 形容詞1・2の独立した修飾例と複合語の区別、名詞の成句以外での使用域。
 - basic:99 down 自動詞、形容詞5a、名詞5のdowner参照先と語域、名詞8の標準的表現との関係を再確認。
-- basic:172 run vt13b(2)の辞書上の品詞と例文、vi12b、vt7a、名詞1f、形容詞3、名詞4の親区分を要確認
-- basic:173 under 形容詞1aの分かち書き、1b・3の複合語内での品詞を確認
-- basic:174 turn vt2a(3)の比喩、9bの専門性、vi2b(2)・5a(3)、名詞2c・6b・14bと親区分を再確認
-- basic:177 hand 名詞1b(4)・10bの語感、4b・5bの区別とhand paintedの表記を確認
-- basic:178 move vt8の省略妥当性、vi6とvt7の構文分類を再確認
-- basic:179 money 名詞3、4a・4bの単独用例と場面を再確認
-- basic:181 however 接続詞1と副詞1aの区分・譲歩の用法を再確認
-- basic:182 area 名詞5の平地の語義と4の空間の語義の独立性を確認
-- basic:183 name 名詞4と3aの区別、形容詞2・3bの現代例を照合
-- basic:184 read 形容詞widely readの分詞との区別、補完readの句読法を再検討
-- basic:185 friend vt1の現代性、1bの知人と友人の近さを確認
-- basic:187 large 形容詞2cと3の自然さを確認
-- basic:188 business 5b・8a・8bの使用域、6の創作物としての語義を再確認
-- basic:190 open 形容詞15a、vi5とopen up、名詞1・2b、独立定義のない副詞の扱いを確認
-- basic:191 word 名詞9の現代性、12と婉曲用法の会話表記を確認
-- basic:192 market viのto marketが名詞句とも読めるため再検討
-- basic:194 hold vi9の文脈、名詞1・2a・2b、vt4a.alsoとvi5の使用域を再確認
-- basic:197 second 第2項1b・2と第5項1aの用例、音楽用語の採否を再確認
-- basic:200 love vt2b(1)〜(3)の文脈と語義の識別を要確認
-- basic:201 job 第2項vi2・3、vt1〜3の現代性と形容詞3の使用場面を確認
-- basic:203 away 副詞1と形容詞1、野球の副詞8と形容詞4bの区分を再検討
-- basic:204 example 動詞1の頻度と自然な学術用例を再確認
-- basic:205 young 名詞2の単数用例、形容詞5の固有名での用法を再確認
-- basic:206 close 形容詞4c・10・12・13・14の使用域、名詞2の音楽用語を照合
-- basic:207 program 名詞1と5、動詞3bと3cの自然な用例を再確認
-- basic:211 far 形容詞2a・2bと副詞5の自然な使用域を確認
-- basic:212 today 第3項の形容詞todayの用例・表記と頻度を再確認
-- basic:216 idea 5a・5bの哲学史の言い回しを再確認
-- basic:217 less 形容詞1の品詞と接尾辞2の例が否定可能性を示すか再確認
-- basic:220 level 名詞4b、vt2a・5、vi3と形容詞2c・3の語義対応を確認
-- basic:222 once 形容詞once単独の現代性と副詞4の訳語を確認
 - basic:223 member 2a・2bの説明文から用例への改善、4a・4dの範囲を確認
 - basic:225 bad 副詞の非標準的な使用域と形容詞10の俗語での用例を確認
 - basic:226 city 1b・1eの制度的な語義、4のスラングの自然さを再確認
