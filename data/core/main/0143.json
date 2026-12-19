@@ -1,0 +1,712 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:143",
+      "headword": "throw",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/throw",
+        "https://www.merriam-webster.com/dictionary/throw"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "勢いをつけて放つ",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 þrawan",
+                "meaning": "ひねる・回す"
+              }
+            ],
+            "meaning": "回すこと。物を振り回して投げる動作が橋渡しになった可能性がある"
+          },
+          "bridge": "手から物が飛び出すように、力を加えて人や物の位置や状態を一気に変える。"
+        },
+        {
+          "id": "c2",
+          "image": "回しながら形を作る",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 þrawan",
+                "meaning": "回す・ひねる"
+              }
+            ],
+            "meaning": "回転させる"
+          },
+          "bridge": "陶芸では古い「回す」という動作がろくろの回転に残る。"
+        },
+        {
+          "id": "c3",
+          "image": "実や子を生み出す",
+          "origin": {
+            "parts": [
+              {
+                "form": "英語 throw",
+                "meaning": "外へ送り出す"
+              }
+            ],
+            "meaning": "外に放つ。結実や出産を表す経緯は未確認"
+          },
+          "bridge": "木なら実、動物なら子が生まれてくることを表す用法。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "952978c3221b2bde7d42b17d722cd7d2ef1e2b8ac2c9ff932a543be3b7843e27",
+          "core": "c1",
+          "interpretation": "鍵を放ち、受け取る相手の me を鍵より先に置く",
+          "gloss": "投げて渡す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "29a01542b5b0220e6bdb6b71a57da2eaa576cb9d22cc87171b924d6b2eeaa296",
+          "core": "c1",
+          "interpretation": "爆発の力がちりを空中へ勢いよく飛ばす",
+          "gloss": "吹き上げる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1c/1",
+          "fingerprint": "dff0e8fa96b1edb208489a1b5a7e3e9d426ff5e31eaa2bbec10e8506bd742a03",
+          "core": "c1",
+          "interpretation": "投手が球を投げて成し遂げた試合の結果を目的語にする",
+          "gloss": "完全試合を達成する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "99a991abd00a3912b0db7ce7976ff6a087eda520d86499d0dafd39090898bb36",
+          "core": "c1",
+          "interpretation": "相手の体に力をかけて床に落とすまでを示す",
+          "gloss": "投げ倒す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "cf63a280b4dd7dfffc4c5eebd2c1ca424aea24958435a0005d9865cfe7f0db1b",
+          "core": "c1",
+          "interpretation": "ポニーの動きで乗っていた私が背から放り出される",
+          "gloss": "振り落とす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2c/1",
+          "fingerprint": "9a9c834a12a4aedab938b34cc340ad829f11b41952c4fc38a8ca5dc0de9a1d02",
+          "core": "c1",
+          "interpretation": "予期せぬ質問に普段の落ち着きからはじき出される",
+          "gloss": "面食らわせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3a/1",
+          "fingerprint": "087f09a69b5a5a2d171425ea7cb04d72c713ace26dd74d3ee871e59d7b6bc993",
+          "core": "c1",
+          "interpretation": "放り出す対象が自分の体なので、自分からプールに飛び込む",
+          "gloss": "飛び込む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3b/1",
+          "fingerprint": "4446c52f3c815ae3ce1197d7381e5bbe2562a33fe72c77addf4e59ca3465342c",
+          "core": "c1",
+          "interpretation": "波が私たちを押し飛ばし、against がぶつかった相手を示す",
+          "gloss": "たたきつける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4a(1)/1",
+          "fingerprint": "c0ca952d7708542ef1237922c65aa2d6b9fb2268952be2b1f629bb99bca0fe26",
+          "core": "c1",
+          "interpretation": "窓を一気に動かした結果を open が表す",
+          "gloss": "勢いよく開ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4a(2)/1",
+          "fingerprint": "d663cc60a84cedf109bd8f0a5429b78b8693c73c72c0100f6c972299bceba697",
+          "core": "c1",
+          "interpretation": "セーターを体に引っかけるような素早い動作を on と組み合わせる",
+          "gloss": "さっと着る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4b/1",
+          "fingerprint": "fcf3ae90487c7ff0a8e008135076437e39eb64bd9b4580ee72151f3c9c66d94a",
+          "core": "c1",
+          "interpretation": "持てる力をすべて捜索という一つの活動へ向ける",
+          "gloss": "注ぎ込む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4c/1",
+          "fingerprint": "b2ec9458dd02624f98c9db6ae6fbf3adb788ba59608fdb985a98b3191d4968ee",
+          "core": "c1",
+          "interpretation": "一方から向こう側まで仮橋を一気に渡すイメージ",
+          "gloss": "急いで架ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5/1",
+          "fingerprint": "0bb66f508cff0b735d2531a0af05bdd6e150067697756aa86b8819c970f701f4",
+          "core": "c1",
+          "interpretation": "throw a party は主催する側が集まりを開くという決まった言い方",
+          "gloss": "送別会を開く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6/1",
+          "fingerprint": "23fd216ca819d487448a210dc23102e81c485819951d94020488802086a134a9",
+          "core": "c1",
+          "interpretation": "throw a fit で幼児の怒りが一気に外へ出る様子を表す",
+          "gloss": "かんしゃくを起こす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/7/1",
+          "fingerprint": "fa58e64c7e4e1bb0ca60596f129383757894f7a9fb420817f2f84f006281aaa3",
+          "core": "c1",
+          "interpretation": "throw a match は勝ちを自分から手放すように意図して負けること",
+          "gloss": "わざと負ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/8/1",
+          "fingerprint": "e9f9a754c5bf83d16ae0b634dc45f7ddb1a85a37aff2c1ac44cf251e74824ed6",
+          "core": "c2",
+          "interpretation": "回転する粘土に手を当てて鉢の形に整える",
+          "gloss": "ろくろで成形する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/9/1",
+          "fingerprint": "92fcbdbdc1b9d326630e20fa9240057566afe0236929365d8cb7d2b7ae070688",
+          "core": "c1",
+          "interpretation": "こぶしを相手に向けて素早く突き出す",
+          "gloss": "繰り出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/10a/1",
+          "fingerprint": "27d6d93f601d489fad47833150e157731893b21af70cb1165704a7ca553d0c28",
+          "core": "c1",
+          "interpretation": "順番を決めるためにさいころを手から放って転がす",
+          "gloss": "振る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/10b/1",
+          "fingerprint": "bd8c03825ec1e3a9291bd0c17425c37baa0d01592496bd8ddcb0bd65f843bf9d",
+          "core": "c1",
+          "interpretation": "ボウリングの球をレーンに沿ってまっすぐ送り出す",
+          "gloss": "投げる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/11/1",
+          "fingerprint": "ad9fed1677a4606f2672546b2db1a038d59a56340a2539ef443caf8815069255",
+          "core": "c1",
+          "interpretation": "用心する気持ちを風に投げ捨てるように、ためらいを捨てて歌う",
+          "gloss": "思い切って行動する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/12/1",
+          "fingerprint": "b205c17f1f162ae8fb90dd7220a5b8e26c16453703bfff7d867ef287a1ce9206",
+          "core": "c1",
+          "interpretation": "ランプから出た光が壁に届き、丸い明るさを作る",
+          "gloss": "投げかける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/12.also/1",
+          "fingerprint": "bca4ac373084c8c9c56b09bd566744bef1edcdfa338e99ffe99d2e1b75d665fe",
+          "core": "c1",
+          "interpretation": "暗い所に光を当てるように、発見が昔の交易を見えやすくする",
+          "gloss": "解明の手掛かりになる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/13/1",
+          "fingerprint": "94d6284a0d67f472b5c731151b85963510de46c926f6e0dde6cbb0f6940c977c",
+          "core": "c1",
+          "interpretation": "自分の身を相手の親切に預けるほど、見知らぬ人に頼る",
+          "gloss": "すがる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/14/1",
+          "fingerprint": "1299de9d81ea889b748ee49119f8fd5366bdf635c381da53d8ff1de54ec9c1cb",
+          "core": "c1",
+          "interpretation": "体操選手が勢いをつけて後方に二回転する技を出す",
+          "gloss": "繰り出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/15a/1",
+          "fingerprint": "32b9c3cb5a7d4edc55dc5716311745a15eae692c13c359861d92c33bd3f7f957",
+          "core": "c3",
+          "interpretation": "古い木が隔年でたくさんのリンゴを生み出す",
+          "gloss": "実をつける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/15b/1",
+          "fingerprint": "3555a1d22cdf96c170d013028f5c4ae799a875b8e6d7dcc4ae9a7eda00caa437",
+          "core": "c3",
+          "interpretation": "雌馬から生まれた子の毛色を目的語で示す",
+          "gloss": "産む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/16a/1",
+          "fingerprint": "8095b2cf19bd8413e3ca555ea01e6517933eec4258bfa5938ff4acaa1c4b527a",
+          "core": "c1",
+          "interpretation": "レバーを別の位置へ一気に倒す",
+          "gloss": "動かす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/16a.also/1",
+          "fingerprint": "7b9b22cd8684d5a6c8246971bcca44a017238f4b59b106771be65b2bc9b5649f",
+          "core": "c1",
+          "interpretation": "スイッチを切り替えた結果が暗闇なので電源を切ったと分かる",
+          "gloss": "切る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/16b/1",
+          "fingerprint": "a6d1898276a82655841c9f4aa42553754b24fc409a95483158ece9d04e7c3316",
+          "core": "c1",
+          "interpretation": "操作でトラックを一気に駆動力が伝わる状態にする",
+          "gloss": "ギアを入れる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/—/1",
+          "fingerprint": "7d747f07da85ecf8af1aed33902c295b092e3bbe5fb8def85d650ed8b3dd04ab",
+          "core": "c1",
+          "interpretation": "何を投げるかより左右どちらの手でも動作ができるかを問う",
+          "gloss": "投げる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1a/1",
+          "fingerprint": "4550f0ac980fcd16d7838a86ec413afcc7583a04ecae8f9a028371eceb375c8c",
+          "core": "c1",
+          "interpretation": "遠くから放たれて捕手まで届いた球を一回の送球として見る",
+          "gloss": "遠投",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b(1)/1",
+          "fingerprint": "799e247fa779771936f5c3a0f165669e82dc5ffb486ee38f78cf738d8b633016",
+          "core": "c1",
+          "interpretation": "さいころを放る動作を一回の手番で数える",
+          "gloss": "一振り",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b(2)/1",
+          "fingerprint": "db294efc774c370d983f0d029fdf3aee825e4cb90df15e10d0dbf0e8aa6e992a",
+          "core": "c1",
+          "interpretation": "さいころを投げる動作から、その結果として出た六の目に焦点を移す",
+          "gloss": "出目",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1c/1",
+          "fingerprint": "2a9a3077dc03de2832a7cce7bb9f33c3ff33c463d2e4a3b1857faeebdc3bada2",
+          "core": "c1",
+          "interpretation": "肩を使って相手を投げ倒す技の名前",
+          "gloss": "背負い投げ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "5c6554f453916e055464a75d4443e81a2aa551fcb4d741a49198745b8ae05b95",
+          "core": "c1",
+          "interpretation": "石を一度投げれば届くほどの距離に店がある",
+          "gloss": "すぐ近く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3a/1",
+          "fingerprint": "d17ff71a868730422fe821a9ed9179364ac64982db6f22092b010ea158caf359",
+          "core": "c1",
+          "interpretation": "ソファの上にさっと掛けて覆える一枚の布を指す",
+          "gloss": "掛け布",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3b/1",
+          "fingerprint": "6dd1dccece6332ce2518fd9b45c1f930d399be862bd5957d47430431a46c10e3",
+          "core": "c1",
+          "interpretation": "肩にふわりと掛けてまとう絹の布を指す",
+          "gloss": "肩掛け",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4/1",
+          "fingerprint": "65d69350d956e6f49f81d7e4fdeff3f954da39414ed6ea405ade8c5027086c80",
+          "core": "c1",
+          "interpretation": "残る力を成功に向けて一度だけ投じる機会",
+          "gloss": "最後の試み",
+          "status": "verified"
+        },
+        {
+          "key": "extra/a throw",
+          "fingerprint": "db518818818c905c5e3e01d34946cd288814dfada5d10a3c5a480a9fedf76601",
+          "core": "c1",
+          "interpretation": "a throw が一回分の単価を示し、ここではバッジ一個に対応する",
+          "gloss": "一個につき",
+          "status": "verified"
+        },
+        {
+          "key": "extra/throw away",
+          "fingerprint": "32c26d0d13b15b89fdeda9be6cbd531bb77939c9bad7449a73c41e3c90830a42",
+          "core": "c1",
+          "interpretation": "away がレシートを手元から遠ざけて処分することを示す",
+          "gloss": "捨てる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/throw up",
+          "fingerprint": "b4ab3926d029d9f26737bf5acaccac07b847f33b29d1dd754ceb3ba65bed5477",
+          "core": "c1",
+          "interpretation": "throw up で胃の中のものが口まで上がって外に出ることを表す",
+          "gloss": "吐く",
+          "status": "verified"
+        },
+        {
+          "key": "extra/throw off",
+          "fingerprint": "d68fa044165781bf7755931a39e091730caeaf472eedebc111a1a01a2fc5b695",
+          "core": "c1",
+          "interpretation": "雑音でタイミングが本来の位置から外れることを off が示す",
+          "gloss": "狂わせる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/throw together",
+          "fingerprint": "8aa6a75531b65b42ec28dc769343d52e32758889f7edb0d1a2accb0a07854d78",
+          "core": "c1",
+          "interpretation": "食材をさっと寄せ集めて一食にまとめる様子を together が示す",
+          "gloss": "手早く作る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/throw out",
+          "fingerprint": "a9cb3211e03dbdb361c9d97097c304067f8167e67b303f90e3c5cddfc20484d5",
+          "core": "c1",
+          "interpretation": "裁判所が事件を審理の対象から外すことを out で表す",
+          "gloss": "退ける",
+          "status": "verified"
+        },
+        {
+          "key": "extra/throw in the towel",
+          "fingerprint": "9a89830a335166726e902093581680864db8c24e3c14d502d6b33ae5c3208f8a",
+          "core": "c1",
+          "interpretation": "ボクシングでタオルを投げ入れる合図になぞらえ、まだ諦めるつもりはないと示す",
+          "gloss": "降参する",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:144",
+      "headword": "operate",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/operate",
+        "https://www.merriam-webster.com/dictionary/operate"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "働いて結果を生む",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 operari",
+                "meaning": "働く・作用する"
+              }
+            ],
+            "meaning": "仕事をする。英語 operation からできた可能性もある"
+          },
+          "bridge": "機械や規則が働く場合と、人が機械や事業を動かす場合で、主語の役割を見分ける。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "5b0f7d68e02cba23890e940654edbeaa806c303d8a182672fe6b5deae10f50d1",
+          "core": "c1",
+          "interpretation": "ポンプ自体が仕事をするときの音が静かだ",
+          "gloss": "作動する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "a8f67a332a30f809aca3d5ea71ac63cf2ecf1e57dee9f0a8c8368553fa26d559",
+          "core": "c1",
+          "interpretation": "規則が適用されて私たちに有利な結果を生む",
+          "gloss": "作用する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3a/1",
+          "fingerprint": "6631c17d6d540a00d449664f3940dbee056df949e5e4024ea78fcc278c269009",
+          "core": "c1",
+          "interpretation": "航空会社が業務を行う範囲をアジア各地に広げている",
+          "gloss": "事業を展開する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3b/1",
+          "fingerprint": "f6f3b002551fe29220e2823ff5bd5cc72e00703072358021cb43d81c9936974c",
+          "core": "c1",
+          "interpretation": "医師が外科的な処置を施した部位を on で示す",
+          "gloss": "手術する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3c/1",
+          "fingerprint": "72a073f7dbf154203a30b70051bd47370599065258f4395aaf16398140441a6a",
+          "core": "c1",
+          "interpretation": "救助隊が任務を遂行する場所が敵陣の後方だ",
+          "gloss": "活動する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/4/1",
+          "fingerprint": "232765f9e1b070bd3c3bdd21fcfd1811262e1cc193892023cda5b4af7cd924dd",
+          "core": "c1",
+          "interpretation": "how でチームがどのようなやり方で活動するかに注目する",
+          "gloss": "仕事を進める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/5/1",
+          "fingerprint": "657c5ecba00d05e3cc92a3c67dede8ed89699c5c944355682367b18cc611f2da",
+          "core": "c1",
+          "interpretation": "運転手がバスを動かして走らせるために免許が必要だ",
+          "gloss": "運転する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "371ea41492a8015770fbc56c160c5395c33d86b363e910b6f783726a20435301",
+          "core": "c1",
+          "interpretation": "知らせが人の考え方に働きかけ、生じた変化を目的語にする",
+          "gloss": "引き起こす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "cee421c278d42b8e978b6e2b5348d67baf2eacd9ec788728f43fc604afd0aa6b",
+          "core": "c1",
+          "interpretation": "カメラの機能を使いこなして動かせるかを問う",
+          "gloss": "操作する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "b5b60e5fb6255461524903adb7e4e8ecaaa6b3d43da12ba849653b3a79e66933",
+          "core": "c1",
+          "interpretation": "船を動かすだけでなく、定期的な輸送サービス全体を維持する",
+          "gloss": "運営する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "44ee4586c9ceb4b63c13f1407a567607c6c074de6c027a337d6ab7b34ff09ad9",
+          "core": "c1",
+          "interpretation": "計算の働きを受ける数を主語にし、別々に処理すると述べる",
+          "gloss": "演算を施される",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3.especially/1",
+          "fingerprint": "891cf7f73fe5e1f84a2898e6cb23db52760c5b0db5a4c982e4a335aa68700b6e",
+          "core": "c1",
+          "interpretation": "負傷した手が外科医の処置の対象であることを on が示す",
+          "gloss": "手術を施す",
+          "status": "verified"
+        },
+        {
+          "key": "extra/operate under",
+          "fingerprint": "eff6b07ad212347a879b9a6a6556697c8fcd7463a9bd441010eec0ef305c1837",
+          "core": "c1",
+          "interpretation": "under 以下の時間制限が仕事を進める条件になる",
+          "gloss": "活動する",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:145",
+      "headword": "repair",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/repair",
+        "https://www.merriam-webster.com/dictionary/repair"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "再び使える状態に整える",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 re-",
+                "meaning": "再び"
+              },
+              {
+                "form": "parare",
+                "meaning": "準備する"
+              }
+            ],
+            "meaning": "再び整える（reparare）"
+          },
+          "bridge": "壊れた部分に手を加え、損なわれた働きや状態を取り戻す。"
+        },
+        {
+          "id": "c2",
+          "image": "ある場所へ足を運ぶ",
+          "origin": {
+            "parts": [
+              {
+                "form": "後期ラテン語 re-",
+                "meaning": "戻って"
+              },
+              {
+                "form": "patria",
+                "meaning": "故郷"
+              }
+            ],
+            "meaning": "故郷に帰る（repatriare）"
+          },
+          "bridge": "戻ってくる場所を起点に、決まった所へ向かう動きや人の集まる先を捉える。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "26c1380f62e51eb35b00218e971089a9fe58d4585079831ae812d6c3aa1a60f1",
+          "core": "c1",
+          "interpretation": "水漏れを止めて蛇口がきちんと閉まる状態に戻す",
+          "gloss": "修理する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "947153ec831d60752c4fe7909fda56b75556b6a842581e01602363fdfe875048",
+          "core": "c1",
+          "interpretation": "体が傷んだ組織を自ら元の状態に近づける",
+          "gloss": "修復する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "fe0f74fb32081c568bb7f7c030ea5eabbc8acd2322aa2041c006c520a63458b7",
+          "core": "c1",
+          "interpretation": "言葉で相手を傷つけた結果を少しでも元に戻そうとする",
+          "gloss": "償う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/—/1",
+          "fingerprint": "7b6833d0b8d044e62eeb969a8a74df4256da94d8cf8f9a60287aa4d4bca48454",
+          "core": "c1",
+          "interpretation": "新しい物と交換せず、今の物を再び使えるようにする",
+          "gloss": "直す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1a/1",
+          "fingerprint": "c4d65a1fcafb018c57a6ad0aa0890487fcaed3bbe846a175710f4809a4cd98d9",
+          "core": "c1",
+          "interpretation": "修理という行為より、手を入れて回復した状態が続いた期間に注目する",
+          "gloss": "直した箇所",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b/1",
+          "fingerprint": "79da1502a637373276dd9693ac74a1a0c7780fa79bee10562507f6f3236059e3",
+          "core": "c1",
+          "interpretation": "under repair で橋が元の機能を取り戻す作業の途中にあると示す",
+          "gloss": "修理中",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1c/1",
+          "fingerprint": "df131f98068ea8074d4dec2dfe461443d3fe2d6671d1dc968a33c8eb53c61f47",
+          "core": "c1",
+          "interpretation": "睡眠が体の組織を元に戻す過程を助ける",
+          "gloss": "修復",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2a/1",
+          "fingerprint": "c4e8d00aa0f6e2a5d9ed8bdfd47995c3eadb55eea9f64b04fd0982472ca5be32",
+          "core": "c1",
+          "interpretation": "in poor repair は修繕が十分でなく屋根が傷んだ状態を表す",
+          "gloss": "手入れの悪い状態",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2b/1",
+          "fingerprint": "5567cbdd18aee6155e2f2536c9d956a14da99ca504f7ae84901b36f25777b05a",
+          "core": "c1",
+          "interpretation": "keep と in repair で必要に応じて直し、柵を使える状態に保つ",
+          "gloss": "良好な状態に保つ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vi/1a/1",
+          "fingerprint": "c832524f134980bfd5fe90662d6685aa03e6aba876fd41997b5ca1ea3c799319",
+          "core": "c2",
+          "interpretation": "食事の後に一行が向かった部屋を to で示す改まった表現",
+          "gloss": "移動する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vi/1b/1",
+          "fingerprint": "dfbad8c86b9d6dab4b301bff9a54a18d6f8d30afe1ab2473f4d581f18f0c235a",
+          "core": "c2",
+          "interpretation": "支持者がそれぞれ首都へ足を運び同じ場所に集結する",
+          "gloss": "集まる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/1/1",
+          "fingerprint": "5c7a2e5076d5ddf12d2641ff0da8c50602ac96f6d7bccbf8a6e74352d16fc005",
+          "core": "c2",
+          "interpretation": "井戸に人々が繰り返し足を運ぶ行為を名詞として捉える",
+          "gloss": "たびたび訪れること",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/2/1",
+          "fingerprint": "a68e2567c46a8fc7998d7e8317e07a29034511198069f74db8da50ec5583af83",
+          "core": "c2",
+          "interpretation": "船乗りが何度も訪れる行為から、訪れる宿そのものを指す",
+          "gloss": "行きつけの場所",
+          "status": "verified"
+        },
+        {
+          "key": "extra/beyond repair",
+          "fingerprint": "afac0919dd230c4dc2d626c0f8cf6815bfa0c9ff2f8f0f03fbbd85b75fb8fada",
+          "core": "c1",
+          "interpretation": "beyond で損傷が直せる限度を越えたことを示す",
+          "gloss": "修理できないほど",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}
