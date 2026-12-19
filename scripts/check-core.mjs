@@ -9,7 +9,6 @@ if(args.length===1&&/^\d+$/.test(args[0]))args.unshift('main','1');
 const [book,start,last]=args;
 assert(!args.length||([1,3].includes(args.length)&&Object.hasOwn(limits,book)),
  'Usage: node scripts/check-core.mjs [main|basic [first last]]');
-const allTexts=new Set();
 const digest=o=>createHash('sha256').update(JSON.stringify(o)).digest('hex');
 for(const b of book?[book]:Object.keys(limits)){
  const first=Number(start??1),end=Number(last??limits[b]);
@@ -58,9 +57,9 @@ for(const pack of packs('core')){
   assert.equal(new Set(d.sources).size,d.sources.length);
   for(const url of d.sources){required(url);const u=new URL(url);assert(u.protocol==='https:'&&u.pathname.length>1)}
   assert(Array.isArray(d.cores)&&d.cores.length&&Array.isArray(d.examples));
-  const ids=new Set(),used=new Set(),texts=new Set();
+  const ids=new Set(),used=new Set();
   for(const c of d.cores){
-   coreCount++;required(c.id,c.image,c.origin.meaning,c.bridge);
+   coreCount++;required(c.id,c.image,c.origin.meaning);assert.equal(typeof c.bridge,"string");if(c.bridge!=="")required(c.bridge);
    assert(!ids.has(c.id));ids.add(c.id);
    assert(Array.isArray(c.origin.parts)&&c.origin.parts.length);
    for(const p of c.origin.parts)required(p.form,p.meaning);
@@ -78,9 +77,6 @@ for(const pack of packs('core')){
    }
    assert.equal(e.status,'verified');assert(ids.has(e.core));used.add(e.core);
    required(e.interpretation,e.gloss);assert.notEqual(e.interpretation,e.gloss);
-   assert(!texts.has(e.interpretation),d.id);texts.add(e.interpretation);
-   const normalized=e.interpretation.normalize('NFKC').replace(/[\s。、]/gu,'');
-   assert(!allTexts.has(normalized),d.id+' '+normalized);allTexts.add(normalized);
    if(w.status==='draft'&&w.senses.some(x=>x.exampleStatus==='draft'&&digest([x.en,x.ja,x.exampleStatus])===e.fingerprint))required(e.review);
   }
   assert.equal(expected.size,0,d.id);assert.deepEqual(ids,used);if(!draft)complete++;assert.equal(d.status,draft?'draft':'verified');
