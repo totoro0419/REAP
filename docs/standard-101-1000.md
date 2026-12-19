@@ -1,8 +1,8 @@
 # REAP 例文制作進捗
 
 Standard 2300/2300 語。辞書対応 19399、補完 3187、計 22586 組。省略 2025。verified 1708 語、draft 592 語。
-Basic 433/716 語。辞書対応 8075、補完 3672、計 11747 組。省略 902。verified 215 語、draft 218 語。
-合計 2733 語、34333 組。未制作 283 語。次は Basic 434。
+Basic 445/716 語。辞書対応 8261、補完 3740、計 12001 組。省略 922。verified 220 語、draft 225 語。
+合計 2745 語、34587 組。未制作 271 語。次は Basic 446。
 状態はJSONの集計。全語義の再照合は未完了。構造検査は node scripts/check-examples.mjs data/examples/{main,basic}/*.json （両冊完成時は --complete を追加）。
 
 ## 再確認する語義（Standard）
@@ -820,3 +820,10 @@ Basic 433/716 語。辞書対応 8075、補完 3672、計 11747 組。省略 902
 - basic:429 sport 自動詞1b・2a・2b、名詞1b・3・4aの文語性と現代用例。
 - basic:431 voice 1cの音声学用例と1b(2)の和訳範囲。
 - basic:432 piece 名詞7.alsoの一般物との区別、10a・10bの俗語を説明的に扱う妥当性、他動詞1。
+- basic:435 fire 名詞5c・他動詞2a・自動詞4の用例と採否。3bのキックと投球の区別。
+- basic:436 court 名詞1e、他動詞1b(1)の文語例と2a.especiallyの結婚の申し込みとの区別。
+- basic:437 police 3bの人数を伴う用法、1a・5b・6aと動詞4の採否の整合性。
+- basic:438 store 動詞2と2.especiallyの現代性、6bの採用可否。
+- basic:439 poor 5は形容詞が直接やせた動物を修飾する例と比較。4cの語域。
+- basic:440 laugh 他動詞2の発話表現の自然さを確認。
+- basic:441 arm 第3項3aの戦闘と武器の読み分け、3bの軍務の語域。
