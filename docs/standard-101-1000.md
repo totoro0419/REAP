@@ -1,8 +1,8 @@
 # REAP 例文制作進捗
 
 Standard 2300/2300 語。辞書対応 19399、補完 3187、計 22586 組。省略 2025。verified 1708 語、draft 592 語。
-Basic 252/716 語。辞書対応 4974、補完 2511、計 7485 組。省略 515。verified 135 語、draft 117 語。
-合計 2552 語、30071 組。未制作 464 語。次は Basic 253。
+Basic 259/716 語。辞書対応 5126、補完 2584、計 7710 組。省略 548。verified 138 語、draft 121 語。
+合計 2559 語、30296 組。未制作 457 語。次は Basic 260。
 状態はJSONの集計。全語義の再照合は未完了。構造検査は node scripts/check-examples.mjs data/examples/{main,basic}/*.json （両冊完成時は --complete を追加）。
 
 ## 再確認する語義（Standard）
@@ -719,3 +719,7 @@ Basic 252/716 語。辞書対応 4974、補完 2511、計 7485 組。省略 515�
 - basic:245 hard 6b の植物、8b(2) の cases の自然さ、4b の金兌換の範囲を確認。
 - basic:247 control 名詞1a の行為と管制組織の区別を再点検。
 - basic:249 concern 名詞5 の器具を指す用法の現代性。
+- basic:253 stand 名詞1c(2)、2、5b の現代性と他動詞4bの採否。
+- basic:254 whole 形容詞1a(3) の古い表現の採否、1cと1a(1)の区別。
+- basic:258 fall 他動詞の fell 1 参照範囲、vi 6d、名詞9の省略と旧用法の再確認。
+- basic:259 water 名詞7 の単独使用、他動詞4の一般義と専門義を再検討。
