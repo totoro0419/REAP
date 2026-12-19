@@ -1,0 +1,535 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:101",
+      "headword": "damage",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/damage",
+        "https://www.merriam-webster.com/dictionary/damage"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "元のよい状態を損なう",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 damnum",
+                "meaning": "損失・害"
+              }
+            ],
+            "meaning": "傷つけられて生じる損失（古仏語 damage）"
+          },
+          "bridge": "壊れた部分だけでなく、価値や信用が減った分も損失と考える。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "af4f67ec690fda141c23cef99ffb627050d219c0cc0c482973d5ed827053b219",
+          "core": "c1",
+          "interpretation": "雨漏りで部屋が傷んだ範囲に目を向けている",
+          "gloss": "被害",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "ba9c4e2daec40622d38dd4dca582d2992cc1d73f12a28888f41b8efd9232f015",
+          "core": "c1",
+          "interpretation": "複数形で、乗客が被った損害を埋め合わせるために支払うお金を指す",
+          "gloss": "損害賠償金",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "a1edc80b3cb7dfb31e4cafd22280314ff44b6bacdce21d5894c1635ca1c3a206",
+          "core": "c1",
+          "interpretation": "タイヤ代で財布がどれだけ痛むかと冗談めかして金額を聞く",
+          "gloss": "お代",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/—/1",
+          "fingerprint": "030c971ec996a7108ce5c7ce278249654d23689cb5650b892bc5ee6400a0d55d",
+          "core": "c1",
+          "interpretation": "日光で古い写真の色や画質が損なわれる",
+          "gloss": "傷める",
+          "status": "verified"
+        },
+        {
+          "key": "extra/do damage to",
+          "fingerprint": "0ce9d8767fb5891fba9046eb603e2785c74cf9e981ad07fa4e9a9373b8d1967a",
+          "core": "c1",
+          "interpretation": "do damage to の後に、うわさで評価が下がった対象を置く",
+          "gloss": "損害を与える",
+          "status": "verified"
+        },
+        {
+          "key": "extra/the damage is done",
+          "fingerprint": "f15980448906873288d48d97888a0c9b546f311f73cf4bd45cb54ca187bef626",
+          "core": "c1",
+          "interpretation": "投稿を消しても、すでに生じた悪影響までは取り消せない",
+          "gloss": "もう手遅れだ",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:102",
+      "headword": "destroy",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/destroy",
+        "https://www.merriam-webster.com/dictionary/destroy"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "組み上がったものを崩し去る",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 de-",
+                "meaning": "逆に・下へ"
+              },
+              {
+                "form": "struere",
+                "meaning": "積み上げる"
+              }
+            ],
+            "meaning": "築いたものを取り壊す（destruere）"
+          },
+          "bridge": "形が崩れる場合も、働きや関係が成り立たなくなる場合もある。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "2f0d4b771f203eb9641ac9d76b729b5f460b04d9342698425ca50c0776a479c2",
+          "core": "c1",
+          "interpretation": "火で木橋の構造が崩れ、橋として使えなくなる",
+          "gloss": "焼き落とす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "874526e485ca8ba6815431fb461a16451f5e633f7fffe4509fd1d2d23c571f55",
+          "core": "c1",
+          "interpretation": "感染した植物を生きたまま残さず、感染源をなくす",
+          "gloss": "処分する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "a9b3f3753d2391c74b200ccf44fd56c2eb5548f9f124478d2434bbb3315c02c2",
+          "core": "c1",
+          "interpretation": "酵素そのものの形より、熱でその働きがなくなる点に注目する",
+          "gloss": "失わせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2c/1",
+          "fingerprint": "448e0eda0f2e5fbd297e2e7fdf5ef01f8328390afd0b239c858fccebf97f0f59",
+          "core": "c1",
+          "interpretation": "侵攻軍が組織として戦い続けられなくなる",
+          "gloss": "壊滅させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2d/1",
+          "fingerprint": "4af31fc23ea28fdc701a0e4493d4f257e466248556e5a037e6d1162f34cffa16",
+          "core": "c1",
+          "interpretation": "九点差で相手に勝負をさせないほどの圧勝を、敵軍の壊滅になぞらえる",
+          "gloss": "完敗させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/—/1",
+          "fingerprint": "53b64f3ad1ea55b6acd2f77c0783b3e42369e3e8310aeb53627ba307c926232e",
+          "core": "c1",
+          "interpretation": "受粉を助ける虫と対比し、何を壊すかを示さず害を及ぼす働きだけを述べる",
+          "gloss": "破壊する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/destroy trust",
+          "fingerprint": "fd10888f239fa2e360c68f84bcd328d17290ff91978da21f9ca21eb409dbed61",
+          "core": "c1",
+          "interpretation": "何年もかけて築いた信頼が一つのうそで成り立たなくなる",
+          "gloss": "打ち砕く",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:103",
+      "headword": "ruin",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/ruin",
+        "https://www.merriam-webster.com/dictionary/ruin"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "よい状態が崩れ落ちる",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 ruere",
+                "meaning": "激しく落ちる・崩れる"
+              }
+            ],
+            "meaning": "崩壊（ラテン語 ruina）"
+          },
+          "bridge": "建物が崩れる姿を、暮らしや計画が台無しになる様子にも重ねる。崩れた後の姿にも注目できる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "86e51984163a9f56e4e7369d786a76c392659241722ae504ec1c8ad37b419b04",
+          "core": "c1",
+          "interpretation": "インクの染みで白いシャツの持ち味が失われる",
+          "gloss": "台無しにする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "f3e0d00ae07d18126a365b620636fbc688060ac65a546df00d2cca8d160b6d4a",
+          "core": "c1",
+          "interpretation": "二度の不作で一家の暮らしを支える経済的な土台が崩れかける",
+          "gloss": "破産させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1c/1",
+          "fingerprint": "0b9fe728baeccaf57bbdba3477837a8d15f9c6c01cece75192e7726e06915155",
+          "core": "c1",
+          "interpretation": "不祥事で裁判官が築いてきた社会的な信用が崩れる",
+          "gloss": "失墜させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "6dab9ee70f1818b8b58568ce6c186006e0a0f5058f7b03df32d494ea6f6d0283",
+          "core": "c1",
+          "interpretation": "先に話してしまうと、初めて知ったときの驚きがなくなる",
+          "gloss": "台無しにする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "951b8046f9e5df05757b01f1fa81b87b3a9ba44c48891daad9eab187a7ffc9cb",
+          "core": "c1",
+          "interpretation": "地震で村全体が元の生活を営めないほど壊れる",
+          "gloss": "壊滅させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/—/1",
+          "fingerprint": "89f1d233ce4cc1fea8d96fcfe1c641aa152973768308970c540f40b900c5d225",
+          "core": "c1",
+          "interpretation": "古い詩の中で、塔そのものを主語にして倒れていく姿を描く",
+          "gloss": "崩れ落ちる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1a/1",
+          "fingerprint": "17868ed2da70495e05ee57c862fbbb4f888fb93ccc5376b71e34035b175970fc",
+          "core": "c1",
+          "interpretation": "fall into は、放置された製粉所が朽ちていく状態への移行を表す",
+          "gloss": "荒廃する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b/1",
+          "fingerprint": "8465cc8e84e4a1b03904aaee04b9d2b9bd80478b04e7e2b86aa814f92287b359",
+          "core": "c1",
+          "interpretation": "複数形で、町が崩れた後もあちこちに残る建造物の跡を指す",
+          "gloss": "遺跡",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "c8b539ca59d0b5da2aa0b0361d0ec36ed20ffa6f552f4c2bad047654e93e4c85",
+          "core": "c1",
+          "interpretation": "屋根を失った城を、かつての姿をとどめない一つの建物として見る",
+          "gloss": "廃墟",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3a/1",
+          "fingerprint": "48a78dff6f19d526493b754beabc20a912a60f4bf69dab0f50ab4cc7b0c202f5",
+          "core": "c1",
+          "interpretation": "軍が通った道筋に沿って、壊されたものが残る",
+          "gloss": "破壊の跡",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3b/1",
+          "fingerprint": "46e1609eeac1befd4946004dd9dd0c5fcc1a2e3e5d72559b7fe37b6ab6c71281",
+          "core": "c1",
+          "interpretation": "塩水で水田が稲を育てる場所としての働きを失う",
+          "gloss": "壊滅的な被害",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4a/1",
+          "fingerprint": "f0d83c6ef736a87a1425c56ea4042b18369ace06ea0e5d32184943d5e1ce1038",
+          "core": "c1",
+          "interpretation": "会社の資金面の支えが崩れ、事業を続けられなくなる",
+          "gloss": "経営破綻",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/5/1",
+          "fingerprint": "4d4ae9b473bd38b55a08aa9dbb77820be3cd94c0bd1391176fb645384c20ebd1",
+          "core": "c1",
+          "interpretation": "転落した結果から、その転落を招いた本人の自尊心に焦点を移す",
+          "gloss": "身を滅ぼす原因",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in ruins",
+          "fingerprint": "5be98eabef43c84e346de4982e9357bffbfe439e167216002200ae3985e102fd",
+          "core": "c1",
+          "interpretation": "取引が流れ、計画が建物の残骸のようにまとまりを失った状態を in ruins で示す",
+          "gloss": "めちゃくちゃになって",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:104",
+      "headword": "danger",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/danger",
+        "https://www.merriam-webster.com/dictionary/danger"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "害が及びかねない",
+          "origin": {
+            "parts": [
+              {
+                "form": "古仏語 dangier",
+                "meaning": "支配力・危害を加える力"
+              }
+            ],
+            "meaning": "相手を意のままにできる力"
+          },
+          "bridge": "他人の力に身を委ねる場面を思い浮かべると、自分では害を防ぎきれない危うさが見えてくる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "d75dd9bd55ab0b1a0384ad02e5bcfa358c048e843f78e2548742d8396654c80d",
+          "core": "c1",
+          "interpretation": "in で危うい状況の中にいることを示し、of 以下で凍死という結果を示す",
+          "gloss": "危険にさらされて",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "f06a6fc7c3203f9c9855d7387d0094eeca01c77777ece5058add71338261ffca",
+          "core": "c1",
+          "interpretation": "登山者にけがをさせかねない浮き石そのものに焦点を当てる",
+          "gloss": "危険なもの",
+          "status": "verified"
+        },
+        {
+          "key": "extra/out of danger",
+          "fingerprint": "3e455958744a3d613936bb75a47a786ffba631c361773fda02400d60a79381e9",
+          "core": "c1",
+          "interpretation": "out of で、命にかかわる事態が起こりかねない段階を抜けたと示す",
+          "gloss": "危険を脱して",
+          "status": "verified"
+        },
+        {
+          "key": "extra/there is a danger that",
+          "fingerprint": "71426f8d33d94da9522c9a42307bb91cee8c70bd9b354231cd30466e6d40322a",
+          "core": "c1",
+          "interpretation": "that 以下の終電を逃すという不都合が現実になる可能性を指す",
+          "gloss": "おそれ",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:105",
+      "headword": "neighbor",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/neighbor",
+        "https://www.merriam-webster.com/dictionary/neighbor"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "すぐそばで暮らす",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 neah",
+                "meaning": "近くに"
+              },
+              {
+                "form": "gebur",
+                "meaning": "住む人"
+              }
+            ],
+            "meaning": "近くの住人（neahgebur）"
+          },
+          "bridge": "近くに住む人を起点に、場所同士の近さや、そこから生まれる付き合いにも目を向ける。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "e38bd900ef1739b5f334587aaea083cf6bad6d7895c878048a95d919b9f5dfed",
+          "core": "c1",
+          "interpretation": "パンを持ってきた人たちを、住まいが近いという関係から呼ぶ",
+          "gloss": "近所の人",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "b8fd4fe3915b5ad8cad747612c2cc300d80718395f02ad8c32b2a7e73a49f658",
+          "core": "c1",
+          "interpretation": "愛を向ける相手を、家の距離を越えて自分と関わる一人の人間として見る",
+          "gloss": "隣人",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/—/1",
+          "fingerprint": "565b8de7fcb7905c307308e5dec1c537d1c43250deab8fe658e5b549cdca8161",
+          "core": "c1",
+          "interpretation": "消防署を共有する二つの町が互いに近いことを名詞の前で示す",
+          "gloss": "近隣の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/—/1",
+          "fingerprint": "37d2c29ffddc2d7e12d4dd2528b2fb2e4150f1b63c97ede729910cf52dbedc7c",
+          "core": "c1",
+          "interpretation": "農場を主語にし、すぐ隣にある自然保護区を目的語に置く",
+          "gloss": "隣接する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vi/1/1",
+          "fingerprint": "4405fefcf3724d5f097bebcce2d27d6d411829b82c60af56157ef22b18b819ce",
+          "core": "c1",
+          "interpretation": "二つの家族が長い間、互いの近くで暮らしていた",
+          "gloss": "近所に住む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vi/2/1",
+          "fingerprint": "5e91ea317a9842a6e931ed90af449cdafecfbd1472cd53b8b2c4207b9c220d7c",
+          "core": "c1",
+          "interpretation": "with 以下の家族と、近くに住む者同士として交流していた",
+          "gloss": "近所付き合いをする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/next-door neighbor",
+          "fingerprint": "dabafc154f7beaa6d129430ed9ea466c9918983b5a1520ac695fb18fb626b092",
+          "core": "c1",
+          "interpretation": "next-door で、近所の中でも家がすぐ隣にある人に絞る",
+          "gloss": "隣の家の人",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:106",
+      "headword": "audience",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/audience",
+        "https://www.merriam-webster.com/dictionary/audience"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "耳を傾ける側",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 audire",
+                "meaning": "聞く"
+              }
+            ],
+            "meaning": "耳を傾けること（古仏語 audience）"
+          },
+          "bridge": "聞く行為から、聞いてくれる人々や、話を聞いてもらえる機会を捉える。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "0b8bba82e2b96fcddfad71288cb29dedb1d2f5b20313b8c4ff8dadadd3f64f81",
+          "core": "c1",
+          "interpretation": "踊りを受け取る側として、会場で鑑賞していた人々をひとまとめにする",
+          "gloss": "観客",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "3f6693f669af986b2cd30ab6d0727550a35292c61ffb705b5a313d9aaefc5ee4",
+          "core": "c1",
+          "interpretation": "配信を聞く側は、同じ場所に集まらず世界中に広がっている",
+          "gloss": "リスナー",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "4626af355d3b6f2ee5abd6d13ce48a1f63438a33230059db4d66fa7e314ef4e1",
+          "core": "c1",
+          "interpretation": "詩人の言葉に耳を傾けるのは、ここでは作品を読み続ける人たち",
+          "gloss": "読者層",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "da31bd3d66d93e0886ae70dbbfd71e113c3821a0041f2033e3206b287a6b0dcc",
+          "core": "c1",
+          "interpretation": "国王が大使の話を直接聞くために設けた公式の機会を指す",
+          "gloss": "謁見",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/1",
+          "fingerprint": "c168a6a96997dafcd1047b92618c49ed532386a6b1ea0a5640a4cc2073a79943",
+          "core": "c1",
+          "interpretation": "労働者が訴える懸念に耳を貸す人がようやく見つかった",
+          "gloss": "話を聞いてくれる相手",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "bde034d983d042d45136052f7faf196f5d7fcb483e5026831ece03aeb676ea36",
+          "core": "c1",
+          "interpretation": "give audience to で、両者にそれぞれの主張を聞いてもらう機会を与える",
+          "gloss": "言い分を聞く",
+          "status": "verified"
+        },
+        {
+          "key": "extra/target audience",
+          "fingerprint": "1349578b23333230cb4fd66eed01e12d5314e083dcce9ad769df5a2ed697dbef",
+          "core": "c1",
+          "interpretation": "target で、案内書の内容を届けたい相手に焦点を絞る",
+          "gloss": "想定読者",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}
