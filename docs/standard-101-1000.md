@@ -1,9 +1,9 @@
 # REAP 例文制作進捗
 
 Standard 2300/2300 語。辞書対応 19471、補完 3200、計 22671 組。省略 1972。verified 2280 語、draft 20 語。
-Basic 716/716 語。辞書対応 11413、補完 4622、計 16035 組。省略 1216。verified 413 語、draft 303 語。
-合計 3016 語、38706 組。未制作 0 語。再確認対象 323 語。全件構造検査合格。
-JSONから集計。収録済み範囲の構造検査と意味検証は別。全件検査は node scripts/check-examples.mjs data/examples/{main,basic}/*.json --complete
+Basic 716/716 語。辞書対応 11428、補完 4624、計 16052 組。省略 1201。verified 456 語、draft 260 語。
+合計 3016 語、38723 組。未制作 0 語。再確認対象 280 語。全件構造検査合格。
+JSONから集計。構造検査と意味検証は別。node scripts/check-examples.mjs data/examples/{main,basic}/*.json --complete は38,723組で合格。以降は実行環境の切断に伴い同スクリプトをV8で実行（ファイル読込・引数・assert・出力のみ代替）。
 
 ## 再確認する語義（Standard）
 
@@ -33,50 +33,7 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - basic:21 do 他動詞20bの単独例に変更。英国口語での頻度と自然さを追加照合。
 - basic:25 but 接続詞1dのunless相当の用例と1eの非標準性を再確認。
 - basic:27 by 形容詞1・2の独立した修飾例と複合語の区別、名詞の成句以外での使用域。
-- basic:77 over 形容詞1a〜cの独立用法、動詞の使用域。
-- basic:79 after アイルランドの助動詞用法の文脈と名詞2の地域限定性を確認。
-- basic:81 where 名詞2と間接疑問の区別、接続詞5の使用域を再確認。
-- basic:85 need 自動詞1のif need beは名詞の可能性があり要差し替え。自動詞2の現代用例を確認。
-- basic:87 how 副詞4の旧用法でhow単独とhow muchの区別、1dの解釈を再確認。
-- basic:88 back 形容詞4の表記、自動詞と形容詞・副詞の区分を再確認。
-- basic:89 may 名詞2・3・4の文学的・地域的な使用域を再確認。
-- basic:94 tell 自動詞3の他動詞との区別、名詞第3項の一般用法と専門語義の境界を確認。
-- basic:96 call 名詞1bの模倣音そのもの、4の単独使用と動詞1hの対象を再確認。
 - basic:99 down 自動詞、形容詞5a、名詞5のdowner参照先と語域、名詞8の標準的表現との関係を再確認。
-- basic:100 show 自動詞3a・4a、名詞3の自然さと現代の地域差を確認。
-- basic:102 man 動詞3、名詞3b・3c・7・8の使用域と語義対応を再確認。
-- basic:103 change 名詞1eと4の語域・省略区分を再確認。
-- basic:104 place 名詞1a〜c・10、他動詞6bの例が用法を十分に分けているか確認。
-- basic:108 still 形容詞1b、名詞第6項1と動詞第5項の使用域を再確認。
-- basic:113 try vt2d prove の現代用例と使用域を再確認
-- basic:115 number 7b 参照先 policy の区分と省略可否、5c の用例再検討
-- basic:117 part vi3a・3b と vt2 の文体、略記2の省略判断を確認
-- basic:118 point 名詞8b(1)の一般用法と終止符、17.alsoの略称、vi4の現代性を再確認
-- basic:123 start vi7・vt8の専門性、名詞1b・1cの自然さを要確認
-- basic:124 talk vi2・vt4の言語名との結合、名詞7bの用例再確認
-- basic:126 put vi1とespeciallyの自動詞単独用例、名詞1の競技表現を再確認
-- basic:128 become vi1a 哲学的な絶対用法のより具体的な用例を検討
-- basic:133 late 形容詞2b・2cの現代の使用域を再確認
-- basic:134 high 名詞1aの地形用語、形容詞9cと11の区別を確認
-- basic:136 off 形容詞1a・5a・5b、viの命令形と副詞の区別を再確認
-- basic:137 next 前置詞next単独の地域・文体差を確認
-- basic:138 live 形容詞3・4・5の使用域と用例の自然さを再確認
-- basic:139 why 名詞2と1の区別を再確認
-- basic:141 world 名詞3 begin the world の歴史的用法、8と10の区別を再検討
-- basic:143 play vi1b(5)と1b(1)の差、vt5aの省略、名詞7bの自然さを要確認
-- basic:145 must 第4項名詞1 muskの使用域と名詞2の自然な現代用例を確認
-- basic:146 home 名詞6の品詞を明確にする例、vi1の文体を再確認
-- basic:149 house vi lodgeの現代性、名詞8の採否を再確認
-- basic:150 report 名詞1b、動詞2cの用例の使用域を再確認
-- basic:152 woman 5b other woman で単独語義が十分示せるか、5cの語感と派生形の品詞を確認
-- basic:154 book 名詞1fの出版用語、vi3.especiallyの統語を確認
-- basic:156 let vi2の契約用語と接尾辞2の派生例を再確認
-- basic:159 keep vi4・6と名詞2b・2cの現代性、vi2の親区分の扱いを再確認
-- basic:162 question 名詞2bとalsoで尋問・正式調査を明確に区別できるか再確認
-- basic:165 big 副詞2の大声の意味と形容詞7aの文体・8の採否を要確認
-- basic:166 set vt9c・18aと18e、vi4a・6b、名詞1a・3a・11、形容詞5b・6の用例と使用域を再照合
-- basic:167 small 副詞2の現代性、名詞2bのsmallclothes参照先と採否を確認
-- basic:168 study 名詞4、vi3・vt3の古い文体と現代での採否を確認
 - basic:172 run vt13b(2)の辞書上の品詞と例文、vi12b、vt7a、名詞1f、形容詞3、名詞4の親区分を要確認
 - basic:173 under 形容詞1aの分かち書き、1b・3の複合語内での品詞を確認
 - basic:174 turn vt2a(3)の比喩、9bの専門性、vi2b(2)・5a(3)、名詞2c・6b・14bと親区分を再確認
