@@ -1,8 +1,8 @@
 # REAP 例文制作進捗
 
-Standard 2300/2300 語。辞書対応 19403、補完 3192、計 22595 組。省略 2024。verified 1746 語、draft 554 語。
+Standard 2300/2300 語。辞書対応 19414、補完 3192、計 22606 組。省略 2017。verified 1801 語、draft 499 語。
 Basic 716/716 語。辞書対応 11407、補完 4618、計 16025 組。省略 1220。verified 385 語、draft 331 語。
-合計 3016 語、38620 組。未制作 0 語。再確認対象 885 語。全件構造検査合格。
+合計 3016 語、38631 組。未制作 0 語。再確認対象 830 語。全件構造検査合格。
 JSONから集計。収録済み範囲の構造検査と意味検証は別。全件検査は node scripts/check-examples.mjs data/examples/{main,basic}/*.json --complete
 
 ## 再確認する語義（Standard）
@@ -32,84 +32,29 @@ JSONから集計。収録済み範囲の構造検査と意味検証は別。全�
 - main:200 ground vi3の前置詞と使用域
 - main:202 sight 動詞3–4bの使用域と名詞5a・6aの区別
 - main:207 plant 名詞3 植え付け以外の用例
-- main:208 bloom 他動詞2の自然さ
-- main:220 lazy 動詞の綴りと使用域
-- main:229 character 名詞4eの対象、他動詞1aの使用域
-- main:231 feature 名詞1a、他動詞2の自然さ
-- main:235 quality 名詞3c・3dの歴史的文脈
-- main:238 fair 最終名詞1の使用域
-- main:241 elementary 3 文学的用法
-- main:242 major 形容詞3と名詞2aの使用域
+- main:229 character 名詞4eの省略誤りを修正。他動詞1aの現代での語域。
 - main:260 familiar 形容詞3a・3bで家族に関する意味と既知の意味の区別を再点検
 - main:270 divide 名詞1の動作名詞としての自然さを再確認
 - main:272 weigh 他動詞2a・2bの古風な語法と意味の区別
-- main:274 lot 名詞3a・動詞1の分配を表す用例を再確認
 - main:276 rate 名詞3aと第3項自動詞の用法
-- main:277 figure 他動詞1・3の現代的な用例を点検
-- main:291 spring 他動詞1・2a・3b・3cの低頻度用法
-- main:293 age 名詞1dの生涯と年齢の区別、接尾辞2c・4の用例
-- main:303 spend 自動詞2の再帰形を使わない用例と3の語法
-- main:307 rent 第1項名詞1の地域性と第4項名詞3の動作用法
+- main:303 spend 自動詞2の再帰形は修正。単独用法の時代性と3の語域を再確認。
+- main:307 rent 第1項1は物件自体を明示。地域性と第4項3の文体。
 - main:312 wheel 名詞2b・6b、他動詞4の用例を再確認
 - main:313 note 名詞3fと4cの文体・現代性
-- main:317 string 他動詞2・3bの結びつきを点検
-- main:319 diet 他動詞1・2の現代性を点検
-- main:323 sell 他動詞7bの直接目的語、名詞1・2の語域
+- main:323 sell 7bを直接目的語に変更。業界用法の裏付けと名詞1・2の語域。
 - main:324 pay 名詞3の可算性を再点検
-- main:329 order 名詞1b・8a、自動詞1の語法
-- main:330 room 名詞2bの現代性
-- main:334 bottom 他動詞2・4と自動詞1の文体を確認
 - main:335 line 名詞1b(2)・6h(1)・14、第2項他動詞2の用例を再点検
-- main:336 row 第1項自動詞2と第4項他動詞の用例を再確認
-- main:337 background 他動詞1の自然な目的語
-- main:344 tune 名詞1bと自動詞1の連語を点検
 - main:347 passage 名詞5b・自動詞の現代的な使用場面
-- main:350 spell 第5項自動詞1の他動詞との区別・豪州用法
-- main:353 mean 第3項形容詞3の範囲・第4項名詞1a(1)の自然さ
-- main:357 depend 自動詞2・4の文語性
-- main:361 prefer 他動詞1・6の歴史的な文体
-- main:364 worry 自動詞2の目的語を伴わない用例を再確認
-- main:371 regret 他動詞1bと自動詞の文体
-- main:380 end 名詞1d・2c(2)と自動詞2の自然さ
-- main:381 cause 名詞2b・3の現代的な用法
-- main:387 right 形容詞13の品詞、自動詞の再帰形を使わない用例、名詞6aの文体
-- main:389 hardly 副詞2・3の古風な用法
-- main:393 even 副詞2cの文体と形容詞3cのコロケーション
-- main:400 except 接続詞1の古風な例文の扱い
-- main:408 bound 形容詞6と第7項他動詞2・3の文体
+- main:353 mean 第3項3はMWで論理学限定の表示なし。省略を撤回し、仲介を表す文語の実例を再照合。
+- main:364 worry 自動詞2に直接目的語のない構文を採用。文体の追加用例を確認。
 - main:409 bet 他動詞2cの直接目的語を取る地域用法
-- main:412 praise 名詞2aの文体
-- main:423 whisper 他動詞1で人を直接目的語に取る構文
-- main:442 challenge 動詞6と自動詞2の低頻度用法を再点検
-- main:448 rest 名詞3a・3bの場所用法を再確認
-- main:452 symptom 2bの文語的な用例を再点検
-- main:457 swell 自動詞2b・2cの古風な用例と形容詞1bを再確認
-- main:459 bleed 自動詞5a・5bと名詞1の印刷用語を再点検
-- main:460 faint 形容詞5の文語用法を再確認
-- main:461 exhaust 名詞3の参照先 exhaustion の解釈および1aとの区別
-- main:462 cure 名詞2dと自動詞2の用例を再点検
-- main:464 stiff 形容詞1d・2cと名詞2aの口語用法を再確認
-- main:468 sweat 自動詞2cの省略可否、他動詞4・5a・7aの用法
+- main:423 whisper 第1項vt1の人を直接目的語にする構文の時代性。
+- main:468 sweat 他動詞4は目的語を明示。自動詞2c(1)・(2)の語域を再確認。
 - main:469 gender 第3項の古風な動詞と第2項3bの学術表現を再確認
-- main:470 nationality 旧用法3〜5の自然さを再確認
 - main:475 domestic 形容詞5の自然な連語を再確認
-- main:476 global 形容詞4の球形の用法を再確認
-- main:477 suburb 名詞2の比喩用法を再確認
-- main:480 impact 他動詞1b.also・2aの技術的な用例を再確認
-- main:482 equal 形容詞3a・3b、名詞2の低頻度用法
-- main:486 service 形容詞3と動詞c、名詞4cの語義の示し方を再確認
-- main:488 moral 名詞3の異綴りの使用域を確認
-- main:494 charity 名詞3aの可算用法を再確認
-- main:506 access 名詞2aと3の文語用例
-- main:507 duty 名詞5aで労力そのものが伝わるか再確認
 - main:510 elect 名詞2の複数形表示と実際の集合用法を照合
-- main:513 profit 自動詞1の文語的な用例
-- main:514 tax 動詞3.alsoの非難の構文と連結形の扱い
 - main:515 expense 他動詞2の請求先を目的語にする用例
 - main:517 deposit 名詞3の保管場所を単独で示す用例を確認
-- main:518 charge 動詞1c・3b・4b、自動詞3、名詞1dの省略可否を再確認
-- main:519 wage 自動詞と名詞2の古風な用法
-- main:521 consume 自動詞1の文語的な使い方
 - main:522 waste 名詞3、動詞5.also・自動詞3、形容詞5の低頻度用例
 - main:524 import 動詞2a・2bと自動詞の文語用法を確認
 - main:526 hire 名詞2bと他動詞3の用法
