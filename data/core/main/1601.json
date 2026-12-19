@@ -1,0 +1,538 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:1601",
+      "headword": "crack",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/crack",
+        "https://www.merriam-webster.com/dictionary/crack"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "パキッと響く",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 cracian",
+                "meaning": "突然大きな音を出す"
+              }
+            ],
+            "meaning": "鋭い音を立てる"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "ひびが入る",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 cracian",
+                "meaning": "鋭く鳴る"
+              }
+            ],
+            "meaning": "鋭い音を立てる"
+          },
+          "bridge": "物が割れる音から、割れ目や強さの崩れへ。"
+        },
+        {
+          "id": "c3",
+          "image": "声に出して言う",
+          "origin": {
+            "parts": [
+              {
+                "form": "中英語 craken",
+                "meaning": "音を立てる、話す"
+              }
+            ],
+            "meaning": "大きな声で話す"
+          },
+          "bridge": "大声で自慢する用法から、人がほめそやす評判にもつながる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "f949467e4b62b580c2e33de5be355c369a9e7b72e6009fd22360d61511dc2449",
+          "core": "c1",
+          "interpretation": "雷鳴が一気に空気を裂く",
+          "gloss": "バリッと鳴る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "3738f243603f75105454784e3ed333f949fa8e5ea4532a53013d80991abf2853",
+          "core": "c2",
+          "interpretation": "重みに耐えきれず表面が割れる",
+          "gloss": "ひびが入る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3a/1",
+          "fingerprint": "b995ea19091a5906a32d40403785758e13e8ca70fd290a61fdf05572503c0ca7",
+          "core": "c2",
+          "interpretation": "重圧で心の支えが崩れる",
+          "gloss": "プレッシャーに負ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3b/1",
+          "fingerprint": "13be3259fe6e44f795e0ce3969f35bd8f40bedeeee4e60e9775658894a518d31",
+          "core": "c2",
+          "interpretation": "高音で声の滑らかさが途切れる",
+          "gloss": "声が裏返る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/4/1",
+          "fingerprint": "345fa47005863b64c88f39bf15c44e8e890fbdebfdb5da59bd4c9091c154c2ca",
+          "core": "c1",
+          "interpretation": "快調な勢いで先へ進む",
+          "gloss": "快調に進む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "a0ee3f71692d90d69b8e2ebf29622161571b1181d39f6d815c9ad2f7a438ccd9",
+          "core": "c2",
+          "interpretation": "衝撃で画面に割れ目を作る",
+          "gloss": "ひびを入れる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "cb4c03e97e5aa6b8f626a53a337b9be8d8706d8232e234f94c461f4cf65a08f2",
+          "core": "c2",
+          "interpretation": "殻を割って中身を出す",
+          "gloss": "卵を割る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "230fe87a7bd66121415a1c661ea9031c5e886d36e8382fcae9937be48d540188",
+          "core": "c3",
+          "interpretation": "場を和ませるひと言を放つ",
+          "gloss": "冗談を言う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "de79c20fd3e19506e6c80570caaf89c277f614fae4ba61f5021bb9993cae4a10",
+          "core": "c1",
+          "interpretation": "硬い角に勢いよく当てる",
+          "gloss": "ぶつける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4a(1)/1",
+          "fingerprint": "ca95f875fa659c60167a1a8f87fe319def26d83e767fb556ad1ef6179541d089",
+          "core": "c2",
+          "interpretation": "密閉した栓をぱっと外す",
+          "gloss": "栓を開ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4a(2)/1",
+          "fingerprint": "622f6d65480719b078b859ec567b8e7a859eb8e7e57b0a1e4d539b6501846e7c",
+          "core": "c2",
+          "interpretation": "閉じた本のページを開く",
+          "gloss": "本を開く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4b/1",
+          "fingerprint": "6607a8fafe826a6a2ba8a9523d7c13f63ce283c24aa3c35db79f7f51e966faa7",
+          "core": "c2",
+          "interpretation": "難事件の謎を突き破る",
+          "gloss": "解決する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4c/1",
+          "fingerprint": "b24a75762a1d172fb41350c65d572c7b99afffae59f33de09e51c3da2e1a7939",
+          "core": "c2",
+          "interpretation": "鍵の守りを破って開ける",
+          "gloss": "こじ開ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4d/1",
+          "fingerprint": "8aaed15994c4c17e9ff7230ee0ac9fcb2e0fc9a9ab417c9a171819cb1d504771",
+          "core": "c2",
+          "interpretation": "細い隙間だけを作る",
+          "gloss": "少し開ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4e/1",
+          "fingerprint": "c5ee21c6d2ecaa0213bf66f0c925cf1f94811d8b90cd0d13ee474e691933736a",
+          "core": "c2",
+          "interpretation": "参入を阻む壁を破る",
+          "gloss": "市場に食い込む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4f/1",
+          "fingerprint": "a27f1d73ab3e2cea2481ae13847bf072f2429344145ad7f49b8333d6b648a413",
+          "core": "c2",
+          "interpretation": "固い表情が少し緩む",
+          "gloss": "笑みを浮かべる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5a/1",
+          "fingerprint": "16e2f25d6cb68a267e392ac4c33b9bd3fc8fb8ec702b474626f741434003e483",
+          "core": "c2",
+          "interpretation": "揺るがなかった自信に傷がつく",
+          "gloss": "自信を揺るがす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5b/1",
+          "fingerprint": "3946a4c38b283829c75071e12537cd1f5ae922d5e6d186cc60523cd0d6ef23b4",
+          "core": "c2",
+          "interpretation": "悲しみで声の流れが切れる",
+          "gloss": "声を詰まらせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5c/1",
+          "fingerprint": "99b6aac90f8d6290115382598ad7da353fd021c7bb3a6cf7561cc391830f9e28",
+          "core": "c2",
+          "interpretation": "ひと声で静けさを破る",
+          "gloss": "静寂を破る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6/1",
+          "fingerprint": "e3a4dc70b74bfe9c7642b1d2e6bc6b72e4164af8fd5278ce9a0c36502fbc5c63",
+          "core": "c1",
+          "interpretation": "指の関節で鋭い音を出す",
+          "gloss": "ポキッと鳴らす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1a/1",
+          "fingerprint": "258edd6717915c9f9beea8a605bb0598ac524510458376dc1de389f35ec32983",
+          "core": "c1",
+          "interpretation": "空気を震わせる一発の響き",
+          "gloss": "雷鳴",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b/1",
+          "fingerprint": "8909085bdb708986670a6c2605eede8beb21e47b70d6d3bda447a46efb0099ed",
+          "core": "c1",
+          "interpretation": "小枝が折れる瞬間の短い音",
+          "gloss": "ポキッという音",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "034d476d7629e180db8eec934781820ff08346f4f63f39b8bb23aa433fd744cc",
+          "core": "c3",
+          "interpretation": "人の料理をからかうひと言",
+          "gloss": "軽口",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3a/1",
+          "fingerprint": "24e047be7c4d363b3ac7a5543f57abf716ad09e1dbe03fe6692408b724543d41",
+          "core": "c2",
+          "interpretation": "表面が割れて細い線が残る",
+          "gloss": "ひび",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3b/1",
+          "fingerprint": "67bf3fa09adbf22e64813f45c630c2044a765289c98a50dfaa8c65384f32ab61",
+          "core": "c2",
+          "interpretation": "布の合わせ目が少し開く",
+          "gloss": "隙間",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4a/1",
+          "fingerprint": "b64771f759970357e1d966fb2d1f024b45ac03b156eac95c2fd463aa05e9173a",
+          "core": "c2",
+          "interpretation": "協力関係が崩れ始めた跡",
+          "gloss": "亀裂",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4b/1",
+          "fingerprint": "0d2beba74bb93a49ae6ff6440dadc13a3ad1a580533f9055ac9e255dea0b49ae",
+          "core": "c2",
+          "interpretation": "緊張で声の調子が急に変わる",
+          "gloss": "声の上ずり",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4c/1",
+          "fingerprint": "baed3b002fb5b674340b7b8dfcbdaf5a8193802e01aabd61bd36790f6a51eb2c",
+          "core": "c2",
+          "interpretation": "常識から外れた人を見下す呼び名",
+          "gloss": "変人",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/5/1",
+          "fingerprint": "08494141fbf487d49f5a0238935798e461176111f2319c2362aed426c832e41c",
+          "core": "c2",
+          "interpretation": "夜の闇が初めて切れる頃",
+          "gloss": "夜明け直後",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/6/1",
+          "fingerprint": "b1415cdae45d933f3a192ac77ce8e91b3068792844e253639346288bcb563ea3",
+          "core": "c2",
+          "interpretation": "戸締まりを破って盗みに入ること",
+          "gloss": "押し込み盗",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/7/1",
+          "fingerprint": "c12adc424dcc51b6f1c9f47740f513d9127ea1346f5318a5d87c13ba65f54ef6",
+          "core": "c1",
+          "interpretation": "頭にガツンと受けた衝撃",
+          "gloss": "強い一撃",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/8/1",
+          "fingerprint": "0e17b3c162e913a44b27dd090bf43a7f18e7f57b30620fa92f4d76815d9b07cd",
+          "core": "c1",
+          "interpretation": "難問に一度ぶつかってみる機会",
+          "gloss": "挑戦",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/9/1",
+          "fingerprint": "bdf8e9577f4ed922c73ad64255cda12ae327b6da4dac5a58ded2673a09d61c6a",
+          "core": "c1",
+          "interpretation": "はぜる音に由来する薬物名",
+          "gloss": "クラック",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/—/1",
+          "fingerprint": "85ad676e1f393200f62c52ddf4ba11bc01b6ef32b068335f7dd736c44e383ac0",
+          "core": "c3",
+          "interpretation": "腕前を広くほめられるほどの",
+          "gloss": "腕利きの",
+          "status": "verified"
+        },
+        {
+          "key": "extra/crack down on",
+          "fingerprint": "31f68d0a42ead1ac58aa71540ae6d5ac3e113d324256fff8b55b23a74825fb35",
+          "core": "c1",
+          "interpretation": "違反に厳しい措置で臨む",
+          "gloss": "取り締まりを強める",
+          "status": "verified"
+        },
+        {
+          "key": "extra/crack someone up",
+          "fingerprint": "7b2e082ba60ea577fdc5ee5753983af49b2a2b550f0e278b75cb3a845a0b5d30",
+          "core": "c2",
+          "interpretation": "おかしさで表情が崩れるほど笑わす",
+          "gloss": "大笑いさせる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/fall through the cracks",
+          "fingerprint": "07c7b244c5ec427fe1ff4ee430667b7ce98676719d18bd564db999dba488b309",
+          "core": "c2",
+          "interpretation": "支援の網の隙間から漏れる",
+          "gloss": "支援を受けそびれる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/not all it is cracked up to be",
+          "fingerprint": "0872ca9b4dc609ca2e257512eb2c6b63dcd5e736edb3653decaebcd32626655c",
+          "core": "c3",
+          "interpretation": "周囲が実際以上にほめ立てる",
+          "gloss": "評判になる",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1602",
+      "headword": "transition",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/transition",
+        "https://www.merriam-webster.com/dictionary/transition"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "別の状態へ移る",
+          "origin": {
+            "parts": [
+              {
+                "form": "trans",
+                "meaning": "越えて"
+              },
+              {
+                "form": "ラテン語 ire",
+                "meaning": "行く"
+              },
+              {
+                "form": "-ion",
+                "meaning": "動作・過程"
+              }
+            ],
+            "meaning": "向こう側へ渡る"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "22ed4b90a0165fa1bea710e5afef206adac4753120695910d182bdc70d1903ad",
+          "core": "c1",
+          "interpretation": "学ぶ立場から働く立場に移る",
+          "gloss": "移行",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "416956313aa837e213eccadb9f45b0af6f093cc00285671d71f565c7e4883ba0",
+          "core": "c1",
+          "interpretation": "新体制へ移る途中の時期",
+          "gloss": "過渡期",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "7d217747a8ce383dc5ed7d7084d34b0ef9e72bd7eb7c06c686feb5b3ca027de5",
+          "core": "c1",
+          "interpretation": "話を次の論点へ運ぶ一文",
+          "gloss": "つなぎ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "cdc330313f3d3aa25524340d117fae31fa17c9d0236c207c90d20ff7561116b2",
+          "core": "c1",
+          "interpretation": "次の場面へと視線を導く映像",
+          "gloss": "場面転換",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2c/1",
+          "fingerprint": "8f7ce435fb3e86c33d398c3db39c98dd516bbb2f7240c4caff46649a4b9a4b88",
+          "core": "c1",
+          "interpretation": "次の旋律に橋を架ける短い楽節",
+          "gloss": "つなぎの楽節",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2c.also/1",
+          "fingerprint": "913c91cc140c58749bf6444aced7e0437a04a91b82f5f477b70391afe5c22b56",
+          "core": "c1",
+          "interpretation": "音楽の中心が別の調に移る",
+          "gloss": "転調",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "8595a802065f3ab4e0243ea15aaa3a90dd50cdf45b32a5a801b0804d9fa350b6",
+          "core": "c1",
+          "interpretation": "自認する性別に沿う生活へ移る過程",
+          "gloss": "性別移行",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "f9f92d072edba7f2967c06897018375e53e3f8affa6478364c3bf241231e374c",
+          "core": "c1",
+          "interpretation": "原子が別のエネルギー状態に移る",
+          "gloss": "遷移",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1a/1",
+          "fingerprint": "3c4897a5ab01105608effc5db39f1b3999f94fdf584c3a01fbe460af18923749",
+          "core": "c1",
+          "interpretation": "守りから攻めへ動きを切り替える",
+          "gloss": "移る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1b/1",
+          "fingerprint": "013b3e0a9633f31603b06f72190278bce0d6e8f0d99789ff0175cfa572937489",
+          "core": "c1",
+          "interpretation": "全校を新しい仕組みへ移す",
+          "gloss": "移行させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/2/1",
+          "fingerprint": "8c720819350cf8b5d0ec20f2408405ce26a1ae49e3dbf4ae1f988b705f2b558e",
+          "core": "c1",
+          "interpretation": "自認する性別に沿って生き始める",
+          "gloss": "性別移行する",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1603",
+      "headword": "game changer",
+      "status": "verified",
+      "sources": [
+        "https://www.dictionary.com/browse/game-changer",
+        "https://www.merriam-webster.com/dictionary/game%20changer"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "流れを一変させる",
+          "origin": {
+            "parts": [
+              {
+                "form": "game",
+                "meaning": "試合"
+              },
+              {
+                "form": "change",
+                "meaning": "変える"
+              },
+              {
+                "form": "-er",
+                "meaning": "人・もの"
+              }
+            ],
+            "meaning": "試合の展開を変えるもの"
+          },
+          "bridge": "勝負の行方から、状況全体を変える力へ。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/—/1",
+          "fingerprint": "04a17938491a78818e00b840312ad77fe27f584b1917863614982396c8950e8a",
+          "core": "c1",
+          "interpretation": "学べる条件を根本から変えたもの",
+          "gloss": "大きな転機",
+          "status": "verified"
+        },
+        {
+          "key": "extra/game-changing",
+          "fingerprint": "55188ca826d9e2d567f0a95951b6f23d5fce282f016d0fa1989e56469559155b",
+          "core": "c1",
+          "interpretation": "従来の研究の流れを一変させる",
+          "gloss": "画期的な",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}
