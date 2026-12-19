@@ -1,0 +1,465 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:601",
+      "headword": "persuade",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/persuade",
+        "https://www.merriam-webster.com/dictionary/persuade",
+        "https://www.etymonline.com/word/persuasion"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "働きかけて気持ちを動かす",
+          "origin": {
+            "parts": [
+              {
+                "form": "per-",
+                "meaning": "十分に"
+              },
+              {
+                "form": "suadere",
+                "meaning": "勧める"
+              }
+            ],
+            "meaning": "強く勧めて相手をこちらになびかせる"
+          },
+          "bridge": "言葉や証拠が相手に働き、ある考えや行動を受け入れる方へ気持ちが動く。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "a0daf4cabe0b1e073b4f0c5ec778aa1563b1af0beb8bd1e1a91d5eed47bfb46a",
+          "core": "c1",
+          "interpretation": "働きかけが実り、相手がカメラを貸す気になった",
+          "gloss": "説得して貸してもらった",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "4157cfbab717297a5ca3aa149eb0ea9c8e1e3d25a6bc3bf922c6d366904f6cf6",
+          "core": "c1",
+          "interpretation": "残る方へ気持ちを動かそうとしたが、tried が示すのは試みまで",
+          "gloss": "引き留めようとした",
+          "status": "verified"
+        },
+        {
+          "key": "extra/persuade someone that",
+          "fingerprint": "1f7d7f0c531028ce3985751d1a217a8c3f68c092201be02c8b5f96369c4d8c6e",
+          "core": "c1",
+          "interpretation": "写真が判断を動かし、修理が必要だという結論を受け入れさせた",
+          "gloss": "納得させた",
+          "status": "verified"
+        },
+        {
+          "key": "extra/persuade someone into doing",
+          "fingerprint": "b00f211dd505dbd61cf7bbc26cf46d20341c2cb32363b537fd48572f3cc2d54e",
+          "core": "c1",
+          "interpretation": "into が働きかけの結果、合唱団に加わる側へ踏み出したことを示す",
+          "gloss": "説得して入団させた",
+          "status": "verified"
+        },
+        {
+          "key": "extra/persuade someone out of doing",
+          "fingerprint": "c1cbfa76122c1659b8c62ddd3680618abcfb42ba63a37af45eae21f9b408fc7d",
+          "core": "c1",
+          "interpretation": "out of でピアノを売るつもりだった人の気持ちをその行動から遠ざけた",
+          "gloss": "説得して思いとどまらせた",
+          "status": "verified"
+        },
+        {
+          "key": "extra/persuade someone of",
+          "fingerprint": "786266d716f1193a55afa19c439645432d46cf90bece65e9777f14ad7298c4ce",
+          "core": "c1",
+          "interpretation": "時間をかけて理事会に働きかけ、of 以下の価値を受け入れてもらう",
+          "gloss": "価値を認めさせる",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:602",
+      "headword": "convince",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/convince",
+        "https://www.merriam-webster.com/dictionary/convince"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "疑いを取り除いて納得させる",
+          "origin": {
+            "parts": [
+              {
+                "form": "con-",
+                "meaning": "強意とみられる"
+              },
+              {
+                "form": "vincere",
+                "meaning": "打ち勝つ"
+              }
+            ],
+            "meaning": "決定的に打ち勝つ"
+          },
+          "bridge": "議論で相手に勝つことから、理由や証拠が疑いに打ち勝って確信に至ると捉える。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "c297a79c7a895e224cd12c77ce6ce18c69549ea822f862a88f782a35a9cce7a7",
+          "core": "c1",
+          "interpretation": "二度目の結果が偶然かもしれないという疑いを消した",
+          "gloss": "確信させた",
+          "status": "verified"
+        },
+        {
+          "key": "extra/convince someone to do",
+          "fingerprint": "d4608a7644e98220a317a81917211d26a4fcff09c4845964e3dcea8637c09a7e",
+          "core": "c1",
+          "interpretation": "どんな根拠に納得した結果、考えを変えたのかを問う",
+          "gloss": "考えを変える気にさせた",
+          "status": "verified"
+        },
+        {
+          "key": "extra/convince someone of",
+          "fingerprint": "706e40ef560743158be016a6494d089ed0a884b6a17f980479543f3b035da2f7",
+          "core": "c1",
+          "interpretation": "弁護士の説明で陪審員が依頼人の無実を確かなこととして受け入れた",
+          "gloss": "無実を納得させた",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be convinced that",
+          "fingerprint": "4f0bfa25af4c02de879af1cfe26d57a8d1ab31b9abfe815b5050d668d6470b68",
+          "core": "c1",
+          "interpretation": "誰かが机を動かしたという判断に疑いがない状態を表す",
+          "gloss": "確信している",
+          "status": "verified"
+        },
+        {
+          "key": "extra/not convinced",
+          "fingerprint": "fc040ba93ca7a12e400281e4c09270e2c7203031e0cf7555d9d315f158d614f7",
+          "core": "c1",
+          "interpretation": "面白いと思っても、その説を信じるだけの疑問の解消には至っていない",
+          "gloss": "納得していない",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:603",
+      "headword": "inspire",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/inspire",
+        "https://www.merriam-webster.com/dictionary/inspire"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "内に息を吹き込む",
+          "origin": {
+            "parts": [
+              {
+                "form": "in-",
+                "meaning": "中へ"
+              },
+              {
+                "form": "spirare",
+                "meaning": "息をする"
+              }
+            ],
+            "meaning": "中に息を吹き込む"
+          },
+          "bridge": "体に空気が入る様子を、心に新しい意欲や発想が生まれることに重ねる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "dde13fe17de67b65ea5e6b0fe92eb3f3b22f4ba9a8a57f226812c912717ff2a6",
+          "core": "c1",
+          "interpretation": "水族館での体験が海洋生物学を学びたいという意欲を吹き込んだ",
+          "gloss": "志すきっかけを与えた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "924e0dc69599793cfad70f6f985578bacc8e3f009e3c944aa2cacd8be91c17cc",
+          "core": "c1",
+          "interpretation": "演者の勢いが若い踊り手の心にも活力を生んだ",
+          "gloss": "刺激を受けた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1c/1",
+          "fingerprint": "d7e8c027c04db5ae5dd5cd5fabdfeff38f7d5b09214d1e2199d2b9d48d09fd56",
+          "core": "c1",
+          "interpretation": "人のいない遊び場が彼の心に with 以下の感情を呼び起こした",
+          "gloss": "悲しみを抱かせた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1d/1",
+          "fingerprint": "f5c9109101bcb9f57ef801c5ef0ecdae6a00c5b3bb270441c9b2b03140cfd359",
+          "core": "c1",
+          "interpretation": "詩人は書いているときに女神が創作の力を吹き込むと考えた",
+          "gloss": "霊感を与えた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "c5317063c0fbce22a5d04e59b239a018e86618d8517879f74b6cea31f560c958",
+          "core": "c1",
+          "interpretation": "一枚の家族写真から小説の発想が生まれた",
+          "gloss": "着想のもとになった",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "90e74988bf27c8d4793a1954f62ec3513622c330dd7ee54d27310f489e1278a3",
+          "core": "c1",
+          "interpretation": "演説が聞き手の心を動かし、抗議が次々に起きるきっかけとなった",
+          "gloss": "引き起こした",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3a/1",
+          "fingerprint": "f5adbedfae0b2fca40f18a91629230274d5885fa8e29a291c433b50044cb35c5",
+          "core": "c1",
+          "interpretation": "穏やかな声が乗客の心の中に大丈夫だという感覚を生んだ",
+          "gloss": "安心感を抱かせた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3b/1",
+          "fingerprint": "d8c084210b92544a0bc53bc21e93630d76c728c8234a494146d622e1328fce33",
+          "core": "c1",
+          "interpretation": "預言者は言葉の内容を神が人に吹き込んだものと捉えた",
+          "gloss": "神の霊感による",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4/1",
+          "fingerprint": "51a4da72bfcd8242dd38ff642c30ded895c48636ca676b80bd25378b8bf6f644",
+          "core": "c1",
+          "interpretation": "呼吸で外から体の内側へ取り入れる空気の量に注目する",
+          "gloss": "吸い込む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5/1",
+          "fingerprint": "8da257b35122c655d166ae3304237cf74d75968cd0cb60118ad70ca0d22c43d9",
+          "core": "c1",
+          "interpretation": "補佐役を通じてうわさの種を人々に吹き込んだ疑いがある",
+          "gloss": "陰で広めさせた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/—/1",
+          "fingerprint": "936b650c2985c7ac75132040410d0dda67eef085859120b9e5707574704d0c46",
+          "core": "c1",
+          "interpretation": "空気を体内に取り込む側の動作に合わせて胸が広がる",
+          "gloss": "息を吸う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/inspire someone with",
+          "fingerprint": "de8000495cea020f325df9fd6849d7f268dde8787bce3204ecbef077acb93f4d",
+          "core": "c1",
+          "interpretation": "話を聞いた私たちの心に with 以下の旅への願望が生まれた",
+          "gloss": "旅心をかき立てた",
+          "status": "verified"
+        },
+        {
+          "key": "extra/inspired by",
+          "fingerprint": "733cea389039bf77fc8df4d78757c21677fd2f94578849df9bb0647ea439b782",
+          "core": "c1",
+          "interpretation": "池の波紋の形が模様を考えるときの発想のもとになった",
+          "gloss": "着想を得た",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:604",
+      "headword": "discourage",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/discourage",
+        "https://www.merriam-webster.com/dictionary/discourage"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "やろうという気持ちを弱める",
+          "origin": {
+            "parts": [
+              {
+                "form": "dis-",
+                "meaning": "取り去る"
+              },
+              {
+                "form": "courage",
+                "meaning": "勇気・気力"
+              }
+            ],
+            "meaning": "気力を失わせる"
+          },
+          "bridge": "人の意欲が下がることと、ある行動を選びにくくすることをつないで考える。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "cbd1522e612fd47dc580b770628f5c747cbbc424721cacdbf502eeb5a07f1882",
+          "core": "c1",
+          "interpretation": "一度の悪い成績に次も頑張ろうという気持ちを奪わせない",
+          "gloss": "気落ちさせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "7a7a690e9742cc0e75e3eba865ed434501465f12b49bebe31324d4ef32677384",
+          "core": "c1",
+          "interpretation": "駐車料金を上げて車で中心街に行く気を削ぐ",
+          "gloss": "控えさせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "5141a3d8a4bb8b115f8982c449e7d1149d2131887ddd851a7425a205df1c37ec",
+          "core": "c1",
+          "interpretation": "from 以下の退部に向かう気持ちを弱めようとした",
+          "gloss": "思いとどまらせる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be discouraged by",
+          "fingerprint": "5bbb296b02460b8db506b264dbd7ab352dccee0f20cdd88bf7bae13460d67572",
+          "core": "c1",
+          "interpretation": "応募しても返事が来ず、続ける気力がしぼんだ",
+          "gloss": "落胆した",
+          "status": "verified"
+        },
+        {
+          "key": "extra/strongly discourage",
+          "fingerprint": "05c685d66a66612764727c5172f7ef5e67cdf41fcdd6c0740cde77e4fe59fd4b",
+          "core": "c1",
+          "interpretation": "学校が働きかけて、生徒が貴重品を持っていくのを控えるよう促す",
+          "gloss": "持参しないよう強く勧める",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:605",
+      "headword": "promote",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/promote",
+        "https://www.merriam-webster.com/dictionary/promote"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "一段前に押し出す",
+          "origin": {
+            "parts": [
+              {
+                "form": "pro-",
+                "meaning": "前へ"
+              },
+              {
+                "form": "mot（movere）",
+                "meaning": "動かす"
+              }
+            ],
+            "meaning": "前方へ進ませる"
+          },
+          "bridge": "人や物事を次の段階に進めるほか、商品を人目に触れる位置に押し出すことにも使う。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "44fb37499c023a69e2ffc3979de4cfbfeb9dc21e536f51f4a5d62fd52f51f6f3",
+          "core": "c1",
+          "interpretation": "会社が彼女を地域責任者という上の地位に進めた",
+          "gloss": "昇進させた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "1abea0e719f41c49ef55d50031a3721c4b3832398044df52bbf833543a01732f",
+          "core": "c1",
+          "interpretation": "ポーンをより強い動きのできるクイーンに替えた",
+          "gloss": "昇格させた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1c/1",
+          "fingerprint": "06444783a2a63d15684dd0eccbc54e9fadd99b0fee2a9d13e27a087b051aef6c",
+          "core": "c1",
+          "interpretation": "学校が児童全員を次の学年に進ませた",
+          "gloss": "進級させた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "ffb6511fa2f78745ec75f296e4cb59ea47574cc5c37a9d92694428e506093d90",
+          "core": "c1",
+          "interpretation": "交流の機会が互いの国を理解する過程を前に進める",
+          "gloss": "促進する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "80005ff012995832b1ad13b9db7f4e01260389a415e45a4e184dd79cac0017fb",
+          "core": "c1",
+          "interpretation": "商人たちが新しい銀行を設立する計画を実現へ近づけた",
+          "gloss": "後押しした",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2c/1",
+          "fingerprint": "ba49a59e806ea5e8e70760be91feefe6ab57b82f21d0e77590a655386227978b",
+          "core": "c1",
+          "interpretation": "新作を読者の目に触れるところに押し出して関心を引く",
+          "gloss": "宣伝する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "aa2bcdb65778c3df43ce9f988cc1b822de098bf473d570f22aec221c57883208",
+          "core": "c1",
+          "interpretation": "ここでは口先や策略で欲しい物を手に入れるという俗用で、顔が利くふりをして券を得た",
+          "gloss": "せしめた",
+          "status": "verified"
+        },
+        {
+          "key": "extra/promote someone from A to B",
+          "fingerprint": "59c133d92b2028d3d19866f0658d62d3c8418f21409f25222f8c9b93a85465d2",
+          "core": "c1",
+          "interpretation": "from と to が引き上げられる前後の役職を示す",
+          "gloss": "昇進した",
+          "status": "verified"
+        },
+        {
+          "key": "extra/promote something as",
+          "fingerprint": "8d979d4d74a29ff702da40274ac4fb3547fa685101c42da8e7c13b6ea65837d4",
+          "core": "c1",
+          "interpretation": "町が自らを観光客に向けて押し出し、as で訴えたい魅力を示す",
+          "gloss": "売り込む",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}
