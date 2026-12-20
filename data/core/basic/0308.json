@@ -1,0 +1,998 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:308",
+      "headword": "music",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/music",
+        "https://www.merriam-webster.com/dictionary/music"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "音が織りなす響き",
+          "origin": {
+            "parts": [
+              {
+                "form": "ギリシャ語 Mousa",
+                "meaning": "芸術の女神"
+              },
+              {
+                "form": "-ikē",
+                "meaning": "〜の技芸"
+              }
+            ],
+            "meaning": "女神のつかさどる芸術"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "音を書き表したもの",
+          "origin": {
+            "parts": [
+              {
+                "form": "ギリシャ語 Mousa",
+                "meaning": "芸術の女神"
+              },
+              {
+                "form": "-ikē",
+                "meaning": "〜の技芸"
+              }
+            ],
+            "meaning": "女神のつかさどる芸術"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "56e561a7f7e201df37ce2bebf3788e4eb047d3f4a4abde1ed395483ec23e3fe3",
+          "core": "c1",
+          "interpretation": "楽器が奏でる音のまとまり",
+          "gloss": "音楽",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "51a16b3d5f8dadce085a73bff568b18963669d6b4794256d4bdf4f531d1581ce",
+          "core": "c1",
+          "interpretation": "音を組み立てる技芸を学ぶ",
+          "gloss": "音楽",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "246163bd93f87c2e917f6244bf2b2c499ccf183ea4dcf00855ce826cf189776f",
+          "core": "c1",
+          "interpretation": "地域が育てた音の表現",
+          "gloss": "音楽",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "8cb5883494e8ee638427c2461f85b992c15e1eb449459ca0d2906278cb87361c",
+          "core": "c1",
+          "interpretation": "踊りを支える音の流れ",
+          "gloss": "伴奏",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "650df34a0a6fd0378b288609f76674febca613adb8eeb28b135df8b2d18d0450",
+          "core": "c2",
+          "interpretation": "演奏する音を記した紙",
+          "gloss": "楽譜",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5a/1",
+          "fingerprint": "8a27ff9ec285366cb2ac09c179cbb3db66e4908b51ec5b335df092f98a85cfa1",
+          "core": "c1",
+          "interpretation": "言葉の抑揚が旋律のように響く",
+          "gloss": "音楽性",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5b/1",
+          "fingerprint": "b4be2d49d653c8fbf333c7df69128f52577ee19c296ab9bdb44d3b0107fa3477",
+          "core": "c1",
+          "interpretation": "自然の音が旋律のように届く",
+          "gloss": "心地よい響き",
+          "status": "verified"
+        },
+        {
+          "key": "extra/set ... to music",
+          "fingerprint": "c35ca0bad4863ba89f13435bcfe47ab8de0e2b3c3342f4ad172a0bebbe76c840",
+          "core": "c1",
+          "interpretation": "言葉を旋律に乗せる",
+          "gloss": "曲をつける",
+          "status": "verified"
+        },
+        {
+          "key": "extra/face the music",
+          "fingerprint": "e52446c8c3c6bebc6f9d0a4c658066078c97f8027d0f549cda28ca61eada71a6",
+          "core": "c1",
+          "interpretation": "自分の行為が招いた非難も受け止める",
+          "gloss": "結果に向き合う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/music to one's ears",
+          "fingerprint": "1d4ee1118303868ddc7e793b2683adff2fa4c469482e06aebefc899395e59457",
+          "core": "c1",
+          "interpretation": "うれしい知らせが心地よく響く",
+          "gloss": "耳にうれしい知らせ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/a piece of music",
+          "fingerprint": "620aa5f8cbb51b1c13e35c71401b81d436d8a451ca8cd04e3faacd44a5d7c6d3",
+          "core": "c1",
+          "interpretation": "一つの作品にまとまった音楽",
+          "gloss": "一曲",
+          "status": "verified"
+        },
+        {
+          "key": "extra/read music",
+          "fingerprint": "58b148049d758550d44151f6ce6228463f52fa1c46821c8c01554eaea52eddb4",
+          "core": "c2",
+          "interpretation": "記号から演奏する音を読み取る",
+          "gloss": "楽譜",
+          "status": "verified"
+        },
+        {
+          "key": "extra/to the music",
+          "fingerprint": "fa2d962b8153abf22ed076fa2748f9d9ecaeb9b10e7db50783df0f8f1c3d109a",
+          "core": "c1",
+          "interpretation": "音の流れに動きをそろえる",
+          "gloss": "音楽",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:309",
+      "headword": "game",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/game",
+        "https://www.merriam-webster.com/dictionary/game"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "遊びや勝負",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 gamen",
+                "meaning": "楽しみ・遊び"
+              }
+            ],
+            "meaning": "楽しみ・遊び"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "駆け引きの場",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 gamen",
+                "meaning": "遊び"
+              }
+            ],
+            "meaning": "遊び"
+          },
+          "bridge": "競技のように作戦や経験がものをいう。"
+        },
+        {
+          "id": "c3",
+          "image": "狩りの対象",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 gamen",
+                "meaning": "遊び"
+              }
+            ],
+            "meaning": "遊び"
+          },
+          "bridge": "狩りという遊びから狙う獲物へ。"
+        },
+        {
+          "id": "c4",
+          "image": "進んで挑む",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 gamen",
+                "meaning": "遊び"
+              }
+            ],
+            "meaning": "遊び"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c5",
+          "image": "脚が利かない",
+          "origin": {
+            "parts": [
+              {
+                "form": "英方言 game",
+                "meaning": "足の不自由な（起源不詳）"
+              }
+            ],
+            "meaning": "足の不自由な（起源不詳）"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a(1)/1",
+          "fingerprint": "baae37d72a935000398f6b8b218d94f2c7742ba960eb9319357de0d66ec48c24",
+          "core": "c1",
+          "interpretation": "ひと区切りの対局",
+          "gloss": "一局",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1a(2)/1",
+          "fingerprint": "47e9f7afb55846348f44121d679c505934ef3d10541ba4bf6578366814d61c76",
+          "core": "c1",
+          "interpretation": "セットを構成する勝負の単位",
+          "gloss": "ゲーム",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1a(3)/1",
+          "fingerprint": "6df520c5fad0df347e702964834632b41bfeb24e2b44569d046d6a76019cef4f",
+          "core": "c1",
+          "interpretation": "勝負で発揮する技量",
+          "gloss": "腕前",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1a(4)/1",
+          "fingerprint": "ca06993497c7919be15e9b89d6da0c8b5251cebafa61fcb4569efe88a56db26d",
+          "core": "c1",
+          "interpretation": "競技の中での戦い方",
+          "gloss": "戦術",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1a(5)/1",
+          "fingerprint": "342825c7739592b9c34409a8162e43a139f3a8da5068e3c784fb06b2b557b3ae",
+          "core": "c1",
+          "interpretation": "競技を成り立たせる決まり全体",
+          "gloss": "競技",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1a(6)/1",
+          "fingerprint": "a4b0deeeedf49a34530cb66ba37136670520b111ab54f5edea2f1e6e53419081",
+          "core": "c1",
+          "interpretation": "勝負を決める得点",
+          "gloss": "勝ち",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "5676b55bb7187e0f1e2d0572895d72b0237bc107308e70579e4eff192aef6120",
+          "core": "c1",
+          "interpretation": "運動競技を行う授業",
+          "gloss": "体育",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c(1)/1",
+          "fingerprint": "8c09119516c3b77e17459d139238a7ca2e183f456f3696225815ac854c890c44",
+          "core": "c2",
+          "interpretation": "経験や競争がものをいう世界",
+          "gloss": "業界",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c(2)/1",
+          "fingerprint": "6473bdd19fbe202ff4380047655309fc2d69c1f3db06e2d7d6c3de1b5ea7de5d",
+          "core": "c2",
+          "interpretation": "相手の出方を探り合う勝負",
+          "gloss": "駆け引き",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c(2).also/1",
+          "fingerprint": "dbbcb25807f33f73b93c251ba6ba0090b97760bdaefa0d89afbc620f4708e4b8",
+          "core": "c2",
+          "interpretation": "進行中の物事を試合に見立てる",
+          "gloss": "段階",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c(3)/1",
+          "fingerprint": "25e01074e1ae51b905684ece031252fea45f88af155fa35b6480182e07099a04",
+          "core": "c1",
+          "interpretation": "自分に向いた競技のような分野",
+          "gloss": "得意分野",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a(1)/1",
+          "fingerprint": "e5b5dd5ca3bb02fa212b2a8f7ae62d53021eaa2cbb63bf3f6e36a27df830ac96",
+          "core": "c1",
+          "interpretation": "作業そのものを楽しむ",
+          "gloss": "遊び",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a(2)/1",
+          "fingerprint": "eaaae49e6eab0cb1935964e01a2e6ab507911a29acc48fec320a356649a926a2",
+          "core": "c1",
+          "interpretation": "遊びに使う道具一式",
+          "gloss": "ゲーム用品",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "bca74392f6949096329526997ba3d0e786e5e828188ff76e41ef9c511eb135ec",
+          "core": "c1",
+          "interpretation": "他人のことを笑いの種にする",
+          "gloss": "からかう",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "91495ca8a26996908898b0accfda8bf3b6603de8b0110e485c9d2643535719ec",
+          "core": "c2",
+          "interpretation": "反応を計算に入れた振る舞い",
+          "gloss": "作戦",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/1",
+          "fingerprint": "63e0655a7982af463a2dd4c64d88bc167b8289760f3b1a2674a1e462f888f9af",
+          "core": "c2",
+          "interpretation": "人目を欺いて得を狙う企み",
+          "gloss": "たくらみ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4a(1)/1",
+          "fingerprint": "a36e86b6fe491f81bcadf0570dd6f7513acaba84b1b74f59dd383fda11b84b0e",
+          "core": "c3",
+          "interpretation": "追跡して捕らえる動物",
+          "gloss": "獲物",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4a(1).especially/1",
+          "fingerprint": "e6d1ef751795a49d1770a100db637c7c1d2e59c70d87b6dad1a7443ce1a752f2",
+          "core": "c3",
+          "interpretation": "狩りの対象になる野生動物",
+          "gloss": "猟獣",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4a(2)/1",
+          "fingerprint": "cf2cd189f092fcbff0b18c4e72c14d5f2dfd5302f24cdd2bc339311db9cefc41",
+          "core": "c3",
+          "interpretation": "捕らえた野生動物の肉",
+          "gloss": "ジビエ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4b/1",
+          "fingerprint": "d848a100c1796eab6c67ce37e0ce4a053476735154d3400e34bc208807a952dc",
+          "core": "c3",
+          "interpretation": "批判してもよい標的とみなす",
+          "gloss": "格好の標的",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1a/1",
+          "fingerprint": "be1c821ffcbf5214d5a78e8206c4f5afeb3e58c21e0842c3b4beb72d4c6080d3",
+          "core": "c4",
+          "interpretation": "誘いに乗る意欲がある",
+          "gloss": "乗り気だ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1b/1",
+          "fingerprint": "43f72be7fa72f4b6f6895ae64c7d0ac6a52a3abe718bcd97a0bb360f80c79822",
+          "core": "c4",
+          "interpretation": "不利な状況でも勝負を投げない",
+          "gloss": "勇敢な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/2/1",
+          "fingerprint": "d26c463688f00b7c18defd91ef74d229879fd178bc7f38fe483862dfdaeb1e78",
+          "core": "c3",
+          "interpretation": "野生動物を守る監視役",
+          "gloss": "猟区監視員",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt + vi/1/1",
+          "fingerprint": "cd0e8ac01251a07449d6e438ec2de44d7764bc79a68d32770238f5a6c24c9014",
+          "core": "c2",
+          "interpretation": "規則を自分に有利に利用する",
+          "gloss": "制度の裏をかく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt + vi/2/1",
+          "fingerprint": "4d33efeec16796ae43650a38afe9049975e763954025b3ad310a4581e31ddb48",
+          "core": "c1",
+          "interpretation": "ゲームに参加して遊ぶ",
+          "gloss": "ゲームをする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt + vi/3/1",
+          "fingerprint": "c6e74c3ea97f8071cb1f5afb8db13890508092daac2a6cd61a5cefc711f05f0c",
+          "core": "c1",
+          "interpretation": "金銭を賭けた勝負をする",
+          "gloss": "賭け事をする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/—/1",
+          "fingerprint": "5f6eb7bd37a5b5ffdcde394ff3169859251bd7227cc71bf7d755b11d0ad3447b",
+          "core": "c5",
+          "interpretation": "脚が十分に働かず歩きづらい",
+          "gloss": "不自由な",
+          "status": "verified"
+        },
+        {
+          "key": "extra/play games with",
+          "fingerprint": "256edb64e2d6e3f3756a423664af468cc6cc6f4103d5cb0f5c5b7934247f8e2f",
+          "core": "c2",
+          "interpretation": "本心を隠して相手を振り回す",
+          "gloss": "駆け引きをする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/the name of the game",
+          "fingerprint": "3456cf6740b685928d59448944198750130e8fa7d5a0d7b17683c23428c5ad2c",
+          "core": "c2",
+          "interpretation": "成否を左右する最重要の要素",
+          "gloss": "決め手",
+          "status": "verified"
+        },
+        {
+          "key": "extra/ahead of the game",
+          "fingerprint": "71f5bc04e1fcad959e32dfdbed076436d325e1b46790bda6ba908196b1a0318b",
+          "core": "c2",
+          "interpretation": "競争相手より先に進んだ状態",
+          "gloss": "一歩先を行く",
+          "status": "verified"
+        },
+        {
+          "key": "extra/give the game away",
+          "fingerprint": "f120914baaee2eb8ecb1d0e9bf26e1ed5f1875b13c8f70b7f9d3fb50f9260270",
+          "core": "c2",
+          "interpretation": "隠していた企みが表に出る",
+          "gloss": "計画をばらす",
+          "status": "verified"
+        },
+        {
+          "key": "extra/a whole new ball game",
+          "fingerprint": "c0238419073954c28c4d6a2d70fda0bd47d7f22c07935cda5511c7bc7381adb5",
+          "core": "c2",
+          "interpretation": "勝手が違う競技にたとえる",
+          "gloss": "全く別の話",
+          "status": "verified"
+        },
+        {
+          "key": "extra/game plan",
+          "fingerprint": "023435780221c69ab93edf96684e52271d2d57fcf2fb57aff9febd0479d0c26e",
+          "core": "c2",
+          "interpretation": "状況に備えて立てる手順",
+          "gloss": "作戦",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:310",
+      "headword": "free",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/free",
+        "https://www.merriam-webster.com/dictionary/free"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "縛るものがない",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 frēo",
+                "meaning": "束縛されない"
+              }
+            ],
+            "meaning": "束縛されない"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "負担がない",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 frēo",
+                "meaning": "束縛されない"
+              }
+            ],
+            "meaning": "束縛されない"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c3",
+          "image": "何にも使われていない",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 frēo",
+                "meaning": "束縛されない"
+              }
+            ],
+            "meaning": "束縛されない"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c4",
+          "image": "抑えが利かない",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 frēo",
+                "meaning": "束縛されない"
+              }
+            ],
+            "meaning": "束縛されない"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1/1",
+          "fingerprint": "4cd7944b5f47476ae21ebd50b5a9d0d9165711cc8eae6cc2e4748cceb014c203",
+          "core": "c2",
+          "interpretation": "支払いの義務がない",
+          "gloss": "無料の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a/1",
+          "fingerprint": "e2388072bde42a5a4f85bb982c78d4739cc47cbbdea25b2cb402875aaff65549",
+          "core": "c1",
+          "interpretation": "他人に所有されない身分の",
+          "gloss": "自由身分の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2b/1",
+          "fingerprint": "f05a7b674b3f245599657604a1c18981ff807549b9d8807b3f14e1958c0545bb",
+          "core": "c1",
+          "interpretation": "権力に言動を封じられない",
+          "gloss": "自由な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2c/1",
+          "fingerprint": "086d619f68a195e920e4c39bba76507ce5bbcf0b8ecc5dd73bed802fc2505a02",
+          "core": "c1",
+          "interpretation": "外国の支配を離れた",
+          "gloss": "独立した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2d/1",
+          "fingerprint": "d9b94857fb16fe580c8bf05c0ae9566bfe1c2c4a6941fd7cf3b9f844baaf8600",
+          "core": "c1",
+          "interpretation": "自分の判断で行動できる",
+          "gloss": "自由に〜できる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3a/1",
+          "fingerprint": "6039f8c86d35496e41fda511dbdda993e0613e22f3d7668fe413fe86e9fcd3b8",
+          "core": "c1",
+          "interpretation": "外の原因に決められない意志",
+          "gloss": "自由意志",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3b/1",
+          "fingerprint": "d221c701c3b3df16f70b55cef23ac5319182dc9bc3a2e6903eaed54a33c76db7",
+          "core": "c1",
+          "interpretation": "発言が妨げられない",
+          "gloss": "自由な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3c/1",
+          "fingerprint": "78d154c3729a24c548c25e423167b51bfb63de0ae0ccd9940cff2fa1758d278e",
+          "core": "c1",
+          "interpretation": "強制なしに自分で決める",
+          "gloss": "自らの意思で",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4a/1",
+          "fingerprint": "daf4aaf44132659f08d82c2af44e17d39d34f16c8a31a764f2737619f307e0c7",
+          "core": "c2",
+          "interpretation": "余計なものを含まない",
+          "gloss": "〜がない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4b/1",
+          "fingerprint": "a0d8254df150ad48c7ecd08ae0c68c4f2859ec68738a2d5b43122618201c6684",
+          "core": "c1",
+          "interpretation": "身柄の拘束が解かれた",
+          "gloss": "自由の身の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5a/1",
+          "fingerprint": "d8e2508bb5f884dd28013393839f67e18f059c133970b67f3e417dd57457b5f9",
+          "core": "c1",
+          "interpretation": "貿易の障壁を取り除いた",
+          "gloss": "自由貿易の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5b/1",
+          "fingerprint": "86f5aebd58187af94ea98041cb59db1f9243bfc53090cd35cf78ad050e8d028e",
+          "core": "c1",
+          "interpretation": "価格の決定を当事者に委ねる",
+          "gloss": "自由市場の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/6a/1",
+          "fingerprint": "7cc4dbb24cfbdac32511db53d9070b954f7dd4c47388327cf4d11765773a7bc9",
+          "core": "c3",
+          "interpretation": "予定に拘束されていない",
+          "gloss": "都合がつく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/6b/1",
+          "fingerprint": "10fa45d58bff9580c8da5348e67aa390eecfe8ada479f5b6d5c6effadd668304",
+          "core": "c3",
+          "interpretation": "予定で埋まっていない",
+          "gloss": "空いている",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/7/1",
+          "fingerprint": "023dd72c07779d79d8678fb315e3b90bc6687555a150e317a2ac155e4e6224f7",
+          "core": "c1",
+          "interpretation": "他の値に左右されず選べる",
+          "gloss": "自由変数の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/8a/1",
+          "fingerprint": "c41da53bbde93a315e779110b364c535328b4492d0e26705a80f82a7f22394d1",
+          "core": "c1",
+          "interpretation": "通行を妨げるものがない",
+          "gloss": "自由な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/8b/1",
+          "fingerprint": "ff27629b4797572d3550d1159df7aa05d63b18867f5b9e38a0f811df5cf58230",
+          "core": "c3",
+          "interpretation": "座る人がまだいない",
+          "gloss": "空いている",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/8c/1",
+          "fingerprint": "45c0a72875c2e3b8f44fd79a94ed25bfacd6703c9d252a97d7915bea32995f81",
+          "core": "c1",
+          "interpretation": "動きを止めるものがない",
+          "gloss": "自由に回る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/8d/1",
+          "fingerprint": "57fc669613563694cd8be1310ea821cb4bc20c8dac9d4133a129b8d2797a80dc",
+          "core": "c1",
+          "interpretation": "利用を制限するものがない",
+          "gloss": "制限のない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/9a/1",
+          "fingerprint": "70963ff438e2e1f9d9563053dbfbf19f5f676b0d5010114d5351ca7f8f7c2f19",
+          "core": "c1",
+          "interpretation": "他の物に固定されていない",
+          "gloss": "固定されていない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/9b/1",
+          "fingerprint": "24ff6b810b2592eeae2a9ede1b03c2798bbf12948c4c541655a73acec8a49b1a",
+          "core": "c1",
+          "interpretation": "位置を自分で選び直せる",
+          "gloss": "自由に〜できる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/9c/1",
+          "fingerprint": "ef17969e6da3a21957ac617c1c040e78f8208b93a04f32b39030909110459986",
+          "core": "c1",
+          "interpretation": "外力による拘束を受けない",
+          "gloss": "自由粒子の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/9e/1",
+          "fingerprint": "ce49c5a5c09ab3f249d0d7c57b5066c2487e40c20d6b6d12d1929d829a4562f6",
+          "core": "c1",
+          "interpretation": "道具の力を借りずに登る",
+          "gloss": "フリークライミングの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/10a/1",
+          "fingerprint": "e9a5e5dd7b5b1162e5e97f95b688f2732353e6e0c1b010cb873846ade5ad1a62",
+          "core": "c4",
+          "interpretation": "出費に歯止めをかけない",
+          "gloss": "気前のよい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/10b/1",
+          "fingerprint": "9ae9998252ef0cef6fb63d70070e57d4b0b47fd5aaf4cf07f133f4768cca09ad",
+          "core": "c4",
+          "interpretation": "意見を控えず口に出す",
+          "gloss": "遠慮のない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/10c/1",
+          "fingerprint": "f9d12012417663b1bc04f3abab098b26ae2a2ea38fe64f42148d5ed72db46d61",
+          "core": "c4",
+          "interpretation": "他人の持ち分にも遠慮しない",
+          "gloss": "勝手に使う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/10d/1",
+          "fingerprint": "17e07555d1324f4f0c17115736b0aacca26408e8ab60a62074773f312be48e40",
+          "core": "c1",
+          "interpretation": "互いに気兼ねなく言い合える",
+          "gloss": "率直な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/10e/1",
+          "fingerprint": "88c83d9ed244dff3b25e4a5b8caa88d415e58159a9bd5958943dbe9978991469",
+          "core": "c4",
+          "interpretation": "初対面でも距離を取らない",
+          "gloss": "なれなれしい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/10f/1",
+          "fingerprint": "565a9af4722712b5c7945806d6fe5c7492ffc73b41de067b905de58f3466a198",
+          "core": "c4",
+          "interpretation": "礼儀の決まりに縛られない",
+          "gloss": "くだけた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/11a(1)/1",
+          "fingerprint": "e3b010bd9d4f76ebf8995e459b082cab79d22992706f29880cfee48b55a8e8a2",
+          "core": "c1",
+          "interpretation": "容器の壁などに接していない面",
+          "gloss": "自由表面",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/11a(2)/1",
+          "fingerprint": "e7d7a28e67af0f20e7d6a15b3df78d82814fc48c26bb1726ae45ba06ae463d7d",
+          "core": "c1",
+          "interpretation": "壁と一体になっていない",
+          "gloss": "独立した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/11b/1",
+          "fingerprint": "2d092b860fa4771c5b9433a95af304bb0518b9bcbcaba6cf89153dbaae21e41a",
+          "core": "c1",
+          "interpretation": "化合物に組み込まれていない",
+          "gloss": "遊離した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/11c/1",
+          "fingerprint": "b1fc3f938024ec69ea2eb5d15e9d7f15ddebf7699ddce90b81f3df9985f258d9",
+          "core": "c1",
+          "interpretation": "特定の原子に縛られていない",
+          "gloss": "自由電子の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/11d/1",
+          "fingerprint": "46d62231a6d4d9230b0a9e576438ac5e85802ae1aa23e08786a7292195a41881",
+          "core": "c1",
+          "interpretation": "単独で語として使える",
+          "gloss": "自由形式の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/12a/1",
+          "fingerprint": "0f37bd477da72141c61b9f0f21b15a7404fd1fa9426f5840c6a2f6d8d5bbeafa",
+          "core": "c1",
+          "interpretation": "原文の言い回しに縛られない",
+          "gloss": "意訳",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/12b/1",
+          "fingerprint": "fd7d69454be2dd1f2f00c0dca52c8b0dc344a0be2516150017aa31123928a58e",
+          "core": "c1",
+          "interpretation": "定型の韻律に縛られない",
+          "gloss": "自由詩",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/14/1",
+          "fingerprint": "a08cd71a535764ca62f01ea73c79de12b21b1944872a42302b4a692187b0b41a",
+          "core": "c1",
+          "interpretation": "奴隷制を認めない州",
+          "gloss": "自由州",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/15/1",
+          "fingerprint": "2ddb29e15672c1f8f225b8066cd4641a8669d6c74453b5b73fe4dcff110cc5c4",
+          "core": "c4",
+          "interpretation": "誰もが加わり収拾がつかない",
+          "gloss": "乱闘",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/1/1",
+          "fingerprint": "947880eb17bfbd1e1cb61734215364bee6c659fa512aa147cc0b45c7d1dfdcbf",
+          "core": "c1",
+          "interpretation": "つながれず好きに動ける",
+          "gloss": "自由に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/2/1",
+          "fingerprint": "edf9e5893cafe8498d4d3f20c068afeaee365c3ab4bdbbe2e755dd440c02aa50",
+          "core": "c2",
+          "interpretation": "運賃の支払いがいらない",
+          "gloss": "無料で",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/1a/1",
+          "fingerprint": "adea441bd5da9d62d6fdd9fea4856e74f7366d0866834e210da3759d5b67ef66",
+          "core": "c1",
+          "interpretation": "脱出を妨げるものを除く",
+          "gloss": "救出する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/1b/1",
+          "fingerprint": "a0e42fb4953ac2a2893021f13145ff000d67af8b2182b1772ae7c701ccd473f0",
+          "core": "c2",
+          "interpretation": "必要に迫られる状態を解く",
+          "gloss": "〜しなくて済むようにする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/1c/1",
+          "fingerprint": "c9a135ff73f144ef4aadae3872d56859225dd2ab92d3f1e0ccdc327e2f2fd242",
+          "core": "c1",
+          "interpretation": "引っかかりを外して動かせるようにする",
+          "gloss": "外す",
+          "status": "verified"
+        },
+        {
+          "key": "extra/feel free to",
+          "fingerprint": "c68a197f6266f020b0cb453b731a1e91534a0205c3e6986c8849a4137b334d22",
+          "core": "c1",
+          "interpretation": "遠慮する必要がないと伝える",
+          "gloss": "気軽に〜する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/free from",
+          "fingerprint": "7a4db7ebd10163b0152091b14701db0fcc86ee353b6e5fa3b06c2ad265a2ac01",
+          "core": "c2",
+          "interpretation": "脅威を受ける状態を脱する",
+          "gloss": "〜から解放された",
+          "status": "verified"
+        },
+        {
+          "key": "extra/for free",
+          "fingerprint": "a1622a588c5342dcc27cd1c6bd3449e3697355652629e1a0bf4e171728845e87",
+          "core": "c2",
+          "interpretation": "対価を払わず受け取る",
+          "gloss": "無料で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/free of charge",
+          "fingerprint": "336ff02c5a144709498b37d61d781299944ec5ff857323322aff986ba41626c7",
+          "core": "c2",
+          "interpretation": "料金を請求しない",
+          "gloss": "無償で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/free up",
+          "fingerprint": "fbbc2960ac1fea45f2d46995b44fea0fc393c48e46949f3dc1d46796071f24b4",
+          "core": "c3",
+          "interpretation": "予定を除いて時間を使えるようにする",
+          "gloss": "空ける",
+          "status": "verified"
+        },
+        {
+          "key": "extra/set ... free",
+          "fingerprint": "e9f9819c21654e1f04d34215797cc50a14cb9169fe5f677e943d22463fb6ba0a",
+          "core": "c1",
+          "interpretation": "囲いから外へ放す",
+          "gloss": "逃がす",
+          "status": "verified"
+        },
+        {
+          "key": "extra/break free from",
+          "fingerprint": "7141282fce2f614468387e3820c4f26dd0e84578842a03b854421d94f7fe4b3d",
+          "core": "c1",
+          "interpretation": "つなぎ止める物を振り切る",
+          "gloss": "離れる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/give someone a free hand",
+          "fingerprint": "328cba93aa250bc98d4f01b025ae1bf82b57dcd189e94814195a95d1d517ed54",
+          "core": "c1",
+          "interpretation": "判断や手段を一任する",
+          "gloss": "自由裁量",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in one's free time",
+          "fingerprint": "850991134e7492fb8af090047a282ab69fe8ee5e8c19fbeed3923ec71543decc",
+          "core": "c3",
+          "interpretation": "義務に取られない時間",
+          "gloss": "自由時間",
+          "status": "verified"
+        },
+        {
+          "key": "extra/-free",
+          "fingerprint": "74044108ee4d02abb968164a8ec9309a18c1b5af5cbd5cb3d5840fbdf399a998",
+          "core": "c1",
+          "interpretation": "煙を発生させる行為を禁じる",
+          "gloss": "禁煙の",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}
