@@ -114,3 +114,11 @@ form button{padding:0 20px}
 .translation summary{display:inline-flex;align-items:center;gap:3px;cursor:pointer;min-height:32px;list-style:none;font-size:12px;color:#586961}
 .translation summary svg{width:14px;height:14px}
 .translation .ja{font-size:12px;font-weight:400;line-height:1.7;color:#586961}
+
+.phrase{cursor:pointer;text-decoration:underline 1px #409875;text-underline-offset:.19em;touch-action:manipulation;border-radius:3px;padding:2px 0}
+.phrase[aria-expanded=true],.phrase:focus-visible{background:#dff4e9;text-decoration-color:var(--green)}
+.usage{margin:12px 0 10px;padding:11px 14px;border-left:3px solid #389571;background:#f1f9f5;border-radius:0 9px 9px 0;color:#243f34;font:14px/1.68 system-ui,sans-serif;overflow-wrap:anywhere}
+.usage b{display:block;color:var(--green);font:600 17px/1.4 Georgia,serif}
+.usage strong{display:block;margin-top:3px;font-size:13px}
+.usage p{margin:4px 0 0}
+.usage>div+div{border-top:1px solid #cedfd6;padding-top:10px;margin-top:10px}

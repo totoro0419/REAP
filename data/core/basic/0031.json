@@ -75,9 +75,9 @@
       "examples": [
         {
           "key": "mw/1/adverb/1a/1",
-          "fingerprint": "d6d98ade93460c8b08f0aa748a4a36cd365f8fe2d10644ff716fd5ec3eb46f79",
+          "fingerprint": "eb546b3c5f84df2b7f0425648e4b8be520a3091314165ddb35a58e1bbab82ce9",
           "core": "c1",
-          "interpretation": "直前の内容を繰り返さずに受ける",
+          "interpretation": "直前の質問の内容を受ける",
           "gloss": "そう",
           "status": "verified"
         },
@@ -998,6 +998,22 @@
           "interpretation": "条件の形で相手に依頼する",
           "gloss": "～していただければ",
           "status": "verified"
+        },
+        {
+          "key": "extra/whether S V",
+          "status": "verified",
+          "core": "c1",
+          "gloss": "～かどうか",
+          "interpretation": "可能性を置いて真偽を問う",
+          "fingerprint": "ca1f783ce05696a658144fc4704d6922b9aecc4683bcdde6ff741b7248598e1b"
+        },
+        {
+          "key": "extra/if it were not for A",
+          "status": "verified",
+          "core": "c1",
+          "gloss": "～がなければ",
+          "interpretation": "実際にあるものがないと仮定する",
+          "fingerprint": "16f2c0c2c9da4b6905c7a4be899c91143ff9f1ade741cbecf87431f5ddf6c135"
         }
       ]
     }

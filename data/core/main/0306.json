@@ -181,9 +181,9 @@
         },
         {
           "key": "mw/2/vt/2/1",
-          "fingerprint": "035adf3c1116b2c34a21f888acbd67815e2ca0442d7e0d7857955b3c919b710b",
+          "fingerprint": "57d34ef94c0bf059a3d97cf3b40186691180ce3eb141d430d5d513579260b1a9",
           "core": "c1",
-          "interpretation": "料金を払い一時的に使う",
+          "interpretation": "使用料を払って物を借りる",
           "gloss": "借りる",
           "status": "verified"
         },
@@ -258,6 +258,14 @@
           "interpretation": "外の人に有料で使わせる",
           "gloss": "貸し出す",
           "status": "verified"
+        },
+        {
+          "key": "extra/rent A out to B",
+          "status": "verified",
+          "core": "c1",
+          "gloss": "貸し出す",
+          "interpretation": "使用料を受け取って部屋を貸す",
+          "fingerprint": "bbaf5e25085d4712366192b611a9249700302b4c9fbc41a4aa4da8abdacafb1f"
         }
       ]
     },
@@ -682,6 +690,14 @@
           "interpretation": "動かす駒の土台を板にする",
           "gloss": "盤を使う",
           "status": "verified"
+        },
+        {
+          "key": "extra/get on board A",
+          "status": "verified",
+          "core": "c1",
+          "gloss": "乗り込む",
+          "interpretation": "外から乗り物の中に入る",
+          "fingerprint": "9e90331154a820fd287d9b8e6ba705ec2884989ebd0a82768376879e0a2d6a5d"
         }
       ]
     },

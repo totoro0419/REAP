@@ -71,9 +71,9 @@
       "examples": [
         {
           "key": "mw/1/vt/1a/1",
-          "fingerprint": "031f981259c0d345068ebb20d313557499c7c16db5c2ca05dfd4827eab08180f",
+          "fingerprint": "09fdd7982a44de7d2afbf287634b029627180ad46a45e514e0d0142e9508c841",
           "core": "c1",
-          "interpretation": "品物が自分の手元に入る",
+          "interpretation": "相手のために品物を手に入れる",
           "gloss": "手に入れる",
           "status": "verified"
         },
@@ -708,6 +708,22 @@
           "interpretation": "止まっていた状態から動き始める",
           "gloss": "出発する",
           "status": "verified"
+        },
+        {
+          "key": "extra/get home",
+          "status": "verified",
+          "core": "c2",
+          "gloss": "着く",
+          "interpretation": "移動して自宅にたどり着く",
+          "fingerprint": "d3900a1c75a7101dc7d40f121a8e87103b442ed347c604a5b311dfa7e759cd1f"
+        },
+        {
+          "key": "extra/get on with A",
+          "status": "verified",
+          "core": "c2",
+          "gloss": "取りかかる",
+          "interpretation": "作業を進める段階に入る",
+          "fingerprint": "27bb8a296dcd0aebf354e0495a317e300c965713169a5b147643be10e4015e08"
         }
       ]
     }

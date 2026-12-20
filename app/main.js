@@ -71,7 +71,7 @@ function back(){
  if(wide.matches){search.focus();return}
  route(book,null,'replaceState');
 }
-function marked(text,head,e){
+function marked(text,head,e,i){
  const h=head.toLowerCase(),forms=new Set([h,h+'s',h+'ed',h+'ing',h+'es',h+'d']);
  if(h.endsWith('e'))forms.add(h.slice(0,-1)+'ing');
  if(h.endsWith('y'))for(const s of ['ies','ied'])forms.add(h.slice(0,-1)+s);
@@ -79,8 +79,34 @@ function marked(text,head,e){
  if(h.length<3||['preposition','pronoun','conjunction','definite article','indefinite article','adverb'].includes(e.pos)){forms.clear();forms.add(h)}
  const irregular={be:'is are am was were been being',have:'has had',do:'did done',go:'went gone',take:'took taken',get:'got gotten',make:'made',give:'gave given',see:'saw seen',say:'said',think:'thought',come:'came',write:'wrote written',know:'knew known',find:'found',buy:'bought',teach:'taught',bring:'brought',feel:'felt',pay:'paid',tell:'told',leave:'left'};
  irregular[h]?.split(' ').forEach(s=>forms.add(s));
- return text.split(/([a-z]+(?:-[a-z]+)*)/i).map(s=>forms.has(s.toLowerCase())?'<mark>'+esc(s)+'</mark>':esc(s)).join('');
+ const render=t=>t.split(/([a-z]+(?:-[a-z]+)*)/i).map(s=>forms.has(s.toLowerCase())?'<mark>'+esc(s)+'</mark>':esc(s)).join('');
+ const cuts=[...new Set([0,text.length,...e.patterns.flatMap(p=>p.ranges.flat())])].sort((a,b)=>a-b);
+ return cuts.slice(1).map((end,k)=>{
+  const start=cuts[k],body=render(text.slice(start,end));
+  const ids=e.patterns.flatMap((p,j)=>p.ranges.some(([a,b])=>a<=start&&end<=b)?[j]:[]);
+  if(!ids.length)return body;
+  return '<span role="button" tabindex="0" class="phrase" aria-expanded="false" aria-controls="usage'+i+'" data-ids="'+ids.join(',')+'" data-example="'+i+'">'+body+'</span>';
+ }).join('');
 }
+function toggleUsage(el){
+ const i=el.dataset.example,box=document.getElementById('usage'+i);
+ const open=el.getAttribute('aria-expanded')!=='true';
+ for(const part of el.closest('.sentence').querySelectorAll('.phrase')){
+  part.setAttribute('aria-expanded',String(open&&part.dataset.ids===el.dataset.ids));
+ }
+ box.hidden=!open;
+ if(!open)return;
+ box.innerHTML=el.dataset.ids.split(',').map(j=>{
+  const {pattern,meaning,explanation}=current.examples[i].patterns[j].info;
+  return '<div><b lang="en">'+esc(pattern)+'</b><strong>'+esc(meaning)+'</strong><p>'+esc(explanation)+'</p></div>';
+ }).join('');
+ if(!matchMedia('(prefers-reduced-motion: reduce)').matches)
+  box.animate([{opacity:0,transform:'translateY(-4px)'},{opacity:1,transform:'none'}],{duration:150,easing:'ease-out'});
+}
+article.addEventListener('keydown',ev=>{
+ const el=ev.target.closest('.phrase');
+ if(el&&['Enter',' '].includes(ev.key)){ev.preventDefault();if(!ev.repeat)toggleUsage(el)}
+});
 function coreHTML(c,i){
  const parts=c.origin.parts.map(p=>'<b>'+esc(p.form)+'</b>（'+esc(p.meaning)+'）').join(' ＋ ');
  const origin='<div>'+parts+'<br>→ '+esc(c.origin.meaning)+'</div>';
@@ -91,7 +117,8 @@ function example(e,i){
  const c=current.cores.find(c=>c.id===e.core);
  const note=[e.usageNote].filter(Boolean).map(t=>'<p class="note">'+esc(t)+'</p>').join('');
  const hint=[current.cores.length>1&&c?.image,e.usage].filter(Boolean).join(' · ');
- const content='<div class="sentence"><div lang="en">'+marked(e.en,e.derivedForm||current.headword,e)+'</div>'+sound(e.en)+'</div>'+
+ const content='<div class="sentence"><div lang="en">'+marked(e.en,e.derivedForm||current.headword,e,i)+'</div>'+sound(e.en)+'</div>'+
+ (e.patterns.length?'<div hidden class="usage" id="usage'+i+'"></div>':'')+
  (hint?'<div class="context">'+esc(hint)+'</div>':'')+
  (e.gloss?'<div class="meaning">'+esc(e.interpretation)+' <strong>→ '+esc(e.gloss)+'</strong></div>':'')+
  note+'<details class="translation"><summary>和訳'+icon('down')+'</summary><div class="ja">'+esc(e.ja)+'</div></details>';
@@ -142,6 +169,8 @@ function speak(t){
 }
 const actions={resume:()=>openWord(last()),prev:()=>openWord(number-1),next:()=>openWord(number+1),back,jump:()=>sheet(true),jumpIndex:()=>sheet(false),close:()=>dialog.close(),retry:()=>openWord(number)};
 document.onclick=e=>{
+ const phrase=e.target.closest('.phrase');
+ if(phrase)return toggleUsage(phrase);
  const b=e.target.closest('button');
  if(!b){if(e.target===dialog)dialog.close();return}
  const {say,n,book:dest,link}=b.dataset;

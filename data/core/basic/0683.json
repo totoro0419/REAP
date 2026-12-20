@@ -194,10 +194,10 @@
       "examples": [
         {
           "key": "mw/1/adverb/1/1",
-          "fingerprint": "bb0fd4288f963a5a02c74952e66979c7d547b3a0035946368d3d930f6b6eac71",
+          "fingerprint": "4b90ef857fd7b01fbe053c0958eeca56fcf746179efe8c3b4d37a0abcfcef903",
           "core": "c1",
-          "interpretation": "記憶の中で場所を絞り切れない",
-          "gloss": "どこかで",
+          "interpretation": "場所を決めずに条件だけ示す",
+          "gloss": "どこか",
           "status": "verified"
         },
         {
@@ -925,9 +925,9 @@
       "examples": [
         {
           "key": "mw/1/pronoun/—/1",
-          "fingerprint": "6bfffba0f3c4231287e17d9b3f52b8e72cef65cf88a49960930f24fc41839108",
+          "fingerprint": "bee26096728038232771ab1c3bf7dbff53d2dc702b2e2b2cc28192c92bde303c",
           "core": "c1",
-          "interpretation": "知っている人を一人も見いだせない",
+          "interpretation": "該当する人が一人もいない",
           "gloss": "誰も〜ない",
           "status": "verified"
         },
@@ -1025,6 +1025,22 @@
           "interpretation": "この夜のうちで少し先を指す",
           "gloss": "今夜",
           "status": "verified"
+        },
+        {
+          "key": "extra/by tonight",
+          "status": "verified",
+          "core": "c1",
+          "gloss": "今夜",
+          "interpretation": "今日の夜を期限にする",
+          "fingerprint": "56532b4d1a26539b1ba02f48079038993ba85281e7ba5841aa9b4b888bf58b96"
+        },
+        {
+          "key": "extra/for tonight",
+          "status": "verified",
+          "core": "c1",
+          "gloss": "今夜",
+          "interpretation": "今日の夜を予約の対象にする",
+          "fingerprint": "59d889ca965067ac2726bc8f27da9567562b6251b9ee4c20fb8f5b44ede1c100"
         }
       ]
     }

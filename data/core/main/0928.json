@@ -32,9 +32,9 @@
       "examples": [
         {
           "key": "mw/1/vt/1a/1",
-          "fingerprint": "49aa42dfba679092189d42a2b8251ce8e61cff905cbde80cfcc3db863ddb1a46",
+          "fingerprint": "1e1c261ffdceb2c1c39608afc0c19bd661e73dd119262f95df71f8f82a216d2d",
           "core": "c1",
-          "interpretation": "何を成功とするか線を引く",
+          "interpretation": "一つの基準で意味を定める",
           "gloss": "定義する",
           "status": "verified"
         },
@@ -355,10 +355,10 @@
         },
         {
           "key": "mw/1/adverb/1c/1",
-          "fingerprint": "46c371c1e43e29d7db960fc6ef94f96b70a22ea2fa6b9b08a81d61d723040d9e",
+          "fingerprint": "2ab4b4e81b61c6e815fc6e73c3a2da16d15856cc2b17481aed58c4fbdbc0d99a",
           "core": "c1",
-          "interpretation": "語を一つずつそのまま訳す",
-          "gloss": "直訳すれば",
+          "interpretation": "言葉の要素をそのまま訳す",
+          "gloss": "文字どおりには",
           "status": "verified"
         },
         {
@@ -418,10 +418,10 @@
         },
         {
           "key": "mw/1/vt/1a(2)/1",
-          "fingerprint": "05efe9ea22f4e6a328dd4a1f89588783b5120caa59864940c2864977476e3dea",
+          "fingerprint": "096430b9ef408af894deb12c7bbbe4c0062112367d22841e8cccd8fd026d15fb",
           "core": "c1",
-          "interpretation": "身ぶりで相手の目を向ける",
-          "gloss": "指し示す",
+          "interpretation": "身ぶりで場所を知らせる",
+          "gloss": "示した",
           "status": "verified"
         },
         {
@@ -526,6 +526,14 @@
           "interpretation": "伏せていた情報源を人に教える",
           "gloss": "明かす",
           "status": "verified"
+        },
+        {
+          "key": "extra/reveal oneself to be C",
+          "status": "verified",
+          "core": "c1",
+          "gloss": "明かした",
+          "interpretation": "隠していた自分の正体を明かす",
+          "fingerprint": "6f86c294334b47b4e08e2fa1577c7f8ce92528e1427e3a51be7c863cddb427b9"
         }
       ]
     },
@@ -560,10 +568,10 @@
       "examples": [
         {
           "key": "mw/1/vt/1/1",
-          "fingerprint": "0913bfe15faa6900899b01e7dce817cb9c3edbe26fe916db0fb4c4381324bd97",
+          "fingerprint": "68f6ce228903640ef1f16bc3ac13065a6fdfd36044a94abe964bb0713bf3c2b6",
           "core": "c1",
-          "interpretation": "決定を関係者に広く知らせる",
-          "gloss": "発表する",
+          "interpretation": "聞き手に決定事項を伝える",
+          "gloss": "発表した",
           "status": "verified"
         },
         {
@@ -740,6 +748,14 @@
           "interpretation": "列を作らず地面全体に広げる",
           "gloss": "一面にばらまいて",
           "status": "verified"
+        },
+        {
+          "key": "extra/be broadcast on A",
+          "status": "verified",
+          "core": "c1",
+          "gloss": "放送される",
+          "interpretation": "電波で広い地域に届ける",
+          "fingerprint": "2e98dd25c303985316c3d0f9f94aad91df60a126ac97a8ee102874276ca7d6aa"
         }
       ]
     }

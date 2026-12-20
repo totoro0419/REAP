@@ -35,6 +35,17 @@ for(const book of ['main','basic'])index.core[book]=files('data/core/'+book).map
  for(const w of words){stats.cores+=w.cores.length;stats.interpreted+=w.examples.filter(e=>e.gloss&&!hidden.has(w.id+'/'+e.key)).length}
  return [+words[0].id.split(':')[1],path.slice(5)];
 });
+run('scripts/check-usage.mjs');
+run('scripts/check-usage-links.mjs');
+index.usage={};
+for(const file of fs.readdirSync('data/usage-links').filter(f=>/^(main|basic)-[0-9]+[.]json$/.test(f))){
+ for(const pattern of JSON.parse(read('data/usage-links/'+file))){
+  for(const {wordId} of pattern.links){
+   const paths=index.usage[wordId]??=[];
+   if(!paths.includes(file))paths.push(file);
+  }
+ }
+}
 const source=execFileSync('git',['rev-parse','HEAD:data'],{encoding:'utf8'}).trim();
 execFileSync('git',['diff','--exit-code','HEAD','--','data']);
 const build=createHash('sha256').update(source+read('app/main.js')+read('app/styles.css')+read('app/catalog.js')+read('app/index.html')+JSON.stringify(index)).digest('hex').slice(0,12);
