@@ -1,0 +1,713 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:202",
+      "headword": "plan",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/plan",
+        "https://www.merriam-webster.com/dictionary/plan"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "全体の配置を描く",
+          "origin": {
+            "parts": [
+              {
+                "form": "仏語 plan",
+                "meaning": "建物の平面図・地図"
+              }
+            ],
+            "meaning": "建物の平面図・地図"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "先の段取りを描く",
+          "origin": {
+            "parts": [
+              {
+                "form": "仏語 plan",
+                "meaning": "建物の平面図・地図"
+              }
+            ],
+            "meaning": "建物の平面図・地図"
+          },
+          "bridge": "これから行うことも図のように組み立てる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "436e8cb0b1af94b78f54948aec63dee61e377aeddb07ee2f2b11dfefbf87b6cf",
+          "core": "c1",
+          "interpretation": "部屋の配置を上から描く",
+          "gloss": "間取り図",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "04efb6c5de0cb157e53e662da8060d73030ac0321c0e4af8bc1b3b5fb4aa32f2",
+          "core": "c1",
+          "interpretation": "町の各地点を平面に示す",
+          "gloss": "地図",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "e4de4d1cf07b516d130103481b8a10d689823fafb6878e7758be793df88a75a7",
+          "core": "c2",
+          "interpretation": "目的までの手順を描く",
+          "gloss": "計画",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "62119662af351b03be5f55a823137903ed54f43f8599b9678f3f2ac1bb585cd5",
+          "core": "c2",
+          "interpretation": "決まった進め方をなぞる",
+          "gloss": "いつもの段取り",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2c/1",
+          "fingerprint": "567a05f44c855a06d98660adefb48fb7041c9e02c383aac33a235c07bdde3f15",
+          "core": "c2",
+          "interpretation": "複数年の作業を組み立てる",
+          "gloss": "長期計画",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2d/1",
+          "fingerprint": "ad4f00091a5e8aeb35c2e0b8a40c5bd66a69963c78c9780f894a4d87bde4723b",
+          "core": "c2",
+          "interpretation": "将来するつもりのこと",
+          "gloss": "予定",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "4c18c0651bc9debbbd63343828bea23eee2764277825446d457bad8150edef61",
+          "core": "c1",
+          "interpretation": "各部分の並びを定める",
+          "gloss": "構成",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "a478b6cc39327380e364a331183f30be0c7e0d9987bb7ea7699f1b93dd656071",
+          "core": "c1",
+          "interpretation": "サービスを一組にまとめる",
+          "gloss": "料金プラン",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1/1",
+          "fingerprint": "bb4abce70386aac4a3be3f26ab026664f8b65fef0ee3ce7cb8ce24f261457312",
+          "core": "c1",
+          "interpretation": "使い方に合わせ配置を決める",
+          "gloss": "設計する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "01963641cd17794b57d412f4d2b128a9e84e959c422e20f64cd16db38ee5a4a7",
+          "core": "c2",
+          "interpretation": "催しの内容を組み立てる",
+          "gloss": "企画する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3/1",
+          "fingerprint": "ebb9331293b35dc514b4bc7a29eade8c2491eaee8d2aeb258eb3283a96bcd0dc",
+          "core": "c2",
+          "interpretation": "自分の行動を予定に入れる",
+          "gloss": "〜するつもりだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1/1",
+          "fingerprint": "23479ff510e1a9d8294c709623d520328444232361d7d6ae7f79254b62425d30",
+          "core": "c2",
+          "interpretation": "先のことを考え準備する",
+          "gloss": "前もって計画する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/2/1",
+          "fingerprint": "c713fade8f92e24e7eefea606528198e21c866876c420462f94aac74e96c83a4",
+          "core": "c2",
+          "interpretation": "起こることとして見込む",
+          "gloss": "予定する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/plan for",
+          "fingerprint": "38b23ee44c235ee576686b065c56d1d5c0a53931b579a37d7333304e1fc4ab73",
+          "core": "c2",
+          "interpretation": "起こり得る事態に備える",
+          "gloss": "想定して備える",
+          "status": "verified"
+        },
+        {
+          "key": "extra/go according to plan",
+          "fingerprint": "0ac37142bd48299f81542af1665d716a0a7a117648b8dbdd5c55d7d9af544d6d",
+          "core": "c2",
+          "interpretation": "実際が段取りに沿う",
+          "gloss": "計画通りに",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as planned",
+          "fingerprint": "3d99c04e3395f6653b47dea8737096aadb878e1aec6c24006e06022d4a5c0940",
+          "core": "c2",
+          "interpretation": "事前に決めた通りに進む",
+          "gloss": "予定通りに",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have no plans to",
+          "fingerprint": "c5ef950cfad51c064015a70722aebee26dbd627208b3e16752725008cb4ae6ce",
+          "core": "c2",
+          "interpretation": "行動する意向がない",
+          "gloss": "予定はない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/plan out",
+          "fingerprint": "4c920d9493615f9c599fc9763647307e19f24b6b097948630749d5317a1154f3",
+          "core": "c2",
+          "interpretation": "細部まで予定を埋める",
+          "gloss": "綿密に計画する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/plan on someone doing",
+          "fingerprint": "336d32bcb2635fb5823a29ef1227dd69c8c7c40338f15a9b1e5a66530d3a1d60",
+          "core": "c2",
+          "interpretation": "予定の前提として頼る",
+          "gloss": "当てにする",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:203",
+      "headword": "away",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/away",
+        "https://www.merriam-webster.com/dictionary/away"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "その場から離れる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 on",
+                "meaning": "〜に"
+              },
+              {
+                "form": "weg",
+                "meaning": "道"
+              }
+            ],
+            "meaning": "道へ出てここを離れる"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "どんどん続ける",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 on",
+                "meaning": "〜に"
+              },
+              {
+                "form": "weg",
+                "meaning": "道"
+              }
+            ],
+            "meaning": "道へ出てここを離れる"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adverb/1/1",
+          "fingerprint": "679c7801cfa7c0dcf2cfeecdd7d5abff661a694f15383a5f7747482b477d7f58",
+          "core": "c1",
+          "interpretation": "ある場所を後にする",
+          "gloss": "離れる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2/1",
+          "fingerprint": "9d9af5f9452cf53012b099ca10274471815fcaaa48a65fdd76d22aebb3d40a7f",
+          "core": "c1",
+          "interpretation": "走って遠ざかる",
+          "gloss": "逃げる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/3a/1",
+          "fingerprint": "f40872a02d2ca724d1228dd91aa3e499873860cdf6860beeb75b5457e2c61516",
+          "core": "c1",
+          "interpretation": "手が届かない所へしまう",
+          "gloss": "しまい込む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/3b/1",
+          "fingerprint": "713cef8ea713fc9a91cb090dbe7aaaae8ea26945c930b375eb29d5e5f7bff3be",
+          "core": "c1",
+          "interpretation": "視線を対象から外す",
+          "gloss": "目をそらす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/4/1",
+          "fingerprint": "d0733a7b19fa2409498437b717d3507e3bbd140c201aa2c0209aad2c58d1eb31",
+          "core": "c1",
+          "interpretation": "徐々に知覚の外へ消える",
+          "gloss": "消え去る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/5/1",
+          "fingerprint": "eaa127ae639342014ecbda152d3cffb7c0c780467ca4aa8ba614138f694cdabe",
+          "core": "c1",
+          "interpretation": "所有を手元から離す",
+          "gloss": "譲る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/6/1",
+          "fingerprint": "acbf0a99dd32478b7c246e4f187ac8820badb88d00c112a931b03d11dd9e0b86",
+          "core": "c2",
+          "interpretation": "休まず作業を進める",
+          "gloss": "せっせと",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/7/1",
+          "fingerprint": "d5b5423305728244a840756c997aa10364795768d922f73e2e97c86ce0b2c752",
+          "core": "c1",
+          "interpretation": "今から遠くさかのぼる",
+          "gloss": "ずっと以前に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/8/1",
+          "fingerprint": "a4361929d0a26f6fb21ae57fa73fc4cbf3d9309f00f25b6b7db8ec864499f2b7",
+          "core": "c1",
+          "interpretation": "打者から遠い側へ投げる",
+          "gloss": "外角に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/9/1",
+          "fingerprint": "f0913a69086fc953c84dcb5a5be0f565c8032133a08ffde4ac6fbbaecdd48fbf",
+          "core": "c1",
+          "interpretation": "本拠地を離れて戦う",
+          "gloss": "敵地で",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1/1",
+          "fingerprint": "bd0fef24f561431cbea4e34360fa8c815200ef650a126db77b9939dbbdefae99",
+          "core": "c1",
+          "interpretation": "いつもの場所を離れている",
+          "gloss": "不在の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/2/1",
+          "fingerprint": "4572f587a50243aea01c1236a6a029ac2510f36688357b1daab81d4407239691",
+          "core": "c1",
+          "interpretation": "基準点からの距離を示す",
+          "gloss": "離れて",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/3/1",
+          "fingerprint": "b138bdbbf735de4b620cea25767e1a82f97ff729ec2eb410ae8282783f929be0",
+          "core": "c1",
+          "interpretation": "本拠地の外で行う",
+          "gloss": "敵地での",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/4a/1",
+          "fingerprint": "747cd30e48c2d8c3c56efc48a9604535eb01912276886b9cde86a5aba3876fda",
+          "core": "c1",
+          "interpretation": "攻撃から退いた人数を数える",
+          "gloss": "アウト",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/4b/1",
+          "fingerprint": "1b2fb00962b024271b3abc9429ef7d27e0cad2c3ac6283bd507bfb90c0c5c0f1",
+          "core": "c1",
+          "interpretation": "打者から遠いコースの",
+          "gloss": "外角の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/away from",
+          "fingerprint": "bd83d68ecb7a23a9d5c43b0b65ebcd40aad45abbfd96299f652c4669697bd5b3",
+          "core": "c1",
+          "interpretation": "接触しない距離を保つ",
+          "gloss": "遠ざける",
+          "status": "verified"
+        },
+        {
+          "key": "extra/right away",
+          "fingerprint": "95089e7ce16f894df89120fbc85b67690b93252b7f4099304c1f4c4aac301bde",
+          "core": "c1",
+          "interpretation": "待ち時間なしの慣用表現",
+          "gloss": "すぐに",
+          "status": "verified"
+        },
+        {
+          "key": "extra/time away",
+          "fingerprint": "ea90ebed901b17147ab1b46a5e3317c409efe548cc7bc23b189c6a94d2c264d6",
+          "core": "c1",
+          "interpretation": "今からその日までの隔たり",
+          "gloss": "あと〜で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/get away with",
+          "fingerprint": "9438e36fdcfb324ab49462a6b6856975a4eef0411871de28b729c4ed56de3ff9",
+          "core": "c1",
+          "interpretation": "責任を問われずに逃れる",
+          "gloss": "〜しても済む",
+          "status": "verified"
+        },
+        {
+          "key": "extra/pass away",
+          "fingerprint": "ee4e13e71784dd681edd55c42326e14174422304fc3c6f7fb25652bb0d51b223",
+          "core": "c1",
+          "interpretation": "死を遠回しに伝える",
+          "gloss": "亡くなる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/away with",
+          "fingerprint": "1348d80e433bee6525824f1605bd0a778fbb6762508da74bc81cbb980bf2b956",
+          "core": "c1",
+          "interpretation": "不要なものを遠ざける命令",
+          "gloss": "〜をなくせ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/fire away",
+          "fingerprint": "b9257052df1cf47bff5e950842d96cae9c8c9683163de5a7c13b7df981ae5375",
+          "core": "c2",
+          "interpretation": "ためらわず質問を続けてよい",
+          "gloss": "どんどんどうぞ",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:204",
+      "headword": "example",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/example",
+        "https://www.merriam-webster.com/dictionary/example"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "取り出して示す",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 ex",
+                "meaning": "外へ"
+              },
+              {
+                "form": "emere",
+                "meaning": "取る"
+              }
+            ],
+            "meaning": "一つ取り出す"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "68f2822dd807f0da8b2ecb23eca5869ce71c4516ec60864c1c233d33889a45d0",
+          "core": "c1",
+          "interpretation": "他人がまねできる行動を示す",
+          "gloss": "手本を示す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "32f803b980201d5516aab35704512b48e29a49411d46229a52a2d36c818e0200",
+          "core": "c1",
+          "interpretation": "悪い結果を示して戒める",
+          "gloss": "戒め",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2.also/1",
+          "fingerprint": "b5b0ef9b1fb0757ced14b3aea1d15f0083c5955564ebdad83ab117d74a8d7a35",
+          "core": "c1",
+          "interpretation": "処罰の一件を他への警告にする",
+          "gloss": "見せしめにする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "6c109b0110df189ab48186cc46471faf42ba562c4a385426e3dcf9c457ab4ff3",
+          "core": "c1",
+          "interpretation": "特徴がよく現れたもの",
+          "gloss": "好例",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "3ac288d7b7c22f20ae4bfe89f3b3d7330bbe6be30294ad39957e76a605c07724",
+          "core": "c1",
+          "interpretation": "他者が示したやり方にならう",
+          "gloss": "先例",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5/1",
+          "fingerprint": "430c8d3e025ac139f32d1f5e4c7946a3445cfee3c12e3e3bd3964617f9664a6c",
+          "core": "c1",
+          "interpretation": "解き方を示す一問",
+          "gloss": "例題",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1/1",
+          "fingerprint": "c19a051dafb55871f196ac070632b1972a0d863b8fa7cf3e42d4e1ad397179fe",
+          "core": "c1",
+          "interpretation": "具体物を通して違いを示す",
+          "gloss": "例証する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/for example",
+          "fingerprint": "d56098dd73efb41274a70fe14fd44b722557eed31ad91e36dcc8717911f5f8a6",
+          "core": "c1",
+          "interpretation": "集合から一種を取り出す",
+          "gloss": "例えば",
+          "status": "verified"
+        },
+        {
+          "key": "extra/take ... for example",
+          "fingerprint": "cb3910d64aa2e032eb5be06aaa21c466be5280137414153971cb6d29b8ada3f8",
+          "core": "c1",
+          "interpretation": "身近な一人で話を具体化する",
+          "gloss": "例に取る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/lead by example",
+          "fingerprint": "9b19b62cc5f512b04fd824617a92c8a578d3a1f2a651d5202fbb33af0cff4b17",
+          "core": "c1",
+          "interpretation": "自分の行動でやり方を示す",
+          "gloss": "率先して手本を示す",
+          "status": "verified"
+        },
+        {
+          "key": "extra/give an example of",
+          "fingerprint": "af8df3ee48e113da0f3d971d44c43d616c7e3aa5616dd67c3898bd8be7a5ae62",
+          "core": "c1",
+          "interpretation": "条件に合う一語を挙げる",
+          "gloss": "具体例",
+          "status": "verified"
+        },
+        {
+          "key": "extra/another example is",
+          "fingerprint": "67e6ff364dbcff63908a19058befeba7fb0f8342e295e5178fdbf7992ae01978",
+          "core": "c1",
+          "interpretation": "別の事例で理解を補う",
+          "gloss": "もう一例",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:205",
+      "headword": "young",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/young",
+        "https://www.merriam-webster.com/dictionary/young"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "成長の初めにある",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 geong",
+                "meaning": "若い・新しい"
+              }
+            ],
+            "meaning": "若い・新しい"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "38731399fe66ddb6af7d51d52779aa88af454219263dfdd489bd04dc8efb6200",
+          "core": "c1",
+          "interpretation": "根づいて間もない",
+          "gloss": "若い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "7267995e30b094c284b228ca1643c68fbdd97872674513e4999775be9d0e1074",
+          "core": "c1",
+          "interpretation": "同名の二人の年下の方",
+          "gloss": "若い方の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1c/1",
+          "fingerprint": "52f7208b6070316536401aa18b0473b974f50d36adec9c544c5052f2428abea5",
+          "core": "c1",
+          "interpretation": "成熟しきる前の柔らかい",
+          "gloss": "若採りの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "35b0e4bca72302758113213d764dc3e209c60f417e9d918e06dc2754ffe23387",
+          "core": "c1",
+          "interpretation": "経験を積み始めた段階",
+          "gloss": "駆け出しの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3a/1",
+          "fingerprint": "517ce3511b28a0ebc8e6865dc7fa85ccdc34b3d4de178a638e21d8baa674617b",
+          "core": "c1",
+          "interpretation": "発足から日が浅い",
+          "gloss": "新興の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3b/1",
+          "fingerprint": "7c99279b485b52746eae40bd461130aa7d19602f41ee094236eca05d7ce52a90",
+          "core": "c1",
+          "interpretation": "形成後の時間が短い",
+          "gloss": "新しい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4/1",
+          "fingerprint": "796bac54afae8579ff3e77fee8a5bfc13d93fd03e42b1c36861805ff5fcda855",
+          "core": "c1",
+          "interpretation": "若い頃の活力を保つ",
+          "gloss": "若々しい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5/1",
+          "fingerprint": "9eb24a84bf965d22325e2bbe3d63fdd7b1ecc9c82d7b79e97e57f38559872c5d",
+          "core": "c1",
+          "interpretation": "改革運動の名称に使う",
+          "gloss": "青年",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1a/1",
+          "fingerprint": "e1cc9baa7a9425ec49a1c3fe5eab0d8c5bc77109e27f4928fdec5c1e566e26bd",
+          "core": "c1",
+          "interpretation": "年齢の低い層をまとめる",
+          "gloss": "若者",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b/1",
+          "fingerprint": "decee1737804fc1975aa8ab460765588dcb7728a1764adc90c94fcd7f82da1b2",
+          "core": "c1",
+          "interpretation": "動物が育てている子",
+          "gloss": "ひな",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "fe55ca0c51d3552f39b86c0ab956413a971711b16a6dcfc5ffa14a68628af913",
+          "core": "c1",
+          "interpretation": "一頭ずつ数える動物の子",
+          "gloss": "幼獣",
+          "status": "verified"
+        },
+        {
+          "key": "extra/too young to",
+          "fingerprint": "5887747da78ce41e02269cc0b7a041719e85b68138c70f2a1b2e427f6d7be27a",
+          "core": "c1",
+          "interpretation": "記憶に残せる年齢に届かない",
+          "gloss": "幼すぎる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/younger than",
+          "fingerprint": "21430c6a5e4a84672766a3e4f5bac3071dfdd5cdea5237f1c0d14c20bc6d822a",
+          "core": "c1",
+          "interpretation": "生まれてからの年数が少ない",
+          "gloss": "年下の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/the younger of",
+          "fingerprint": "d640bf006c7484e35c56257a3a437d7e2fce9f956efa00440dc5f52cf6bae494",
+          "core": "c1",
+          "interpretation": "二人のうち後から生まれた方",
+          "gloss": "妹",
+          "status": "verified"
+        },
+        {
+          "key": "extra/from a young age",
+          "fingerprint": "b5bc0c4e055f96d230c9936a553b38a22cde5dd241d52b7c46af92ffcd466fc7",
+          "core": "c1",
+          "interpretation": "人生の早い時期から",
+          "gloss": "幼い頃から",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as young as",
+          "fingerprint": "581390160e2105211a3317ca87235993ff5aeda218a4f0b694f768cdd80283d0",
+          "core": "c1",
+          "interpretation": "年齢の低さを強調する",
+          "gloss": "わずか〜歳の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/young at heart",
+          "fingerprint": "31ba32400bbd2e9bc24826c2470b2a5deb817bc50bfcb0696b19e3c5c6e5ba28",
+          "core": "c1",
+          "interpretation": "気持ちに若さが残る",
+          "gloss": "気が若い",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}
