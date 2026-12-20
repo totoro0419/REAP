@@ -1,0 +1,931 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:57",
+      "headword": "no",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/nobelium",
+        "https://www.etymonline.com/word/Noh",
+        "https://www.etymonline.com/word/No.",
+        "https://www.etymonline.com/word/no",
+        "https://www.merriam-webster.com/dictionary/no"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "きっぱり打ち消す",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 ne",
+                "meaning": "～ない"
+              },
+              {
+                "form": "a",
+                "meaning": "いつも"
+              }
+            ],
+            "meaning": "まったく～ない"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "一つもない",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 ne",
+                "meaning": "～ない"
+              },
+              {
+                "form": "an",
+                "meaning": "一つ"
+              }
+            ],
+            "meaning": "一つとしてない"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c3",
+          "image": "番号を示す略記",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 numero",
+                "meaning": "数で"
+              }
+            ],
+            "meaning": "番号で"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c4",
+          "image": "日本の能",
+          "origin": {
+            "parts": [
+              {
+                "form": "日本語 能",
+                "meaning": "技芸、能楽"
+              }
+            ],
+            "meaning": "技芸"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c5",
+          "image": "ノーベリウムの記号",
+          "origin": {
+            "parts": [
+              {
+                "form": "Nobel",
+                "meaning": "人名"
+              },
+              {
+                "form": "-ium",
+                "meaning": "元素名の語尾"
+              }
+            ],
+            "meaning": "ノーベルにちなむ元素"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adverb/1b/1",
+          "fingerprint": "24ac22dabf2cb2d76e050f3229524a3776115a1c55c8bea38a72bac0c4d8947a",
+          "core": "c1",
+          "interpretation": "肯定と対になる選択肢を添える",
+          "gloss": "それとも来ない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2/1",
+          "fingerprint": "4d3f8eba0364d9e785138412ffae7227f4ef50605ac4b3a8ff2afc56a07380f4",
+          "core": "c1",
+          "interpretation": "短さの差が全くない",
+          "gloss": "少しも～ない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/3/1",
+          "fingerprint": "df6c4813db485bafeda820def9718fcc6902e91d00fb373c75124d3bd7675a2b",
+          "core": "c1",
+          "interpretation": "相手の勧めを丁寧に断る",
+          "gloss": "いいえ結構です",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/4/1",
+          "fingerprint": "ac9e55b8ce722557c768d708f1ba99bcb43d28b979054754cdcb53c7f80197f4",
+          "core": "c2",
+          "interpretation": "小さなことの部類には入らない",
+          "gloss": "大した～だ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/5/1",
+          "fingerprint": "f1fde6b1f7a7b4d56b42850d8999ea0bc1fa80301bf28a076e11d48c17496780",
+          "core": "c1",
+          "interpretation": "言ったばかりの内容を訂正する",
+          "gloss": "いや",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/6/1",
+          "fingerprint": "3a0819a1a192d3ab4fbfd6ac8921d844933b9f0e9feed1224cf66d42394d75e8",
+          "core": "c1",
+          "interpretation": "聞いた事実が信じられない",
+          "gloss": "まさか",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/7/1",
+          "fingerprint": "1abdfc092b42619f6fd10f735e4e5f8aedf483cd8d9baeb06956c9eaacbec416",
+          "core": "c2",
+          "interpretation": "必要な作業を一つ省ける",
+          "gloss": "縫わずにできる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/8/1",
+          "fingerprint": "c9ee5800bb5d188668047dd8cfc4102c2a0d8f641e8f348b04bb48dddeee3c28",
+          "core": "c1",
+          "interpretation": "身ぶりで否定の返事をする",
+          "gloss": "いいえと",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1a/1",
+          "fingerprint": "98c3e100e73a7aae78b470fd2f29cac7467b912c73cce327cb3b9fb6e4c85676",
+          "core": "c2",
+          "interpretation": "残っている量がゼロだ",
+          "gloss": "全くない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1b/1",
+          "fingerprint": "b9dc5610bd6b612cd2b33cd92838134a81780db85c8d64f421253c22ccd175d0",
+          "core": "c2",
+          "interpretation": "ほぼ時間を必要としない",
+          "gloss": "すぐに",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/2/1",
+          "fingerprint": "c6f04ea21079bceba414e71edf6bd2c2149857d0f841c7bab233722656d1e4f4",
+          "core": "c2",
+          "interpretation": "その種の人には当てはまらない",
+          "gloss": "～なんかではない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/3/1",
+          "fingerprint": "cc5dc82d3ec482e0a99486e6a570e814a9a3fdc1069bb4fef7f9aca1e0789189",
+          "core": "c2",
+          "interpretation": "余分な飾りを一切付けない",
+          "gloss": "飾り気のない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/1/1",
+          "fingerprint": "688f096f4457bf511bfd2e25cb5433e2db5b1b1493c381207bce094fe875c507",
+          "core": "c1",
+          "interpretation": "求めに対する否定の返事",
+          "gloss": "拒否",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/2a/1",
+          "fingerprint": "3b224aca181930fcc848582ba8cf24e2936988c97622bb4a2e47389e95c2f3a4",
+          "core": "c1",
+          "interpretation": "賛成しない意思表示一つ",
+          "gloss": "反対票",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/2b/1",
+          "fingerprint": "f70fe0866c439b9defa0603f11fc83e170c647daf4365dd89c4c021bcd8111cb",
+          "core": "c1",
+          "interpretation": "否定の意思を投票数で数える",
+          "gloss": "反対票",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/abbreviation/2/1",
+          "fingerprint": "79a5013dad1dcb1449992ffea7cee122405b39a742035c082188ae5b9f31c85d",
+          "core": "c3",
+          "interpretation": "後の数字で項目を特定する",
+          "gloss": "第～番",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/variant/—/1",
+          "fingerprint": "f1c4fc004a52fee8e997832e7edd8c97b59d3b833d54334351841d56901ee64a",
+          "core": "c4",
+          "interpretation": "日本の伝統芸能を英字で記す",
+          "gloss": "能",
+          "status": "verified"
+        },
+        {
+          "key": "mw/6/symbol/—/1",
+          "fingerprint": "dcfe20e906ab3c9b71be20a5a44e29d14a43fa715d544552cc8b094f943853f3",
+          "core": "c5",
+          "interpretation": "元素名の冒頭二字で示す",
+          "gloss": "ノーベリウム",
+          "status": "verified"
+        },
+        {
+          "key": "extra/no＋動名詞",
+          "fingerprint": "279f371e368dde8ad8a8df07c23c6a0f254a22f12c4e52465e187936c60619bf",
+          "core": "c2",
+          "interpretation": "その行為を一切認めない",
+          "gloss": "～禁止",
+          "status": "verified"
+        },
+        {
+          "key": "extra/no longer",
+          "fingerprint": "52ab5d84097b630fc315483748e6365d60ba9426cf8941bf1faf0fb335e3ee99",
+          "core": "c1",
+          "interpretation": "以前の状態がそれ以上続かない",
+          "gloss": "もはや～ない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/no matter how",
+          "fingerprint": "ecf95c9ba086ae719139ce0ecd249eb4bc2b608fb5d2eed99bff42b8b8287fb9",
+          "core": "c2",
+          "interpretation": "程度の違いが結果を左右しない",
+          "gloss": "どんなに～でも",
+          "status": "verified"
+        },
+        {
+          "key": "extra/no sooner ... than",
+          "fingerprint": "326732bc9acedafc4d6e5884285fd50b975cc769c4aaa225caf64479a228fdbe",
+          "core": "c1",
+          "interpretation": "二つの出来事にほぼ間がない",
+          "gloss": "～するやいなや",
+          "status": "verified"
+        },
+        {
+          "key": "extra/no wonder",
+          "fingerprint": "f27f67e2e12d513c9874de287c82a4026fe50f580f7bbaf213feaf4cc45ecd55",
+          "core": "c2",
+          "interpretation": "不思議に思う余地がない",
+          "gloss": "～も当然だ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/no doubt",
+          "fingerprint": "bb5af19df6fe38c23ab854aa5c1b36c29396f6cec4ada825ba6a9a6edd83af73",
+          "core": "c2",
+          "interpretation": "疑う余地がないと見込む",
+          "gloss": "きっと",
+          "status": "verified"
+        },
+        {
+          "key": "extra/no use doing",
+          "fingerprint": "06b52ef813ad42bf144caa9792b44955c1e9e8fbb0d6a9204ea453109fe285e9",
+          "core": "c2",
+          "interpretation": "その行為から得るものがない",
+          "gloss": "～しても無駄だ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/no need to do",
+          "fingerprint": "48eef681a925a60327e5e1493f40109b983b69f00b8ffd1554c8748c277be15e",
+          "core": "c2",
+          "interpretation": "求められる必要性がない",
+          "gloss": "～する必要はない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/no less than",
+          "fingerprint": "77482332c030361aeb7acd5c81172bdaded76f205ac326b032aa8018ad392ac7",
+          "core": "c1",
+          "interpretation": "示した値を下回らないと多さを強調する",
+          "gloss": "～もの",
+          "status": "verified"
+        },
+        {
+          "key": "extra/no way",
+          "fingerprint": "e23bd41f658e761adf8a6c8e69dae3e89ccfca8642200d23757ca6c04cac8cab",
+          "core": "c2",
+          "interpretation": "実現に至る道筋が一つもない",
+          "gloss": "とても～できない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/no ... without",
+          "fingerprint": "7df31c0deec4513ea7f44fe235b88af2ac4ba49b0378f28ea0a6ae28df0cf9a0",
+          "core": "c2",
+          "interpretation": "条件が欠ければ少しも成立しない",
+          "gloss": "～なしにはあり得ない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/no one",
+          "fingerprint": "8f9132ef6265dc78614974665e5939441cdf97ec3dcf62d3269d1b69b1674b56",
+          "core": "c2",
+          "interpretation": "一人の例外も残さず否定する",
+          "gloss": "誰も～ない",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:58",
+      "headword": "well",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/well",
+        "https://www.merriam-webster.com/dictionary/well"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "湧き出る源",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 wella",
+                "meaning": "泉、井戸"
+              }
+            ],
+            "meaning": "泉、井戸"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "深くくぼんだ所",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 wella",
+                "meaning": "泉、井戸"
+              }
+            ],
+            "meaning": "井戸"
+          },
+          "bridge": "水があるかに関係なく、井戸の形に着目する。"
+        },
+        {
+          "id": "c3",
+          "image": "十分によい状態",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 wel",
+                "meaning": "よく、十分に"
+              }
+            ],
+            "meaning": "うまく、十分に"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c4",
+          "image": "応答の間を作る",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 wel",
+                "meaning": "よく"
+              }
+            ],
+            "meaning": "よく、よろしい"
+          },
+          "bridge": "話の区切りで相手の言葉を受けたり、言葉を探したりする。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "3a21318e36d82c206d9c276057777969ba4ea3ba1ba9a73bf084c86a64cd5253",
+          "core": "c1",
+          "interpretation": "地中から水が湧く所",
+          "gloss": "泉",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "4f2bc1154d4b71852908aff9c66ba4f19c83d6697d372bea25c5bec1ffff0eb8",
+          "core": "c1",
+          "interpretation": "新しい発想を引き出せる源",
+          "gloss": "ひらめきの泉",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "8bd5a8bd952e4649b35480be39af64b58d52cc57f81257c9d0be7ec9e8777b48",
+          "core": "c1",
+          "interpretation": "地下水をくみ上げる設備",
+          "gloss": "井戸",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "101333fbcb9c3d55b6309856283a92d735db635c16c83a3ddf4c433e9c7ef845",
+          "core": "c1",
+          "interpretation": "地下の資源をくみ出す穴",
+          "gloss": "油井",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "e394bfdb191a0a0440a43c841629174d1fdf614019a5750bb2d72713564fc9a8",
+          "core": "c2",
+          "interpretation": "光を下へ通す縦長の空間",
+          "gloss": "採光用の吹き抜け",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5a/1",
+          "fingerprint": "d8039a2e2130ecf2d5d48ad5bd48bf4f85608809cbfcb73860bb301ebf4881d8",
+          "core": "c2",
+          "interpretation": "周囲より低くして液体を入れる所",
+          "gloss": "くぼみ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6a/1",
+          "fingerprint": "15bf5a48f8b22d100677dfdd19c1467bef51f06b78e10f6e89c2479c1c453cd0",
+          "core": "c2",
+          "interpretation": "高い壁に囲われた深い空間",
+          "gloss": "井戸の底のような所",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6b/1",
+          "fingerprint": "4e18861b6d26e94584c71315953d349d36362c42c8079867d191b4486bc9050f",
+          "core": "c2",
+          "interpretation": "下へ深く延びる穴",
+          "gloss": "縦穴",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6c/1",
+          "fingerprint": "9af36ecc3570bc841a304c3faa559036c4a657134fa11ff3580ea81619c1dc18",
+          "core": "c1",
+          "interpretation": "必要な時に内から引き出せる蓄え",
+          "gloss": "源",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1/1",
+          "fingerprint": "7243c86e98a6a517fd2fe6beab82939351fce54c6570063a97894237f845d9ed",
+          "core": "c1",
+          "interpretation": "水が下から地表に現れる",
+          "gloss": "湧き出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/2/1",
+          "fingerprint": "1048a32cef90fb52449b3f466feb5f25aed77b0fe85307d831946ab916492892",
+          "core": "c1",
+          "interpretation": "心の奥から感情が込み上げる",
+          "gloss": "湧き上がる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/—/1",
+          "fingerprint": "4f92d2384a77363672a9b559d314feaa3885a623c94e868d52d22a2ff87ab1da",
+          "core": "c1",
+          "interpretation": "源から水を絶えず送り出す",
+          "gloss": "湧き出させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/1a/1",
+          "fingerprint": "a547eba7014d00d4b553158010fc82eeec580be2d0ef36d61e0d2ec22dfaef40",
+          "core": "c3",
+          "interpretation": "必要な世話が十分に行き届く",
+          "gloss": "手厚く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/1b/1",
+          "fingerprint": "00a33e59b8aea3cc9819e548d4419d76dfb4af4eadb74026e8df5c5c02a59e65",
+          "core": "c3",
+          "interpretation": "達成した出来のよさを問う",
+          "gloss": "どれくらいよく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/2/1",
+          "fingerprint": "104dad3b2acce6e72ff9249c800a2ffae7fef7180956fcb9929582d9b03be99f",
+          "core": "c3",
+          "interpretation": "相手に好意的な扱いをする",
+          "gloss": "親切に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/3a/1",
+          "fingerprint": "4bdeeb4ff2b709dbc7d358bfe7a906281b160b074d20066755929750de8313a3",
+          "core": "c3",
+          "interpretation": "高い技能で動作を行う",
+          "gloss": "上手に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/3b/1",
+          "fingerprint": "9855aa10d1ba37000a645801c9afbeee7ebea127fb6ae85dae5d4a75d6b0c138",
+          "core": "c3",
+          "interpretation": "本来の役割を問題なく果たす",
+          "gloss": "うまく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/3c/1",
+          "fingerprint": "5cda92e6df2c07a18d7661f31abb590e0e0248d7db42a76cea57aa31393a34b0",
+          "core": "c3",
+          "interpretation": "二つの物の相性がよい",
+          "gloss": "よく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/4/1",
+          "fingerprint": "444aab7c15e4027b17d544d93de24b70d04264c8f42b5c86c18329722faba326",
+          "core": "c3",
+          "interpretation": "十分に注意を向ける",
+          "gloss": "しっかり",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/5/1",
+          "fingerprint": "4a770e2f5fb469fa9cabd13970d72367c1bc9ec2929d9d9cc2998127c711a833",
+          "core": "c3",
+          "interpretation": "広い範囲で認知されている",
+          "gloss": "広く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/6/1",
+          "fingerprint": "13b6b816272bf732c4f635ebf00e3017602c261955a0b75d1929a80eb18b869d",
+          "core": "c3",
+          "interpretation": "費やす労力に十分見合う",
+          "gloss": "十分に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/7a/1",
+          "fingerprint": "e5bf0438e25ddb31deff44f0e9d9a9f1684dd66ddacd7521017392f1dd7c14f2",
+          "core": "c3",
+          "interpretation": "優れた出来をその場で評価する",
+          "gloss": "お見事",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/7b/1",
+          "fingerprint": "7603e12f0a3ad0f15208154fd89dfa273de12cc00f16e70d8064fd3b2608bb1e",
+          "core": "c3",
+          "interpretation": "その行動がよい結果につながる",
+          "gloss": "～した方がよい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/8/1",
+          "fingerprint": "f586b1530fc0e8716edac82ded46afc2b2fc4b8e6c548068d011a2ed7c25d8af",
+          "core": "c3",
+          "interpretation": "そうするだけの理由が十分ある",
+          "gloss": "～するのももっともだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/9a/1",
+          "fingerprint": "11169e554874924c791eea10fc0dcda691bc25adbe1b487577c2c4bb6d7df1fa",
+          "core": "c3",
+          "interpretation": "好意的に受け止められる",
+          "gloss": "好評だ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/9b/1",
+          "fingerprint": "90fd7deddc45f9d82318feda40f7ef9291abc9394e691db53b1c504e7747fa5e",
+          "core": "c3",
+          "interpretation": "取引からよい結果を得る",
+          "gloss": "利益を得る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/10a/1",
+          "fingerprint": "c201eb5ac25dbb08ce59f48c7157c47cada3bbd89b93a21feb2b05ba381147f7",
+          "core": "c3",
+          "interpretation": "必要な額を十分まかなえる",
+          "gloss": "余裕で",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/10b/1",
+          "fingerprint": "effb8e70d351edcb1ed1d2743694ac5b7ee26e419a5bad9a49c3b42d434c1d5e",
+          "core": "c3",
+          "interpretation": "そう考えるだけの可能性がある",
+          "gloss": "十分あり得る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/11/1",
+          "fingerprint": "5164f86699111884df49f53428c4a1a52d767cc9428b467be9f10c268715922e",
+          "core": "c3",
+          "interpretation": "生活に十分なゆとりがある",
+          "gloss": "裕福に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/12/1",
+          "fingerprint": "b385411081925688cf977b5872f277ed63db9687d3f8813392d2107c366f2515",
+          "core": "c3",
+          "interpretation": "必要な程度まで動作を行き渡らせる",
+          "gloss": "よく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/13/1",
+          "fingerprint": "8b3d970752e5583e3fe76030c5d98826d7aa73f7fb0875612c9a6c8839c30469",
+          "core": "c3",
+          "interpretation": "知らないとは言えないほど確かに",
+          "gloss": "十分に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/14/1",
+          "fingerprint": "978f6c1bac1e6502b113b7ea6fc8a21e8033225637f236c55f719749f7779d26",
+          "core": "c3",
+          "interpretation": "細部にまで知識が及ぶ",
+          "gloss": "詳しく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/15/1",
+          "fingerprint": "02bb0d6c95d9c2819dbcd86a97c792e60dddbbeffd00ca486e49c9f7bd6d0462",
+          "core": "c3",
+          "interpretation": "基準から十分な幅がある",
+          "gloss": "ずっと",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/interjection/1/1",
+          "fingerprint": "182a59122ec1aad2db8d10f752c7b509d5dd5f0236a314e73c2a0132e533647b",
+          "core": "c4",
+          "interpretation": "話を再開する区切りを入れる",
+          "gloss": "さて",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/interjection/2/1",
+          "fingerprint": "1cc4210f3d6f08bb50cab142ac65e48220eab1651f7903ac3b138784659ecaa9",
+          "core": "c4",
+          "interpretation": "驚きでひと呼吸置く",
+          "gloss": "おや",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/adjective/1a/1",
+          "fingerprint": "6db11d5a56afb9cbb1c80e28fba997c479ca23bdd1061b75e96ab91a9fb0ca3f",
+          "core": "c3",
+          "interpretation": "経済的に余裕のある状態",
+          "gloss": "裕福な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/adjective/1b/1",
+          "fingerprint": "533b74482c4215b813cc5628c5827fbce61e3a5e5b95fdb1126b865574757ed0",
+          "core": "c3",
+          "interpretation": "問題がなく物事が進む",
+          "gloss": "順調だ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/adjective/2/1",
+          "fingerprint": "cfa45e2bf6b8c7dd0e7ce0e7e3e9b2ba7acd9fa2a62c9222e366161e4e76ae01",
+          "core": "c3",
+          "interpretation": "相手からよい評価を得ている",
+          "gloss": "気に入られている",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/adjective/3/1",
+          "fingerprint": "3e58f46bbcb739eaed612ec8f88f2bb5212450ab580315b31b588a2a7a12b429",
+          "core": "c3",
+          "interpretation": "人間関係に問題がない",
+          "gloss": "仲がよい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/adjective/4/1",
+          "fingerprint": "9fa054fbbd333c1a3bd36e144efa8530ab445ef379a4e362fe2a1d4e32f55fb7",
+          "core": "c3",
+          "interpretation": "望ましい判断を勧める",
+          "gloss": "～するのがよい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/adjective/5a/1",
+          "fingerprint": "7015bfca2d5061707baeb7732ea16515f190d4b12b88ba31b8a4fcbb3a60a41e",
+          "core": "c3",
+          "interpretation": "行動できる程度に体調が整う",
+          "gloss": "具合がよい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/adjective/5b/1",
+          "fingerprint": "a45f8fdb6d333305a37f3bbfa849c725f12050200be858dc6ef066ef831c000e",
+          "core": "c3",
+          "interpretation": "患部がよい状態に戻る",
+          "gloss": "治っている",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/adjective/6/1",
+          "fingerprint": "22fae5a1ebaf7793b8472d61f510d1a5cc633d530f6bb71451497f8ca7638e2a",
+          "core": "c3",
+          "interpretation": "見た目の状態がよい",
+          "gloss": "美しく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/adjective/7/1",
+          "fingerprint": "dfbc68bf0e517ad40d17303209e9a057f1c6fb0171e3a8f1d38a429d4dbc6cde",
+          "core": "c3",
+          "interpretation": "結果から見て好都合だった",
+          "gloss": "～してよかった",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as well",
+          "fingerprint": "a2f3ced8c4d5b4971afafa297fe4c4897198038f2f50e377a89d57d598c2a671",
+          "core": "c3",
+          "interpretation": "先のものに並べて追加する",
+          "gloss": "～も",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as well as 同程度",
+          "fingerprint": "f511934b0524525f79a537eccdde5643d5f53ad27dea0a3a6800df0b8b9fcaf3",
+          "core": "c3",
+          "interpretation": "同じ程度のうまさを基準にする",
+          "gloss": "～と同じくらい上手に",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as well as 追加",
+          "fingerprint": "74568566daf53bb99c0b867dffa019a3896a41f6889e08c5a718155674b4845a",
+          "core": "c3",
+          "interpretation": "すでにある一つに別のものも並べる",
+          "gloss": "～に加えて",
+          "status": "verified"
+        },
+        {
+          "key": "extra/might as well",
+          "fingerprint": "26c5e9d5b853150a0289e37749b5df680a2927fb2f4f3718942d1fcf398da4c2",
+          "core": "c3",
+          "interpretation": "ほかに良案がなくその選択でもよい",
+          "gloss": "いっそ～しよう",
+          "status": "verified"
+        },
+        {
+          "key": "extra/may as well A as B",
+          "fingerprint": "130ca529e3f7cca323ef506483133c760322c5d28aed76032540a1291bfa8277",
+          "core": "c3",
+          "interpretation": "二つの行動の効果に差がない",
+          "gloss": "～するのも同じだ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/well aware of",
+          "fingerprint": "d6f90e46e7bc3871ce0a82a96abc5cb1e6c1313f09a5719215d68b77e5f6bef4",
+          "core": "c3",
+          "interpretation": "危険に対する認識が十分にある",
+          "gloss": "よく",
+          "status": "verified"
+        },
+        {
+          "key": "extra/well in advance",
+          "fingerprint": "057b914bda84ee248a37ce4d402a81e01df43042ad3b96786011278c564020aa",
+          "core": "c3",
+          "interpretation": "基準の時点から十分に間を取る",
+          "gloss": "かなり前もって",
+          "status": "verified"
+        },
+        {
+          "key": "extra/mean well",
+          "fingerprint": "c6eec808ce4fada6a405efdb4f890051783aeb1c861db95a2fe5e185902f550e",
+          "core": "c3",
+          "interpretation": "相手のためを思って行動する",
+          "gloss": "善意である",
+          "status": "verified"
+        },
+        {
+          "key": "extra/well before",
+          "fingerprint": "4b87b9d646ecddc6cb9830d4f02ac7feb086cca1f00d9d0bbea39f17b112d700",
+          "core": "c3",
+          "interpretation": "基準の時点より十分早い",
+          "gloss": "ずっと",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:59",
+      "headword": "because",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/because",
+        "https://www.merriam-webster.com/dictionary/because"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "理由を示す",
+          "origin": {
+            "parts": [
+              {
+                "form": "中英語 bi",
+                "meaning": "～によって"
+              },
+              {
+                "form": "cause",
+                "meaning": "理由"
+              }
+            ],
+            "meaning": "～を理由として"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/conjunction/1/1",
+          "fingerprint": "c487a59ac2bba4b47b32817773e68766dd8a5aa16bee76359df4dc3242406002",
+          "core": "c1",
+          "interpretation": "先の行動を引き起こした事情を足す",
+          "gloss": "～なので",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/conjunction/2/1",
+          "fingerprint": "696324f67c5605101671896ab7866166a04cff1406cbd2c949385063ccf7ef36",
+          "core": "c1",
+          "interpretation": "理由の具体的な中身を述べる",
+          "gloss": "～だからだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/preposition/—/1",
+          "fingerprint": "7cb1e3a033c9a4baee3b8c2614833a61d62995fe049ee3e6f05a9e158fbe2877",
+          "core": "c1",
+          "interpretation": "理由を一語に縮めて共感を求める",
+          "gloss": "だって～だし",
+          "status": "verified"
+        },
+        {
+          "key": "extra/because of＋名詞",
+          "fingerprint": "af060c4bba77c6611b1bae4a06e5b29866e66c0838ec8b3b7b6d3c03cf99be43",
+          "core": "c1",
+          "interpretation": "ofの後の名詞を原因として挙げる",
+          "gloss": "～のために",
+          "status": "verified"
+        },
+        {
+          "key": "extra/not because A but because B",
+          "fingerprint": "4440fb7da5fd15f04590bbaba3d22f8eee3f6ac5bf575a7cc08240f5bc8560ec",
+          "core": "c1",
+          "interpretation": "理由の候補を否定して本当の理由を示す",
+          "gloss": "～だからでなく～だから",
+          "status": "verified"
+        },
+        {
+          "key": "extra/just because ... doesn't mean",
+          "fingerprint": "6f8cca9c11d33c858a8601115ec6f517b0a759994eaf1ee28767d847bc045b63",
+          "core": "c1",
+          "interpretation": "一つの根拠だけでは結論が出ない",
+          "gloss": "～だからといって",
+          "status": "verified"
+        },
+        {
+          "key": "extra/it is because ... that",
+          "fingerprint": "31a974dbac9169611d40716d919edfdd2aaa70ced7dec8c9a09e0af633dfe8d8",
+          "core": "c1",
+          "interpretation": "数ある理由の中から真の動機を強調する",
+          "gloss": "～だからこそ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/理由を尋ねる疑問文",
+          "fingerprint": "3245d3fc4d544edee7362e5301e8750b931919f10c353c05592948216650fd91",
+          "core": "c1",
+          "interpretation": "ある事情が選択の動機か確かめる",
+          "gloss": "～だからですか",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

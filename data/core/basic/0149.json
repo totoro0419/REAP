@@ -1,0 +1,717 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:149",
+      "headword": "house",
+      "status": "verified",
+      "sources": [
+        "https://microsite-oh-prod.s3.amazonaws.com/media/editor/405/vdoc.pub_african-american-music-an-introduction.pdf#page=443",
+        "https://www.etymonline.com/word/house",
+        "https://www.merriam-webster.com/dictionary/house"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "中に人や物を収める場",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 hus",
+                "meaning": "家、建物"
+              }
+            ],
+            "meaning": "住まい、建物"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "一つの場に属する人々",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 hus",
+                "meaning": "家"
+              }
+            ],
+            "meaning": "家"
+          },
+          "bridge": "建物から、そこに集まる人や共同で営む組織へ。"
+        },
+        {
+          "id": "c3",
+          "image": "ハウス音楽",
+          "origin": {
+            "parts": [
+              {
+                "form": "Warehouse",
+                "meaning": "クラブの名称"
+              }
+            ],
+            "meaning": "シカゴのクラブ名にちなむという説"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "a965d1ee0a1bdc2918b18e54ca9d9fea5e3bc4deb976392dc5e72a293eaa78b5",
+          "core": "c1",
+          "interpretation": "人が暮らすための建物",
+          "gloss": "一軒家",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a(1)/1",
+          "fingerprint": "e718956ecd7c900dea0cf8310e7bf019177817d7cde768067cc425dc9c0a381d",
+          "core": "c1",
+          "interpretation": "動物が自分で造る住まい",
+          "gloss": "巣",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "d533827d0ec6a4022431cdc9e6e361d6424f73a2d454d4b5bbe3951281100e03",
+          "core": "c1",
+          "interpretation": "機械を収めて守る建物",
+          "gloss": "機関室",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4a/1",
+          "fingerprint": "9c853011d0385a10454b09edcb63d30b7b15f122ad9f65ebd490b2b501decc03",
+          "core": "c2",
+          "interpretation": "同じ家に住む全員を指す",
+          "gloss": "家中の人",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4b/1",
+          "fingerprint": "43b5975cea92f8a5833fa4bb809ee16343921551ce52ec700067a56caa967975",
+          "core": "c2",
+          "interpretation": "世代を越えて同じ家に属する人々",
+          "gloss": "王家",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5a/1",
+          "fingerprint": "2b0cdf0013f1fc82a553a61c0483fe691429d30592473fe88c3683b6a3279271",
+          "core": "c1",
+          "interpretation": "生徒が共同生活を送る建物",
+          "gloss": "寄宿舎",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5b/1",
+          "fingerprint": "e02efafbad943a826e4de346671162ed8dc954d7caccd2281d1124c655f5093e",
+          "core": "c2",
+          "interpretation": "寮などを単位とする校内のチーム",
+          "gloss": "寮の仲間",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6a/1",
+          "fingerprint": "5cf10840cdaf2e43499716edc65794dce63f36abe5db8675a344e465c72ef742",
+          "core": "c2",
+          "interpretation": "会議の場を出席者全体と見る",
+          "gloss": "議員一同",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6a.especially/1",
+          "fingerprint": "a15d4a94cc7b86de1802fdadb6cbc18d670620a11e166695b412f8db0f9e9610",
+          "core": "c2",
+          "interpretation": "議会を構成する議員の集まり",
+          "gloss": "院",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6b/1",
+          "fingerprint": "b5c8b1ee472d9453df401bde3f3068de324659b5251f0510a5fe80b0eddb6faa",
+          "core": "c1",
+          "interpretation": "議員が審議を行う場所",
+          "gloss": "議場",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/7a/1",
+          "fingerprint": "c0a84438adf94d65d2289776b9294b423bdbe93c9d3c85229e3f9d4712d6ed4a",
+          "core": "c1",
+          "interpretation": "公演を行い客を迎える建物",
+          "gloss": "劇場",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/7b(1)/1",
+          "fingerprint": "33006b40e5e23295575df81fda060ebf6728775ba7008c4aa349bbade106e3d1",
+          "core": "c2",
+          "interpretation": "一つの屋号で事業を営む組織",
+          "gloss": "会社",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/7b(2)/1",
+          "fingerprint": "f3e6ef69badadf4fda669046b824e5f62aea87208ded6e4e235078523415c397",
+          "core": "c1",
+          "interpretation": "特定の商売を行う場所",
+          "gloss": "賭博場",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/7c/1",
+          "fingerprint": "fc07260fbaffc51406de2aacddcafd4f5d04788b5fca7bc101769a8edb99fde0",
+          "core": "c2",
+          "interpretation": "客席を埋める人々全体",
+          "gloss": "観客一同",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/8/1",
+          "fingerprint": "7237e8bc7765d382e102156f694fa1792ec8b8527e841732c38e04176d629a2d",
+          "core": "c1",
+          "interpretation": "ストーンを収めて得点を競う円内",
+          "gloss": "ハウス",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/9/1",
+          "fingerprint": "a2d33b9f4e9e7f51a27b162103b4792cfc0525ed0d3eb151a803a68756f50eb6",
+          "core": "c3",
+          "interpretation": "シカゴで発展したダンス音楽",
+          "gloss": "ハウス",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1a/1",
+          "fingerprint": "af068399f8981539007f2df6a5fd41588dac5cb3578cf2e39e0bb4904357bc2e",
+          "core": "c1",
+          "interpretation": "住まいになる場所を人に提供する",
+          "gloss": "収容する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1b/1",
+          "fingerprint": "0b7f37e9a285b0e15f11731d9414228e063966dc69aaeec4e98bc6cd4288d428",
+          "core": "c1",
+          "interpretation": "物をしまう場所に入れておく",
+          "gloss": "保管する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "d747529cd769a88ff4a1c54a48a196d7e637622a671be6a1f758f0aef02369d8",
+          "core": "c1",
+          "interpretation": "機器を覆いの中に収めて守る",
+          "gloss": "内蔵する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3/1",
+          "fingerprint": "7c7b3f4260774374dcebb6719a5ec36b500b402e34ff9d82136eecfad801b867",
+          "core": "c1",
+          "interpretation": "施設に活動の場所を提供する",
+          "gloss": "～が入っている",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/—/1",
+          "fingerprint": "5bf9abd518d9abd5ba441d93b71ae452a3b939a6e571cce9c7e55255385972a9",
+          "core": "c1",
+          "interpretation": "建物に身を寄せて生活する",
+          "gloss": "住む",
+          "status": "verified"
+        },
+        {
+          "key": "extra/on the house",
+          "fingerprint": "171c2a3dcb1aa5cc83149e627144dcc0a997167c747976b1bfba152d916e5715",
+          "core": "c2",
+          "interpretation": "費用を客に代わって店が持つ",
+          "gloss": "店のおごりで",
+          "status": "verified"
+        },
+        {
+          "key": "extra/bring the house down",
+          "fingerprint": "99d180c2917314d59e604f2bd20cbb7af07e37d816657e36afcf1973585eae46",
+          "core": "c2",
+          "interpretation": "観客全体が沸き返るほど笑わせる",
+          "gloss": "大受けする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/move house",
+          "fingerprint": "4417a6458f6e72b9abb1dc8dd9e24f1fea9c526b4810006f39e6b75db1ed5e90",
+          "core": "c1",
+          "interpretation": "生活の場を別の家へ移す",
+          "gloss": "引っ越す",
+          "status": "verified"
+        },
+        {
+          "key": "extra/around the house",
+          "fingerprint": "0b62c577f71dda94b35c3550c060d7304a1f4f1ad50972439a208c7dcb548fca",
+          "core": "c1",
+          "interpretation": "暮らす場所にまつわる用事を指す",
+          "gloss": "家のこと",
+          "status": "verified"
+        },
+        {
+          "key": "extra/house specialty",
+          "fingerprint": "d394d9d95277e9435a14d89d946c6f7ad5720aed3a6440536a017aee6ac68efe",
+          "core": "c2",
+          "interpretation": "その店を代表する品に付ける",
+          "gloss": "自家製の",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:150",
+      "headword": "report",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/report",
+        "https://www.merriam-webster.com/dictionary/report"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "情報を持ち帰り伝える",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 re-",
+                "meaning": "戻して"
+              },
+              {
+                "form": "portare",
+                "meaning": "運ぶ"
+              }
+            ],
+            "meaning": "持ち帰る"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "鋭く響く音",
+          "origin": {
+            "parts": [
+              {
+                "form": "英語 report",
+                "meaning": "反響する音（16世紀の用法）"
+              }
+            ],
+            "meaning": "響き渡る音"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "44ae14559faf418a82dcfd36a44b2f67e1dc012d2527ca04bc4c28b053027202",
+          "core": "c1",
+          "interpretation": "人から人へ伝わる未確認の話",
+          "gloss": "うわさ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "1c0fd7be158fc0e7893c3e3b26512481d14d1ddbbb1894784d3ceb1927fdd3bb",
+          "core": "c1",
+          "interpretation": "世間に伝わっている人の評価",
+          "gloss": "評判",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "0341a1ac6f98c7fa112a711a95d8a331715daff56d274922853efa4d826aacd5",
+          "core": "c1",
+          "interpretation": "調べた事実を人に伝える文書",
+          "gloss": "報告書",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "65b9bc6b79d31403814e569927bf6162d2d6ed4c5fce17e283ca2a5821cbb650",
+          "core": "c1",
+          "interpretation": "判決の内容を後に伝える記録",
+          "gloss": "判例記録",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2c/1",
+          "fingerprint": "90346131b4af46759c06d625fdfef9abd4a028cc67abadbafbad2279d5aa7a05",
+          "core": "c1",
+          "interpretation": "議論の経過を欠かさず書き伝えたもの",
+          "gloss": "議事録",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "6ad98549355bd2ee1b9a55b459d6c25827404b7c4c7feb0800b68af129a1ab36",
+          "core": "c2",
+          "interpretation": "突然の衝撃が大きく響く音",
+          "gloss": "破裂音",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1a/1",
+          "fingerprint": "cdc21090f85a67179c4c3c98a56a972fe255b7ec690f0d0d4d2dd82fc1530f5d",
+          "core": "c1",
+          "interpretation": "体験したことを外に伝える",
+          "gloss": "～と話す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1b/1",
+          "fingerprint": "602ac64b1f818349c2cd8907c46a3ee3e736d8d5e398ae6704ea03c9b78b8fa6",
+          "core": "c1",
+          "interpretation": "人の状態を一言で知らせる",
+          "gloss": "～だと伝える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2a/1",
+          "fingerprint": "fc571200372da4a1f143a17b43d3ea2b674d1bfd473aa62bd9908831d1c0331d",
+          "core": "c1",
+          "interpretation": "受け取った答えを元の相手に届ける",
+          "gloss": "返事を伝える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2b/1",
+          "fingerprint": "42116adb11e99b226a4febe34e244e27eb4930f12fa93cd86c5491003970a40a",
+          "core": "c1",
+          "interpretation": "聞いた言葉を変えずに取り次ぐ",
+          "gloss": "引用して伝える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2c/1",
+          "fingerprint": "33dc529730cd665a9ad66a931e607eb4f29feaef2c48da3519952d8660c7a139",
+          "core": "c1",
+          "interpretation": "後で読めるように議論を書き残す",
+          "gloss": "記録する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2d(1)/1",
+          "fingerprint": "6704b8e6296a35940ebb87ee166673cb539696d083e4c40a296185eb8bf57310",
+          "core": "c1",
+          "interpretation": "現地で情報を集めて広く伝える",
+          "gloss": "取材する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2d(2)/1",
+          "fingerprint": "2d91519ea9beb85b6a9da7fd79bb66f977934adfb0f4ced715c259415dba1a73",
+          "core": "c1",
+          "interpretation": "放送で視聴者に情報を届ける",
+          "gloss": "伝える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3a(1)/1",
+          "fingerprint": "2b7490fb92fcfc6aac3618fdfb087d999f94f2dbec4eecf118176081511e90a2",
+          "core": "c1",
+          "interpretation": "企業の業績を正式に外へ知らせる",
+          "gloss": "公表する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3a(2)/1",
+          "fingerprint": "e11c8db9aca312544eeb56d3d15cc9976952a55b75af986a2a0f7ed123994951",
+          "core": "c1",
+          "interpretation": "審議した案を本会議に戻す",
+          "gloss": "報告する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3b/1",
+          "fingerprint": "43d7c6851d2c8978689c58b16997724499e343834b61a8f465a5f7450ac2c94b",
+          "core": "c1",
+          "interpretation": "調べて分かったことを知らせる",
+          "gloss": "報告する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3c/1",
+          "fingerprint": "0dde45470b90ab9980842b14d9d8794dcb5dc209e639257148944f2bd2ec3faa",
+          "core": "c1",
+          "interpretation": "目撃したものの存在を知らせる",
+          "gloss": "目撃を伝える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3d/1",
+          "fingerprint": "bf66acc169346c4ce544ba21f510fb8b8f43b94b63ef518b9b36403c8c7f1f53",
+          "core": "c1",
+          "interpretation": "発生した事実を担当機関に知らせる",
+          "gloss": "届け出る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3e/1",
+          "fingerprint": "ecd8437c8838c48408a5e1f571fcb840fa7b5181946dc23b89a9f95ef400166d",
+          "core": "c1",
+          "interpretation": "他人の問題行動を責任者に知らせる",
+          "gloss": "通報する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1a/1",
+          "fingerprint": "554bdd35a03d5c73dedc81b643bfe720f3e434ee5c3a059248fcc539ac53107a",
+          "core": "c1",
+          "interpretation": "報道機関として公衆に知らせる",
+          "gloss": "報じる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1b/1",
+          "fingerprint": "414d4f3fb316617261a8953c4c43f5e5ab4a390c6a7ccd305bbe406b5e373751",
+          "core": "c1",
+          "interpretation": "指定の場所に出向いて到着を知らせる",
+          "gloss": "出頭する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1c/1",
+          "fingerprint": "bfd515523cd902451503b461e8e93723f4f09081b10b1464f46222b260c5b73a",
+          "core": "c1",
+          "interpretation": "勤務先に病気で休むと伝える",
+          "gloss": "病欠を届ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1d/1",
+          "fingerprint": "9f6e0263aba28f2d6d0f26f44d3aacb27d99fed31f7bb9b3a1d38e03f757b649",
+          "core": "c1",
+          "interpretation": "報告の届け先が指揮を受ける相手に当たる",
+          "gloss": "～の直属である",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/2/1",
+          "fingerprint": "111ee68a9ec1bf3ec7af4163491abf80fe7d1f7564375eae3f3d7bef6a8ebbce",
+          "core": "c1",
+          "interpretation": "調査を委ねた相手に結果を返す",
+          "gloss": "報告する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/3/1",
+          "fingerprint": "67b85eb9ddf4b3d5512b2c8f18a435db83724fc68d477745b7741c91fa62937d",
+          "core": "c1",
+          "interpretation": "現地から継続して情報を送る",
+          "gloss": "特派員として報じる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be reported to have done",
+          "fingerprint": "85c51f30860d6a94385d40e65c9f3a770932856df53f98f9fbc09dbb5f93e42c",
+          "core": "c1",
+          "interpretation": "伝聞として人の行動を述べる",
+          "gloss": "～したと伝えられる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/it is reported that",
+          "fingerprint": "c4e8de25d4a162dc9ad1db3ee23d29ab606399dc4c94552263fb33c001e6bc16",
+          "core": "c1",
+          "interpretation": "出来事を報道された内容として示す",
+          "gloss": "～と報じられた",
+          "status": "verified"
+        },
+        {
+          "key": "extra/report back",
+          "fingerprint": "0803ae90b76e6d84d09ac87fe68549ddabc926eebfa7ae0ff2ae2e366d3c1255",
+          "core": "c1",
+          "interpretation": "試した結果を依頼した相手に返す",
+          "gloss": "折り返し報告する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/report on",
+          "fingerprint": "e841a1589d65546803951e6788b77cbbbc2397e323ec1c667d61231158559f0e",
+          "core": "c1",
+          "interpretation": "話題を指定して現状を伝える",
+          "gloss": "～について報告する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/report missing",
+          "fingerprint": "b21eac30a52ae44012c391958728c0f0f0ddb8b520e759c45a5b6be20f0901ea",
+          "core": "c1",
+          "interpretation": "なくなったという状態を届け出る",
+          "gloss": "紛失が届けられる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/school report",
+          "fingerprint": "a2eee301eccffeae711daf5912f1064b6c79cb2c85bd55ac84c0e5ca907a8f92",
+          "core": "c1",
+          "interpretation": "学校での様子を家庭に伝える文書",
+          "gloss": "通知表",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:151",
+      "headword": "group",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/group",
+        "https://www.merriam-webster.com/dictionary/group"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "一つにまとまる",
+          "origin": {
+            "parts": [
+              {
+                "form": "イタリア語 gruppo",
+                "meaning": "一団、かたまり"
+              }
+            ],
+            "meaning": "絵の中の人物や物のまとまり"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "2efce79168429619b69e5b9d7f1163033574842a6f8b2f24e1d3415ceff7ec07",
+          "core": "c1",
+          "interpretation": "同じ所に集まった人たち",
+          "gloss": "一団",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1/2",
+          "fingerprint": "57bead6bdd72697f1dd7abd1132808c872443948ee46033d6dfd856a03610f37",
+          "core": "c1",
+          "interpretation": "一緒に音楽活動をする人たち",
+          "gloss": "音楽グループ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "bf431f05487d00f06f913dbe11a5919a569fec56b85badb5d6e593c7ede362e8",
+          "core": "c1",
+          "interpretation": "配置でひと続きに見える人物たち",
+          "gloss": "人物群",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "2a31a1c5b0ad2051814adfa8da9b5126c29d69a0a990b445f2e2b74b1f85c263",
+          "core": "c1",
+          "interpretation": "近くにある複数の島のまとまり",
+          "gloss": "群島",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "2fe9d6b19096ac1ca29f4c34477f96779e4afd8ee09fe20736d4cbb077eeb5b8",
+          "core": "c1",
+          "interpretation": "共通点を持つ生物をまとめた区分",
+          "gloss": "仲間",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b(1)/1",
+          "fingerprint": "70dff02b8f24ad04559714226f011cceeda77ad1c2629c334c911092f6244250",
+          "core": "c1",
+          "interpretation": "結合して一単位となる原子の集まり",
+          "gloss": "原子団",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b(1).especially/1",
+          "fingerprint": "e01322d4b98c85922645473c154437c8e4c265dbf8db9fcc36aab27ee7565743",
+          "core": "c1",
+          "interpretation": "一まとまりで特有の性質を示す部分",
+          "gloss": "官能基",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b(2)/1",
+          "fingerprint": "5e1558af14a8e53ce37fb28d9111d54448ed91d15981295a66ea78a5c5f7d13a",
+          "core": "c1",
+          "interpretation": "周期表で縦一列に並ぶ元素",
+          "gloss": "族",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1/1",
+          "fingerprint": "5819a00ca9eeee3897123c0d2da336d03882126d5bd45bd8a61ef7b4b2f24727",
+          "core": "c1",
+          "interpretation": "二つずつを一組にして並べる",
+          "gloss": "組にする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "397bb168dcbb120747617dfb614d4613376f209dd505ad33bb42ea80ea64ed68",
+          "core": "c1",
+          "interpretation": "共通の基準で仲間に分ける",
+          "gloss": "分類する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1/1",
+          "fingerprint": "eca86afb333bd8a239cd24efc6d5dc6321fc9497ede8f7aace85de00a6fa5be8",
+          "core": "c1",
+          "interpretation": "中心となる人の周りにまとまる",
+          "gloss": "集まる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/2/1",
+          "fingerprint": "79c935ef030455e79cebceec7847fe17be70d2b23b5432094bf2b526f5e711ba",
+          "core": "c1",
+          "interpretation": "共通する特徴から一まとまりになる",
+          "gloss": "同じ分類に入る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in groups of",
+          "fingerprint": "67a935d391543b8b494aeaaf9cf18ac15c66a2021d919deabc6ab426373217bc",
+          "core": "c1",
+          "interpretation": "一定の人数で作った活動の単位",
+          "gloss": "班",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as a group",
+          "fingerprint": "f926a768bea8faff8201efb4607e0f21fa13b38e614f0bde8a8e8afe32a3ed73",
+          "core": "c1",
+          "interpretation": "別々の個人が一つの意思で動く",
+          "gloss": "全員で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/age group",
+          "fingerprint": "7088aa040e1dae5e3ef2fb748ac685eed119330ae20702c232e299d23cc26bb6",
+          "core": "c1",
+          "interpretation": "年齢の幅で人々をまとめる",
+          "gloss": "年齢層",
+          "status": "verified"
+        },
+        {
+          "key": "extra/group together",
+          "fingerprint": "981cf531dc6f197d4eb1444632511e8efe7dc8d8e51a35055cbd0ff204831455",
+          "core": "c1",
+          "interpretation": "共通点から同じ項目に入れる",
+          "gloss": "一括する",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}
