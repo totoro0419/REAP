@@ -1,0 +1,534 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:1746",
+      "headword": "chill",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/chill",
+        "https://www.merriam-webster.com/dictionary/chill"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "熱が引いてひやりとする",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 ciele",
+                "meaning": "寒さ"
+              }
+            ],
+            "meaning": "冷たさ、寒気"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "1a2cde78b2d8e526725eeaebf280b59e41446feda7253aaba43041aa6a1628ac",
+          "core": "c1",
+          "interpretation": "発熱時に体が冷えるように感じること",
+          "gloss": "悪寒",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "0877fe93a9a00684a07f86567849ee7259e644e4c55574a74019a984f52ada19",
+          "core": "c1",
+          "interpretation": "体を一瞬走る冷たさ",
+          "gloss": "ぞくっとする震え",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b.especially/1",
+          "fingerprint": "0e4f02ce34bcd4d19a4c2630e93d816f53219ec2b76edebbc083b61a22ab338a",
+          "core": "c1",
+          "interpretation": "強い感動で寒いときのように震えること",
+          "gloss": "鳥肌",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c/1",
+          "fingerprint": "f5eb4e07c0313636943af87db09eee22d30888574f34cfca4f3738e06670f3f2",
+          "core": "c1",
+          "interpretation": "肌の熱が奪われる感覚",
+          "gloss": "肌寒さ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "b89c37dfd1d92b702227674562a2bbc985fdaf6e458fe6bb92e2ea77242de66d",
+          "core": "c1",
+          "interpretation": "空気に含まれるわずかな冷たさ",
+          "gloss": "冷気",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "9f6d5c1c5ebd42a2445dae5059d906ba4315f51e96cfeeebe73c8c88e0f1b3f0",
+          "core": "c1",
+          "interpretation": "場の熱が引いて盛り上がりを失うこと",
+          "gloss": "興ざめ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1a/1",
+          "fingerprint": "ab868bf9e6529409b490e6fb6e7f690b9ec4f3679b49d82d12304971e3a78732",
+          "core": "c1",
+          "interpretation": "肌に少し冷たく感じられる",
+          "gloss": "ひんやりした",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1b/1",
+          "fingerprint": "1bb185a171725d3f4aff16f9ac42e23efe77ec9ad0e7067508bf197c3bb43a76",
+          "core": "c1",
+          "interpretation": "体から熱を奪う",
+          "gloss": "身にしみる冷たい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/2/1",
+          "fingerprint": "eeb988d03544f74af780bbe81b387b33c867790ab549a32400c286bb2275e885",
+          "core": "c1",
+          "interpretation": "体の温かさを失った",
+          "gloss": "冷えた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/3/1",
+          "fingerprint": "7b98595fb57aeae81234d7d64d6ddcc3cd9b3d498161477dff114ffccb69df27",
+          "core": "c1",
+          "interpretation": "好意の温かみを感じさせない",
+          "gloss": "冷ややかな",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/4/1",
+          "fingerprint": "d7b75df0fc4c25851a4ccdf7723d2439ef6f175bceac23950355f15accedc1c6",
+          "core": "c1",
+          "interpretation": "期待や安心を冷ますような",
+          "gloss": "暗い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/5/1",
+          "fingerprint": "1f2263aa28c41c0df39f28b85638edcbdcfb82d32761e943abd9be53e638b39f",
+          "core": "c1",
+          "interpretation": "感情が熱くならず余裕がある",
+          "gloss": "おおらかな",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vi/1a/1",
+          "fingerprint": "b29ee51c53d34d2464182f9c6d147e0af8b509ece16cf5c87f7e58ed83b5c6d9",
+          "core": "c1",
+          "interpretation": "気温が低くなる",
+          "gloss": "冷え込む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vi/1b/1",
+          "fingerprint": "00ad38945b6a03e948852f47b60817a125bffa818d79d0a8655704d6e8994ade",
+          "core": "c1",
+          "interpretation": "恐怖で血の気が引く",
+          "gloss": "ぞっとする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vi/2/1",
+          "fingerprint": "0e38831186ad5ff94ec0320cd30d2ea1287362aba51c80c6fa43751fa10ac0e9",
+          "core": "c1",
+          "interpretation": "体からぬくもりが逃げる",
+          "gloss": "体が冷える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vi/3a/1",
+          "fingerprint": "b3e8454fe485421786cc1b0247e9167554ffb3ed0c8656b97f01d2b2eb478eec",
+          "core": "c1",
+          "interpretation": "高ぶった気持ちを静める",
+          "gloss": "落ち着く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vi/3b/1",
+          "fingerprint": "77c0b2940b9f9fb52e852e0901c6fb812c0d7462b6346883c65a5b3fa0d92203",
+          "core": "c1",
+          "interpretation": "緊張を解いて気楽に過ごす",
+          "gloss": "のんびりする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/1a/1",
+          "fingerprint": "11b737f70f77dc65dc5269a70255c82356513d3556538bc88b533f10c3d25927",
+          "core": "c1",
+          "interpretation": "体の奥まで熱を奪う",
+          "gloss": "冷え切らせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/1b/1",
+          "fingerprint": "cc985c3ef188fd762c23d0a71ca6596ea27915d750b8b66d355fd27487afcd60",
+          "core": "c1",
+          "interpretation": "温度を下げて冷たい状態にする",
+          "gloss": "冷やす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/2/1",
+          "fingerprint": "8cefc9b2ea80c69a7d9ded22de58f3fe9538514b58ba28994e996bd320313241",
+          "core": "c1",
+          "interpretation": "気持ちの熱を奪う",
+          "gloss": "熱意をそぐ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/send a chill down someone's spine",
+          "fingerprint": "cf4b75ab91c54b18e27f97ccf1b85a0120dc112180fd41a605543ace44021149",
+          "core": "c1",
+          "interpretation": "恐怖で背中が冷たく感じられる",
+          "gloss": "ぞっとさせる",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1747",
+      "headword": "thermal",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/thermal",
+        "https://www.merriam-webster.com/dictionary/thermal"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "熱に関わる",
+          "origin": {
+            "parts": [
+              {
+                "form": "ギリシャ語 therme",
+                "meaning": "熱"
+              },
+              {
+                "form": "-al",
+                "meaning": "～に関する"
+              }
+            ],
+            "meaning": "熱の性質を持つ"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "7db2e88fe14bcd2eff9f4cee2d0e5b0c7968a4a38041ceb6c686bc34415d76f2",
+          "core": "c1",
+          "interpretation": "温度の変化が引き起こす",
+          "gloss": "熱による",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "5fa0aaa1ed8b0513f5cc0c70366af27b7e4c2c0327ee6bc177c2fce3c9dd5906",
+          "core": "c1",
+          "interpretation": "熱の移動に関わる",
+          "gloss": "熱の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "4c50c5af34742a7673ab91b6b5dcf162f4848d0ff1280123018f0216bc46aa48",
+          "core": "c1",
+          "interpretation": "体の熱が逃げないようにする",
+          "gloss": "保温用の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3/1",
+          "fingerprint": "bf73c1439dbe270ad4497b6ab33107245df62a02042b41fd2f0581ca1dfcda6c",
+          "core": "c1",
+          "interpretation": "地熱で温められた",
+          "gloss": "温泉の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/—/1",
+          "fingerprint": "02f3b721c624d9c75e2748d9b91b944cfbb1bcec28ce656f922e32be516bcdea",
+          "core": "c1",
+          "interpretation": "地面の熱で暖まって上昇する空気",
+          "gloss": "上昇気流",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1748",
+      "headword": "fertile",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/fertile",
+        "https://www.merriam-webster.com/dictionary/fertile"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "豊かに生み出す",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 ferre",
+                "meaning": "実らせる、運ぶ"
+              },
+              {
+                "form": "-ile",
+                "meaning": "～しうる"
+              }
+            ],
+            "meaning": "実を多くもたらす"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "cd64005ab86c5a8b97ea2ce46c4764352f3362dd4d21fe9e0f33818bbd81e54e",
+          "core": "c1",
+          "interpretation": "収穫を何度ももたらす",
+          "gloss": "実り豊かな",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "e1fd8ee9dd1bd7329ed01a46ac9f55967b941cca17f19517837d0c5cdc2e1ae3",
+          "core": "c1",
+          "interpretation": "新しい考えが次々に湧く",
+          "gloss": "想像力に富む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a(1)/1",
+          "fingerprint": "65962122755c98aaae2e4a2eb13f151b35e1363e6e32e71e16627816821f8c4d",
+          "core": "c1",
+          "interpretation": "作物をよく育てる力がある",
+          "gloss": "肥沃な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a(2)/1",
+          "fingerprint": "9aca77117f2806283a59aa3d4212becd6e15a54a67dcca61e7af99671b3b6e91",
+          "core": "c1",
+          "interpretation": "新しい活動が生まれやすい",
+          "gloss": "発展に適した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2b/1",
+          "fingerprint": "db0d909da5d12270d71b7d4f1a20332a9e8cf96d69ee5bcf3473549652047d0d",
+          "core": "c1",
+          "interpretation": "受精して次の命に育ちうる",
+          "gloss": "有精の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2c(1)/1",
+          "fingerprint": "80e9ccbcf2b40ec0091f1082b897dbc4c6e7b1b9a636f1324899c11b6e3db712",
+          "core": "c1",
+          "interpretation": "実をつける力を保っている",
+          "gloss": "結実する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2c(3)/1",
+          "fingerprint": "cf97c0043d224e3c22cda302eaf9074ea8ffc536ed09c905cc0ed99a4de1cee1",
+          "core": "c1",
+          "interpretation": "次の世代を作る胞子をつける",
+          "gloss": "胞子をつける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2d/1",
+          "fingerprint": "308373b673dd43eb3bd9190dc52a9f1215464e8747844b1ec883a684797494ef",
+          "core": "c1",
+          "interpretation": "子孫を残す能力がある",
+          "gloss": "生殖能力のある",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1749",
+      "headword": "fossil",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/fossil",
+        "https://www.merriam-webster.com/dictionary/fossil"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "昔の姿をとどめる",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 foss-（fodere）",
+                "meaning": "掘る"
+              },
+              {
+                "form": "-ilis",
+                "meaning": "～できる"
+              }
+            ],
+            "meaning": "掘り出されたもの"
+          },
+          "bridge": "地中から出る物のうち、昔の生物の姿や活動の跡を残すものへ。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1/1",
+          "fingerprint": "b6ac4660ba756281ce90f0d73e9c560c0c01dea1467b5391efcc35a09e32cb3b",
+          "core": "c1",
+          "interpretation": "昔の植物の形を地層に残したもの",
+          "gloss": "化石",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "9bf94f6f96a03285e8a84894f128a66646f03dd68c76c8b1210615b04463d36d",
+          "core": "c1",
+          "interpretation": "地中で長い時を経て保存された",
+          "gloss": "化石化した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3/1",
+          "fingerprint": "40468aaa3e4307a167e58dfdd49d289363ded5c14639c5b5f7a7d0bab7962c56",
+          "core": "c1",
+          "interpretation": "太古の生物に由来する燃料の",
+          "gloss": "化石燃料の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "21e994aa34d3083c1fe3221591306eea2e70beead73596e21951ef44a4d52ca8",
+          "core": "c1",
+          "interpretation": "岩石に残された生物の跡",
+          "gloss": "化石",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2a/1",
+          "fingerprint": "cd89908bca3c2470293acda372a8bd56d6e01d61984bcf381cf4444e603a3ae4",
+          "core": "c1",
+          "interpretation": "考え方が昔のままの人",
+          "gloss": "時代遅れの人",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2b/1",
+          "fingerprint": "e493ae4ff700daa5472a2b1e0e851b750bf3c262f036d02254824d04260c9296",
+          "core": "c1",
+          "interpretation": "役割を終えても今に残るもの",
+          "gloss": "過去の遺物",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3/1",
+          "fingerprint": "b7a6480af88e2bceb402bdbf8e9b4fadd8df0a5f938810861eefafbd487aab6b",
+          "core": "c1",
+          "interpretation": "古い形のまま特定の表現に残る語",
+          "gloss": "化石語",
+          "status": "verified"
+        },
+        {
+          "key": "extra/living fossil",
+          "fingerprint": "6b9d20ac7215385de541f4c8e4255a5260a556099608e0aeb88bb35f14292a9b",
+          "core": "c1",
+          "interpretation": "遠い祖先に似た特徴を今に残す生物",
+          "gloss": "生きた化石",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1750",
+      "headword": "exploit",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/exploit",
+        "https://www.merriam-webster.com/dictionary/exploit"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "際立った行い",
+          "origin": {
+            "parts": [
+              {
+                "form": "古仏語 esploit",
+                "meaning": "達成、成果"
+              }
+            ],
+            "meaning": "実行して得た成果"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "利益を引き出す",
+          "origin": {
+            "parts": [
+              {
+                "form": "フランス語 exploiter",
+                "meaning": "利用する"
+              }
+            ],
+            "meaning": "成果、利益"
+          },
+          "bridge": "資源から価値を得ることも、人から不当に利益を得ることもある。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/—/1",
+          "fingerprint": "8632a307ce08e7a98628103ac4aa89e0c9380dfd93a8fa7967df6c016048a357",
+          "core": "c1",
+          "interpretation": "目に余る行動を手柄に見立てる",
+          "gloss": "武勇伝",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/—.especially/1",
+          "fingerprint": "7270268a4eca67e2b76b930cae4be50d9f71ebeb47ff9587be51fe0bda68fc02",
+          "core": "c1",
+          "interpretation": "並外れた力で成し遂げたこと",
+          "gloss": "偉業",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1/1",
+          "fingerprint": "927e7583755f01fb13e8b6a97fb13718a439c4f1c6479fed52f7009256be97b5",
+          "core": "c2",
+          "interpretation": "使える力を引き出して役立てる",
+          "gloss": "活用する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "94ef786635de69f0af9a5a7dbd7ad131a58f8f1f7694810abba71dbc0612dfbb",
+          "core": "c2",
+          "interpretation": "相手の不利益で自分がもうける",
+          "gloss": "搾取する",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

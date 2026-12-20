@@ -1,0 +1,525 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:25",
+      "headword": "but",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/but",
+        "https://www.merriam-webster.com/dictionary/but"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "例外を取り出す",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 be-",
+                "meaning": "そばに"
+              },
+              {
+                "form": "ūtan",
+                "meaning": "外側に"
+              }
+            ],
+            "meaning": "外に、～を除いて"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "予想と違う方へ転じる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 būtan",
+                "meaning": "～以外は"
+              }
+            ],
+            "meaning": "～を除いて"
+          },
+          "bridge": "例外を持ち出すように、前の話から予想しなかった点を加える。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/conjunction/1a/1",
+          "fingerprint": "b3b4bf2643b839bae586eeffe83c622bdfffb7d4509a6cf226b8ed10b67f75e4",
+          "core": "c1",
+          "interpretation": "実現を妨げた一つの事情を除けば",
+          "gloss": "～でなければ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/conjunction/1b/1",
+          "fingerprint": "98afeb1659775e9ba84999f1c7b289327a7f7408d2822ddbcf5b98b35398510f",
+          "core": "c1",
+          "interpretation": "疑う余地を残さず内容を肯定する",
+          "gloss": "～なのは確かだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/conjunction/1c/1",
+          "fingerprint": "9d32f5b4b64efafd0526d54ea215911f92832f7bee5ecc0abd01895b3951e8f4",
+          "core": "c1",
+          "interpretation": "思い出さない場合が一度もない",
+          "gloss": "～すれば必ず",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/conjunction/1d/1",
+          "fingerprint": "a347f2a72bb3cd4f2881625df444b3145223c2ce2bbe1ecbc7b4680abc29e5a7",
+          "core": "c1",
+          "interpretation": "古い言い方で救いとなる条件を示す",
+          "gloss": "～しない限り",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/conjunction/1e/1",
+          "fingerprint": "3910a8a6627e1b1f5c842e3cc52a2bf896f4bc2a8ebf04e78a8365c98da9faa5",
+          "core": "c1",
+          "interpretation": "古い形で二つの出来事の間を置かない",
+          "gloss": "～したとたん",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/conjunction/2a/1",
+          "fingerprint": "253ffb44df467233e0a5ccd397751df71d4da33971216359b22432762c305d1f",
+          "core": "c2",
+          "interpretation": "前の行動から期待する結果に反する",
+          "gloss": "しかし",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/conjunction/2b/1",
+          "fingerprint": "88a3c3b1a005d40544096bde3b11944e6fe2ff141d077582e7d731f995ba5886",
+          "core": "c2",
+          "interpretation": "一見両立しにくい特徴を添える",
+          "gloss": "だが",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/conjunction/2c/1",
+          "fingerprint": "49d8f443a17fea9ac69d7a035813d0ed1f3d8d8c3a5550973c80b52063874142",
+          "core": "c1",
+          "interpretation": "否定の範囲から一人だけを外す",
+          "gloss": "～だけが",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/preposition/1a/1",
+          "fingerprint": "5c98ac67ae736ba9c357546e38b74add594c6f3dabbb4179b2013fa805ef539f",
+          "core": "c1",
+          "interpretation": "全体から一人を差し引く",
+          "gloss": "～を除いて",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/preposition/1b/1",
+          "fingerprint": "1b1220aafa6c6e00cf772684f80e245a5a7b2e608478c368b419bb557b5d2ec9",
+          "core": "c1",
+          "interpretation": "見えるものを一つに限る",
+          "gloss": "～しかない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/1/1",
+          "fingerprint": "24420e29ac5e5f764aa2e71f023f01a33d9404f5cface2126c9a4c81af0ae7c4",
+          "core": "c1",
+          "interpretation": "多くの中の一つにすぎない",
+          "gloss": "ほんの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/3/1",
+          "fingerprint": "18decc4bbcf472b10591ac6f9a6d5b740ea53e79d72b48cbcca215f31535aee3",
+          "core": "c1",
+          "interpretation": "否定しきれない可能性を問いかける",
+          "gloss": "ひょっとすると",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/4/1",
+          "fingerprint": "3c020775f5f207c59990f8ae2aa446d5aadb0f70952f12ae041a9d53307adc00",
+          "core": "c2",
+          "interpretation": "後から加える条件を強く押し出す",
+          "gloss": "それも実に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/pronoun/—/1",
+          "fingerprint": "cfe74725804d004d2e40ad50cd92131fd09ee85d662a85939350e4ac1ff63d16",
+          "core": "c1",
+          "interpretation": "否定を重ねて例外なく全員を指す",
+          "gloss": "～しない者はいない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/not A but B",
+          "fingerprint": "3a4309c993db6ea7b4019045c1d6cc09d8864e2474f5810a6430412ab5566a20",
+          "core": "c1",
+          "interpretation": "前の候補を除いて別の原因を示す",
+          "gloss": "～ではなく",
+          "status": "verified"
+        },
+        {
+          "key": "extra/not only A but also B",
+          "fingerprint": "68ef90107123aaab92ea372df8f4c1ecc4c64c9ad139342368b4e82d45f403a5",
+          "core": "c1",
+          "interpretation": "一つだけという限定を取り払う",
+          "gloss": "～だけでなく",
+          "status": "verified"
+        },
+        {
+          "key": "extra/cannot help but do",
+          "fingerprint": "42dffe1e5dbed80ada2127544e428cc43c8d61d12a54b8d6ac0b4cbfcabdb25e",
+          "core": "c1",
+          "interpretation": "ある反応を避ける手段がない",
+          "gloss": "～せずにいられない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have no choice but to do",
+          "fingerprint": "39a092ab75b4ee6915691f270aa7a0df7a97b6117685f327c807f9485e4fbdb9",
+          "core": "c1",
+          "interpretation": "残された行動を一つに絞る",
+          "gloss": "～するしかない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/anything but",
+          "fingerprint": "87caed9c65a88042523f47c1cd778b3bb5bdbc6509e1e0a43d99efd92ace1b17",
+          "core": "c1",
+          "interpretation": "その性質だけは当てはまらない",
+          "gloss": "決して～ではない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/all but ほとんど",
+          "fingerprint": "2374c1ca3bad955469a4f772ddc71721d3cd2859d20fc1db4b8981029e5fc3a4",
+          "core": "c1",
+          "interpretation": "あとわずかで完全にそうなる",
+          "gloss": "ほとんど",
+          "status": "verified"
+        },
+        {
+          "key": "extra/all but 例外",
+          "fingerprint": "81e345bc7ee59aa82afab546166ed48455adc54eb7a21dc74b2558e85c307927",
+          "core": "c1",
+          "interpretation": "全体から指定した分を引く",
+          "gloss": "～を除くすべて",
+          "status": "verified"
+        },
+        {
+          "key": "extra/but for",
+          "fingerprint": "661dd91ed53644791c43a4cf8d763fc981559c25f13675c5126c02fbec11c225",
+          "core": "c1",
+          "interpretation": "結果を変えた一因を仮に除く",
+          "gloss": "～がなかったら",
+          "status": "verified"
+        },
+        {
+          "key": "extra/but then",
+          "fingerprint": "5b219e482fe547c6e862365ed364b84a3156c17faf519d4f8171882ae26fd8fb",
+          "core": "c2",
+          "interpretation": "前の評価を和らげる事情を添える",
+          "gloss": "もっとも",
+          "status": "verified"
+        },
+        {
+          "key": "extra/文頭の But",
+          "fingerprint": "aa02c3622000fd861417a760ad10569c0eeae7bc18dd97bfb78f9b974f4f4369",
+          "core": "c2",
+          "interpretation": "文をまたいで予想を覆す",
+          "gloss": "ところが",
+          "status": "verified"
+        },
+        {
+          "key": "extra/no sooner ... than（現在の標準的な形）",
+          "fingerprint": "58ee874fb323c3f813eee741f06b60a90c262355c22186cac78c7155ac5d05cc",
+          "core": "c1",
+          "interpretation": "古いbutの代わりに今はthanで直後を示す",
+          "gloss": "～したとたん",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:26",
+      "headword": "from",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/from",
+        "https://www.merriam-webster.com/dictionary/from"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "起点から離れる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 fram",
+                "meaning": "離れる向きに"
+              }
+            ],
+            "meaning": "～から、離れて"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/preposition/1a/1",
+          "fingerprint": "f56630a44814611455fe8e84e2aa561c26c3d6a6d0e855f4cdde010d01738aa9",
+          "core": "c1",
+          "interpretation": "移動の出発点を示す",
+          "gloss": "～から",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/1a/2",
+          "fingerprint": "4fa1ee0453afc348201b81104e4d02895686bf4eb27f9fe5e3885c28b5ef4b5c",
+          "core": "c1",
+          "interpretation": "時間を数え始める日を示す",
+          "gloss": "～を起点に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/1a/3",
+          "fingerprint": "f336c88882836830dc4d831570ef1222aa957a44f2c4ac96401ad39ddda1d895",
+          "core": "c1",
+          "interpretation": "数値の幅の始まりを示す",
+          "gloss": "～から",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/1b/1",
+          "fingerprint": "97badfeaab33905e72f301c6f1eec4fd7af50901dcef82636a4a82f7679d409c",
+          "core": "c1",
+          "interpretation": "活動の出発点となる場所",
+          "gloss": "～を拠点に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/2/1",
+          "fingerprint": "03b6c790e7077f4bdf8e2358278e1ede7ae07d8634f488b667b9b02bd665a6dd",
+          "core": "c1",
+          "interpretation": "境界を挟んで二つを分ける",
+          "gloss": "～と隔てて",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/2/2",
+          "fingerprint": "85d99c590822f99a21442dd7e375ddf38e4f5e2c2c710cd0e5901a0ba5ea2d3a",
+          "core": "c1",
+          "interpretation": "元の面から物を取り外す",
+          "gloss": "～からはがす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/2/3",
+          "fingerprint": "19c64f08a79997752d9880015198d4950347a6d683a7679225654e66f9cefe23",
+          "core": "c1",
+          "interpretation": "行動に踏み込まず距離を置く",
+          "gloss": "～を控える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/2/4",
+          "fingerprint": "cb7e3333a1214e9117c82bc0f2a293ebfcfd4cd32ece2ca2824f6a50771619db",
+          "core": "c1",
+          "interpretation": "入れないよう区域から遠ざける",
+          "gloss": "～への乗り入れを禁じる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/2/5",
+          "fingerprint": "1bce4ce0c5ad9a64cb12043fdef4bf2c0ba9f612ce74bcc8c3265264b6d13904",
+          "core": "c1",
+          "interpretation": "負担がかからないよう切り離す",
+          "gloss": "～を免れさせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/2/6",
+          "fingerprint": "3e897cfb906aab96f6f7da407862f93c89a0e21302586770384fd42fe3d5599e",
+          "core": "c1",
+          "interpretation": "引き算を始める元の数",
+          "gloss": "～から",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/2/7",
+          "fingerprint": "6db498109233f7f271d062abfbc8f30424b11cf8682f4d54f1071c8f0a0dc952",
+          "core": "c1",
+          "interpretation": "特徴の違いをもとに見分ける",
+          "gloss": "～と区別して",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/3/1",
+          "fingerprint": "0bfb85e2e38cc2eb6b49f53d39993b091738808c17e8e102d531acc65fdb2270",
+          "core": "c1",
+          "interpretation": "水の流れを源までさかのぼる",
+          "gloss": "～を源とする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/3/2",
+          "fingerprint": "09501579894c0142458e2343f5bca040b734a259b5841ee63cf15902794d73e1",
+          "core": "c1",
+          "interpretation": "体の変化を招いた元の動作",
+          "gloss": "～が原因で",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/3/3",
+          "fingerprint": "5926da62eb57ba1b66bfd33dc94b600c592ecb2b7306532175b6ca7902cfa03c",
+          "core": "c1",
+          "interpretation": "元の送り手を示す",
+          "gloss": "～から",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/3/4",
+          "fingerprint": "d6f36614bda95d024678a5992d4a7aa92b251fd2467d163519abbbe4defdaf01",
+          "core": "c1",
+          "interpretation": "判断の出発点となる手掛かり",
+          "gloss": "～から判断して",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be from",
+          "fingerprint": "4214b2279a71bff07beaf474bacb7a119d2eb980f272269719bc26173538dc57",
+          "core": "c1",
+          "interpretation": "その人が元いた土地を尋ねる",
+          "gloss": "～の出身で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be made from",
+          "fingerprint": "ef3d306bb82c6e85e483371f851fd11c33fe6216c6fb60914b0ca73fedd29556",
+          "core": "c1",
+          "interpretation": "加工前の原料までさかのぼる",
+          "gloss": "～を原料に",
+          "status": "verified"
+        },
+        {
+          "key": "extra/prevent A from doing",
+          "fingerprint": "5f0b80f92af138140e4440ecb957f15fc335332e7a946bff12ae0ffdfb5e89eb",
+          "core": "c1",
+          "interpretation": "行動の実現を阻む",
+          "gloss": "～するのを妨げる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/keep A from doing",
+          "fingerprint": "fb87d8587eba91693f024264a928dcebbc77d071698929ccf85e5809e81b83af",
+          "core": "c1",
+          "interpretation": "起きるはずの行動を引き止める",
+          "gloss": "～させずにおく",
+          "status": "verified"
+        },
+        {
+          "key": "extra/protect A from B",
+          "fingerprint": "abadcaa21c9e8b9a56cb16616e56d7ca252884557b2b9616055930969d0a9c2b",
+          "core": "c1",
+          "interpretation": "害を及ぼすものと距離を置かせる",
+          "gloss": "～から守る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/differ from",
+          "fingerprint": "cd14aaf1fee7db86b15cee785a82af143dd56450982ee0f330ea86227fb9e7b3",
+          "core": "c1",
+          "interpretation": "比較の基準からどこが離れるかを問う",
+          "gloss": "～と違って",
+          "status": "verified"
+        },
+        {
+          "key": "extra/suffer from",
+          "fingerprint": "36ce53a63208734e1a094ed48a748dc7fd1ff01921b92eb25e6dc75f75874f18",
+          "core": "c1",
+          "interpretation": "苦しみの原因となるもの",
+          "gloss": "～に悩まされる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/result from",
+          "fingerprint": "eda9b328e6027d7a0b61d911577839863cc0fe175d1e38bf5a787be07bbe10bc",
+          "core": "c1",
+          "interpretation": "結果の起点を原因にたどる",
+          "gloss": "～に起因する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/learn from",
+          "fingerprint": "e49ba866bf662c0e6e1a32f3ddca2523e063eeb7d390fbfea9e492bee34f2634",
+          "core": "c1",
+          "interpretation": "経験をもとに知識を引き出す",
+          "gloss": "～から学ぶ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/far from doing",
+          "fingerprint": "0f985d2355f474d96101847aefe81f7c5bb40c92e0e662fa270651dc2b577e4e",
+          "core": "c1",
+          "interpretation": "期待する結果から大きく離れる",
+          "gloss": "～どころか",
+          "status": "verified"
+        },
+        {
+          "key": "extra/apart from",
+          "fingerprint": "a814e8e576f84b355964c620641527b48cc69ed0f12bfc0119de4774753815b0",
+          "core": "c1",
+          "interpretation": "ある一点を別にして考える",
+          "gloss": "～を除けば",
+          "status": "verified"
+        },
+        {
+          "key": "extra/from time to time",
+          "fingerprint": "4fd6ec356d8c27a93dc38d2226eaaaa8636ddcd013d4f706c69ff7348950179b",
+          "core": "c1",
+          "interpretation": "一つの時点から間を置き次へ移る",
+          "gloss": "時々",
+          "status": "verified"
+        },
+        {
+          "key": "extra/from then on",
+          "fingerprint": "a0895a9b05ca28060ac7d94442e3ad1f36970af1489834045a921862e2d214ab",
+          "core": "c1",
+          "interpretation": "その時点を起点に後へ続く",
+          "gloss": "それ以後",
+          "status": "verified"
+        },
+        {
+          "key": "extra/from scratch",
+          "fingerprint": "c555bc24281463bd961553bd011c90f2f86e725fe7f2471ecd041ee6b11f71c9",
+          "core": "c1",
+          "interpretation": "完成品に頼らず出発点から作る",
+          "gloss": "一から",
+          "status": "verified"
+        },
+        {
+          "key": "extra/from ... to ... 変化",
+          "fingerprint": "5cd122d81edf7b5c0c5b388998043ce4e346c604974d9ebc8b2e729d1800e3b6",
+          "core": "c1",
+          "interpretation": "変化する前の状態を置く",
+          "gloss": "～から",
+          "status": "verified"
+        },
+        {
+          "key": "extra/from the point of view of",
+          "fingerprint": "92f7702b690acab3c3b3fa31cf3ac7fe7a399d2584931facd513469b4466252a",
+          "core": "c1",
+          "interpretation": "見方の出発点を選ぶ",
+          "gloss": "～の視点から",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

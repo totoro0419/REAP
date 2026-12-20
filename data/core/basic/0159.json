@@ -1,0 +1,864 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:159",
+      "headword": "keep",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/keep",
+        "https://www.merriam-webster.com/dictionary/keep"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "そのまま保つ",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 cepan",
+                "meaning": "つかむ、保つ"
+              }
+            ],
+            "meaning": "つかんで離さない"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "見守って世話する",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 cepan",
+                "meaning": "見守る、気を配る"
+              }
+            ],
+            "meaning": "注意を払う"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "5566b395c9181223783fc441da50101e108ee60e512da5c3f7214b770fae3c1a",
+          "core": "c1",
+          "interpretation": "返さず自分の手元に残す",
+          "gloss": "持っていてよい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "3c1d3e75bc509317247511d7a6ff2b64105468364f1ff1219c62e222f6f91dbb",
+          "core": "c1",
+          "interpretation": "情報を相手に渡さず抱え込む",
+          "gloss": "隠す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1c/1",
+          "fingerprint": "3b2e742a924dc900faf5956937db611ad508594c403a1c6ae48e1523206d25ef",
+          "core": "c1",
+          "interpretation": "冷静な状態を崩さない",
+          "gloss": "怒りを抑える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "bdc695b3797ac1d1c29b08bd0049c54b1fcfdce1b92c61eaa1119c04a75cf6ed",
+          "core": "c1",
+          "interpretation": "言葉どおり行動して約束を守る",
+          "gloss": "約束を果たす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "797f804ab127ff940ef7d2df4d5d807da131e616b5e124ab507e64091a7db2ec",
+          "core": "c1",
+          "interpretation": "決まった習わしを崩さず続ける",
+          "gloss": "守る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2c/1",
+          "fingerprint": "c6c7586e38727d439b343d8988bb554f8309f42615003fdf1e43a2e28cf29910",
+          "core": "c1",
+          "interpretation": "一定の時間の型に沿って暮らす",
+          "gloss": "～な時間で生活する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2d/1",
+          "fingerprint": "97c1d499de4739ab21c66f9d3005f8b285fd29508fdc19f591adcc9abc6fd98f",
+          "core": "c1",
+          "interpretation": "音楽と同じ拍を保つ",
+          "gloss": "拍子を合わせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3a/1",
+          "fingerprint": "32f2844391f936dd3de9cad7897985d83d738f5e699611589313a52d2cc8d125",
+          "core": "c1",
+          "interpretation": "危険のない状態を維持する",
+          "gloss": "安全を守る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3b(1)/1",
+          "fingerprint": "99f4ac807f0619f5aa53d71f8681704e28fc90953e09a40fc7fa6ecf03319b3c",
+          "core": "c2",
+          "interpretation": "動物の暮らしに責任を持つ",
+          "gloss": "飼う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3b(2)/1",
+          "fingerprint": "b8763d4b79fecd35f14e8b3ba3904ca01cc4a8b06acc511a0fc3aca7757104d7",
+          "core": "c2",
+          "interpretation": "生活に必要なものを与え続ける",
+          "gloss": "養う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3b(3)/1",
+          "fingerprint": "1513f24729f84ab6d29e01c15204cfea6811c8880046555ce2be56b69217120e",
+          "core": "c2",
+          "interpretation": "手入れで良い状態を維持する",
+          "gloss": "管理する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3c/1",
+          "fingerprint": "c99e056646c860bd8a42e3836e98ea9e4c0051f4252465077e39dc975175963c",
+          "core": "c2",
+          "interpretation": "警戒する目を絶やさない",
+          "gloss": "見張る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3d(1)/1",
+          "fingerprint": "8522ff57337ee81b4853266b5bebc2deca2dab89b8fd619382f05f7b57d09980",
+          "core": "c1",
+          "interpretation": "開いた状態から動かないようにする",
+          "gloss": "開けておく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3d(2)/1",
+          "fingerprint": "c35c7150ccda6459e1748c4e570ff8730fe32ab9d54e95ac796f30a43c78c1c3",
+          "core": "c1",
+          "interpretation": "傷まない状態を長く保つ",
+          "gloss": "保存する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3e(1)/1",
+          "fingerprint": "d7dc9237eb7c89e1b3102f4588f6dcd7a1ca5b64fd7357eb412932bb85a2765c",
+          "core": "c1",
+          "interpretation": "雇用関係をそのまま続ける",
+          "gloss": "雇い続ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3e(2)/1",
+          "fingerprint": "e3ef0a93c889fbfaae389e1cd21bd7d14e24946dd9687bc544fb72028af9ca3d",
+          "core": "c2",
+          "interpretation": "住まいと食事を提供して住まわせる",
+          "gloss": "下宿人を置く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3f(1)/1",
+          "fingerprint": "53cfad21e5694778f07f609d8995612aee8b35bd387ad9c01bab2cfb1f3be9e7",
+          "core": "c1",
+          "interpretation": "書き続けて日々の出来事を残す",
+          "gloss": "日記をつける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3f(2)/1",
+          "fingerprint": "8812d3b259c2ead321c176fe5602a9b90c529047cabd835670d2faa033a5730c",
+          "core": "c1",
+          "interpretation": "後で確認できるように記す",
+          "gloss": "記録を残す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3g/1",
+          "fingerprint": "f9ca9594b5788af248fd5e2d0c15db0f44d54afa8b049c7dde61ce8a79208085",
+          "core": "c1",
+          "interpretation": "売れるように手元に備えておく",
+          "gloss": "在庫を置く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4a/1",
+          "fingerprint": "0f6e734b880b17b8104aaa1c243cd98bbc22461ccd44ad91bc6c00893b18df16",
+          "core": "c1",
+          "interpretation": "その場に人をとどめて帰さない",
+          "gloss": "引き止める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4b/1",
+          "fingerprint": "84ab4ff7300a2123bf22c840eecb70bca0b2e939451a191b284e4531979b31cc",
+          "core": "c1",
+          "interpretation": "ある行動に至らないようにとどめる",
+          "gloss": "防ぐ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4c/1",
+          "fingerprint": "fbd298a8140b1b6abbeba80f0b1e7bbcd2d8fdfa1af7d86bb66180f021c3bbe2",
+          "core": "c1",
+          "interpretation": "使ってしまわず相手の分を残す",
+          "gloss": "取っておく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4d/1",
+          "fingerprint": "57ee872cfefb92ba5c40a0e8ac2c5fadf6f71784e636c6ac4385f7ec190b9cc2",
+          "core": "c1",
+          "interpretation": "外に漏らさず自分の中に保つ",
+          "gloss": "秘密を守る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5/1",
+          "fingerprint": "84b9db09a6a00199b4fddb73f583299113c570b5c042462ffc233b734569ed79",
+          "core": "c1",
+          "interpretation": "寝床を離れない状態を続ける",
+          "gloss": "寝たきりでいる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6a/1",
+          "fingerprint": "7de224e66af3f4e73d4eda32619d76126c9f53ef5be58cabf994ce5d5044aa21",
+          "core": "c1",
+          "interpretation": "今座っている場所を離れない",
+          "gloss": "座ったままでいる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6b/1",
+          "fingerprint": "6f532c3626c8335766f38c25a77f1094a5ff0cc7d2d7d591d482cc92925459aa",
+          "core": "c1",
+          "interpretation": "流されず元の位置を保つ",
+          "gloss": "とどまる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/7/1",
+          "fingerprint": "db946e1c4ecc785ff7e3e83b1c0a7d88a2c5135741fc27d57d59ae4f726342ec",
+          "core": "c2",
+          "interpretation": "商売を管理し日々の営業を支える",
+          "gloss": "経営する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1a/1",
+          "fingerprint": "2a2a28635720f16c2dcadcecc305863ebeef1cfba21006ebdacab1b85f6f6f6e",
+          "core": "c1",
+          "interpretation": "決められた側から外れずに進む",
+          "gloss": "左側を通る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1b/1",
+          "fingerprint": "effb827b505133f94a6b81868d47df1b2ab97cebddf9bf16bc227862cb765aa7",
+          "core": "c1",
+          "interpretation": "同じ動きを中断せずに保つ",
+          "gloss": "～し続ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1c/1",
+          "fingerprint": "e3332282f654c7f0b47566251a711d25df770f74a0e02bd160f4457c6abcd409",
+          "core": "c1",
+          "interpretation": "同じ失敗が何度も繰り返される",
+          "gloss": "しょっちゅう～する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2a/1",
+          "fingerprint": "2e421099f7356545825e10ffa3cd1d88cb1d19a9144359d931beb3014622b626",
+          "core": "c1",
+          "interpretation": "相手と同じペースを保つ",
+          "gloss": "ついていく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2b/1",
+          "fingerprint": "b68ea0639e425832d8f15f9061e14debffaa11def2ce7ca89eea5a5d97309fe4",
+          "core": "c1",
+          "interpretation": "傷まずよい状態が続く",
+          "gloss": "日持ちする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2c/1",
+          "fingerprint": "c439134edf0c5e6c22ce1394eba04c672db62d74c5ac6d08eeac2aa2d29d9000",
+          "core": "c1",
+          "interpretation": "秘密のままで人に知られずに済む",
+          "gloss": "秘密が保たれる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2d/1",
+          "fingerprint": "4306d570b38a82fec24781095f8539eecf5c71d4bd3d4a901615730efb47d76b",
+          "core": "c1",
+          "interpretation": "後に回しても支障のない状態で残る",
+          "gloss": "後で間に合う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3/1",
+          "fingerprint": "71128911aaecdaaf681ac25fd78acd5f4ae456b0ce9e21462f63416d5c6fd6c0",
+          "core": "c1",
+          "interpretation": "動作に出ないよう自分を抑える",
+          "gloss": "～するのをこらえる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/4/1",
+          "fingerprint": "41f13f28b2791ba5b364ffd9149b8acaddebd192ed9b111f5540e238dcc04042",
+          "core": "c1",
+          "interpretation": "学校の活動が続いている",
+          "gloss": "授業がある",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/5/1",
+          "fingerprint": "0f3737f23d16787d71376d224619990f4eb8e89e08ab57698fb50a07e6226a8f",
+          "core": "c1",
+          "interpretation": "仲間に渡さず自分で球を持つ",
+          "gloss": "ボールを保持する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/6/1",
+          "fingerprint": "bf5f4efcf666e42b52eeb56328315c99cfdf7622b4cf2496efeef2d4da167785",
+          "core": "c1",
+          "interpretation": "ある場所にとどまって暮らす",
+          "gloss": "住む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "a0d6d3a9de43a47827ba78ff99ab0cb69fe49209dabb35510009aad6a3a750ed",
+          "core": "c2",
+          "interpretation": "暮らしを支える食事や住居の分",
+          "gloss": "食いぶち",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2a/1",
+          "fingerprint": "2f302bc2e0fdf63d684624437a20f514694c46864294dcb5bd4ded3a8c5b0344",
+          "core": "c2",
+          "interpretation": "侵入を防いで一帯を守る建物",
+          "gloss": "とりで",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2a/2",
+          "fingerprint": "09ece36ed512eb60c348ef375111bd8a8d72d784e8ce6a36cc897be3170374dd",
+          "core": "c2",
+          "interpretation": "城の中心を最後まで守る塔",
+          "gloss": "主塔",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2b/1",
+          "fingerprint": "cb2de7755399edfb7f2d4c373f57b55703db931592715a4bf625b80813d08383",
+          "core": "c2",
+          "interpretation": "動物を見守り世話する人",
+          "gloss": "飼育係",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2c/1",
+          "fingerprint": "10069f35333837f296404d9c7ef9a0fdcf5246823b57f3484ee6c55868a83195",
+          "core": "c1",
+          "interpretation": "人を外に出さず拘束する所",
+          "gloss": "牢",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3/1",
+          "fingerprint": "1ae5107cd7593636db0c0f4c85bbe7cbacd58bee1619f9d7c013f0c83412530f",
+          "core": "c1",
+          "interpretation": "球を他人に渡さず走る作戦",
+          "gloss": "キープ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4a/1",
+          "fingerprint": "707570be1c6de1ee72615c59d268cd4884f62351171ec5cc379f7283ff7e6002",
+          "core": "c2",
+          "interpretation": "飼い続けるために必要な出費",
+          "gloss": "飼育費",
+          "status": "verified"
+        },
+        {
+          "key": "extra/keep someone doing",
+          "fingerprint": "c9259518c62e92836a477d827a2445c345bb4d9678f9c565b5505af072933a11",
+          "core": "c1",
+          "interpretation": "相手を考え続ける状態に置く",
+          "gloss": "ずっと気にさせる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/keep something done",
+          "fingerprint": "03a0aa0c314040150bc94b36c904481ef914132cc5189d512920f7120be80470",
+          "core": "c1",
+          "interpretation": "施錠された状態を保つ",
+          "gloss": "鍵をかけておく",
+          "status": "verified"
+        },
+        {
+          "key": "extra/keep on doing",
+          "fingerprint": "d8b660c0898939b456f93d79b45c4c1c25c4f75ba22c6f223766f34ba36bc763",
+          "core": "c1",
+          "interpretation": "障害があっても動きを止めない",
+          "gloss": "～し続ける",
+          "status": "verified"
+        },
+        {
+          "key": "extra/keep an eye on",
+          "fingerprint": "2aeeae9682e991839573145d50c78ceae89f9c21ac09a3ce9914141576573245",
+          "core": "c2",
+          "interpretation": "注意を向けたままにしておく",
+          "gloss": "見ておく",
+          "status": "verified"
+        },
+        {
+          "key": "extra/keep in touch with",
+          "fingerprint": "d8b64a01450b235f75e5d763f508bf08f5300c238b483306302501b9d7c6d03b",
+          "core": "c1",
+          "interpretation": "相手との連絡を途切れさせない",
+          "gloss": "連絡を取り合う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/keep track of",
+          "fingerprint": "b74eefcb59d0a1aa7f651519197d74e1fc812c3603fd299fdd6ab9b1396bb817",
+          "core": "c2",
+          "interpretation": "動きを追い続けて見失わない",
+          "gloss": "把握しておく",
+          "status": "verified"
+        },
+        {
+          "key": "extra/keep in mind",
+          "fingerprint": "a44486d95b009c5bd455873ce2bcdd760dbc14fcb6ee5c86fa8b019993944f2b",
+          "core": "c1",
+          "interpretation": "心の中に情報を残しておく",
+          "gloss": "覚えておく",
+          "status": "verified"
+        },
+        {
+          "key": "extra/keep away from",
+          "fingerprint": "2b7446a83e7aac1b921cb28d19f0a96c7f6818765e9265310195200135c7bf13",
+          "core": "c1",
+          "interpretation": "相手との距離を十分に保つ",
+          "gloss": "近づかない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/keep out of",
+          "fingerprint": "b057af55e87d3ed8e22a4e2217f8ce5162deb8a0f48231b12809d8ab46d48120",
+          "core": "c1",
+          "interpretation": "外側にとどまり巻き込まれずにいる",
+          "gloss": "関わらない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/keep off",
+          "fingerprint": "a9bd13126b97f23eb23e6459d4fcd554aa0e6016addf559eb9ba481317a5e9f8",
+          "core": "c1",
+          "interpretation": "表面に触れない状態を保つ",
+          "gloss": "～に載せない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/keep to oneself",
+          "fingerprint": "4d97ad5ea2bb374ac68e6e9c4660be20a3c2fa27b1f8cb04dc1e4c911e372ae3",
+          "core": "c1",
+          "interpretation": "人との交わりを自分の範囲に限る",
+          "gloss": "人付き合いを避ける",
+          "status": "verified"
+        },
+        {
+          "key": "extra/keep something to oneself",
+          "fingerprint": "8a4d2b569b45d518de0ce20ad3a33c8e708a690fed615b5af2832d2fb1f18315",
+          "core": "c1",
+          "interpretation": "意見を自分の中だけにとどめる",
+          "gloss": "胸にしまう",
+          "status": "verified"
+        },
+        {
+          "key": "extra/keep up with developments",
+          "fingerprint": "20238900d84e534d71d649f2416857107f68a77140f65a9b879e2190c053f12d",
+          "core": "c1",
+          "interpretation": "変化に遅れず知識を更新する",
+          "gloss": "最新動向を追う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/keep someone company",
+          "fingerprint": "a0cd161529528c6308d37be9ea6918fc8f1e4149fa32de9efcc4c8265d7d1f9d",
+          "core": "c2",
+          "interpretation": "一人にせずそばに居続ける",
+          "gloss": "一緒にいてあげる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/for keeps",
+          "fingerprint": "af147bb3a400ee631bd2872f5c9ddc49d53838e729b9f6ff21bb987d4c24b200",
+          "core": "c1",
+          "interpretation": "一時的に借りずにずっと持つ",
+          "gloss": "永久に",
+          "status": "verified"
+        },
+        {
+          "key": "extra/keep at it",
+          "fingerprint": "7f69bc665efa372b2b2cd1e2592878efeceed4d57e59a8d922b5d24e31e7c5d8",
+          "core": "c1",
+          "interpretation": "同じ活動から離れず努力を続ける",
+          "gloss": "根気よく続ける",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:160",
+      "headword": "hear",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/hear",
+        "https://www.merriam-webster.com/dictionary/hear"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "耳に届く",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 hieran",
+                "meaning": "聞こえる、耳を傾ける"
+              }
+            ],
+            "meaning": "耳で感じ取る"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "ae9bbe63aa45940fba72bd89d328c7f6a66186b83e7511ab2162ccb010c94f49",
+          "core": "c1",
+          "interpretation": "音から一まとまりの動作を捉える",
+          "gloss": "～するのが聞こえる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "4cc120866f63788cab9d1f0037aa5629412fbc7503af77033d91993f84da8623",
+          "core": "c1",
+          "interpretation": "人づてに知らせが届いている",
+          "gloss": "～と聞いている",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "437eeea1d691369b6b3f066a1760ad5c7549d379c209548121e23855cdbfbad1",
+          "core": "c1",
+          "interpretation": "声を手がかりに気持ちを感じ取る",
+          "gloss": "聞き取る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3a/1",
+          "fingerprint": "2194c80bf9f3b05c91ce3a109f82217cee6098ef59169faa94825169c4030ada",
+          "core": "c1",
+          "interpretation": "判断する前に話を受け止める",
+          "gloss": "耳を傾ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3b/1",
+          "fingerprint": "6428b75a7c5013dcc84c12b319f6d0797ff1272540cf79147bb74a6a3a95f7dd",
+          "core": "c1",
+          "interpretation": "典礼の言葉を聞く側として加わる",
+          "gloss": "ミサにあずかる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4a/1",
+          "fingerprint": "c4f5be823364c3e3ddd897df332f744c930aee738ee21239c2117edba7ef7aac",
+          "core": "c1",
+          "interpretation": "訴えに耳を傾け裁判で扱う",
+          "gloss": "審理する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4b(1)/1",
+          "fingerprint": "7bf968f79751f35ba8f4cab223a6bef6bc0ee9416e1918b95c80d50d9ae7ba14",
+          "core": "c1",
+          "interpretation": "証人の話を裁判で受け取る",
+          "gloss": "証言を聞く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4b(2)/1",
+          "fingerprint": "713ecd176a5b47fe5984b12645abf5165d7c0cbc9626bad335ca7e3ffa0cec2f",
+          "core": "c1",
+          "interpretation": "判断材料として述べられたことを聞く",
+          "gloss": "証拠を聴取する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "99de33e1acfb8831260cbc629b928ff3520abe268e0d5c07d118763cb5ab702e",
+          "core": "c1",
+          "interpretation": "耳が音を捉える能力を指す",
+          "gloss": "聞こえる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2a/1",
+          "fingerprint": "d3e61269cb06f758835c4e8b41a252a2363253a7da3375f1c0b722c599538800",
+          "core": "c1",
+          "interpretation": "話題にまつわる情報が届く",
+          "gloss": "～について聞く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2b/1",
+          "fingerprint": "725450491cd8076753a8e09ababf4d0260f04f1f67d042077c32b30f472b5fc6",
+          "core": "c1",
+          "interpretation": "人を知らせの発信元として示す",
+          "gloss": "～から連絡がある",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3/1",
+          "fingerprint": "c7edc6e807de82c981250f4704c21c81001a1763bf4ad0c2c3de39c387302e16",
+          "core": "c1",
+          "interpretation": "ほかの人にも聞けと賛意を示す",
+          "gloss": "そのとおり",
+          "status": "verified"
+        },
+        {
+          "key": "extra/hear someone doing",
+          "fingerprint": "e5f2599ccdece3b404725c1f8209b0f08967d0cd5497bb6bfa9c975b8880ff86",
+          "core": "c1",
+          "interpretation": "耳にした時に進行中の動作を捉える",
+          "gloss": "～しているのが聞こえる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/hear something done",
+          "fingerprint": "dde85a6360b88054dcb10e42eb2d7075b21c8cc70759cbcadf39699fd0dee6a5",
+          "core": "c1",
+          "interpretation": "人がどう呼ばれるかを耳で捉える",
+          "gloss": "～と発音されるのを聞く",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be heard to do",
+          "fingerprint": "e72a7e86ae0fb8147ed26ab1ecaf25eb725f6fcd660015ce343308bcda2c3989",
+          "core": "c1",
+          "interpretation": "誰かの発言が人の耳に届いた",
+          "gloss": "～と言うのが聞かれた",
+          "status": "verified"
+        },
+        {
+          "key": "extra/hear of",
+          "fingerprint": "68469b6bfa770206be259fd5601996a1f2bb299c75463d98c34ce06106a00e95",
+          "core": "c1",
+          "interpretation": "存在や名前だけでも耳に届く",
+          "gloss": "～の名を聞く",
+          "status": "verified"
+        },
+        {
+          "key": "extra/will not hear of",
+          "fingerprint": "8e07dc8a66b19a4f644b605aa13149e249edf5fd2b3dc188ebec4307982d43de",
+          "core": "c1",
+          "interpretation": "話を聞くことさえ拒むほど反対する",
+          "gloss": "取り合わない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/hear someone out",
+          "fingerprint": "49f31637015eda1354eb9c4adb4417eb0e0246e2581b9d32cf33e398c17f69b0",
+          "core": "c1",
+          "interpretation": "言い分が終わる所まで耳を傾ける",
+          "gloss": "最後まで聞く",
+          "status": "verified"
+        },
+        {
+          "key": "extra/hear back from",
+          "fingerprint": "13453819a489adc55e9928eea1d11971f45850b65ac89c2e4afcf24d2e88b2c2",
+          "core": "c1",
+          "interpretation": "送った連絡への答えが戻る",
+          "gloss": "返事をもらう",
+          "status": "verified"
+        },
+        {
+          "key": "extra/sorry to hear",
+          "fingerprint": "6037ee541e7a9430bd939ebd5a3b0d54722a33de2edb09fe40bfd0f06663417d",
+          "core": "c1",
+          "interpretation": "知らせを受けて感じたことを述べる",
+          "gloss": "～と聞く",
+          "status": "verified"
+        },
+        {
+          "key": "extra/make oneself heard",
+          "fingerprint": "69f527ae5b7523d372133a26613b985e57570faed72f4bd3522465ae5fd5bf95",
+          "core": "c1",
+          "interpretation": "自分の声を他人の耳まで届かせる",
+          "gloss": "声を届かせる",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:161",
+      "headword": "every",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/every",
+        "https://www.merriam-webster.com/dictionary/every"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "一つも外さず全体を覆う",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 æfre",
+                "meaning": "いつでも"
+              },
+              {
+                "form": "ælc",
+                "meaning": "一つ一つ"
+              }
+            ],
+            "meaning": "どの一つも"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "3ce313e9087e4597e3cce3e0e12886ef54a07198f1fe86588947ef6eae169d07",
+          "core": "c1",
+          "interpretation": "全員に例外なく同じことが言える",
+          "gloss": "全ての",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "ba558b210d728f3119a9c96e1adc1718c55bec0421f3aa6f56005fe1e9c9babc",
+          "core": "c1",
+          "interpretation": "一定の時間幅を一つ進むたびに",
+          "gloss": "～ごとに",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3/1",
+          "fingerprint": "aee69502bed613c0d5045a20500cba74c613fd1c943c20b0c779b3f4f98110a5",
+          "core": "c1",
+          "interpretation": "可能な候補を残らず拾う",
+          "gloss": "あらゆる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4/1",
+          "fingerprint": "c6ed6520c0d4649226844e13c3a38d0a2ec9873796b1205b9471b1b2fd104ecd",
+          "core": "c1",
+          "interpretation": "必要な根拠が欠けずにそろっている",
+          "gloss": "十分な",
+          "status": "verified"
+        },
+        {
+          "key": "extra/not every",
+          "fingerprint": "5c04d378099f8fa32bb9347af0b0cc52ccb153d3530cd585f443935c1a966e93",
+          "core": "c1",
+          "interpretation": "全体に当てはまることを否定する",
+          "gloss": "全てが～とは限らない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/every other",
+          "fingerprint": "3008c35cdae4f623eb29250c2b55e625890a39d713995dbc46d900ba1b2c11eb",
+          "core": "c1",
+          "interpretation": "一つおいた所を毎回選ぶ",
+          "gloss": "一つおきの",
+          "status": "verified"
+        },
+        {
+          "key": "extra/every third",
+          "fingerprint": "eb52a96f3ec06060fb2fbcc699f9d4207f05743ebb5cfac903afa2ddd297e0da",
+          "core": "c1",
+          "interpretation": "三つ数えるたびに該当する",
+          "gloss": "三つごとの",
+          "status": "verified"
+        },
+        {
+          "key": "extra/every one of",
+          "fingerprint": "8c02c43d38e958df545bd66669a6cd001dc31271bbe84dab451e162acc18f127",
+          "core": "c1",
+          "interpretation": "個々を指す語を添えて漏れを否定する",
+          "gloss": "一つ残らず",
+          "status": "verified"
+        },
+        {
+          "key": "extra/every time",
+          "fingerprint": "06c77e16d928570f6ad9801ed73f5fa039dedeffcaf028a2f43abd5adb5146b9",
+          "core": "c1",
+          "interpretation": "その出来事の全ての回で",
+          "gloss": "～するたびに",
+          "status": "verified"
+        },
+        {
+          "key": "extra/every now and then",
+          "fingerprint": "7ac07447bb88726e40bcb95808fbe10a77806eb202c0d630325664c36d6d96e7",
+          "core": "c1",
+          "interpretation": "時を置いて何度か繰り返す",
+          "gloss": "時折",
+          "status": "verified"
+        },
+        {
+          "key": "extra/every A and B",
+          "fingerprint": "701790bce3b9a83f094ad4e84f2a47ee28b7344ef689ab46c2d9abab18e554d6",
+          "core": "c1",
+          "interpretation": "二つの集団の一人一人を含める",
+          "gloss": "どの～も",
+          "status": "verified"
+        },
+        {
+          "key": "extra/every bit as",
+          "fingerprint": "fa3cc198fdd919dae9b6b2b0c781bcd4abc572aa8c3444471299a84bc2a4b1c7",
+          "core": "c1",
+          "interpretation": "ごく小さな差もないほど等しい",
+          "gloss": "全く同じくらい",
+          "status": "verified"
+        },
+        {
+          "key": "extra/every few",
+          "fingerprint": "f281f832b9e503d2f7f92e037f09843162bd8e376d107fd82ee55e88cbdcf883",
+          "core": "c1",
+          "interpretation": "数歩をひとまとまりにして繰り返す",
+          "gloss": "数歩ごとに",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}
