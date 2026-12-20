@@ -196,10 +196,10 @@
       "examples": [
         {
           "key": "mw/1/vt/1/1",
-          "fingerprint": "486e972ffae7ce1b5e8e5102fd440c8607ddca0aaab0a376cf476f6320cd5012",
+          "fingerprint": "11135a74167985aca81275d0ef585919f2c9a28f92810827996f0b34e03efc15",
           "core": "c1",
-          "interpretation": "施設の決まりで行為を封じる",
-          "gloss": "禁じる",
+          "interpretation": "規則で行為を封じる",
+          "gloss": "禁じている",
           "status": "verified"
         },
         {
@@ -301,9 +301,9 @@
         },
         {
           "key": "mw/2/noun/—/1",
-          "fingerprint": "0a2c23c434ca158227d99eefe69762dbd49eee8193f01f6bbd5e3147286f3f78",
+          "fingerprint": "ee37f42948ebcc93c6b9bb436e24c19b346bdff611b32f82c83e7755411ced1a",
           "core": "c1",
-          "interpretation": "減速して動きがなくなる",
+          "interpretation": "動きが止まった状態に至る",
           "gloss": "停車",
           "status": "verified"
         },
@@ -441,6 +441,14 @@
           "interpretation": "残り時間が質問数を限る",
           "gloss": "時間の制約",
           "status": "verified"
+        },
+        {
+          "key": "extra/under time constraints",
+          "status": "verified",
+          "core": "c1",
+          "gloss": "制約",
+          "interpretation": "使える時間に限りがある",
+          "fingerprint": "b43915f12ec58ab98096d0fed23ebc9e791cee5dd3283cf0d98a650447a5a429"
         }
       ]
     }

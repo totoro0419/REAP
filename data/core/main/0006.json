@@ -120,9 +120,9 @@
         },
         {
           "key": "mw/1/vi/2/1",
-          "fingerprint": "7c4ec992e4a1916b0b4867b87f4b3aa3913d95f5ddd456d281c8080e85239435",
+          "fingerprint": "4c9895d20715fadda1399a38f6f2e28acb211d104dad9f4dc50e2dae9e68e01a",
           "core": "c1",
-          "interpretation": "互いに自分の言い分をぶつける",
+          "interpretation": "互いの言い分をぶつけ合う",
           "gloss": "言い争う",
           "status": "verified"
         },
@@ -297,6 +297,14 @@
           "interpretation": "自分たちの行為だと名乗り出る",
           "gloss": "犯行声明を出す",
           "status": "verified"
+        },
+        {
+          "key": "extra/claim to have done",
+          "status": "verified",
+          "core": "c1",
+          "gloss": "主張する",
+          "interpretation": "過去の出来事を事実だと言い張る",
+          "fingerprint": "d84a413affd5487d944f102481c05ea3cb6fbbfcb508787ffe66f50223b4c967"
         }
       ]
     },
@@ -452,9 +460,9 @@
         },
         {
           "key": "mw/1/vt/5/1",
-          "fingerprint": "328776b0deccbd4faccd7f05b1eb63b476f16886f3879aa6368162c9b322b4fb",
+          "fingerprint": "26bd1ea72c2fc65f577fae69aaededb4a7a9b80a39a1e62e53498b3d65e724b0",
           "core": "c1",
-          "interpretation": "客が使えるように用意する",
+          "interpretation": "利用できる機会を差し出す",
           "gloss": "提供する",
           "status": "verified"
         },
@@ -677,9 +685,9 @@
         },
         {
           "key": "mw/1/vt/1b/1",
-          "fingerprint": "ebaee577aab3cc78a7c8505b365a65b0f234fdb131699385c1917a52b9d2555c",
+          "fingerprint": "09b9bbbb0142d7c8b4d0347e72aef89da39219d37630023331a4db7d017f703f",
           "core": "c1",
-          "interpretation": "実力を認めて人を候補に推す",
+          "interpretation": "実力を認めて人を推す",
           "gloss": "推薦する",
           "status": "verified"
         },
@@ -862,9 +870,9 @@
       "examples": [
         {
           "key": "mw/1/vt/1a/1",
-          "fingerprint": "b78544bf378f8a102c68b50a65035b178ad8371df585fd07c651eae44767486a",
+          "fingerprint": "dfee34432e9d23669d9e1c7c42330bc6e61cfff1d4cb764f41ec0d1c1f9be3ca",
           "core": "c1",
-          "interpretation": "至らない点を責めずに済ませる",
+          "interpretation": "落ち度を責めずに済ませる",
           "gloss": "許す",
           "status": "verified"
         },
@@ -1184,9 +1192,9 @@
       "examples": [
         {
           "key": "mw/1/vt/1a/1",
-          "fingerprint": "358b0a2ef1cd71d2557f78172bdfd29f413b6291572b16975adc9f31a8470a27",
+          "fingerprint": "e693d242d7943bd3bd3f5ca2e48778a7298e30d526c89b73a152a00a0552b8d7",
           "core": "c1",
-          "interpretation": "相手の心によい印象を刻む",
+          "interpretation": "相手の心によい印象を残す",
           "gloss": "好印象を与える",
           "status": "verified"
         },
@@ -1397,6 +1405,14 @@
           "interpretation": "仲裁の結論を記した文書",
           "gloss": "仲裁判断書",
           "status": "verified"
+        },
+        {
+          "key": "extra/award B to A",
+          "status": "verified",
+          "core": "c1",
+          "gloss": "授与する",
+          "interpretation": "審査の結果に基づいて賞を贈る",
+          "fingerprint": "ca348746552e05254400f4c50cd3c3024a12f1015a70ad5a6de9ee89e5894377"
         }
       ]
     },
@@ -1485,6 +1501,14 @@
           "interpretation": "自分の言動の訳を明らかにする",
           "gloss": "釈明する",
           "status": "verified"
+        },
+        {
+          "key": "extra/explain to B that S V",
+          "status": "verified",
+          "core": "c1",
+          "gloss": "説明する",
+          "interpretation": "相手に事情が分かるように話す",
+          "fingerprint": "ff820a37aa943f89434fa3d48b741c10379456ef88c363f76ef43083d7b0974b"
         }
       ]
     },
@@ -1520,9 +1544,9 @@
       "examples": [
         {
           "key": "mw/1/vt/1/1",
-          "fingerprint": "43be126aac7af9be6d4f2a70946a84df1351a6dc5b08ceff0e602f5d4427b15d",
+          "fingerprint": "9809befdf65403af53d4ca4ffeb100289357765683856f95400141dc11dfe667",
           "core": "c1",
-          "interpretation": "言葉で姿が浮かぶようにする",
+          "interpretation": "特徴を言葉で描き出す",
           "gloss": "特徴を説明する",
           "status": "verified"
         },
@@ -2003,6 +2027,22 @@
           "interpretation": "言葉で保証したことを実行する",
           "gloss": "約束を守る",
           "status": "verified"
+        },
+        {
+          "key": "extra/promise A B",
+          "status": "verified",
+          "core": "c1",
+          "gloss": "約束する",
+          "interpretation": "相手に将来の行動を保証する",
+          "fingerprint": "a8ce964c5630bce6bc00d4769acd494e76f32cef7722268c984f778cccab0386"
+        },
+        {
+          "key": "extra/promise to do",
+          "status": "verified",
+          "core": "c1",
+          "gloss": "約束する",
+          "interpretation": "自分がすることを相手に保証する",
+          "fingerprint": "e693834c4c97da5fb43b2a2beaf6f5edda5e305a5e5a80ff26b00791909e0192"
         }
       ]
     }

@@ -28,10 +28,10 @@
       "examples": [
         {
           "key": "mw/1/vt/1/1",
-          "fingerprint": "b240e6b8e038f1a585f480becf12ff3dacbdf5e55f0081c8d6dac71c19563e23",
+          "fingerprint": "88e58dd16e8cf13048a55227da4ae4c904d8b83b8c01639b573e64e21241d377",
           "core": "c1",
-          "interpretation": "地図が正しいと信じきれない",
-          "gloss": "正確さを疑う",
+          "interpretation": "正しいと信じ切れず疑う",
+          "gloss": "疑わしいと思う",
           "status": "verified"
         },
         {
@@ -137,6 +137,14 @@
           "interpretation": "どちらへ進むか決めかねたら",
           "gloss": "判断に迷ったら",
           "status": "verified"
+        },
+        {
+          "key": "extra/do not doubt that S V",
+          "status": "verified",
+          "core": "c1",
+          "gloss": "疑う",
+          "interpretation": "疑いがなく確信している",
+          "fingerprint": "d339b4e43fb4e89292b5eaead541b742198f1f3b044714dac820e31d35b67b4c"
         }
       ]
     },
@@ -271,6 +279,14 @@
           "interpretation": "そう考えても責められない",
           "gloss": "〜と思うのも無理はない",
           "status": "verified"
+        },
+        {
+          "key": "extra/forgive A B",
+          "status": "verified",
+          "core": "c1",
+          "gloss": "許す",
+          "interpretation": "人の落ち度を責めずに済ませる",
+          "fingerprint": "254676d0ba34589c7af02907e1c743c12589e96aa2b4f0847de91b2ba43ff3c3"
         }
       ]
     },
@@ -537,6 +553,14 @@
           "interpretation": "売った品をメーカーに戻す",
           "gloss": "回収した",
           "status": "verified"
+        },
+        {
+          "key": "extra/recall A doing",
+          "status": "verified",
+          "core": "c1",
+          "gloss": "覚えている",
+          "interpretation": "過去の光景を心に呼び戻す",
+          "fingerprint": "a8056ac741138c8f68c0adfc65b8ff42dd3b6cde2876163cb2a78558627ec7af"
         }
       ]
     },
