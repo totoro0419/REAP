@@ -1,0 +1,682 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:219",
+      "headword": "learn",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/learn",
+        "https://www.merriam-webster.com/dictionary/learn"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "学んで身につける",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 leornian",
+                "meaning": "知識を得る"
+              }
+            ],
+            "meaning": "知識を得る"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "新たに知る",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 leornian",
+                "meaning": "知識を得る"
+              }
+            ],
+            "meaning": "知識を得る"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a(1)/1",
+          "fingerprint": "535406d7580d86d0c5e4629a26385ad7c6bc4d18d2003f5fca8fb74e00cc7a03",
+          "core": "c1",
+          "interpretation": "人から基本の技を受け取る",
+          "gloss": "習う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1a(2)/1",
+          "fingerprint": "408b94dadab4eba250d9bde9d8c02794b38fa98a57d1163b0cc9a86ab772b8d5",
+          "core": "c1",
+          "interpretation": "言葉を記憶に定着させる",
+          "gloss": "暗記する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "76560ccc6b175d65ecbdf0a2187bf5fb53b8091a196d4ff612fb761dd56d217c",
+          "core": "c1",
+          "interpretation": "経験から動作を覚える",
+          "gloss": "〜できるようになる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1c/1",
+          "fingerprint": "99025ba1094ab29fbf12df725edc443477f978c4afbb074e6315e46e5a13d209",
+          "core": "c2",
+          "interpretation": "経験を通して事実を悟る",
+          "gloss": "思い知る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "8b8ea22d1604b1eff85a561d077580712c933e910d65b3f552d7380d0ccdf235",
+          "core": "c1",
+          "interpretation": "相手に教訓を与える非標準用法",
+          "gloss": "教えてやる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "0e05629cb9725391e8707eaac54bc8db289d0e4577acf162c0f5eb32b91d9ea9",
+          "core": "c2",
+          "interpretation": "新しい知らせを受け取る",
+          "gloss": "知る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/—/1",
+          "fingerprint": "2b0ae027fcfba4c0efacfd65e11be21079574c98ba0727f8dcd7cd7f59bfa3ea",
+          "core": "c1",
+          "interpretation": "観察を通じて知識を得る",
+          "gloss": "学ぶ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/learn how to",
+          "fingerprint": "84268a5c7e7ec128e757223a6025f4c363c194c366d73b487da2b235ee3ec920",
+          "core": "c1",
+          "interpretation": "手順を自分で再現できるようにする",
+          "gloss": "やり方を習う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/learn about",
+          "fingerprint": "068a3de83884d35c71412e3990cda0f0ee633a6e52c2895e876ac208adaa55e5",
+          "core": "c1",
+          "interpretation": "話題について知識を得る",
+          "gloss": "学ぶ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/learn of",
+          "fingerprint": "fbb4176a673d1863b7ff0bbf27b71e43bcf105040e30c919b458ea866db1c946",
+          "core": "c2",
+          "interpretation": "出来事の知らせに触れる",
+          "gloss": "〜を知る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/learn from mistakes",
+          "fingerprint": "e9d5f95f0bbeb42c2dd1d8f11b065ad5f8c2a86f1004485fbf378d39cdebb4e1",
+          "core": "c1",
+          "interpretation": "失敗から次に役立つことを得る",
+          "gloss": "学び取る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/learn one's lesson",
+          "fingerprint": "621a5229b5f8ba76b1809840c2ea89adb144056e0c117e065354e06f120be447",
+          "core": "c1",
+          "interpretation": "失敗で行動を改める",
+          "gloss": "懲りる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/learn the hard way",
+          "fingerprint": "986d23dc9eb5a725b9fece39998800078851951c4b03bcbe1930da27f432821d",
+          "core": "c1",
+          "interpretation": "苦い経験で必要性を知る",
+          "gloss": "身をもって学ぶ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/learn to live with",
+          "fingerprint": "5341bba962a62e734678eaec1df81eec542052580b8bece077c6a295231c8582",
+          "core": "c1",
+          "interpretation": "不快な状況への対応を覚える",
+          "gloss": "折り合いをつける",
+          "status": "verified"
+        },
+        {
+          "key": "extra/learn ... by doing",
+          "fingerprint": "223b9a8398bcee1ba35f04a6695afd2eea791cde473ae032107aed84e6b00d0c",
+          "core": "c1",
+          "interpretation": "実践を重ねて能力を得る",
+          "gloss": "習得する",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:220",
+      "headword": "level",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/level",
+        "https://www.merriam-webster.com/dictionary/level"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "高さがそろう",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 libra",
+                "meaning": "天秤"
+              },
+              {
+                "form": "-ella",
+                "meaning": "小さいもの"
+              }
+            ],
+            "meaning": "libella（小さな天秤・水準器）"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "尺度上の位置",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 libra",
+                "meaning": "天秤"
+              },
+              {
+                "form": "-ella",
+                "meaning": "小さいもの"
+              }
+            ],
+            "meaning": "libella（小さな天秤・水準器）"
+          },
+          "bridge": "高さを物事の程度に重ねる。"
+        },
+        {
+          "id": "c3",
+          "image": "狙いを定めて向ける",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 libra",
+                "meaning": "天秤"
+              },
+              {
+                "form": "-ella",
+                "meaning": "小さいもの"
+              }
+            ],
+            "meaning": "libella（小さな天秤・水準器）"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "24fd7052655d656e6803398f1502d07d0f47ed39b5162a3dfeebfa44d5293457",
+          "core": "c1",
+          "interpretation": "水平かどうかを調べる器具",
+          "gloss": "水準器",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "72aa6b1573e65fd02b9efce0c43ec226dc47b0f5c5b411379a0b9f5e62b21f35",
+          "core": "c1",
+          "interpretation": "端と端の高さがそろった状態",
+          "gloss": "水平",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3.especially/1",
+          "fingerprint": "26a9cf8d8db506069e6b0f02167176e23a8b9abe3ee74eba161318d7e432d85b",
+          "core": "c1",
+          "interpretation": "つながった水面が同じ高さになる",
+          "gloss": "水位",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4a/1",
+          "fingerprint": "723974d5b71f5ead01dab107c1ff228b1867570d8c7b3e95b000c10b9da0862b",
+          "core": "c2",
+          "interpretation": "高さを測る基準の海面",
+          "gloss": "海面",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4b/1",
+          "fingerprint": "87f3082a81fc859058fa4b3043f4c1f9e2e69761f6a70af85739b259014a79a6",
+          "core": "c1",
+          "interpretation": "傾斜のない一帯",
+          "gloss": "平地",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5/1",
+          "fingerprint": "256004e9acf9835aece970f3c920d034519eb14d07746c4751a557d77d60d312",
+          "core": "c2",
+          "interpretation": "習熟の度合いを段階で捉える",
+          "gloss": "習熟度",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/8/1",
+          "fingerprint": "028ef2b3770e9cbe4aaf30b04902b73b973a709e2a3f81e98f9b6d697514bdda",
+          "core": "c2",
+          "interpretation": "含まれる量を尺度に置く",
+          "gloss": "濃度",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/9/1",
+          "fingerprint": "139a44bfb1dbd9d6c35a3c2d5b9c90d9e1202ce4722c5e55e687f362c321f738",
+          "core": "c2",
+          "interpretation": "音の強さを数値で捉える",
+          "gloss": "音量",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/9.broadly/1",
+          "fingerprint": "f47dd3187f626e7add7d9d3fceaa81ff0c5158bceaadb87da2f245c7c70dc75e",
+          "core": "c2",
+          "interpretation": "能力の高さを指す",
+          "gloss": "程度",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/10/1",
+          "fingerprint": "092611530c4133d146276beac24a4d040d68e6f02b08073066e64939d4b825d9",
+          "core": "c2",
+          "interpretation": "進み具合で区切った一段階",
+          "gloss": "ステージ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1/1",
+          "fingerprint": "a4e6d22f3044aa7f425bfcf2a6a47102bdefd8802bcd9dc7389190c2e4bbec42",
+          "core": "c1",
+          "interpretation": "地面の高低をなくす",
+          "gloss": "ならす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2a/1",
+          "fingerprint": "92eb4f349a32ea4c458c5a9aec34d889cc97ff520953ce13a7e76d7c49ac82a3",
+          "core": "c3",
+          "interpretation": "カメラの狙いを合わせる",
+          "gloss": "向ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2b/1",
+          "fingerprint": "6fda3366cab02ed57e643cfec7cc700ee077bace5c01133351d9bba7f6edf280",
+          "core": "c3",
+          "interpretation": "非難の矛先を人に向ける",
+          "gloss": "非難を浴びせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3/1",
+          "fingerprint": "7c88bf688468895a0378de486282f76f0e180856f63c36d74cbc05777168e405",
+          "core": "c1",
+          "interpretation": "双方の点差をなくす",
+          "gloss": "同点にする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/4a/1",
+          "fingerprint": "c9e2ce698fa6b2b7f36971b2f6ffbcc1400579b8858d7d003a229dcf5a890141",
+          "core": "c1",
+          "interpretation": "建物を地面の高さまで崩す",
+          "gloss": "倒壊させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/4b/1",
+          "fingerprint": "9e0d0daa042e7b417235c98a30449385e57ca21550279e91dd33e473bec6deda",
+          "core": "c1",
+          "interpretation": "人を地面に倒す",
+          "gloss": "なぎ倒す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/5/1",
+          "fingerprint": "77de846d693c7e3bd8d5830638b37429b1079f354bcbf137d130f6e47c2910d4",
+          "core": "c1",
+          "interpretation": "濃淡のむらをなくす",
+          "gloss": "均一にする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1/1",
+          "fingerprint": "53edea201bbcd1fc7d35e5b6824939331d513871078fb7ce295cff74edfa54cd",
+          "core": "c1",
+          "interpretation": "上り坂が水平に変わる",
+          "gloss": "平らになる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/3/1",
+          "fingerprint": "fdad9f722bdfea417042aff7c8224369058a4924b2a5e5eaadb6ff0ae9d24629",
+          "core": "c1",
+          "interpretation": "低い側を引き上げてそろえる",
+          "gloss": "底上げする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/4/1",
+          "fingerprint": "5c54003b2b71fd98e821d6dbcaf9ac0d89a9fb600faf0b2b228677bf378bf446",
+          "core": "c1",
+          "interpretation": "包み隠さず話す慣用表現",
+          "gloss": "率直に言う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/1a/1",
+          "fingerprint": "cc2aef878e38b2716ee95819aa3620fde966b9c1e94e4aa71ebf3c0458c8f65a",
+          "core": "c1",
+          "interpretation": "高さにむらのない",
+          "gloss": "平らな",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/1b/1",
+          "fingerprint": "2993e609eeba7db3fa52f4b246ef0e9189fe8b522fb66dbccba93b0f7ba0d4d0",
+          "core": "c1",
+          "interpretation": "左右に傾かないように",
+          "gloss": "水平に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/2a/1",
+          "fingerprint": "e0ff9149492a18471aa19c961cc794879462ae6948628d4a38633e5c441f927a",
+          "core": "c1",
+          "interpretation": "道の上下がない",
+          "gloss": "平坦な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/2b/1",
+          "fingerprint": "ac2348b92867284dc12a0c27c4c203310b755d872f9e4d8578c5253987f009f9",
+          "core": "c1",
+          "interpretation": "二人の進み具合がそろう",
+          "gloss": "横並びの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/2c/1",
+          "fingerprint": "ad9c5c3e2a90d2f96c0892783344fea46599f61548362df522decb026fe7c735",
+          "core": "c1",
+          "interpretation": "日々の起伏が少ない",
+          "gloss": "安定した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/2d(1)/1",
+          "fingerprint": "c8f442dabd482805dd255c457a928839d8dbf2e2b38c4a8874aa61a4a20ff546",
+          "core": "c1",
+          "interpretation": "視線をそらさずまっすぐな",
+          "gloss": "まっすぐな",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/2d(2)/1",
+          "fingerprint": "bfbf779e879ea90f96f9f9ea1a78167a3fe21c4f30054723219a6a79ba6e2869",
+          "core": "c1",
+          "interpretation": "感情で声の調子を変えない",
+          "gloss": "平静な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/3/1",
+          "fingerprint": "2559c97752e5a984f9a32696f2eb385058d606e38c4963a3fafbf123d83f7d39",
+          "core": "c1",
+          "interpretation": "判断が一方に傾かない",
+          "gloss": "冷静な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/4/1",
+          "fingerprint": "5244ac9f5ab02e5f68079691ba8a767db27ca93a6495d1aca9451579c25e5bfa",
+          "core": "c1",
+          "interpretation": "強勢に強弱の差がない",
+          "gloss": "均等な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/6/1",
+          "fingerprint": "ff4d9b278bd454af78b50890d4278e5bf85c643cf71e0f849b039dbdbc8a2fa0",
+          "core": "c2",
+          "interpretation": "大学で扱う難度に相当する",
+          "gloss": "大学水準の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/7/1",
+          "fingerprint": "282300f496f8e28308955d269bc74ec74e1f9c61114c1cbe12ed0681eb0c8525",
+          "core": "c1",
+          "interpretation": "支払額に差をつけない",
+          "gloss": "均等な",
+          "status": "verified"
+        },
+        {
+          "key": "extra/level with in height",
+          "fingerprint": "0159e625e731e89d0a9d26216e38063b7641ba6a026f395358d3690663830a39",
+          "core": "c1",
+          "interpretation": "目と同じ高さにそろう",
+          "gloss": "同じ高さで",
+          "status": "verified"
+        },
+        {
+          "key": "extra/level off in quantity",
+          "fingerprint": "729fb0cd5ff83cfad318d4890e73e7d667a9f3486da1cdcbef295c4c4aa6af53",
+          "core": "c1",
+          "interpretation": "数値の上昇が止まる",
+          "gloss": "横ばいになる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/a level playing field",
+          "fingerprint": "a296ca95b80a26586d17113edbedd2350633a68525e3529eef1b44ba20caa0bb",
+          "core": "c1",
+          "interpretation": "競争の条件に差をつけない",
+          "gloss": "公平な条件",
+          "status": "verified"
+        },
+        {
+          "key": "extra/do one's level best",
+          "fingerprint": "f3b85d42ca9212974032f7ee2a548ba11fe39c8c2174e13a6bb01022eb6b1459",
+          "core": "c1",
+          "interpretation": "持てる力を尽くす強調表現",
+          "gloss": "最善",
+          "status": "verified"
+        },
+        {
+          "key": "extra/on the level",
+          "fingerprint": "629cd6421fefaf32fd07e571b89a08ed9d2cfaddb91ec14fbdeaba9da7173e5d",
+          "core": "c1",
+          "interpretation": "不正やごまかしがない",
+          "gloss": "信用できる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/level up",
+          "fingerprint": "7ceba7d969af8ea82dd982abacfe6729350050114134b109919fa613d638517d",
+          "core": "c2",
+          "interpretation": "今より上の段階に進む",
+          "gloss": "レベルが上がる",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:221",
+      "headword": "person",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/person",
+        "https://www.merriam-webster.com/dictionary/person"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "一人の人間",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 persōna",
+                "meaning": "人物・役柄"
+              }
+            ],
+            "meaning": "人物・役柄"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "独立した主体",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 persōna",
+                "meaning": "人物・役柄"
+              }
+            ],
+            "meaning": "人物・役柄"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "d9769a89a0446eb377c45be2b4eab36f74f4abcdf8b446346bb2dc55b8db18ce",
+          "core": "c1",
+          "interpretation": "個人を一人ずつ数える",
+          "gloss": "人",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "cbee0394fd574ca18ea332fde012083f2d5a8483b2fe9c9fbf8a3059e8940dcf",
+          "core": "c1",
+          "interpretation": "生活の型で人を特徴づける",
+          "gloss": "〜型の人",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c/1",
+          "fingerprint": "008ceff2bdb1506cd7c540bde6690100b92b0a2250278b85e939c792528aeb1b",
+          "core": "c2",
+          "interpretation": "他人に流されず自分で決める人",
+          "gloss": "自立した人",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "9064f2d4096fb2df88d53afd807922740b77553db9a34bf8e699ec0f105f8f12",
+          "core": "c1",
+          "interpretation": "人の体そのものを指す",
+          "gloss": "身につけて",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "3af14205401d6bf12e3782bb84781f1fca22a71f7ac83e25b68dc4f39c5eb86e",
+          "core": "c2",
+          "interpretation": "権利と義務を持つ主体",
+          "gloss": "法的主体",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "ffb81fb4b69fc299b9c59a1a4d50aded5f221dedab9831b800d79d23569d8db8",
+          "core": "c2",
+          "interpretation": "話し手や聞き手との関係で区別する",
+          "gloss": "人称",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5a/1",
+          "fingerprint": "66db735ac0a5ba038006f581909d1227deef2bafa6cf1c037f39ad55a39d6925",
+          "core": "c2",
+          "interpretation": "三位一体の中で区別される存在",
+          "gloss": "位格",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5b/1",
+          "fingerprint": "e3ea92c3080ddf56724aac242fb34961f793b112775f5afe555cdeeac04c1916",
+          "core": "c2",
+          "interpretation": "二つの本性を持つ一つの主体",
+          "gloss": "位格",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in person",
+          "fingerprint": "b796f2e867de0ae1ca8d28b6c3bf18e1d2111216db89b48def89020665feccb7",
+          "core": "c1",
+          "interpretation": "代理を立てず当人が出向く",
+          "gloss": "本人が直接",
+          "status": "verified"
+        },
+        {
+          "key": "extra/per person",
+          "fingerprint": "f4f24358d143cb43e3faf6d7201dd5ca7e455e5add3d1762d8cb51f68a7bf85a",
+          "core": "c1",
+          "interpretation": "一人を料金の単位にする",
+          "gloss": "一人当たり",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in the person of",
+          "fingerprint": "25a3303a0603eeb3b1ca37cec196ac6279639c820863a2a105238b34b87c8406",
+          "core": "c1",
+          "interpretation": "具体的に誰なのかを示す",
+          "gloss": "〜という人物",
+          "status": "verified"
+        },
+        {
+          "key": "extra/persons in formal notices",
+          "fingerprint": "e3c2ffe5b2f0d5e145dcd052b9c321644d02ca2c09c02f12e4310f1e97af6796",
+          "core": "c1",
+          "interpretation": "人数を正式な表現で示す",
+          "gloss": "名",
+          "status": "verified"
+        },
+        {
+          "key": "extra/person in charge",
+          "fingerprint": "d2d322c5040ad383d62cd299eb4851ec778128a7d7002156b674893dd530d88d",
+          "core": "c1",
+          "interpretation": "責任を負う人を特定する",
+          "gloss": "担当者",
+          "status": "verified"
+        },
+        {
+          "key": "extra/compound with person",
+          "fingerprint": "c210d71166303639e6122f5c26f056aaa55ba6232aa3ebe469584c307f694319",
+          "core": "c1",
+          "interpretation": "議事を仕切る役の人",
+          "gloss": "議長",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}
