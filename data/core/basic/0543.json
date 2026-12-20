@@ -1,0 +1,795 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:543",
+      "headword": "bus",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/bus",
+        "https://www.merriam-webster.com/dictionary/bus"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "みんなを運ぶ車",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 omnibus",
+                "meaning": "万人のために（後半を短縮形に使用）"
+              }
+            ],
+            "meaning": "万人のために（後半を短縮形に使用）"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "食器を下げる",
+          "origin": {
+            "parts": [
+              {
+                "form": "bus",
+                "meaning": "食器を運ぶ台車（推定）"
+              }
+            ],
+            "meaning": "食器を運ぶ台車（推定）"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "de153202a3fed84966960586464013874a2d0154d25c27b652c46373616e877c",
+          "core": "c1",
+          "interpretation": "多くの客が一緒に乗る車",
+          "gloss": "バス",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "80e42c8d8908a6fd1675c3dc3d302d39867db92cb0da9775db45baf072726fab",
+          "core": "c1",
+          "interpretation": "家族を乗せる車をくだけて呼ぶ",
+          "gloss": "おんぼろ車",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/1",
+          "fingerprint": "520f5ea24aa7f2fd69b00b1204c56d6005a6aebb3b5bcb8293dccd88153660b3",
+          "core": "c1",
+          "interpretation": "複数の機器が共用する情報の通り道",
+          "gloss": "バス",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1/1",
+          "fingerprint": "ae8144d9c5efd6ee881634d4d620d542619e0edf51328c30531d8b69379a4e3a",
+          "core": "c1",
+          "interpretation": "乗り合いの車で移動する",
+          "gloss": "バスで行く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/2/1",
+          "fingerprint": "b621692b62db0eec0cb013dcae4063e11aa69df353a002c217ff77652eceeacd",
+          "core": "c2",
+          "interpretation": "食事の後片づけを仕事にする",
+          "gloss": "給仕の補助をする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1/1",
+          "fingerprint": "a50295ae196b5a97ad94aefa999c9560f39a856bc3b2f5ae3e3379e9bb7e7310",
+          "core": "c1",
+          "interpretation": "多くの人をまとめて車で送る",
+          "gloss": "バスで運ぶ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2a/1",
+          "fingerprint": "efc8a4e3be775de116aa8dc21c26f7594f22a07debedc779191ba111ab8a246c",
+          "core": "c2",
+          "interpretation": "使い終えた皿を席から運び去る",
+          "gloss": "食器を片づける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2b/1",
+          "fingerprint": "94414a1ca30ffe59d6f9f2d448f961d2b5553279bde51d08f75857d54bc1fa22",
+          "core": "c2",
+          "interpretation": "次の客のため卓上を片づける",
+          "gloss": "テーブルを片づける",
+          "status": "verified"
+        },
+        {
+          "key": "extra/by bus",
+          "fingerprint": "1a4cbe45d5fa22e3eacdd7844a4780dd04cbebf14408ba2b5eaad4414cc9072b",
+          "core": "c1",
+          "interpretation": "移動手段として乗り合いの車を使う",
+          "gloss": "バスで",
+          "status": "verified"
+        },
+        {
+          "key": "extra/get on / off the bus",
+          "fingerprint": "5cd75f1729b9f89f9e0e99ef45c6add8c15915e14646a0112b1e5faff9af3a18",
+          "core": "c1",
+          "interpretation": "人を運ぶ車に乗り込む",
+          "gloss": "バス",
+          "status": "verified"
+        },
+        {
+          "key": "extra/miss the bus",
+          "fingerprint": "3a6b33747885cdbc487233871f04e1ada40751b1e5b6d17d777a6a13f2bc2c75",
+          "core": "c1",
+          "interpretation": "発車に間に合わず乗る機会を逃す",
+          "gloss": "バスに乗り遅れる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/throw someone under the bus",
+          "fingerprint": "5573b0e6aeedc21c91e9665c22d0898f8f5447faf232923ccc5099d63df14a4c",
+          "core": "c1",
+          "interpretation": "自分を守るため仲間を犠牲にする慣用句",
+          "gloss": "仲間を見捨てる",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:544",
+      "headword": "treatment",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/treatment",
+        "https://www.merriam-webster.com/dictionary/treatment"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "相手への接し方",
+          "origin": {
+            "parts": [
+              {
+                "form": "treat",
+                "meaning": "扱う"
+              },
+              {
+                "form": "-ment",
+                "meaning": "行為・結果"
+              }
+            ],
+            "meaning": "扱うこと"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "68574f4a1c60e0da9cd7be945ba8b426e6e0d985837d13197f43fcaccb8a3d64",
+          "core": "c1",
+          "interpretation": "人に与える条件や待遇",
+          "gloss": "扱い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "f17a54ed008f26778d2b7cfc0739baf0d9e001f8fddaf4db6f9909328d46a0e8",
+          "core": "c1",
+          "interpretation": "題材をどの程度どう取り上げるか",
+          "gloss": "取り扱い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c/1",
+          "fingerprint": "98c5354648bf8a0203da1ec559f4534000b50a8ec4c13d852211a838574fa1bc",
+          "core": "c1",
+          "interpretation": "けがの状態に合わせて手を施す",
+          "gloss": "手当て",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c.also/1",
+          "fingerprint": "f13ce795e66ac1d8ccb8db3fb8546bbce13db8bad8f4a91f3f3c938425d28390",
+          "core": "c1",
+          "interpretation": "治療の一回分を区切る",
+          "gloss": "治療",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1d/1",
+          "fingerprint": "4c04cd8202bc817c93fde2d0304b5e1cfe1b9442637702b0d82108da204cc3fb",
+          "core": "c1",
+          "interpretation": "材料に熱を加えて性質を変える",
+          "gloss": "熱処理",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "4dda39a37d9f380cf3333c5c655ade81529980345f27b976621ebb5b518668c9",
+          "core": "c1",
+          "interpretation": "病気への対処の仕方を比べる",
+          "gloss": "治療法",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "ed90bb94146f73637575a4e9dfa79a48337e9728cf9ab727c8a025115d97a56c",
+          "core": "c1",
+          "interpretation": "表面に手を加えて機能を持たせる",
+          "gloss": "加工",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "d968897b05c4ece78104015e9cdc9c128aca1db7e211aee26ea1e625edda890d",
+          "core": "c1",
+          "interpretation": "できる限りのサービスを尽くす",
+          "gloss": "至れり尽くせりの待遇",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/1",
+          "fingerprint": "a987a787f70fb474ae80acc5ad0591fd7d5d589459cb42c608f7b680b382f039",
+          "core": "c1",
+          "interpretation": "貴賓のように丁重に迎える",
+          "gloss": "特別待遇",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3c/1",
+          "fingerprint": "ff8a93a933ff9d9a33e7db42c9585de4d56074139b2bf4a6d7c9a1ffeb0e800d",
+          "core": "c1",
+          "interpretation": "相手にわざと厳しい仕打ちをする",
+          "gloss": "ひどい扱い",
+          "status": "verified"
+        },
+        {
+          "key": "extra/undergo treatment for",
+          "fingerprint": "6f0d6055350e0ec5eb997ef94a36bc218de895db4bc36a2e6d51a4de46b1069b",
+          "core": "c1",
+          "interpretation": "治すため専門家の手を受ける",
+          "gloss": "治療",
+          "status": "verified"
+        },
+        {
+          "key": "extra/preferential treatment",
+          "fingerprint": "7ba499f238193c6cb3f667b6dfd52302e19cc0930ed26e54d9d442fcfa745815",
+          "core": "c1",
+          "interpretation": "特定の人だけ条件をよくする",
+          "gloss": "優遇",
+          "status": "verified"
+        },
+        {
+          "key": "extra/give someone the silent treatment",
+          "fingerprint": "c8c05b347e6bde3cd52027d73b3ed1dd3b8ac625d409859fd6f4f311b13da44a",
+          "core": "c1",
+          "interpretation": "口をきかない態度で不満を伝える",
+          "gloss": "無視",
+          "status": "verified"
+        },
+        {
+          "key": "extra/water treatment plant",
+          "fingerprint": "b77a80e47b1d0507c10e0275c0273c74971ef92df30845f4aa313c8873dff6da",
+          "core": "c1",
+          "interpretation": "水を使える状態に整える工程",
+          "gloss": "処理",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:545",
+      "headword": "yourself",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/yourself",
+        "https://www.merriam-webster.com/dictionary/yourself"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "あなた本人に戻す",
+          "origin": {
+            "parts": [
+              {
+                "form": "your",
+                "meaning": "あなたの"
+              },
+              {
+                "form": "self",
+                "meaning": "自身"
+              }
+            ],
+            "meaning": "あなた自身"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/pronoun/1a/1",
+          "fingerprint": "4531baca865e77e87083a0bc532d9916425afb1fe20a2f32f5e4056849ff3777",
+          "core": "c1",
+          "interpretation": "見る相手が自分の姿になる",
+          "gloss": "自分の姿",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/pronoun/1b/1",
+          "fingerprint": "aea9976c9646666da9adef4161b28c47ad89e2506905282e21a9dc697beb07d1",
+          "core": "c1",
+          "interpretation": "普段の本人らしさに近づく",
+          "gloss": "いつものあなた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/pronoun/2/1",
+          "fingerprint": "3cac5635fc7fe5d3c1a1f2539768740b9c1074f5682ebecd2472faa9a3021aa4",
+          "core": "c1",
+          "interpretation": "判断する人と対象が同じ人",
+          "gloss": "自分自身を",
+          "status": "verified"
+        },
+        {
+          "key": "extra/主語の強調",
+          "fingerprint": "a7d12dc72916c2864af2dbd0364c3892eace40b25ad2e88dd29c8d1ac492e8fd",
+          "core": "c1",
+          "interpretation": "他でもない発言者本人を強調する",
+          "gloss": "あなた自身",
+          "status": "verified"
+        },
+        {
+          "key": "extra/文末で強調",
+          "fingerprint": "46347bf715b5c22ad1f7a0265ba572b3657b8fd0d232552ed4b6428c55cc660a",
+          "core": "c1",
+          "interpretation": "他人に任せず本人の手で行う",
+          "gloss": "自分で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/独立した補足",
+          "fingerprint": "9eca8d6bfb2ba88583f6c48e0a665d1ca4bfa23ec5587f9671477f1a5c80dea2",
+          "core": "c1",
+          "interpretation": "相手もその立場だと念を押す",
+          "gloss": "あなた自身も",
+          "status": "verified"
+        },
+        {
+          "key": "extra/by yourself（単独）",
+          "fingerprint": "938cd55e438dda1051656f8109588a8795c5a84f4d1b9b169a7f820d8a63d2ef",
+          "core": "c1",
+          "interpretation": "同居人がおらず本人だけで暮らす",
+          "gloss": "一人で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/by yourself（自力）",
+          "fingerprint": "4436618822653cabcfa95be278773a207da5c092efe47e7346efdb0d9390be69",
+          "core": "c1",
+          "interpretation": "ほかの人の力を借りない",
+          "gloss": "自力で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/for yourself",
+          "fingerprint": "7101d0321527d32d22cd3aeff3e324a93e602fcfdbe5380388ae5b551172f794",
+          "core": "c1",
+          "interpretation": "他人の判断を介さず確かめる",
+          "gloss": "自分の目で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/help yourself to",
+          "fingerprint": "85b81e33b34ef3e39cc66ef1ea2dd3bd82d80244a62494606d7c40e8ff023d0d",
+          "core": "c1",
+          "interpretation": "自分の分は自分で自由に取る",
+          "gloss": "ご自由にどうぞ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/make yourself at home",
+          "fingerprint": "1f3dbefefdd117b614fb263d5897c979157903374cd88d3188ea318858f77244",
+          "core": "c1",
+          "interpretation": "自分の家のように楽な状態にする",
+          "gloss": "くつろぐ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/behave yourself",
+          "fingerprint": "dc9719850741d0edaf8de8d9a8d3f1ecb691cf5b46ca1a785599d86846ac1e67",
+          "core": "c1",
+          "interpretation": "自分の振る舞いを自分で律する",
+          "gloss": "行儀よくする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be yourself",
+          "fingerprint": "0e474dfdd6253baf4c2b4cc61e3cb735118a3589ac3433c926229f389eb44a88",
+          "core": "c1",
+          "interpretation": "飾らず本来の自分でいる",
+          "gloss": "自分らしくいる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/keep ... to yourself",
+          "fingerprint": "8cdf5a439c0f7d9987b5b04ef4c9d49d6df9ca0abcf7a848d6a76ce245155486",
+          "core": "c1",
+          "interpretation": "情報を自分の内にとどめる",
+          "gloss": "内緒にする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/enjoy yourself",
+          "fingerprint": "31890aa4db5c6c02ba5ea0f13ac0abbb9e32ec4b0d247b6aed246cae933d0daf",
+          "core": "c1",
+          "interpretation": "自分がその場を満喫する",
+          "gloss": "楽しく過ごす",
+          "status": "verified"
+        },
+        {
+          "key": "extra/make yourself understood",
+          "fingerprint": "4ea541f325a82203b81e38b475a415948d63b59a94fd07795d6abf40093a78a3",
+          "core": "c1",
+          "interpretation": "自分の言いたいことが相手に伝わる",
+          "gloss": "意思を通じさせる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/ask yourself whether",
+          "fingerprint": "e097ec56896fb61aec8dde9be5a0d93d31b7bf6b2aee9dff353c8cd04b3b9c1d",
+          "core": "c1",
+          "interpretation": "問いを自分に向けて考える",
+          "gloss": "自問する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/find yourself doing",
+          "fingerprint": "5f014b19df8fcc7e7b1f16fda0b7e378e0f40b322e524f116c92c30a0ce49b90",
+          "core": "c1",
+          "interpretation": "自分がその状態にあると気づく",
+          "gloss": "ふと気づく",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:546",
+      "headword": "village",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/village",
+        "https://www.merriam-webster.com/dictionary/village"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "家々が集まる村",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 villa",
+                "meaning": "農場（古フランス語ではville）"
+              },
+              {
+                "form": "-age",
+                "meaning": "まとまり"
+              }
+            ],
+            "meaning": "農家の集まり"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "f6ee6bdc28fcd6e279bd2872798707a8844bbfbba58eeb593a15238c98fa11be",
+          "core": "c1",
+          "interpretation": "家や施設がまとまる小さな町",
+          "gloss": "村",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "6310b98ae1dccb595b4d2234787fe5dbf457909eabf5ad786a5ce3a5f69db0d1",
+          "core": "c1",
+          "interpretation": "自治を行う行政の単位",
+          "gloss": "村",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "9309de3db02cfe62386d52ed0e26a6b177c06a67f4e52d0f90574edeb3222fcb",
+          "core": "c1",
+          "interpretation": "一緒に暮らす住民全体",
+          "gloss": "村中",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "ec20e583452afddc3952f3fc276b32aaa924b03fb714c79a17b0acc76a8a07a9",
+          "core": "c1",
+          "interpretation": "動物の巣の集まりを集落にたとえる",
+          "gloss": "巣穴の集落",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "6ca02cf4ce9b739547b5c66a8d31e22c5ab7fda7486758339c559b46842df2e1",
+          "core": "c1",
+          "interpretation": "村として区切られた土地の",
+          "gloss": "村の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/fishing village",
+          "fingerprint": "82156df0a9753d34b9cdb4a6e1560903f5d976b756611425a2fc42c9d05ced09",
+          "core": "c1",
+          "interpretation": "漁で暮らす家々が集まる",
+          "gloss": "漁村",
+          "status": "verified"
+        },
+        {
+          "key": "extra/village hall",
+          "fingerprint": "17f94cb7626453d2e12e84ac27d6c41d65f9182fab2a22764d3cc7ffe2a27b45",
+          "core": "c1",
+          "interpretation": "村の住民が集まって話し合う建物",
+          "gloss": "村の集会所",
+          "status": "verified"
+        },
+        {
+          "key": "extra/it takes a village",
+          "fingerprint": "4ada656a824b0f4af6500d00ba3169628853fdd00a63fe510cb8f9592d59bf3f",
+          "core": "c1",
+          "interpretation": "子を囲んで支える地域の人々",
+          "gloss": "地域ぐるみの協力",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:547",
+      "headword": "brother",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/brother",
+        "https://www.merriam-webster.com/dictionary/brother"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "兄弟のつながり",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 brōþor",
+                "meaning": "兄・弟"
+              }
+            ],
+            "meaning": "兄・弟"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "ec16c5ab26c266671e26f6d6e4e45fe90da95dbdd5ef386fcdf2264d8925444a",
+          "core": "c1",
+          "interpretation": "親を同じくする男性のきょうだい",
+          "gloss": "兄弟",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "bd00ee6428a311e30589034c4fc77e5e3a337a4b7a22756e5c223a828fe25183",
+          "core": "c1",
+          "interpretation": "長く支え合って家族同然になる",
+          "gloss": "兄弟同然の仲間",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "7015a3729d7731ac8244585c2e5a402046624018c325c3a043ce17e495cd85c4",
+          "core": "c1",
+          "interpretation": "同じ信仰を持つ男性を呼ぶ敬称",
+          "gloss": "兄弟",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "af315188a13cb39cf68a7afa141c4d37b27355bf556b81769c1637f7c57259e1",
+          "core": "c1",
+          "interpretation": "同じ系統に属する製品を家族に見立てる",
+          "gloss": "兄弟機",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5a/1",
+          "fingerprint": "0a2cf39cd5824344941645811c7d4f74123466f7b14b02a0861502c69843894b",
+          "core": "c1",
+          "interpretation": "血縁のある男性に範囲を広げる",
+          "gloss": "同族の者",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5b/1",
+          "fingerprint": "58ad4c3e1c03425dd7e0461edaa214abfe1ec63296fb6cfed4803c2b6251d078",
+          "core": "c1",
+          "interpretation": "同じ故郷を持つ人への連帯を込める",
+          "gloss": "同胞",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5b.especially/1",
+          "fingerprint": "c61515d6397fa15b74f19c54399c888ad35014cada570f9204a11d4a21eb5600",
+          "core": "c1",
+          "interpretation": "共通の出自を持つ仲間に親しみを込める",
+          "gloss": "同胞",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6a/1",
+          "fingerprint": "5c97fb6fe18170f1be80f08d776f6a59c07e8a82ba9e97f3f55ef1efed682167",
+          "core": "c1",
+          "interpretation": "男性修道者の名前に添える",
+          "gloss": "修道士",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6b/1",
+          "fingerprint": "8a7b8118d1032a32b91f96ed89960e0c2d4d5cbb01161a2413321b5a54c8f402",
+          "core": "c1",
+          "interpretation": "司祭職に就かず共同体に仕える男性",
+          "gloss": "助修士",
+          "status": "verified"
+        },
+        {
+          "key": "extra/older / younger brother",
+          "fingerprint": "ba8e7b04a4886bae4bb9d9e2caca2ae12c1271b647041634900286d906cfa371",
+          "core": "c1",
+          "interpretation": "自分との年齢の上下で区別する",
+          "gloss": "兄・弟",
+          "status": "verified"
+        },
+        {
+          "key": "extra/brother-in-law",
+          "fingerprint": "286d59d9bb38c7690ca194059e64287a4fb0622be7d64dfe033f31b189147960",
+          "core": "c1",
+          "interpretation": "結婚によってきょうだいになる男性",
+          "gloss": "義兄弟",
+          "status": "verified"
+        },
+        {
+          "key": "extra/brethren",
+          "fingerprint": "cf85a9fdb9b5c9f33c79fc0619fa77b2ef0cf3c3e1f50cb7dc626ec3fa803f4b",
+          "core": "c1",
+          "interpretation": "信仰を共にする人を改まって呼ぶ",
+          "gloss": "信徒仲間",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:548",
+      "headword": "investment",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/investment",
+        "https://www.merriam-webster.com/dictionary/investment"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "先を見込んで注ぐ",
+          "origin": {
+            "parts": [
+              {
+                "form": "invest",
+                "meaning": "資本を投じる"
+              },
+              {
+                "form": "-ment",
+                "meaning": "行為・結果"
+              }
+            ],
+            "meaning": "資源を投じること"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "周りから包む",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 in-",
+                "meaning": "中に"
+              },
+              {
+                "form": "vest",
+                "meaning": "衣を着せる"
+              },
+              {
+                "form": "-ment",
+                "meaning": "行為"
+              }
+            ],
+            "meaning": "衣で包むこと"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/—/1",
+          "fingerprint": "e695ea70d354952aeb487bee81816f5e00fec75f5f953618a1984354d79ef86f",
+          "core": "c1",
+          "interpretation": "将来の利用のため資金を入れる",
+          "gloss": "投資",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/—.also/1",
+          "fingerprint": "14e69868224f1b3ab056dba51338674117aec859bf091ba51cec4b0fd348e155",
+          "core": "c1",
+          "interpretation": "最初に注ぎ込んだ金額",
+          "gloss": "投資額",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "c986c08857d5582334bc5802e08111823ebe57c3e4fa4edfb6181865547d0c53",
+          "core": "c2",
+          "interpretation": "官服を着せるように職権を授ける",
+          "gloss": "権限の授与",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "149a7f6776226622f7a3f60cfeb3cb9849bd64360751047ec4271497de0fb8b8",
+          "core": "c2",
+          "interpretation": "軍が街の周りを取り囲む",
+          "gloss": "包囲",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3a/1",
+          "fingerprint": "0f1d12976ea67d5c63b221ad889cc50be95090e5b06a552f6029bbcaf982483f",
+          "core": "c2",
+          "interpretation": "器官の外側を包む薄い層",
+          "gloss": "被膜",
+          "status": "verified"
+        },
+        {
+          "key": "extra/an investment of time",
+          "fingerprint": "c442ce755810050aa2878dc599f51ade60f99117e800b7a8fdbbf35856cedcdf",
+          "core": "c1",
+          "interpretation": "後で力になるよう時間を使う",
+          "gloss": "時間をかけること",
+          "status": "verified"
+        },
+        {
+          "key": "extra/an investment in the future",
+          "fingerprint": "49182cf811ffff96914dc8344cb78948b909f15e54a33d2b155f9f48fa6c87ab",
+          "core": "c1",
+          "interpretation": "後の世代に役立つものを今つくる",
+          "gloss": "将来への投資",
+          "status": "verified"
+        },
+        {
+          "key": "extra/return on investment",
+          "fingerprint": "91be2fa562e0a888f682561fac3c052d8cc569314903e3d245b5d8689b70afaa",
+          "core": "c1",
+          "interpretation": "投じた資金に対して得られた成果",
+          "gloss": "投資収益",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}
