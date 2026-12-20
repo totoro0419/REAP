@@ -206,7 +206,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "何かが置かれた所",
+          "image": "周囲との関係で決まる位置",
           "origin": {
             "parts": [
               {
@@ -220,25 +220,7 @@
             ],
             "meaning": "位置づけ"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "周りを含めた状態",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 situāre",
-                "meaning": "位置を定める"
-              },
-              {
-                "form": "-tion",
-                "meaning": "こと"
-              }
-            ],
-            "meaning": "位置づけ"
-          },
-          "bridge": "場所からそこに伴う条件へ。"
+          "bridge": "どこに置かれているかを、その場を取り巻く条件まで含めて考える。"
         }
       ],
       "examples": [
@@ -277,15 +259,15 @@
         {
           "key": "mw/1/noun/4/1",
           "fingerprint": "76e1c15b2d1f3968d6865f0f7846813b8c052b14a8a0653138e5d92cb73f400f",
-          "core": "c2",
-          "interpretation": "お金に関わる条件をまとめる",
+          "core": "c1",
+          "interpretation": "お金の面で置かれた条件",
           "gloss": "経済状態",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/5a/1",
           "fingerprint": "c1dae6dac291345bbdbbeebb5817eaa46e48372120de7893ae367dc5a06e23aa",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "周りで起きていることをまとめる",
           "gloss": "状況",
           "status": "verified"
@@ -293,15 +275,15 @@
         {
           "key": "mw/1/noun/5b/1",
           "fingerprint": "96ed9a599afb29abd2008f141ef84d8f4fd1382c03f4d379923194a03dc0e34d",
-          "core": "c2",
-          "interpretation": "対処を要する事態を控えめに示す",
+          "core": "c1",
+          "interpretation": "対処の要る状況にいるとほのめかす",
           "gloss": "厄介なこと",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/5c/1",
           "fingerprint": "261eb8e62ddf6df1493c160097cecdf0ae4ba80fb88de6f08e52c03b56999739",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "登場人物の組み合わせで生じる場面",
           "gloss": "場面設定",
           "status": "verified"
@@ -309,7 +291,7 @@
         {
           "key": "extra/find oneself in a situation",
           "fingerprint": "6cccbf01d09568e6b67aa0d84bb6656c6c76255a25b3b6f2a0e3656732057b5e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "選択を迫る条件の中にいる",
           "gloss": "立場",
           "status": "verified"
@@ -317,7 +299,7 @@
         {
           "key": "extra/deal with a situation",
           "fingerprint": "d122e82904bba2d661bd18f78a863f99a2ba0d44a8779c37846fc727dd64bf14",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "目の前で対処すべき事柄",
           "gloss": "事態",
           "status": "verified"
@@ -325,7 +307,7 @@
         {
           "key": "extra/in this situation",
           "fingerprint": "123e9577016f119a90d9eba711f4256128a98b7d70894387f6202872e83f04ae",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "判断の前提となる周囲の条件",
           "gloss": "こういう場合",
           "status": "verified"
@@ -333,7 +315,7 @@
         {
           "key": "extra/make the best of a bad situation",
           "fingerprint": "b27ae81e6acb8eef3bba7337cc7da32da23dd2de9025ac52b4b05e8f4194e59a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "不利な条件の中で最善を探す",
           "gloss": "苦境",
           "status": "verified"
@@ -486,7 +468,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "表面を覆う薄い層",
+          "image": "表面に広がる薄い膜",
           "origin": {
             "parts": [
               {
@@ -496,21 +478,7 @@
             ],
             "meaning": "薄い皮膜"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "像を記録する",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 filmen",
-                "meaning": "薄い皮膜"
-              }
-            ],
-            "meaning": "薄い皮膜"
-          },
-          "bridge": "感光する薄膜から映像や作品へ。"
+          "bridge": "光に反応する薄い膜に像を残す。その材料から、撮る行為や撮った作品にも目を移せる。"
         }
       ],
       "examples": [
@@ -557,24 +525,24 @@
         {
           "key": "mw/1/noun/3b(2)/1",
           "fingerprint": "cd6a932f30b3341d56cddaa2fcec08dd5ccb3bf8cb0b4a1ce0d1dac32755e47a",
-          "core": "c2",
-          "interpretation": "光に反応して像を残す材料",
+          "core": "c1",
+          "interpretation": "光に反応する薄膜に像を残す材料",
           "gloss": "フィルム",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/4a/1",
           "fingerprint": "283e35c113012142ca7168d524d4f0257be0edbce08af82c75035c109412f5b5",
-          "core": "c2",
-          "interpretation": "映像で物語を伝える作品",
+          "core": "c1",
+          "interpretation": "記録した映像で物語を伝える作品",
           "gloss": "映画",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/4b/1",
           "fingerprint": "a31897afd5c2b238726d67d6414c18da8642eb9adc227915a95547a9a3e46fa2",
-          "core": "c2",
-          "interpretation": "作品を制作する分野全体",
+          "core": "c1",
+          "interpretation": "映像作品を作る分野全体",
           "gloss": "映画業界",
           "status": "verified"
         },
@@ -589,8 +557,8 @@
         {
           "key": "mw/2/vt/2/1",
           "fingerprint": "3ae80e2e2d246764e382815ca17ff449656611442768ca7d13e7c6807da207c8",
-          "core": "c2",
-          "interpretation": "動きを映像として残す",
+          "core": "c1",
+          "interpretation": "フィルムに写すように動きを残す",
           "gloss": "撮影する",
           "status": "verified"
         },
@@ -605,7 +573,7 @@
         {
           "key": "mw/2/vi/2/1",
           "fingerprint": "b235b5b98e97e002c9dcec471d6cb80a25828fce14c3f2fc53d05346c1503afa",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "映像を撮る仕事を進める",
           "gloss": "撮影する",
           "status": "verified"
@@ -613,7 +581,7 @@
         {
           "key": "extra/on film",
           "fingerprint": "4c1ee156277affbefc7f3bfb966e585c1748b5da559970535bba56d1722aaf4b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "出来事が映像に残る",
           "gloss": "映像に収めて",
           "status": "verified"
@@ -621,7 +589,7 @@
         {
           "key": "extra/be filmed on location",
           "fingerprint": "7220049b34f67444f4c7e33b3dcd1af17170c5782f77a04e130576f4a651afa0",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "舞台となる場所で映像を撮る",
           "gloss": "ロケ撮影する",
           "status": "verified"
@@ -629,7 +597,7 @@
         {
           "key": "extra/develop film",
           "fingerprint": "e413032b3ee0c71b4bc45ff47561c5f8c8c2e63c8d225b4ae4b8f7c5e8d453c7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "像を現像するための感光材料",
           "gloss": "写真フィルム",
           "status": "verified"
@@ -637,7 +605,7 @@
         {
           "key": "extra/film adaptation",
           "fingerprint": "49cfc91d73bfbd0d46731911794c036790fae9bb74385a3cc7cc24ce81710bf7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "別の表現を映像作品に移す",
           "gloss": "映画化作品",
           "status": "verified"

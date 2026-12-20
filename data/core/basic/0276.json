@@ -495,7 +495,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "個別に分かれた",
+          "image": "一つずつ分けて数えられる",
           "origin": {
             "parts": [
               {
@@ -506,20 +506,6 @@
             "meaning": "分かれた"
           },
           "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "いくつかある",
-          "origin": {
-            "parts": [
-              {
-                "form": "中世ラテン語 separalis",
-                "meaning": "分かれた"
-              }
-            ],
-            "meaning": "分かれた"
-          },
-          "bridge": "別々に数えられる複数のもの。"
         }
       ],
       "examples": [
@@ -550,23 +536,23 @@
         {
           "key": "mw/1/adjective/2a/1",
           "fingerprint": "4df43c4c4f04e4e63d7144da094058b08dbe8e4199e345f1d02b104274c1112f",
-          "core": "c2",
-          "interpretation": "二人以上をまとめて扱う",
+          "core": "c1",
+          "interpretation": "別々の人が複数いることを示す",
           "gloss": "複数の",
           "status": "verified"
         },
         {
           "key": "mw/1/adjective/2b/1",
           "fingerprint": "540d4976985770cbefc6bad5a168cddac6cda92cb2dfc0bc20b2894ae45de7e0",
-          "core": "c2",
-          "interpretation": "特定しない数の候補",
+          "core": "c1",
+          "interpretation": "候補を一つずつ数えられるが数はぼかす",
           "gloss": "何本かの",
           "status": "verified"
         },
         {
           "key": "mw/2/pronoun/—/1",
           "fingerprint": "6a2476bb14b3bd788ea030d4082acdf103728f2df2b98204f1fdf0ba9e5998dc",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "集団のうち数人を取り出す",
           "gloss": "何人か",
           "status": "verified"
@@ -574,7 +560,7 @@
         {
           "key": "extra/several of",
           "fingerprint": "fe4649df1d109860e5d5fa457bff036818aa06bacd066599fef7235b4ef9f98a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "友人全体のうち不特定の人数",
           "gloss": "数人",
           "status": "verified"
@@ -582,7 +568,7 @@
         {
           "key": "extra/several times a",
           "fingerprint": "1019da9c73d3de74b182fb12f6cd567497706f4ede60342fd6c81729d9c73840",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一日の中で複数回繰り返す",
           "gloss": "数回",
           "status": "verified"
@@ -590,7 +576,7 @@
         {
           "key": "extra/several more",
           "fingerprint": "514c6d941c0ede8a380d77545f16dc0af0299936a894be279300a61416c627b4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "今ある数に複数を加える",
           "gloss": "あと何脚か",
           "status": "verified"

@@ -493,7 +493,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "女性の配偶者",
+          "image": "伴侶となる女性",
           "origin": {
             "parts": [
               {
@@ -503,28 +503,14 @@
             ],
             "meaning": "女性・妻"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "女性を指す古い語",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 wīf",
-                "meaning": "女性・妻"
-              }
-            ],
-            "meaning": "女性・妻"
-          },
-          "bridge": ""
+          "bridge": "古くは女性一般を指し、今も複合語や決まり文句にその意味が残る。"
         }
       ],
       "examples": [
         {
           "key": "mw/1/noun/1b/1",
           "fingerprint": "ba84ae365103ad55e5b907fec27241c29b0950e2f3650446d33c7f4c9e2a8dbe",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "職業名に残る女性の呼び方",
           "gloss": "魚売りの女性",
           "status": "verified"
@@ -548,8 +534,8 @@
         {
           "key": "extra/an old wives' tale",
           "fingerprint": "7fef0f1bfe39748a4ad2e24646233960767244c5cd9bc84d2f917d886d3eae27",
-          "core": "c2",
-          "interpretation": "昔から語り継がれた根拠の薄い話",
+          "core": "c1",
+          "interpretation": "昔の女性たちの噂話になぞらえた俗説",
           "gloss": "俗説",
           "status": "verified"
         }
@@ -566,7 +552,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "楽しみで体を動かす",
+          "image": "遊び心で楽しむ",
           "origin": {
             "parts": [
               {
@@ -580,43 +566,7 @@
             ],
             "meaning": "気をそらす"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "遊び半分で扱う",
-          "origin": {
-            "parts": [
-              {
-                "form": "古フランス語 des-",
-                "meaning": "離して"
-              },
-              {
-                "form": "porter",
-                "meaning": "運ぶ"
-              }
-            ],
-            "meaning": "気をそらす"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "目立たせて見せる",
-          "origin": {
-            "parts": [
-              {
-                "form": "古フランス語 des-",
-                "meaning": "離して"
-              },
-              {
-                "form": "porter",
-                "meaning": "運ぶ"
-              }
-            ],
-            "meaning": "気をそらす"
-          },
-          "bridge": ""
+          "bridge": "競技で体を動かすのも、相手をからかうのも遊びの一種。装いを楽しんで人目に触れさせる感覚にもつながる。"
         }
       ],
       "examples": [
@@ -632,7 +582,7 @@
           "key": "mw/1/noun/1a(2)/1",
           "fingerprint": "0c19db6cea8a9aeced24560a7a0fdf0bab35dc3ede716204eb50608b0b952fa7",
           "core": "c1",
-          "interpretation": "決まったやり方で競う種目",
+          "interpretation": "遊びにルールを設けて競う種目",
           "gloss": "競技",
           "status": "verified"
         },
@@ -664,7 +614,7 @@
           "key": "mw/1/noun/2b/1",
           "fingerprint": "1362ea3031ebf75635ada91e3f8cb0d9a76145a4b136622868e8528fbbe4fbad",
           "core": "c1",
-          "interpretation": "勝敗にこだわらず気持ちよく応じる人",
+          "interpretation": "勝負を楽しみ負けても快く応じる人",
           "gloss": "潔い人",
           "status": "verified"
         },
@@ -679,7 +629,7 @@
         {
           "key": "mw/1/noun/3a/1",
           "fingerprint": "0c7749649b3f06d2b8f964847873bfcc3ad1fb00f0cf6730d040fee50411fb8c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "本気を離れて面白半分に言う",
           "gloss": "冗談で",
           "status": "verified"
@@ -687,7 +637,7 @@
         {
           "key": "mw/1/noun/3b/1",
           "fingerprint": "a2360ebd247a182cf586fa8836538ba16dfe99d0b0a51a1ff28cfb69ac0180b1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "他人の特徴を笑いの材料にする",
           "gloss": "からかう",
           "status": "verified"
@@ -695,7 +645,7 @@
         {
           "key": "mw/1/noun/4a/1",
           "fingerprint": "79764186ec0e8ac8d903aca3940ace11d15955958653138ba8d877bf91c58e20",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "力に翻弄されるおもちゃにたとえる",
           "gloss": "もてあそばれるもの",
           "status": "verified"
@@ -703,7 +653,7 @@
         {
           "key": "mw/1/noun/4b/1",
           "fingerprint": "c5f80eea319bcdb19ce0f65c5d0e1a3cc874d32362899ccc2d3881e5c26c43e5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "人々が面白がる対象",
           "gloss": "笑いもの",
           "status": "verified"
@@ -727,8 +677,8 @@
         {
           "key": "mw/3/vt/1/1",
           "fingerprint": "a0a4ec88ad859ae4e4f6d02fed71fa824fc78f58ca48b62b30922ac851f90529",
-          "core": "c3",
-          "interpretation": "目を引く物を身につけて見せる",
+          "core": "c1",
+          "interpretation": "装いを楽しむように目立つ物を身につける",
           "gloss": "着けている",
           "status": "verified"
         },
@@ -751,7 +701,7 @@
         {
           "key": "mw/3/vi/2a/1",
           "fingerprint": "c8b7733c7061903648eaafc023d17e41c58b4f42770063db3be189a0cbf8a641",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "人の感情を遊び道具にする",
           "gloss": "もてあそぶ",
           "status": "verified"
@@ -759,7 +709,7 @@
         {
           "key": "mw/3/vi/2b/1",
           "fingerprint": "a40a5d7d45ea3a703e754e06dafe8a2d292473348086fa941ceecb56cc2595ad",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "本気でない言葉で人をかつぐ",
           "gloss": "からかう",
           "status": "verified"

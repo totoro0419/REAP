@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "熱のない涼しさ",
+          "image": "ほどよく熱が引いた感じ",
           "origin": {
             "parts": [
               {
@@ -466,7 +466,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "見た目よく整う",
+          "image": "基準に見合うだけ整って",
           "origin": {
             "parts": [
               {
@@ -480,43 +480,7 @@
             ],
             "meaning": "美しく・公正に"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "偏りや反則がない",
-          "origin": {
-            "parts": [
-              {
-                "form": "fair",
-                "meaning": "美しい・公正な"
-              },
-              {
-                "form": "-ly",
-                "meaning": "様子"
-              }
-            ],
-            "meaning": "美しく・公正に"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "十分な程度に達する",
-          "origin": {
-            "parts": [
-              {
-                "form": "fair",
-                "meaning": "美しい・公正な"
-              },
-              {
-                "form": "-ly",
-                "meaning": "様子"
-              }
-            ],
-            "meaning": "美しく・公正に"
-          },
-          "bridge": ""
+          "bridge": "見栄えが整い、扱いに偏りがない。程度なら相応に満たすことから、文脈により十分さを強めても控えめに述べてもよい。"
         }
       ],
       "examples": [
@@ -531,15 +495,15 @@
         {
           "key": "mw/1/adverb/3/1",
           "fingerprint": "55eab9eaf5dda589f17e75af8aba42129149195f90397714742fd17ef15d2e25",
-          "core": "c3",
-          "interpretation": "そのまま言い切れそうなほど激しい",
+          "core": "c1",
+          "interpretation": "そう言い切れるほど十分に激しい",
           "gloss": "まさに〜ばかりに",
           "status": "verified"
         },
         {
           "key": "mw/1/adverb/4a/1",
           "fingerprint": "f947f71888b481abf1e5b68e304fa1a673833340453ae6380d8b7cb7055688fc",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "不正な手段に頼らず勝負する",
           "gloss": "正々堂々と",
           "status": "verified"
@@ -547,7 +511,7 @@
         {
           "key": "mw/1/adverb/4b/1",
           "fingerprint": "56904075a1b85cf0270db779c7e20edde0118df53adf4dc5fa186c505a8fa462",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "どちらにも同じ基準を当てる",
           "gloss": "公平に",
           "status": "verified"
@@ -555,7 +519,7 @@
         {
           "key": "mw/1/adverb/5/1",
           "fingerprint": "2ae4b246023517b527ea1cce1513dc518f4b995ecce3290ff280c206ade83c1e",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "動作が十分に済んだ段階に至る",
           "gloss": "すっかり",
           "status": "verified"
@@ -563,15 +527,15 @@
         {
           "key": "mw/1/adverb/6/1",
           "fingerprint": "f9150837e807797ec54e18b766b53f3914c8825598a259af804e47d11d8ad632",
-          "core": "c3",
-          "interpretation": "極端ではないが楽に感じる程度",
+          "core": "c1",
+          "interpretation": "ほどほどには楽と感じる",
           "gloss": "わりと",
           "status": "verified"
         },
         {
           "key": "extra/fairly well",
           "fingerprint": "5dca2fa62d5b78a6beea2212131a790f313342d298d9c960c10ebf114e720962",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "相応の自信が持てるくらい",
           "gloss": "かなり",
           "status": "verified"
@@ -676,7 +640,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "耳に届く音",
+          "image": "耳に飛び込む響き",
           "origin": {
             "parts": [
               {
@@ -686,35 +650,7 @@
             ],
             "meaning": "騒ぎ・ざわめき"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "必要なものに混じる乱れ",
-          "origin": {
-            "parts": [
-              {
-                "form": "古フランス語 noise",
-                "meaning": "騒ぎ・ざわめき"
-              }
-            ],
-            "meaning": "騒ぎ・ざわめき"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "人の間に広がる声",
-          "origin": {
-            "parts": [
-              {
-                "form": "古フランス語 noise",
-                "meaning": "騒ぎ・ざわめき"
-              }
-            ],
-            "meaning": "騒ぎ・ざわめき"
-          },
-          "bridge": ""
+          "bridge": "音が重なって聞き取りにくくなるように、信号や数値にも乱れが混じる。人の声ならうわさや騒ぎにもなる。"
         }
       ],
       "examples": [
@@ -737,7 +673,7 @@
         {
           "key": "mw/1/noun/1b/1",
           "fingerprint": "e32c14f90c03440ba91b311b3763707ecc3869237164e4c801709f824363fcf2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "聞きたい声に別の音が重なる",
           "gloss": "雑音",
           "status": "verified"
@@ -761,7 +697,7 @@
         {
           "key": "mw/1/noun/2a/1",
           "fingerprint": "5da23ee25e7d46b70dde67b9f8d5ff951c4baed3634b6d39a135e5b079f272cd",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "本来の信号に余計な成分が混じる",
           "gloss": "雑音",
           "status": "verified"
@@ -769,7 +705,7 @@
         {
           "key": "mw/1/noun/2a.broadly/1",
           "fingerprint": "439b30726f77c9fdc0384f6f4b6faaa7e83b5be9029a858c9c5def06c6911ab1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "正常な動作に不規則な乱れが入る",
           "gloss": "ノイズ",
           "status": "verified"
@@ -777,15 +713,15 @@
         {
           "key": "mw/1/noun/2c/1",
           "fingerprint": "02a09b31721870ffe53fdb4edb3d7f1f0040d5ff5c7eee1dbefa0aef40788d0c",
-          "core": "c2",
-          "interpretation": "規則的な傾向を隠す偶然の変動",
+          "core": "c1",
+          "interpretation": "雑音のように傾向を隠す変動",
           "gloss": "ばらつき",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/3a/1",
           "fingerprint": "9a22948faa8b21f2b4c5a57026fd5dc0c8abd353f7a04a512e16bb598090b9dd",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "未確定の話が人づてに流れる",
           "gloss": "うわさ",
           "status": "verified"
@@ -793,15 +729,15 @@
         {
           "key": "mw/1/noun/3b/1",
           "fingerprint": "98ef567bc5ecf0a51874ed6fc6c81ac6bb02a3319f3cffa2f9f4fe104607cf0e",
-          "core": "c3",
-          "interpretation": "言葉の端に意向をにじませる",
+          "core": "c1",
+          "interpretation": "声の端に意向をにじませる",
           "gloss": "ほのめかす",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/3c/1",
           "fingerprint": "caa1c860ec9538471597f164783361ec2ca0e09eb9b1bc9423045c11019f4ff1",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "中身よりも響きで安心させる",
           "gloss": "口先だけの言葉",
           "status": "verified"
@@ -809,7 +745,7 @@
         {
           "key": "mw/1/noun/3d/1",
           "fingerprint": "3b3b14cb731ae8132d52309f3e3f366d442565f8e0074c217c8ef6d28df71d6d",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "声を上げて相手に圧力をかける",
           "gloss": "抗議する",
           "status": "verified"
@@ -817,7 +753,7 @@
         {
           "key": "mw/1/noun/4/1",
           "fingerprint": "279ec92c7d3662b4820323eb2796424d633141bd5b055cea61b86b34b3f7e953",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "多くの人が取り上げて騒ぐ",
           "gloss": "話題になる",
           "status": "verified"
@@ -857,7 +793,7 @@
         {
           "key": "mw/2/vt/—/1",
           "fingerprint": "1e6b7b1266a74e1b6062213a4aedd3ce06a02b72efada268fdc07f562946a7d6",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "知らせが人の口を通して広がる",
           "gloss": "うわさになる",
           "status": "verified"
@@ -884,7 +820,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "茶の葉とその飲み物",
+          "image": "茶の葉からいれる飲み物",
           "origin": {
             "parts": [
               {
@@ -930,7 +866,7 @@
           "key": "mw/1/noun/1a/1",
           "fingerprint": "d4b168cb5e36cbfa3d5fdaaa0ca006b7d898e76229ace1dcf279e4ed10eb7936",
           "core": "c1",
-          "interpretation": "飲み物のもとになる植物",
+          "interpretation": "お茶にする葉をつける木",
           "gloss": "茶の木",
           "status": "verified"
         },
@@ -994,7 +930,7 @@
           "key": "mw/1/noun/6/1",
           "fingerprint": "3dfb45862d7fc7b31269bee0a0ba6fd27e0371f2c74b69aea4eda72950c0f0c5",
           "core": "c3",
-          "interpretation": "内輪の話を外へ漏らす",
+          "interpretation": "秘密の話をこぼすように漏らす",
           "gloss": "裏話をばらす",
           "status": "verified"
         },
@@ -1035,7 +971,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "袋とその中身",
+          "image": "ひとまとめに収める袋",
           "origin": {
             "parts": [
               {
@@ -1045,77 +981,7 @@
             ],
             "meaning": "小袋（古ノルド語baggiに由来か）"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "袋のように膨らむ",
-          "origin": {
-            "parts": [
-              {
-                "form": "中英語 bagge",
-                "meaning": "小袋（古ノルド語baggiに由来か）"
-              }
-            ],
-            "meaning": "小袋（古ノルド語baggiに由来か）"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "獲物を手に収める",
-          "origin": {
-            "parts": [
-              {
-                "form": "中英語 bagge",
-                "meaning": "小袋（古ノルド語baggiに由来か）"
-              }
-            ],
-            "meaning": "小袋（古ノルド語baggiに由来か）"
-          },
-          "bridge": "獲物袋に入れることから、捕獲や獲得へ。"
-        },
-        {
-          "id": "c4",
-          "image": "自分の得意分野や好み",
-          "origin": {
-            "parts": [
-              {
-                "form": "中英語 bagge",
-                "meaning": "小袋（古ノルド語baggiに由来か）"
-              }
-            ],
-            "meaning": "小袋（古ノルド語baggiに由来か）"
-          },
-          "bridge": "ジャズの種類を指す用法から。"
-        },
-        {
-          "id": "c5",
-          "image": "見切りをつける",
-          "origin": {
-            "parts": [
-              {
-                "form": "中英語 bagge",
-                "meaning": "小袋（古ノルド語baggiに由来か）"
-              }
-            ],
-            "meaning": "小袋（古ノルド語baggiに由来か）"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c6",
-          "image": "女性への侮蔑語",
-          "origin": {
-            "parts": [
-              {
-                "form": "中英語 bagge",
-                "meaning": "小袋（古ノルド語baggiに由来か）"
-              }
-            ],
-            "meaning": "小袋（古ノルド語baggiに由来か）"
-          },
-          "bridge": ""
+          "bridge": "袋の形と、獲物を袋に収める動きに注目する。得意分野はジャズの種類を指す用法から。打ち切りや悪口は俗語として捉える。"
         }
       ],
       "examples": [
@@ -1154,7 +1020,7 @@
         {
           "key": "mw/1/noun/2a(1)/1",
           "fingerprint": "49a93acc86a4d7c35b6e3ebf00f8da2107b6f7da537bc4bc67375bef48a92eb7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "乳を蓄えて袋状に垂れる部分",
           "gloss": "乳房",
           "status": "verified"
@@ -1162,7 +1028,7 @@
         {
           "key": "mw/1/noun/2a(2)/1",
           "fingerprint": "5b7a178a776da846900bb2dd4ceae8c5f48f1d9bf4bd72f7ff18a02c79d87359",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "皮膚が緩んで袋のように垂れる",
           "gloss": "たるみ",
           "status": "verified"
@@ -1170,7 +1036,7 @@
         {
           "key": "mw/1/noun/2b/1",
           "fingerprint": "161c8157951fcea6b502c26dc229eb01526a5c8bab5049188850fc164b594204",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "布が伸びて膨らんだ部分",
           "gloss": "膨らみ",
           "status": "verified"
@@ -1194,16 +1060,16 @@
         {
           "key": "mw/1/noun/4a/1",
           "fingerprint": "083404550a7a61115123323ec7237436a775b5635c774424fe73aa9d68fc10ee",
-          "core": "c3",
-          "interpretation": "一日の猟で手に入れたもの",
+          "core": "c1",
+          "interpretation": "一日で獲物袋に収めた分",
           "gloss": "獲物",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/4a.also/1",
           "fingerprint": "2eb2d6507876ad81f08b74851bf5f829dae7c7419c33a15b018bc0e348da6999",
-          "core": "c3",
-          "interpretation": "捕ってよい獲物の数",
+          "core": "c1",
+          "interpretation": "獲物袋に入れてよい上限",
           "gloss": "捕獲上限",
           "status": "verified"
         },
@@ -1218,31 +1084,31 @@
         {
           "key": "mw/1/noun/5/1",
           "fingerprint": "b3357ad88a140bd049c01103a1e9e3d33582ef4f3b6c5d7978a23e310ff5b46f",
-          "core": "c6",
-          "interpretation": "女性を見下して乱暴に呼ぶ",
+          "core": "c1",
+          "interpretation": "人を袋呼ばわりして侮辱する",
           "gloss": "ばばあ",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/6/1",
           "fingerprint": "f187d863093a6fdc359373cd119e28dc73c7acceaa657ccbbe52665b64bffdc2",
-          "core": "c4",
-          "interpretation": "自分の好みに合う活動",
+          "core": "c1",
+          "interpretation": "自分の持ち味に合う活動",
           "gloss": "趣味",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/6.also/1",
           "fingerprint": "523afa30a8a0e700650d95cd4c9e2aca4913cfe4efd5e85cc79a896e58c38f01",
-          "core": "c4",
-          "interpretation": "その人が力を発揮できること",
+          "core": "c1",
+          "interpretation": "自分の引き出しにある得意分野",
           "gloss": "持ち味",
           "status": "verified"
         },
         {
           "key": "mw/2/vi/1/1",
           "fingerprint": "a4eaf33b393d109cdd194eb5d2e3ea7a77367abd0eb0ae816a3c3903172f6e36",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "風をはらみ丸く張り出す",
           "gloss": "膨らむ",
           "status": "verified"
@@ -1250,7 +1116,7 @@
         {
           "key": "mw/2/vi/2/1",
           "fingerprint": "9a074a482f4e765fba89a33b582165d93dbd3abcf4dfc0578ab43ad7d875b6cb",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "布が伸びて袋状にたるむ",
           "gloss": "膝が出る",
           "status": "verified"
@@ -1258,7 +1124,7 @@
         {
           "key": "mw/2/vt/1/1",
           "fingerprint": "9c662fc0646585710eec148b46f13bbd14db6f033ceeeb1dfb9b1587c4d7a86e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "風が布を外側に押し広げる",
           "gloss": "膨らませる",
           "status": "verified"
@@ -1274,15 +1140,15 @@
         {
           "key": "mw/2/vt/3a/1",
           "fingerprint": "e9293b1d9d323391ce187c805912ffd08492a41449951d8ae92c43bcc7bc0b05",
-          "core": "c3",
-          "interpretation": "獲物を捕って自分のものにする",
+          "core": "c1",
+          "interpretation": "獲物を袋に収めるところまで仕留める",
           "gloss": "仕留める",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/3b/1",
           "fingerprint": "85849f68f8b5adc041cb4994ff77d6774bf66cb702971e7950f16088cc7f7b7d",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "ほかの人より先に押さえる",
           "gloss": "確保する",
           "status": "verified"
@@ -1290,7 +1156,7 @@
         {
           "key": "mw/2/vt/3c/1",
           "fingerprint": "41667132f811aa83949bb94950369c608715e0f802f4bc2c05d75230ae501017",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "逃げていた相手を手中に収める",
           "gloss": "捕まえる",
           "status": "verified"
@@ -1298,7 +1164,7 @@
         {
           "key": "mw/2/vt/3d/1",
           "fingerprint": "f53d16d75241ad4d7d75dbb9da6040c7057543c70ea5df79b68115332151a0ac",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "敵機を仕留め戦果に数える",
           "gloss": "撃墜する",
           "status": "verified"
@@ -1306,7 +1172,7 @@
         {
           "key": "mw/2/vt/4/1",
           "fingerprint": "d80a6880845371fb61c5ffb881314609c41d876486a036849006e2fced52a6ec",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "競い合って成果を手にする",
           "gloss": "獲得する",
           "status": "verified"
@@ -1314,24 +1180,24 @@
         {
           "key": "mw/2/vt/5a/1",
           "fingerprint": "30fb4d81623d8c02794259ba7d6c940c55275aa9ae4d7aed601c83198986c93c",
-          "core": "c5",
-          "interpretation": "予定を実行せず打ち切る",
+          "core": "c1",
+          "interpretation": "予定をしまい込むようにやめる",
           "gloss": "取りやめる",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/5b/1",
           "fingerprint": "1cdf981cef2ad4ab93d6389cc75bca3816d6907cfb1654e5cd76e7a67d1c3f62",
-          "core": "c5",
-          "interpretation": "人を役目から外して関係を切る",
+          "core": "c1",
+          "interpretation": "もう用はないと職から外す",
           "gloss": "解雇する",
           "status": "verified"
         },
         {
           "key": "extra/in the bag",
           "fingerprint": "e594a03980b036f4b4c8439e68467b6607d345c6534f1b9721b4404241a66803",
-          "core": "c3",
-          "interpretation": "すでに手に入れたも同然と見る",
+          "core": "c1",
+          "interpretation": "すでに袋の中で逃さないと見る",
           "gloss": "確実だ",
           "status": "verified"
         },

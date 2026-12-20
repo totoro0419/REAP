@@ -359,7 +359,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "人の行いを善悪から見る",
+          "image": "人の行いを支える心",
           "origin": {
             "parts": [
               {
@@ -371,23 +371,10 @@
                 "meaning": "～に関する"
               }
             ],
-            "meaning": "社会での振る舞いに関する"
+            "meaning": "社会での振る舞いに関する",
+            "detail": "フランス語 moral（精神に関する・士気）。"
           },
-          "bridge": "善悪に関わることと、善にかなうこと。"
-        },
-        {
-          "id": "c2",
-          "image": "心の側で感じる力",
-          "origin": {
-            "parts": [
-              {
-                "form": "フランス語 moral",
-                "meaning": "精神に関する・士気"
-              }
-            ],
-            "meaning": "人の内面的な状態に関わること"
-          },
-          "bridge": "外から見た結果と心の手応えを分ける。"
+          "bridge": "行動を決める良心に注目すると善悪の基準に、外に見える結果と対比すると内面の手応えになる。"
         }
       ],
       "examples": [
@@ -434,15 +421,15 @@
         {
           "key": "mw/1/adjective/2/1",
           "fingerprint": "31651ec211b09742176baca5d3baaecde5cb8fdb73b00790b9153ded6d87f46b",
-          "core": "c2",
-          "interpretation": "実際上は疑う余地がない",
+          "core": "c1",
+          "interpretation": "厳密な証明がなくても心に疑いがない",
           "gloss": "ほぼ確実な",
           "status": "verified"
         },
         {
           "key": "mw/1/adjective/3/1",
           "fingerprint": "6413f27547aba74f803667f5ab8712dfa28308cbbfdc6c318bfcde7cb9766bbb",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "そばにいて心を支える",
           "gloss": "精神的な支え",
           "status": "verified"
@@ -482,7 +469,7 @@
         {
           "key": "mw/2/noun/3/1",
           "fingerprint": "460e07e4f84b264a7d77624f0ba6db1c252a86c9c02f872fec4d210a1cee3d3b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "集団を内から支える気力",
           "gloss": "士気",
           "status": "verified"
@@ -498,8 +485,8 @@
         {
           "key": "extra/moral victory",
           "fingerprint": "19e29e661235302f69a1d6ef6962f4949f3bed835820b80b0712ae2280cc425b",
-          "core": "c2",
-          "interpretation": "結果を超えて心に得る勝利",
+          "core": "c1",
+          "interpretation": "結果にかかわらず心では勝ったと感じる",
           "gloss": "精神的な勝利",
           "status": "verified"
         }

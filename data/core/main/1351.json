@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "具体的な一件を取り出す",
+          "image": "具体的に目の前に出す",
           "origin": {
             "parts": [
               {
@@ -20,23 +20,10 @@
                 "meaning": "論理上の事例"
               }
             ],
-            "meaning": "議論で示す一つの事例"
+            "meaning": "議論で示す一つの事例",
+            "detail": "ラテン語 instantia（間近に立つこと・強い要求）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "強く働きかける",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 instantia",
-                "meaning": "間近に立つこと・強い要求"
-              }
-            ],
-            "meaning": "そばに迫って求めること"
-          },
-          "bridge": "at the instance ofに強く求める古義が残る。"
+          "bridge": "議論のために一件を前に出せば事例になる。相手に迫って求める古い意味が「at the instance of」に残る。"
         }
       ],
       "examples": [
@@ -91,8 +78,8 @@
         {
           "key": "extra/at the instance of",
           "fingerprint": "1da8b638f9a9e826d6353123ccaee15fc0c8acde3c1f7108e3d285602764ba21",
-          "core": "c2",
-          "interpretation": "住民の働きかけを受けて",
+          "core": "c1",
+          "interpretation": "住民が具体的に求めたことを受けて",
           "gloss": "〜の要請で",
           "status": "verified"
         }

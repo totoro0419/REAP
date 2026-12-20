@@ -186,7 +186,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "重荷を取り除く",
+          "image": "下から持ち上げる",
           "origin": {
             "parts": [
               {
@@ -200,25 +200,7 @@
             ],
             "meaning": "持ち上げて軽くする"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "背景から引き立てる",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 re-",
-                "meaning": "再び"
-              },
-              {
-                "form": "levare",
-                "meaning": "持ち上げる"
-              }
-            ],
-            "meaning": "持ち上げる"
-          },
-          "bridge": "周囲との対比で浮き上がって見える。"
+          "bridge": "重荷を持ち上げれば下の人は楽になり、模様を背景から浮き上がらせれば目立つ。"
         }
       ],
       "examples": [
@@ -289,8 +271,8 @@
         {
           "key": "mw/1/vt/5a/1",
           "fingerprint": "dc3e0cc009a25b530749ff11901080448af7b652bcd448eae751da15b54b3693",
-          "core": "c2",
-          "interpretation": "色の対比で相手を目立たせる",
+          "core": "c1",
+          "interpretation": "色の対比で背景から浮き上がらせる",
           "gloss": "引き立てる",
           "status": "verified"
         },
@@ -353,13 +335,10 @@
               {
                 "form": "古英語 trymman",
                 "meaning": "強くする、整える"
-              },
-              {
-                "form": "英語 trim",
-                "meaning": "整える"
               }
             ],
-            "meaning": "しっかりした状態にする"
+            "meaning": "しっかりした状態にする",
+            "detail": "英語 trim（整える）。"
           },
           "bridge": "余分を切ったり、飾りを添えて仕上げたりする。口語では人をこらしめる、試合で相手を負かす意味もある。"
         }

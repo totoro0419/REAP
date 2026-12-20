@@ -13,7 +13,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "実現する力がある",
+          "image": "実現できる条件がそろう",
           "origin": {
             "parts": [
               {
@@ -25,23 +25,10 @@
                 "meaning": "〜に適した"
               }
             ],
-            "meaning": "habilis（扱いやすい・適した）"
+            "meaning": "habilis（扱いやすい・適した）",
+            "detail": "ラテン語 -ābilis（〜できる・しやすい）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "可能性を備える",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 -ābilis",
-                "meaning": "〜できる・しやすい"
-              }
-            ],
-            "meaning": "〜できる・しやすい"
-          },
-          "bridge": ""
+          "bridge": "人が行う力に加え、物がその操作を受けられる性質にも注目する。形容詞と接尾辞は同じ感覚で捉えられる。"
         }
       ],
       "examples": [
@@ -88,16 +75,16 @@
         {
           "key": "mw/2/adjective suffix/1/1",
           "fingerprint": "d2406a8e9dff5b0853185e93a00353ef4a94c148e19553c729f2b0b4484c332e",
-          "core": "c2",
-          "interpretation": "取り外す操作が可能な",
+          "core": "c1",
+          "interpretation": "取り外すのに適した作りの",
           "gloss": "取り外せる",
           "status": "verified"
         },
         {
           "key": "mw/2/adjective suffix/2/1",
           "fingerprint": "34704f7231f2315d58f7037df75172a0ea54429cecd387a18f34d38c3325d4c3",
-          "core": "c2",
-          "interpretation": "傷む変化が起きやすい",
+          "core": "c1",
+          "interpretation": "傷む条件がそろいやすい",
           "gloss": "傷みやすい",
           "status": "verified"
         },

@@ -447,7 +447,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "再び取り上げる",
+          "image": "前の内容を改めて取り上げる",
           "origin": {
             "parts": [
               {
@@ -459,23 +459,10 @@
                 "meaning": "取る"
               }
             ],
-            "meaning": "もう一度手に取る"
+            "meaning": "もう一度手に取る",
+            "detail": "フランス語 résumé（要約）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "要点をまとめたもの",
-          "origin": {
-            "parts": [
-              {
-                "form": "フランス語 résumé",
-                "meaning": "要約"
-              }
-            ],
-            "meaning": "要約したもの"
-          },
-          "bridge": "動詞 résumer は話の要点を取り直すこと。経歴をまとめた書類にも使う。"
+          "bridge": "動作なら中断した所からもう一度始める。名詞résuméでは、すでにある話や経歴から要点を拾い直す。"
         }
       ],
       "examples": [
@@ -522,23 +509,23 @@
         {
           "key": "mw/2/noun/1a/1",
           "fingerprint": "b09c1ef052e3cd3569254e8ca231ab7be5a02e49e67529004ef2869c29965799",
-          "core": "c2",
-          "interpretation": "職歴や技能を一枚の書類にまとめる",
+          "core": "c1",
+          "interpretation": "これまでの職歴や技能から要点を拾う",
           "gloss": "履歴書",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/1b/1",
           "fingerprint": "e33a29747bcff24973f3fa378fd4c084db8c1476f8d1875851c86c503266fcfb",
-          "core": "c2",
-          "interpretation": "経歴として列挙できる成果",
+          "core": "c1",
+          "interpretation": "経歴の中から取り上げられる成果",
           "gloss": "実績",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/2/1",
           "fingerprint": "983df233076be19221768dea31b9d3f1a0317bfea464746170bd74bd4a690501",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "長い話から要点を取り出したもの",
           "gloss": "要約",
           "status": "verified"

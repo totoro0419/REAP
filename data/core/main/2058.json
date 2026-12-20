@@ -12,31 +12,17 @@
       "cores": [
         {
           "id": "c1",
-          "image": "押しつけてこする",
+          "image": "力をかけてすり続ける",
           "origin": {
             "parts": [
               {
                 "form": "古英語 grindan",
-                "meaning": "すりつぶす"
+                "meaning": "すりつぶす、粉にひく"
               }
             ],
             "meaning": "こすって細かくする"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "根気よく繰り返す",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 grindan",
-                "meaning": "粉にひく"
-              }
-            ],
-            "meaning": "臼でひく"
-          },
-          "bridge": "同じ動作を重ねる労力から単調な苦労にもつながる。"
+          "bridge": "臼を回して粉をひく動きから、同じ作業の繰り返しや少しずつ気力を削る苦労を思い浮かべる。"
         }
       ],
       "examples": [
@@ -83,8 +69,8 @@
         {
           "key": "mw/1/vt/5/1",
           "fingerprint": "f993779d310ad4b6afc5d4eab675284deacbc5de777e9b30d6f7a7d2d0d19c44",
-          "core": "c2",
-          "interpretation": "取っ手を回し続けて音を出す",
+          "core": "c1",
+          "interpretation": "臼のように取っ手を回して音を出す",
           "gloss": "回して演奏する",
           "status": "verified"
         },
@@ -115,23 +101,23 @@
         {
           "key": "mw/1/vi/4/1",
           "fingerprint": "33e9f808745074fe80d676d6e98a534ccf1bdf05157804db4575020dba8c7f53",
-          "core": "c2",
-          "interpretation": "嫌な仕事も休まず続ける",
+          "core": "c1",
+          "interpretation": "骨の折れる作業を繰り返す",
           "gloss": "こつこつ働く",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/4.especially/1",
           "fingerprint": "0f346a947be9ae45c9f31ef93d019825c334eb1064bc166335840f07dfd17520",
-          "core": "c2",
-          "interpretation": "反復で知識を身につけようとする",
+          "core": "c1",
+          "interpretation": "知識をすり込むように反復する",
           "gloss": "猛勉強する",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/5/1",
           "fingerprint": "a97b7c7ea556089d9503ab895e308f14f2e11d3fcd02407cb0580746e070e37d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "腰をリズムに合わせて繰り返し回す",
           "gloss": "腰を振って踊る",
           "status": "verified"
@@ -155,7 +141,7 @@
         {
           "key": "mw/2/noun/2a/1",
           "fingerprint": "7cb1940f08e10ce025f8a54dd49be973a7deebcc4076aa01992e07dc243806e5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "同じことが続く毎日の苦労",
           "gloss": "単調な日課",
           "status": "verified"
@@ -163,7 +149,7 @@
         {
           "key": "mw/2/noun/2b/1",
           "fingerprint": "10391ca64ad0a32c6f7b1cbea7535ed936d4eba18b2f2de8c44f22f1099aaa62",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "勉強ばかり繰り返す人",
           "gloss": "勉強の虫",
           "status": "verified"
@@ -187,7 +173,7 @@
         {
           "key": "mw/2/noun/4/1",
           "fingerprint": "230ecb7ab7c71b78116f8a3b031b1760243b078bb6feed68da881967afc5a514",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "腰を回す動作を繰り返す踊り",
           "gloss": "腰を振るダンス",
           "status": "verified"
@@ -203,16 +189,16 @@
         {
           "key": "extra/grind out",
           "fingerprint": "9fe577de2ee8396f982f9fe98c34f297fa0df92a9a9a01b1b52f6c4150569277",
-          "core": "c2",
-          "interpretation": "苦労を重ねて成果をつかむ",
+          "core": "c1",
+          "interpretation": "地道な作業を繰り返して成果を得る",
           "gloss": "苦労して勝ち取る",
           "status": "verified"
         },
         {
           "key": "extra/have an axe to grind",
           "fingerprint": "ddde37c5e9184998d33dfa7b243e677ae06d4c1270f78362f302f665b33714c3",
-          "core": "c2",
-          "interpretation": "対立の裏に個人的な思惑がある",
+          "core": "c1",
+          "interpretation": "研ぎたい斧のように自分の思惑を抱える",
           "gloss": "私怨がある",
           "status": "verified"
         }

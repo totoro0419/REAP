@@ -160,7 +160,7 @@
           "key": "mw/1/vi/2/1",
           "fingerprint": "e42e25c8da4ea15f996e6e07d1a22e4c0414aa30cd5f73c4bd9a6b9ae7d7f4ff",
           "core": "c1",
-          "interpretation": "損害を埋める支払いを受ける",
+          "interpretation": "損害に見合う額を取り戻す",
           "gloss": "賠償を得る",
           "status": "verified"
         },
@@ -308,7 +308,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "内から膨れ上がる",
+          "image": "内から膨らんで張り出す",
           "origin": {
             "parts": [
               {
@@ -316,23 +316,10 @@
                 "meaning": "大きくなる"
               }
             ],
-            "meaning": "かさを増す"
+            "meaning": "かさを増す",
+            "detail": "英語 swell（気取った人・しゃれ者）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "人目を引くほど立派な",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 swell",
-                "meaning": "気取った人・しゃれ者"
-              }
-            ],
-            "meaning": "着飾って目立つ人"
-          },
-          "bridge": "胸を張る姿との関連は推測。しゃれ者から褒め言葉へ。"
+          "bridge": "胸を張って人目を引く姿を「しゃれ者」に重ねるのは覚え方の一つ。しゃれ者を指す語は褒め言葉にもなる。"
         }
       ],
       "examples": [
@@ -379,8 +366,8 @@
         {
           "key": "mw/1/vi/2c/1",
           "fingerprint": "b4f28035709fd694cd3dbeeff7c4fa5b794f4308a00a9954914667a16737c682",
-          "core": "c2",
-          "interpretation": "装いを見せびらかすように歩く",
+          "core": "c1",
+          "interpretation": "胸を張って装いを見せつける",
           "gloss": "気取って歩き回る",
           "status": "verified"
         },
@@ -451,7 +438,7 @@
         {
           "key": "mw/2/noun/4b/1",
           "fingerprint": "654b104d010e3d1a6479a124ad43a04cc8969e48d108af60857a896bf4b794d2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "装いで人目を引く人",
           "gloss": "しゃれ者",
           "status": "verified"
@@ -459,15 +446,15 @@
         {
           "key": "mw/2/noun/4c/1",
           "fingerprint": "eb717b1a2728acef5c5a0b9209f244c3128b084f2650500275082dd425f7479b",
-          "core": "c2",
-          "interpretation": "地位の高さで一目置かれる人々",
+          "core": "c1",
+          "interpretation": "存在の大きさで一目置かれる人々",
           "gloss": "名士たち",
           "status": "verified"
         },
         {
           "key": "mw/3/adjective/1a/1",
           "fingerprint": "04af4501ee386567ab7d0986f0a72e7b87dc5f5f93967d6df31148ae4118f464",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "着映えがして目を引く",
           "gloss": "しゃれた",
           "status": "verified"
@@ -475,7 +462,7 @@
         {
           "key": "mw/3/adjective/1b/1",
           "fingerprint": "3db60cc623167d31983840f6001ccd2751eb42432e07608be4e060e54aa14f13",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "社会的な地位が高い",
           "gloss": "上流の",
           "status": "verified"
@@ -483,8 +470,8 @@
         {
           "key": "mw/3/adjective/2/1",
           "fingerprint": "2cb3f3e86ec3df250f9c015141a6c317dbc6cc88aa7e70fd0894d69a9022ebe8",
-          "core": "c2",
-          "interpretation": "立派さを広く褒める口語表現",
+          "core": "c1",
+          "interpretation": "目を引く立派さを褒める口語表現",
           "gloss": "すばらしい",
           "status": "verified"
         }

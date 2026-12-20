@@ -253,7 +253,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "打ち込んで位置を固定するくい",
+          "image": "くいを打ってそこに託す",
           "origin": {
             "parts": [
               {
@@ -261,23 +261,10 @@
                 "meaning": "くい・留め具"
               }
             ],
-            "meaning": "固定するためのくい"
+            "meaning": "固定するためのくい",
+            "detail": "英語 stake（成否にかけるもの）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "結果に懸かる損得",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 stake",
-                "meaning": "成否にかけるもの"
-              }
-            ],
-            "meaning": "結果に懸かる価値（語源未確定）"
-          },
-          "bridge": "持ち分や評判が懸かる。くいとの歴史的関係は未確定。"
+          "bridge": "くいを打つと場所が定まる。その場所に持ち分を結びつけ、結果に損得が懸かると捉える。語義間の歴史的関係は未確定。"
         }
       ],
       "examples": [
@@ -308,15 +295,15 @@
         {
           "key": "mw/1/noun/3a/1",
           "fingerprint": "5ae49f320d4b0f1efbb4e652e117a0a42ac64796f8dc49687879a2e5473bba87",
-          "core": "c2",
-          "interpretation": "争いの結果で失いかねない名誉",
+          "core": "c1",
+          "interpretation": "争いの結果に結びついた名誉",
           "gloss": "かかっているもの",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/3a/2",
           "fingerprint": "151387e76f77dc879c253f0fddf89008e5a4ef12a4ed09e89a1c881e10058289",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "勝敗に懸けて失ったお金",
           "gloss": "賭け金",
           "status": "verified"
@@ -324,15 +311,15 @@
         {
           "key": "mw/1/noun/3b/1",
           "fingerprint": "a44844b9882640dd44dd6ba83407b09072e18d5858b47057d247e79af4ea004e",
-          "core": "c2",
-          "interpretation": "勝者だけが手にする称号",
+          "core": "c1",
+          "interpretation": "勝敗に懸かっている称号",
           "gloss": "争われるもの",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/3c/1",
           "fingerprint": "6f0c1b1da693fb7f6de3f844e47119dcf7354784f08ab92f121c9c49e17c2b03",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "成否をともにする会社の所有分",
           "gloss": "持ち分",
           "status": "verified"
@@ -340,8 +327,8 @@
         {
           "key": "mw/1/noun/5/2",
           "fingerprint": "60a1cca2793dc92d5f617b701bcc7ed8b6294c3d563c8aa747e152efee21dad6",
-          "core": "c2",
-          "interpretation": "事業の出発点になる資金",
+          "core": "c1",
+          "interpretation": "事業に自分の資金を託す",
           "gloss": "元手",
           "status": "verified"
         },
@@ -364,7 +351,7 @@
         {
           "key": "mw/2/vt/3/1",
           "fingerprint": "b38242fcc56ce208507880c7298f7a49f56c345b987e09971007cd6f213ffff7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "成功しなければ職を失う覚悟",
           "gloss": "〜を懸ける",
           "status": "verified"
@@ -380,15 +367,15 @@
         {
           "key": "mw/2/vt/5/1",
           "fingerprint": "f584026839a4ede731016bdcb9dfb931eef25957f5eb3e5b9e9c017916d34ac2",
-          "core": "c2",
-          "interpretation": "事業のもとになる資金を与える",
+          "core": "c1",
+          "interpretation": "事業の行方に資金を託す",
           "gloss": "資金を出す",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/6/1",
           "fingerprint": "3e923e6836cc2f59997c1a837bfe6ae2e334b335a60f76c877703303dfbc73ed",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "成果の分け前を見込んで資金を出す",
           "gloss": "出資する",
           "status": "verified"
@@ -396,7 +383,7 @@
         {
           "key": "extra/at stake",
           "fingerprint": "d12d6d8ca0da669f35a066e49e087b91b208bb0c8f2c7bc39812d38ce5f35013",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "結果次第で失う恐れがある",
           "gloss": "危うくなっている",
           "status": "verified"
@@ -404,7 +391,7 @@
         {
           "key": "extra/have a stake in",
           "fingerprint": "6ea98a906ad1ca9c4ed11e43502ecbf828a267b3d438374b910609aa31ff21e5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "成り行きで自分も影響を受ける",
           "gloss": "利害関係がある",
           "status": "verified"
@@ -420,7 +407,7 @@
         {
           "key": "extra/raise the stakes",
           "fingerprint": "afe841febf5a21ebcc961ad77c6166351ac8977d4f1bceeb91de59889f1c7a5a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "失うものが大きくなる",
           "gloss": "事の重大さを増す",
           "status": "verified"

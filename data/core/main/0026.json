@@ -293,14 +293,10 @@
               {
                 "form": "-alis",
                 "meaning": "〜に関する"
-              },
-              {
-                "form": "英語 material",
-                "meaning": "実体のある"
               }
             ],
             "meaning": "物質に関する",
-            "detail": "物質に関する（materialis）"
+            "detail": "物質に関する（materialis）。英語 material（実体のある）。"
           },
           "bridge": "製品なら材料、作品なら題材。判断の中身を左右するなら重要だということ。"
         }
@@ -984,7 +980,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "何かをする力",
+          "image": "何かができる力",
           "origin": {
             "parts": [
               {
@@ -997,28 +993,9 @@
               }
             ],
             "meaning": "適性・力量",
-            "detail": "適性・力量（habilitas、古仏語ableté）"
+            "detail": "適性・力量（habilitas、古仏語ableté）。性質を示す-abilitas（名詞abilityとは別系統）。ラテン語 -abilis（〜できる）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "〜できる性質",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 -abilis",
-                "meaning": "〜できる"
-              },
-              {
-                "form": "-itas",
-                "meaning": "性質"
-              }
-            ],
-            "meaning": "可能な性質を表す接尾辞",
-            "detail": "性質を示す-abilitas（名詞abilityとは別系統）"
-          },
-          "bridge": "物の扱いやすさなども示す"
+          "bridge": "人なら行動を可能にする力。語尾では、物の側に備わった「こうできる」という性質も表せる。"
         }
       ],
       "examples": [
@@ -1057,8 +1034,8 @@
         {
           "key": "mw/2/noun suffix/—/1",
           "fingerprint": "3d02ca62a81c7e015759039d35782d82243d1d0ccf443462e6c979f755a689b5",
-          "core": "c2",
-          "interpretation": "どれほど容易にできるかを表す",
+          "core": "c1",
+          "interpretation": "扱うことがどれだけ容易かを示す",
           "gloss": "〜しやすさ",
           "status": "verified"
         },
@@ -1083,7 +1060,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "その人に備わった強み",
+          "image": "託された値打ちある財産",
           "origin": {
             "parts": [
               {
@@ -1092,23 +1069,9 @@
               }
             ],
             "meaning": "重さ・金額の単位",
-            "detail": "ラテン語talentum。聖書の託された財産のたとえが能力の意に影響したとされる"
+            "detail": "ラテン語talentum。聖書の託された財産のたとえが能力の意に影響したとされる。"
           },
-          "bridge": "才能を託された財産と見る"
-        },
-        {
-          "id": "c2",
-          "image": "重さ・金額の単位",
-          "origin": {
-            "parts": [
-              {
-                "form": "ギリシャ語 talanton",
-                "meaning": "天秤"
-              }
-            ],
-            "meaning": "重さ・金額の単位"
-          },
-          "bridge": ""
+          "bridge": "貴金属を量る単位はその金額も表した。人の内にある能力を、託された財産のように見る。"
         }
       ],
       "examples": [
@@ -1116,7 +1079,7 @@
           "key": "mw/1/noun/1a/1",
           "fingerprint": "12bfe20b226f5ab1db009756152213c0a27989d2122aa7839f5ad7d323a844d8",
           "core": "c1",
-          "interpretation": "特定のことに発揮される強み",
+          "interpretation": "特定の場で生かせる持ち前の力",
           "gloss": "才能",
           "status": "verified"
         },
@@ -1147,15 +1110,15 @@
         {
           "key": "mw/1/noun/4a/1",
           "fingerprint": "363cbf0c8cea6605becc9719700b6993e1e0b6e1e614d111187bd5ee815b77a8",
-          "core": "c2",
-          "interpretation": "金属などの重さを量る単位",
+          "core": "c1",
+          "interpretation": "財産となる金属の重さの単位",
           "gloss": "タラント",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/4b/1",
           "fingerprint": "bdd68fd2256622f1b2bcf0fdb30466c4934e7b4ce319980c4954245306547f1c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "貴金属の重さで表す金額",
           "gloss": "タラント",
           "status": "verified"

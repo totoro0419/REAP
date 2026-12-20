@@ -238,7 +238,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "先に置いて土台にする",
+          "image": "話の初めに置くもの",
           "origin": {
             "parts": [
               {
@@ -250,23 +250,10 @@
                 "meaning": "送る"
               }
             ],
-            "meaning": "前もって送り出す"
+            "meaning": "前もって送り出す",
+            "detail": "ラテン語 praemissa（前に置かれたもの）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "土地や建物",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 praemissa",
-                "meaning": "前に置かれたもの"
-              }
-            ],
-            "meaning": "前述の事項"
-          },
-          "bridge": "証書の前段で述べた物件を指す複数形から、不動産そのものへ。"
+          "bridge": "先に置いた考えが推論の土台になる。複数形では証書の前段で述べた物件から、不動産そのものを指す。"
         }
       ],
       "examples": [
@@ -313,16 +300,16 @@
         {
           "key": "mw/1/noun/4a/1",
           "fingerprint": "566589022e349cbb09fd0b6e06c31bc7d1b14e56978effd9124a9d0db2a97d19",
-          "core": "c2",
-          "interpretation": "施設の土地と建物をまとめた範囲",
+          "core": "c1",
+          "interpretation": "証書で先に挙げた物件から敷地全体へ",
           "gloss": "敷地内",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/4b/1",
           "fingerprint": "93802189e34038ffaaffdb5b5fc2aa08b54db23a27f0af49f4750cec09312486",
-          "core": "c2",
-          "interpretation": "事業を営む場所として使う建物",
+          "core": "c1",
+          "interpretation": "前述の物件から事業に使う建物へ",
           "gloss": "事務所",
           "status": "verified"
         },
@@ -438,7 +425,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "語り継がれる話",
+          "image": "人に読み伝える内容",
           "origin": {
             "parts": [
               {
@@ -450,23 +437,10 @@
                 "meaning": "されるべきもの"
               }
             ],
-            "meaning": "読まれるべきもの"
+            "meaning": "読まれるべきもの",
+            "detail": "ラテン語 legenda（読むべきもの）。"
           },
-          "bridge": "読み聞かせる物語から、代々伝わる話へ。"
-        },
-        {
-          "id": "c2",
-          "image": "読み取るための添え書き",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 legenda",
-                "meaning": "読むべきもの"
-              }
-            ],
-            "meaning": "読まれるべきもの"
-          },
-          "bridge": ""
+          "bridge": "人に読んで聞かせる話なら伝説、物や図に添えて読んでもらう文字なら説明や凡例になる。"
         }
       ],
       "examples": [
@@ -474,7 +448,7 @@
           "key": "mw/1/noun/1a/1",
           "fingerprint": "63c48628780e47979e962873855b89497a10aae011800a5bf38e8467b8a8f447",
           "core": "c1",
-          "interpretation": "土地で代々伝えられる物語",
+          "interpretation": "読み聞かせるように代々伝える話",
           "gloss": "言い伝え",
           "status": "verified"
         },
@@ -521,7 +495,7 @@
         {
           "key": "mw/1/noun/2a/1",
           "fingerprint": "068649a7806733a0f6d6f6a2bfff98e2ae1898adb61126ab30bcf4714075e267",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "物に刻んで読ませる文字",
           "gloss": "銘文",
           "status": "verified"
@@ -529,7 +503,7 @@
         {
           "key": "mw/1/noun/2b/1",
           "fingerprint": "26991b2ae9c37adf1396f24d85e22d1b3ba2c76e8d8c565363d08588d763ef70",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "写真を読み解くための文章",
           "gloss": "説明文",
           "status": "verified"
@@ -537,7 +511,7 @@
         {
           "key": "mw/1/noun/2c/1",
           "fingerprint": "a6ae49f9e3ba1a18856ce88d44b06a1b26380e3c96376850d1b2d05c8c90e8fc",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "記号の読み方を示す手引き",
           "gloss": "凡例",
           "status": "verified"

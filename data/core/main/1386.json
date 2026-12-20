@@ -241,45 +241,18 @@
       "cores": [
         {
           "id": "c1",
-          "image": "ほかのものが混じらない",
+          "image": "混じり気なく突き抜ける",
           "origin": {
             "parts": [
               {
                 "form": "古英語 scir",
-                "meaning": "純粋な・混じり気のない"
+                "meaning": "純粋な・混じり気のない、澄んだ・半透明の"
               }
             ],
-            "meaning": "混ざり物のない"
+            "meaning": "混ざり物のない",
+            "detail": "英語 sheer（まったく・一直線に）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "向こうが透けるほど薄い",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 scir",
-                "meaning": "澄んだ・半透明の"
-              }
-            ],
-            "meaning": "光を通す"
-          },
-          "bridge": "古い語の透明感を光を通す薄布に重ねる。"
-        },
-        {
-          "id": "c3",
-          "image": "途中で緩まず真っすぐ",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 sheer",
-                "meaning": "まったく・一直線に"
-              }
-            ],
-            "meaning": "途切れず続く（推定）"
-          },
-          "bridge": "緩まず続く斜面からほぼ垂直の姿へ。"
+          "bridge": "余計なものがなければ光も通る。斜面なら緩やかな部分を挟まず一直線に落ちる姿を思い描く。"
         },
         {
           "id": "c4",
@@ -324,7 +297,7 @@
         {
           "key": "mw/1/adjective/2/1",
           "fingerprint": "62ae71076cc9414f89c0cb42bea583c0e35a55b7379ee6699f7152b74e208a02",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "緩い部分なく真上にそびえる",
           "gloss": "切り立った",
           "status": "verified"
@@ -332,7 +305,7 @@
         {
           "key": "mw/1/adjective/3/1",
           "fingerprint": "41e18f2356d63fa4bd08068ece8bb8d469d3f913487c4811fb9246368dfffb05",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "光を通すほど生地が薄い",
           "gloss": "透けるほど薄い",
           "status": "verified"
@@ -340,7 +313,7 @@
         {
           "key": "mw/2/noun/—/1",
           "fingerprint": "67260b3ca9793e2024839b0af6395c7e55e43d513229a5dc19f3fd73799d197a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "向こう側が見えるほどの生地",
           "gloss": "薄い透ける布",
           "status": "verified"
@@ -348,7 +321,7 @@
         {
           "key": "mw/2/noun/—.also/1",
           "fingerprint": "3691a9304c63e58e6c6ea309353cf2fe14e24f284e6547297ed3e88d8e7dab1d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "光を通す薄い窓掛け",
           "gloss": "薄手のカーテン",
           "status": "verified"
@@ -356,8 +329,8 @@
         {
           "key": "mw/3/adverb/1/1",
           "fingerprint": "2575f8a38f129fb237818154c1d4a5e5489186f83fe3cd803020641392c28051",
-          "core": "c3",
-          "interpretation": "ほぼ真下に落ち込む",
+          "core": "c1",
+          "interpretation": "途中で緩まず真下に落ち込む",
           "gloss": "垂直に",
           "status": "verified"
         },

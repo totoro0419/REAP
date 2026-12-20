@@ -18,13 +18,10 @@
               {
                 "form": "古英語 pullian",
                 "meaning": "引き抜く"
-              },
-              {
-                "form": "pull",
-                "meaning": "引く"
               }
             ],
-            "meaning": "引き抜く"
+            "meaning": "引き抜く",
+            "detail": "pull（引く）。"
           },
           "bridge": "引く力で物を動かすほか、行動を繰り出したり、結果を引き寄せたりする。"
         }
@@ -410,7 +407,7 @@
           "key": "extra/pull one's leg",
           "fingerprint": "b8679743a0c8ad7bec2ee4028b3154e562ad0a814c741659df6a2f12d768e0d1",
           "core": "c1",
-          "interpretation": "足を引っ張ると言って人をかつぐ",
+          "interpretation": "足を引くように冗談で相手を惑わす",
           "gloss": "からかう",
           "status": "verified"
         },
@@ -718,7 +715,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "男性の配偶者",
+          "image": "家を切り盛りする人",
           "origin": {
             "parts": [
               {
@@ -732,25 +729,7 @@
             ],
             "meaning": "一家の主人"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "家財をやりくりする",
-          "origin": {
-            "parts": [
-              {
-                "form": "古ノルド語 hūs",
-                "meaning": "家"
-              },
-              {
-                "form": "bōndi",
-                "meaning": "家の主"
-              }
-            ],
-            "meaning": "一家の主人"
-          },
-          "bridge": "家を切り盛りする人から、物を大切に使う働きへ。"
+          "bridge": "古い「一家の主人」の見方から、家族関係に注目すれば夫、家財の扱いなら限りあるものを大事に使うことになる。"
         }
       ],
       "examples": [
@@ -758,22 +737,22 @@
           "key": "mw/1/noun/1/1",
           "fingerprint": "12dea4e7c80a60db21a03d5d0c888a18e35b7d0c1fee5fae705b52104cc4cb99",
           "core": "c1",
-          "interpretation": "婚姻関係にある男性を指す",
+          "interpretation": "家庭での続柄で男性の配偶者を指す",
           "gloss": "夫",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/2/1",
           "fingerprint": "72434232ec8cfd4d6a78f80843f0b602be5f2611a5682471d84d6d7bff8d02f8",
-          "core": "c2",
-          "interpretation": "土地の管理を任された人",
+          "core": "c1",
+          "interpretation": "家財のように土地の管理を任される人",
           "gloss": "管理人",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/3/1",
           "fingerprint": "6cb20ecc12c3340a8e37d244f823e2468cc5407fb177f4cd58537853badfaf13",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "手元の資源を大事に使う人",
           "gloss": "やりくり上手",
           "status": "verified"
@@ -781,15 +760,15 @@
         {
           "key": "mw/2/vt/1a/1",
           "fingerprint": "468cca2294a457cff313a8740e840a7eb034821335a321d66ecbc071a57387a0",
-          "core": "c2",
-          "interpretation": "不足しないよう使う量を抑える",
+          "core": "c1",
+          "interpretation": "家計のように使う量をやりくりする",
           "gloss": "節約する",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/1b/1",
           "fingerprint": "8937041786c63e873557645c4597d983afc582d1279fef453f91afbc4844afdf",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "必要になる時まで力を残す",
           "gloss": "温存する",
           "status": "verified"
@@ -798,7 +777,7 @@
           "key": "extra/husband of ... years",
           "fingerprint": "e073d7ad52a33622e4ec92c5254a28ffd44d75389ec208dccd057ba1046fd6ce",
           "core": "c1",
-          "interpretation": "長く結婚生活を共にする男性",
+          "interpretation": "家庭を長く共にしてきた男性の配偶者",
           "gloss": "夫",
           "status": "verified"
         }

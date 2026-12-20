@@ -12,25 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "幼く世話を要する存在",
-          "origin": {
-            "parts": [
-              {
-                "form": "babe",
-                "meaning": "赤ん坊"
-              },
-              {
-                "form": "-y",
-                "meaning": "小ささや親しみ"
-              }
-            ],
-            "meaning": "小さな赤ん坊"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "親しみを込めた呼び方",
+          "image": "大切に世話する幼い子",
           "origin": {
             "parts": [
               {
@@ -91,23 +73,23 @@
         {
           "key": "mw/1/noun/3a/1",
           "fingerprint": "1cfaf5670ab4e806facb2fdedfd4e54aca31aa84ab43d8e47d8fe1b1e88a07e2",
-          "core": "c2",
-          "interpretation": "歌の中で魅力的な人を指す俗称",
+          "core": "c1",
+          "interpretation": "愛らしさを幼い子に重ねた俗称",
           "gloss": "かわいい女性",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/3b/1",
           "fingerprint": "bb746d598825d0ae981e94fd8e17110d27d6cb1e3cd9725a729fe1054ea29d6e",
-          "core": "c2",
-          "interpretation": "なれなれしく人に呼びかける",
+          "core": "c1",
+          "interpretation": "親しげな愛称でなれなれしく呼びかける",
           "gloss": "ねえ、いい男",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/3c/1",
           "fingerprint": "b5a23b2e8aa0cb36e42bb58aa0d4bc17aee6bc8c618bd2f1d9cf23e50d20849f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "親しい相手を愛情を込めて呼ぶ",
           "gloss": "愛しい人",
           "status": "verified"
@@ -115,8 +97,8 @@
         {
           "key": "mw/1/noun/4/1",
           "fingerprint": "6f78ed5c1f437aefbbf19cf731d029d9492ebfabc783bcdcbc4ce6e401860f4d",
-          "core": "c2",
-          "interpretation": "大切な物を人のように呼ぶ",
+          "core": "c1",
+          "interpretation": "手塩にかけた物を子のように呼ぶ",
           "gloss": "こいつ",
           "status": "verified"
         },
@@ -661,7 +643,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "筋道を立てて説く",
+          "image": "何かを明らかにする手掛かり",
           "origin": {
             "parts": [
               {
@@ -675,61 +657,7 @@
             ],
             "meaning": "明らかにする根拠"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "話の中心となる題材",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 arguere",
-                "meaning": "明らかにする"
-              },
-              {
-                "form": "-ment",
-                "meaning": "手段・結果"
-              }
-            ],
-            "meaning": "明らかにする根拠"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "働きに必要な項",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 arguere",
-                "meaning": "明らかにする"
-              },
-              {
-                "form": "-ment",
-                "meaning": "手段・結果"
-              }
-            ],
-            "meaning": "明らかにする根拠"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c4",
-          "image": "複素数の向き",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 arguere",
-                "meaning": "明らかにする"
-              },
-              {
-                "form": "-ment",
-                "meaning": "手段・結果"
-              }
-            ],
-            "meaning": "明らかにする根拠"
-          },
-          "bridge": ""
+          "bridge": "結論を示す根拠、話を組み立てる題材、値や意味を決める項へとつながる。複素数なら向きを特定する角度を指す。"
         }
       ],
       "examples": [
@@ -753,7 +681,7 @@
           "key": "mw/1/noun/1c/1",
           "fingerprint": "1aad82ad3cb0f7db0302f65b49d59459b7afb288fb31a4c23918fb3a244d72b0",
           "core": "c1",
-          "interpretation": "互いの言い分をぶつけ合う",
+          "interpretation": "それぞれの主張と根拠をぶつけ合う",
           "gloss": "口論",
           "status": "verified"
         },
@@ -776,15 +704,15 @@
         {
           "key": "mw/1/noun/3/1",
           "fingerprint": "a39cb71d1d1f03e17314f2dcbc2b743b2e8e0a4e09026f29686fb5dce2b65361",
-          "core": "c2",
-          "interpretation": "作品が何を語るかを短くまとめる",
+          "core": "c1",
+          "interpretation": "作品の筋を明らかにする要約",
           "gloss": "あらすじ",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/4/1",
           "fingerprint": "8509ab59d7f31f87137c29136ee0fe9b863333f1c8a3ae96eba3f27717e0961f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "作品で取り上げる中心の事柄",
           "gloss": "題材",
           "status": "verified"
@@ -792,7 +720,7 @@
         {
           "key": "mw/1/noun/5a/1",
           "fingerprint": "b3bacaeef3b60371aef157267e6aa7f59217aa96e758f7aee6052dc7d7eade2f",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "関数に渡して値を決める入力",
           "gloss": "引数",
           "status": "verified"
@@ -800,16 +728,16 @@
         {
           "key": "mw/1/noun/5b/1",
           "fingerprint": "ebaf56f570ea459c5e3ce28693260aa35f3ccbb74b0d9234864573c317699bbb",
-          "core": "c3",
-          "interpretation": "動詞が意味上求める人や物の役割",
+          "core": "c1",
+          "interpretation": "動詞の表す関係を決める人や物",
           "gloss": "項",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/5c/1",
           "fingerprint": "1eb894c71e39d9511008b6425e9d055d0aeb2a6447a0275ae39c35706f915586",
-          "core": "c4",
-          "interpretation": "正の実軸から測る角度",
+          "core": "c1",
+          "interpretation": "正の実軸からの角度で向きを示す",
           "gloss": "偏角",
           "status": "verified"
         },

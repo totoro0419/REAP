@@ -612,7 +612,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "相手を低く見る",
+          "image": "相手をものともしない",
           "origin": {
             "parts": [
               {
@@ -624,30 +624,17 @@
                 "meaning": "見る"
               }
             ],
-            "meaning": "見下す"
+            "meaning": "見下す",
+            "detail": "in despite of（〜を意に介さず）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "妨げをものともせず",
-          "origin": {
-            "parts": [
-              {
-                "form": "in despite of",
-                "meaning": "〜を意に介さず"
-              }
-            ],
-            "meaning": "〜に逆らって"
-          },
-          "bridge": "句が縮まった前置詞。予想と逆の結果を導く。"
+          "bridge": "人を軽く見れば軽蔑。前置詞では妨げになりそうな事情をものともせず、予想と逆の結果になる。"
         }
       ],
       "examples": [
         {
           "key": "mw/1/preposition/—/1",
           "fingerprint": "41d8f81dde70f551361c8248c17b28adb1bab4f2bdf7e5259261e9197851879f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "騒音が眠りを妨げない",
           "gloss": "〜にもかかわらず",
           "status": "verified"
@@ -664,7 +651,7 @@
           "key": "mw/2/noun/2/1",
           "fingerprint": "8e9159fe53d31b1b7dc25bc7dfd49312d73510187733e747dd0c65852b0a9ddb",
           "core": "c1",
-          "interpretation": "悪意から相手を傷つける",
+          "interpretation": "相手を軽んじてわざと傷つける",
           "gloss": "意地悪",
           "status": "verified"
         },
@@ -687,7 +674,7 @@
         {
           "key": "extra/despite doing",
           "fingerprint": "0a41a953a56212119f71f4ec7bbef370f04cc45ee3a3ea2dd0d76b8a89c801a0",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "出だしの不利をはね返す",
           "gloss": "〜したにもかかわらず",
           "status": "verified"
@@ -695,7 +682,7 @@
         {
           "key": "extra/despite the fact that",
           "fingerprint": "ab0d048ddb826c5b2ca77cfb91312da7fa853502f19390ee2d360d343800ff4f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "試験という事情を押して助ける",
           "gloss": "〜という事実にもかかわらず",
           "status": "verified"
@@ -703,7 +690,7 @@
         {
           "key": "extra/despite oneself",
           "fingerprint": "345f37f65f74f6cac3aaf80db602b7b79e36c29e88fded1698a0a3e046ac5bbe",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "自分の意思に逆らい笑みがこぼれる",
           "gloss": "思わず",
           "status": "verified"

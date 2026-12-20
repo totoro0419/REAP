@@ -330,7 +330,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "様子を見守り、気づかせる",
+          "image": "変化を見張って知らせる",
           "origin": {
             "parts": [
               {
@@ -342,37 +342,10 @@
                 "meaning": "〜する人"
               }
             ],
-            "meaning": "注意を与える人"
+            "meaning": "注意を与える人",
+            "detail": "英語 monitor（警告するもの）。艦名 Monitor（警告を与えるもの）。"
           },
-          "bridge": "見守る人から変化を追う装置へ。"
-        },
-        {
-          "id": "c2",
-          "image": "オオトカゲ",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 monitor",
-                "meaning": "警告するもの"
-              }
-            ],
-            "meaning": "危険を知らせるとされた動物"
-          },
-          "bridge": "ワニの接近を知らせるという伝承にちなむ名。"
-        },
-        {
-          "id": "c3",
-          "image": "モニター艦",
-          "origin": {
-            "parts": [
-              {
-                "form": "艦名 Monitor",
-                "meaning": "警告を与えるもの"
-              }
-            ],
-            "meaning": "警告の意味を込めた艦名"
-          },
-          "bridge": ""
+          "bridge": "見守る人や装置を指す。危険を知らせるという伝承の動物や、警告を込めた艦名にも使われる。"
         }
       ],
       "examples": [
@@ -380,7 +353,7 @@
           "key": "mw/1/noun/1a/1",
           "fingerprint": "17e0f9c0b4009bffd07be88c928f880f4cfc874dc7e104756f8c0bb89b594ec8",
           "core": "c1",
-          "interpretation": "学級の世話を任された生徒",
+          "interpretation": "学級の様子を見守る役の生徒",
           "gloss": "学級委員",
           "status": "verified"
         },
@@ -411,16 +384,16 @@
         {
           "key": "mw/1/noun/2/1",
           "fingerprint": "8f2a722ac412eaa7f166d30eed7a2a4172212b77f39cb3cf4c6bc6e43a542277",
-          "core": "c2",
-          "interpretation": "大型のトカゲの仲間",
+          "core": "c1",
+          "interpretation": "危険を告げるとされた大型トカゲ",
           "gloss": "オオトカゲ",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/3a/1",
           "fingerprint": "f25219ab0b8ea06909f829577811521d567e516db8ebb17856a3dad1cdbde541",
-          "core": "c3",
-          "interpretation": "水面からの高さを抑えた装甲艦",
+          "core": "c1",
+          "interpretation": "警告を込めた艦名を受け継ぐ装甲艦",
           "gloss": "モニター艦",
           "status": "verified"
         },

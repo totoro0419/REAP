@@ -13,7 +13,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "文字にして伝える",
+          "image": "書き記して伝える文字",
           "origin": {
             "parts": [
               {
@@ -145,7 +145,7 @@
           "key": "mw/3/noun/—/1",
           "fingerprint": "4ebcb655389e255e1e631ca21ffb8da15d93b5d23ae006f6bdb18612a88b51b4",
           "core": "c2",
-          "interpretation": "契約で家を貸す側",
+          "interpretation": "家を貸す動作の担い手",
           "gloss": "貸主",
           "status": "verified"
         },
@@ -377,7 +377,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "共通点でまとめた集団",
+          "image": "同じ基準で分けた一組",
           "origin": {
             "parts": [
               {
@@ -387,21 +387,7 @@
             ],
             "meaning": "区分・集団"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "質の高さ",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 classis",
-                "meaning": "区分・集団"
-              }
-            ],
-            "meaning": "区分・集団"
-          },
-          "bridge": ""
+          "bridge": "質で組分けすれば等級になる。とりわけ上の組にふさわしい振る舞いが品格を感じさせる。"
         }
       ],
       "examples": [
@@ -464,8 +450,8 @@
         {
           "key": "mw/1/noun/2c/1",
           "fingerprint": "76ce36fb508fb3727e21e83f7c6c51c506c8983284c5b14098aebf6f26e74a16",
-          "core": "c2",
-          "interpretation": "振る舞いに表れる洗練",
+          "core": "c1",
+          "interpretation": "上の階級を思わせる身のこなし",
           "gloss": "品格",
           "status": "verified"
         },
@@ -504,8 +490,8 @@
         {
           "key": "mw/1/noun/5/1",
           "fingerprint": "f4932b67e62436460ae7f7813fde0b2687f3e9d755fdf63837481714f472bc09",
-          "core": "c2",
-          "interpretation": "集団の中で群を抜く存在",
+          "core": "c1",
+          "interpretation": "同じ組でも一段上の実力を持つ存在",
           "gloss": "最強のチーム",
           "status": "verified"
         },
@@ -552,7 +538,7 @@
         {
           "key": "extra/in a class of one's own",
           "fingerprint": "cbd0599fc7505e7438ce74ce6c61e4d811f8954a3669ce08577fdf715733b9d4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "他と同じ枠に入らないほど優れる",
           "gloss": "別格",
           "status": "verified"
@@ -594,24 +580,6 @@
             "meaning": "徐々に形になること"
           },
           "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "開発された一帯",
-          "origin": {
-            "parts": [
-              {
-                "form": "develop",
-                "meaning": "展開する"
-              },
-              {
-                "form": "-ment",
-                "meaning": "過程・結果"
-              }
-            ],
-            "meaning": "徐々に形になること"
-          },
-          "bridge": ""
         }
       ],
       "examples": [
@@ -634,16 +602,16 @@
         {
           "key": "mw/1/noun/3/1",
           "fingerprint": "f1be15cb5fa6d1b1012b6792fdbc9c03b3310bfa5d857c3c98d15a895396dd7e",
-          "core": "c2",
-          "interpretation": "工場のために整備した区画",
+          "core": "c1",
+          "interpretation": "工場のための開発で生まれた区画",
           "gloss": "工業団地",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/3.especially/1",
           "fingerprint": "938e9f72f4e3ac0163acb2d5ec2c7af9d82106e2d62786e8a3f4ea9f5ae77cfa",
-          "core": "c2",
-          "interpretation": "住宅をまとめて建てた地域",
+          "core": "c1",
+          "interpretation": "開発で住宅が建ち並んだ一帯",
           "gloss": "新興住宅地",
           "status": "verified"
         },
@@ -718,21 +686,7 @@
             ],
             "meaning": "囲い地・集落"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "町を成す人々",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 tūn",
-                "meaning": "囲い地・集落"
-              }
-            ],
-            "meaning": "囲い地・集落"
-          },
-          "bridge": ""
+          "bridge": "暮らしの場を指す言葉で、その場に暮らす人々全体も表せる。"
         }
       ],
       "examples": [
@@ -787,7 +741,7 @@
         {
           "key": "mw/1/noun/4a/1",
           "fingerprint": "12e268234f2bd372f188471af3d016308e85870ff0dcac77d6deae6c733c9643",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "住民全員をひとまとめにする",
           "gloss": "町の人総出",
           "status": "verified"
@@ -795,7 +749,7 @@
         {
           "key": "mw/1/noun/4b/1",
           "fingerprint": "78b7de82ba77dcb5ca04fa2dbc5dc3dab070647b0d494780b53fe79be5a7e387",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "大学関係者と対になる地元の人",
           "gloss": "地域住民",
           "status": "verified"
@@ -860,14 +814,14 @@
           "key": "extra/go to town on",
           "fingerprint": "f24f08a41c18e2b124898382c93fec221445de96222fa9b3538eacc6360b5ad0",
           "core": "c1",
-          "interpretation": "遠慮なく思う存分取り組む",
+          "interpretation": "街に繰り出す勢いで存分に取り組む",
           "gloss": "大いに力を入れる",
           "status": "verified"
         },
         {
           "key": "extra/the talk of the town",
           "fingerprint": "29cbc61cfdad16a959226e3c5c21d0c979b473ef285f0617f09991cf442c677a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "町の人々が盛んに話すこと",
           "gloss": "町中の話題",
           "status": "verified"

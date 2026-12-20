@@ -18,13 +18,10 @@
               {
                 "form": "古英語 sæd",
                 "meaning": "まくもの・種の一粒"
-              },
-              {
-                "form": "英語 seed",
-                "meaning": "まく種"
               }
             ],
-            "meaning": "まけば芽を出す種"
+            "meaning": "まけば芽を出す種",
+            "detail": "種をまくことを表す語の競技用法。英語 seed（まく種）。"
           },
           "bridge": "将来育つ小さなもと。競技では、種を離してまくように強い選手を別々の枠に置く。"
         }
@@ -195,7 +192,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "その場に根づかせる",
+          "image": "その場にしっかり据える",
           "origin": {
             "parts": [
               {
@@ -204,24 +201,9 @@
               }
             ],
             "meaning": "植えたばかりの草木",
-            "detail": "植えたばかりの若木や草（古英語 plante）"
+            "detail": "植えたばかりの若木や草（古英語 plante）。一定の場所に設置した機械や道具。英語 plant（植える・据える）。"
           },
-          "bridge": "植物のように人や考えを定着させる。"
-        },
-        {
-          "id": "c2",
-          "image": "据え付けた設備一式",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 plant",
-                "meaning": "植える・据える"
-              }
-            ],
-            "meaning": "据え付けた機械や道具",
-            "detail": "一定の場所に設置した機械や道具"
-          },
-          "bridge": "据えた機械から、それを収める施設全体へ。"
+          "bridge": "土に据えれば植物が根づく。機械を据え付ければ、生産に使う設備や工場をまとめて指せる。"
         }
       ],
       "examples": [
@@ -340,7 +322,7 @@
         {
           "key": "mw/2/noun/2a/1",
           "fingerprint": "8758d4c600f969c2b283d338adc782dc8e325de20e4eeb6cc6c293917934240a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "生産のために据えた施設",
           "gloss": "工場施設",
           "status": "verified"
@@ -348,15 +330,15 @@
         {
           "key": "mw/2/noun/2b/1",
           "fingerprint": "13f87eafc87b19419d6ba7a71dece72d9ecf61fb42642aed542d58bd24afa25b",
-          "core": "c2",
-          "interpretation": "生産設備をまとめた場所",
+          "core": "c1",
+          "interpretation": "生産設備をまとめて据えた場所",
           "gloss": "工場",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/2b.also/1",
           "fingerprint": "1e39d7b714c4133756751a02b2beda6c4f6ce5fb13094c66ca125578897f7c99",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "発電設備を一か所に集めた施設",
           "gloss": "発電所",
           "status": "verified"
@@ -364,15 +346,15 @@
         {
           "key": "mw/2/noun/2c/1",
           "fingerprint": "7c8d2742a9682ee61a4b594120e6cb5cdb90c5ac1f00ec9686a92cffd5ed93fe",
-          "core": "c2",
-          "interpretation": "事業を支える施設や機械の総体",
+          "core": "c1",
+          "interpretation": "事業のために据えた設備全体",
           "gloss": "設備一式",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/2d/1",
           "fingerprint": "64362aa744079f3af6595726693e8b88e1130250d3882f542e6f39f4843ef60f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "教育に使う建物や装置の全体",
           "gloss": "校舎や設備",
           "status": "verified"
@@ -389,7 +371,7 @@
           "key": "mw/2/noun/4/1",
           "fingerprint": "bf6f1305bee455a943f65cf54549b7528913c4b7f9b2a8459497b712e00c23f7",
           "core": "c1",
-          "interpretation": "前もって人中に紛れ込ませた人",
+          "interpretation": "前もって人の中に配置した仕込み役",
           "gloss": "さくら",
           "status": "verified"
         },
@@ -420,13 +402,10 @@
               {
                 "form": "古ノルド語 blómi と同系の北欧語",
                 "meaning": "花"
-              },
-              {
-                "form": "英語 bloom",
-                "meaning": "花・花のような色つや"
               }
             ],
-            "meaning": "開いた花・咲いている姿"
+            "meaning": "開いた花・咲いている姿",
+            "detail": "花を表す語が表面の色や薄い付着物も指す。英語 bloom（花・花のような色つや）。"
           },
           "bridge": "成長が目に見える様子にも、表面にふわっと現れる色や粉にも重なる。"
         }

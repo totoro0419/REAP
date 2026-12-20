@@ -383,31 +383,17 @@
       "cores": [
         {
           "id": "c1",
-          "image": "親しみを寄せる相手",
+          "image": "親しく寄り添う仲間",
           "origin": {
             "parts": [
               {
                 "form": "古英語 frēond",
-                "meaning": "親しい人"
+                "meaning": "親しい人、友人"
               }
             ],
             "meaning": "親しい人"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "味方になって支える",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 frēond",
-                "meaning": "友人"
-              }
-            ],
-            "meaning": "友人"
-          },
-          "bridge": "親しい人のように頼れる存在。"
+          "bridge": "親しさに注目すると友人、そばで支える面に注目すると味方。"
         }
       ],
       "examples": [
@@ -430,7 +416,7 @@
         {
           "key": "mw/1/noun/2a/1",
           "fingerprint": "23b43be1e3b029d13675f3c4c4d6a9dac99d5c9eff81a6e542738329aa3833ef",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "敵対せず自分の側にいる人",
           "gloss": "味方",
           "status": "verified"
@@ -438,15 +424,15 @@
         {
           "key": "mw/1/noun/2b/1",
           "fingerprint": "abe47b959aaef0317956c7dd654dfdb22eec49a22544085d41a5ceafdf3c407e",
-          "core": "c2",
-          "interpretation": "同じ目的で協力し合う人々",
+          "core": "c1",
+          "interpretation": "同じ志で支え合う仲間",
           "gloss": "同志",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/3/1",
           "fingerprint": "385ac778aeb1f76c70d2921bc79fb5e28333ce5fa589778efb733a003423f9ca",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "活動に好意を寄せて支える人",
           "gloss": "支援者",
           "status": "verified"
@@ -478,7 +464,7 @@
         {
           "key": "mw/1/noun/7/1",
           "fingerprint": "8b40c1292cf457b6d19b834d442723d36e64af761390cc35b784c9692914e4e5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "頼りになる道具を味方に見立てる",
           "gloss": "強い味方",
           "status": "verified"
@@ -486,7 +472,7 @@
         {
           "key": "mw/2/vt/1/1",
           "fingerprint": "68ceb2c0949f162321892a258b89ca6463005d57bc55ea6f4853e1589745f646",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "友として相手の力になる",
           "gloss": "親身に世話をする",
           "status": "verified"

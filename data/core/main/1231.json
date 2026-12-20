@@ -152,7 +152,7 @@
         },
         {
           "id": "c2",
-          "image": "中を掘って取り出す",
+          "image": "奥へと掘り進む",
           "origin": {
             "parts": [
               {
@@ -160,23 +160,10 @@
                 "meaning": "鉱脈、坑道、鉱山"
               }
             ],
-            "meaning": "鉱物を取り出す所"
+            "meaning": "鉱物を取り出す所",
+            "detail": "英語 mine（地下に坑道を掘る）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "地雷や機雷",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 mine",
-                "meaning": "地下に坑道を掘る"
-              }
-            ],
-            "meaning": "地下の坑道に関わる軍事用法"
-          },
-          "bridge": "地下を掘る古い軍事用法から爆発物の名へ。"
+          "bridge": "鉱物や情報を掘り出す。地下の坑道に関わる軍事用法から地雷を指し、水中の機雷にも使う。"
         }
       ],
       "examples": [
@@ -223,8 +210,8 @@
         {
           "key": "mw/3/noun/3a/1",
           "fingerprint": "bf1f437754ff15dca40da2570ba397b3f6588a36edb2614419ef1316f8ea9389",
-          "core": "c3",
-          "interpretation": "地中に残る爆発物",
+          "core": "c2",
+          "interpretation": "地下の坑道にちなむ爆発物の名",
           "gloss": "地雷",
           "status": "verified"
         },
@@ -232,7 +219,7 @@
           "key": "mw/3/noun/4/1",
           "fingerprint": "ac5407b7f6cd93d149fc4a122cbd26a333da88c36caba5e4139a45a64d67a358",
           "core": "c2",
-          "interpretation": "計算で暗号資産を得る施設",
+          "interpretation": "計算で通貨を掘り出すと見る施設",
           "gloss": "暗号資産の採掘施設",
           "status": "verified"
         },
@@ -311,8 +298,8 @@
         {
           "key": "mw/4/vt/4b/1",
           "fingerprint": "feb497330583ec397d482b26e6c8230589971fae6005d0667317ca8d066fcaa3",
-          "core": "c3",
-          "interpretation": "海中に爆発物を仕掛ける",
+          "core": "c2",
+          "interpretation": "地雷に似た爆発物を海に置く",
           "gloss": "機雷を敷設する",
           "status": "verified"
         },
@@ -497,7 +484,7 @@
           "key": "extra/swallow up",
           "fingerprint": "ec68a374ccb77bc5f867eaac153c62f6b208ddace481aef3821c6ca1603b6080",
           "core": "c1",
-          "interpretation": "家賃に収入が吸い取られる",
+          "interpretation": "家賃が収入を丸ごと飲み込む",
           "gloss": "〜を費やさせる",
           "status": "verified"
         }

@@ -44,7 +44,9 @@ try{
       assert.equal(r.after>1,Boolean(r.reason?.trim()),w.id);
       for(const c of a.cores)assert(w.cores.some(x=>x.id===c.id),w.id);
       const forms=new Set(a.cores.flatMap(c=>c.origin.parts.map(p=>p.form)));
-      for(const c of w.cores)for(const p of c.origin.parts)assert(forms.has(p.form),w.id);
+      for(const c of w.cores)for(const p of c.origin.parts){
+        assert(forms.has(p.form)||a.cores.some(x=>x.origin.detail?.includes(p.form)),w.id);
+      }
       w.cores=a.cores;
       let changed=0;
       for(const [j,e] of w.examples.entries()){

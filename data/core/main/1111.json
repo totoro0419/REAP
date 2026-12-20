@@ -457,7 +457,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "命を奪うほどひどく損なう",
+          "image": "人の命を奪う",
           "origin": {
             "parts": [
               {
@@ -465,23 +465,10 @@
                 "meaning": "不法な殺人、苦痛"
               }
             ],
-            "meaning": "人を殺すこと"
+            "meaning": "人を殺すこと",
+            "detail": "英語 a murder of crows（カラスの集団を数える表現）。"
           },
-          "bridge": "殺人の重大さを借りて苦痛や失敗を誇張する。"
-        },
-        {
-          "id": "c2",
-          "image": "カラスの群れ",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 a murder of crows",
-                "meaning": "カラスの集団を数える表現"
-              }
-            ],
-            "meaning": "カラスの一群"
-          },
-          "bridge": ""
+          "bridge": "殺人の重大さを借りて苦痛や失敗を誇張する。カラスの群れに使うのは決まった呼び名で、殺す行為は含まない。"
         }
       ],
       "examples": [
@@ -512,8 +499,8 @@
         {
           "key": "mw/1/noun/3/1",
           "fingerprint": "e93ac8d9eb4b6b239c1ecabe63d013fbf5afaae48afc654d9a082e3e9c62d65a",
-          "core": "c2",
-          "interpretation": "何羽ものカラスをまとめて数える",
+          "core": "c1",
+          "interpretation": "殺人を表す語をカラスの群れの名に使う",
           "gloss": "一群",
           "status": "verified"
         },

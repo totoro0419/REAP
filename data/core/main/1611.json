@@ -106,31 +106,17 @@
       "cores": [
         {
           "id": "c1",
-          "image": "作業に使う道具一式",
+          "image": "相手にしっかり組みつく",
           "origin": {
             "parts": [
               {
                 "form": "中英語 takel",
-                "meaning": "道具、船の装備"
+                "meaning": "道具、船の装備、装備"
               }
             ],
             "meaning": "装備、道具"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "相手に組みつく",
-          "origin": {
-            "parts": [
-              {
-                "form": "中英語 takel",
-                "meaning": "装備"
-              }
-            ],
-            "meaning": "道具を取り付ける"
-          },
-          "bridge": "物をしっかりつかむ動作から、相手や難題に向かう姿へ。"
+          "bridge": "用具を組んで対象を操る場面から、相手をつかまえたり難題に取り組んだりする姿を思い浮かべる。"
         }
       ],
       "examples": [
@@ -138,7 +124,7 @@
           "key": "mw/1/noun/1/1",
           "fingerprint": "c30530b530150764af91fce4b1acf25f53438097e8008af6b31105468b35f3e1",
           "core": "c1",
-          "interpretation": "魚を捕るための用具一式",
+          "interpretation": "魚を捕らえるために組む用具一式",
           "gloss": "釣り道具",
           "status": "verified"
         },
@@ -146,7 +132,7 @@
           "key": "mw/1/noun/2a/1",
           "fingerprint": "fe1379bbbe2a76d594f8e0d22cb94105b1fd0afc50987c05e4a272289af29e94",
           "core": "c1",
-          "interpretation": "帆などを操るロープ類",
+          "interpretation": "帆を操るために取り付けるロープ類",
           "gloss": "船の索具",
           "status": "verified"
         },
@@ -161,15 +147,15 @@
         {
           "key": "mw/1/noun/3a/1",
           "fingerprint": "0d9a39939f1fba1d63163c0f22d3c24808db936764322710f0016a21f62eb700",
-          "core": "c2",
-          "interpretation": "体をぶつけて前進を止めるプレー",
+          "core": "c1",
+          "interpretation": "相手に組みつき前進を止めるプレー",
           "gloss": "タックル",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/3b(1)/1",
           "fingerprint": "9273ed31bf1f72dcb3e627103c9626093b4ad3dd51b9bc1c0336bf1881a0d882",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "左側で相手の突進を防ぐ攻撃選手",
           "gloss": "レフトタックル",
           "status": "verified"
@@ -177,7 +163,7 @@
         {
           "key": "mw/1/noun/3b(2)/1",
           "fingerprint": "a13b414480a06e9ce19bbd3f2fe56684b76ef8dfd7a1db74c643075ace0f070c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "中央付近で相手を止める守備選手",
           "gloss": "守備タックル",
           "status": "verified"
@@ -185,7 +171,7 @@
         {
           "key": "mw/2/vt/1a/1",
           "fingerprint": "c129e2cf5dae6ac15e224d68be3f72b7fcabce358b5678db286858a929ff6edc",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "逃げる相手に組みついて止める",
           "gloss": "取り押さえる",
           "status": "verified"
@@ -193,7 +179,7 @@
         {
           "key": "mw/2/vt/1b/1",
           "fingerprint": "6c4e1c4e9cf1065f09391e741dd539557782c24461f2662552d6ebd8ade4e244",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "ボールを持つ相手の前進を止める",
           "gloss": "タックルで止める",
           "status": "verified"
@@ -201,15 +187,15 @@
         {
           "key": "mw/2/vt/2/1",
           "fingerprint": "44debc29bed54ea56b5da2b117480e78e7109dd3234a68f07abc6ebacf54c6ed",
-          "core": "c2",
-          "interpretation": "難題に正面から向き合う",
+          "core": "c1",
+          "interpretation": "難題に組みつくように向き合う",
           "gloss": "取り組む",
           "status": "verified"
         },
         {
           "key": "mw/2/vi/—/1",
           "fingerprint": "8aa9d0a6919850a8faff78f2bcf9f93acd807bbbf2652184ce90cdf439760d65",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "体を使って相手の動きを止める",
           "gloss": "タックルする",
           "status": "verified"
@@ -217,8 +203,8 @@
         {
           "key": "extra/tackle a task",
           "fingerprint": "1e9c978312e88adb0f558b1af862423db45827b743f281066e859be93f8ab2c9",
-          "core": "c2",
-          "interpretation": "難しい仕事に自ら向かう",
+          "core": "c1",
+          "interpretation": "難しい仕事に自分から取り組み始める",
           "gloss": "取りかかる",
           "status": "verified"
         }

@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "心がある方へ傾く",
+          "image": "働きかけで生じる心身の変化",
           "origin": {
             "parts": [
               {
@@ -28,23 +28,10 @@
                 "meaning": "状態"
               }
             ],
-            "meaning": "働きかけで生じた心の状態"
+            "meaning": "働きかけで生じた心の状態",
+            "detail": "ラテン語 affectio（状態・体質）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "体に起きた異常",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 affectio",
-                "meaning": "状態・体質"
-              }
-            ],
-            "meaning": "作用を受けた状態"
-          },
-          "bridge": "同じ語源。古い医学用法では病気の影響を受けること。"
+          "bridge": "心に起きる動きなら特に親しみや愛情。古い医学用法では体が影響を受けた状態をいう。"
         }
       ],
       "examples": [
@@ -67,8 +54,8 @@
         {
           "key": "mw/1/noun/3a(2)/1",
           "fingerprint": "996742c8756a7e55d00a7baadc7d6f7fb0b9022c46b04b9c0d4cf70de5e9a64d",
-          "core": "c2",
-          "interpretation": "肺に現れた体の異常",
+          "core": "c1",
+          "interpretation": "病の影響が肺に現れた状態",
           "gloss": "疾患",
           "status": "verified"
         },

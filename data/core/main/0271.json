@@ -403,37 +403,18 @@
       "cores": [
         {
           "id": "c1",
-          "image": "四つに分けた一角",
+          "image": "全体を区切った一角",
           "origin": {
             "parts": [
               {
                 "form": "ラテン語 quartus",
                 "meaning": "第四の"
-              },
-              {
-                "form": "古仏語 quartier",
-                "meaning": "四分の一・区画"
               }
             ],
             "meaning": "四分の一",
-            "detail": "四分の一（quartarius）"
+            "detail": "ラテン語 quartarius は四分の一、古仏語 quartier は四分の一や区画。英語 quarter が敗者への情けを表すに至った経緯は未詳。"
           },
-          "bridge": "時間や量は四等分する。場所では四つに限らず、区切って割り当てた一角に注目する。"
-        },
-        {
-          "id": "c3",
-          "image": "相手にかける情け",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 quarter",
-                "meaning": "敗者への寛大な扱い"
-              }
-            ],
-            "meaning": "敗者への情け（由来未詳）",
-            "detail": "戦いに敗れた相手を助けること。由来の細部は不詳"
-          },
-          "bridge": "敗者への情けから、争いでの手加減へ。"
+          "bridge": "四等分した一つから、割り当てられた場所へ。敗者への「容赦」は、捕虜に宿所を与えて命を助けることと結びつける説がある。"
         }
       ],
       "examples": [
@@ -560,8 +541,8 @@
         {
           "key": "mw/1/noun/10/1",
           "fingerprint": "112ad4003fa4acebdef5b5a86d6e778e79dd13feed56bf0be9251237448a0cea",
-          "core": "c3",
-          "interpretation": "相手を追い詰めず手加減すること",
+          "core": "c1",
+          "interpretation": "敗れた側にも生きる余地を残す",
           "gloss": "容赦",
           "status": "verified"
         },

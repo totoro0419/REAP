@@ -1153,7 +1153,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "押し付けて跡を残す",
+          "image": "ぐっと押しつける",
           "origin": {
             "parts": [
               {
@@ -1166,27 +1166,9 @@
               }
             ],
             "meaning": "押して印をつける",
-            "detail": "押し付けて印をつける（imprimereの過去分詞impressus）"
+            "detail": "押し付けて印をつける（imprimereの過去分詞impressus）。in-（im-）（中へ）。press（強制徴募する）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "強引に駆り出す",
-          "origin": {
-            "parts": [
-              {
-                "form": "in-（im-）",
-                "meaning": "中へ"
-              },
-              {
-                "form": "press",
-                "meaning": "強制徴募する"
-              }
-            ],
-            "meaning": "軍務に就かせる"
-          },
-          "bridge": ""
+          "bridge": "物に押せば跡が、心に押せば印象が残る。徴募の意味は別由来だが、意思に反して役目を押しつけると捉えられる。"
         }
       ],
       "examples": [
@@ -1297,31 +1279,31 @@
         {
           "key": "mw/3/vt/1/1",
           "fingerprint": "4c711e5689406afa873bf725d6155ef74137033d7dcb342db92f1e9e1fde5dbf",
-          "core": "c2",
-          "interpretation": "本人の意思を問わず兵に取る",
+          "core": "c1",
+          "interpretation": "本人の意思を問わず兵役を負わせる",
           "gloss": "強制徴募する",
           "status": "verified"
         },
         {
           "key": "mw/3/vt/2a/1",
           "fingerprint": "e4bc1acd705ffe82c8bce1a254d345ce9310ef5496dd9b23e2a714bbcccb65e1",
-          "core": "c2",
-          "interpretation": "半ば強引に手伝わせる",
+          "core": "c1",
+          "interpretation": "断りにくい形で手伝いを押しつける",
           "gloss": "駆り出す",
           "status": "verified"
         },
         {
           "key": "mw/3/vt/2b/1",
           "fingerprint": "c041bc1cf89964ab0e85c22eab5604c0123380dac0c8de6495e8723542390e3b",
-          "core": "c2",
-          "interpretation": "本来と違う役目に急きょ使う",
+          "core": "c1",
+          "interpretation": "別の用途を無理に割り当てる",
           "gloss": "間に合わせに使う",
           "status": "verified"
         },
         {
           "key": "mw/4/noun/—/1",
           "fingerprint": "f0a4d5915b62dbc0eabf7babc75ded96cbad88f10a7aa97354ae49b60114e7a1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "無理に人を兵役に就かせること",
           "gloss": "強制徴募",
           "status": "verified"
@@ -1677,18 +1659,10 @@
               {
                 "form": "premere",
                 "meaning": "押す"
-              },
-              {
-                "form": "ラテン語 expressus",
-                "meaning": "はっきり示された"
-              },
-              {
-                "form": "英語 express",
-                "meaning": "特別にあてた"
               }
             ],
             "meaning": "押し出す",
-            "detail": "押し出す（exprimereの過去分詞expressus）"
+            "detail": "ラテン語 expressus は「押し出す」exprimere の過去分詞。古仏語expresには明示的・特別の意がある。英語 express は特別の使者や急送の便、特定の駅に停まる列車にも使う。"
           },
           "bridge": "内にあるものを表に出して明らかにする。目的を明示して特別に出す使者や便に注目すると、速達や急行にもつながる。"
         }

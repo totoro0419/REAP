@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "商いや仕事をする場",
+          "image": "商いをする場",
           "origin": {
             "parts": [
               {
@@ -22,25 +22,11 @@
             ],
             "meaning": "商売や作業の小屋（それ以前は不確か）"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "相手や品を探す",
-          "origin": {
-            "parts": [
-              {
-                "form": "中英語 shoppe",
-                "meaning": "商売や作業の小屋（それ以前は不確か）"
-              }
-            ],
-            "meaning": "商売や作業の小屋（それ以前は不確か）"
-          },
-          "bridge": ""
+          "bridge": "作業場や売り場を指す。買い手なら店を回って探し、売り手なら買ってくれる相手を探す。"
         },
         {
           "id": "c3",
-          "image": "警察に知らせる",
+          "image": "当局に人を売る",
           "origin": {
             "parts": [
               {
@@ -121,7 +107,7 @@
         {
           "key": "mw/2/vi/1a/1",
           "fingerprint": "fd497f80c39aafa58ddc3f2dbe1dcc9c8de91fb877c9474401af703e62b07237",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "買うつもりで商品を見て回る",
           "gloss": "買い物をする",
           "status": "verified"
@@ -129,16 +115,16 @@
         {
           "key": "mw/2/vi/1b/1",
           "fingerprint": "a1d3946c64390961c3abbe34610187c57d47dec89e86ad85812bd6ba328a9bbe",
-          "core": "c2",
-          "interpretation": "複数の条件を見て選ぶ",
+          "core": "c1",
+          "interpretation": "店を回るように条件を見比べる",
           "gloss": "比較して回る",
           "status": "verified"
         },
         {
           "key": "mw/2/vi/2/1",
           "fingerprint": "39a31db2d6cb757efab297c118349ee7e5e31fb149a57031df205940a72281a0",
-          "core": "c2",
-          "interpretation": "人材を候補から見比べて探す",
+          "core": "c1",
+          "interpretation": "品選びのように人材を見比べる",
           "gloss": "広く探す",
           "status": "verified"
         },
@@ -153,7 +139,7 @@
         {
           "key": "mw/2/vt/2/1",
           "fingerprint": "7e972bccdeb5b46d5fe4be70ecb6e1a37f156635c35530ed2a097ac91eab0c33",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "場所を巡って買う品を選ぶ",
           "gloss": "市場を見て回る",
           "status": "verified"
@@ -161,23 +147,23 @@
         {
           "key": "mw/2/vt/3/1",
           "fingerprint": "66f8b06359b92e89ba29a82674bf8f2ef723c372626c00c4f300c92333294647",
-          "core": "c2",
-          "interpretation": "案を受け入れる相手を探し回る",
+          "core": "c1",
+          "interpretation": "案の買い手を求めて回る",
           "gloss": "売り込む",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/3.especially/1",
           "fingerprint": "9c4a770a0b694b610f83a93ae021c505dff9d0e4b3e840a4e989e32df41c1d9d",
-          "core": "c2",
-          "interpretation": "引き取りを希望する相手を探す",
+          "core": "c1",
+          "interpretation": "選手を受け入れる取引相手を探す",
           "gloss": "移籍先を探す",
           "status": "verified"
         },
         {
           "key": "extra/go shopping",
           "fingerprint": "9a9691b4498a6230b0ac5840f0cab6669eefdbd18576d370ccea859d7afd8f1d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "品物を選んで買いに行く",
           "gloss": "買い物に行く",
           "status": "verified"
@@ -201,7 +187,7 @@
         {
           "key": "extra/do the shopping",
           "fingerprint": "cc764168dee9ba6e05a7ea736562cc8fe6fd49deca912cd0c84a4cd2c4d7a883",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "暮らしに必要な品を買いそろえる",
           "gloss": "買い出し",
           "status": "verified"

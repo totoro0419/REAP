@@ -119,7 +119,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "中に取り込む",
+          "image": "食べて取り込む",
           "origin": {
             "parts": [
               {
@@ -129,21 +129,7 @@
             ],
             "meaning": "食べる・消費する"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "少しずつ食い減らす",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 etan",
-                "meaning": "食べる・消費する"
-              }
-            ],
-            "meaning": "食べる・消費する"
-          },
-          "bridge": ""
+          "bridge": "食べる側は中に取り込み、食べられる側はその分減る。時間や心の余裕も同じように減っていく。"
         }
       ],
       "examples": [
@@ -158,8 +144,8 @@
         {
           "key": "mw/1/vt/2a/1",
           "fingerprint": "1a68e314c487dff7b97863b0cc6848f1e321b3f0349a9b99e98c5732293912dc",
-          "core": "c2",
-          "interpretation": "使うたびに大量に減らす",
+          "core": "c1",
+          "interpretation": "大量に食うように使い減らす",
           "gloss": "消費する",
           "status": "verified"
         },
@@ -167,14 +153,14 @@
           "key": "mw/1/vt/2b/1",
           "fingerprint": "f1a9178ac02b1e28e45620cb553a046966b10bf6da3b18cab6278147facc5bbe",
           "core": "c1",
-          "interpretation": "損を外に転嫁せず自分で引き受ける",
+          "interpretation": "損を自分でのみ込んで引き受ける",
           "gloss": "費用を負担する",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/3a/1",
           "fingerprint": "fc9574a8d8d90d4beec141e3668aa29b0d6d814efa93ac54ed8e7b28d2354f59",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "表面から少しずつ物質を奪う",
           "gloss": "腐食させる",
           "status": "verified"
@@ -182,7 +168,7 @@
         {
           "key": "mw/1/vt/3b/1",
           "fingerprint": "98aa609165d0b696b7c41b145324cab2ced28a2272a05f7d220220e3167934b3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "悩みが心の内側をむしばむ",
           "gloss": "悩ませる",
           "status": "verified"
@@ -214,7 +200,7 @@
         {
           "key": "mw/1/vi/2/1",
           "fingerprint": "1c65f4a7ab6659f0296bce3009daeed407c267a9e121d3875b9897a1b4f6293c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "不安が少しずつ心をむしばむ",
           "gloss": "心をさいなむ",
           "status": "verified"
@@ -246,7 +232,7 @@
         {
           "key": "extra/eat into",
           "fingerprint": "9eea535656569994b384c8d4e60659075bc8462ed6e481e4b13a5d9d1661cd1b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "使える時間の一部に食い込む",
           "gloss": "時間を削る",
           "status": "verified"
@@ -966,7 +952,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "離れた人に声を届ける",
+          "image": "耳に届く音",
           "origin": {
             "parts": [
               {
@@ -974,23 +960,10 @@
                 "meaning": "電話（短縮）"
               }
             ],
-            "meaning": "電話（短縮）"
+            "meaning": "電話（短縮）",
+            "detail": "ギリシャ語 phōnē（声・音）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "音や言葉を担う",
-          "origin": {
-            "parts": [
-              {
-                "form": "ギリシャ語 phōnē",
-                "meaning": "声・音"
-              }
-            ],
-            "meaning": "声・音"
-          },
-          "bridge": ""
+          "bridge": "声は言葉を伝える音。遠くに声を届けるtelephoneを縮めたのが、通話機器を指すphone。"
         }
       ],
       "examples": [
@@ -1037,7 +1010,7 @@
         {
           "key": "mw/4/noun combining form/1/1",
           "fingerprint": "60e509f7cbc8ba3ec31c6f27ebd20f1de204b1ceeed0f34015a0e4e25294e6a4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "小さな音を拾う機器を作る要素",
           "gloss": "音",
           "status": "verified"
@@ -1045,7 +1018,7 @@
         {
           "key": "mw/4/noun combining form/2/1",
           "fingerprint": "be66b6284480a72dee1b61c3ba8cdaf9078d494a970f2e2d96b9858dd9f63963",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "木を鳴らして音を出す楽器の要素",
           "gloss": "音",
           "status": "verified"
@@ -1053,7 +1026,7 @@
         {
           "key": "mw/4/noun combining form/3/1",
           "fingerprint": "8a9761161e41e65e2fdae4c32e3c27f5623ff855a730e5ce5b0df8b0db9641c0",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "同じ音で発音する別の語",
           "gloss": "同音語",
           "status": "verified"
@@ -1061,15 +1034,15 @@
         {
           "key": "mw/4/noun combining form/4/1",
           "fingerprint": "5893b95cd623b93ad82817fa799bf076312382354f909c06f58bf622e86c7d56",
-          "core": "c2",
-          "interpretation": "話す言語で人を区別する",
+          "core": "c1",
+          "interpretation": "口にする言語で話者を分ける",
           "gloss": "フランス語話者",
           "status": "verified"
         },
         {
           "key": "mw/5/adjective combining form/—/1",
           "fingerprint": "8fc4b5b0ec5565ab3007966526f7c9e24b752497de399a2e3cf3188452e3f141",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "地域で話される言葉を示す",
           "gloss": "フランス語を話す",
           "status": "verified"
@@ -1110,7 +1083,7 @@
           "key": "extra/phone it in",
           "fingerprint": "19e282b7aa2630c542ed0db0b9190afe1de0075f7daf8a27133f999cfa162dd8",
           "core": "c1",
-          "interpretation": "その場に出ずに済ませるような手抜き",
+          "interpretation": "電話一本で済ますように手間を省く",
           "gloss": "手を抜く",
           "status": "verified"
         },

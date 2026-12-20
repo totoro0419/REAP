@@ -286,7 +286,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "力が加わっても揺るがない",
+          "image": "しっかりと固まる",
           "origin": {
             "parts": [
               {
@@ -294,23 +294,10 @@
                 "meaning": "強い、安定した"
               }
             ],
-            "meaning": "しっかりしている"
+            "meaning": "しっかりしている",
+            "detail": "イタリア語 firma（署名）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "名を掲げて営む事業体",
-          "origin": {
-            "parts": [
-              {
-                "form": "イタリア語 firma",
-                "meaning": "署名"
-              }
-            ],
-            "meaning": "署名して確定すること"
-          },
-          "bridge": "署名から商号、さらにその企業へ。"
+          "bridge": "形や態度が固まれば力を受けても揺るがない。会社の意味は、署名で取り決めを固めることから商号を経て捉える。"
         }
       ],
       "examples": [
@@ -437,16 +424,16 @@
         {
           "key": "mw/4/noun/1/1",
           "fingerprint": "30ec7caf22f380218dc79cf4124ffdf1b99688e13e926e4b5e23077ba7b77e6c",
-          "core": "c2",
-          "interpretation": "共同で商売を営むときの名",
+          "core": "c1",
+          "interpretation": "署名に用いる共同の商売の名",
           "gloss": "商号",
           "status": "verified"
         },
         {
           "key": "mw/4/noun/3/1",
           "fingerprint": "a91bce028cfc4178451c498b19635a697167ff0a4f384ab8ca99cf75768ed15c",
-          "core": "c2",
-          "interpretation": "仕事を営む一つの組織",
+          "core": "c1",
+          "interpretation": "一つの商号のもとにまとまった組織",
           "gloss": "会社",
           "status": "verified"
         },

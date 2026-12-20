@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "関わりがある",
+          "image": "自分にも関わってくる",
           "origin": {
             "parts": [
               {
@@ -26,43 +26,7 @@
             ],
             "meaning": "一緒にふるって混ぜる"
           },
-          "bridge": "中世ラテン語で物事に関係する意。"
-        },
-        {
-          "id": "c2",
-          "image": "心に引っかかる",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 con",
-                "meaning": "一緒に"
-              },
-              {
-                "form": "cernere",
-                "meaning": "ふるう"
-              }
-            ],
-            "meaning": "一緒にふるって混ぜる"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "関わっている事業",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 con",
-                "meaning": "一緒に"
-              },
-              {
-                "form": "cernere",
-                "meaning": "ふるう"
-              }
-            ],
-            "meaning": "一緒にふるって混ぜる"
-          },
-          "bridge": ""
+          "bridge": "関わりが深ければ心にかかる。人が関わって営む仕事をひとまとまりに見れば事業を指す。"
         }
       ],
       "examples": [
@@ -70,7 +34,7 @@
           "key": "mw/1/vt/1a/1",
           "fingerprint": "b9e9622afcfe263055743f2007078a22662e9fa91a1bbe18620770e8528f3216",
           "core": "c1",
-          "interpretation": "章が扱う題材を示す",
+          "interpretation": "章の内容が関わる題材",
           "gloss": "〜を扱う",
           "status": "verified"
         },
@@ -101,8 +65,8 @@
         {
           "key": "mw/1/vt/3/1",
           "fingerprint": "e7694a2b0fc74272cd293b9792d33e906a6524a32cd1baf68e480fcdab616f32",
-          "core": "c2",
-          "interpretation": "不安を人の心に生じさせる",
+          "core": "c1",
+          "interpretation": "自分に関わる不安として気にさせる",
           "gloss": "心配させる",
           "status": "verified"
         },
@@ -117,7 +81,7 @@
         {
           "key": "mw/2/noun/1a/1",
           "fingerprint": "d49471b97e096742240ac055fa96a410b2076966ab82fbbff2278fa49d089390",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手の事情を心に留める",
           "gloss": "気遣い",
           "status": "verified"
@@ -125,8 +89,8 @@
         {
           "key": "mw/2/noun/1b/1",
           "fingerprint": "9fc5b51da6448a5aec2ae718dae71bcb043a15373a93564ff6e1c3cd425b2092",
-          "core": "c2",
-          "interpretation": "悪い事態が起きそうで気になる",
+          "core": "c1",
+          "interpretation": "悪い結果が自分にも関わりそうで気にかかる",
           "gloss": "懸念",
           "status": "verified"
         },
@@ -149,7 +113,7 @@
         {
           "key": "mw/2/noun/3b/1",
           "fingerprint": "6c2accec6e2c6045d65d439b2eab99f106dc4ea58052f8f7ed5af9e8981be46d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "気になっている問題",
           "gloss": "懸案",
           "status": "verified"
@@ -157,8 +121,8 @@
         {
           "key": "mw/2/noun/4/1",
           "fingerprint": "2a2edaf7487d4529842fafc5405581320305aeb5d8149486152457f717ec5064",
-          "core": "c3",
-          "interpretation": "家族で営む事業の組織",
+          "core": "c1",
+          "interpretation": "家族で関わって営む事業体",
           "gloss": "企業",
           "status": "verified"
         },
@@ -166,15 +130,15 @@
           "key": "mw/2/noun/5/1",
           "fingerprint": "0653ae75ad24f1ce24f9b7a21a6f3bb5cae59ee80abb559d1a837ea67a44f09d",
           "core": "c1",
-          "interpretation": "名前を知らない物を漠然と指す",
+          "interpretation": "話に出た物をまとめて漠然と指す",
           "gloss": "代物",
           "status": "verified"
         },
         {
           "key": "extra/be concerned about",
           "fingerprint": "cfb969bdc42acad7c89864ccdfd69b34d4ab4cfa6057c50c3a8c944a782e7127",
-          "core": "c2",
-          "interpretation": "気になることに不安を抱く",
+          "core": "c1",
+          "interpretation": "自分のことのように心にかかる",
           "gloss": "心配している",
           "status": "verified"
         },
@@ -182,7 +146,7 @@
           "key": "extra/be concerned with",
           "fingerprint": "dde2a8120003c2a9846dc7041106062b3a2f12879b421fa74494d683e7c605e7",
           "core": "c1",
-          "interpretation": "授業が扱う対象を示す",
+          "interpretation": "授業の内容が関わる対象",
           "gloss": "〜を扱う",
           "status": "verified"
         },
@@ -205,7 +169,7 @@
         {
           "key": "extra/raise concerns about",
           "fingerprint": "867dbe0f675e1a85e47de4514644f07d69a587313775d8a35d2cc947d0ffe028",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "不安な点を話題に出す",
           "gloss": "懸念を示す",
           "status": "verified"
@@ -213,8 +177,8 @@
         {
           "key": "extra/a going concern",
           "fingerprint": "8d9d9d9d6ff4b8cd1845224c20576c1b1230c1135713653851e64a04b28592b8",
-          "core": "c3",
-          "interpretation": "活動が続いている事業体",
+          "core": "c1",
+          "interpretation": "人が関わり続けて営む事業",
           "gloss": "営業中の事業",
           "status": "verified"
         },
@@ -342,7 +306,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "つかんでおけず手を離れる",
+          "image": "つかみきれず手から離れる",
           "origin": {
             "parts": [
               {

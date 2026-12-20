@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "内側に収まっているもの",
+          "image": "ある枠の中に収まる",
           "origin": {
             "parts": [
               {
@@ -24,23 +24,10 @@
                 "meaning": "保つ"
               }
             ],
-            "meaning": "中にまとめて保たれたもの"
+            "meaning": "中にまとめて保たれたもの",
+            "detail": "ラテン語 contentus（収められた、満足した）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "今あるもので気持ちが収まる",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 contentus",
-                "meaning": "収められた、満足した"
-              }
-            ],
-            "meaning": "今の状態で満ち足りた"
-          },
-          "bridge": "望みが手持ちの範囲に収まる。"
+          "bridge": "物や情報なら容器や作品に入った中身。望みが今あるものの範囲に収まれば、心も満ち足りる。"
         }
       ],
       "examples": [
@@ -119,7 +106,7 @@
         {
           "key": "mw/2/adjective/—/1",
           "fingerprint": "6ffe23518c5f32c8f2184d7e26ce0dc958d0d45552345a096c45f0314cd5a9c6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "それだけで心が満ち足りる",
           "gloss": "〜するだけで満足だ",
           "status": "verified"
@@ -127,15 +114,15 @@
         {
           "key": "mw/3/vt/1/1",
           "fingerprint": "5d1181071885bf192b47036264c15ff53423756b73373656a1eb644b770fcdcc",
-          "core": "c2",
-          "interpretation": "説明で相手の気を済ませる",
+          "core": "c1",
+          "interpretation": "説明で相手の気持ちを収める",
           "gloss": "満足させる",
           "status": "verified"
         },
         {
           "key": "mw/3/vt/2/1",
           "fingerprint": "3c2a0c59c9d95b8ae83347c07980fa934cb53c6ab57a34d378b6e77e04f262d3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "手の届く範囲で気を収める",
           "gloss": "〜でよしとする",
           "status": "verified"
@@ -143,7 +130,7 @@
         {
           "key": "mw/4/noun/—/1",
           "fingerprint": "509f9d091dfb60c508908dafc2b43acbdbfb4db804188f6fb93a24686a0b7a57",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "心が満ちるところまで楽しむ",
           "gloss": "心ゆくまで",
           "status": "verified"
@@ -159,8 +146,8 @@
         {
           "key": "extra/be content with",
           "fingerprint": "fa5b1c56c0c9869ebf03e61b23429dceec4a46465d82220bdc5c68634491c0d6",
-          "core": "c2",
-          "interpretation": "今の状態に不満がない",
+          "core": "c1",
+          "interpretation": "手持ちの範囲に望みが収まっている",
           "gloss": "満足している",
           "status": "verified"
         }

@@ -20,33 +20,10 @@
               {
                 "form": "ラテン語 secundus",
                 "meaning": "後に続く"
-              },
-              {
-                "form": "ラテン語 secundāre",
-                "meaning": "助ける"
-              },
-              {
-                "form": "secunda",
-                "meaning": "二番目の"
-              },
-              {
-                "form": "pars",
-                "meaning": "部分"
-              },
-              {
-                "form": "minuta",
-                "meaning": "細分された"
-              },
-              {
-                "form": "フランス語 en",
-                "meaning": "〜の位置に"
-              },
-              {
-                "form": "second",
-                "meaning": "第二の"
               }
             ],
-            "meaning": "後に続く"
+            "meaning": "後に続く",
+            "detail": "ラテン語 secundāre は「助ける」。秒は secunda pars minuta（二度目に細分した部分）。出向の用法にはフランス語 en second（第二の位置に）が関わる。"
           },
           "bridge": "先に立つ人に続けば補佐、本来の任務に次ぐ別の任務に回せば出向。時間や角度は二度目の六十分割で秒になる。"
         }
@@ -272,7 +249,7 @@
           "key": "mw/4/noun/1b/2",
           "fingerprint": "32196fb63c6fe58f975e111b32a46dc5e4688a7b3719abe5d924ee1db62df0e5",
           "core": "c1",
-          "interpretation": "分をさらに割って得る時間の単位",
+          "interpretation": "分をさらに割った秒を時間の基準とする",
           "gloss": "秒",
           "status": "verified"
         },
@@ -393,7 +370,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "認めた上で予想を覆す",
+          "image": "いったんそうだと認める",
           "origin": {
             "parts": [
               {
@@ -401,23 +378,10 @@
                 "meaning": "〜ではあるが"
               }
             ],
-            "meaning": "〜ではあるが"
+            "meaning": "〜ではあるが",
+            "detail": "as though（あたかも〜のように）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "仮の状況と重ねる",
-          "origin": {
-            "parts": [
-              {
-                "form": "as though",
-                "meaning": "あたかも〜のように"
-              }
-            ],
-            "meaning": "あたかも〜のように"
-          },
-          "bridge": "as though全体で様子や見立てを示す。"
+          "bridge": "一つの事情を認めても予想通りとは限らない。asと組むと、仮にそうだとした場合と様子を重ねる。"
         }
       ],
       "examples": [
@@ -456,16 +420,16 @@
         {
           "key": "extra/as though + hypothetical",
           "fingerprint": "a29b5d3d24c7fa1816747411163063625c0464d7fa84a70efc0f137f9ec36405",
-          "core": "c2",
-          "interpretation": "仮の状況に重ねて振る舞いを描く",
+          "core": "c1",
+          "interpretation": "仮にそうならと振る舞いを重ねる",
           "gloss": "まるで〜かのように",
           "status": "verified"
         },
         {
           "key": "extra/as though + indicative",
           "fingerprint": "2b7cafe08ed05674fd58eaf3c0306d022f107f6412164755807c60591bbadbc4",
-          "core": "c2",
-          "interpretation": "見た様子から状況を推し量る",
+          "core": "c1",
+          "interpretation": "そうだとした場合に似た様子から推し量る",
           "gloss": "〜のようだ",
           "status": "verified"
         },

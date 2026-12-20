@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "平らな面",
+          "image": "物を並べる平らな面",
           "origin": {
             "parts": [
               {
@@ -22,49 +22,7 @@
             ],
             "meaning": "板・書き板"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "食卓を囲む場",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 tabula",
-                "meaning": "板・書き板"
-              }
-            ],
-            "meaning": "板・書き板"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "議論の場",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 tabula",
-                "meaning": "板・書き板"
-              }
-            ],
-            "meaning": "板・書き板"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c4",
-          "image": "情報を並べた表",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 tabula",
-                "meaning": "板・書き板"
-              }
-            ],
-            "meaning": "板・書き板"
-          },
-          "bridge": ""
+          "bridge": "食べ物を並べて人が囲めば食卓、議案を置けば交渉の場。情報を並べて見渡せるようにすれば表になる。"
         }
       ],
       "examples": [
@@ -79,7 +37,7 @@
         {
           "key": "mw/1/noun/1b(1)/1",
           "fingerprint": "2cf6e128011c4f9a009326149d8599c51dd87a01be6bdb374ed9bc9c0bee0fc9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "同じ食卓を囲む人々を指す",
           "gloss": "同席者全員",
           "status": "verified"
@@ -87,15 +45,15 @@
         {
           "key": "mw/1/noun/1b(2)/1",
           "fingerprint": "a81acc3ef1947867273db65ffa1685998a451d783d6a1ed7303080446310e174",
-          "core": "c3",
-          "interpretation": "向かい合って条件を話し合う場",
+          "core": "c1",
+          "interpretation": "卓を挟んで条件を話し合う場",
           "gloss": "交渉の席",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/1c(1)/1",
           "fingerprint": "02b18495a82bc7eb96a5ee26ce489e5919b5945b09826e0c0114d7f3891e3c72",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "食卓で供される料理を指す",
           "gloss": "家庭の食事",
           "status": "verified"
@@ -103,7 +61,7 @@
         {
           "key": "mw/1/noun/1c(2)/1",
           "fingerprint": "d6a1888ad822be12e0978f6535b40477082650b31933c9ab142e796175e00024",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "食べるために席につく",
           "gloss": "食卓に",
           "status": "verified"
@@ -111,15 +69,15 @@
         {
           "key": "mw/1/noun/2a/1",
           "fingerprint": "7b6763b8b03af87d58c3403e87cda0a3473a65dce58d6813df4c413474025664",
-          "core": "c4",
-          "interpretation": "数値を並べて比較しやすくする",
+          "core": "c1",
+          "interpretation": "数値を縦横に並べて見比べる",
           "gloss": "表",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/2b/1",
           "fingerprint": "d22345888a75b1239a744202744b46b2736c1c8f197da781ac47bccfc7e30e74",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "内容の並びを一覧にまとめる",
           "gloss": "目次",
           "status": "verified"
@@ -151,16 +109,16 @@
         {
           "key": "mw/2/vt/1a/1",
           "fingerprint": "72d4144e2e562b1b8fc828a138a0bc0107e6dc919e0450b2c2f3f9326d28cdd2",
-          "core": "c3",
-          "interpretation": "米国では議案を脇に置いておく",
+          "core": "c1",
+          "interpretation": "米国では議案を卓上に置いたままにする",
           "gloss": "棚上げする",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/1b/1",
           "fingerprint": "f425f4aed5a5b3a6b067558fd02cab1e23742c548ffe5fb58d3395028f4feb75",
-          "core": "c3",
-          "interpretation": "英国では議論の場に議案を出す",
+          "core": "c1",
+          "interpretation": "英国では議案を議論の卓に載せる",
           "gloss": "提出する",
           "status": "verified"
         },
@@ -175,7 +133,7 @@
         {
           "key": "mw/2/vt/2/1",
           "fingerprint": "f39bffc157c6ec668b2c44e2b413a446c3006acde1aa3d8e980a312c044aaaed",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "項目ごとに整理して並べる",
           "gloss": "表にする",
           "status": "verified"
@@ -191,7 +149,7 @@
         {
           "key": "mw/3/adjective/2/1",
           "fingerprint": "10a276aa3672f829031f101cee9da89f4c483b12495e0ce126687a8968d33594",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "加工せず食卓で食べる",
           "gloss": "生食用の",
           "status": "verified"
@@ -199,7 +157,7 @@
         {
           "key": "mw/3/adjective/3/1",
           "fingerprint": "9d8b19e033b94e76b9f1785ffbaadf4865722de22d99bc4bf2d04eea1a3e3f03",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "食卓を囲む時の作法",
           "gloss": "食事作法",
           "status": "verified"
@@ -207,7 +165,7 @@
         {
           "key": "extra/set the table",
           "fingerprint": "0911410a2525c3df1c5ba4f4cd4ba0cc917cb3c0456eaacdc476b0b49c9ade66",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "食卓に食器を並べて整える",
           "gloss": "食事の用意をする",
           "status": "verified"
@@ -215,7 +173,7 @@
         {
           "key": "extra/a table for two",
           "fingerprint": "9c52a57a27a01a1bc9311a4050e0f7ff7698a1c4f258311b8c604ea39ede3684",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "食卓とそこに着く席をまとめて指す",
           "gloss": "席",
           "status": "verified"
@@ -223,7 +181,7 @@
         {
           "key": "extra/on the table",
           "fingerprint": "d616b97f2c8ec409b83f83e364285364af35824137dc560aaadc8084f0e33c0e",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "話し合える案として出ている",
           "gloss": "検討中の",
           "status": "verified"
@@ -231,7 +189,7 @@
         {
           "key": "extra/off the table",
           "fingerprint": "e22786130499d07ba79b7f91f69d9a2b869b3cf2305186227efcaefe00d1e2f5",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "検討の場から外してある",
           "gloss": "選択肢にない",
           "status": "verified"
@@ -239,16 +197,16 @@
         {
           "key": "extra/bring ... to the table",
           "fingerprint": "2ca93e3b22876ba1d78ba57fc2522d70e4eb23754ab00813ff32ba57df365277",
-          "core": "c3",
-          "interpretation": "共同作業に自分の強みを持ち寄る",
+          "core": "c1",
+          "interpretation": "議論の卓に自分の強みを持ち寄る",
           "gloss": "提供する",
           "status": "verified"
         },
         {
           "key": "extra/turn the tables on",
           "fingerprint": "1f2b72ba74554d985df4521260f22b815c18eef3b8bdffa03805c0fdfd45747f",
-          "core": "c3",
-          "interpretation": "相手との有利不利を逆にする",
+          "core": "c1",
+          "interpretation": "卓を回すように双方の立場を入れ替える",
           "gloss": "形勢を逆転する",
           "status": "verified"
         },
@@ -496,7 +454,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "大きな力",
+          "image": "他を上回る大きな力",
           "origin": {
             "parts": [
               {
@@ -504,23 +462,10 @@
                 "meaning": "力・強さ"
               }
             ],
-            "meaning": "力・強さ"
+            "meaning": "力・強さ",
+            "detail": "中英語 main（主要な・大きな）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "全体の中心を担う",
-          "origin": {
-            "parts": [
-              {
-                "form": "中英語 main",
-                "meaning": "主要な・大きな"
-              }
-            ],
-            "meaning": "主要な・大きな"
-          },
-          "bridge": "大きさや強さが他を上回るものに注目する。"
+          "bridge": "力や規模で他を上回るものを思い浮かべる。役割の大きさなら、全体を左右する中心を指す。"
         }
       ],
       "examples": [
@@ -535,7 +480,7 @@
         {
           "key": "mw/1/noun/2a/1",
           "fingerprint": "052f5e941b2cbb7e0f6c962e2d39c4549e7792f21f58c3a941d4e79a80c01778",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "島に対して大きな陸地を指す",
           "gloss": "本土",
           "status": "verified"
@@ -543,7 +488,7 @@
         {
           "key": "mw/1/noun/2b/1",
           "fingerprint": "b3ba2cab91aaf993e695f85ec4850c3c05176c53ad56ff7079b4f871ed81cd2c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "沿岸を離れた広大な海を指す",
           "gloss": "大海",
           "status": "verified"
@@ -551,7 +496,7 @@
         {
           "key": "mw/1/noun/3/1",
           "fingerprint": "d1691d6d5ca1b6cdac9b9e7c2e1394fb8f818d4747d1a72080b5994993c87c3a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "細部を除いた大部分に着目する",
           "gloss": "おおむね",
           "status": "verified"
@@ -559,15 +504,15 @@
         {
           "key": "mw/1/noun/4/1",
           "fingerprint": "74057d42d86b49603723870011f3b0feabbbdaae02d1763807e46fcd3d29091d",
-          "core": "c2",
-          "interpretation": "枝分かれの元になる太い管",
+          "core": "c1",
+          "interpretation": "枝の管を束ねる中心の太い管",
           "gloss": "水道本管",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/5b/1",
           "fingerprint": "074768d35a0f355693ff2ec144ce873f7835497d1d74014770f102aae253bb35",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "船の主要な帆を略して呼ぶ",
           "gloss": "大帆",
           "status": "verified"
@@ -575,7 +520,7 @@
         {
           "key": "mw/2/adjective/1/1",
           "fingerprint": "ca262d15b63692954f153ce3e731a95ecd5693ad5bb4f622685c34e0c4ac2354",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "複数の理由で最も重要なもの",
           "gloss": "主な",
           "status": "verified"
@@ -591,7 +536,7 @@
         {
           "key": "mw/2/adjective/5/1",
           "fingerprint": "dbd0abec7edbe8a06da6d608ed12c8f8b307f29eef0558582fe6397d45da9351",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "文の骨組みを担う独立した節",
           "gloss": "主節",
           "status": "verified"
@@ -599,7 +544,7 @@
         {
           "key": "extra/main course",
           "fingerprint": "187941a6a439c9cf8e1cb772a21812cbf84d2a1243cb97f917eba7208d9a7142",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一連の食事で中心となる料理",
           "gloss": "主菜",
           "status": "verified"
@@ -607,7 +552,7 @@
         {
           "key": "extra/main point",
           "fingerprint": "553ee8a2805e4b21677cd3f63531bcf14b4baa2e0e630a13a5d6a63e6ad1df6c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "細部をまとめる中心の考え",
           "gloss": "要点",
           "status": "verified"
@@ -615,15 +560,15 @@
         {
           "key": "extra/the mains（英）",
           "fingerprint": "e4083aaa8d71bb74801816109ee3694198b39a5e339f0aad48003407ef9dd97b",
-          "core": "c2",
-          "interpretation": "電力を各所へ送る供給網",
+          "core": "c1",
+          "interpretation": "各所に電力を送る大もとの網",
           "gloss": "商用電源",
           "status": "verified"
         },
         {
           "key": "extra/main character",
           "fingerprint": "776f9db3a0b13c766f49c7b48469e38390d1d9e4233ee2a9997f73d0d600cf3a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "物語の中心を担う人物",
           "gloss": "主人公",
           "status": "verified"

@@ -37,7 +37,7 @@
             ],
             "meaning": "報復を加える"
           },
-          "bridge": "wreakの異形用法。作文ではwreak havocを使う。"
+          "bridge": "wreckと混同されることがある別語wreak。作文ではwreak havocを使う。"
         }
       ],
       "examples": [
@@ -141,7 +141,7 @@
           "key": "mw/2/vt/3/1",
           "fingerprint": "cac05bb5436c412d9144ef862feb3942ac10a8821b9a4ef2d354be92b1a36267",
           "core": "c2",
-          "interpretation": "wreakの異形で災いを招く",
+          "interpretation": "災いを招くwreakの異形を使った見出し",
           "gloss": "甚大な被害をもたらす",
           "status": "verified"
         },
@@ -157,7 +157,7 @@
           "key": "extra/wreck havoc との比較（標準的には wreak havoc）",
           "fingerprint": "1338b0b787ba4c970beaae4a147ee42e9dfba1731c6ac1998fbbacf84d531eb0",
           "core": "c2",
-          "interpretation": "嵐が鉄道網を混乱に陥れる",
+          "interpretation": "嵐が鉄道網に大きな乱れをもたらす",
           "gloss": "大混乱を引き起こす",
           "status": "verified"
         }
@@ -188,31 +188,17 @@
         },
         {
           "id": "c2",
-          "image": "鐘を一打ずつ鳴らす",
+          "image": "合図を送って呼び寄せる",
           "origin": {
             "parts": [
               {
                 "form": "中英語 tollen",
-                "meaning": "鐘をゆっくり鳴らす"
+                "meaning": "鐘をゆっくり鳴らす、引く・誘う"
               }
             ],
             "meaning": "間を置いて鐘を鳴らす"
           },
-          "bridge": "引き寄せる語との関連は未確定。鐘が合図になる。"
-        },
-        {
-          "id": "c3",
-          "image": "誘い寄せる",
-          "origin": {
-            "parts": [
-              {
-                "form": "中英語 tollen",
-                "meaning": "引く・誘う"
-              }
-            ],
-            "meaning": "引きつける"
-          },
-          "bridge": ""
+          "bridge": "間を置いて響く鐘は人を呼ぶ合図にもなる。誘い寄せる動詞と語史上のつながりは未確定。"
         }
       ],
       "examples": [
@@ -292,7 +278,7 @@
           "key": "mw/3/vi/—/1",
           "fingerprint": "5b2ef0ba28579e48cc33d842805d11236d734d04e83fd5ed00c9e279b4b12ac3",
           "core": "c2",
-          "interpretation": "間を置いて鐘が響く",
+          "interpretation": "合図のように間を置いて鐘が響く",
           "gloss": "ゆっくり鳴る",
           "status": "verified"
         },
@@ -332,14 +318,14 @@
           "key": "mw/4/noun/—/1",
           "fingerprint": "338d3ad767b53533d05e416b219ce6b93c45a0f7ffea4b6d793a2993eefaec69",
           "core": "c2",
-          "interpretation": "一度だけ鐘が響くこと",
+          "interpretation": "合図になる鐘のひと響き",
           "gloss": "鐘の一打",
           "status": "verified"
         },
         {
           "key": "mw/5/vt/1/1",
           "fingerprint": "bfb46284979fcc64a079e5198389ba62dfd3531767b44f61c7ae8f9c5b75c324",
-          "core": "c3",
+          "core": "c2",
           "interpretation": "仕事を餌に農場から誘い出す",
           "gloss": "誘い出す",
           "status": "verified"

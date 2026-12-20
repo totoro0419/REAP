@@ -236,7 +236,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "難のない好ましさ",
+          "image": "曇りのない好ましさ",
           "origin": {
             "parts": [
               {
@@ -244,7 +244,8 @@
                 "meaning": "美しい・道徳的によい、美しい・晴れた、好ましい"
               }
             ],
-            "meaning": "好ましく正しい"
+            "meaning": "好ましく正しい",
+            "detail": "満足のいく程度を表す用法もある。"
           },
           "bridge": "判断なら偏りがなく、見た目なら晴れやか。程度ならまずまずで、量ならかなりになる。色では明るい色調を指す。"
         },
@@ -542,12 +543,12 @@
       "cores": [
         {
           "id": "c1",
-          "image": "その場にふさわしい",
+          "image": "それが属する先に収まる",
           "origin": {
             "parts": [
               {
                 "form": "ラテン語 ad-（ap-）",
-                "meaning": "〜に"
+                "meaning": "〜に、〜へ"
               },
               {
                 "form": "proprius",
@@ -555,28 +556,9 @@
               }
             ],
             "meaning": "属するようにした",
-            "detail": "あるものに属するようにした（appropriatus）"
+            "detail": "あるものに属するようにした（appropriatus）。自分のものとする（appropriare）。propriare（自分のものにする）。"
           },
-          "bridge": "形容詞では場や目的にぴたりと合う。"
-        },
-        {
-          "id": "c2",
-          "image": "自分や用途のために取り分ける",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 ad-（ap-）",
-                "meaning": "〜へ"
-              },
-              {
-                "form": "propriare",
-                "meaning": "自分のものにする"
-              }
-            ],
-            "meaning": "自分のものとする",
-            "detail": "自分のものとする（appropriare）"
-          },
-          "bridge": "動詞では自分や特定の目的に帰属させる。"
+          "bridge": "形容詞では場や目的にぴたりと合い、動詞では自分や特定の目的に属するようにする。"
         }
       ],
       "examples": [
@@ -591,7 +573,7 @@
         {
           "key": "mw/2/vt/1/1",
           "fingerprint": "90abce019223692f46f2dea54466e6827dc4f1f9a90f3a10f622d4d142bbc633",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "自分に帰属するものとして取る",
           "gloss": "自分のものにする",
           "status": "verified"
@@ -599,7 +581,7 @@
         {
           "key": "mw/2/vt/2/1",
           "fingerprint": "56600d070c1cefdb23dca3e4f1774d50dc4810d29fac30b19032f94c689ab3ae",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "特定の目的に資金を割り当てる",
           "gloss": "充当する",
           "status": "verified"
@@ -607,8 +589,8 @@
         {
           "key": "mw/2/vt/3/1",
           "fingerprint": "1f05b77bf30abb18de9197f24db390b01975731dd3e218a727684585651261cb",
-          "core": "c2",
-          "interpretation": "他人の発想を自分のものにする",
+          "core": "c1",
+          "interpretation": "他人の発想を自分の取り分にする",
           "gloss": "盗用する",
           "status": "verified"
         },

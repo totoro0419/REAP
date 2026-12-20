@@ -79,31 +79,17 @@
       "cores": [
         {
           "id": "c1",
-          "image": "一つの働きを担う器官",
+          "image": "特定の働きを担う道具",
           "origin": {
             "parts": [
               {
                 "form": "ギリシャ語 organon",
-                "meaning": "道具、器官"
+                "meaning": "道具、器官、楽器"
               }
             ],
             "meaning": "何かをするための道具"
           },
-          "bridge": "体や組織の中で役割を担う部分を一つの道具と見る。"
-        },
-        {
-          "id": "c2",
-          "image": "オルガン",
-          "origin": {
-            "parts": [
-              {
-                "form": "ギリシャ語 organon",
-                "meaning": "楽器"
-              }
-            ],
-            "meaning": "音楽を奏でる道具"
-          },
-          "bridge": "楽器一般から特定の鍵盤楽器の名へ。"
+          "bridge": "体や組織の一部を道具と見る。音楽では楽器の中でも特にオルガンを指す。"
         }
       ],
       "examples": [
@@ -126,7 +112,7 @@
         {
           "key": "mw/1/noun/2a(1)/1",
           "fingerprint": "cfcb2308e8f7831d91daed0c5561e14eace401febccf16ccb2c683351306e062",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "管に空気を送って鳴らす鍵盤楽器",
           "gloss": "パイプオルガン",
           "status": "verified"
@@ -134,7 +120,7 @@
         {
           "key": "mw/1/noun/2a(2)/1",
           "fingerprint": "8a4a17d8adf0ce8e27b94f1ae3cd343a7b2210506de84198c31876391c42c658",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "電気を使って音を出す鍵盤楽器",
           "gloss": "電子オルガン",
           "status": "verified"
@@ -142,15 +128,15 @@
         {
           "key": "mw/1/noun/2a(3)/1",
           "fingerprint": "0776c5bb84da7b46f5fbaabc27005f4d5363025e97cd5d0141046cda0116ddd1",
-          "core": "c2",
-          "interpretation": "足で空気を送り振動板を鳴らす",
+          "core": "c1",
+          "interpretation": "足で送った空気で振動板を鳴らす楽器",
           "gloss": "リードオルガン",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/2a(4)/1",
           "fingerprint": "71f0bc5f2939779394dca3ccdd4b12cea69ab5ce101ec210c8af669519a5278e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "取っ手を回して曲を奏でる楽器",
           "gloss": "手回しオルガン",
           "status": "verified"
@@ -349,23 +335,10 @@
                 "meaning": "体"
               }
             ],
-            "meaning": "乾いた体"
+            "meaning": "乾いた体",
+            "detail": "英語 skeleton（競技用のそり）。"
           },
-          "bridge": "ギリシャ語 skeleton soma から。骨格を基本構造に重ねる。"
-        },
-        {
-          "id": "c2",
-          "image": "うつぶせで滑るそりとその競技",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 skeleton",
-                "meaning": "競技用のそり"
-              }
-            ],
-            "meaning": "氷上を滑る小型そり"
-          },
-          "bridge": "そりの名から競技名へ。命名の由来は不確か。"
+          "bridge": "体の骨から建物や話の基本構造へ。競技用の小型そりも骨組みのような形で覚えられるが、命名の由来は不確か。"
         }
       ],
       "examples": [
@@ -420,16 +393,16 @@
         {
           "key": "mw/1/noun/6/1",
           "fingerprint": "376ff8a02f34a85877ea2a4d2932ef535e2bcfc412846d1bd966c626d5e31491",
-          "core": "c2",
-          "interpretation": "うつぶせで滑走するための道具",
+          "core": "c1",
+          "interpretation": "骨組みのような低いそりに腹ばいで乗る",
           "gloss": "スケルトン用のそり",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/6.also/1",
           "fingerprint": "c5642a0730e23eb5e55dfb6f125ed7b9762d0a5039934e628bfd79e7d3ecf726",
-          "core": "c2",
-          "interpretation": "そりにうつぶせで乗って速さを競う",
+          "core": "c1",
+          "interpretation": "骨組みのようなそりで速さを競う",
           "gloss": "スケルトン",
           "status": "verified"
         },

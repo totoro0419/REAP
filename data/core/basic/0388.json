@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "通って進む道",
+          "image": "旅の道筋",
           "origin": {
             "parts": [
               {
@@ -22,21 +22,7 @@
             ],
             "meaning": "馬での旅・遠征"
           },
-          "bridge": "旅そのものから、旅で通る場所へ。"
-        },
-        {
-          "id": "c2",
-          "image": "船を泊める水域",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 rād",
-                "meaning": "馬での旅・遠征"
-              }
-            ],
-            "meaning": "馬での旅・遠征"
-          },
-          "bridge": ""
+          "bridge": "陸では旅人が通る道。海では船旅の途中にいかりを下ろす場所にも使う。"
         }
       ],
       "examples": [
@@ -67,8 +53,8 @@
         {
           "key": "mw/1/noun/2/1",
           "fingerprint": "8ec3f28b7729b43c9ed8f66be9f3b757bc6b710b1870f2061a71842cfa0b8a69",
-          "core": "c2",
-          "interpretation": "岸近くで船がいかりを下ろせる所",
+          "core": "c1",
+          "interpretation": "船旅の途中でいかりを下ろせる水域",
           "gloss": "停泊地",
           "status": "verified"
         },
@@ -149,7 +135,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "互いに合う",
+          "image": "互いにぴたりと合う",
           "origin": {
             "parts": [
               {
@@ -163,32 +149,14 @@
             ],
             "meaning": "心を合わせる"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "相手に認め与える",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 ad-",
-                "meaning": "〜へ"
-              },
-              {
-                "form": "cor",
-                "meaning": "心"
-              }
-            ],
-            "meaning": "心を合わせる"
-          },
-          "bridge": ""
+          "bridge": "二つの内容なら一致する。待遇なら相手に見合うものを認めて与える。"
         }
       ],
       "examples": [
         {
           "key": "mw/1/vt/1/1",
           "fingerprint": "6081402852845060002655455dee24efe1648790dc4a8a3e84134fd75ab55f99",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手にふさわしい待遇を与える",
           "gloss": "与える",
           "status": "verified"
@@ -229,7 +197,7 @@
           "key": "mw/2/noun/2/1",
           "fingerprint": "ba762833f7ab807dfa2a7c6d0ec47e6fc2579f974426efed1806557bb7cd2eb8",
           "core": "c1",
-          "interpretation": "自分の意思だけに従って動く",
+          "interpretation": "自分の意思に沿って動く",
           "gloss": "自発的に",
           "status": "verified"
         },
@@ -260,8 +228,8 @@
         {
           "key": "extra/accord something to someone",
           "fingerprint": "a173427ddc79fbfa5399fddaddf0ecd30f533af8d2620bdcae208161d8b39011",
-          "core": "c2",
-          "interpretation": "人に権利を認めて与える",
+          "core": "c1",
+          "interpretation": "その人にふさわしい権利を認める",
           "gloss": "保障する",
           "status": "verified"
         },
@@ -722,7 +690,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "ヤギなどの子",
+          "image": "まだ幼い子",
           "origin": {
             "parts": [
               {
@@ -730,23 +698,10 @@
                 "meaning": "子ヤギ"
               }
             ],
-            "meaning": "子ヤギ"
+            "meaning": "子ヤギ",
+            "detail": "kid（子ども）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "冗談でからかう",
-          "origin": {
-            "parts": [
-              {
-                "form": "kid",
-                "meaning": "子ども"
-              }
-            ],
-            "meaning": "子ども扱いする（推定）"
-          },
-          "bridge": ""
+          "bridge": "子ヤギから人の子にも使う。動詞のからかいは、相手を子ども扱いすることと結びつける説がある。"
         }
       ],
       "examples": [
@@ -809,23 +764,23 @@
         {
           "key": "mw/3/vt/1a/1",
           "fingerprint": "d71951d8130f6564cb333c0d909574511be7bdcec95b4bf57dd216cc0088f0a8",
-          "core": "c2",
-          "interpretation": "本気でない話で相手をかつぐ",
+          "core": "c1",
+          "interpretation": "子どもを相手にするようにかつぐ",
           "gloss": "からかう",
           "status": "verified"
         },
         {
           "key": "mw/3/vt/1b/1",
           "fingerprint": "248806450869fe4681868263d9f6cbdf2fd8549d575cf8216b9ec912368b2655",
-          "core": "c2",
-          "interpretation": "自分に都合よく思い込ませる",
+          "core": "c1",
+          "interpretation": "自分まで冗談でかつぐように欺く",
           "gloss": "自分を欺く",
           "status": "verified"
         },
         {
           "key": "mw/3/vt/2/1",
           "fingerprint": "37ae7986bea2d2eec68ca097a65dac0b444ae1a5ec355b606d042c2643b91d55",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "特徴を冗談の種にする",
           "gloss": "冷やかす",
           "status": "verified"
@@ -833,8 +788,8 @@
         {
           "key": "mw/3/vi/—/1",
           "fingerprint": "b2bedf0814109c547a3c5f65a9258d3b67ce95a8cadcf16d53794c50b89e4fb3",
-          "core": "c2",
-          "interpretation": "冗談を交わして遊ぶ",
+          "core": "c1",
+          "interpretation": "子どものように冗談を交わす",
           "gloss": "ふざける",
           "status": "verified"
         },
@@ -849,7 +804,7 @@
         {
           "key": "extra/no kidding（強調）",
           "fingerprint": "b47bc87333216585bd28c0f5c9ba594a3a86f3b400b8f0f1a42d58115196a657",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "冗談を否定して本気を強調する",
           "gloss": "本当に",
           "status": "verified"
@@ -857,7 +812,7 @@
         {
           "key": "extra/you must be kidding",
           "fingerprint": "62e0b2dceb02857412c0ce3336af08a4fd6ab4e1fbeeb9b1b7b42939b67f441a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "本当とは思えず冗談だと疑う",
           "gloss": "うそでしょう",
           "status": "verified"
@@ -866,7 +821,7 @@
           "key": "extra/handle with kid gloves",
           "fingerprint": "c01b9fb2284d6496226ee89f72b1468ccfe49076aeaa9a79a9fad41c9f1eb80f",
           "core": "c1",
-          "interpretation": "柔らかな手袋で触れるように扱う",
+          "interpretation": "子ヤギ革の手袋でそっと扱う",
           "gloss": "腫れ物に触るように",
           "status": "verified"
         },

@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "みんなを運ぶ車",
+          "image": "ひとまとめに運ぶ",
           "origin": {
             "parts": [
               {
@@ -20,23 +20,10 @@
                 "meaning": "万人のために（後半を短縮形に使用）"
               }
             ],
-            "meaning": "万人のために（後半を短縮形に使用）"
+            "meaning": "万人のために（後半を短縮形に使用）",
+            "detail": "bus（食器を運ぶ台車（推定））。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "食器を下げる",
-          "origin": {
-            "parts": [
-              {
-                "form": "bus",
-                "meaning": "食器を運ぶ台車（推定）"
-              }
-            ],
-            "meaning": "食器を運ぶ台車（推定）"
-          },
-          "bridge": ""
+          "bridge": "人なら乗り合いの車、情報なら共用の通り道。食器を運び下げる用法には台車と結ぶ説もある。"
         }
       ],
       "examples": [
@@ -60,7 +47,7 @@
           "key": "mw/1/noun/3b/1",
           "fingerprint": "520f5ea24aa7f2fd69b00b1204c56d6005a6aebb3b5bcb8293dccd88153660b3",
           "core": "c1",
-          "interpretation": "複数の機器が共用する情報の通り道",
+          "interpretation": "複数の機器の情報を運ぶ共通の道",
           "gloss": "バス",
           "status": "verified"
         },
@@ -75,8 +62,8 @@
         {
           "key": "mw/2/vi/2/1",
           "fingerprint": "b621692b62db0eec0cb013dcae4063e11aa69df353a002c217ff77652eceeacd",
-          "core": "c2",
-          "interpretation": "食事の後片づけを仕事にする",
+          "core": "c1",
+          "interpretation": "食べ終えた皿をまとめて運び下げる",
           "gloss": "給仕の補助をする",
           "status": "verified"
         },
@@ -91,7 +78,7 @@
         {
           "key": "mw/2/vt/2a/1",
           "fingerprint": "efc8a4e3be775de116aa8dc21c26f7594f22a07debedc779191ba111ab8a246c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "使い終えた皿を席から運び去る",
           "gloss": "食器を片づける",
           "status": "verified"
@@ -99,8 +86,8 @@
         {
           "key": "mw/2/vt/2b/1",
           "fingerprint": "94414a1ca30ffe59d6f9f2d448f961d2b5553279bde51d08f75857d54bc1fa22",
-          "core": "c2",
-          "interpretation": "次の客のため卓上を片づける",
+          "core": "c1",
+          "interpretation": "次の客のため卓上の皿を下げる",
           "gloss": "テーブルを片づける",
           "status": "verified"
         },
@@ -132,7 +119,7 @@
           "key": "extra/throw someone under the bus",
           "fingerprint": "5573b0e6aeedc21c91e9665c22d0898f8f5447faf232923ccc5099d63df14a4c",
           "core": "c1",
-          "interpretation": "自分を守るため仲間を犠牲にする慣用句",
+          "interpretation": "バスの前に押し出すように仲間を犠牲にする",
           "gloss": "仲間を見捨てる",
           "status": "verified"
         }

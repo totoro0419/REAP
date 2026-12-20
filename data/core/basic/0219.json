@@ -486,7 +486,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "一人の人間",
+          "image": "一人として数える主体",
           "origin": {
             "parts": [
               {
@@ -496,21 +496,7 @@
             ],
             "meaning": "人物・役柄"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "独立した主体",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 persōna",
-                "meaning": "人物・役柄"
-              }
-            ],
-            "meaning": "人物・役柄"
-          },
-          "bridge": ""
+          "bridge": "一人の人間を、その人自身や、その人が担う役から捉える。法律や文法では役割に注目し、人間以外にも使う。"
         }
       ],
       "examples": [
@@ -533,7 +519,7 @@
         {
           "key": "mw/1/noun/1c/1",
           "fingerprint": "008ceff2bdb1506cd7c540bde6690100b92b0a2250278b85e939c792528aeb1b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "他人に流されず自分で決める人",
           "gloss": "自立した人",
           "status": "verified"
@@ -549,23 +535,23 @@
         {
           "key": "mw/1/noun/3/1",
           "fingerprint": "3af14205401d6bf12e3782bb84781f1fca22a71f7ac83e25b68dc4f39c5eb86e",
-          "core": "c2",
-          "interpretation": "権利と義務を持つ主体",
+          "core": "c1",
+          "interpretation": "一個の主体として権利や義務を持つ",
           "gloss": "法的主体",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/4/1",
           "fingerprint": "ffb81fb4b69fc299b9c59a1a4d50aded5f221dedab9831b800d79d23569d8db8",
-          "core": "c2",
-          "interpretation": "話し手や聞き手との関係で区別する",
+          "core": "c1",
+          "interpretation": "話す人と聞く人から見た役割を区別する",
           "gloss": "人称",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/5a/1",
           "fingerprint": "66db735ac0a5ba038006f581909d1227deef2bafa6cf1c037f39ad55a39d6925",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "三位一体の中で区別される存在",
           "gloss": "位格",
           "status": "verified"
@@ -573,7 +559,7 @@
         {
           "key": "mw/1/noun/5b/1",
           "fingerprint": "e3ea92c3080ddf56724aac242fb34961f793b112775f5afe555cdeeac04c1916",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "二つの本性を持つ一つの主体",
           "gloss": "位格",
           "status": "verified"

@@ -116,7 +116,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "対象にぴたりと当てる",
+          "image": "対象に向けて当てる",
           "origin": {
             "parts": [
               {
@@ -129,23 +129,9 @@
               }
             ],
             "meaning": "重ねて接触させる",
-            "detail": "重ねて接触させる（applicare）"
+            "detail": "重ねて接触させる（applicare）。ラテン語 applicare（結びつける・身を向ける）。"
           },
-          "bridge": "規則も具体例に当ててみる。"
-        },
-        {
-          "id": "c2",
-          "image": "求める先に申し出る",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 applicare",
-                "meaning": "結びつける・身を向ける"
-              }
-            ],
-            "meaning": "ある対象に向かう"
-          },
-          "bridge": "求める先へ自ら働きかける。"
+          "bridge": "物や知識を対象に当てる。申し込むときは希望をかなえてくれる相手に働きかける。"
         }
       ],
       "examples": [
@@ -200,7 +186,7 @@
         {
           "key": "mw/1/vi/2/1",
           "fingerprint": "bcc78b8998a9315d96379686e42404378d294aa1fb011cbcba58441562f9eb37",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "給付を求めて団体に働きかける",
           "gloss": "申請する",
           "status": "verified"
@@ -208,8 +194,8 @@
         {
           "key": "extra/apply to do",
           "fingerprint": "9ca3c7281b2bf2e304e922f461fb519de401527f40f4d719eb4e2bdddd4c1c70",
-          "core": "c2",
-          "interpretation": "参加の意思を相手に伝える",
+          "core": "c1",
+          "interpretation": "受け入れ先に参加の意思を届ける",
           "gloss": "申し込む",
           "status": "verified"
         },
@@ -234,7 +220,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "そろって一組になる",
+          "image": "相手に沿ってついていく",
           "origin": {
             "parts": [
               {
@@ -243,24 +229,9 @@
               }
             ],
             "meaning": "従者の一団・そろいの服",
-            "detail": "従者の一団（古仏語 suite）、おそろいの衣服"
+            "detail": "従者の一団（古仏語 suite）、おそろいの衣服。目的を求めて追い続けること。古仏語 suite（追求・追うこと）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "求めるものを追う",
-          "origin": {
-            "parts": [
-              {
-                "form": "古仏語 suite",
-                "meaning": "追求・追うこと"
-              }
-            ],
-            "meaning": "目的を追い求めること",
-            "detail": "目的を求めて追い続けること"
-          },
-          "bridge": "請求や求婚で承諾を求める。"
+          "bridge": "同じ筋に沿えばぴったり合う一組になる。訴えや求婚では望む答えを追い求める。"
         }
       ],
       "examples": [
@@ -268,7 +239,7 @@
           "key": "mw/1/noun/1a/1",
           "fingerprint": "560ed573ed4cd2aea381fef60540f250f7bdd39d8ee95d04c7449443e2930307",
           "core": "c1",
-          "interpretation": "同じ生地で上下をそろえる",
+          "interpretation": "上下で生地を合わせた一組",
           "gloss": "スーツ",
           "status": "verified"
         },
@@ -283,8 +254,8 @@
         {
           "key": "mw/1/noun/2a/1",
           "fingerprint": "b23ff97799d3e3f987d9757b313e53e2f99428a96a90bd66c6ac35b64bd6020e",
-          "core": "c2",
-          "interpretation": "要求の実現を法廷で追う",
+          "core": "c1",
+          "interpretation": "請求が通るまで法廷で追い求める",
           "gloss": "訴訟",
           "status": "verified"
         },
@@ -331,8 +302,8 @@
         {
           "key": "mw/1/noun/6/1",
           "fingerprint": "6c21e8427604fc06ac4b507e2b08c5a5819dad77d33a6e8e7c0bf27bd7011047",
-          "core": "c2",
-          "interpretation": "結婚の承諾を求める",
+          "core": "c1",
+          "interpretation": "結婚に向けて相手の承諾を追い求める",
           "gloss": "求婚",
           "status": "verified"
         },
@@ -460,7 +431,7 @@
         },
         {
           "id": "c2",
-          "image": "名詞句の文中の役割を示す格",
+          "image": "文中の役割に応じた格",
           "origin": {
             "parts": [
               {
@@ -475,7 +446,7 @@
         },
         {
           "id": "c3",
-          "image": "中身を包む外枠",
+          "image": "中身を囲む枠",
           "origin": {
             "parts": [
               {
@@ -483,24 +454,10 @@
                 "meaning": "箱・入れ物"
               }
             ],
-            "meaning": "物を収める箱"
+            "meaning": "物を収める箱",
+            "detail": "米国の俗語。四方から見ることに由来するという説がある。英語 case（下見する）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c4",
-          "image": "事前に様子を調べる",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 case",
-                "meaning": "下見する"
-              }
-            ],
-            "meaning": "米国の俗語。由来は不確か",
-            "detail": "米国の俗語。四方から見ることに由来するという説がある"
-          },
-          "bridge": "四方から見ることに由来する説がある。"
+          "bridge": "中身をぐるりと囲む枠。下見するという俗語は、四方から見ることに由来する説があるが不確か。"
         }
       ],
       "examples": [
@@ -548,7 +505,7 @@
           "key": "mw/1/noun/3b/1",
           "fingerprint": "46e62ebfa26941321cfbccbdaa291202afa86b5758eac4fb39a54c50195a501b",
           "core": "c2",
-          "interpretation": "語順から文中の役割を読む",
+          "interpretation": "語形に出ない役割を語順で読む",
           "gloss": "格",
           "status": "verified"
         },
@@ -675,8 +632,8 @@
         {
           "key": "mw/3/vt/3/1",
           "fingerprint": "e6873bb98227dda14af15df162c894ce8af4845ff7cc2c47d531be1d2fa84051",
-          "core": "c4",
-          "interpretation": "行動の前に現場を見ておく",
+          "core": "c3",
+          "interpretation": "現場をぐるりと見て様子を探る",
           "gloss": "下見する",
           "status": "verified"
         },

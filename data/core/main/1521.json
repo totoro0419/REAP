@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "人の置かれた状態や身分",
+          "image": "社会で占める立ち位置",
           "origin": {
             "parts": [
               {
@@ -20,37 +20,10 @@
                 "meaning": "状態・地位"
               }
             ],
-            "meaning": "その人が立つ位置"
+            "meaning": "その人が立つ位置",
+            "detail": "古フランス語 estat（身分・財産上の権利）。英語 estate car（ステーションワゴン）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "まとまった財産や土地",
-          "origin": {
-            "parts": [
-              {
-                "form": "古フランス語 estat",
-                "meaning": "身分・財産上の権利"
-              }
-            ],
-            "meaning": "財産の上で占める地位"
-          },
-          "bridge": "暮らしの豊かさから財産や土地へ。"
-        },
-        {
-          "id": "c3",
-          "image": "荷室の広い乗用車",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 estate car",
-                "meaning": "ステーションワゴン"
-              }
-            ],
-            "meaning": "estate car の略"
-          },
-          "bridge": "英国で車種を指す短縮形。"
+          "bridge": "人の立場を財産の面から見れば、所有する権利や土地に目が向く。英国の車名は広い屋敷地と結びつくestate carの略。"
         }
       ],
       "examples": [
@@ -89,15 +62,15 @@
         {
           "key": "mw/1/noun/4a/1",
           "fingerprint": "a4b852ccf5ce9dbadde03e93191096b10919651daa4e286b9fdbe532ce4eb269",
-          "core": "c2",
-          "interpretation": "存命期間に限り土地を使える権利",
+          "core": "c1",
+          "interpretation": "生きている間だけ土地に持つ権利",
           "gloss": "生涯不動産権",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/4b(1)/1",
           "fingerprint": "bb43d40d7f8cb61a02b36667477d867a0353e16f4fdee82506460eb109196763",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "個人が持つ富の総体",
           "gloss": "財産",
           "status": "verified"
@@ -105,7 +78,7 @@
         {
           "key": "mw/1/noun/4b(1)/2",
           "fingerprint": "a2432c14c2a535618498f676560e2e1542e8a6fdcbae86cf5f9c6703f017aa5d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "その人が持つ土地や建物",
           "gloss": "所有不動産",
           "status": "verified"
@@ -113,7 +86,7 @@
         {
           "key": "mw/1/noun/4b(2)/1",
           "fingerprint": "3cc319d01f5746d94f705eee5ddf9fa9634100dc4bdc810b92916cf3964b895e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "死後に残された財産全体",
           "gloss": "遺産",
           "status": "verified"
@@ -121,7 +94,7 @@
         {
           "key": "mw/1/noun/4c/1",
           "fingerprint": "b24c50c728bbd77da8e4c84e6ca610a29d56ca6cb6b77621d44ee01376e8f068",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "屋敷と周囲の土地を合わせたもの",
           "gloss": "広い屋敷地",
           "status": "verified"
@@ -129,7 +102,7 @@
         {
           "key": "mw/1/noun/4d/1",
           "fingerprint": "ed88da24359e6b1d1bd8b9d4d1282511f21371c04f20bb92ffde76140a83a3a2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一団の土地に住宅を集める",
           "gloss": "住宅団地",
           "status": "verified"
@@ -137,15 +110,15 @@
         {
           "key": "mw/1/noun/5/1",
           "fingerprint": "161ec6bfa6de19f0dd41399f5a511bdb1e4cf1b517a103892c8692a8cdfa37cd",
-          "core": "c3",
-          "interpretation": "荷物をまとめて積める車",
+          "core": "c1",
+          "interpretation": "屋敷への荷物も積める車の略称",
           "gloss": "ステーションワゴン",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/6/1",
           "fingerprint": "7f4da5fac8e345a706a06934063a0cc04dfa417a96f369533058623ed29324aa",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "広い土地で茶を栽培する",
           "gloss": "茶園",
           "status": "verified"
@@ -153,7 +126,7 @@
         {
           "key": "mw/1/noun/6.also/1",
           "fingerprint": "7933dc426f74b2f6e7d7343dbae75b8e2c28c6b88aaeeac67b015a1e11b613df",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一つの経営下にある栽培地",
           "gloss": "農園",
           "status": "verified"
@@ -161,7 +134,7 @@
         {
           "key": "mw/2/adjective/—/1",
           "fingerprint": "af23bd124d2c7327e154a2b13c76c1a72ac68181d3e0d7cc6a6406c52a185898",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "かつて誰かが所有した品",
           "gloss": "中古の宝飾品",
           "status": "verified"
@@ -169,7 +142,7 @@
         {
           "key": "extra/real estate",
           "fingerprint": "8c5bc7de9917bf8ea4feabf8f64e5e6171c995fd9a9c28ca9ae6b59e075e604e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "土地や建物を扱う仕事",
           "gloss": "不動産業",
           "status": "verified"
@@ -177,7 +150,7 @@
         {
           "key": "extra/industrial estate",
           "fingerprint": "b2048a4e8a1d062d4ef403c62d838a45c6dac36fbd5efe3190c50885785c5fae",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "工場用にまとまって整備した土地",
           "gloss": "工業団地",
           "status": "verified"

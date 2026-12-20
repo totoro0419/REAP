@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "人と関わり合う",
+          "image": "仲間と関わって暮らす",
           "origin": {
             "parts": [
               {
@@ -26,25 +26,7 @@
             ],
             "meaning": "仲間と共にいる"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "社会の仕組みに関わる",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 socius",
-                "meaning": "仲間"
-              },
-              {
-                "form": "-ālis",
-                "meaning": "〜に関する"
-              }
-            ],
-            "meaning": "仲間と共にいる"
-          },
-          "bridge": ""
+          "bridge": "身近な相手との交流から、大勢が関わり合って作る社会全体やその仕組みまで捉える。"
         }
       ],
       "examples": [
@@ -75,8 +57,8 @@
         {
           "key": "mw/1/adjective/2/1",
           "fingerprint": "abd6174646b6f681bc8b0ff29fc126efc0307d9962ed0233a6c20f3ce7c6a698",
-          "core": "c2",
-          "interpretation": "個人を超えて社会に広がる",
+          "core": "c1",
+          "interpretation": "人と人のつながり全体に及ぶ",
           "gloss": "社会的な",
           "status": "verified"
         },
@@ -99,7 +81,7 @@
         {
           "key": "mw/1/adjective/4a/1",
           "fingerprint": "0a096253684c4f2c25a92e3db2fe7b842984a367b0eb604964491a3a1233dab7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "集団の序列の中の位置",
           "gloss": "社会的地位",
           "status": "verified"
@@ -147,8 +129,8 @@
         {
           "key": "mw/2/noun/2/1",
           "fingerprint": "deae675d8d97ec047a317aedaa6ab8514543e534594adf64e1db5dfc508f4177",
-          "core": "c2",
-          "interpretation": "社会保障番号を短く呼ぶ",
+          "core": "c1",
+          "interpretation": "社会で支え合う制度の番号の略",
           "gloss": "社会保障番号",
           "status": "verified"
         },
@@ -187,15 +169,15 @@
         {
           "key": "extra/social worker",
           "fingerprint": "d423d1d54617fd23351e923891442655304ab5aefce64f818ef193de2c2bba67",
-          "core": "c2",
-          "interpretation": "暮らしを支える福祉の専門職",
+          "core": "c1",
+          "interpretation": "社会の中で暮らしを支える専門職",
           "gloss": "福祉相談員",
           "status": "verified"
         },
         {
           "key": "extra/social norms",
           "fingerprint": "482f9c0e72ae2222fa361a79f03ddcd8495756c3ddf7f7af32b2693545da019e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "集団が共有する行動の基準",
           "gloss": "社会規範",
           "status": "verified"
@@ -203,7 +185,7 @@
         {
           "key": "extra/social mobility",
           "fingerprint": "1dccc8b2dd435b7cefcabe68e03baa8b5a958106e41c85ff16d16d866f1bc9fa",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "社会階層を移れる度合い",
           "gloss": "社会的流動性",
           "status": "verified"
@@ -444,7 +426,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "一方から向こうへ",
+          "image": "間を横切って向こうへ",
           "origin": {
             "parts": [
               {
@@ -458,25 +440,7 @@
             ],
             "meaning": "十字に交わって"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "道筋が交わる",
-          "origin": {
-            "parts": [
-              {
-                "form": "アングロ仏語 an",
-                "meaning": "〜の上に"
-              },
-              {
-                "form": "cros",
-                "meaning": "十字"
-              }
-            ],
-            "meaning": "十字に交わって"
-          },
-          "bridge": ""
+          "bridge": "向こうへ渡る途中で別の道筋と交わることが、思いがけない出会いにも重なる。"
         }
       ],
       "examples": [
@@ -507,8 +471,8 @@
         {
           "key": "mw/1/preposition/3/1",
           "fingerprint": "4a3133cd0ae6c38163a3018f01400e0b675fd904e038bc5d172fb5bd306560b2",
-          "core": "c2",
-          "interpretation": "探していない物と出会う",
+          "core": "c1",
+          "interpretation": "途中で探してもいない物と行き合う",
           "gloss": "偶然見つける",
           "status": "verified"
         },
@@ -555,8 +519,8 @@
         {
           "key": "mw/3/adjective/—/1",
           "fingerprint": "1c0f39a57ecdb11fe004d2824e6ead7446d4b1c075a327dfe172cf9f7b3cf2d6",
-          "core": "c2",
-          "interpretation": "腕同士が交差する形を作る",
+          "core": "c1",
+          "interpretation": "片腕がもう片方を横切る",
           "gloss": "腕を交差させて",
           "status": "verified"
         },
@@ -571,8 +535,8 @@
         {
           "key": "extra/run across",
           "fingerprint": "af7ffc110d4d542236c4dc2485362e362b8d45e4fb8803cb4413bec7e629ad02",
-          "core": "c2",
-          "interpretation": "移動中に人と出くわす",
+          "core": "c1",
+          "interpretation": "互いの道筋がふと交わる",
           "gloss": "偶然出会う",
           "status": "verified"
         },

@@ -22,13 +22,10 @@
               {
                 "form": "-or",
                 "meaning": "状態を表す"
-              },
-              {
-                "form": "古フランス語 favor",
-                "meaning": "魅力・好意"
               }
             ],
-            "meaning": "好意や支持を寄せること"
+            "meaning": "好意や支持を寄せること",
+            "detail": "古フランス語 favor（魅力・好意）。"
           },
           "bridge": "好意が向いた側には利がある。外見については「どちら似か」と考えるとよいが、語史上の経緯は不確か。"
         }
@@ -247,7 +244,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "自分の関心や利害に触れる",
+          "image": "自分にとっての価値",
           "origin": {
             "parts": [
               {
@@ -259,23 +256,10 @@
                 "meaning": "ある"
               }
             ],
-            "meaning": "間にある、違いを生む、重要である"
+            "meaning": "間にある、違いを生む、重要である",
+            "detail": "古フランス語 interest（損害・損失）。"
           },
-          "bridge": "自分に違いを生むものに心や利害が動く。"
-        },
-        {
-          "id": "c2",
-          "image": "元の額に加わる対価",
-          "origin": {
-            "parts": [
-              {
-                "form": "古フランス語 interest",
-                "meaning": "損害・損失"
-              }
-            ],
-            "meaning": "損失への補償"
-          },
-          "bridge": "返済の遅れへの補償から、資金を使う対価へ。"
+          "bridge": "価値を感じれば関心が向き、損得が関われば利害が生じる。利息は資金を使える価値に対する支払いと見る。"
         }
       ],
       "examples": [
@@ -283,7 +267,7 @@
           "key": "mw/1/noun/1a/1",
           "fingerprint": "fd6062e6b77047e06345603d101c2735930b8dd0505c9db4bb506019a39e8a9c",
           "core": "c1",
-          "interpretation": "あるものに心が引かれること",
+          "interpretation": "知る価値を感じて心が向く",
           "gloss": "興味",
           "status": "verified"
         },
@@ -322,24 +306,24 @@
         {
           "key": "mw/1/noun/3a/1",
           "fingerprint": "309cf7851362231835e4aa737ae917ad9c9b8eabe6277f78ed4f326f815d7d46",
-          "core": "c2",
-          "interpretation": "借りた額に上乗せして払う分",
+          "core": "c1",
+          "interpretation": "借りたお金を使う対価を払う",
           "gloss": "利息",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/3b/1",
           "fingerprint": "7c34de2445f8aa966dedc6ad2a8de20887285f86e408d18b627d814f070ae7ef",
-          "core": "c2",
-          "interpretation": "預けた元金に加わる収益",
+          "core": "c1",
+          "interpretation": "資金を預けた見返りに得る額",
           "gloss": "利子",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/3c/1",
           "fingerprint": "6f2bcde6b50fce23a6e892da64ef5c5b82996f81b448108e1fabc4a9b75522e9",
-          "core": "c2",
-          "interpretation": "受けた分を超えて返す",
+          "core": "c1",
+          "interpretation": "利息のように余分をつけて返す",
           "gloss": "おまけを付けて",
           "status": "verified"
         },

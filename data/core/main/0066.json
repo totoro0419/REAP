@@ -2092,7 +2092,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "先頭や中心を占める",
+          "image": "全体の頭にあたるもの",
           "origin": {
             "parts": [
               {
@@ -2105,62 +2105,9 @@
               }
             ],
             "meaning": "頭に関する・主要な",
-            "detail": "caput（頭）からcapitalis（頭に関する・主要な）"
+            "detail": "ラテン語 caput（頭・命）からcapitalis（頭や生命に関わる）。その中性形に由来する中世ラテン語 capitale は財産・元手。柱頭の capitellum は -ellum を伴い「小さな頭」を表す。"
           },
-          "bridge": "頭を集団の先頭に重ねる"
-        },
-        {
-          "id": "c2",
-          "image": "命に関わる",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 caput",
-                "meaning": "頭・命"
-              },
-              {
-                "form": "-alis",
-                "meaning": "〜に関する"
-              }
-            ],
-            "meaning": "生命に関わる",
-            "detail": "capitalisには生命に関わる意もある"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "価値を生む元手",
-          "origin": {
-            "parts": [
-              {
-                "form": "中世ラテン語 capitale",
-                "meaning": "財産・元手"
-              }
-            ],
-            "meaning": "主要な財産",
-            "detail": "capitalisの中性形を名詞にしたもの"
-          },
-          "bridge": "利益のもとになる財産"
-        },
-        {
-          "id": "c4",
-          "image": "柱の頭",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 capit-",
-                "meaning": "頭"
-              },
-              {
-                "form": "-ellum",
-                "meaning": "小さいもの"
-              }
-            ],
-            "meaning": "小さな頭・柱の上端",
-            "detail": "capitellumは小さな頭、柱の上端"
-          },
-          "bridge": ""
+          "bridge": "頭は体の上端で命に関わる。位置なら先頭、役割なら中心。財産のうち利益を生むもとが元手になる。"
         }
       ],
       "examples": [
@@ -2191,15 +2138,15 @@
         {
           "key": "mw/1/adjective/3a/1",
           "fingerprint": "07b0de472b4fcd43370c78f49be8d80fb3568591e5a3114da91070b99ec25c2c",
-          "core": "c2",
-          "interpretation": "命を奪う刑の対象となる",
+          "core": "c1",
+          "interpretation": "頭すなわち命に関わる罪の",
           "gloss": "死刑に当たる",
           "status": "verified"
         },
         {
           "key": "mw/1/adjective/3b/1",
           "fingerprint": "a1a0a7dd876f145ee1bfea82944b84069a09793a97be3b36bc442fafcf63d0af",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "罪に対して命を奪う刑罰",
           "gloss": "死刑",
           "status": "verified"
@@ -2215,8 +2162,8 @@
         {
           "key": "mw/1/adjective/4/1",
           "fingerprint": "54bd4aba23533513f22d04bd1ecfe2a12ab25c5f19233b96145008918583f783",
-          "core": "c3",
-          "interpretation": "長く使う資産に資金を投じる",
+          "core": "c1",
+          "interpretation": "生産の土台となる資産への投資",
           "gloss": "設備投資の",
           "status": "verified"
         },
@@ -2231,7 +2178,7 @@
         {
           "key": "mw/2/noun/1a(1)/1",
           "fingerprint": "aaf6a8e91f75a5a19e583828b62a316006682b2ea99431f93552bb877bf64cfb",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "事業を始めるための元手",
           "gloss": "資金",
           "status": "verified"
@@ -2239,7 +2186,7 @@
         {
           "key": "mw/2/noun/1a(1).also/1",
           "fingerprint": "cfab0b691bbcf4ff5af232c3fc8c03b8a7335e8df2e6748dbc2df4598a3d9656",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "企業の元手を金額で表したもの",
           "gloss": "資本額",
           "status": "verified"
@@ -2247,7 +2194,7 @@
         {
           "key": "mw/2/noun/1a(2)/1",
           "fingerprint": "bea4c1614598ce9ade7f26766d7f96fcafe2a94f154dbb40e5e5ad8dc3c75412",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "生産に役立つ設備などの資産",
           "gloss": "資本",
           "status": "verified"
@@ -2255,7 +2202,7 @@
         {
           "key": "mw/2/noun/1a(3)/1",
           "fingerprint": "bb0157495704852eb72f13911d7ada95ff4123956fd56618daf40bb61ec21009",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "利益を得るために投じる元手",
           "gloss": "投資資金",
           "status": "verified"
@@ -2263,15 +2210,15 @@
         {
           "key": "mw/2/noun/1b(1)/1",
           "fingerprint": "bb1a5e1bf439627f8a7a0c5f40009b46497564711bdec89cbddddf7da117c58d",
-          "core": "c3",
-          "interpretation": "負債を引いて手元に残る財産",
+          "core": "c1",
+          "interpretation": "負債を除いた正味の元手",
           "gloss": "純資産",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/1b(2)/1",
           "fingerprint": "1b9a8e80c45be559e3d3d40baf33af9b0e0a740fca70ee5ca6195aaac7a0a90d",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "株式の発行で集めた元手",
           "gloss": "株式資本",
           "status": "verified"
@@ -2279,7 +2226,7 @@
         {
           "key": "mw/2/noun/1c/1",
           "fingerprint": "0e609e249af6c17a578cbba3bfedb2fa42ceb509196c1d3d1cb46b487134ffd5",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "資本を出す人々の側",
           "gloss": "資本家側",
           "status": "verified"
@@ -2287,15 +2234,15 @@
         {
           "key": "mw/2/noun/1d/1",
           "fingerprint": "e6f78274ba70392981d465ae5dd334e0ce8194aa39991de07e4d99bc473c77b9",
-          "core": "c3",
-          "interpretation": "政治を有利に進める材料",
+          "core": "c1",
+          "interpretation": "次の政治活動の元手になる利得",
           "gloss": "政治的な利得",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/1e/1",
           "fingerprint": "02848b52ee31e488fb8334c0dc7b0e44237faeba31ce51e89d9ef9a570282b90",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "価値を生む人の知識や技能",
           "gloss": "人的資本",
           "status": "verified"
@@ -2327,8 +2274,8 @@
         {
           "key": "mw/3/noun/—/1",
           "fingerprint": "ce0f7c40e902ddcb9fee63e3874eda853a0ab617851c232a00d36e1a9a21469e",
-          "core": "c4",
-          "interpretation": "柱の一番上に載る部分",
+          "core": "c1",
+          "interpretation": "柱の頭にあたる飾りや支え",
           "gloss": "柱頭",
           "status": "verified"
         }
@@ -2345,7 +2292,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "その時のありさま",
+          "image": "ある時点で定まったあり方",
           "origin": {
             "parts": [
               {
@@ -2354,38 +2301,9 @@
               }
             ],
             "meaning": "立ち位置・状態",
-            "detail": "statusは立ち位置・状態（古仏語estat）"
+            "detail": "statusは立ち位置・状態（古仏語estat）。名詞stateから動詞化し、言葉で明記する意も生じた。英語 state（国のありさま、位置を定める）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "統治のまとまり",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 state",
-                "meaning": "国のありさま"
-              }
-            ],
-            "meaning": "国の状態"
-          },
-          "bridge": "国のあり方から統治組織へ"
-        },
-        {
-          "id": "c3",
-          "image": "はっきり定めて示す",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 state",
-                "meaning": "位置を定める"
-              }
-            ],
-            "meaning": "言葉で明記する",
-            "detail": "名詞stateから動詞化し、言葉で明記する意も生じた"
-          },
-          "bridge": ""
+          "bridge": "人の立ち位置なら身分、社会の統治の形なら国家。動詞では物事のあり方を言葉ではっきり示す。"
         }
       ],
       "examples": [
@@ -2472,15 +2390,15 @@
         {
           "key": "mw/1/noun/5a/1",
           "fingerprint": "682e605cb3fad066c83b3618587b6cc1f4bb3adea3538e9fd401bcae9812f6f7",
-          "core": "c2",
-          "interpretation": "他国に属さず自ら統治する国",
+          "core": "c1",
+          "interpretation": "独自の統治の仕組みを持つ国",
           "gloss": "独立国家",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/5b/1",
           "fingerprint": "819482a51e3a0de7bafe6f7797140a9054e0570e5265b25c28167fe6a846d2ca",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "社会を統治する公的な機構",
           "gloss": "国家",
           "status": "verified"
@@ -2488,7 +2406,7 @@
         {
           "key": "mw/1/noun/5c/1",
           "fingerprint": "fdb7da918ee9f168088520e7666e012d60c0103bcdd7a60de59a78b5505c3432",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "国民の福祉を保障する国",
           "gloss": "福祉国家",
           "status": "verified"
@@ -2496,7 +2414,7 @@
         {
           "key": "mw/1/noun/6/1",
           "fingerprint": "2f33d601f25a207ffffd996cd0641b87cf96c6207ba9d7736941510d3955ed3d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "国を治める上での事柄",
           "gloss": "国政",
           "status": "verified"
@@ -2504,7 +2422,7 @@
         {
           "key": "mw/1/noun/7a/1",
           "fingerprint": "5165a65b2cd79ec8aac25323423bbf5f20e7e1ad3c1e920703a9d0fdaceac3ae",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "連邦を構成する自治の単位",
           "gloss": "州",
           "status": "verified"
@@ -2512,7 +2430,7 @@
         {
           "key": "mw/1/noun/7b/1",
           "fingerprint": "45e25577b9b61917ff7f37b0d71877ebdb611244adf6f836694e30d8198e5f0f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "複数の州がまとまった米国",
           "gloss": "米国",
           "status": "verified"
@@ -2520,7 +2438,7 @@
         {
           "key": "mw/1/noun/8/1",
           "fingerprint": "dd48403ac56cdc1540be20d4119c450a834bf21543b7e53ca10a2733a782807b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一つの州が治める範囲",
           "gloss": "州域",
           "status": "verified"
@@ -2528,15 +2446,15 @@
         {
           "key": "mw/2/vt/1/1",
           "fingerprint": "6b6d991dce660fc4282af8a22151d1b32abb25f3b0181860e30187dacde548b2",
-          "core": "c3",
-          "interpretation": "必要な情報を明確に伝える",
+          "core": "c1",
+          "interpretation": "必要な情報をはっきり言葉にする",
           "gloss": "述べる",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/1.broadly/1",
           "fingerprint": "34e7870315ebfa98cb648a146d8a648696f3ff182b80d7839c3c3ea11508b5a6",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "自分の立場をはっきり表す",
           "gloss": "明言する",
           "status": "verified"
@@ -2544,7 +2462,7 @@
         {
           "key": "mw/2/vt/2/1",
           "fingerprint": "1ead5e9c867d94547d0429690e799bac833804bffbf6b71ac2881d2b6c3be4e8",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "あらかじめ明確に決められた",
           "gloss": "所定の",
           "status": "verified"

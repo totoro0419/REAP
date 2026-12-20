@@ -193,7 +193,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "その場にとどまる",
+          "image": "動かずにとどまる",
           "origin": {
             "parts": [
               {
@@ -201,23 +201,10 @@
                 "meaning": "立たせる、つり合わせる"
               }
             ],
-            "meaning": "立たせる"
+            "meaning": "立たせる",
+            "detail": "英語 static electricity（静電気）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "受信を乱す雑音",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 static electricity",
-                "meaning": "静電気"
-              }
-            ],
-            "meaning": "電気が滞留する"
-          },
-          "bridge": "電気的な雑音から、物事を進める際の反発にも使う。"
+          "bridge": "電荷がたまれば静電気。放電などで受信を乱す雑音を指し、さらに邪魔な反発の声にも重ねる。"
         }
       ],
       "examples": [
@@ -280,7 +267,7 @@
         {
           "key": "mw/1/adjective/7/1",
           "fingerprint": "0142e835219ec42397b25b914774be116a27be36939b0571306851afcd189632",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "信号に電気的な乱れが混じる",
           "gloss": "雑音による",
           "status": "verified"
@@ -288,15 +275,15 @@
         {
           "key": "mw/2/noun/1/1",
           "fingerprint": "7db0cba4008d6cb8ac6ca35e34ccfadc09f384b8310005197fbbf9609a49c41b",
-          "core": "c2",
-          "interpretation": "放送をかき消すざらついた音",
+          "core": "c1",
+          "interpretation": "放電などで放送に混じる雑音",
           "gloss": "雑音",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/1.also/1",
           "fingerprint": "09c894889576f9e3c9eae404be1117a1db1db98aec7e8a9c485250917743f34b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "放電などが信号に混入する妨害",
           "gloss": "電波雑音",
           "status": "verified"
@@ -304,7 +291,7 @@
         {
           "key": "mw/2/noun/2/1",
           "fingerprint": "4fba46cf38e3e3e5049e3a250fefc20180f3c4fc0b64809b0ebef36069442bae",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "雑音のように外から届く不満の声",
           "gloss": "反発",
           "status": "verified"

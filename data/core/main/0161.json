@@ -18,13 +18,10 @@
               {
                 "form": "ギリシャ語 basis",
                 "meaning": "一歩・足を置く所"
-              },
-              {
-                "form": "フランス語 base",
-                "meaning": "塩基"
               }
             ],
-            "meaning": "立つための土台"
+            "meaning": "立つための土台",
+            "detail": "フランス語 base（塩基）。"
           },
           "bridge": "出発点や支えになるものを土台と見る。化学では酸と反応して塩を作るもとの物質を指し、核酸の塩基にも使う。"
         },
@@ -670,7 +667,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "一つのものを分かち合う",
+          "image": "切り分けて取り分を作る",
           "origin": {
             "parts": [
               {
@@ -678,23 +675,10 @@
                 "meaning": "切り分けた一部分"
               }
             ],
-            "meaning": "切り離してできた取り分"
+            "meaning": "切り離してできた取り分",
+            "detail": "古英語 scear（すきの刃）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "土を切る刃",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 scear",
-                "meaning": "すきの刃"
-              }
-            ],
-            "meaning": "地面を切る農具の先端"
-          },
-          "bridge": ""
+          "bridge": "土を切り分ける刃を思い浮かべる。一つのものに各自の取り分があれば、分担したり、同じものを一緒に使ったりできる。"
         }
       ],
       "examples": [
@@ -710,7 +694,7 @@
           "key": "mw/1/vt/1b/1",
           "fingerprint": "eda1479da91fd2c52285fd88940eee5698f0710603f90cc8972f646243c5e231",
           "core": "c1",
-          "interpretation": "同じ思いをそれぞれが持つ",
+          "interpretation": "一つの思いを双方が分かち持つ",
           "gloss": "共通して持つ",
           "status": "verified"
         },
@@ -742,7 +726,7 @@
           "key": "mw/1/vt/3/1",
           "fingerprint": "baa9b1aa7cc037016b8df0594fba969c187221982b9390a8bf94b3f5905f564f",
           "core": "c1",
-          "interpretation": "自分の経験を人にも伝える",
+          "interpretation": "経験を伝えて相手とも分かち合う",
           "gloss": "話す",
           "status": "verified"
         },
@@ -774,7 +758,7 @@
           "key": "mw/1/vi/3/1",
           "fingerprint": "e8db42a3af6ad91ee6dc4260babbab3f1413238c36b572aff992eb52b6f1fac6",
           "core": "c1",
-          "interpretation": "胸の内を周りの人に伝える",
+          "interpretation": "胸の内を打ち明け人と分かち合う",
           "gloss": "自分のことを話す",
           "status": "verified"
         },
@@ -821,7 +805,7 @@
         {
           "key": "mw/3/noun/—/1",
           "fingerprint": "f95358b4cd1f09e4c0cba084425132038032c675291ffc9d82192a317ba66c69",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "地中に入って土を切り分ける部分",
           "gloss": "すきの刃",
           "status": "verified"

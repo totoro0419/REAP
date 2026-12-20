@@ -432,7 +432,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "考えを持ち寄って相談する場",
+          "image": "相手のもとへ持っていく",
           "origin": {
             "parts": [
               {
@@ -448,27 +448,10 @@
                 "meaning": "行為・状態"
               }
             ],
-            "meaning": "一緒に持ち寄ること"
+            "meaning": "一緒に持ち寄ること",
+            "detail": "英語 confer（授与する）。-ence（行為を表す）。"
           },
-          "bridge": "協議の場から協議を担う組織へ。"
-        },
-        {
-          "id": "c2",
-          "image": "正式に授けること",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 confer",
-                "meaning": "授与する"
-              },
-              {
-                "form": "-ence",
-                "meaning": "行為を表す"
-              }
-            ],
-            "meaning": "授与"
-          },
-          "bridge": "conferの「授ける」に対応する名詞用法。"
+          "bridge": "互いに考えを持ち寄れば会議になり、協議する組織も指す。conferの「授ける」に対応し、一方から相手に渡す場合もある。"
         }
       ],
       "examples": [
@@ -507,8 +490,8 @@
         {
           "key": "mw/1/noun/2/1",
           "fingerprint": "8db61efbad9017ca698021a0e58efa2e894124ac51e15ead4f8f53af2227c8bf",
-          "core": "c2",
-          "interpretation": "儀式で学位を正式に贈る",
+          "core": "c1",
+          "interpretation": "学位を相手に正式に渡すこと",
           "gloss": "授与",
           "status": "verified"
         },
@@ -524,7 +507,7 @@
           "key": "mw/1/noun/4/1",
           "fingerprint": "1500343894e0074dd299ddff10345a80f57170993c633cf2316ea9036dc893cf",
           "core": "c1",
-          "interpretation": "競技を通じて学校が作る団体",
+          "interpretation": "学校が集まり競技を運営する団体",
           "gloss": "競技連盟",
           "status": "verified"
         },

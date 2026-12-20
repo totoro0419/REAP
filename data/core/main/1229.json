@@ -12,31 +12,17 @@
       "cores": [
         {
           "id": "c1",
-          "image": "周期的に満ち引きする大きな流れ",
+          "image": "時とともに寄せては引く潮",
           "origin": {
             "parts": [
               {
                 "form": "古英語 tīd",
-                "meaning": "決まった時、期間"
+                "meaning": "決まった時、期間、時期、祝祭日"
               }
             ],
             "meaning": "一定の時が巡ってくること"
           },
-          "bridge": "満潮の時刻から潮の動きへ転じたとされる。"
-        },
-        {
-          "id": "c2",
-          "image": "巡ってくる時や時期",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 tīd",
-                "meaning": "時期、祝祭日"
-              }
-            ],
-            "meaning": "特定の時や期間"
-          },
-          "bridge": "古い時間の意味が好機や祝祭に関わる言葉に残る。"
+          "bridge": "時が巡るたびに海面は上下する。時に注目すれば好機や祝祭の時期、潮に注目すれば大きな勢いが見えてくる。"
         }
       ],
       "examples": [
@@ -92,7 +78,7 @@
           "key": "mw/1/noun/2a/1",
           "fingerprint": "4a2cccc5ef35624d06436dbfaae284012f6c55106eba4565b670de0e6ebddf4c",
           "core": "c1",
-          "interpretation": "多くの人の意見が向かう方向",
+          "interpretation": "潮のように大勢の意見が向かう先",
           "gloss": "世論の流れ",
           "status": "verified"
         },
@@ -131,7 +117,7 @@
         {
           "key": "mw/1/noun/4a/1",
           "fingerprint": "e620c0775bc8a2f472c2f960c6772293ab8fbf9dddf83d343b58f4a9b7c8dc96",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "改革に向いた時が巡ってくる",
           "gloss": "好機",
           "status": "verified"
@@ -139,7 +125,7 @@
         {
           "key": "mw/1/noun/4b/1",
           "fingerprint": "578a87c25974c0ccec4e82de00d6e3651a3b04935d8b6846cdd3a8024394faee",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "毎年巡ってくる祝いの日",
           "gloss": "祝祭日",
           "status": "verified"
@@ -147,7 +133,7 @@
         {
           "key": "mw/1/noun/4b.also/1",
           "fingerprint": "c90f0336259f55f64f4aaa0ea63db7bcb8ce8043d5c811dc5dfea3afae246779",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "復活祭を迎える時期",
           "gloss": "〜の時節",
           "status": "verified"
@@ -172,7 +158,7 @@
           "key": "extra/tide someone over",
           "fingerprint": "5e9f2dfc2f71670ec1bad776c2679a7999608e2fab5699eb71defafec1c58608",
           "core": "c1",
-          "interpretation": "次の食事まで空腹を乗り切らせる",
+          "interpretation": "潮に乗せるように次の食事までもたせる",
           "gloss": "〜まで持ちこたえさせる",
           "status": "verified"
         },
@@ -180,7 +166,7 @@
           "key": "extra/turn the tide",
           "fingerprint": "3f0b594679ac33975293144e7fe46c52d6c5853e5006be17a0d324876856049e",
           "core": "c1",
-          "interpretation": "試合の勢いが逆に向く",
+          "interpretation": "潮が返すように試合の勢いが逆転する",
           "gloss": "流れを変える",
           "status": "verified"
         },
@@ -213,31 +199,17 @@
       "cores": [
         {
           "id": "c1",
-          "image": "帆を帯状にたたんで縮める",
+          "image": "帯のように長く盛り上がる",
           "origin": {
             "parts": [
               {
                 "form": "古ノルド語 rif",
-                "meaning": "帆の縮める部分"
+                "meaning": "帆の縮める部分、肋骨、海中の岩の高まり"
               }
             ],
             "meaning": "帆の横長の一区画"
           },
-          "bridge": "海の岩の隆起からの転用とされる。帆の面積を減らす。"
-        },
-        {
-          "id": "c2",
-          "image": "帯のように延びる岩の隆起",
-          "origin": {
-            "parts": [
-              {
-                "form": "古ノルド語 rif",
-                "meaning": "肋骨、海中の岩の高まり"
-              }
-            ],
-            "meaning": "水中で細長く盛り上がる部分"
-          },
-          "bridge": ""
+          "bridge": "海では岩が帯状に連なる。帆では横長の一区画を折り重ね、風に当たる面積を減らす。岩の隆起からの転用という説がある。"
         }
       ],
       "examples": [
@@ -245,7 +217,7 @@
           "key": "mw/1/noun/1/1",
           "fingerprint": "17c7669d60c8e53017f6e71e6294f0b8a3007917a1c64b0a356dcb90b482b95d",
           "core": "c1",
-          "interpretation": "帆をたたんで小さくする部分",
+          "interpretation": "帆を縮めるための帯状の一区画",
           "gloss": "縮帆部",
           "status": "verified"
         },
@@ -261,7 +233,7 @@
           "key": "mw/2/vt/1/1",
           "fingerprint": "ca9d381a6badb64efbf1366ed11693c5e41fbcf0fbe34d64add43142038df359",
           "core": "c1",
-          "interpretation": "帆をたたんで風を受ける面を減らす",
+          "interpretation": "帆を帯状にたたんで風を受ける面を減らす",
           "gloss": "帆を縮める",
           "status": "verified"
         },
@@ -276,7 +248,7 @@
         {
           "key": "mw/3/noun/1a/1",
           "fingerprint": "6b8b9b23a82af627dd99bfff4a53463624211725457e3bb0b0ddca02e60fa9e7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "海中でサンゴが連なる高まり",
           "gloss": "サンゴ礁",
           "status": "verified"
@@ -284,7 +256,7 @@
         {
           "key": "mw/3/noun/1b/1",
           "fingerprint": "9500ca725c3205afeb60d923bd89012f8826fe4920ee847503739941ea7bec28",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "交渉を阻む岩に不信感を重ねる",
           "gloss": "暗礁",
           "status": "verified"
@@ -292,7 +264,7 @@
         {
           "key": "mw/3/noun/2/1",
           "fingerprint": "deddca8091a9b1b42829c7e6eac6dd8d61d1078387d879e2b45ef5ba60503c91",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "鉱石を含む岩が帯状に続く",
           "gloss": "鉱脈",
           "status": "verified"

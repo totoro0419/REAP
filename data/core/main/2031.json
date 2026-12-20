@@ -493,7 +493,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "前進を妨げる",
+          "image": "後ろに引きとどめる",
           "origin": {
             "parts": [
               {
@@ -501,23 +501,10 @@
                 "meaning": "妨げる"
               }
             ],
-            "meaning": "進みを鈍らせる"
+            "meaning": "進みを鈍らせる",
+            "detail": "古英語 hinder（後ろの）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "後ろにある",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 hinder",
-                "meaning": "後ろの"
-              }
-            ],
-            "meaning": "後方に位置する"
-          },
-          "bridge": ""
+          "bridge": "後ろの位置に注目すれば形容詞、前進を引き止める働きに注目すれば動詞になる。"
         }
       ],
       "examples": [
@@ -525,7 +512,7 @@
           "key": "mw/1/vt/1/1",
           "fingerprint": "a3b1d41a81f3a109e4b5b3c52cccfb63f330edb54715839cad19a0812dbbbb89",
           "core": "c1",
-          "interpretation": "作業が順調に進まなくなるようにする",
+          "interpretation": "作業の進みを後ろから引き止める",
           "gloss": "妨げる",
           "status": "verified"
         },
@@ -548,7 +535,7 @@
         {
           "key": "mw/2/adjective/—/1",
           "fingerprint": "0450c7d0fe3c3a7aad890b370ade8d28dde12992b45c2ef2261fe0b65b28ff48",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "体の後方に位置する",
           "gloss": "後ろの",
           "status": "verified"
@@ -558,7 +545,7 @@
           "status": "verified",
           "core": "c1",
           "gloss": "妨げた",
-          "interpretation": "人の行動を進みにくくする",
+          "interpretation": "人を引き止めて前進を鈍らせる",
           "fingerprint": "4a591ca9ee52d9be80f5f247f8b41586f0c3b021b443480f0318d8b049ef54eb"
         }
       ]

@@ -12,31 +12,17 @@
       "cores": [
         {
           "id": "c1",
-          "image": "じっくり浸る",
+          "image": "中までたっぷりしみ込む",
           "origin": {
             "parts": [
               {
                 "form": "古英語 socian",
-                "meaning": "液に浸かる"
+                "meaning": "液に浸かる、浸る"
               }
             ],
             "meaning": "液体の中に浸る"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "お金にまつわる俗語",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 socian",
-                "meaning": "浸る"
-              }
-            ],
-            "meaning": "液体に浸る"
-          },
-          "bridge": "代金を取りすぎる動詞と、in soak「質入れ中」という決まった表現がある。"
+          "bridge": "水に浸せば中まで吸い込む。金銭の俗語では過大な代金を取ること、「in soak」では質入れ中を表す。"
         }
       ],
       "examples": [
@@ -115,8 +101,8 @@
         {
           "key": "mw/1/vt/5/1",
           "fingerprint": "df73ee6086006c2987d341cc68388eb6014533d4275d1121c46beeaf6543c451",
-          "core": "c2",
-          "interpretation": "代金として過大な額を払わせる",
+          "core": "c1",
+          "interpretation": "相手の金を吸い取るように取りすぎる",
           "gloss": "ぼったくる",
           "status": "verified"
         },
@@ -147,8 +133,8 @@
         {
           "key": "mw/2/noun/3/1",
           "fingerprint": "5c00d5ddf09b296ff1dececd65904ac3c4b949c39a3fd09adaab013869de6c0b",
-          "core": "c2",
-          "interpretation": "inと組んで品物を質屋に預けた状態",
+          "core": "c1",
+          "interpretation": "inと組み質屋に預けたままを指す慣用句",
           "gloss": "質に入っている",
           "status": "verified"
         },
@@ -268,7 +254,7 @@
           "key": "mw/1/vt/3b/1",
           "fingerprint": "39d20911e40f2c2941d84f3f1d59853400944431d1ba5747a25905a1ec10cc0e",
           "core": "c1",
-          "interpretation": "財産が借金に沈むように担保に入る",
+          "interpretation": "財産が借金の重荷を負って沈む",
           "gloss": "抵当に入っている",
           "status": "verified"
         },

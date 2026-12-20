@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "一か所に取り集める",
+          "image": "一か所に集める",
           "origin": {
             "parts": [
               {
@@ -25,35 +25,16 @@
               }
             ],
             "meaning": "一つに集める",
-            "detail": "一つに集める（colligere、過去分詞 collectus）"
+            "detail": "一つに集める（colligere、過去分詞 collectus）。集会に際しての祈りを短くした collecta。ラテン語 oratio（祈り）。ad collectam（集会に際して）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "集まったときの祈り",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 oratio",
-                "meaning": "祈り"
-              },
-              {
-                "form": "ad collectam",
-                "meaning": "集会に際して"
-              }
-            ],
-            "meaning": "集会での祈り",
-            "detail": "集会に際しての祈りを短くした collecta"
-          },
-          "bridge": "集まるのは祈りを唱える人々。"
+          "bridge": "物や考えを一つにまとめる。祈りの名では、礼拝のために集う人々に注目する。"
         }
       ],
       "examples": [
         {
           "key": "mw/1/noun/1/1",
           "fingerprint": "79f5b01166fb6f778bf6a853326b50572f0474caee9109458e27c7b8b896cc13",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "礼拝に集まった人々のための祈り",
           "gloss": "集祷文",
           "status": "verified"
@@ -94,7 +75,7 @@
           "key": "mw/2/vt/2/1",
           "fingerprint": "6f1fc57b10caf0c5d09ff935af37d4aeac1e633c7b681ad72c8c977d9bca3ae1",
           "core": "c1",
-          "interpretation": "断片的な情報から結論を得る",
+          "interpretation": "情報の断片を集めて結論を得る",
           "gloss": "察する",
           "status": "verified"
         },
@@ -511,14 +492,10 @@
               {
                 "form": "iacere",
                 "meaning": "投げる"
-              },
-              {
-                "form": "ラテン語 subiectum",
-                "meaning": "下に置かれたもの・命題の土台、基礎・命題の主語"
               }
             ],
             "meaning": "下に置く",
-            "detail": "下に置く（subicere、過去分詞 subiectus）"
+            "detail": "下に置く（subicere、過去分詞 subiectus）。ラテン語 subiectum（下に置かれたもの・命題の土台、基礎・命題の主語）。"
           },
           "bridge": "力の下にあれば支配を受ける。考察の下に置けば題材、判断を下から支えればその土台になる。"
         }

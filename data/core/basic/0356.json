@@ -236,21 +236,7 @@
             ],
             "meaning": "喜ばせる・満足させる"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "相手の意向を尊重する",
-          "origin": {
-            "parts": [
-              {
-                "form": "古仏語 plaisir",
-                "meaning": "喜ばせる・満足させる"
-              }
-            ],
-            "meaning": "喜ばせる・満足させる"
-          },
-          "bridge": "if　you　pleaseのような言い方から依頼へ。"
+          "bridge": "相手の意にかなえばと添えれば、指示も相手の意向を尊重した頼みになる。"
         }
       ],
       "examples": [
@@ -289,15 +275,15 @@
         {
           "key": "mw/2/adverb/1/1",
           "fingerprint": "6ebe96824d2590570813a7d72f752a6ae7550c883d8ab2b3100b6b327871f08d",
-          "core": "c2",
-          "interpretation": "命令の響きを和らげて頼む",
+          "core": "c1",
+          "interpretation": "相手の都合を尊重して頼む",
           "gloss": "どうか",
           "status": "verified"
         },
         {
           "key": "mw/2/adverb/2/1",
           "fingerprint": "4b6a7542f0ac3a731993a3f89215d6cf188ae2606516d4dba7ced7b8e0b2b3e6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "勧めを受けて依頼を添える",
           "gloss": "お願いします",
           "status": "verified"
@@ -305,8 +291,8 @@
         {
           "key": "mw/2/adverb/3/1",
           "fingerprint": "cadbe9d127961f428d3cab2daa768df203295db3a4889e7c0f6e45f261849cef",
-          "core": "c2",
-          "interpretation": "無理な話をやめてほしいと訴える",
+          "core": "c1",
+          "interpretation": "もうやめてと相手にすがる",
           "gloss": "勘弁してよ",
           "status": "verified"
         },
@@ -337,7 +323,7 @@
         {
           "key": "extra/please don't",
           "fingerprint": "0e2225d1fa7d6165ca36bcaed38d5539d8ad722d9a32a06ae367d754a6accd40",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "禁止を相手へのお願いとして伝える",
           "gloss": "〜しないでください",
           "status": "verified"
@@ -345,7 +331,7 @@
         {
           "key": "extra/名詞 + please",
           "fingerprint": "0ac6b8a19294e5cf8d47a60a44ac95d3e4fe54fec16288b91d4022ca080efde1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "品名だけの注文に丁寧さを添える",
           "gloss": "お願いします",
           "status": "verified"
@@ -361,7 +347,7 @@
         {
           "key": "extra/if you please",
           "fingerprint": "42fb1f302611f5b4da498f01dd60a284dc484fd7a9a58b8a761261705d1ee795",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手の意にかなえばと頼む",
           "gloss": "よろしければ",
           "status": "verified"

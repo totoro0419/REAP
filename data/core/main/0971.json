@@ -190,7 +190,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "身に湧き上がる強い感情",
+          "image": "身を揺さぶるほどの体験",
           "origin": {
             "parts": [
               {
@@ -202,23 +202,10 @@
                 "meaning": "状態"
               }
             ],
-            "meaning": "身に受けて経験すること"
+            "meaning": "身に受けて経験すること",
+            "detail": "後期ラテン語 passio（苦しみ、耐えること）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "キリストが身に受けた苦しみ",
-          "origin": {
-            "parts": [
-              {
-                "form": "後期ラテン語 passio",
-                "meaning": "苦しみ、耐えること"
-              }
-            ],
-            "meaning": "キリストの受難"
-          },
-          "bridge": "同じ語源。宗教では受難やそれを描く音楽。"
+          "bridge": "自分の意志では抑えきれない思いと、身に受ける強い苦しみ。宗教ではキリストの受難やそれを描く音楽を指す。"
         }
       ],
       "examples": [
@@ -250,7 +237,7 @@
           "key": "mw/1/noun/1c/1",
           "fingerprint": "a5512fcb2633c09743ed59aa19abf06ccfc4f1cd07360610b3032207f63a678e",
           "core": "c1",
-          "interpretation": "情熱を注ぐ対象そのもの",
+          "interpretation": "心を揺さぶる強い思いからその対象へ",
           "gloss": "夢中になるもの",
           "status": "verified"
         },
@@ -289,15 +276,15 @@
         {
           "key": "mw/1/noun/4a/1",
           "fingerprint": "391f72d883d3acf6b8319875375c2175fc78dd89c50895bbfc84b641dff7f72f",
-          "core": "c2",
-          "interpretation": "キリストが身に受けた苦難",
+          "core": "c1",
+          "interpretation": "キリストが身に受けた激しい苦しみ",
           "gloss": "キリストの受難",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/4b/1",
           "fingerprint": "c99179ebefde60e8a1bf624ccad56c1149665fc0e1dc6f9403b2b2823af59af9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "受難の物語を音楽で描く作品",
           "gloss": "受難曲",
           "status": "verified"

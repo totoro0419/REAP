@@ -481,23 +481,10 @@
                 "meaning": "世話・気遣い"
               }
             ],
-            "meaning": "心を配って面倒を見ること"
+            "meaning": "心を配って面倒を見ること",
+            "detail": "中世ラテン語 curatus（人々の魂を世話する責任者）。"
           },
-          "bridge": "心を配ることから、病を治すことや物の処理へ。"
-        },
-        {
-          "id": "c2",
-          "image": "教区を預かる司祭",
-          "origin": {
-            "parts": [
-              {
-                "form": "中世ラテン語 curatus",
-                "meaning": "人々の魂を世話する責任者"
-              }
-            ],
-            "meaning": "主任司祭"
-          },
-          "bridge": "同じ「世話」の系統で、curéは人を指す。"
+          "bridge": "人を世話すれば看護や治療、物なら加工。curéは信者の世話を任された司祭を指す。"
         }
       ],
       "examples": [
@@ -577,7 +564,7 @@
           "key": "mw/2/vt/1b/1",
           "fingerprint": "b078a8f8cbfc028c6d3fc57fe754baa49e6e5a4dfcfd7200a3e862f5ddc29e40",
           "core": "c1",
-          "interpretation": "病気そのものをなくす",
+          "interpretation": "手当てで病気を取り除く",
           "gloss": "治す",
           "status": "verified"
         },
@@ -593,7 +580,7 @@
           "key": "mw/2/vt/2b/1",
           "fingerprint": "d94f7f3450491f241a04c2227245d52faf4c28c61d4e480fac22e244baec05ff",
           "core": "c1",
-          "interpretation": "経験を通して願望を消し去る",
+          "interpretation": "願望を病気に見立てて取り去る",
           "gloss": "気をなくさせる",
           "status": "verified"
         },
@@ -632,7 +619,7 @@
         {
           "key": "mw/3/noun/—/1",
           "fingerprint": "0333549ae1152ba7db5770b3b0bef070a75aa26140ba84c5799f91245872460b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "教区で信者の世話をする人",
           "gloss": "主任司祭",
           "status": "verified"

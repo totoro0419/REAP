@@ -186,7 +186,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "群れになって集まる",
+          "image": "一か所に集まった群れ",
           "origin": {
             "parts": [
               {
@@ -194,23 +194,10 @@
                 "meaning": "人の一団"
               }
             ],
-            "meaning": "集団"
+            "meaning": "集団",
+            "detail": "ラテン語 floccus（羊毛のひと房）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "短い繊維のふわっとした塊",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 floccus",
-                "meaning": "羊毛のひと房"
-              }
-            ],
-            "meaning": "毛の小さな束"
-          },
-          "bridge": "繊維の集まりから繊維を貼る加工へ。"
+          "bridge": "鳥や羊なら群れ、短い繊維ならふわりとした房になる。両者は集まり方を重ねて捉える。"
         }
       ],
       "examples": [
@@ -249,7 +236,7 @@
         {
           "key": "mw/3/noun/1/1",
           "fingerprint": "0257d01e37530d7ac85eecbeb4a798f42059ce0dc1213dabe5a949a3bc974e48",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "羊毛が少しまとまったもの",
           "gloss": "ひと房",
           "status": "verified"
@@ -257,7 +244,7 @@
         {
           "key": "mw/3/noun/2/1",
           "fingerprint": "860e6f71179f9084fb177a4fe41a481df8c0f73363cd89e185ce322a0e5df7c2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "短い繊維を集めて中に詰める",
           "gloss": "詰め物用の繊維くず",
           "status": "verified"
@@ -265,16 +252,16 @@
         {
           "key": "mw/3/noun/3/1",
           "fingerprint": "2ffc4d65b249b484ce1c66077869685e45b02e334a07fc94b21ad8d5aad5568e",
-          "core": "c2",
-          "interpretation": "表面に柔らかな毛足を作る繊維",
+          "core": "c1",
+          "interpretation": "短い毛が集まって表面を覆う",
           "gloss": "植毛用の短い繊維",
           "status": "verified"
         },
         {
           "key": "mw/4/vt/2/1",
           "fingerprint": "e172627607fc55a143616d13ae7231f5c6f8149097a27705de5a02a13d45c897",
-          "core": "c2",
-          "interpretation": "短い繊維を付けて模様を作る",
+          "core": "c1",
+          "interpretation": "短い毛をまとめて付け模様を出す",
           "gloss": "細かな繊維で飾る",
           "status": "verified"
         },

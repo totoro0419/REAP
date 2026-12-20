@@ -612,7 +612,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "実際と違って見える",
+          "image": "見かけに目や心が惑う",
           "origin": {
             "parts": [
               {
@@ -628,23 +628,10 @@
                 "meaning": "行為"
               }
             ],
-            "meaning": "人をからかうこと"
+            "meaning": "人をからかうこと",
+            "detail": "フランス語 illusion（錯覚）。"
           },
-          "bridge": "人を惑わす働きから、目や心が惑わされた結果へ。"
-        },
-        {
-          "id": "c2",
-          "image": "透ける薄い網地",
-          "origin": {
-            "parts": [
-              {
-                "form": "フランス語 illusion",
-                "meaning": "錯覚"
-              }
-            ],
-            "meaning": "錯覚、見せかけ"
-          },
-          "bridge": "布地の名称として独立した用法。"
+          "bridge": "実際とは違う姿を感じ取る。薄い網地は布がないように見えるほど透けると考える。"
         }
       ],
       "examples": [
@@ -715,8 +702,8 @@
         {
           "key": "mw/1/noun/3/1",
           "fingerprint": "1fe5b0d454d20c0d43d9e692e4002c8c0b9499e60b00ed14490f795bf5210bfe",
-          "core": "c2",
-          "interpretation": "向こうが透けるほど目の細かな布",
+          "core": "c1",
+          "interpretation": "布がないように見える薄い網地",
           "gloss": "薄いチュール",
           "status": "verified"
         },

@@ -291,39 +291,21 @@
       "cores": [
         {
           "id": "c1",
-          "image": "物事を支える土台",
+          "image": "物事の土台となる",
           "origin": {
             "parts": [
               {
                 "form": "base",
-                "meaning": "土台"
+                "meaning": "土台、塩基"
               },
               {
                 "form": "-ic",
-                "meaning": "〜に関する"
+                "meaning": "〜に関する、〜の性質を持つ"
               }
             ],
             "meaning": "土台となる"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "塩基に関わる",
-          "origin": {
-            "parts": [
-              {
-                "form": "base",
-                "meaning": "塩基"
-              },
-              {
-                "form": "-ic",
-                "meaning": "〜の性質を持つ"
-              }
-            ],
-            "meaning": "塩基に関する"
-          },
-          "bridge": ""
+          "bridge": "応用を支える土台をいう。化学のbaseは酸と結びついて塩を作る土台として捉えられた塩基を指し、basicはその性質を表す。"
         },
         {
           "id": "c3",
@@ -368,15 +350,15 @@
         {
           "key": "mw/1/adjective/3a/1",
           "fingerprint": "3ebd16f68c9dff1173a32ccaf95ff17b5d8556d9b8f3260ea28f275afe514393",
-          "core": "c2",
-          "interpretation": "酸と対になる物質の性質",
+          "core": "c1",
+          "interpretation": "酸と反応して塩を作る側の性質",
           "gloss": "塩基性の",
           "status": "verified"
         },
         {
           "key": "mw/1/adjective/3b/1",
           "fingerprint": "8d8947a6c956ba045a68a0daeecb75b379b7cc9b6d7557a447ea4d6aa2d82c15",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "水溶液が塩基性の側に傾く",
           "gloss": "アルカリ性の",
           "status": "verified"
@@ -384,7 +366,7 @@
         {
           "key": "mw/1/adjective/4/1",
           "fingerprint": "a934f605c48875c1355da9a38ccd2a641747c861a37e77ed9c525fd4c94494a9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "ケイ酸分の少なさで分類した岩の",
           "gloss": "塩基性の",
           "status": "verified"

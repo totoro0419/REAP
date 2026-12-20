@@ -42,7 +42,7 @@
         },
         {
           "id": "c3",
-          "image": "角度に対応する比",
+          "image": "正弦を表す記号",
           "origin": {
             "parts": [
               {
@@ -141,7 +141,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "強い言葉で誓う",
+          "image": "重みのある言葉を口にする",
           "origin": {
             "parts": [
               {
@@ -151,21 +151,7 @@
             ],
             "meaning": "神にかけて誓う"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "強い禁忌語を口にする",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 swerian",
-                "meaning": "誓約する"
-              }
-            ],
-            "meaning": "神にかけて誓う"
-          },
-          "bridge": "神聖な名をみだりに口にするという非難から、不敬な発言にも使われる。"
+          "bridge": "神の名にかければ誓いになり、神聖な名をみだりに口にすれば不敬な発言になる。"
         }
       ],
       "examples": [
@@ -212,8 +198,8 @@
         {
           "key": "mw/1/vt/5/1",
           "fingerprint": "56a3230903ef0d266d4daabb6d4f2ffeffad39009888ae09068ca4f4b8690ed9",
-          "core": "c2",
-          "interpretation": "怒りを乱暴な言葉にして吐く",
+          "core": "c1",
+          "interpretation": "普段は避ける強い言葉で怒りを吐く",
           "gloss": "悪態をつく",
           "status": "verified"
         },
@@ -228,7 +214,7 @@
         {
           "key": "mw/1/vi/2/1",
           "fingerprint": "dc496766f75f760f46b908e36ff5bbf2ad98b64cf9be556a913ff9bbd106548e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "atの相手に怒りの言葉をぶつける",
           "gloss": "ののしる",
           "status": "verified"
@@ -236,7 +222,7 @@
         {
           "key": "mw/2/noun/—/1",
           "fingerprint": "d30ced87a8d3df83867f7e09bf31d1fc5d86b1da62e1723ce13ad53f528946c7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "公の場では避ける強い言葉",
           "gloss": "ののしり言葉",
           "status": "verified"

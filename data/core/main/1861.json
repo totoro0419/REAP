@@ -130,7 +130,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "大きく粗い",
+          "image": "細部を省いて大づかみに見る",
           "origin": {
             "parts": [
               {
@@ -138,23 +138,10 @@
                 "meaning": "厚い、粗い"
               }
             ],
-            "meaning": "厚く大きい"
+            "meaning": "厚く大きい",
+            "detail": "古仏語 gros（大きい）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "丸ごと数える",
-          "origin": {
-            "parts": [
-              {
-                "form": "古仏語 gros",
-                "meaning": "大きい"
-              }
-            ],
-            "meaning": "大きい"
-          },
-          "bridge": "細部を差し引かず大きなまとまりで捉える。"
+          "bridge": "ひとまとまりの大きさに注目すれば総量、きめ細かさがないと見れば粗野で不快な印象になる。"
         }
       ],
       "examples": [
@@ -202,7 +189,7 @@
           "key": "mw/1/adjective/2c/1",
           "fingerprint": "ab6de5cefe225f113f8fd74babe84e480f96e2b744f9fc0dd769d576ba1dfc81",
           "core": "c1",
-          "interpretation": "不快感があらわになるほどの",
+          "interpretation": "あからさまな不快さが目につく",
           "gloss": "気持ち悪い",
           "status": "verified"
         },
@@ -217,8 +204,8 @@
         {
           "key": "mw/1/adjective/3b/1",
           "fingerprint": "e2a2a52f341340bf6cf4dede8f6bd2a6093a8be18c5456d1f850ebb91e668012",
-          "core": "c2",
-          "interpretation": "税などを引く前の全額の",
+          "core": "c1",
+          "interpretation": "税などを引かず丸ごと見た額",
           "gloss": "額面の",
           "status": "verified"
         },
@@ -257,15 +244,15 @@
         {
           "key": "mw/2/vt/—/1",
           "fingerprint": "5d8ccc0e19d287d416053767525cdb0a7f0b04f7f2bd5788b6cef5707d019c24",
-          "core": "c2",
-          "interpretation": "経費を引く前の収入を得る",
+          "core": "c1",
+          "interpretation": "経費を引かず売上を丸ごと得る",
           "gloss": "総収入を上げる",
           "status": "verified"
         },
         {
           "key": "mw/3/noun/1/1",
           "fingerprint": "04e411bbc3ef8b3b535eeb57b9a87aa451e64a8427047ff4bae075ddfea13d5e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "その回に得た売り上げ全体",
           "gloss": "総売り上げ",
           "status": "verified"
@@ -273,7 +260,7 @@
         {
           "key": "mw/4/noun/—/1",
           "fingerprint": "6c13d6acc5d05eccb37bd2a0cf07ae47ce8e84d0c7929cc17d46732d0add413a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "ダースをさらにダースで束ねた単位",
           "gloss": "グロス",
           "status": "verified"
@@ -282,14 +269,14 @@
           "key": "extra/gross out",
           "fingerprint": "279695041c68f931fa185c9951f11f842adab7b6f91045b2a122e28228586516",
           "core": "c1",
-          "interpretation": "強い不快感を相手に起こす",
+          "interpretation": "むき出しの不快さで人に嫌悪感を抱かせる",
           "gloss": "気分を悪くさせる",
           "status": "verified"
         },
         {
           "key": "extra/gross domestic product",
           "fingerprint": "86fa10a545d5d0f106fd4a7d6eab57044e652d56b14b3c44aa6c99f0d78bbe84",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "固定資本の減耗を差し引く前の",
           "gloss": "総",
           "status": "verified"
@@ -408,31 +395,17 @@
         },
         {
           "id": "c2",
-          "image": "下に触れる平らな面",
+          "image": "靴底のように平たい面",
           "origin": {
             "parts": [
               {
                 "form": "ラテン語 solea",
-                "meaning": "靴の底"
+                "meaning": "靴の底、靴底、平たい魚"
               }
             ],
             "meaning": "サンダル、靴底"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "平たいカレイ目の魚",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 solea",
-                "meaning": "靴底、平たい魚"
-              }
-            ],
-            "meaning": "サンダル、平たい魚"
-          },
-          "bridge": "靴底に似た平たい姿が手がかり。"
+          "bridge": "地面に触れる足や靴の裏を思い浮かべる。シタビラメの平たい姿も靴底に似ている。"
         }
       ],
       "examples": [
@@ -519,16 +492,16 @@
         {
           "key": "mw/4/noun/—/1",
           "fingerprint": "86338688b23ff4a652d91ce1160aa4ac6f9d41ccbbb894a38f27b65ca712bde1",
-          "core": "c3",
-          "interpretation": "平たい体をした海産魚",
+          "core": "c2",
+          "interpretation": "靴底のように平たい体の海産魚",
           "gloss": "シタビラメ",
           "status": "verified"
         },
         {
           "key": "mw/4/noun/—.also/1",
           "fingerprint": "e11b42ec7e5641abac64da3590b6cea67444c0628a653d85de8ba09393b93fa9",
-          "core": "c3",
-          "interpretation": "別の平たい魚にも使う名",
+          "core": "c2",
+          "interpretation": "靴底に似た別の平たい魚の名",
           "gloss": "ソール",
           "status": "verified"
         },

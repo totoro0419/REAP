@@ -255,7 +255,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "今を含む一日",
+          "image": "今を含むこの日",
           "origin": {
             "parts": [
               {
@@ -269,25 +269,7 @@
             ],
             "meaning": "この日に"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "今の時代",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 tō",
-                "meaning": "〜に"
-              },
-              {
-                "form": "dæge",
-                "meaning": "日"
-              }
-            ],
-            "meaning": "この日に"
-          },
-          "bridge": ""
+          "bridge": "時間の幅を一日から広げれば、昔に対する今の時代を表せる。"
         }
       ],
       "examples": [
@@ -302,7 +284,7 @@
         {
           "key": "mw/1/adverb/2/1",
           "fingerprint": "36d01d7672c29a6362809f1f74811813885d4e3c1d8f366a3e163288859ca453",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "今を中心とした時代",
           "gloss": "今では",
           "status": "verified"
@@ -318,8 +300,8 @@
         {
           "key": "mw/3/adjective/—/1",
           "fingerprint": "e77d80825d64957f2047de9639434fba741724479433845aeceb152f1c2730b0",
-          "core": "c2",
-          "interpretation": "現代らしさが際立つ",
+          "core": "c1",
+          "interpretation": "今の時代の特徴がよく出ている",
           "gloss": "今風の",
           "status": "verified"
         },
@@ -358,7 +340,7 @@
         {
           "key": "extra/the ... of today",
           "fingerprint": "3d8dc571b6b3ad396cfb2bc906fec13521eb0b2a16f567fc2a8495b092f07114",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "過去と比べた現在のもの",
           "gloss": "現代の",
           "status": "verified"
@@ -376,7 +358,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "一日の中の区切り",
+          "image": "一日を刻むひと区切り",
           "origin": {
             "parts": [
               {
@@ -386,21 +368,7 @@
             ],
             "meaning": "定まった時刻"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "六十分の長さ",
-          "origin": {
-            "parts": [
-              {
-                "form": "古仏語 hore",
-                "meaning": "定まった時刻"
-              }
-            ],
-            "meaning": "定まった時刻"
-          },
-          "bridge": ""
+          "bridge": "長さを測れば六十分、区切りの位置なら時刻、活動に割り当てた幅なら時間帯になる。"
         }
       ],
       "examples": [
@@ -415,7 +383,7 @@
         {
           "key": "mw/1/noun/2/1",
           "fingerprint": "988a1462e39e9d845dc4dfc7e6d84a067ac4dc770f07dc0163ace08393696a89",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "六十分を単位に長さを測る",
           "gloss": "時間",
           "status": "verified"
@@ -471,15 +439,15 @@
         {
           "key": "mw/1/noun/6/1",
           "fingerprint": "80b8f9a374d2ae01adb18caecc00a72fdcddf8e17ec81eec4ae3f83335c9eeb6",
-          "core": "c2",
-          "interpretation": "移動にかかる時間で距離を示す",
+          "core": "c1",
+          "interpretation": "一時間で行ける範囲を距離とする",
           "gloss": "一時間の距離",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/7a/1",
           "fingerprint": "5aae3168f40b337c67868ddb74f441cce6987c0d58506d8a625c70233c710ea2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "授業に充てられた時間",
           "gloss": "時間",
           "status": "verified"
@@ -495,7 +463,7 @@
         {
           "key": "extra/by the hour",
           "fingerprint": "a6309a6bba872972e1bce62badf542305c658e4dc43a758f624c36d2edcfa54f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一時間ごとに料金を決める",
           "gloss": "一時間単位で",
           "status": "verified"
@@ -511,7 +479,7 @@
         {
           "key": "extra/for hours",
           "fingerprint": "fbb8957972c2679489d45b0f6252c4ef0bc33ed67bf04f4afe5a76a887ff2908",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "何時間も続く長さを強調する",
           "gloss": "長時間",
           "status": "verified"
@@ -519,7 +487,7 @@
         {
           "key": "extra/in an hour",
           "fingerprint": "1a2ff2f445dc771640a8e043f249b617288103853e729371b7874f6d18f48034",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "今から一時間が過ぎた時に",
           "gloss": "一時間後に",
           "status": "verified"
@@ -527,8 +495,8 @@
         {
           "key": "extra/an hour's walk",
           "fingerprint": "889aeacf8f7314010f37d1fa48b1546f2d51c762e90b8fa366a91b2356b9f595",
-          "core": "c2",
-          "interpretation": "歩行時間で道のりを示す",
+          "core": "c1",
+          "interpretation": "歩いて一時間の区間を示す",
           "gloss": "徒歩一時間",
           "status": "verified"
         },
@@ -551,7 +519,7 @@
         {
           "key": "extra/per hour",
           "fingerprint": "90637520c3271bd54cf2d2b3264024888147db6c9c2ea498af6bb233ce1555b1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一時間を速さの基準にする",
           "gloss": "毎時",
           "status": "verified"

@@ -371,7 +371,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "同じ基準で並べる",
+          "image": "一つの基準にそろえる",
           "origin": {
             "parts": [
               {
@@ -385,25 +385,7 @@
             ],
             "meaning": "一緒に順序づける"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "動きや調子をそろえる",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 co-",
-                "meaning": "一緒に"
-              },
-              {
-                "form": "ordinare",
-                "meaning": "整える"
-              }
-            ],
-            "meaning": "一緒に整える"
-          },
-          "bridge": ""
+          "bridge": "位置なら共通の軸に合わせ、行動なら互いの予定や調子を合わせる。"
         }
       ],
       "examples": [
@@ -426,7 +408,7 @@
         {
           "key": "mw/1/adjective/2/1",
           "fingerprint": "af6de459ce225c899f5e21736b362c2c7b22605c539c56849eae9f3ac5792241",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "別々の担当が動きを合わせる",
           "gloss": "連携する",
           "status": "verified"
@@ -442,7 +424,7 @@
         {
           "key": "mw/2/vt/2/1",
           "fingerprint": "5b86f2df3f55bc341f01e632ec96106bac5e314c16897043ef2654cf5aae35f5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "関係者と予定をすり合わせる",
           "gloss": "調整をした",
           "status": "verified"
@@ -450,8 +432,8 @@
         {
           "key": "mw/2/vi/1/1",
           "fingerprint": "fd3e02f47f25ec4b8ed900ab5bd24f398af49a2b21aebc9cb3badadacf0d7cd5",
-          "core": "c2",
-          "interpretation": "色や柄が互いに引き立て合う",
+          "core": "c1",
+          "interpretation": "色や柄の調子が合って引き立て合う",
           "gloss": "調和する",
           "status": "verified"
         },
@@ -467,7 +449,7 @@
           "key": "mw/3/noun/1b/1",
           "fingerprint": "eac5400e5416e0eaa114c136911873eb5efda79c9d45694b9308df7db8db8d68",
           "core": "c1",
-          "interpretation": "物の位置を決めるための変数",
+          "interpretation": "基準の軸に沿って位置を定める変数",
           "gloss": "座標",
           "status": "verified"
         },
@@ -482,7 +464,7 @@
         {
           "key": "mw/3/noun/3/1",
           "fingerprint": "e9baf0d83c3cd6cc55c1410e6b5daf1986ed14435fd4bf9d388ad9dae6ee97f0",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "互いに合わせて着られる衣類",
           "gloss": "着回せる服",
           "status": "verified"
@@ -490,7 +472,7 @@
         {
           "key": "extra/coordinate with",
           "fingerprint": "d76d6e58ec43bb476f310883e3bfc5b27113800c345c72bca8be9f40eee4f8bb",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "互いの都合が合うようにする",
           "gloss": "調整する",
           "status": "verified"

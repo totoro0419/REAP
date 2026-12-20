@@ -295,7 +295,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "小さく区切った一つ",
+          "image": "ごく小さなひと区切り",
           "origin": {
             "parts": [
               {
@@ -304,23 +304,9 @@
               }
             ],
             "meaning": "小さな部分",
-            "detail": "小さな部分（minuta）"
+            "detail": "小さな部分（minuta）。ラテン語 minutus（小さくされた）。"
           },
-          "bridge": "短い記録も時間や角度の小さな単位も表す。"
-        },
-        {
-          "id": "c2",
-          "image": "ごく小さく細かい",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 minutus",
-                "meaning": "小さくされた"
-              }
-            ],
-            "meaning": "小さな・微細な"
-          },
-          "bridge": ""
+          "bridge": "名詞では時間や角度の一単位、または要点だけの短い記録。発音の異なる形容詞では小ささそのものに注目する。"
         }
       ],
       "examples": [
@@ -376,14 +362,14 @@
           "key": "mw/1/noun/4c/1",
           "fingerprint": "59d45fa0669c50348206f33615b463bce5381c9298bc6b699339fca3d75d5d13",
           "core": "c1",
-          "interpretation": "発言の要点を拾って残す",
+          "interpretation": "発言ごとに要点を短く記録する",
           "gloss": "議事録",
           "status": "verified"
         },
         {
           "key": "mw/2/adjective/1/1",
           "fingerprint": "41ba4a7b32751c4933d21daa1db19c30f5a1535bcbad64bfe2a5abde3088530e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "目に見えないほど小さい",
           "gloss": "微細な",
           "status": "verified"
@@ -391,7 +377,7 @@
         {
           "key": "mw/2/adjective/2/1",
           "fingerprint": "10c8555f5639bbae6c02a02fcbd936f4f6030207396481d807d65fd89deae5f0",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "全体に響かないほど小さい",
           "gloss": "細かな",
           "status": "verified"
@@ -399,7 +385,7 @@
         {
           "key": "mw/2/adjective/3/1",
           "fingerprint": "38000d255e55f6968c4188a3a0db7ee4301e00c091b2f4e2161e819fd62b49d4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "小さな部分にまで目を配る",
           "gloss": "綿密な",
           "status": "verified"
@@ -416,7 +402,7 @@
           "key": "extra/the minute",
           "fingerprint": "f06e2084793d57454d42fa1625ddc0544dadd91bd95922ce7b3b8d2318cc6aa2",
           "core": "c1",
-          "interpretation": "二つの動きの間がほぼない",
+          "interpretation": "一瞬の区切りで二つの動きが続く",
           "gloss": "〜した瞬間に",
           "status": "verified"
         },
@@ -926,12 +912,12 @@
       "cores": [
         {
           "id": "c1",
-          "image": "目的のために使う",
+          "image": "実際に使って経験する",
           "origin": {
             "parts": [
               {
                 "form": "英語 use",
-                "meaning": "使う"
+                "meaning": "使う、慣らす・習慣にする、常とする"
               },
               {
                 "form": "-ed",
@@ -940,43 +926,7 @@
             ],
             "meaning": "使った・使われた"
           },
-          "bridge": "過去分詞は使用後の状態も示す"
-        },
-        {
-          "id": "c2",
-          "image": "繰り返しに慣れている",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 use",
-                "meaning": "慣らす・習慣にする"
-              },
-              {
-                "form": "-ed",
-                "meaning": "過去分詞の語尾"
-              }
-            ],
-            "meaning": "慣れた状態"
-          },
-          "bridge": "beは状態、getは変化。前置詞toの先が対象"
-        },
-        {
-          "id": "c3",
-          "image": "かつての習慣や状態",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 use",
-                "meaning": "常とする"
-              },
-              {
-                "form": "-ed",
-                "meaning": "過去を示す語尾"
-              }
-            ],
-            "meaning": "以前は常だった"
-          },
-          "bridge": "used to＋原形で過去と今を対比"
+          "bridge": "物を使えば使用の事実が残る。何度も経験すれば慣れにつながる。used to＋原形は昔の習慣や状態を振り返る。"
         }
       ],
       "examples": [
@@ -984,7 +934,7 @@
           "key": "mw/1/adjective/1/1",
           "fingerprint": "0dce342823c7d7f69305a9048bc444b57cda516e295fbb64cc1a951e8f401b9b",
           "core": "c1",
-          "interpretation": "目的のため何度も選ばれる",
+          "interpretation": "人が何度も選んで使う入口",
           "gloss": "利用される",
           "status": "verified"
         },
@@ -1007,7 +957,7 @@
         {
           "key": "mw/1/adjective/2/1",
           "fingerprint": "e2b81e45ec0b650a39adc307173eb594526dc20d1271a952549742a6f9c0b618",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "繰り返して違和感が消えている",
           "gloss": "慣れている",
           "status": "verified"
@@ -1015,7 +965,7 @@
         {
           "key": "extra/get used to doing",
           "fingerprint": "8b0836aced2a2128819897d334d9d283c3a8cf60232ccc9a4b8930915e930bed",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "繰り返すうち違和感が消える",
           "gloss": "慣れる",
           "status": "verified"
@@ -1023,7 +973,7 @@
         {
           "key": "extra/used to do",
           "fingerprint": "8e8a8a947f86240a1f701979e325b0e3ddd02661719574514a1b4a6566f11f0e",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "過去に続いた状態を今と比べる",
           "gloss": "以前は〜があった",
           "status": "verified"
@@ -1031,7 +981,7 @@
         {
           "key": "extra/didn't use to",
           "fingerprint": "5b4122eaee10a863862d500cb6853722fc5959e308d6c7c7d7984a4fc9b11862",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "昔の好みを今と対比する",
           "gloss": "以前は好きではなかった",
           "status": "verified"

@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "端から端まで届く",
+          "image": "離れた両端をつなぐ",
           "origin": {
             "parts": [
               {
@@ -20,23 +20,10 @@
                 "meaning": "親指から他の指先までの幅"
               }
             ],
-            "meaning": "手を広げた幅"
+            "meaning": "手を広げた幅",
+            "detail": "オランダ語 spannen（結び合わせる）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "つないだ一組",
-          "origin": {
-            "parts": [
-              {
-                "form": "オランダ語 spannen",
-                "meaning": "結び合わせる"
-              }
-            ],
-            "meaning": "一緒につなぐ"
-          },
-          "bridge": ""
+          "bridge": "両端を結ぶと、その間の距離や時間が分かる。動物なら二頭をつないだ一組になる。"
         }
       ],
       "examples": [
@@ -147,8 +134,8 @@
         {
           "key": "mw/4/noun/—/1",
           "fingerprint": "a7c999654b4b6a490ce5d85492d91bdb8e8a7f58985c74abbe6eb4393c197ec3",
-          "core": "c2",
-          "interpretation": "一緒に荷を引くようつないだ動物",
+          "core": "c1",
+          "interpretation": "二頭をつないで一緒に引かせる",
           "gloss": "二頭一組",
           "status": "verified"
         },

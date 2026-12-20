@@ -139,31 +139,17 @@
       "cores": [
         {
           "id": "c1",
-          "image": "働きの結果を差し出す",
+          "image": "自分の持つものを差し出す",
           "origin": {
             "parts": [
               {
                 "form": "古英語 gieldan",
-                "meaning": "支払う・報いる"
+                "meaning": "支払う・報いる、支払う・引き渡す"
               }
             ],
             "meaning": "見返りを与える"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "押されて持ち分を譲る",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 gieldan",
-                "meaning": "支払う・引き渡す"
-              }
-            ],
-            "meaning": "手元から相手へ渡す"
-          },
-          "bridge": "手放す動きから、抵抗をやめてたわむ姿へ。"
+          "bridge": "実や利益なら成果を生み出すこと。相手に押されて場所を譲れば、抵抗をやめることになる。"
         }
       ],
       "examples": [
@@ -179,7 +165,7 @@
           "key": "mw/1/vt/1b/1",
           "fingerprint": "9356fc6c5d71a8f979cc30681e2b611a757fdc5882177818a6f3c59d1808eb96",
           "core": "c1",
-          "interpretation": "捜索の成果として得られる",
+          "interpretation": "捜索が実を結び成果を出す",
           "gloss": "もたらす",
           "status": "verified"
         },
@@ -187,7 +173,7 @@
           "key": "mw/1/vt/1c(1)/1",
           "fingerprint": "e5609457baed6156c4b9dbb65e73df6ca9d26fb93ca629eabe41921bba5758d8",
           "core": "c1",
-          "interpretation": "投じた資金が利益を生む",
+          "interpretation": "投じた資金が利益を返す",
           "gloss": "利益を生む",
           "status": "verified"
         },
@@ -202,7 +188,7 @@
         {
           "key": "mw/1/vt/2a/1",
           "fingerprint": "f17f39047652db05559d2fddb8848afb773783fcfff12b7e92af1dd941bdd33b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "押し寄せる敵に砦を渡す",
           "gloss": "明け渡す",
           "status": "verified"
@@ -210,7 +196,7 @@
         {
           "key": "mw/1/vt/2b/1",
           "fingerprint": "f5d03ab6859bcbe4ac15e3a88ead5fbba50b9162a6ce1e4bc9c572e041975f0c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "楽しみに身をゆだねる",
           "gloss": "身を任せる",
           "status": "verified"
@@ -218,7 +204,7 @@
         {
           "key": "mw/1/vt/2c/1",
           "fingerprint": "4974dea4730b5d01121275c2c911ca4069b911fc356bee8897b399f7197c9500",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "自分の位置を人に明け渡す",
           "gloss": "場所を譲る",
           "status": "verified"
@@ -226,7 +212,7 @@
         {
           "key": "mw/1/vt/2d/1",
           "fingerprint": "1da23e3d0f36eee10b731c9fa07ffeecceec2d1dadf9be90df109673bc24a2e5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "抵抗をやめて身柄を渡す",
           "gloss": "投降する",
           "status": "verified"
@@ -234,7 +220,7 @@
         {
           "key": "mw/1/vt/2e/1",
           "fingerprint": "6644c6f9766207d7985ee31ec077dc1cfd70eb65f983b18a8ca9ea3f950a2db3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "命を手放すと捉える",
           "gloss": "息を引き取る",
           "status": "verified"
@@ -250,7 +236,7 @@
         {
           "key": "mw/1/vt/4/1",
           "fingerprint": "982f3c396e1a6bcc62bdb821efd4dab67e9197f45040f6562c1511e1d9e385ab",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "打者に安打を与える",
           "gloss": "安打を許す",
           "status": "verified"
@@ -258,7 +244,7 @@
         {
           "key": "mw/1/vi/1/1",
           "fingerprint": "e596a52482748a08ebaf02024f87a6525bd5689a7f1ae4865566cb412679e46a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "世論に押されて主張を引く",
           "gloss": "屈する",
           "status": "verified"
@@ -266,7 +252,7 @@
         {
           "key": "mw/1/vi/2/1",
           "fingerprint": "34864720f22c18504e3ef5aa67e47332a0a0b809c337dc28e60d1d6979060b46",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "武器を置いて抵抗をやめる",
           "gloss": "降伏する",
           "status": "verified"
@@ -274,7 +260,7 @@
         {
           "key": "mw/1/vi/3/1",
           "fingerprint": "44e4c07c3a2db909dfc50fbbf41c6045449944ced6a0a95a7ddb87dcadc1456c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "発言の順番を相手に渡す",
           "gloss": "発言を譲る",
           "status": "verified"
@@ -282,15 +268,15 @@
         {
           "key": "mw/1/vi/4/1",
           "fingerprint": "e53f53a6fd039f3649c02048fc10039fb1f395325ef8a9f041bf198e9dd35a45",
-          "core": "c2",
-          "interpretation": "重さに押され床がしなる",
+          "core": "c1",
+          "interpretation": "重さに押され床が少し下へ退く",
           "gloss": "たわむ",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/5a/1",
           "fingerprint": "73ff401acb43b83574f3cd46b70b566a1afaec1b37cfcfe67caeca8d12f73e0b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "自分が引いて相手を先に通す",
           "gloss": "道を譲る",
           "status": "verified"
@@ -298,7 +284,7 @@
         {
           "key": "mw/1/vi/5b/1",
           "fingerprint": "1e3639c84c5cdcf4b03525fc6c77e6af4bf00938f9cb7a3aab33ae7b4b236157",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "勇気では一歩も譲らない",
           "gloss": "誰にも劣らない",
           "status": "verified"
@@ -306,7 +292,7 @@
         {
           "key": "mw/1/vi/5c/1",
           "fingerprint": "8ff7909882755178b52dd153f746d8b1dc498e0a86f564e865704afc5fb41901",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "次の季節に出番を譲る",
           "gloss": "〜に取って代わられる",
           "status": "verified"
@@ -346,7 +332,7 @@
         {
           "key": "extra/yield to temptation",
           "fingerprint": "b2ef3975e450a62cd1d604147edd9017497cbc535764c0b41ab9085fc4b903c1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "欲求に押されて抵抗をやめる",
           "gloss": "誘惑に負ける",
           "status": "verified"

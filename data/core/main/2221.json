@@ -206,7 +206,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "帝国や最高権力に属する",
+          "image": "帝国の頂点に立つ皇帝",
           "origin": {
             "parts": [
               {
@@ -220,25 +220,7 @@
             ],
             "meaning": "帝国の支配に関わる"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "群を抜く規模や風格",
-          "origin": {
-            "meaning": "皇帝にふさわしい",
-            "parts": [
-              {
-                "form": "ラテン語 imperium",
-                "meaning": "統治権、帝国"
-              },
-              {
-                "form": "-al",
-                "meaning": "関する"
-              }
-            ]
-          },
-          "bridge": "帝国の大きさや君主の威厳を、物の規模や質に重ねる。"
+          "bridge": "皇帝が治める国に属するものから、その威厳や規模を思わせるものにも広がる。"
         }
       ],
       "examples": [
@@ -277,7 +259,7 @@
         {
           "key": "mw/1/adjective/2b/1",
           "fingerprint": "23c16ee70abd19a8ea585e350509159ac0fd9709f4f0b0f529961b7532bd9f13",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "人を従わせる君主のような",
           "gloss": "威厳のある",
           "status": "verified"
@@ -285,7 +267,7 @@
         {
           "key": "mw/1/adjective/3a/1",
           "fingerprint": "1a061d057769491b999b2efec8509e92d4c766c1ccc16651bc3e08acf3240a7d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "宮殿を思わせる規模と風格の",
           "gloss": "壮大な",
           "status": "verified"
@@ -320,8 +302,8 @@
         {
           "key": "mw/2/noun/4/1",
           "fingerprint": "1200a98ca22e56a1f9f8a01563a3ee28428ffcaf0589451db9e8ed203e38c714",
-          "core": "c2",
-          "interpretation": "群を抜くほど大きいもの",
+          "core": "c1",
+          "interpretation": "帝国のような規模を思わせる大きさ",
           "gloss": "特大のもの",
           "status": "verified",
           "review": "American Heritage Dictionary の名詞3で大きさや質が際立つものの語義を確認。ほかの梨との対比と大きさの明示から特大の梨と解釈。原本はdraftのまま。",

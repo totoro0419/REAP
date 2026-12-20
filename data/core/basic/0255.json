@@ -167,7 +167,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "どの時点を取っても",
+          "image": "いつと限らず見渡す",
           "origin": {
             "parts": [
               {
@@ -177,21 +177,7 @@
             ],
             "meaning": "いつでも・常に"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "疑問や感情を強める",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 ǣfre",
-                "meaning": "いつでも・常に"
-              }
-            ],
-            "meaning": "いつでも・常に"
-          },
-          "bridge": ""
+          "bridge": "どの時点も候補に入れる。疑問詞では可能性を残らず探す感じが疑問を強め、感嘆では強調だけが残る。"
         }
       ],
       "examples": [
@@ -214,16 +200,16 @@
         {
           "key": "mw/1/adverb/2b/1",
           "fingerprint": "a52ae634122eac387bbd9f72ce43b4cdf5acc85bdb3ac1341bf46d78f9c67afc",
-          "core": "c2",
-          "interpretation": "可能な手段を思いつけず強調する",
+          "core": "c1",
+          "interpretation": "どんな方法があるのかと問い尽くす",
           "gloss": "一体どうやって",
           "status": "verified"
         },
         {
           "key": "mw/1/adverb/3/1",
           "fingerprint": "cbd7ffc469c9be8a2a5f7f32cbc073ab7312d697e1cb91b879079377c36f0c54",
-          "core": "c2",
-          "interpretation": "喜びの大きさを際立たせる",
+          "core": "c1",
+          "interpretation": "限りなくうれしいと強調する",
           "gloss": "本当に",
           "status": "verified"
         },
@@ -278,16 +264,16 @@
         {
           "key": "extra/ever so",
           "fingerprint": "a3ccb52d93555a438b9906d7fd2ed6bdb6b1d8503fab8cf3e4180ed9a2d03b22",
-          "core": "c2",
-          "interpretation": "soの程度を強く押し上げる",
+          "core": "c1",
+          "interpretation": "soの程度を限りなく強める",
           "gloss": "とても",
           "status": "verified"
         },
         {
           "key": "extra/疑問詞 + ever",
           "fingerprint": "e191b6a7271554c9c6a0eb48fa444efd18f2a2c941f18db46af58a48a568728a",
-          "core": "c2",
-          "interpretation": "場所への疑問に驚きを添える",
+          "core": "c1",
+          "interpretation": "どこを探せばと疑問を強める",
           "gloss": "いったい",
           "status": "verified"
         },

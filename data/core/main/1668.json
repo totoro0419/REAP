@@ -390,7 +390,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "必死に動き回る",
+          "image": "入り乱れながら動く",
           "origin": {
             "parts": [
               {
@@ -401,20 +401,6 @@
             "meaning": "手足を使って進む"
           },
           "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "順序を崩して混ぜる",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 scramble",
-                "meaning": "もがき進む（語源不詳）"
-              }
-            ],
-            "meaning": "入り乱れて動く"
-          },
-          "bridge": "動きが入り乱れる様子から、整った並びを崩す操作へ。"
         }
       ],
       "examples": [
@@ -462,7 +448,7 @@
           "key": "mw/1/vi/4/1",
           "fingerprint": "eecc1d8454265856e280dcdf05d9a1fe7a982ad2b62fa954261c1fd2496a23d3",
           "core": "c1",
-          "interpretation": "警報に応じて直ちに飛び立つ",
+          "interpretation": "警報で慌ただしく飛び立つ",
           "gloss": "緊急発進する",
           "status": "verified"
         },
@@ -485,7 +471,7 @@
         {
           "key": "mw/1/vt/2a/1",
           "fingerprint": "0fcdb03489df727b3d2c479d4d9d1e3ca2b9063130f80c8fa0ed54d5b222732e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "整った並びを崩す",
           "gloss": "順番を乱す",
           "status": "verified"
@@ -493,7 +479,7 @@
         {
           "key": "mw/1/vt/2b/1",
           "fingerprint": "198eab1a54657014fca9b1864ddf070e9214852cd8bb63faa5dce9578d46b038",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "固まる途中でかき混ぜて焼く",
           "gloss": "いり卵にする",
           "status": "verified"
@@ -509,8 +495,8 @@
         {
           "key": "mw/1/vt/4/1",
           "fingerprint": "f1a2028085af355f020afc6277e6256ae106acd22a7ee41592fde1d20b1f3a9f",
-          "core": "c2",
-          "interpretation": "信号をそのままでは読めなくする",
+          "core": "c1",
+          "interpretation": "信号の並びを崩し読めなくする",
           "gloss": "スクランブルをかける",
           "status": "verified"
         },
@@ -557,7 +543,7 @@
         {
           "key": "mw/2/noun/2/1",
           "fingerprint": "3a55eb97b276177e25fe633b6cdaaea24d5a7638d07b542026648c98327605b6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "種類の違うものが入り交じった状態",
           "gloss": "ごちゃ混ぜ",
           "status": "verified"
@@ -566,7 +552,7 @@
           "key": "mw/2/noun/3/1",
           "fingerprint": "fb12e8916ef2db8b0f70d29190888916943b2c104aecc1f8da7f9cd6bc9842b8",
           "core": "c1",
-          "interpretation": "チーム全員が毎回最良の位置から打つ形式",
+          "interpretation": "各人の打球を組み合わせ毎回最良の地点を選ぶ",
           "gloss": "スクランブル方式",
           "status": "verified"
         }

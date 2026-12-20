@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "百分の一の金額",
+          "image": "百を基準に数える",
           "origin": {
             "parts": [
               {
@@ -20,23 +20,10 @@
                 "meaning": "百"
               }
             ],
-            "meaning": "百"
+            "meaning": "百",
+            "detail": "century（百年）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "世紀の略記",
-          "origin": {
-            "parts": [
-              {
-                "form": "century",
-                "meaning": "百年"
-              }
-            ],
-            "meaning": "百年"
-          },
-          "bridge": ""
+          "bridge": "通貨なら一単位を百等分した一つ。世紀の略記では逆に百年を一まとまりにする。"
         }
       ],
       "examples": [
@@ -59,7 +46,7 @@
         {
           "key": "mw/2/abbreviation/4/1",
           "fingerprint": "86225266b16059b68ddbad7fd5eff3622d2b626010079015511fc5d629843556",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "百年の区切りを略して書く",
           "gloss": "世紀",
           "status": "verified"
@@ -107,13 +94,10 @@
               {
                 "form": "ラテン語 satio",
                 "meaning": "種まき"
-              },
-              {
-                "form": "古フランス語 saisonner",
-                "meaning": "熟させる・味をつける"
               }
             ],
-            "meaning": "種まき"
+            "meaning": "種まき",
+            "detail": "古フランス語 saisonner（熟させる・味をつける）。"
           },
           "bridge": "種まきのように、物事にはふさわしい時期がある。旬の実が食べ頃になるように、料理も味を整えてほどよく仕上げる。"
         }

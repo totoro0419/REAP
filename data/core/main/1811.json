@@ -238,7 +238,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "頭を働かせる力",
+          "image": "頭を働かせてつかむ",
           "origin": {
             "parts": [
               {
@@ -246,23 +246,10 @@
                 "meaning": "理解力、知性"
               }
             ],
-            "meaning": "理解や判断の力"
+            "meaning": "理解や判断の力",
+            "detail": "古英語 witan（知る）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "中身を明かす",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 witan",
-                "meaning": "知る"
-              }
-            ],
-            "meaning": "知ること"
-          },
-          "bridge": "古い動詞がto witの形で残り、今から何を指すかを具体的に示す。"
+          "bridge": "物事を理解する力を指す。古い動詞は不定詞の形で残り、何を指すかを具体的に示す。"
         }
       ],
       "examples": [
@@ -389,8 +376,8 @@
         {
           "key": "extra/to wit",
           "fingerprint": "ae15f3f6406a504783ce961dcfee85b890fe0f9cc458a3bc91beb6ddcadc8e6b",
-          "core": "c2",
-          "interpretation": "前の項目の具体的な中身を示す",
+          "core": "c1",
+          "interpretation": "直前のことをはっきり分かる形にする",
           "gloss": "すなわち",
           "status": "verified"
         }

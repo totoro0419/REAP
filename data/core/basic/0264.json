@@ -560,7 +560,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "会いに行く",
+          "image": "相手のもとに足を運ぶ",
           "origin": {
             "parts": [
               {
@@ -574,25 +574,7 @@
             ],
             "meaning": "訪れて様子を見る"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "災いなどが訪れる",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 vīsere",
-                "meaning": "見に行く"
-              },
-              {
-                "form": "-itāre",
-                "meaning": "反復を示す"
-              }
-            ],
-            "meaning": "訪れて様子を見る"
-          },
-          "bridge": ""
+          "bridge": "人のように災いや思いも向こうからやって来ると見立てる。"
         }
       ],
       "examples": [
@@ -639,7 +621,7 @@
         {
           "key": "mw/1/vt/3a(1)/1",
           "fingerprint": "a5f283b6378e3c0ad25bac7c6878a02dad63a467cd6646dab9f50e3467e2a88d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "災害がその土地にやって来る",
           "gloss": "襲う",
           "status": "verified"
@@ -647,23 +629,23 @@
         {
           "key": "mw/1/vt/3a(2)/1",
           "fingerprint": "5a894352df9ac80869d70752a78c1a6399938e3bf20745d5f1bd4035239a7c53",
-          "core": "c2",
-          "interpretation": "罰が人に及ぶようにする",
+          "core": "c1",
+          "interpretation": "罰を相手のもとへ届かせる",
           "gloss": "科す",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/3b/1",
           "fingerprint": "75c9612eb44aef17ad495992bb30b730cc3554956e0513e83d6e4c5ae9b3efff",
-          "core": "c2",
-          "interpretation": "別の人に罪の報いが及ぶ",
+          "core": "c1",
+          "interpretation": "罪の報いが別の人のもとに来る",
           "gloss": "負わされる",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/3c/1",
           "fingerprint": "da28199e11f8b6a560e1dfd9da6b30ac0602a4e4db5871f62c44b3040e0eea55",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "思いが突然心にやって来る",
           "gloss": "ふとよぎる",
           "status": "verified"

@@ -195,7 +195,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "物事が動く一瞬",
+          "image": "物事のひと動き",
           "origin": {
             "parts": [
               {
@@ -370,7 +370,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "売り手から買い手へ",
+          "image": "代金と引き換えに売る",
           "origin": {
             "parts": [
               {
@@ -380,21 +380,7 @@
             ],
             "meaning": "売ること"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "値を下げる売り出し",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 sala",
-                "meaning": "売ること"
-              }
-            ],
-            "meaning": "売ること"
-          },
-          "bridge": ""
+          "bridge": "売る行為やその成果のほか、値段を下げて多く売る催しも指す。"
         }
       ],
       "examples": [
@@ -426,7 +412,7 @@
           "key": "mw/1/noun/2b/1",
           "fingerprint": "6564ff22258e9ecca62b9b1cac163190b874e16969545138ab194ee2ee1a01d7",
           "core": "c1",
-          "interpretation": "市場に品を届ける仕事",
+          "interpretation": "市場で買い手に品を渡す仕事",
           "gloss": "販売",
           "status": "verified"
         },
@@ -441,7 +427,7 @@
         {
           "key": "mw/1/noun/4/1",
           "fingerprint": "bf52061f00016c75998e416d8eea7a0e7cfe647121f045b3985624539f84fef7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "期間を限って安く売る",
           "gloss": "特売",
           "status": "verified"
@@ -481,7 +467,7 @@
         {
           "key": "extra/on sale（値引き）",
           "fingerprint": "80572a866c510706d564fa1b53ca836143bc7b6f9e8df486ff630c0ec0cc8751",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "通常価格を下回って売られる",
           "gloss": "特売中の",
           "status": "verified"

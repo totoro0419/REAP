@@ -18,27 +18,16 @@
               {
                 "form": "古英語 flēogan",
                 "meaning": "空を飛ぶ"
-              },
-              {
-                "form": "古英語 flēon",
-                "meaning": "逃げる"
-              },
-              {
-                "form": "古英語 flēoge",
-                "meaning": "飛ぶ虫"
-              },
-              {
-                "form": "fly",
-                "meaning": "片側を留めた布"
               }
             ],
-            "meaning": "空を飛ぶ"
+            "meaning": "空を飛ぶ",
+            "detail": "古英語 flēon（逃げる）。古英語 flēoge（飛ぶ虫）。fly（片側を留めた布）。"
           },
           "bridge": "飛び去れば逃げる動きになる。風に舞う布や、羽で飛び回る虫にも注目する。"
         },
         {
           "id": "c4",
-          "image": "ぱっと人目を引く鮮やかさ",
+          "image": "人をうならせる鮮やかさ",
           "origin": {
             "parts": [
               {
@@ -492,7 +481,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "対象に当てる",
+          "image": "目的の相手や物に当てる",
           "origin": {
             "parts": [
               {
@@ -510,29 +499,7 @@
             ],
             "meaning": "折り重ねて付けること"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "相手に申し出る",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 ap-",
-                "meaning": "〜へ"
-              },
-              {
-                "form": "plic",
-                "meaning": "折る"
-              },
-              {
-                "form": "-ation",
-                "meaning": "行為"
-              }
-            ],
-            "meaning": "折り重ねて付けること"
-          },
-          "bridge": ""
+          "bridge": "課題に方法を、表面に薬を当てる。申し込みでは希望を受け付ける側に向ける。"
         }
       ],
       "examples": [
@@ -571,7 +538,7 @@
         {
           "key": "mw/1/noun/2a/1",
           "fingerprint": "9e450953e6876f654404ccd0ddfc2fe8670be05043003d3c03751704ab240e04",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "審査する相手に希望を届ける",
           "gloss": "申し込み",
           "status": "verified"
@@ -579,8 +546,8 @@
         {
           "key": "mw/1/noun/2b/1",
           "fingerprint": "e92b4342897adc0ed6e67115c4a107f4c0cf1564f98573a38f3a61639cf8894c",
-          "core": "c2",
-          "interpretation": "申し出の内容を記した書面",
+          "core": "c1",
+          "interpretation": "審査する相手に希望を伝える書面",
           "gloss": "申請書",
           "status": "verified"
         },
@@ -619,7 +586,7 @@
         {
           "key": "extra/submit an application",
           "fingerprint": "0aa261959397471e31b477911d78e82526ede3b3bee0439d54da3f8989ad7e8b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "受け付ける側へ書類を差し出す",
           "gloss": "申請書を提出する",
           "status": "verified"

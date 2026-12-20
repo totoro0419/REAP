@@ -12,43 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "一回の出来事",
-          "origin": {
-            "parts": [
-              {
-                "form": "中英語 an",
-                "meaning": "一つ"
-              },
-              {
-                "form": "-es",
-                "meaning": "副詞を作る語尾"
-              }
-            ],
-            "meaning": "一度"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "過去のある時点",
-          "origin": {
-            "parts": [
-              {
-                "form": "中英語 an",
-                "meaning": "一つ"
-              },
-              {
-                "form": "-es",
-                "meaning": "副詞を作る語尾"
-              }
-            ],
-            "meaning": "一度"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "ある時点を境に",
+          "image": "ある一度に目を向ける",
           "origin": {
             "parts": [
               {
@@ -85,8 +49,8 @@
         {
           "key": "mw/1/adverb/3/1",
           "fingerprint": "416bbef29ce71c6343169a9c35c0763e0852d80b38039ab5386227e3ba77fd3f",
-          "core": "c2",
-          "interpretation": "今と違う過去の姿を示す",
+          "core": "c1",
+          "interpretation": "過去のある一時点に目を向ける",
           "gloss": "かつて",
           "status": "verified"
         },
@@ -109,16 +73,16 @@
         {
           "key": "mw/3/adjective/—/1",
           "fingerprint": "21180d73cfb1785c665eca4b061fd3b226fc9c89467ab8f24fc67a395a23fbc5",
-          "core": "c2",
-          "interpretation": "以前にその役割を担っていた",
+          "core": "c1",
+          "interpretation": "以前のある時点でその役にあった",
           "gloss": "かつての",
           "status": "verified"
         },
         {
           "key": "mw/4/conjunction/—/1",
           "fingerprint": "37d67e90e0c9ae75d352bc20e93a27111a2d1afaf32737acf74b8c94ed25a2fa",
-          "core": "c3",
-          "interpretation": "聞いた時点で結果が生じる",
+          "core": "c1",
+          "interpretation": "一度聞けばそこから結果が生じる",
           "gloss": "いったん〜すれば",
           "status": "verified"
         },
@@ -189,7 +153,7 @@
         {
           "key": "extra/once + past participle",
           "fingerprint": "1007e591265276479a30d21d7153d97e69ca2824c14235a6bc3ef20a3012c4be",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "開封を境に状態が変わる",
           "gloss": "一度開けたら",
           "status": "verified"
@@ -197,7 +161,7 @@
         {
           "key": "extra/once upon a time",
           "fingerprint": "c96ba9b8a4d3c8f4bcbe6c9a5de20873bcbe79820c9c3aedcff360bf21a13915",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "物語を昔のある時に置く",
           "gloss": "昔々",
           "status": "verified"

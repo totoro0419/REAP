@@ -312,7 +312,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "頂点に立つ一人",
+          "image": "頂点に立つ一人の君主",
           "origin": {
             "parts": [
               {
@@ -324,23 +324,10 @@
                 "meaning": "支配する"
               }
             ],
-            "meaning": "一人で治める者"
+            "meaning": "一人で治める者",
+            "detail": "英語 monarch（君主）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "オオカバマダラ",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 monarch",
-                "meaning": "君主"
-              }
-            ],
-            "meaning": "君主にちなむ蝶の名"
-          },
-          "bridge": ""
+          "bridge": "一つの分野を制する人を君主にたとえる。蝶の名にもこの呼び名が使われる。"
         }
       ],
       "examples": [
@@ -371,8 +358,8 @@
         {
           "key": "mw/1/noun/3/1",
           "fingerprint": "482382643264e926c7fdc63bcc41f7e45082ad162c02e5e624164e3197bca1f0",
-          "core": "c2",
-          "interpretation": "monarch蝶を一語で呼んだもの",
+          "core": "c1",
+          "interpretation": "君主の名で呼ぶ大型の蝶",
           "gloss": "オオカバマダラ",
           "status": "verified"
         }

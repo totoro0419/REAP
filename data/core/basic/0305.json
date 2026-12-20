@@ -12,25 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "道筋をたどる",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 and-",
-                "meaning": "向かい合って"
-              },
-              {
-                "form": "lang",
-                "meaning": "長い"
-              }
-            ],
-            "meaning": "長く延びている"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "歩調を合わせる",
+          "image": "同じ道筋に沿って進む",
           "origin": {
             "parts": [
               {
@@ -99,7 +81,7 @@
         {
           "key": "mw/2/adverb/3a/1",
           "fingerprint": "abd6dccf89cdbf4d98eefa017803b21ef561369c68f3d49166b9420efd216889",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "同じ道を連れ立って行く",
           "gloss": "一緒に",
           "status": "verified"
@@ -107,7 +89,7 @@
         {
           "key": "mw/2/adverb/3b/1",
           "fingerprint": "a91b6a45ce7453c6b3b8d187befcb2e10cdb6c721b4c7fbb612488c40bb158d8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "同じ目的に向かい力を合わせる",
           "gloss": "協力して",
           "status": "verified"
@@ -131,7 +113,7 @@
         {
           "key": "mw/2/adverb/5/1",
           "fingerprint": "206be7e6251268055585c8c4b0431417e39a4578cceca5ea1378d1a4e3186975",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "主な物について一緒に来る",
           "gloss": "付いてくる",
           "status": "verified"
@@ -139,7 +121,7 @@
         {
           "key": "mw/2/adverb/6/1",
           "fingerprint": "67a40650488383815f2cc244757bf56537fe6dbf135ccde79e80d61db0c1fa74",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "移動する自分と一緒に運ぶ",
           "gloss": "持っていく",
           "status": "verified"
@@ -155,8 +137,8 @@
         {
           "key": "extra/get along with",
           "fingerprint": "b79948219ccd530fb3dfc045f042f443169174667a4ee13970b3ffaccfc2d327",
-          "core": "c2",
-          "interpretation": "相手と調子を合わせて暮らす",
+          "core": "c1",
+          "interpretation": "同じ道を行くように歩調を合わせる",
           "gloss": "うまくやる",
           "status": "verified"
         },
@@ -171,8 +153,8 @@
         {
           "key": "extra/go along with",
           "fingerprint": "92647433a009e9fc66256b1e574a08e8a9e762f5ef615689d8bafb273f8ede7c",
-          "core": "c2",
-          "interpretation": "相手の考えに合わせて行動する",
+          "core": "c1",
+          "interpretation": "相手の考えに沿って行動する",
           "gloss": "従う",
           "status": "verified"
         },
@@ -187,7 +169,7 @@
         {
           "key": "extra/sing along to",
           "fingerprint": "90a69fa067a897a55f5bddf79ce70425919e81c885583c2a2dfedba1c387a0a0",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "流れる音に声を合わせる",
           "gloss": "合わせて歌う",
           "status": "verified"
@@ -195,7 +177,7 @@
         {
           "key": "extra/play along",
           "fingerprint": "2318d2397f696637287112edf50a3518cdee16898890414faac59fbee5e00d4e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "事情を知りつつ調子を合わせる",
           "gloss": "話に乗る",
           "status": "verified"
@@ -203,7 +185,7 @@
         {
           "key": "extra/along with（主語への付加）",
           "fingerprint": "76327495610dc1c9dfae6bb6ea8cec60f74941073dbf43d5d9bd629287c4130a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "主となる人に同行者を添える",
           "gloss": "〜とともに",
           "status": "verified"

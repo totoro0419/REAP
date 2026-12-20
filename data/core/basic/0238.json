@@ -105,13 +105,10 @@
               {
                 "form": "古仏語 train",
                 "meaning": "引きずる裾・行列"
-              },
-              {
-                "form": "古仏語 trainer",
-                "meaning": "引っ張る"
               }
             ],
-            "meaning": "引きずる裾・行列"
+            "meaning": "引きずる裾・行列",
+            "detail": "古仏語 trainer（引っ張る）。"
           },
           "bridge": "引かれて続くものに目を向ければ列になる。先に立って繰り返し導けば、目標に合った動きが身につく。"
         }
@@ -520,7 +517,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "一方を優先する",
+          "image": "比べて一方に傾く",
           "origin": {
             "parts": [
               {
@@ -534,25 +531,7 @@
             ],
             "meaning": "より早く・より進んで"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "予想より程度が高い",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 hraþe",
-                "meaning": "速く"
-              },
-              {
-                "form": "-or",
-                "meaning": "より"
-              }
-            ],
-            "meaning": "より早く・より進んで"
-          },
-          "bridge": ""
+          "bridge": "二つの選択なら好む方へ、程度なら予想よりもその性質が強い方へ傾く。"
         }
       ],
       "examples": [
@@ -591,8 +570,8 @@
         {
           "key": "mw/1/adverb/5/1",
           "fingerprint": "f23aa4fe5dcfb9e7f4406802e50c4e36416d75a18eb697e1dd785d41d229a011",
-          "core": "c2",
-          "interpretation": "期待した明るさを下回る",
+          "core": "c1",
+          "interpretation": "思っていたより暗さが際立つ",
           "gloss": "かなり",
           "status": "verified"
         },
@@ -608,7 +587,7 @@
           "key": "extra/would rather + 過去形",
           "fingerprint": "e4ae69e21066ce493a026dd29eef2730990ca545128b260fafbc54bb37d9a856",
           "core": "c1",
-          "interpretation": "相手の行動について希望を示す",
+          "interpretation": "相手にしてもらいたい方を示す",
           "gloss": "〜してほしい",
           "status": "verified"
         },
@@ -639,7 +618,7 @@
         {
           "key": "extra/rather a",
           "fingerprint": "67b09e4129e61bd1dd9a8714e008d8c6164159bfa9307d8f8932d9f8cba26368",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "驚きの大きさが予想を超える",
           "gloss": "相当な",
           "status": "verified"

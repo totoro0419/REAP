@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "働きに応じて受け取るもの",
+          "image": "引き受けた仕事の約束",
           "origin": {
             "parts": [
               {
@@ -20,23 +20,10 @@
                 "meaning": "約束のしるし・報酬"
               }
             ],
-            "meaning": "働きに対する報酬"
+            "meaning": "働きに対する報酬",
+            "detail": "古フランス語 gage（戦いを約するしるし）。"
           },
-          "bridge": "働きへの報酬から、行いへの報いへ。"
-        },
-        {
-          "id": "c2",
-          "image": "戦いに取り組む",
-          "origin": {
-            "parts": [
-              {
-                "form": "古フランス語 gage",
-                "meaning": "戦いを約するしるし"
-              }
-            ],
-            "meaning": "戦いを引き受ける"
-          },
-          "bridge": ""
+          "bridge": "働く約束に応じて支払われるのが賃金。動詞では、戦いを引き受けて進める側に注目する。"
         }
       ],
       "examples": [
@@ -44,7 +31,7 @@
           "key": "mw/1/noun/1a/1",
           "fingerprint": "6fb7e8a573cf344784dcd8bc41da04f2047c5991017e9e3d3dac102926b51962",
           "core": "c1",
-          "interpretation": "一時間働いた分の報酬",
+          "interpretation": "一時間働く約束に対する支払い",
           "gloss": "時給",
           "status": "verified"
         },
@@ -67,16 +54,16 @@
         {
           "key": "mw/2/vt/—/1",
           "fingerprint": "525d5267da3fcdd3516ed17542d72485f1643700a29d1c97aeb0dfe1eb9db86f",
-          "core": "c2",
-          "interpretation": "目標に向けて粘り強く戦う",
+          "core": "c1",
+          "interpretation": "目標を掲げ闘いに乗り出す",
           "gloss": "運動を展開した",
           "status": "verified"
         },
         {
           "key": "mw/2/vi/—/1",
           "fingerprint": "03c953eed254d76474d88012d8c0c9e00acc13eb407df6eceb95ffb43b186cb0",
-          "core": "c2",
-          "interpretation": "争いが途切れず進む",
+          "core": "c1",
+          "interpretation": "始めた争いがそのまま進む",
           "gloss": "戦いが続いた",
           "status": "verified"
         },
@@ -99,8 +86,8 @@
         {
           "key": "extra/wage war on",
           "fingerprint": "542e63b9e49d2ac3847a79ee1ef1210004659df396391f02bf27915725cc8999",
-          "core": "c2",
-          "interpretation": "問題を敵に見立てて戦う",
+          "core": "c1",
+          "interpretation": "問題を敵と見て闘いに乗り出す",
           "gloss": "撲滅に取り組む",
           "status": "verified"
         }
@@ -118,12 +105,12 @@
       "cores": [
         {
           "id": "c1",
-          "image": "後ろへ退く",
+          "image": "元の方へ引き返す",
           "origin": {
             "parts": [
               {
                 "form": "re-",
-                "meaning": "後ろへ"
+                "meaning": "後ろへ、戻して"
               },
               {
                 "form": "cess",
@@ -134,27 +121,10 @@
                 "meaning": "動作"
               }
             ],
-            "meaning": "後方へ移動すること"
+            "meaning": "後方へ移動すること",
+            "detail": "cession（譲渡）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "元の相手に譲り返す",
-          "origin": {
-            "parts": [
-              {
-                "form": "re-",
-                "meaning": "戻して"
-              },
-              {
-                "form": "cession",
-                "meaning": "譲渡"
-              }
-            ],
-            "meaning": "権利を譲り戻すこと"
-          },
-          "bridge": ""
+          "bridge": "勢いが引けば後退になる。権利なら譲った人の側へ戻すことで、こちらは語の成り立ちが違う。"
         }
       ],
       "examples": [
@@ -170,7 +140,7 @@
           "key": "mw/1/noun/2/1",
           "fingerprint": "0e5398c888db42e5332de0b95766c0b34c0f2068f1e2c59a6fcbd7d10bb3162b",
           "core": "c1",
-          "interpretation": "経済活動の勢いが弱まる時期",
+          "interpretation": "経済活動がそれまでの水準から退く",
           "gloss": "景気後退",
           "status": "verified"
         },
@@ -185,8 +155,8 @@
         {
           "key": "mw/2/noun/—/1",
           "fingerprint": "fb43c7cb5ea887085291c786e1e126ed975eb584f8e71d97a85a2b67da72c6ac",
-          "core": "c2",
-          "interpretation": "一度手にした領土を譲り戻す",
+          "core": "c1",
+          "interpretation": "一度渡った領土が元の側に戻る",
           "gloss": "返還",
           "status": "verified"
         },
@@ -336,13 +306,10 @@
               {
                 "form": "ラテン語 vastus",
                 "meaning": "空っぽの・荒れた"
-              },
-              {
-                "form": "古北フランス語 waster",
-                "meaning": "荒らす・浪費する"
               }
             ],
-            "meaning": "何もない荒れた状態"
+            "meaning": "何もない荒れた状態",
+            "detail": "古北フランス語 waster（荒らす・浪費する）。"
           },
           "bridge": "土地からは実り、体からは力が失われる。金や時間も役立てずに費やせば、価値を失う。"
         }

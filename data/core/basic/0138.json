@@ -18,13 +18,10 @@
               {
                 "form": "古英語 libban",
                 "meaning": "命がある"
-              },
-              {
-                "form": "英語 alive",
-                "meaning": "生きている（短縮形が形容詞live）"
               }
             ],
-            "meaning": "生きている、生活する"
+            "meaning": "生きている、生活する",
+            "detail": "英語 alive（生きている（短縮形が形容詞live））。"
           },
           "bridge": "暮らしを続ける動詞から、命があるようにその場で動いている形容詞へとつなげる。"
         }
@@ -507,26 +504,12 @@
             "parts": [
               {
                 "form": "古英語 hwil",
-                "meaning": "時間、しばらく"
+                "meaning": "時間、しばらく、ある時間"
               }
             ],
             "meaning": "ある長さの時間"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "二つを並べて見る",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 hwil",
-                "meaning": "ある時間"
-              }
-            ],
-            "meaning": "時間の幅"
-          },
-          "bridge": "同時に起こる二つのことを並べる形から、対比や譲歩にも広がる。"
+          "bridge": "同じ時間に起こる二つのことを並べる見方を、時間に限らず対比や譲歩にも使う。"
         }
       ],
       "examples": [
@@ -565,7 +548,7 @@
         {
           "key": "mw/2/conjunction/2a/1",
           "fingerprint": "e59114f06f6836b033d1b2785684bee7111f450a0454e0a707ec10b440db19ef",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "二人の好みを並べて違いを示す",
           "gloss": "～する一方で",
           "status": "verified"
@@ -573,15 +556,15 @@
         {
           "key": "mw/2/conjunction/2b/1",
           "fingerprint": "4a30067dbacee624aac42023859ae66d006b57c8281b6a9c508149a113f46202",
-          "core": "c2",
-          "interpretation": "一方を認めたうえで別の判断を示す",
+          "core": "c1",
+          "interpretation": "一方を認めつつ別の判断も並べる",
           "gloss": "～とはいえ",
           "status": "verified"
         },
         {
           "key": "mw/2/conjunction/3/1",
           "fingerprint": "77d624bdeee9b888468b527b626bc0f9c3227456cb0632aa45c74ac21dd49111",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一つの働きに別の働きを添える",
           "gloss": "～すると同時に",
           "status": "verified"
@@ -605,7 +588,7 @@
         {
           "key": "extra/while + adjective",
           "fingerprint": "c981c54845978333f448bb3200178875cde711fb51e8c3342652f40f6b2eb8b8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "不利に見える点と長所を並べる",
           "gloss": "～ながら",
           "status": "verified"
@@ -613,7 +596,7 @@
         {
           "key": "extra/while + past participle",
           "fingerprint": "df2169e8c5b3e4b6cc9c7aa3ea822354b8d2f989f0c173ca811d3583895c341f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "好評価と予想外の結果を並べる",
           "gloss": "～にもかかわらず",
           "status": "verified"

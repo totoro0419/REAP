@@ -174,7 +174,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "元の箇所を取り出して示す",
+          "image": "そのまま引いて示す",
           "origin": {
             "parts": [
               {
@@ -182,23 +182,10 @@
                 "meaning": "番号を振って区別する"
               }
             ],
-            "meaning": "章や節に番号を付ける"
+            "meaning": "章や節に番号を付ける",
+            "detail": "ラテン語 quot（いくつ）。"
           },
-          "bridge": "出所を示し、そこから言葉や旋律を借りる。"
-        },
-        {
-          "id": "c2",
-          "image": "具体的な金額を示す",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 quot",
-                "meaning": "いくつ"
-              }
-            ],
-            "meaning": "数を示す、計算する"
-          },
-          "bridge": ""
+          "bridge": "元の発言から該当箇所を抜き出すように、取引なら具体的な金額を挙げて示す。"
         }
       ],
       "examples": [
@@ -237,16 +224,16 @@
         {
           "key": "mw/1/vt/3a/1",
           "fingerprint": "81428236ffb0f386c262f6d44cc3228c3d8541bbc8b17ba6b899aa96670db9ba",
-          "core": "c2",
-          "interpretation": "取引される値段を公に示す",
+          "core": "c1",
+          "interpretation": "その時点の取引価格を数字で示す",
           "gloss": "値を付けて公表する",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/3b/1",
           "fingerprint": "911d64c742e340863a6fe0085448f90e768842d2c3c1af7ef21892fd54e8f7ba",
-          "core": "c2",
-          "interpretation": "仕事にかかる金額を先に伝える",
+          "core": "c1",
+          "interpretation": "作業にかかる見込み額を具体的に示す",
           "gloss": "見積額を提示する",
           "status": "verified"
         },

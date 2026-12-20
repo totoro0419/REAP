@@ -521,7 +521,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "気の利いた巧みさ",
+          "image": "ちょっと目を引くほどのよさ",
           "origin": {
             "parts": [
               {
@@ -535,43 +535,7 @@
             ],
             "meaning": "巧みな"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "見た目がよい",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 prætt",
-                "meaning": "策略・技"
-              },
-              {
-                "form": "-ig",
-                "meaning": "〜を備えた"
-              }
-            ],
-            "meaning": "巧みな"
-          },
-          "bridge": "巧みに作られたものから、見栄えのよさへ。"
-        },
-        {
-          "id": "c3",
-          "image": "かなりの程度",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 prætt",
-                "meaning": "策略・技"
-              },
-              {
-                "form": "-ig",
-                "meaning": "〜を備えた"
-              }
-            ],
-            "meaning": "巧みな"
-          },
-          "bridge": ""
+          "bridge": "手際や見た目なら巧みさや愛らしさ。「なかなか」と程度を強める副詞では、よしあしを問わない。"
         }
       ],
       "examples": [
@@ -594,7 +558,7 @@
         {
           "key": "mw/1/adjective/2a/1",
           "fingerprint": "9814645f2d2da55af1c21e6fc9004b7722037a1b4ddae42581c6db906139cac0",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "目に心地よい小さな美しさ",
           "gloss": "可憐な",
           "status": "verified"
@@ -602,7 +566,7 @@
         {
           "key": "mw/1/adjective/2b/1",
           "fingerprint": "5cdea7ae9a20681881257c20e3e093a70d7413959027a6b04d01826556286125",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "顔立ちが整い好感を与える",
           "gloss": "かわいらしい",
           "status": "verified"
@@ -610,7 +574,7 @@
         {
           "key": "mw/1/adjective/2c/1",
           "fingerprint": "d86c3a918efff8d0c15ffcb0f32ee166323fdec7d12bc41e6bb204ae4c46f9b8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "耳当たりのよさだけを取り繕う",
           "gloss": "きれいごとの",
           "status": "verified"
@@ -618,7 +582,7 @@
         {
           "key": "mw/1/adjective/3a/1",
           "fingerprint": "fc0d00ada5d0882d59d69fc1b09ae9bee4ed2e1a93bbeb9223ba59d22af08594",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "よさを逆に言って困り具合を強める",
           "gloss": "とんだ",
           "status": "verified"
@@ -626,15 +590,15 @@
         {
           "key": "mw/1/adjective/4/1",
           "fingerprint": "f402ee0b9c0f0aa2c5377d58b81f18b6b3c282bdfe55dcf5a33e9bcd4ca45711",
-          "core": "c3",
-          "interpretation": "無視できないほど額が大きい",
+          "core": "c1",
+          "interpretation": "なかなかの額だと大きさを示す",
           "gloss": "かなりの",
           "status": "verified"
         },
         {
           "key": "mw/1/adjective/5/1",
           "fingerprint": "0bbed6da805a1bd4e1994381175e1f197ad5604d1920c7fe8c9db9a570d45b16",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "直視したくないほど好ましくない",
           "gloss": "見るに堪えない",
           "status": "verified"
@@ -642,15 +606,15 @@
         {
           "key": "mw/2/adverb/1a/1",
           "fingerprint": "6956732e65044c6ac781a42779e16c1d1c718d4360fbbba1f051ca10d29a8a9b",
-          "core": "c3",
-          "interpretation": "極端ではないが十分高い程度",
+          "core": "c1",
+          "interpretation": "なかなかの水準だと程度を強める",
           "gloss": "かなり",
           "status": "verified"
         },
         {
           "key": "mw/2/adverb/1b/1",
           "fingerprint": "0a8235f7131b89aa7e7a0c2159d1634da877a48d14384db190c63fa9d6896c0b",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "断定を避けつつ確信の高さを示す",
           "gloss": "ほぼ",
           "status": "verified"
@@ -658,7 +622,7 @@
         {
           "key": "mw/2/adverb/2/1",
           "fingerprint": "2f671808f8cff0ba69716e5d18aeaf531eaa08236b384af6a8bb3718326e13c7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "耳に心地よく響くように",
           "gloss": "きれいに",
           "status": "verified"
@@ -666,7 +630,7 @@
         {
           "key": "mw/3/noun/1/1",
           "fingerprint": "3e5767f2f39d556adbf6cb162cf9f02b2453751464e19f3609c1bfa01fd5a29d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "見た目を引き立てる小物",
           "gloss": "飾り物",
           "status": "verified"
@@ -674,7 +638,7 @@
         {
           "key": "mw/3/noun/1.especially/1",
           "fingerprint": "4706cf31557be7a5bc052593ec2b119bf0bdd0d08245caa55769ee814916b93e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "繊細な飾りのある衣類",
           "gloss": "きれいな下着",
           "status": "verified"
@@ -682,7 +646,7 @@
         {
           "key": "mw/3/noun/2/1",
           "fingerprint": "26589669a228cc701387771b0878036ee2966ff3201473c1eea62f09bf4322ef",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "見て楽しむ小さな愛蔵品",
           "gloss": "かわいい小物",
           "status": "verified"
@@ -690,7 +654,7 @@
         {
           "key": "mw/4/vt/—/1",
           "fingerprint": "6db623b76fca2c32907c52e22f7c2ef21fe051ed0fe2a1d81520c208056460aa",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "飾りを加えて見栄えをよくする",
           "gloss": "きれいに飾る",
           "status": "verified"
@@ -698,7 +662,7 @@
         {
           "key": "extra/pretty much",
           "fingerprint": "8eb95219e982cd9def584861d86fb6fb6ff6a87e38ba44369cc2cf6306bc2e73",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "完了に近いところまで進む",
           "gloss": "ほとんど",
           "status": "verified"
@@ -706,7 +670,7 @@
         {
           "key": "extra/pretty well",
           "fingerprint": "f45d86ca193c891f12088b8b4da0ed1d4ddd7ca1ef142bbd6086a6d2b760778f",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "わずかな違いを除いて一致する",
           "gloss": "ほぼ",
           "status": "verified"
@@ -714,15 +678,15 @@
         {
           "key": "extra/sit pretty",
           "fingerprint": "2e06a05c1952c1bd42e9aab8d122b6a91920e18fd8d0748d842c32eb9d1555f8",
-          "core": "c2",
-          "interpretation": "苦労せずに済む有利な立場にいる",
+          "core": "c1",
+          "interpretation": "うまく収まって余裕のある立場にいる",
           "gloss": "安泰だ",
           "status": "verified"
         },
         {
           "key": "extra/cost a pretty penny",
           "fingerprint": "be1ce490b146c2db04cefba4251b1a1db96eb0ccba1c08282e282439b6fed9ec",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "小銭とはほど遠い額を強調する",
           "gloss": "かなりの金額",
           "status": "verified"

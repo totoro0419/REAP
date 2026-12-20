@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "まともに取り合わない",
+          "image": "本気にせず形をなぞる",
           "origin": {
             "parts": [
               {
@@ -22,21 +22,7 @@
             ],
             "meaning": "あざける"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "本物そっくりの形だけ",
-          "origin": {
-            "parts": [
-              {
-                "form": "古仏語 mocquer",
-                "meaning": "あざ笑う"
-              }
-            ],
-            "meaning": "あざける"
-          },
-          "bridge": "人をまねて笑うことから、笑いを伴わない模倣にも広がった。"
+          "bridge": "人のまねで笑いものにするなら軽んじること、形だけを再現するなら模擬になる。"
         }
       ],
       "examples": [
@@ -44,7 +30,7 @@
           "key": "mw/1/vt/1/1",
           "fingerprint": "84202c4fa16d4930240bfcbb79d29894b209eae12fead6eac02d609a1402bb44",
           "core": "c1",
-          "interpretation": "人の特徴を笑いの種にする",
+          "interpretation": "特徴をまねるように人を笑いものにする",
           "gloss": "からかう",
           "status": "verified"
         },
@@ -60,14 +46,14 @@
           "key": "mw/1/vt/3/1",
           "fingerprint": "c05a138d9340f7f3f8f42aa9b9f2d871e7aa2528b4819558426693dbecb870db",
           "core": "c1",
-          "interpretation": "力が及ばないかのように振る舞う",
+          "interpretation": "相手の力をまともに取り合わない",
           "gloss": "ものともしない",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/4a/1",
           "fingerprint": "63e835e09873b9f2d9ef49636e1637defee349b5be2f6cd61c82e0a87937398e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "音の特徴をそっくり再現する",
           "gloss": "まねる",
           "status": "verified"
@@ -75,7 +61,7 @@
         {
           "key": "mw/1/vt/4b/1",
           "fingerprint": "43a66e5ac3d34e430a73a64810ef2efb4caff57afc47c9655420d88b94f10aed",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "動作を写し取って笑いにする",
           "gloss": "まねてふざける",
           "status": "verified"
@@ -107,7 +93,7 @@
         {
           "key": "mw/2/noun/3/1",
           "fingerprint": "2d27c5edc98e84985f5fc72b919224a02ddbcf99f85dd4c02ea4e1274c059a32",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "本来の中身を欠く見せかけ",
           "gloss": "形だけのもの",
           "status": "verified"
@@ -115,7 +101,7 @@
         {
           "key": "mw/2/noun/4a/1",
           "fingerprint": "f7c962f11a1c41381510c1123e8eddb86f826d453d6a7f081f7310eafa2ea7c1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "大げさに似せたしぐさ",
           "gloss": "おどけたまね",
           "status": "verified"
@@ -123,7 +109,7 @@
         {
           "key": "mw/2/noun/4b/1",
           "fingerprint": "313021d132245d3f796ccc2e62d10c889a68b5fc8969ca08edbe48dd80fd8f04",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "本番を再現した練習用の試験",
           "gloss": "模試",
           "status": "verified"
@@ -131,7 +117,7 @@
         {
           "key": "mw/3/adjective/1/1",
           "fingerprint": "cdfae6c04b5c2b8cf54f65921e5b0ba7e557c6d681df6a35d5ac3535cb49beb3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "感情の外形だけを演じる",
           "gloss": "見せかけの",
           "status": "verified"
@@ -139,7 +125,7 @@
         {
           "key": "mw/3/adjective/2/1",
           "fingerprint": "9fd3d4aac400627aa37c5412e61dddacc00fdee2770372b37be75ff4f4aa5661",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "仕組みを学ぶため本番に似せた",
           "gloss": "模擬の",
           "status": "verified"
@@ -147,7 +133,7 @@
         {
           "key": "mw/4/adverb/—/1",
           "fingerprint": "13f30b33cfce15ba8e30d28668b29c300d9eebdccad70e170d26aadc8972c21f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "本心とは違う表情を作った",
           "gloss": "わざとらしい",
           "status": "verified"

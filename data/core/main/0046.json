@@ -18,14 +18,10 @@
               {
                 "form": "ラテン語 forma",
                 "meaning": "形・型"
-              },
-              {
-                "form": "英語 form",
-                "meaning": "競技での出来、野ウサギの休む場所、長椅子"
               }
             ],
             "meaning": "輪郭・型",
-            "detail": "輪郭や型（古仏語forme）。formaの先は不詳。語尾-formはラテン語-formisに由来"
+            "detail": "古仏語formeは輪郭や型。formaの先は不詳。語尾-formはラテン語-formisに由来。英語 form には競技での出来のほか、転義の経緯が不明な野ウサギの休み場や長椅子の意味もある。"
           },
           "bridge": "目に見える輪郭から、繰り返す型や実力の現れ方にも注目する。寝床は体に沿うくぼみ、長椅子は人が並ぶ形で覚える。転義の経緯は不詳。"
         }
@@ -422,14 +418,10 @@
               {
                 "form": "-are",
                 "meaning": "動詞にする"
-              },
-              {
-                "form": "英仏語 sauf",
-                "meaning": "無事な・別にして"
               }
             ],
             "meaning": "無事にする",
-            "detail": "無事にする（salvare、古仏語sauver）"
+            "detail": "無事にする（salvare、古仏語sauver）。英仏語 sauf（無事な・別にして）。"
           },
           "bridge": "命なら危険から守り、時間やお金なら使わずに残す。全体から一部だけ取り分けると例外になる。"
         }
@@ -624,7 +616,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "治すための手立て",
+          "image": "心身に効くもの",
           "origin": {
             "parts": [
               {
@@ -633,23 +625,9 @@
               }
             ],
             "meaning": "治療・薬（派生経路に異説）",
-            "detail": "医師を表すmedicusと関連。細かな派生経路には異説がある"
+            "detail": "医師を表すmedicusと関連。細かな派生経路には異説がある。英語 medicine（特別な効力をもつ物）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "物に宿るとされる力",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 medicine",
-                "meaning": "特別な効力をもつ物"
-              }
-            ],
-            "meaning": "治す力"
-          },
-          "bridge": "その力が物に宿るという見方"
+          "bridge": "病を治す薬やその使い方に注目すれば医療、身を守る力が物に宿ると考えればお守りにもなる。"
         }
       ],
       "examples": [
@@ -689,14 +667,14 @@
           "key": "mw/1/noun/3/1",
           "fingerprint": "6bb9aa9ca0bd45d2e705ea44a2ae1843ca0f2a33039b51a6cce5001312d9ec1a",
           "core": "c1",
-          "interpretation": "恋心を起こすとされる薬",
+          "interpretation": "恋心を起こす力があるとされる薬",
           "gloss": "ほれ薬",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/4/1",
           "fingerprint": "969e859521d6485790f58f6b40299c126f81daae9ec510796ecd500e1e519cf2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "特別な力で身を守ってくれる物",
           "gloss": "お守り",
           "status": "verified"
@@ -704,8 +682,8 @@
         {
           "key": "mw/1/noun/4.also/1",
           "fingerprint": "9f021d2492734bb70ca37815ab78c3fa0b72935dae845cf9f83be60591fa1b79",
-          "core": "c2",
-          "interpretation": "物に宿り人に作用する神秘の力",
+          "core": "c1",
+          "interpretation": "物に宿り人の身に働くとされる力",
           "gloss": "霊力",
           "status": "verified"
         },
@@ -846,7 +824,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "成立を左右する条件",
+          "image": "物事を左右する事情",
           "origin": {
             "parts": [
               {
@@ -859,24 +837,9 @@
               }
             ],
             "meaning": "話し合って取り決める",
-            "detail": "話し合って取り決める（condicere）。condicioは取り決めや境遇"
+            "detail": "ラテン語 condicere は話し合って決めること。ラテン語 condicio と古仏語condicionは取り決めのほか境遇や身分も指す。"
           },
-          "bridge": "成立に必要な事柄を定める"
-        },
-        {
-          "id": "c2",
-          "image": "置かれている状態",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 condicio",
-                "meaning": "境遇・ありさま"
-              }
-            ],
-            "meaning": "状態・身分",
-            "detail": "古仏語condicionにも状態や身分の意味がある"
-          },
-          "bridge": ""
+          "bridge": "現に置かれている事情が「状態」、成立に必要な事情を先に定めれば「条件」になる。"
         }
       ],
       "examples": [
@@ -931,15 +894,15 @@
         {
           "key": "mw/1/noun/4a/1",
           "fingerprint": "38ad72c9d75ea8230903f5bbe1849a9a83116b78d6e0adf1d8c0d937dd11ecd8",
-          "core": "c2",
-          "interpretation": "物がどれほどよく保たれているか",
+          "core": "c1",
+          "interpretation": "手入れの結果として今ある姿",
           "gloss": "状態",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/4b/1",
           "fingerprint": "d452109def89d4b50f8a7f998dc3c1e7feedfd465280f65c89d9778202ebb300",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "社会の中で置かれた立場",
           "gloss": "身分",
           "status": "verified"
@@ -947,7 +910,7 @@
         {
           "key": "mw/1/noun/4c/1",
           "fingerprint": "5a77d930797bf909829d813a360fd074cca9a83a884cded9c6b3be11487af747",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "体に異常がある状態",
           "gloss": "疾患",
           "status": "verified"
@@ -955,7 +918,7 @@
         {
           "key": "mw/1/noun/4d/1",
           "fingerprint": "bcb26501cfde4426ae579773769af117051023c6601513a06d949b61be5f94e9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "力を発揮できる体の仕上がり具合",
           "gloss": "体調",
           "status": "verified"
@@ -963,7 +926,7 @@
         {
           "key": "mw/1/noun/4e/1",
           "fingerprint": "7652e7ace6636326cfe323ad8dbe7296cd21b1a8cacbdb5f8000063ad757df2c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "通行を左右する路面などの状態",
           "gloss": "道路状況",
           "status": "verified"
@@ -987,7 +950,7 @@
         {
           "key": "mw/2/vt/3a/1",
           "fingerprint": "db74831d9fef7f82c0da0d88d16a9d747ae93d8bc147631c2149fca57f2cd6fe",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "目的に合う体の状態に整える",
           "gloss": "鍛える",
           "status": "verified"
@@ -995,7 +958,7 @@
         {
           "key": "mw/2/vt/3b/1",
           "fingerprint": "c3a07c3f07ae2ec3bdafafff6f4edec6dd0e7a5823642ca168e07bf5338f61cc",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "望ましい環境になるよう整える",
           "gloss": "調節する",
           "status": "verified"
@@ -1003,7 +966,7 @@
         {
           "key": "mw/2/vt/5a/1",
           "fingerprint": "6a1eea82a7d4d47ea6c15a806d3586f8a47646440975d45c660bf63c84111ce8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "経験が考え方の土台を形作る",
           "gloss": "方向づける",
           "status": "verified"
@@ -1011,8 +974,8 @@
         {
           "key": "mw/2/vt/5b/1",
           "fingerprint": "12d9767335268094052089ad5a17d4c80f88875b019e44de5c33cfe5620d597c",
-          "core": "c2",
-          "interpretation": "反復で特定の反応を身につけさせる",
+          "core": "c1",
+          "interpretation": "同じ条件で同じ反応が出るよう慣らす",
           "gloss": "条件付ける",
           "status": "verified"
         },
@@ -2556,14 +2519,10 @@
               {
                 "form": "ラテン語 regula",
                 "meaning": "まっすぐな棒・手本"
-              },
-              {
-                "form": "ラテン語 regere",
-                "meaning": "導く・治める"
               }
             ],
             "meaning": "定規・従うべき型",
-            "detail": "定規、転じて従うべき型（古仏語riule）"
+            "detail": "定規、転じて従うべき型（古仏語riule）。regulaと同系。動詞は古仏語riulerなどを経て統制する意。ラテン語 regere（導く・治める）。"
           },
           "bridge": "線に沿って行動すれば規則となり、その線を決める側は人や国を支配する。"
         }
@@ -2905,7 +2864,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "身についた行動や傾向",
+          "image": "身についてその人らしさが出る",
           "origin": {
             "parts": [
               {
@@ -2914,24 +2873,9 @@
               }
             ],
             "meaning": "状態・振る舞い・外見",
-            "detail": "habitusは状態・振る舞い・外見"
+            "detail": "habitusは状態・振る舞い・外見。古仏語habitにも衣服の意味がある。ラテン語 habitus（身なり・服装）。"
           },
           "bridge": "繰り返す振る舞いが身につく"
-        },
-        {
-          "id": "c2",
-          "image": "身にまとう衣服",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 habitus",
-                "meaning": "身なり・服装"
-              }
-            ],
-            "meaning": "衣服",
-            "detail": "古仏語habitにも衣服の意味がある"
-          },
-          "bridge": ""
         }
       ],
       "examples": [
@@ -2970,15 +2914,15 @@
         {
           "key": "mw/1/noun/3a/1",
           "fingerprint": "ecfe36cdf51d0fed7cf11864f451c81507f33cfce7b889d5d569180d433f4284",
-          "core": "c2",
-          "interpretation": "修道者の身分を示す衣服",
+          "core": "c1",
+          "interpretation": "身につけると修道者だと分かる服",
           "gloss": "修道服",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/3b/1",
           "fingerprint": "ab35a39fcd3d31855bfe566bd56e345d416c044dac53c2fa592224defdd7cf87",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "馬に乗るときの決まった装い",
           "gloss": "乗馬服",
           "status": "verified"
@@ -3011,14 +2955,14 @@
           "key": "mw/1/noun/8/1",
           "fingerprint": "ef707b481192efccdd364ecf3e58afc855e44d9823a8630cbab7a279c436c16a",
           "core": "c1",
-          "interpretation": "植物に特有の伸び方",
+          "interpretation": "植物に備わった成長の型",
           "gloss": "生育の仕方",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/—/1",
           "fingerprint": "e0621df5eaa90ded630573ed7b8f567f1c8de04cca8ad02840b6a51b6111dba7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "決まった衣服を身につけた",
           "gloss": "衣をまとった",
           "status": "verified"
@@ -3052,7 +2996,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "定着したならわし",
+          "image": "繰り返して定着したやり方",
           "origin": {
             "parts": [
               {
@@ -3065,38 +3009,9 @@
               }
             ],
             "meaning": "慣行",
-            "detail": "consuetudoは慣行。古仏語costumeを経た"
+            "detail": "consuetudoは慣行。古仏語costumeを経た。継続的な取引、顧客。形容詞では顧客の注文に合わせたもの。英語 custom（慣例の徴収金、決まった店で買う習慣）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "国境での課税と検査",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 custom",
-                "meaning": "慣例の徴収金"
-              }
-            ],
-            "meaning": "慣例として課された税"
-          },
-          "bridge": "税を集める場所にも広がる"
-        },
-        {
-          "id": "c3",
-          "image": "客との取引",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 custom",
-                "meaning": "決まった店で買う習慣"
-              }
-            ],
-            "meaning": "継続的な取引、顧客",
-            "detail": "継続的な取引、顧客。形容詞では顧客の注文に合わせたもの"
-          },
-          "bridge": ""
+          "bridge": "慣例として課した税が関税で、それを扱う所が税関。繰り返す取引なら得意客が生まれ、その客の注文に合わせるのが特注。"
         }
       ],
       "examples": [
@@ -3135,15 +3050,15 @@
         {
           "key": "mw/1/noun/2a/1",
           "fingerprint": "b1dc3ba99d7c495181039b84063b8694b667c4b6ddcd9157594b89d596f3e658",
-          "core": "c2",
-          "interpretation": "国境を越える品物にかかる税",
+          "core": "c1",
+          "interpretation": "国境で慣例として課す税",
           "gloss": "関税",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/2b/1",
           "fingerprint": "46872e9dec4b37b966bfa8a43136b44b0310b2cb642c33c93154c584471dce57",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "国境で品物を検査し税を課す所",
           "gloss": "税関",
           "status": "verified"
@@ -3151,15 +3066,15 @@
         {
           "key": "mw/1/noun/3a/1",
           "fingerprint": "2ea9221f15f4222c097ab80edf64331aba10875186af7666f39e21354f81e3ef",
-          "core": "c3",
-          "interpretation": "客として店を利用すること",
+          "core": "c1",
+          "interpretation": "同じ店をひいきにして通うこと",
           "gloss": "愛顧",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/3b/1",
           "fingerprint": "b6273f343a3137e48b961826e23dae78f95d0dfd941f3257a2c680577205d61e",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "繰り返し取引する客の集まり",
           "gloss": "得意客",
           "status": "verified"
@@ -3167,7 +3082,7 @@
         {
           "key": "mw/2/adjective/1/1",
           "fingerprint": "67e0eab00ec7cd366c064de7479e5d09c7d53acf5e8bd41caadac64247e1a0e3",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "客の要望に合わせて作る",
           "gloss": "特注の",
           "status": "verified"
@@ -3175,7 +3090,7 @@
         {
           "key": "mw/2/adjective/2/1",
           "fingerprint": "a314ec7304d3b9864eac3ec62772ebc3134a0febc6265eab53328f1fb4d9761d",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "客ごとの注文に応じて仕立てる",
           "gloss": "注文仕立ての",
           "status": "verified"

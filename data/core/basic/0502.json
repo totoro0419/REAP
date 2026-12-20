@@ -171,7 +171,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "一本から枝を伸ばす木",
+          "image": "幹から枝を広げる木",
           "origin": {
             "parts": [
               {
@@ -181,21 +181,7 @@
             ],
             "meaning": "木・材木"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "逃げ場をなくす",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 trēow",
-                "meaning": "木・材木"
-              }
-            ],
-            "meaning": "木・材木"
-          },
-          "bridge": "追われた動物が木の上に逃げる姿から。"
+          "bridge": "枝の分かれ方は図で関係を表せる。追われて木に登った動物は逃げ場を失う。"
         }
       ],
       "examples": [
@@ -234,7 +220,7 @@
         {
           "key": "mw/2/vt/1a/1",
           "fingerprint": "43644890db9c07764ef4a36669a27dd2213bc505dc5cd88325c5c6b5598eb50b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "追いかけて木の上に逃げ込ませる",
           "gloss": "木に追い上げる",
           "status": "verified"
@@ -242,16 +228,16 @@
         {
           "key": "mw/2/vt/1b/1",
           "fingerprint": "36db3491a5fb03ed7a2cfed9042fef98f3e7a4f569a1ec2d56d55ca0403bb98b",
-          "core": "c2",
-          "interpretation": "返答の余地を奪って逃げ道を断つ",
+          "core": "c1",
+          "interpretation": "木の上に追い上げるように返答を封じる",
           "gloss": "追い詰める",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/1b.especially/1",
           "fingerprint": "f32a8be2b31f9d22f15a3d5d7cf0f611210b4b421178e25baaa2f00e75fdcb40",
-          "core": "c2",
-          "interpretation": "引き返せない所に追い込む",
+          "core": "c1",
+          "interpretation": "木の上のように逃げ場をなくす",
           "gloss": "追い詰める",
           "status": "verified"
         },

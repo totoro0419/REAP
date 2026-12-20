@@ -236,17 +236,10 @@
               {
                 "form": "古英語 reste",
                 "meaning": "休息・静けさ"
-              },
-              {
-                "form": "re-",
-                "meaning": "後ろに"
-              },
-              {
-                "form": "stare",
-                "meaning": "立つ"
               }
             ],
-            "meaning": "活動が止まり静かになること"
+            "meaning": "活動が止まり静かになること",
+            "detail": "re-（後ろに）。stare（立つ）。"
           },
           "bridge": "体なら動きを止めて休む。残りを表す語は由来が異なるが、一部を取った後もそこにとどまるものと捉えられる。"
         }
@@ -797,21 +790,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "かにの姿",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 cancer",
-                "meaning": "かに"
-              }
-            ],
-            "meaning": "かにを表す星座の名"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "内部をむしばむ病",
+          "image": "脚を広げたかにの姿",
           "origin": {
             "parts": [
               {
@@ -819,9 +798,9 @@
                 "meaning": "かに・悪性腫瘍"
               }
             ],
-            "meaning": "かににたとえられた腫瘍"
+            "meaning": "かにを表す星座の名"
           },
-          "bridge": "腫瘍と血管の形をかにに見立てた。組織をむしばむ害にも。"
+          "bridge": "星の並びと、腫瘍から血管が伸びる姿をそれぞれかにに見立てた。病気の意味からは、組織をむしばむ害にもつながる。"
         }
       ],
       "examples": [
@@ -852,15 +831,15 @@
         {
           "key": "mw/1/noun/2a/1",
           "fingerprint": "3ef6204b9012a76e504ba2bf2880b57e01bc815091b3f12349f4f5d7a087c360",
-          "core": "c2",
-          "interpretation": "周りを侵す異常な細胞の塊",
+          "core": "c1",
+          "interpretation": "かにに見立てられた周囲を侵す腫瘍",
           "gloss": "がん性の腫瘍",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/2b/1",
           "fingerprint": "420b96fddbfb5a58d867a2b8688c982cb5250e474394aa6313e6fafae11663e6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "肺で細胞が異常に増える病気",
           "gloss": "肺がん",
           "status": "verified"
@@ -868,15 +847,15 @@
         {
           "key": "mw/1/noun/3/1",
           "fingerprint": "7e2f1696a7a1d201d057a376145b5602d281c34633cdeb7fc7d7789d065299b2",
-          "core": "c2",
-          "interpretation": "内部から広がって全体を損なうもの",
+          "core": "c1",
+          "interpretation": "がんのように内部から全体をむしばむ害",
           "gloss": "組織をむしばむ害悪",
           "status": "verified"
         },
         {
           "key": "extra/die of cancer",
           "fingerprint": "bbc2d735d0fad70a7e39961cad9544c66469e7a5018f1c6d72ac4d75d65b8090",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "異常な細胞が増えて体を侵す病気",
           "gloss": "がん",
           "status": "verified"

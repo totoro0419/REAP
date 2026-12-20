@@ -270,7 +270,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "大切な実務を任される人",
+          "image": "大事な書類を預かる役",
           "origin": {
             "parts": [
               {
@@ -282,23 +282,10 @@
                 "meaning": "関わる人"
               }
             ],
-            "meaning": "内密な事柄を託された人"
+            "meaning": "内密な事柄を託された人",
+            "detail": "フランス語 secrétaire（私用の書き物机）。"
           },
-          "bridge": "個人の用事から組織の要職まで預かる。"
-        },
-        {
-          "id": "c2",
-          "image": "書類を扱う書き物机",
-          "origin": {
-            "parts": [
-              {
-                "form": "フランス語 secrétaire",
-                "meaning": "私用の書き物机"
-              }
-            ],
-            "meaning": "書類を扱うための机"
-          },
-          "bridge": ""
+          "bridge": "秘密や書類を託される人から実務の責任者へ。書類を保管して書き物をする机にも同じ名を使う。"
         }
       ],
       "examples": [
@@ -337,15 +324,15 @@
         {
           "key": "mw/1/noun/4a/1",
           "fingerprint": "efdede8f94c28ac41b6f7299a14a1c61ad04299906c7bb020982cc7a59eb601b",
-          "core": "c2",
-          "interpretation": "書く面を広げて使える机",
+          "core": "c1",
+          "interpretation": "書類をしまい書く面を広げられる机",
           "gloss": "書き物机",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/4b/1",
           "fingerprint": "bab45f10243fadca984fbc37658f7e5a471a775dbc35626c13e88ff8b5f8fdbd",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "書類と本を一緒に収められる机",
           "gloss": "書棚付きの机",
           "status": "verified"

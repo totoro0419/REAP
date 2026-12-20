@@ -342,31 +342,17 @@
       "cores": [
         {
           "id": "c1",
-          "image": "物事を起こすもと",
+          "image": "物事を動かすもと",
           "origin": {
             "parts": [
               {
                 "form": "ラテン語 causa",
-                "meaning": "理由・動機"
+                "meaning": "理由・動機、訴訟・利害"
               }
             ],
             "meaning": "行動や判断の根拠"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "人が取り上げて訴える事柄",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 causa",
-                "meaning": "訴訟・利害"
-              }
-            ],
-            "meaning": "裁判で争う案件"
-          },
-          "bridge": "法廷での訴えから、社会に訴える主張にも。"
+          "bridge": "出来事のもとなら原因、人を動かして法廷に訴えさせる問題なら訴訟の中身、仲間を集める目標なら大義になる。"
         }
       ],
       "examples": [
@@ -413,32 +399,32 @@
         {
           "key": "mw/1/noun/2b/1",
           "fingerprint": "c23183c40678f5fec8e18ba5519220c15149c34914e510b2d79c84a7fa631c3d",
-          "core": "c2",
-          "interpretation": "裁判で判断を求める争い",
+          "core": "c1",
+          "interpretation": "当事者が裁判を起こすもとになる争い",
           "gloss": "訴訟",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/3/1",
           "fingerprint": "66f2b930505d502a709545ddd4ed11ddbee825e5ad6040a4fb867a896301cd8c",
-          "core": "c2",
-          "interpretation": "議論の場に持ち出す問題",
+          "core": "c1",
+          "interpretation": "議論のきっかけとなる問題",
           "gloss": "案件",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/4a/1",
           "fingerprint": "5a16474f8ad22359077f769a1be687255824f6b6a8852ee763084edca5dff9eb",
-          "core": "c2",
-          "interpretation": "実現を目指して人々が訴える目標",
+          "core": "c1",
+          "interpretation": "人々を動かす共通の目標",
           "gloss": "運動",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/4b/1",
           "fingerprint": "6bc5f7a824b2fc1b92092a798468204de6291e06401ae8a4c4ad871d138707ee",
-          "core": "c2",
-          "interpretation": "人々の支援に値する取り組み",
+          "core": "c1",
+          "interpretation": "人々の支援を引き出す取り組み",
           "gloss": "公益のための活動",
           "status": "verified"
         },
@@ -487,7 +473,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "働きかけを受けて状態が変わる",
+          "image": "働きかけて変化を生む",
           "origin": {
             "parts": [
               {
@@ -499,23 +485,10 @@
                 "meaning": "する"
               }
             ],
-            "meaning": "作用する"
+            "meaning": "作用する",
+            "detail": "ラテン語 affectare（～を目指す・求める）。"
           },
-          "bridge": "心に及べば感情、その表れにも。"
-        },
-        {
-          "id": "c2",
-          "image": "意識してある姿を取る",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 affectare",
-                "meaning": "～を目指す・求める"
-              }
-            ],
-            "meaning": "あるあり方を目指す"
-          },
-          "bridge": "目指す姿を自分で選ぶ。"
+          "bridge": "外から心に働けば感情が動く。自分の外見や言動に意識して手を加えれば、望む姿を作れる。"
         }
       ],
       "examples": [
@@ -554,15 +527,15 @@
         {
           "key": "mw/2/vt/1/1",
           "fingerprint": "636b245d414af951aba5aa33cb05e97c07ca8fc22e4cd215d123044c8bdc19bb",
-          "core": "c2",
-          "interpretation": "実際と違う表情を作る",
+          "core": "c1",
+          "interpretation": "人に見せたい表情を意識して作る",
           "gloss": "～を装う",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/2a/1",
           "fingerprint": "4718a734169decc534817e18eb404ac36407cab954050d611eb7304373a10286",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "自分らしい装いとして選ぶ",
           "gloss": "好んで身に着ける",
           "status": "verified"
@@ -570,15 +543,15 @@
         {
           "key": "mw/2/vt/2a/2",
           "fingerprint": "3c06ddd5ed1459d9adaf2c6877c331367733d4b227729da29c09fc1bfbea2690",
-          "core": "c2",
-          "interpretation": "意識して話し方を選ぶ",
+          "core": "c1",
+          "interpretation": "話し方を意図して好みの形にする",
           "gloss": "好んで用いる",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/2b/1",
           "fingerprint": "a8748944119ea22b2ab171b615650eeecef7de1bcc4627a242e47420f8271f87",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "人に見せたい態度を作る",
           "gloss": "～のふりをする",
           "status": "verified"

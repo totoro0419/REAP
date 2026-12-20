@@ -13,7 +13,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "土に葬る場所",
+          "image": "深く掘り込む",
           "origin": {
             "parts": [
               {
@@ -21,7 +21,8 @@
                 "meaning": "墓、穴"
               }
             ],
-            "meaning": "地面に掘った穴"
+            "meaning": "地面に掘った穴",
+            "detail": "古英語 grafan（掘る、彫る）。"
           },
           "bridge": ""
         },
@@ -38,20 +39,6 @@
             "meaning": "重い、重大な"
           },
           "bridge": "問題なら軽視できず、声や表情なら軽やかさがない。"
-        },
-        {
-          "id": "c3",
-          "image": "深く彫り込む",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 grafan",
-                "meaning": "掘る、彫る"
-              }
-            ],
-            "meaning": "掘る、刻む"
-          },
-          "bridge": ""
         }
       ],
       "examples": [
@@ -67,7 +54,7 @@
           "key": "mw/1/noun/1.broadly/1",
           "fingerprint": "52756a402f3b9b841a1dc4f63374840379dabc255370d1c69e10de91f12b36e1",
           "core": "c1",
-          "interpretation": "亡くなった人を葬った所",
+          "interpretation": "地面を掘って遺体を納めた所",
           "gloss": "墓",
           "status": "verified"
         },
@@ -170,7 +157,7 @@
         {
           "key": "mw/5/vt/1a/1",
           "fingerprint": "101c31ce671f600bb9c0daca201dd941da9d25020e27325c8095c2e1f6d8f253",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "硬い表面に文字を彫り残す",
           "gloss": "刻む",
           "status": "verified"
@@ -178,7 +165,7 @@
         {
           "key": "mw/5/vt/1b/1",
           "fingerprint": "40735af3e98c9ab5a441af09fe9ac63dcef5250e91e4be5a39eee3fc6a97dfa8",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "素材を削って形を浮かび上がらせる",
           "gloss": "彫り出す",
           "status": "verified"
@@ -186,7 +173,7 @@
         {
           "key": "mw/5/vt/2/1",
           "fingerprint": "f8db7920ee7439ed07066bfdc0f10a6eaa40b859c28a5efe1cae1f1ab2be4b87",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "彫った跡のように心に残る",
           "gloss": "刻み込まれる",
           "status": "verified"

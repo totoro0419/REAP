@@ -678,7 +678,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "関係する一方",
+          "image": "同じ側にまとまる人",
           "origin": {
             "parts": [
               {
@@ -688,35 +688,7 @@
             ],
             "meaning": "一部・一方の側"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "目的で集まる人々",
-          "origin": {
-            "parts": [
-              {
-                "form": "古仏語 partie",
-                "meaning": "一部・一方の側"
-              }
-            ],
-            "meaning": "一部・一方の側"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "集まって楽しむ",
-          "origin": {
-            "parts": [
-              {
-                "form": "古仏語 partie",
-                "meaning": "一部・一方の側"
-              }
-            ],
-            "meaning": "一部・一方の側"
-          },
-          "bridge": ""
+          "bridge": "一つの側に立つのが一人なら当事者、複数なら一団。祝いのための一団から、集まりやそこで楽しむ行為を捉える。"
         }
       ],
       "examples": [
@@ -731,7 +703,7 @@
         {
           "key": "mw/1/noun/2/1",
           "fingerprint": "4c152fdf14a225cfb6b9ed811731562f66e9bf1af3f5de6a5b433fa3041bdfec",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "政治的な考えでまとまる集団",
           "gloss": "政党",
           "status": "verified"
@@ -739,7 +711,7 @@
         {
           "key": "mw/1/noun/3/1",
           "fingerprint": "676cd3f8af2b2698d3a2c2268402c40ad3dadcc9ab714ffe4a7545b6924585e6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "捜すために編成した集団",
           "gloss": "捜索隊",
           "status": "verified"
@@ -748,14 +720,14 @@
           "key": "mw/1/noun/4/1",
           "fingerprint": "776278a93bad8aa096ea1dda360f7369aa4a9d38af012d2cdfd3fe47eaa925e3",
           "core": "c1",
-          "interpretation": "用件の相手を改まって呼ぶ",
+          "interpretation": "用件の相手側の人を改まって呼ぶ",
           "gloss": "お客様",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/5/1",
           "fingerprint": "8a826720af433b8ba9ed85ae54b8654847f5118057ea0194eeb12eddc07317fb",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "任務を共にする兵士の集団",
           "gloss": "一隊",
           "status": "verified"
@@ -763,7 +735,7 @@
         {
           "key": "mw/1/noun/6/1",
           "fingerprint": "3c9206f4d99f1d439e570a55292d47a737c381c9366deb72796ac1ab51eafc72",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "祝いのために人が集う",
           "gloss": "パーティー",
           "status": "verified"
@@ -771,7 +743,7 @@
         {
           "key": "mw/1/noun/6.also/1",
           "fingerprint": "6b3ee033e56aa54e7702f477f7c2b5a3ce15b337083adff86933a3169bfe2ca5",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "余興のある華やかな集まり",
           "gloss": "宴会",
           "status": "verified"
@@ -779,7 +751,7 @@
         {
           "key": "mw/2/vi/—/1",
           "fingerprint": "b11a2909cf0350c51b0ab0263a687d69556ac81e01373ecc4f2c5ce0d7aa6abe",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "仲間と集まって祝う",
           "gloss": "パーティーをする",
           "status": "verified"
@@ -787,7 +759,7 @@
         {
           "key": "mw/2/vi/—.broadly/1",
           "fingerprint": "73fb37524dcf621865a45c0c508e5a54d66a2f598220c16a4276e6b2b4daf8ca",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "喜びを大勢で分かち合う",
           "gloss": "お祭り騒ぎをする",
           "status": "verified"
@@ -795,7 +767,7 @@
         {
           "key": "extra/a party of",
           "fingerprint": "e7f23b90899c72f3efc4178f7b7680c4fe23b3e582fb9baa6fef6014bd36c082",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一緒に来店した客のまとまり",
           "gloss": "一行",
           "status": "verified"
@@ -819,7 +791,7 @@
         {
           "key": "extra/across party lines",
           "fingerprint": "d78b02945449b68ffe410de481cdd8156e8500c61858b37b0b2e5329e70db73c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "政治集団を隔てる境界",
           "gloss": "党派の違い",
           "status": "verified"
@@ -845,7 +817,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "基準に合わせて動きを抑える",
+          "image": "ねらい通りに動きを操る",
           "origin": {
             "parts": [
               {

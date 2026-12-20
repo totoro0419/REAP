@@ -446,7 +446,7 @@
         },
         {
           "id": "c2",
-          "image": "頭文字の略記",
+          "image": "名称を縮めた記号",
           "origin": {
             "parts": [
               {
@@ -460,7 +460,7 @@
         },
         {
           "id": "c3",
-          "image": "動作の担い手",
+          "image": "語尾で名詞を作る",
           "origin": {
             "parts": [
               {
@@ -468,23 +468,10 @@
                 "meaning": "動作主"
               }
             ],
-            "meaning": "～する人"
+            "meaning": "～する人",
+            "detail": "古仏語 -our（性質・状態の名詞語尾）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c4",
-          "image": "様子を名詞にする",
-          "origin": {
-            "parts": [
-              {
-                "form": "古仏語 -our",
-                "meaning": "性質・状態の名詞語尾"
-              }
-            ],
-            "meaning": "性質や状態"
-          },
-          "bridge": "demeanor はかつてdemenureとも綴られた。"
+          "bridge": "動作ならその担い手を指す。demeanorのように、由来の異なる同じ綴りの語尾が振る舞いを表す例もある。"
         }
       ],
       "examples": [
@@ -555,7 +542,7 @@
         {
           "key": "mw/8/noun suffix/—/1",
           "fingerprint": "65a0228b62adc4557416f9496e5035a3402bab3f428e22e4cc56022ace09c0b8",
-          "core": "c4",
+          "core": "c3",
           "interpretation": "人の振る舞いを名詞として捉える",
           "gloss": "物腰の語尾",
           "status": "verified"

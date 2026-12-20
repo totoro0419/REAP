@@ -97,7 +97,7 @@
           "key": "mw/3/vi/2/1",
           "fingerprint": "65bfaa58301b342b69fefb83a8142f9cdbbb93facafcd63d8609502d09efd4d8",
           "core": "c1",
-          "interpretation": "変化のない話をだらだら続ける",
+          "interpretation": "抑揚の乏しい話を延々と続ける",
           "gloss": "長々と話す",
           "status": "verified"
         },
@@ -210,7 +210,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "区切って位置を示す",
+          "image": "位置を決めて形を描く",
           "origin": {
             "parts": [
               {
@@ -218,23 +218,10 @@
                 "meaning": "一区画の土地"
               }
             ],
-            "meaning": "形の定まった小区画"
+            "meaning": "形の定まった小区画",
+            "detail": "英語 plot（計画）。"
           },
-          "bridge": "土地の形を示す図から、位置や数値を記した図へ。"
-        },
-        {
-          "id": "c2",
-          "image": "先の展開を組み立てる",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 plot",
-                "meaning": "計画"
-              }
-            ],
-            "meaning": "計画、たくらみ"
-          },
-          "bridge": "古仏語 complot（共同の計画）の影響も考えられる。"
+          "bridge": "土地の境を引くように、図に点を置き、物語や計画では出来事を配置する。計画の意味には古仏語complotの影響も考えられる。"
         }
       ],
       "examples": [
@@ -273,16 +260,16 @@
         {
           "key": "mw/1/noun/3/1",
           "fingerprint": "01aa369c577092957dd042ce9f2cfe66142a6c88d341e5dccdb535448c3b9f55",
-          "core": "c2",
-          "interpretation": "出来事を順に組み合わせた骨組み",
+          "core": "c1",
+          "interpretation": "出来事を配置して描いた骨組み",
           "gloss": "筋",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/4/1",
           "fingerprint": "4703abdf53741ff6c7c9542eb75a5bea06cf53f697c9790508474de9c46e518d",
-          "core": "c2",
-          "interpretation": "人目を避けて練った悪事の計画",
+          "core": "c1",
+          "interpretation": "悪事の段取りをひそかに描く",
           "gloss": "陰謀",
           "status": "verified"
         },
@@ -345,15 +332,15 @@
         {
           "key": "mw/2/vt/4/1",
           "fingerprint": "1332f72a2687c0c4144636c618c0513bbb479c6f807d04e567ff99d1c9e43621",
-          "core": "c2",
-          "interpretation": "人知れず計画を練る",
+          "core": "c1",
+          "interpretation": "ひそかに行動の筋道を描く",
           "gloss": "企てた",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/5/1",
           "fingerprint": "9bcdeb43cd82f401cea33bd51d7077318674853fe4ed7bac3a1b5fdb61c60daa",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "出来事の順序や関係を設計する",
           "gloss": "筋を練る",
           "status": "verified"
@@ -361,8 +348,8 @@
         {
           "key": "mw/2/vi/1/1",
           "fingerprint": "44855c930779d60dcdb78e327d643c98c9c1e6aea22c48e72524ad9fe13a60a4",
-          "core": "c2",
-          "interpretation": "相手に不利な計画を内密に進める",
+          "core": "c1",
+          "interpretation": "相手を陥れる筋書きをひそかに描く",
           "gloss": "陰謀を企てる",
           "status": "verified"
         },
@@ -377,7 +364,7 @@
         {
           "key": "extra/plot twist",
           "fingerprint": "f96952985be3fef548d00fd1b7d7541a63852ba18dfc3093bcc89ca3f42e3114",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "筋書きが思わぬ方へ曲がること",
           "gloss": "意外な展開",
           "status": "verified"
@@ -385,7 +372,7 @@
         {
           "key": "extra/lose the plot",
           "fingerprint": "810ac6ac537cb297096e4ddd5cce2cb5ff7352bebe02f5bd42ecf356e9f1fb28",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "出来事のつながりを見失う",
           "gloss": "筋が分からなくなる",
           "status": "verified"

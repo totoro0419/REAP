@@ -476,7 +476,7 @@
         },
         {
           "id": "c2",
-          "image": "時を特定する",
+          "image": "暦の上に位置づける",
           "origin": {
             "parts": [
               {
@@ -484,23 +484,10 @@
                 "meaning": "与えられた"
               }
             ],
-            "meaning": "与えられた"
+            "meaning": "与えられた",
+            "detail": "date（日付）。"
           },
-          "bridge": "文書に「交付した」と日を添えたことから。"
-        },
-        {
-          "id": "c3",
-          "image": "会う日を決める",
-          "origin": {
-            "parts": [
-              {
-                "form": "date",
-                "meaning": "日付"
-              }
-            ],
-            "meaning": "会うと決めた日"
-          },
-          "bridge": ""
+          "bridge": "文書に「交付した」と日を添えたことから。会う日を決めると、その約束や会う相手も指せる。"
         }
       ],
       "examples": [
@@ -540,7 +527,7 @@
           "key": "mw/2/noun/2/1",
           "fingerprint": "250701f6fd209d245ae4d7c170bd0eff22b4340ef27806379e606f6e15ab9168",
           "core": "c2",
-          "interpretation": "始まりと終わりのある時間",
+          "interpretation": "始まりと終わりで区切った時の幅",
           "gloss": "期間",
           "status": "verified"
         },
@@ -555,7 +542,7 @@
         {
           "key": "mw/2/noun/4a/1",
           "fingerprint": "0be04513fdb1a517a8fb158947a92751baca5fc3bf8b7f53fa2d4d7669cd2701",
-          "core": "c3",
+          "core": "c2",
           "interpretation": "時間を決めて人と会う約束",
           "gloss": "会う約束",
           "status": "verified"
@@ -563,15 +550,15 @@
         {
           "key": "mw/2/noun/4a.especially/1",
           "fingerprint": "8d8c1df6270aac7348f0fa5558b05e8665a01d564e30842b994fa2b38180db4a",
-          "core": "c3",
-          "interpretation": "恋愛の相手と二人で会う機会",
+          "core": "c2",
+          "interpretation": "日を決めて恋愛相手と会う機会",
           "gloss": "デート",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/4b/1",
           "fingerprint": "95b850fb65cbf4fd99eca23b91ce04a89a3a7c30b27ccc9b2ec0e00edd573d10",
-          "core": "c3",
+          "core": "c2",
           "interpretation": "一緒に出かける約束をした人",
           "gloss": "同伴者",
           "status": "verified"
@@ -579,7 +566,7 @@
         {
           "key": "mw/2/noun/5/1",
           "fingerprint": "ea23ae4e25a457acf21c03b16375287b5d4754e7a75a1d5b09e364b6868c1e04",
-          "core": "c3",
+          "core": "c2",
           "interpretation": "出演を約束した一回分の日程",
           "gloss": "公演日",
           "status": "verified"
@@ -619,8 +606,8 @@
         {
           "key": "mw/3/vt/4/1",
           "fingerprint": "15d7957b03e29695c4efbb0b64fd412ad0846091024f6dd124ccfee5d6d4f2cb",
-          "core": "c3",
-          "interpretation": "恋人として会う関係を続ける",
+          "core": "c2",
+          "interpretation": "会う約束を重ねて恋人関係を続ける",
           "gloss": "交際する",
           "status": "verified"
         },
@@ -651,8 +638,8 @@
         {
           "key": "mw/3/vi/4/1",
           "fingerprint": "49b1553e7f2e62ff7bb6165fda3162685ce4b94c6bf2706dd0bfe328cbc69f14",
-          "core": "c3",
-          "interpretation": "恋愛相手として会い始める",
+          "core": "c2",
+          "interpretation": "二人で会う約束を重ね始める",
           "gloss": "付き合う",
           "status": "verified"
         },

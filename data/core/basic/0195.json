@@ -239,31 +239,17 @@
       "cores": [
         {
           "id": "c1",
-          "image": "本当だと受け入れる",
+          "image": "確かだと心に受け入れる",
           "origin": {
             "parts": [
               {
                 "form": "古英語 belyfan",
-                "meaning": "信頼を置く"
+                "meaning": "信頼を置く、信頼する"
               }
             ],
             "meaning": "信頼を置く"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "信頼を置く",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 belyfan",
-                "meaning": "信頼する"
-              }
-            ],
-            "meaning": "信頼する"
-          },
-          "bridge": ""
+          "bridge": "話なら本当だと受け入れる。inで人や考えに目を向けると、その力や価値を信じることにもなる。"
         }
       ],
       "examples": [
@@ -302,16 +288,16 @@
         {
           "key": "mw/1/vi/1b/1",
           "fingerprint": "bb97426f52ddd67a732c42687372622c8c638d56f8ea89c5d65024c2fd62b069",
-          "core": "c2",
-          "interpretation": "神に信頼を置いて拝む",
+          "core": "c1",
+          "interpretation": "神を確かなよりどころとする",
           "gloss": "信仰する",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/2/1",
           "fingerprint": "76daf7440b46e4602fc4886a2d333693d8c7582bac0e3141582aec521c363389",
-          "core": "c2",
-          "interpretation": "相手の力や可能性に信頼を置く",
+          "core": "c1",
+          "interpretation": "相手の力を頼れるものと認める",
           "gloss": "信頼する",
           "status": "verified"
         },
@@ -326,8 +312,8 @@
         {
           "key": "extra/believe in doing",
           "fingerprint": "63538f39f50904a8f2d32b78e4eaf2e40fdcddf5220a1de1447356e49d0d592c",
-          "core": "c2",
-          "interpretation": "ある行いに価値を認める",
+          "core": "c1",
+          "interpretation": "その行いの価値を確かなものと見る",
           "gloss": "大切だと考える",
           "status": "verified"
         },
@@ -398,7 +384,7 @@
         {
           "key": "extra/believe me",
           "fingerprint": "612fc8830004cb97cc0c90228fc1810f0f05e00e530c1c6349c604dfa2843780",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "自分の言葉への信頼を求める",
           "gloss": "本当だよ",
           "status": "verified"

@@ -287,7 +287,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "長くまっすぐな棒",
+          "image": "支えとなる一本の棒",
           "origin": {
             "parts": [
               {
@@ -297,21 +297,7 @@
             ],
             "meaning": "手に持って使う丈夫な棒"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "仕事を支える人たち",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 stæf",
-                "meaning": "杖・棒"
-              }
-            ],
-            "meaning": "職権を示す杖"
-          },
-          "bridge": "指揮官の杖から補佐する人々へ"
+          "bridge": "職権のしるしとして持つ杖から指揮官を補佐する人々へ。組織を支える人たちをひとまとめに見る。"
         }
       ],
       "examples": [
@@ -367,7 +353,7 @@
           "key": "mw/1/noun/3/1",
           "fingerprint": "df44908404e7838e3e68f8ef5f0a3f428d5bbaf648b87f9b5b97d93963540955",
           "core": "c1",
-          "interpretation": "音の高さを示す平行な五本の線",
+          "interpretation": "棒のように並ぶ五本の線で音の高さを示す",
           "gloss": "五線",
           "status": "verified"
         },
@@ -382,7 +368,7 @@
         {
           "key": "mw/1/noun/5a/1",
           "fingerprint": "ca11a69aa1ab7f530925e1b3155cbb672388765321863724603eb80b91135bf5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "司令官の作戦立案を助ける集団",
           "gloss": "参謀団",
           "status": "verified"
@@ -390,7 +376,7 @@
         {
           "key": "mw/1/noun/5b/1",
           "fingerprint": "440c1d694de198a67faa1b52a9889395ca39337fcae6337fcbac0db8c4717638",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "責任者のそばで働く補佐役",
           "gloss": "側近たち",
           "status": "verified"
@@ -398,7 +384,7 @@
         {
           "key": "mw/1/noun/5d/1",
           "fingerprint": "1c3ead5cf0e72b7872675e746975cd774b5cff776ba8da7316e9480e5109686a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "図書館を支える人々全体",
           "gloss": "図書館員",
           "status": "verified"
@@ -406,7 +392,7 @@
         {
           "key": "mw/1/noun/5e/1",
           "fingerprint": "52c431febcd4cf58b445dc07e2145aac6bf667fdb09e63705b1d4bfb89f629dc",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "職場の仕事を支える人",
           "gloss": "職員",
           "status": "verified"
@@ -414,23 +400,23 @@
         {
           "key": "mw/2/vt/1/1",
           "fingerprint": "c8eba6f557a59bc9ef7e9f6f9892275cff5785ebcdd968756e08d11ac676fb99",
-          "core": "c2",
-          "interpretation": "仕事を担う人員が置かれている",
+          "core": "c1",
+          "interpretation": "仕事を支える人が配置される",
           "gloss": "人員が配置されている",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/2/1",
           "fingerprint": "ec7dfb33634c88b5e3d3762c53d249bb11124ae06b0b3eb320c71aefb55fc1ea",
-          "core": "c2",
-          "interpretation": "人員として持ち場を受け持つ",
+          "core": "c1",
+          "interpretation": "人員の一人として持ち場を支える",
           "gloss": "担当する",
           "status": "verified"
         },
         {
           "key": "extra/on staff",
           "fingerprint": "59c8532a2c866da042d80b9151bb93f19d6149b9d621ad9c886a96965203f5a9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "組織に属する働き手として",
           "gloss": "職員として",
           "status": "verified"
@@ -438,7 +424,7 @@
         {
           "key": "extra/a member of staff",
           "fingerprint": "c9d8ec3319053ca9b565cf3cef05b0d0bebe5771bd2ff3c415a89b440aff63f3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "組織の働き手を個人として指す",
           "gloss": "職員の一人",
           "status": "verified"

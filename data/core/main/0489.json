@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "高く立てた目印",
+          "image": "よりどころに立てる目印",
           "origin": {
             "parts": [
               {
@@ -20,23 +20,10 @@
                 "meaning": "軍旗"
               }
             ],
-            "meaning": "兵が目指す位置に掲げる旗"
+            "meaning": "兵が目指す位置に掲げる旗",
+            "detail": "中英語 standard（測定の基準となるもの）。"
           },
-          "bridge": "旗のように立つ支柱には stand の影響も考えられる。"
-        },
-        {
-          "id": "c2",
-          "image": "皆が照らし合わせる基準",
-          "origin": {
-            "parts": [
-              {
-                "form": "中英語 standard",
-                "meaning": "測定の基準となるもの"
-              }
-            ],
-            "meaning": "ほかの正確さを決める物差し"
-          },
-          "bridge": "軍旗との関係は不明。物差しから定番へ。"
+          "bridge": "旗を見て集まるように、共通の物差しに照らして判断する。両義の歴史的関係は不明。支柱の意味にはstandの影響も考えられる。"
         }
       ],
       "examples": [
@@ -83,7 +70,7 @@
         {
           "key": "mw/1/noun/3a/1",
           "fingerprint": "4679eb43e472cc9c9eca07741647c4b17480c0f9047d8b8cf1717e61e74444e3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "他の出来を測る物差し",
           "gloss": "評価基準",
           "status": "verified"
@@ -91,7 +78,7 @@
         {
           "key": "mw/1/noun/3b/1",
           "fingerprint": "ce8782c170f5468bb0051c07d60c1b6ff86987fb733c82aa16ea32721999909f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "最低限満たすべき水準",
           "gloss": "基準",
           "status": "verified"
@@ -99,7 +86,7 @@
         {
           "key": "mw/1/noun/4/1",
           "fingerprint": "d98e750c692d03ab6bc798c960a2fc9e701e3f44154d612d9f9c885377275da3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "国が測定のよりどころとする値",
           "gloss": "国家標準",
           "status": "verified"
@@ -107,7 +94,7 @@
         {
           "key": "mw/1/noun/5b/1",
           "fingerprint": "be691f32a8d124263db65c80aa4e7c36a15849acba560e468da8508976b93702",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "通貨の価値を金に合わせる仕組み",
           "gloss": "金本位制",
           "status": "verified"
@@ -116,7 +103,7 @@
           "key": "mw/1/noun/6/1",
           "fingerprint": "3f8721cfdc2878a1bb85c050f1023a6a473358f3b306f90fb66e1e127afa0777",
           "core": "c1",
-          "interpretation": "直立して物を支える棒",
+          "interpretation": "旗ざおのように立って物を支える棒",
           "gloss": "支柱",
           "status": "verified"
         },
@@ -131,15 +118,15 @@
         {
           "key": "mw/1/noun/9/1",
           "fingerprint": "48d71708e5200faed62d9b3e346445b82d8d77f4c5d1c6ee5bb8bd5cc744b8a4",
-          "core": "c2",
-          "interpretation": "誰もが演奏する定番の一曲",
+          "core": "c1",
+          "interpretation": "多くの人が共通に知る定番の一曲",
           "gloss": "定番曲",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/10/1",
           "fingerprint": "528a8459a81ab421c82a37bcf5dccfaf4296c571d1dbd1117b2e75695dc44548",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "かつて標準だった手動変速の車",
           "gloss": "マニュアル車",
           "status": "verified"
@@ -147,7 +134,7 @@
         {
           "key": "mw/2/adjective/1a/1",
           "fingerprint": "bc27b990340f8536a6b4e2778f7c30663b8851afb3881f8d1d26d92567973b90",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "共通の取り決めに沿った",
           "gloss": "標準の",
           "status": "verified"
@@ -155,7 +142,7 @@
         {
           "key": "mw/2/adjective/1b/1",
           "fingerprint": "4c6c751bafd264dc66ba9f9806207648fc791214ad7ab954d99854a8305eaf1a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "等級の基準となる普通の質",
           "gloss": "標準等級の",
           "status": "verified"
@@ -163,7 +150,7 @@
         {
           "key": "mw/2/adjective/2a/1",
           "fingerprint": "5a45d1e8438a6a1b4fe8eead8bdfd73ea3a03c79bb72561f47aef89d9eb177b1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "通常の仕様に初めから含まれる",
           "gloss": "標準装備の",
           "status": "verified"
@@ -171,7 +158,7 @@
         {
           "key": "mw/2/adjective/2b/1",
           "fingerprint": "e4d0864628a68c914b17e43332ddb2ab5507a1ec4801280f7453eb72a85ab0f2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "皆が普通に行う手順",
           "gloss": "通例の",
           "status": "verified"
@@ -179,7 +166,7 @@
         {
           "key": "mw/2/adjective/3/1",
           "fingerprint": "e9e8bf665829e6069c52be3a359db72657b6ad8a5e4ae9dd8e856ee29bd15001",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "分野のよりどころとなる",
           "gloss": "定評ある",
           "status": "verified"
@@ -187,7 +174,7 @@
         {
           "key": "mw/2/adjective/4/1",
           "fingerprint": "fb865a4b221b8eb2446cec365533045b10fc755658a6832322383be8a49b1258",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "広く手本と認められる",
           "gloss": "標準的な",
           "status": "verified"
@@ -195,7 +182,7 @@
         {
           "key": "extra/standard of living",
           "fingerprint": "91fb8a2df70449c8428f8f31ab6de11ce09f4d0aadff740d64b07c80531da17d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "暮らしの豊かさを測る尺度",
           "gloss": "生活水準",
           "status": "verified"
@@ -203,7 +190,7 @@
         {
           "key": "extra/set a high standard",
           "fingerprint": "bfb4d3ae0b74ec989f9edc5261f25c9270df81182b7ccfc16fad44887a59dc6b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "後に続く人が目指す高さ",
           "gloss": "手本となる水準",
           "status": "verified"
@@ -211,7 +198,7 @@
         {
           "key": "extra/by today's standards",
           "fingerprint": "8fd994aee221ebc4eeedb4272dc2d587b2a0df95003f8b85627f54e62e0e7c39",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "今の物差しを当ててみると",
           "gloss": "今日の基準では",
           "status": "verified"
@@ -219,7 +206,7 @@
         {
           "key": "extra/double standard",
           "fingerprint": "3a5dbf41f209438761c56c8157e8ace82e595243281b7fee5602e5efc9a2cdec",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手次第で物差しを使い分ける",
           "gloss": "二重基準",
           "status": "verified"
@@ -395,7 +382,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "十分に知る前に判断が傾く",
+          "image": "公正な扱いをゆがめる偏り",
           "origin": {
             "parts": [
               {
@@ -407,23 +394,10 @@
                 "meaning": "判断"
               }
             ],
-            "meaning": "正式な審理に先立つ判断"
+            "meaning": "正式な審理に先立つ判断",
+            "detail": "ラテン語 praeiudicium（先立つ判断・損害）。"
           },
-          "bridge": "事情を知る前に見方が偏る"
-        },
-        {
-          "id": "c2",
-          "image": "利益や権利が損なわれる",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 praeiudicium",
-                "meaning": "先立つ判断・損害"
-              }
-            ],
-            "meaning": "法律上の不利益や損害"
-          },
-          "bridge": "古くからある損害の意。偏見を伴うとは限らない"
+          "bridge": "十分に知る前の判断は公平な見方を損なう。法律では権利や利益が損なわれる結果に注目し、偏見の有無は問わない。"
         }
       ],
       "examples": [
@@ -462,16 +436,16 @@
         {
           "key": "mw/1/noun/2a/1",
           "fingerprint": "e17225c6c86dba26c9e1e0d693d4234fe83127969f463c79623c488725398953",
-          "core": "c2",
-          "interpretation": "本来得られた利益が失われる",
+          "core": "c1",
+          "interpretation": "本来の取り分を得られない損失",
           "gloss": "不利益",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/2b/1",
           "fingerprint": "ad43c4b1d56888d26c02d280f1b9ad135c95aaddd5026e3b91af284dc8742249",
-          "core": "c2",
-          "interpretation": "同じ件で再び訴える権利を失う",
+          "core": "c1",
+          "interpretation": "同じ件で訴え直す権利を残さない",
           "gloss": "再訴を認めずに",
           "status": "verified"
         },
@@ -486,7 +460,7 @@
         {
           "key": "mw/2/vt/2/1",
           "fingerprint": "ddb48d2304fbc40d13b026ef76a3686bfdb152a104ca4c2cd9c4e945a570f4cc",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "権利が十分に働くのを妨げる",
           "gloss": "損なう",
           "status": "verified"
@@ -494,7 +468,7 @@
         {
           "key": "extra/without prejudice to",
           "fingerprint": "7c8e7f427681ed7951c26e035a71288d2fd719e6975d3d07bcdc2703ddfbf558",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "本来の権利を保ったまま",
           "gloss": "～を損なわずに",
           "status": "verified"

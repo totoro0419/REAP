@@ -158,7 +158,7 @@
           "key": "mw/1/adjective/10a/1",
           "fingerprint": "833b9f8d0433f91cac2b7a72da11bb0ea42751fc2afc9c271d6d0a9db29314d3",
           "core": "c1",
-          "interpretation": "「やばい」と悪い評価を反転してほめる",
+          "interpretation": "「やばい」ほどの腕だとほめる",
           "gloss": "最高の",
           "status": "verified"
         },
@@ -271,7 +271,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "人の集まる都市",
+          "image": "人が集まり暮らす都市",
           "origin": {
             "parts": [
               {
@@ -281,21 +281,7 @@
             ],
             "meaning": "町・都市"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "自治を担う共同体",
-          "origin": {
-            "parts": [
-              {
-                "form": "古仏語 cité",
-                "meaning": "町・都市"
-              }
-            ],
-            "meaning": "町・都市"
-          },
-          "bridge": ""
+          "bridge": "人が集まる場所から、そこに住む人々や町を運営する自治体にも目を向ける。"
         }
       ],
       "examples": [
@@ -310,7 +296,7 @@
         {
           "key": "mw/1/noun/1b/1",
           "fingerprint": "8dced795137d5952964d60ee34fe4e7c3bfedc888831d741928d3c55e8f5f7d9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "英国で市の称号を持つ町",
           "gloss": "市",
           "status": "verified"
@@ -327,14 +313,14 @@
           "key": "mw/1/noun/1c(2)/1",
           "fingerprint": "0845e5ba241f2df088a89f1ac1c561dbb6f253299af61a064a4ec02ca23d11a4",
           "core": "c1",
-          "interpretation": "金融街で働く人々を指す",
+          "interpretation": "ロンドンの金融街からそこで働く人へ",
           "gloss": "英国金融界",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/1d/1",
           "fingerprint": "aeb71885e68b25c3db0c796737b8c7c379edb97c755b3a916b0fab2462b99d54",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "自治の権限を与えられた組織",
           "gloss": "市",
           "status": "verified"
@@ -342,7 +328,7 @@
         {
           "key": "mw/1/noun/1e/1",
           "fingerprint": "9a6444508ac28930501ad40880644cbd156025b15f1986cae01c549edc20929e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "行政上の区分としての地位",
           "gloss": "市",
           "status": "verified"
@@ -350,7 +336,7 @@
         {
           "key": "mw/1/noun/2/1",
           "fingerprint": "7d4e03f2f5f6aab61ba44837b24525f4df39afb087af44438f542b0dcc660acf",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "独立した政治単位としての町",
           "gloss": "都市国家",
           "status": "verified"
@@ -367,7 +353,7 @@
           "key": "mw/1/noun/4/1",
           "fingerprint": "6738fbff5a10d8a37f07104bfe569e124e0e00350efbd2100d6a040866a2bc41",
           "core": "c1",
-          "interpretation": "ある状態が一面にあふれる口語",
+          "interpretation": "町中がそれで埋まるほどと誇張する",
           "gloss": "〜だらけ",
           "status": "verified"
         },
@@ -382,7 +368,7 @@
         {
           "key": "extra/city limits",
           "fingerprint": "3e685c50a1dd9116a393bf2f64834217430024eeb2b80570e8d6bd20c20ebec3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "行政の及ぶ範囲の境界",
           "gloss": "市境",
           "status": "verified"
@@ -390,7 +376,7 @@
         {
           "key": "extra/city hall",
           "fingerprint": "ed228754cfc677b4da3ab51db42b22b23425eed3df11178e8dc791b6a7fe0072",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "自治の仕事をする建物",
           "gloss": "市役所",
           "status": "verified"

@@ -18,13 +18,10 @@
               {
                 "form": "ラテン語 facies",
                 "meaning": "外見・顔"
-              },
-              {
-                "form": "古仏語 face",
-                "meaning": "顔・外見"
               }
             ],
-            "meaning": "目に映る姿や顔"
+            "meaning": "目に映る姿や顔",
+            "detail": "古仏語 face（顔・外見）。"
           },
           "bridge": "人の顔のように外から見える側が物の面。顔を何かに向けると、それと向き合う。"
         }
@@ -387,7 +384,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "接触しないよう離れる",
+          "image": "働きが及ばないようにする",
           "origin": {
             "parts": [
               {
@@ -400,24 +397,9 @@
               }
             ],
             "meaning": "中を空ける・退く",
-            "detail": "中を空ける・退く（esvuidier、英仏語 avoider）"
+            "detail": "中を空ける・退く（esvuidier、英仏語 avoider）。古仏語 voide（空の）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "効力をなくす",
-          "origin": {
-            "parts": [
-              {
-                "form": "古仏語 voide",
-                "meaning": "空の"
-              }
-            ],
-            "meaning": "中身を空にする",
-            "detail": "中身を空にする（esvuidier）"
-          },
-          "bridge": "効力という中身を取り去る"
+          "bridge": "関わりそうな物事から身を引く。契約なら効力を取り去って拘束を免れる。"
         }
       ],
       "examples": [
@@ -433,7 +415,7 @@
           "key": "mw/1/vt/1b/1",
           "fingerprint": "34dae740a7c5ff67335504a5f97e2bd81db8a24826b7539c89cb2b9d0edaa7e2",
           "core": "c1",
-          "interpretation": "ぶつかる前に進路を変える",
+          "interpretation": "進路を変えて衝撃を受けずに済む",
           "gloss": "回避する",
           "status": "verified"
         },
@@ -448,7 +430,7 @@
         {
           "key": "mw/1/vt/2/1",
           "fingerprint": "5b4fcf52b5783dab5190e9aab2dad8f51ac3c49cad1e4a69d7a4c8266475e25f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "契約が持つ法的な力を取り去る",
           "gloss": "取り消す",
           "status": "verified"

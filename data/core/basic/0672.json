@@ -636,7 +636,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "笑いを誘う",
+          "image": "いつもとずれたおかしさ",
           "origin": {
             "parts": [
               {
@@ -650,25 +650,7 @@
             ],
             "meaning": "楽しませる"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "どこか普通と違う",
-          "origin": {
-            "parts": [
-              {
-                "form": "fun",
-                "meaning": "楽しみ"
-              },
-              {
-                "form": "-y",
-                "meaning": "性質を持つ"
-              }
-            ],
-            "meaning": "楽しませる"
-          },
-          "bridge": ""
+          "bridge": "ずれが楽しく感じられれば笑いに、不自然に感じられれば違和感や疑いにつながる。"
         }
       ],
       "examples": [
@@ -684,14 +666,14 @@
           "key": "mw/1/adjective/1b/1",
           "fingerprint": "2f6fe0e35638fa0241233d16e341748f0c00b197bc3561e5226adfa5a0bd5784",
           "core": "c1",
-          "interpretation": "人を笑わせようと振る舞う",
+          "interpretation": "わざと普段と違う動きで笑わせる",
           "gloss": "おどける",
           "status": "verified"
         },
         {
           "key": "mw/1/adjective/2a/1",
           "fingerprint": "af893e9aa499090098be0aecb9e5614a38c9239cf5458f1af06af6a8b24ea69c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "普段と違い違和感を覚える",
           "gloss": "変な",
           "status": "verified"
@@ -699,7 +681,7 @@
         {
           "key": "mw/1/adjective/2b/1",
           "fingerprint": "4e3e18ba55dab03014e9fd11fd7677eff697446bb445ffaba4afe56245cf2da9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "体の調子がいつもと違う",
           "gloss": "気分が悪い",
           "status": "verified"
@@ -707,7 +689,7 @@
         {
           "key": "mw/1/adjective/3/1",
           "fingerprint": "2d1d8f171b2d456e9e1d2d5fbc9bf92d6c507ab788a0f7fd67769ae2404494e2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "様子が不自然で不正を疑わせる",
           "gloss": "怪しい",
           "status": "verified"
@@ -716,7 +698,7 @@
           "key": "mw/2/noun/1/1",
           "fingerprint": "a23ea06bc340523445c5423918ef2b8fc686408a9526c56fb061247f9362df65",
           "core": "c1",
-          "interpretation": "笑いを狙って放つ一言",
+          "interpretation": "意外な一言で笑いを誘う",
           "gloss": "冗談",
           "status": "verified"
         },
@@ -731,7 +713,7 @@
         {
           "key": "extra/it's funny how",
           "fingerprint": "891cc39e50561d80df756cd7d50b89b290efb2ef72931c8befdeed2ed88e4d4c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "予想外のつながりに驚く",
           "gloss": "不思議だ",
           "status": "verified"
@@ -757,7 +739,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "一切の留保なく",
+          "image": "ほかの条件に左右されずに",
           "origin": {
             "parts": [
               {
@@ -771,25 +753,7 @@
             ],
             "meaning": "条件を付けずに"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "絶対値をとって",
-          "origin": {
-            "parts": [
-              {
-                "form": "absolute",
-                "meaning": "制限のない"
-              },
-              {
-                "form": "-ly",
-                "meaning": "様子"
-              }
-            ],
-            "meaning": "条件を付けずに"
-          },
-          "bridge": ""
+          "bridge": "日常では何の留保も付けないこと。級数では、正負の打ち消しに頼らず、各項の絶対値を足しても収束することを表す。"
         }
       ],
       "examples": [
@@ -828,8 +792,8 @@
         {
           "key": "mw/1/adverb/3/1",
           "fingerprint": "e6dbfea62d28cc58bcd3a3fba1d3754ac4a97dca762ef5efda769c3a563900e6",
-          "core": "c2",
-          "interpretation": "各項の絶対値を足しても収束する",
+          "core": "c1",
+          "interpretation": "正負の相殺に頼らなくても収束する",
           "gloss": "絶対収束する",
           "status": "verified"
         },

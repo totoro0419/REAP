@@ -417,7 +417,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "何倍にもする",
+          "image": "いくつも重ねる",
           "origin": {
             "parts": [
               {
@@ -429,45 +429,10 @@
                 "meaning": "折る"
               }
             ],
-            "meaning": "幾重にも折る"
+            "meaning": "幾重にも折る",
+            "detail": "multiple（複数の）。-ly（～の仕方で）。multi-（多数の）。ply（層）。"
           },
-          "bridge": "重ねた分だけ数が増える。数学では分数や負の数を掛ける場合にも使う。"
-        },
-        {
-          "id": "c2",
-          "image": "いくつもの点で",
-          "origin": {
-            "meaning": "複数の仕方で",
-            "parts": [
-              {
-                "form": "multiple",
-                "meaning": "複数の"
-              },
-              {
-                "form": "-ly",
-                "meaning": "～の仕方で"
-              }
-            ]
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "何層も重なる",
-          "origin": {
-            "meaning": "多くの層から成る",
-            "parts": [
-              {
-                "form": "multi-",
-                "meaning": "多数の"
-              },
-              {
-                "form": "ply",
-                "meaning": "層"
-              }
-            ]
-          },
-          "bridge": ""
+          "bridge": "同じ量を重ねれば何倍にもなる。掛け算は分数や負の数にも使う。別の語の作り方でも、複数の要因や層が重なる点は共通。"
         }
       ],
       "examples": [
@@ -483,7 +448,7 @@
           "key": "mw/1/vt/2a/1",
           "fingerprint": "c868b6ba43e8f62d3c2cba87478f0f916eb8bace2c306b2c8f3acabff6bfe9b7",
           "core": "c1",
-          "interpretation": "ある数を指定した倍数にする",
+          "interpretation": "もとの数に指定された倍率をかける",
           "gloss": "掛ける",
           "status": "verified"
         },
@@ -491,7 +456,7 @@
           "key": "mw/1/vt/2b/1",
           "fingerprint": "48d9ac8d67d61065c1d200ed85013f0a521261135c6e34381e82de001a3a1a0c",
           "core": "c1",
-          "interpretation": "元の数を指定した倍数にする",
+          "interpretation": "もとの数の何倍かを求める",
           "gloss": "掛ける",
           "status": "verified"
         },
@@ -522,7 +487,7 @@
         {
           "key": "mw/2/adverb/—/1",
           "fingerprint": "6862c3c1922eb915c3b7fd6e80eaac5a829d0d05e3e27df3bb1c6ca85456ad72",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "複数の要因が重なって作用する",
           "gloss": "複合的に",
           "status": "verified",
@@ -531,7 +496,7 @@
         {
           "key": "mw/3/adjective/—/1",
           "fingerprint": "d931b71bde0fc447087e71ab338ea367d79b214eb0274392cb5758a1f8ed7e52",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "何枚もの層を重ねた",
           "gloss": "多層の",
           "status": "verified",

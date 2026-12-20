@@ -321,7 +321,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "差し支えないと認める",
+          "image": "受け入れる余地をあける",
           "origin": {
             "parts": [
               {
@@ -334,28 +334,9 @@
               }
             ],
             "meaning": "よいと認める",
-            "detail": "よいと認める（allaudare）"
+            "detail": "よいと認める（allaudare）。割り当てる（allocare）。locare（置く）。"
           },
-          "bridge": "認める語と割り当てる語が古仏語で合流。"
-        },
-        {
-          "id": "c2",
-          "image": "必要な分を見込んでおく",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 ad-（al-）",
-                "meaning": "〜に"
-              },
-              {
-                "form": "locare",
-                "meaning": "置く"
-              }
-            ],
-            "meaning": "割り当てる",
-            "detail": "割り当てる（allocare）"
-          },
-          "bridge": "全体から必要な時間や金額を取り分ける。"
+          "bridge": "認める語と割り当てる語が古仏語で合流。行動を妨げずにおくことも、必要な分を取り分けることも、余地を残す感覚で捉える。"
         }
       ],
       "examples": [
@@ -371,23 +352,23 @@
           "key": "mw/1/vt/1b/1",
           "fingerprint": "8e32c28e5c1138605d619e4b22a223923ebbc710aabcecad54135c38d256767d",
           "core": "c1",
-          "interpretation": "相手の得点を防ぎきれない",
+          "interpretation": "相手に得点の余地を与える",
           "gloss": "得点を許す",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/2a/1",
           "fingerprint": "e7fc336e1f677e08515f164a8bcf6f084928a3cd19c6aa3f729ae000829edd0c",
-          "core": "c2",
-          "interpretation": "必要な時間を先に確保する",
+          "core": "c1",
+          "interpretation": "必要な時間の分だけ予定を空ける",
           "gloss": "見ておく",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/2b/1",
           "fingerprint": "fc427e303535134173d6bcaf8a8749482c8da77dc7e76fcd8b78583115ad1e97",
-          "core": "c2",
-          "interpretation": "事情に応じて代金から差し引く",
+          "core": "c1",
+          "interpretation": "事情を認めてその分を代金から引く",
           "gloss": "値引きする",
           "status": "verified"
         },
@@ -418,7 +399,7 @@
         {
           "key": "mw/1/vi/2/1",
           "fingerprint": "2b92830a930d25568f2d982ab37542ca7fb316c66e355bcf7aa93b26fa672327",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "影響を見越して余裕を取る",
           "gloss": "考慮に入れる",
           "status": "verified"
@@ -426,8 +407,8 @@
         {
           "key": "mw/1/vi/3/1",
           "fingerprint": "bbbbdba6077fa31d19f301460040d3cabf1b207c0962712613eac2129d77af16",
-          "core": "c2",
-          "interpretation": "条件が行動を可能にする",
+          "core": "c1",
+          "interpretation": "時間に行動できる余裕がある",
           "gloss": "時間が許す",
           "status": "verified"
         },
@@ -580,15 +561,12 @@
               {
                 "form": "古英語 grund",
                 "meaning": "底・土台・地表"
-              },
-              {
-                "form": "中英語にさかのぼる grounds",
-                "meaning": "沈殿物"
               }
             ],
-            "meaning": "下にあって支える面"
+            "meaning": "下にあって支える面",
+            "detail": "液体の底に残るもの。grind の過去形に由来する可能性がある。中英語にさかのぼる grounds（沈殿物）。"
           },
-          "bridge": "活動の場や考えを支える根拠も土台。液体のかすは底にたまるものとして捉える。"
+          "bridge": "活動の場や考えを支える根拠も土台。かすは底に残るものと見る。grindの過去形と結ぶ説もある。"
         },
         {
           "id": "c2",

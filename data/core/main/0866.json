@@ -147,7 +147,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "束縛から外へ出す",
+          "image": "手元から外へ送り出す",
           "origin": {
             "parts": [
               {
@@ -159,23 +159,10 @@
                 "meaning": "自由にする"
               }
             ],
-            "meaning": "解放する"
+            "meaning": "解放する",
+            "detail": "古フランス語 delivrer（手放す、品物を引き渡す）。"
           },
-          "bridge": "出産では目的語が母か子かで視点が変わる。"
-        },
-        {
-          "id": "c2",
-          "image": "相手や目的地まで届け切る",
-          "origin": {
-            "parts": [
-              {
-                "form": "古フランス語 delivrer",
-                "meaning": "手放す、品物を引き渡す"
-              }
-            ],
-            "meaning": "自分の手から相手に渡す"
-          },
-          "bridge": ""
+          "bridge": "束縛から外に出せば解放、相手のもとへ出せば配達。出産では目的語が母か子かで視点が変わる。"
         }
       ],
       "examples": [
@@ -190,7 +177,7 @@
         {
           "key": "mw/1/vt/2a/1",
           "fingerprint": "c9dce9dd30b275cd60ca696ec4e66c6c64f56e1ce513f58772f2ce43c7da79ea",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "注文の品を目的地まで運ぶ",
           "gloss": "配達する",
           "status": "verified"
@@ -198,7 +185,7 @@
         {
           "key": "mw/1/vt/2b/1",
           "fingerprint": "21a04ea5dad21f56902dce08f198e083f26e687cd91d9095e4d4fc1e27ac98a7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "intoで相手の管理下に移す",
           "gloss": "引き渡す",
           "status": "verified"
@@ -206,7 +193,7 @@
         {
           "key": "mw/1/vt/2c/1",
           "fingerprint": "407981636a56fc45387433a15a63162503de4b68c88c65ffe973c9cb5fe35b19",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "情報を端末まで送り届ける",
           "gloss": "配信する",
           "status": "verified"
@@ -246,7 +233,7 @@
         {
           "key": "mw/1/vt/4/1",
           "fingerprint": "78fc0444a25abbdf76c24718d05a1e7b73685291006279ddb404e8112020ff41",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "聴衆に向かって言葉を届ける",
           "gloss": "スピーチをした",
           "status": "verified"
@@ -254,7 +241,7 @@
         {
           "key": "mw/1/vt/5/1",
           "fingerprint": "88592230c6fb68c722a9d36c1c25e57c41746a7bb84c41117d994816d5f2c84c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "狙った所へ球を送り込む",
           "gloss": "投げ込む",
           "status": "verified"
@@ -262,23 +249,23 @@
         {
           "key": "mw/1/vt/6a/1",
           "fingerprint": "145353a34027570012394d6e92d440fe5fda82f926ac1a0b3f09401ab4a1f7a2",
-          "core": "c2",
-          "interpretation": "票を集め候補者に結びつける",
+          "core": "c1",
+          "interpretation": "集めた票を候補者のもとに届ける",
           "gloss": "票をまとめる",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/6b/1",
           "fingerprint": "de9f51d2dc390635fe71e8df8a49ef27565c967e24d4d3eb3f18c5889e467423",
-          "core": "c2",
-          "interpretation": "期待される画像を実際に生む",
+          "core": "c1",
+          "interpretation": "求められた画像を作って送り出す",
           "gloss": "生み出す",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/—/1",
           "fingerprint": "701cf214c6dea844a41b178117d340f1f979d3929d13d81bcb25d3ac19d7e039",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "言ったことを結果にまでつなげる",
           "gloss": "結果を出す",
           "status": "verified"
@@ -286,8 +273,8 @@
         {
           "key": "extra/deliver on a promise",
           "fingerprint": "75d2634ba8a168819e156aa2e97355de6341f2f556af1dcda804d4b1866c5c19",
-          "core": "c2",
-          "interpretation": "onの後の約束を実現する",
+          "core": "c1",
+          "interpretation": "約束した成果を相手に届ける",
           "gloss": "約束を果たす",
           "status": "verified"
         }

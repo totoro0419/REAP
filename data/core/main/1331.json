@@ -18,13 +18,10 @@
               {
                 "form": "古英語 feccan",
                 "meaning": "持ってくる・得る"
-              },
-              {
-                "form": "古英語 fetian",
-                "meaning": "近くへ持ってくる"
               }
             ],
-            "meaning": "取りに行って持ってくる"
+            "meaning": "取りに行って持ってくる",
+            "detail": "古英語 fetian（近くへ持ってくる）。"
           },
           "bridge": "自分で行って持ち帰れば物が手元に届く。自分の方が遠くの目的地に届く場合もある。"
         },
@@ -312,7 +309,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "対価を払って手に入れる",
+          "image": "代償を払って手にする",
           "origin": {
             "parts": [
               {
@@ -324,23 +321,10 @@
                 "meaning": "追う"
               }
             ],
-            "meaning": "追い求めて手に入れる"
+            "meaning": "追い求めて手に入れる",
+            "detail": "古フランス語 porchaz（獲得・努力）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "力をかけられる足がかり",
-          "origin": {
-            "parts": [
-              {
-                "form": "古フランス語 porchaz",
-                "meaning": "獲得・努力"
-              }
-            ],
-            "meaning": "力を使うための有利な位置の確保"
-          },
-          "bridge": "力を伝えるための足掛かりを得る。"
+          "bridge": "金や労力をかけて得るのは物だけではない。力を伝えるのに有利な足場を手にすることもある。"
         }
       ],
       "examples": [
@@ -395,15 +379,15 @@
         {
           "key": "mw/2/noun/3a(1)/1",
           "fingerprint": "447dd58c8f8df68dda0805241ceba3150c06d1dc0503b305f140adda8d47159a",
-          "core": "c2",
-          "interpretation": "踏ん張るための支え",
+          "core": "c1",
+          "interpretation": "踏ん張るために確保した支え",
           "gloss": "足がかり",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/3a(2)/1",
           "fingerprint": "612d8fe3ce6b7f65e059a31a0fdff457d11fdc07efb2fcd4b9d33035617f7685",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "支持を足場に人を動かす力",
           "gloss": "政治的な影響力",
           "status": "verified"
@@ -411,8 +395,8 @@
         {
           "key": "mw/2/noun/3b(1)/1",
           "fingerprint": "7a14cf9d13d8c245732aa6f580c09c673ef486f0e1d83773ccb7fc6979102445",
-          "core": "c2",
-          "interpretation": "力をより有効に伝える支え",
+          "core": "c1",
+          "interpretation": "支点を得て力がよく伝わること",
           "gloss": "てこの利き",
           "status": "verified"
         },

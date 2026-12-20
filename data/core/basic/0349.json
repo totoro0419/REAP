@@ -12,21 +12,21 @@
       "cores": [
         {
           "id": "c1",
-          "image": "命や勢いが尽きる",
+          "image": "命を支える力が尽きる",
           "origin": {
             "parts": [
               {
                 "form": "中英語 dien",
-                "meaning": "命を終える"
+                "meaning": "命を終える、死ぬ"
               }
             ],
             "meaning": "命を終える"
           },
-          "bridge": ""
+          "bridge": "命や活動の終わりを思い浮かべる。感情も、もう耐えられないほどだと大げさに表せる。"
         },
         {
           "id": "c2",
-          "image": "さいころ一個",
+          "image": "決まった形を刻んだ道具",
           "origin": {
             "parts": [
               {
@@ -36,35 +36,7 @@
             ],
             "meaning": "さいころ"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "形を写す型",
-          "origin": {
-            "parts": [
-              {
-                "form": "古仏語 de",
-                "meaning": "さいころ"
-              }
-            ],
-            "meaning": "さいころ"
-          },
-          "bridge": "さいころからの派生経緯には諸説ある。"
-        },
-        {
-          "id": "c4",
-          "image": "極端な感情にたとえる",
-          "origin": {
-            "parts": [
-              {
-                "form": "中英語 dien",
-                "meaning": "死ぬ"
-              }
-            ],
-            "meaning": "死ぬ"
-          },
-          "bridge": ""
+          "bridge": "面に目のあるさいころと、決まった形を写す型。派生の経緯には諸説がある。"
         }
       ],
       "examples": [
@@ -95,7 +67,7 @@
         {
           "key": "mw/1/vi/3a/1",
           "fingerprint": "8c669c25149b00a8fb8d55aa71027f0e368fcb9112748ec1e5394eb1ff843768",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "疲労が限界だと大げさに言う",
           "gloss": "死ぬほど疲れる",
           "status": "verified"
@@ -103,15 +75,15 @@
         {
           "key": "mw/1/vi/3b/1",
           "fingerprint": "08a4a3cc6a65bccf4153730fa6f393b5672a687704fe3ee3c922244611d9201e",
-          "core": "c4",
-          "interpretation": "抑えきれないほど強く望む",
+          "core": "c1",
+          "interpretation": "知りたくて耐えられないほどと誇張",
           "gloss": "知りたくてたまらない",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/3c/1",
           "fingerprint": "55c535cefcac91d2154a8685b751b4ba0e2f396806a2dc804de3868876c6a399",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "耐え難い感情の強さを誇張する",
           "gloss": "死ぬほど恥ずかしい",
           "status": "verified"
@@ -144,14 +116,14 @@
           "key": "mw/2/noun/1/1",
           "fingerprint": "95a9565a4cf4ddeefcd37161f268c105474ccff71cf4e432307e6a39228a8d90",
           "core": "c2",
-          "interpretation": "転がして一つの面を出す立方体",
+          "interpretation": "面に刻んだ目を転がして出す道具",
           "gloss": "さいころ",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/3a(1)/1",
           "fingerprint": "896c46f2f5de52180ddd38be11138485bec80101d956322cdb24e29d9e75d9a2",
-          "core": "c3",
+          "core": "c2",
           "interpretation": "上下で材料を挟む型の一方",
           "gloss": "下型",
           "status": "verified"
@@ -159,7 +131,7 @@
         {
           "key": "mw/2/noun/3a(2)/1",
           "fingerprint": "17838791147b0c0e2aff56f80f504e286566f2382427158a989a555c2c1c7d60",
-          "core": "c3",
+          "core": "c2",
           "interpretation": "同じ輪郭を繰り返し抜き取る道具",
           "gloss": "抜き型",
           "status": "verified"
@@ -167,7 +139,7 @@
         {
           "key": "mw/2/noun/3c/1",
           "fingerprint": "45b385fdac5c12730da39dbe9dfc38e64482da7b46c797b00f94510cad6e322b",
-          "core": "c3",
+          "core": "c2",
           "interpretation": "液体を固めて形を与える器",
           "gloss": "鋳型",
           "status": "verified"
@@ -175,7 +147,7 @@
         {
           "key": "mw/2/noun/3d/1",
           "fingerprint": "03bf8ee09f1a936bbcc3456bcef5b4e51f2d5b8a11c8c481c376c14bb4244f79",
-          "core": "c3",
+          "core": "c2",
           "interpretation": "穴に通して断面を整える道具",
           "gloss": "引き抜き型",
           "status": "verified"
@@ -239,8 +211,8 @@
         {
           "key": "extra/be dying for",
           "fingerprint": "ea5a375c4e9b0bc4465ca8be090659b6cb0769b973ba58714dc7ba351005dd78",
-          "core": "c4",
-          "interpretation": "強い欲求の対象をforで示す",
+          "core": "c1",
+          "interpretation": "死ぬほど欲しいものをforで示す",
           "gloss": "〜が欲しくてたまらない",
           "status": "verified"
         },
@@ -255,7 +227,7 @@
         {
           "key": "extra/to die for",
           "fingerprint": "afe5e64dbd70c17c6cbca9d0e672b909562a4319923f412ba63f0372b598662c",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "命を懸けるほどの価値があると強める",
           "gloss": "最高の",
           "status": "verified"

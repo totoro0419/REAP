@@ -87,7 +87,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "つながりを断って後に残す",
+          "image": "見捨てて後に残す",
           "origin": {
             "parts": [
               {
@@ -101,7 +101,7 @@
             ],
             "meaning": "結びつきを解いて見捨てる"
           },
-          "bridge": "人が去った後に無人の土地が残る。"
+          "bridge": "人が去った後の無人の場所を思い描く。水や必要なものに乏しい場所も、そんな荒れ地に重ねる。"
         },
         {
           "id": "c2",
@@ -123,7 +123,7 @@
           "key": "mw/1/noun/1/1",
           "fingerprint": "28fa93b6cc8e7356922a501341f097ac1f1c53d28af46c4c946d079cacbc1a1e",
           "core": "c1",
-          "interpretation": "雨に恵まれず植物の少ない土地",
+          "interpretation": "見捨てられたように草木の乏しい土地",
           "gloss": "砂漠",
           "status": "verified"
         },
@@ -211,7 +211,7 @@
           "key": "extra/food desert",
           "fingerprint": "0d2bcd23183e730f434919c97cdc56b3d1006937a08056793ff743a995d76a61",
           "core": "c1",
-          "interpretation": "食品を売る店が乏しい地域",
+          "interpretation": "砂漠のように食品店の乏しい地域",
           "gloss": "食料品の入手が難しい地域",
           "status": "verified"
         }
@@ -410,7 +410,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "じっとり残る湿り気",
+          "image": "勢いを鈍らせる湿り気",
           "origin": {
             "parts": [
               {
@@ -418,23 +418,10 @@
                 "meaning": "蒸気、もや"
               }
             ],
-            "meaning": "空気中に漂う蒸気"
+            "meaning": "空気中に漂う蒸気",
+            "detail": "中英語 damp（鉱山の有害な気体）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "勢いを抑え込む",
-          "origin": {
-            "parts": [
-              {
-                "form": "中英語 damp",
-                "meaning": "鉱山の有害な気体"
-              }
-            ],
-            "meaning": "息を詰まらせる気体"
-          },
-          "bridge": "息を詰まらせる古義から勢いの衰えへ。"
+          "bridge": "湿った薪は火がつきにくい。湿り気が残る状態と勢いが弱る様子を重ねて捉える。古くは息を詰まらせる気体も指した。"
         }
       ],
       "examples": [
@@ -457,8 +444,8 @@
         {
           "key": "mw/1/adjective/2b/1",
           "fingerprint": "7ffa084bf425e676bc508aac555d449c0065cb6739d5e27c7b7eb61882ed3080",
-          "core": "c2",
-          "interpretation": "場の活気が失われた",
+          "core": "c1",
+          "interpretation": "場の空気が湿ったように活気を失う",
           "gloss": "沈んだ",
           "status": "verified"
         },
@@ -473,7 +460,7 @@
         {
           "key": "mw/2/noun/3a/1",
           "fingerprint": "675096fbdf790c4c85203d0b3aa308e07ab5413509ff2510ba90e5200b61e761",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "祝いの勢いをそぐ知らせ",
           "gloss": "水を差すもの",
           "status": "verified"
@@ -489,23 +476,23 @@
         {
           "key": "mw/3/vt/2a/1",
           "fingerprint": "f6be87e407fbb15f87395e99ef3e901cbb0aaf8bb7ba13b548347700ec71fb5f",
-          "core": "c2",
-          "interpretation": "高い値段が熱意を冷ます",
+          "core": "c1",
+          "interpretation": "高い値段が熱意に水を差す",
           "gloss": "そぐ",
           "status": "verified"
         },
         {
           "key": "mw/3/vt/2b/1",
           "fingerprint": "f16ea882ba0979aed790fedb84e578b69349df42b9d6287c7b0ee85166c704bf",
-          "core": "c2",
-          "interpretation": "弦の揺れを手で弱める",
+          "core": "c1",
+          "interpretation": "弦に手を触れて振動の勢いを弱める",
           "gloss": "振動を抑える",
           "status": "verified"
         },
         {
           "key": "mw/3/vi/—/1",
           "fingerprint": "6c02f8d571948e93b657f9e58c7eae0442da8da19db88f80a76c6894e38116a8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "outで揺れが弱まり消える",
           "gloss": "減衰して消える",
           "status": "verified"
@@ -513,7 +500,7 @@
         {
           "key": "extra/put a damper on",
           "fingerprint": "a12314ac53d299004fac54a46df23229f09531723762f5f96422b4168e8c47f2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "計画の弾みを失わせる",
           "gloss": "水を差す",
           "status": "verified"
@@ -630,7 +617,7 @@
           "key": "mw/3/combining form/2b/1",
           "fingerprint": "2fe8007e6878eb927937215ea009476ccf3533812ebbabb0840f85d4397548f8",
           "core": "c2",
-          "interpretation": "他人の思いを離れて感じ取れる人",
+          "interpretation": "遠くの人の思いを感じ取れるとされる人",
           "gloss": "テレパシー能力者",
           "status": "verified"
         },

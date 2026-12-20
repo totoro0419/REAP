@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "狙った一点をつつき取る",
+          "image": "狙いを絞って先でつつく",
           "origin": {
             "parts": [
               {
@@ -550,25 +550,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "生きて動くもの",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 anima",
-                "meaning": "息・命"
-              },
-              {
-                "form": "-alis",
-                "meaning": "〜を持つ"
-              }
-            ],
-            "meaning": "息をする生き物"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "その種の存在",
+          "image": "本能で動く生き物",
           "origin": {
             "parts": [
               {
@@ -637,15 +619,15 @@
         {
           "key": "mw/1/noun/4/1",
           "fingerprint": "885d6c1b31869328d88dbca0ba3e1a43e1177cae2a852edbc8b7809d6ba9b75a",
-          "core": "c2",
-          "interpretation": "特定の活動を生きがいとする人",
+          "core": "c1",
+          "interpretation": "政治の場で本領を発揮する生き物にたとえる",
           "gloss": "生粋の政治好き",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/5/1",
           "fingerprint": "035a0bb393d33cb6ef184642cd993f7e609ae6039c1facbfc2f383f4141d5086",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "生き物の種類の違いを物事に重ねる",
           "gloss": "別物",
           "status": "verified"
@@ -653,7 +635,7 @@
         {
           "key": "mw/1/noun/5.also/1",
           "fingerprint": "535dfd50b9b809b516d648a132642278d9ed5f63ae9a91e12ca86bf44df6aa26",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "想像上の生き物にたとえた存在",
           "gloss": "存在",
           "status": "verified"
@@ -685,8 +667,8 @@
         {
           "key": "extra/no such animal",
           "fingerprint": "898cda843053c8bd0a56054b9d8c04ce7501ab40bbfbc894e250d8118e97222d",
-          "core": "c2",
-          "interpretation": "その種のものの存在自体を否定する",
+          "core": "c1",
+          "interpretation": "そんな種類の生き物はいないと見る",
           "gloss": "そんなもの",
           "status": "verified"
         },

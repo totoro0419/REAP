@@ -178,7 +178,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "まとまりが崩れる",
+          "image": "まとまりが細かく崩れる",
           "origin": {
             "parts": [
               {
@@ -192,25 +192,7 @@
             ],
             "meaning": "壊れて崩れ落ちる"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "足を刻む速い踊り",
-          "origin": {
-            "parts": [
-              {
-                "form": "break",
-                "meaning": "壊れる"
-              },
-              {
-                "form": "down",
-                "meaning": "下へ"
-              }
-            ],
-            "meaning": "break downからできた名詞"
-          },
-          "bridge": "踊りの名から、その足運びに合わせる曲も指す。"
+          "bridge": "つながりが崩れると機能が止まり、全体をばらせば内訳が見える。踊りは細かく刻む足の動きに重ねる。"
         }
       ],
       "examples": [
@@ -218,7 +200,7 @@
           "key": "mw/1/noun/1a/1",
           "fingerprint": "4d3cf1130a9510843f8d6056254f1ae82f5d4cef581fe15cd8d69f716e0bad0b",
           "core": "c1",
-          "interpretation": "部品が働かず車が動かなくなる",
+          "interpretation": "部品の連動が崩れ車が止まる",
           "gloss": "故障",
           "status": "verified"
         },
@@ -226,7 +208,7 @@
           "key": "mw/1/noun/1b/1",
           "fingerprint": "bbfc86ad0561f1fed6bd6a7bb783b3e7cb15f90ec4f581b3b064b1f416660eb5",
           "core": "c1",
-          "interpretation": "話し合いが続かなくなる",
+          "interpretation": "話し合いの流れが途切れる",
           "gloss": "決裂",
           "status": "verified"
         },
@@ -265,16 +247,16 @@
         {
           "key": "mw/1/noun/2/1",
           "fingerprint": "126771a686670abd88534e56c503540dd25169e8f088ec20bd06f4a00e76fd8b",
-          "core": "c2",
-          "interpretation": "足を細かく動かす軽快な踊り",
+          "core": "c1",
+          "interpretation": "一連の動きを細かい足踏みに刻む踊り",
           "gloss": "ブレイクダウン",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/2.also/1",
           "fingerprint": "b45f8c178e72ca53afabe5eaf02be206478e13ed2eaee3c7a3fbe9592fe9223d",
-          "core": "c2",
-          "interpretation": "速い足運びに合わせた曲",
+          "core": "c1",
+          "interpretation": "細かな足の刻みに合わせた曲",
           "gloss": "舞踊曲",
           "status": "verified"
         },

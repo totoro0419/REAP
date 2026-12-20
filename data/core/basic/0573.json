@@ -12,31 +12,17 @@
       "cores": [
         {
           "id": "c1",
-          "image": "特徴の出るやり方",
+          "image": "筆先に表れるその人らしさ",
           "origin": {
             "parts": [
               {
                 "form": "ラテン語 stilus",
-                "meaning": "筆記用の尖筆・書き方"
+                "meaning": "筆記用の尖筆・書き方、杭・尖筆"
               }
             ],
             "meaning": "筆記用の尖筆・書き方"
           },
-          "bridge": "書く道具から筆づかい、さらに表現や行動の仕方へ。"
-        },
-        {
-          "id": "c2",
-          "image": "細長くとがった物",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 stilus",
-                "meaning": "杭・尖筆"
-              }
-            ],
-            "meaning": "杭・尖筆"
-          },
-          "bridge": ""
+          "bridge": "尖筆の細い形は花柱に、筆づかいに表れる癖は人や時代に特有のやり方に重なる。"
         }
       ],
       "examples": [
@@ -115,7 +101,7 @@
         {
           "key": "mw/1/noun/5a/1",
           "fingerprint": "db819a53a7474cda5e9cf3293cdb67f329060dc5c72e8cb45b07e05faa4e5d35",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "板に文字を刻む細い道具",
           "gloss": "尖筆",
           "status": "verified"
@@ -123,8 +109,8 @@
         {
           "key": "mw/1/noun/5c/1",
           "fingerprint": "479f3cf06c1c1e1d022a5df087b971443aca3c077ea4c8f7db7f6c7043f04c3d",
-          "core": "c2",
-          "interpretation": "雌しべの柱のように細い部分",
+          "core": "c1",
+          "interpretation": "尖筆のように細く伸びた雌しべの一部",
           "gloss": "花柱",
           "status": "verified"
         },
@@ -132,7 +118,7 @@
           "key": "mw/1/noun/6/1",
           "fingerprint": "537f2b0775f646ef72ce2c6a4d3d5ad374bf7e55478ebb54693bf52e9ce6a454",
           "core": "c1",
-          "interpretation": "身分に合わせた呼び方",
+          "interpretation": "身分にふさわしい呼び方の型",
           "gloss": "敬称",
           "status": "verified"
         },
@@ -180,7 +166,7 @@
           "key": "mw/2/vt/2/1",
           "fingerprint": "54b6876cfd42c1717de85454e1cb2ae45a7142f4dd94d344ed506fbcaa2c7408",
           "core": "c1",
-          "interpretation": "自分に特定の呼び名を与える",
+          "interpretation": "自分を特定の呼び方で表す",
           "gloss": "自称する",
           "status": "verified"
         },
@@ -219,13 +205,10 @@
               {
                 "form": "古英語 ceald",
                 "meaning": "温度の低い"
-              },
-              {
-                "form": "cold",
-                "meaning": "寒さ、完全に・突然に"
               }
             ],
-            "meaning": "温度の低い"
+            "meaning": "温度の低い",
+            "detail": "cold（寒さ、完全に・突然に）。"
           },
           "bridge": "体だけでなく親しみや勢いにも熱を感じられる。すっかり冷え切った感覚で完全さも強める。かぜは寒気と結びつく病名。"
         }
@@ -307,7 +290,7 @@
           "key": "mw/1/adjective/2c/1",
           "fingerprint": "c6834bdd922461248240e66625988ecb620dc53ab82f0707004a1f96fec8a570",
           "core": "c1",
-          "interpretation": "準備で頭を温めずとも答えられる",
+          "interpretation": "よどみなく言えるほど覚え切る",
           "gloss": "完璧に",
           "status": "verified"
         },

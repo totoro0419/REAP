@@ -199,7 +199,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "正しい基準に合う",
+          "image": "基準にぴたりと合う",
           "origin": {
             "parts": [
               {
@@ -211,23 +211,10 @@
                 "meaning": "形容詞を作る"
               }
             ],
-            "meaning": "法や道理にかなう"
+            "meaning": "法や道理にかなう",
+            "detail": "古仏語 juste（正しい、適切な）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "過不足なくそこに合う",
-          "origin": {
-            "parts": [
-              {
-                "form": "古仏語 juste",
-                "meaning": "正しい、適切な"
-              }
-            ],
-            "meaning": "正確に、ちょうど"
-          },
-          "bridge": "基準に合うことから、一点への限定や強調へ。"
+          "bridge": "道理に合えば公正。時刻や位置にぴったり合えば、そこに限られ、少しも余分がない。"
         }
       ],
       "examples": [
@@ -274,7 +261,7 @@
         {
           "key": "mw/2/adverb/1a/1",
           "fingerprint": "8f7bdf87e094ce97db195ec7f9c0806918985e36184e505bd58ca791fcc0db17",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "行動の直前に時点が重なる",
           "gloss": "まさに",
           "status": "verified"
@@ -282,7 +269,7 @@
         {
           "key": "mw/2/adverb/1b/1",
           "fingerprint": "8ea57d8673319a91072702818f01415a5b6ac31bc9a38912d48d38754da90fe6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "現在との時間差がごく小さい",
           "gloss": "たった今",
           "status": "verified"
@@ -290,7 +277,7 @@
         {
           "key": "mw/2/adverb/2a/1",
           "fingerprint": "50585fddd5138ce3f035b281833cb6a141dd3eb99543d6b6f64a14fd4c1c09fa",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "必要な高さをほんの少し上回る",
           "gloss": "ぎりぎり",
           "status": "verified"
@@ -298,7 +285,7 @@
         {
           "key": "mw/2/adverb/2b/1",
           "fingerprint": "28bfd74be98c151b371636988c180bdf607bf64d3ace6ecd589f43649a135fec",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "場所をすぐ近い一点に絞る",
           "gloss": "すぐ",
           "status": "verified"
@@ -306,23 +293,23 @@
         {
           "key": "mw/2/adverb/3a/1",
           "fingerprint": "ad29d0444f5489da4cf10c04be8c9a331a5dfbdc7e2fb94d2ed5bbb0356adfc8",
-          "core": "c2",
-          "interpretation": "それ以上の立場ではない",
+          "core": "c1",
+          "interpretation": "その立場に限りそれ以上ではない",
           "gloss": "ただの",
           "status": "verified"
         },
         {
           "key": "mw/2/adverb/3b/1",
           "fingerprint": "86b843b7e781365d22c9d2a54f441d423475a1748438b4a761b194c30d818d79",
-          "core": "c2",
-          "interpretation": "ほかに言いようがないほど強く感じる",
+          "core": "c1",
+          "interpretation": "まさにそうだと強く感じる",
           "gloss": "本当に",
           "status": "verified"
         },
         {
           "key": "mw/2/adverb/4/1",
           "fingerprint": "0134a4573e7c2b26fd969411f924ea864993c4b1a7acc85a9c15d350332ae68e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "可能性をわずかに残す",
           "gloss": "ひょっとすると",
           "status": "verified"
@@ -330,7 +317,7 @@
         {
           "key": "extra/just as ... as",
           "fingerprint": "37ab5474f9174db377593709b07d418e84de9c5b7cf518d73fc126ef2bb5edf0",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "二つの程度がぴったり並ぶ",
           "gloss": "全く同じくらい",
           "status": "verified"
@@ -338,7 +325,7 @@
         {
           "key": "extra/just as 時",
           "fingerprint": "70049f1f2fa1fc62db21348106866ba2f1f0c75c1707d54d8dc590b1355f4882",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "二つの出来事の時点が重なる",
           "gloss": "ちょうど～した時",
           "status": "verified"
@@ -346,7 +333,7 @@
         {
           "key": "extra/just as ... so ...",
           "fingerprint": "ede2f3e3a3f732f330fb770954dc7b8a18d639d8184ae9672656c89656ae619d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "二つの関係がぴたりと対応する",
           "gloss": "～と全く同じように",
           "status": "verified"
@@ -354,7 +341,7 @@
         {
           "key": "extra/just in case",
           "fingerprint": "27e0ffd0d9710608063498fdbc2c9cf2e77b2cf99e89c03e3d63fe192e9ef7ab",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "万一の場合だけに備える",
           "gloss": "念のため",
           "status": "verified"
@@ -362,7 +349,7 @@
         {
           "key": "extra/just in time",
           "fingerprint": "2dfb549eeddddf5d8c2814d2929a59dcf5e7dc8dc42aa2c51ac3f7c99e500924",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "必要な時刻にかろうじて収まる",
           "gloss": "ぎりぎり間に合って",
           "status": "verified"
@@ -370,7 +357,7 @@
         {
           "key": "extra/not just ... but ...",
           "fingerprint": "3bd90b7732c185a4e02f7ba862b3b1d9d55c2e0993a4ac9521fbc003cbce6460",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "対象を一つに絞ることを否定する",
           "gloss": "～だけでなく",
           "status": "verified"
@@ -378,7 +365,7 @@
         {
           "key": "extra/just about",
           "fingerprint": "96ba025307e660739c6d4ace23a9f37ff62461a43bb18db01442d44abfe8d0bd",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "目標にあと少しで届くほど",
           "gloss": "ほとんど",
           "status": "verified"
@@ -386,7 +373,7 @@
         {
           "key": "extra/just now 直前",
           "fingerprint": "a6f05cb63e409721b3ee103bf4adca85a2284716dd49f1c69b360ae283ee95f0",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "今からわずかにさかのぼる",
           "gloss": "ついさっき",
           "status": "verified"
@@ -394,7 +381,7 @@
         {
           "key": "extra/just now 現在",
           "fingerprint": "a0b32e1a742f8e5b2ebf1bd7b4b3f189a62ac3e833016e4a217d7046122a926d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "今この時点に限る",
           "gloss": "ちょうど今",
           "status": "verified"
@@ -402,15 +389,15 @@
         {
           "key": "extra/just yet",
           "fingerprint": "69a017821620fd70f662bd842bb127e73fa4e462d1dc808b7bcbd11b15f30b31",
-          "core": "c2",
-          "interpretation": "現時点ではまだ早い",
+          "core": "c1",
+          "interpretation": "今この時点ではまだ早い",
           "gloss": "今はまだ",
           "status": "verified"
         },
         {
           "key": "extra/just can't",
           "fingerprint": "1f41813bfec7449507125856dc6bbd48f9dceb5082025b63ae106a56ae7dbc24",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "どう試しても無理だと強調する",
           "gloss": "どうしても",
           "status": "verified"
@@ -418,7 +405,7 @@
         {
           "key": "extra/just the same",
           "fingerprint": "9321d3817990106fefd1458fd6e76498a424bb88a68b3bb00906f802ce0625de",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "事情が変わっても結果は同じ",
           "gloss": "それでも",
           "status": "verified"

@@ -255,7 +255,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "基準に沿う",
+          "image": "定規にぴたりと合う",
           "origin": {
             "parts": [
               {
@@ -269,25 +269,7 @@
             ],
             "meaning": "規準に沿った"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "直角に交わる",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 norma",
-                "meaning": "直角定規・規準"
-              },
-              {
-                "form": "-al",
-                "meaning": "〜に沿う"
-              }
-            ],
-            "meaning": "規準に沿った"
-          },
-          "bridge": ""
+          "bridge": "普段の状態を基準にすれば普通。幾何では直角定規を当てたときの垂直な向きを表す。"
         }
       ],
       "examples": [
@@ -350,16 +332,16 @@
         {
           "key": "mw/1/adjective/5/1",
           "fingerprint": "6380e9f9e5abc51ae1b9c127bc2d26e5d0a9dc64154854b2bd3e472f84a17006",
-          "core": "c2",
-          "interpretation": "面にまっすぐ向かう角度をなす",
+          "core": "c1",
+          "interpretation": "面に直角定規を当てた向き",
           "gloss": "垂直な",
           "status": "verified"
         },
         {
           "key": "mw/1/adjective/5.especially/1",
           "fingerprint": "529ae0297249fe31214bbf2974c7c89029bfee6ff04e8d1233354b9bf3176cc6",
-          "core": "c2",
-          "interpretation": "接する点で直角を作る",
+          "core": "c1",
+          "interpretation": "接点で直角定規の角に合う",
           "gloss": "直交する",
           "status": "verified"
         },
@@ -390,8 +372,8 @@
         {
           "key": "mw/2/noun/3a/1",
           "fingerprint": "3a6df537bf4170e8972819e81cb3d8630a46fb6bb0cbbaa774f1afe95d91f1a9",
-          "core": "c2",
-          "interpretation": "接線に直交する直線",
+          "core": "c1",
+          "interpretation": "接線と直角をなす向きに引いた線",
           "gloss": "法線",
           "status": "verified"
         },
