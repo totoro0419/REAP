@@ -1,0 +1,570 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:1331",
+      "headword": "fetch",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/fetch",
+        "https://www.merriam-webster.com/dictionary/fetch"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "離れたところから引き寄せる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 feccan",
+                "meaning": "持ってくる・得る"
+              }
+            ],
+            "meaning": "取りに行って持ってくる"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "進んで先まで届く",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 fetian",
+                "meaning": "近くへ持ってくる"
+              }
+            ],
+            "meaning": "運んで届ける"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c3",
+          "image": "生きている人の分身",
+          "origin": {
+            "parts": [
+              {
+                "form": "英語方言 fetch",
+                "meaning": "生きている人の幻影"
+              }
+            ],
+            "meaning": "本人そっくりの幻（語源不詳）"
+          },
+          "bridge": "伝承で本人とは別に現れる姿を指す名詞。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "93e5255625ea9c85f1b998be91c020d8e34d5ea14f5c78aa8f9cbdfbe1514104",
+          "core": "c1",
+          "interpretation": "離れた所に行き手元へ運ぶ",
+          "gloss": "取ってくる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "2d37d2b4274af1b381e8db12782e8fa5e6b17c28438f6931f3743e6af4c9d3e7",
+          "core": "c1",
+          "interpretation": "過去の記録から例を引き出す",
+          "gloss": "例を引く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "4f9e14de969cc42195fbfdfbbd7467dd3aa773587c6740e1affc0273a72636cc",
+          "core": "c1",
+          "interpretation": "音が人を窓辺に引き付ける",
+          "gloss": "呼び寄せる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "1937df0976709e35e3eed1d6cfd0ec46b52fc4d142e5c62efad63930be1c60da",
+          "core": "c1",
+          "interpretation": "売り物がその額を引き出す",
+          "gloss": "〜の値が付く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2c/1",
+          "fingerprint": "7b1613aa6533f1034350e92599c7bd7c7b64610a2dce33c4d75b5a192102d5f4",
+          "core": "c1",
+          "interpretation": "リズムが心を引き寄せる",
+          "gloss": "心をつかむ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3a/1",
+          "fingerprint": "01671222ec16539d2b7c3e30b44c57a655623190d72ae7c645de1709bc20674c",
+          "core": "c2",
+          "interpretation": "勢いのまま相手にぶつかる",
+          "gloss": "一撃を加える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3c(1)/1",
+          "fingerprint": "02a95ad5045ab13c01e03b4923ed7117b691ba859d0851f9452d880651e6fdd5",
+          "core": "c1",
+          "interpretation": "空気を体の奥に引き込む",
+          "gloss": "息を吸う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3c(2)/1",
+          "fingerprint": "a4b4ba7403c4b757b0b66af977e8d08ac094b3a48be6dd3e650eb72e6fbedb55",
+          "core": "c1",
+          "interpretation": "胸の奥から長く息を出す",
+          "gloss": "ため息をつく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4a/1",
+          "fingerprint": "51014cdf6b2a70b6de14baf61bd5b8ef638d99ac351e859001bb820071074fbe",
+          "core": "c2",
+          "interpretation": "水上を進んで港に達する",
+          "gloss": "港にたどり着く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4b/1",
+          "fingerprint": "e7f12b73818d1a8985b37364e3666f2b308b2b71eace1c26c434ddfec1df9b86",
+          "core": "c2",
+          "interpretation": "進んだ先の村に行き着く",
+          "gloss": "到着する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "6a47076e6f17dcfc48fa664f1aff413f71f3de8bf450a2840d0a1ed480290da7",
+          "core": "c1",
+          "interpretation": "追ってくわえて戻ってくる",
+          "gloss": "投げた物を取ってくる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1/2",
+          "fingerprint": "fdd25f7540013b75b782b092c0691e64ed6a514bd389e13e9376a56bed87c096",
+          "core": "c1",
+          "interpretation": "離れた獲物を人のもとに戻す",
+          "gloss": "獲物を回収する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "24fd0bc880daa64d1c7d993fc04b98b13a04255b024cd65af55d2fd571b1c1e8",
+          "core": "c2",
+          "interpretation": "aroundで周りを回って進む",
+          "gloss": "回り道をする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "7638deea2f8390af1ce18d4ec73e46674dc0e3ab193520e98da8f897ff37236a",
+          "core": "c1",
+          "interpretation": "相手を誘い出す巧みな手",
+          "gloss": "策略",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "ebc85d3ac490913400b44c7632cf86b1fa2d3c978c21f6bb909dce5442df1e05",
+          "core": "c1",
+          "interpretation": "離れた物を一度持ち帰ること",
+          "gloss": "取ってくる一回の動作",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3a/1",
+          "fingerprint": "579be955bdcc0006e1f4d1b35ae73a55f47591e318bb805df2bdcc0936ec31ce",
+          "core": "c2",
+          "interpretation": "風が水面を遮られずに進む距離",
+          "gloss": "吹送距離",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/—/1",
+          "fingerprint": "9bdf8d674b4093908f427e5776d979bc1533e74a68a51a0c2daa4eefc31bdc04",
+          "core": "c3",
+          "interpretation": "本人の姿で別の場所に現れるもの",
+          "gloss": "生き霊",
+          "status": "verified"
+        },
+        {
+          "key": "extra/play fetch",
+          "fingerprint": "3da033d84748acf96f0f082561b8211dc48c45863bd16ac285e207f59c2b02c6",
+          "core": "c1",
+          "interpretation": "投げた物を何度も持ち帰る遊び",
+          "gloss": "持ってこい遊び",
+          "status": "verified"
+        },
+        {
+          "key": "extra/fetch data from",
+          "fingerprint": "3280bf2ba91f8a27143c800a70a614798850d46dde65f823f189d06a6332d607",
+          "core": "c1",
+          "interpretation": "遠隔のデータを手元に呼び出す",
+          "gloss": "取得する",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1332",
+      "headword": "distribute",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/distribute",
+        "https://www.merriam-webster.com/dictionary/distribute"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "それぞれの先に分けて届ける",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 dis-",
+                "meaning": "個別に"
+              },
+              {
+                "form": "tribuere",
+                "meaning": "割り当てる"
+              }
+            ],
+            "meaning": "分けて割り当てる"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "5eed68a2d7a8831d2487415537e9530707d72d66963e7d172907a21a8e803206",
+          "core": "c1",
+          "interpretation": "賞金を人数に応じ等分する",
+          "gloss": "分配する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "183fba878cfeb2a583eb5684ee0d19e67b43503e2017dcba9d0cecdab4c9b66d",
+          "core": "c1",
+          "interpretation": "全体に偏りなく行き渡らせる",
+          "gloss": "散らす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "462df8d495351caa78cba1f07dc26e88585963d20af66e6e00819d8a462594ea",
+          "core": "c1",
+          "interpretation": "一人一人に地図を渡す",
+          "gloss": "配る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2c/1",
+          "fingerprint": "c4f41d77c32922d4f9168c59fc8257145bf944138e8bc457dac5fb8e6878747e",
+          "core": "c1",
+          "interpretation": "建物の各所に分かれて置かれる",
+          "gloss": "分散配置される",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3a/1",
+          "fingerprint": "00717ac7fd838303a6fa0c84431a82ab726c026efb1fcd6ae83319730fc2267d",
+          "core": "c1",
+          "interpretation": "標本をそれぞれの組に振り分ける",
+          "gloss": "分類する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4/1",
+          "fingerprint": "b4661ea53a3f82da6889ebece12e5f1c78c5d0d2e9f202c0cb752042bce85f30",
+          "core": "c1",
+          "interpretation": "負号を各項に行き渡らせる",
+          "gloss": "分配する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/—/1",
+          "fingerprint": "96f38799ea4416ab93315d1c303e10f4b68c090c2492ec94cc875d2d6fe7dbb5",
+          "core": "c1",
+          "interpretation": "和の各項に掛け算を施せる",
+          "gloss": "分配法則が成り立つ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/distribute a film",
+          "fingerprint": "cad9455dded7166a5580266643648f3db5c9cba001904951a191145956aa7662",
+          "core": "c1",
+          "interpretation": "上映先に映画を送り届ける",
+          "gloss": "配給する",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1333",
+      "headword": "purchase",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/purchase",
+        "https://www.merriam-webster.com/dictionary/purchase"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "対価を払って手に入れる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古フランス語 pur-",
+                "meaning": "前へ・強意とも"
+              },
+              {
+                "form": "chacier",
+                "meaning": "追う"
+              }
+            ],
+            "meaning": "追い求めて手に入れる"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "力をかけられる足がかり",
+          "origin": {
+            "parts": [
+              {
+                "form": "古フランス語 porchaz",
+                "meaning": "獲得・努力"
+              }
+            ],
+            "meaning": "力を使うための有利な位置の確保"
+          },
+          "bridge": "力を伝えるための足掛かりを得る。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "4ddd3ba92595c94c5754b8ac71bdf34d196add3b92d8f69c9a2ad12f33644cd7",
+          "core": "c1",
+          "interpretation": "お金と引き換えに券を得る",
+          "gloss": "購入する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1c/1",
+          "fingerprint": "3686b228b5cabb242b3b1fcb62e4e0e8c39b106b372934d5d85ad26126803919",
+          "core": "c1",
+          "interpretation": "大きな代償と引き換えに得る",
+          "gloss": "犠牲を払って得る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "8fd33ffd0553a32ba295912874f9b3e28bfe5ea8ff8773856c1f91bd2cd06886",
+          "core": "c1",
+          "interpretation": "その金額が品物と引き換えになる",
+          "gloss": "〜で買える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/—/1",
+          "fingerprint": "4c4e8299a67fb9eae0c13f3d7fb148858d83cda6d30adb3c86162fa6627f5f50",
+          "core": "c1",
+          "interpretation": "商品に代金を支払う",
+          "gloss": "買う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "f440446d2be5b12133ec55097601dc72ffe5833c464f36e20ff2231657890d5b",
+          "core": "c1",
+          "interpretation": "代金と品を引き換えた事実",
+          "gloss": "購入",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "fce0904a8e86a5d13458a23bc85f8f4481aa82c0fedf3f6e03476cf4ca0bf278",
+          "core": "c1",
+          "interpretation": "支払いの結果手元に来た品",
+          "gloss": "買った物",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3a(1)/1",
+          "fingerprint": "447dd58c8f8df68dda0805241ceba3150c06d1dc0503b305f140adda8d47159a",
+          "core": "c2",
+          "interpretation": "踏ん張るための支え",
+          "gloss": "足がかり",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3a(2)/1",
+          "fingerprint": "612d8fe3ce6b7f65e059a31a0fdff457d11fdc07efb2fcd4b9d33035617f7685",
+          "core": "c2",
+          "interpretation": "支持を足場に人を動かす力",
+          "gloss": "政治的な影響力",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3b(1)/1",
+          "fingerprint": "7a14cf9d13d8c245732aa6f580c09c673ef486f0e1d83773ccb7fc6979102445",
+          "core": "c2",
+          "interpretation": "力をより有効に伝える支え",
+          "gloss": "てこの利き",
+          "status": "verified"
+        },
+        {
+          "key": "extra/make a purchase",
+          "fingerprint": "0995c55b65107b4d83f0f5c1af8bd881d527c4f399682619577486721d784ef4",
+          "core": "c1",
+          "interpretation": "代金を払い品を手に入れる",
+          "gloss": "買い物をする",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1334",
+      "headword": "statue",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/statue",
+        "https://www.merriam-webster.com/dictionary/statue"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "姿を立体にして据える像",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 statuere",
+                "meaning": "立てる・据える"
+              }
+            ],
+            "meaning": "立てて置かれるもの"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/—/1",
+          "fingerprint": "bd2839bc2676cacfe5cc1546e01e453ac26e730648c6482750d118a718dfe240",
+          "core": "c1",
+          "interpretation": "人の姿を立体に写して置く",
+          "gloss": "像",
+          "status": "verified"
+        },
+        {
+          "key": "extra/erect a statue in honor of",
+          "fingerprint": "0a4cbe4884c4cb71589f0026b0f55824c4c9edcff56972a93ce42040a58a81ca",
+          "core": "c1",
+          "interpretation": "功績をたたえ姿を形に残す",
+          "gloss": "記念像",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1335",
+      "headword": "sculpture",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/sculpture",
+        "https://www.merriam-webster.com/dictionary/sculpture"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "素材に立体の形を与える",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 sculpt-",
+                "meaning": "彫る（sculpere の語幹）"
+              },
+              {
+                "form": "-ura",
+                "meaning": "行為・結果"
+              }
+            ],
+            "meaning": "彫って形を作ること"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "91983870fdca82f991a2d3d8baf3e34002255224017b51fee7c4cfd99cd16b9c",
+          "core": "c1",
+          "interpretation": "素材を立体に仕上げる芸術",
+          "gloss": "彫刻",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b(1)/1",
+          "fingerprint": "af19b8a21e245eebdca834465438c825812c9ea4dfb5d7017bd74d56cda3bec9",
+          "core": "c1",
+          "interpretation": "立体に形作った作品の総体",
+          "gloss": "彫刻作品",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b(2)/1",
+          "fingerprint": "ab7aa2a1682fc2ad23d4075cd0963a69c05cc665c90ba0560998df43b3f8b668",
+          "core": "c1",
+          "interpretation": "形を与えた一つの立体",
+          "gloss": "彫刻作品一点",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1a/1",
+          "fingerprint": "83dd2bc08419a473427eae64cf3338c1f3fb5a187bfadfc405e3069f8defb99f",
+          "core": "c1",
+          "interpretation": "石を削って人の姿を出す",
+          "gloss": "彫り出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1b/1",
+          "fingerprint": "4aa30c68ef9f4014cebb4c34a66a3f2c1260d59d589cccd1c7732bded6a7f830",
+          "core": "c1",
+          "interpretation": "粘土に動物の姿を与える",
+          "gloss": "形作る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "dd1aa0adcc958a9ce102d95476ec0cd0199c17040d7153ad7f05f0dd91e04e3e",
+          "core": "c1",
+          "interpretation": "氷が大地を彫るように谷を作る",
+          "gloss": "削り出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3/1",
+          "fingerprint": "7472998ce5899213fe07325c68da39d7b0239345faf35fcfc8c80bb295ecbd89",
+          "core": "c1",
+          "interpretation": "髪に波の形を与える",
+          "gloss": "立体的に整える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/—/1",
+          "fingerprint": "e762bb20f400f381393357e8198d18e1c9db0b5df817c80b946882b5a06b9d09",
+          "core": "c1",
+          "interpretation": "素材から立体を作り出す",
+          "gloss": "彫刻をする",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

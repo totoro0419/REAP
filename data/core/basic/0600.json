@@ -1,0 +1,801 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:600",
+      "headword": "balance",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/balance",
+        "https://www.merriam-webster.com/dictionary/balance"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "二つを量ってつり合う",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 bi-",
+                "meaning": "二つ"
+              },
+              {
+                "form": "lanx",
+                "meaning": "皿"
+              }
+            ],
+            "meaning": "二つの皿を備えた天秤"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "差し引いた残り",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 bi-",
+                "meaning": "二つ"
+              },
+              {
+                "form": "lanx",
+                "meaning": "皿"
+              }
+            ],
+            "meaning": "二つの皿を備えた天秤"
+          },
+          "bridge": "両側の帳尻を合わせるのに要る差額から。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "ac85410aefd895ede18b7adf53d127b2cf1d0e6184d8a5a899d36bc63975de14",
+          "core": "c1",
+          "interpretation": "重心がずれ体を支えきれなくなる",
+          "gloss": "平衡",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "b23ed3b5f7393701b2391d7aa19d60dd76fc661a12b4136118386b6ac2aa455b",
+          "core": "c1",
+          "interpretation": "体が傾いても姿勢を保つ力",
+          "gloss": "平衡感覚",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "c39333894cb092432473f596014e4b4f52ec68a567e9279f768f71948221f02b",
+          "core": "c1",
+          "interpretation": "揺れた気持ちが安定を取り戻す",
+          "gloss": "心の落ち着き",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "3bb40f8094b830dad7bdf761f6000565b2f0cc924f87905a6e83f77806a10c97",
+          "core": "c1",
+          "interpretation": "重さが偏って船体が傾く",
+          "gloss": "均衡",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/1",
+          "fingerprint": "e09cc102cc20d451088b893ce569912895a65f18b8a6fd7e07eb975a66b0a4bd",
+          "core": "c1",
+          "interpretation": "二つの味が互いを生かす割合",
+          "gloss": "釣り合い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3c/1",
+          "fingerprint": "3ade713acb8ce73a47f76d52a5481e97216732b3d481ca1d275cd54f87aea1b1",
+          "core": "c1",
+          "interpretation": "出入りの計算が一致していない",
+          "gloss": "収支が合わない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4a/1",
+          "fingerprint": "102f1e072678ddfa4fb4fcb0500c7a48b687c415db2f175e1aa6f88108d3ce0c",
+          "core": "c1",
+          "interpretation": "色の偏りを別の色で整える",
+          "gloss": "調和",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4b/1",
+          "fingerprint": "362ed450ced6228e177a40cc7db931c949a8ad6fc26915326e323a538d48235a",
+          "core": "c1",
+          "interpretation": "二つの部分の形や長さがそろう",
+          "gloss": "均整",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5a/1",
+          "fingerprint": "ae28c6934cd17f95df45677aac04f520f5a887fbcb9bfebe63d984ec684864ee",
+          "core": "c2",
+          "interpretation": "代金から支払い済みの分を引く",
+          "gloss": "残金",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5a.especially/1",
+          "fingerprint": "e867bf57951f6f77e752bcbd772c865a0000b7cd551b7c9daa50e166c82fb568",
+          "core": "c2",
+          "interpretation": "入金と出金の差で残った額",
+          "gloss": "預金残高",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5b/1",
+          "fingerprint": "1c8c1ec6785d7714fe8b0726c7044f554a079d73037eae1a593500bf3e1294cd",
+          "core": "c1",
+          "interpretation": "証拠全体を量って勝る側を見る",
+          "gloss": "証拠の重み",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5c/1",
+          "fingerprint": "d3ca0843c103326045b993e10db71cb9bc948e6c9b2418483758599d6156ca6e",
+          "core": "c2",
+          "interpretation": "すでに過ぎた分を除いた時間",
+          "gloss": "残り",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6a/1",
+          "fingerprint": "df03d2a2d5909062c9c087d43f76dc3521091b5c4bcb7ef0d4b708fe57966cbc",
+          "core": "c1",
+          "interpretation": "二つの皿の傾きで重さを比べる",
+          "gloss": "天秤",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6b/1",
+          "fingerprint": "16623517fd006e7e0465188744a9693cbffba4bbc9ed1a2d0744ac8939818712",
+          "core": "c1",
+          "interpretation": "ばねの力とつり合わせて量る",
+          "gloss": "ばねばかり",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/7/1",
+          "fingerprint": "dfbe35f08d8455d15aa5cbe4158556ce12ce6aaf1e0251b326a304f13aff5760",
+          "core": "c1",
+          "interpretation": "偏りを防ぐ反対側の力",
+          "gloss": "歯止め",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1a/1",
+          "fingerprint": "db3ce15889ef9428bf40df63268c18edf4106f9a0685934f10da42417cfb8494",
+          "core": "c1",
+          "interpretation": "重さを支え傾かないよう保つ",
+          "gloss": "安定させて載せる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1b/1",
+          "fingerprint": "2db8c67c16823b9db3c28b976397ba549606e9075e8713dd8eebb19112074d07",
+          "core": "c1",
+          "interpretation": "二つにかける時間や力を調整する",
+          "gloss": "両立させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1c/1",
+          "fingerprint": "0832cbbaa07655da7cf5f4b04372900d8f1fb147d4412d1f7b21ae231b042636",
+          "core": "c1",
+          "interpretation": "支出に見合う収入を確保する",
+          "gloss": "収支を合わせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2a(1)/1",
+          "fingerprint": "73108551e4bc2891dfd498c8332edd4afc65192b4db9c36aed3516cca54d1661",
+          "core": "c1",
+          "interpretation": "現金と記録の額を照らし合わせる",
+          "gloss": "レジを締める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2a(2)/1",
+          "fingerprint": "51f18fe58456c314d68a1498d7225d33ce2159c6d9f102cdbc524eed1af75a3b",
+          "core": "c1",
+          "interpretation": "残った差額を払い帳尻を合わせる",
+          "gloss": "精算する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2b(1)/1",
+          "fingerprint": "bfd5416bc90fd3b9b5806962ca566f230ded8c21620329ae2478779e42916dcc",
+          "core": "c1",
+          "interpretation": "左辺と右辺を同じ値にする",
+          "gloss": "等式を成り立たせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2b(2)/1",
+          "fingerprint": "4b3e14e4643a346b7504078a17900eabe2fed41d5c824fcc132f96a5555432d5",
+          "core": "c1",
+          "interpretation": "反応の前後で原子の数をそろえる",
+          "gloss": "係数を合わせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3a/1",
+          "fingerprint": "904342f14324cb754ad7b94a6e415a3db5e858ca8e7a02b3d24791e0900a02d9",
+          "core": "c1",
+          "interpretation": "酸味で濃厚さの偏りを和らげる",
+          "gloss": "釣り合わせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3b/1",
+          "fingerprint": "fb06ba4dd1f5cc739b445d390fc2839cb8380f6adaefa5bd917c073b0bba9f25",
+          "core": "c1",
+          "interpretation": "二つの数が過不足なく一致する",
+          "gloss": "等しくなる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/4/1",
+          "fingerprint": "e6e43aad62cb17148e3cb5008c66449a46ca7cf0a1893dd5cf8b9003517d4485",
+          "core": "c1",
+          "interpretation": "両方を天秤に載せるように比べる",
+          "gloss": "比較検討する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1/1",
+          "fingerprint": "8c4fc9a3ba92a8f3fe3c9d3ec5cb6d13366ca03480e6ae33c6b99032ab9d1af9",
+          "core": "c1",
+          "interpretation": "重心を支えたまま片足で立つ",
+          "gloss": "平衡を保つ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/2/1",
+          "fingerprint": "021d7284ee14e9a3136184bf610f0147585b5a23ef8aac0d2deb1481db99dd83",
+          "core": "c1",
+          "interpretation": "増えた分と減った分が打ち消し合う",
+          "gloss": "相殺し合う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/3/1",
+          "fingerprint": "5321d22331cdbd950ee214bbd625335debda6a374d8ea7849573866a1972577d",
+          "core": "c1",
+          "interpretation": "選択肢を量りどちらにも決めかねる",
+          "gloss": "迷う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/on balance",
+          "fingerprint": "13ebded8709dbd87a4d197e59bf469b5107e3cf0136e6d262687330002701f39",
+          "core": "c1",
+          "interpretation": "両面を量った上で結論を出す",
+          "gloss": "総合的に見て",
+          "status": "verified"
+        },
+        {
+          "key": "extra/hang in the balance",
+          "fingerprint": "1d3a20e8b86914ddd1b9367914d6e27ff0ca7247bd806ba1b4799424a87d7c2a",
+          "core": "c1",
+          "interpretation": "天秤がどちらに傾くか決まらない",
+          "gloss": "予断を許さない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/strike a balance",
+          "fingerprint": "8546bf493daab2a1e50c304335d46efdc3d126740fe2130c329f08d355989ac6",
+          "core": "c1",
+          "interpretation": "両方をほどよく満たす点を見つける",
+          "gloss": "折り合いをつける",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:601",
+      "headword": "basic",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/basic",
+        "https://www.merriam-webster.com/dictionary/basic"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "物事を支える土台",
+          "origin": {
+            "parts": [
+              {
+                "form": "base",
+                "meaning": "土台"
+              },
+              {
+                "form": "-ic",
+                "meaning": "〜に関する"
+              }
+            ],
+            "meaning": "土台となる"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "塩基に関わる",
+          "origin": {
+            "parts": [
+              {
+                "form": "base",
+                "meaning": "塩基"
+              },
+              {
+                "form": "-ic",
+                "meaning": "〜の性質を持つ"
+              }
+            ],
+            "meaning": "塩基に関する"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c3",
+          "image": "言語名の頭文字",
+          "origin": {
+            "parts": [
+              {
+                "form": "Beginners’ All-purpose Symbolic Instruction Code",
+                "meaning": "初心者向け汎用記号命令コード"
+              }
+            ],
+            "meaning": "初心者向け汎用記号命令コード"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "bd0ef4851a050b493f88d36f2dd0b373ae03ea5b16bac1e74e57822dcdf88ca9",
+          "core": "c1",
+          "interpretation": "生きていく土台に欠かせない",
+          "gloss": "基本的な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "cf689e9ce6fb7872932309468936c71e1f19f0bce3af36241383da34c6e5fb08",
+          "core": "c1",
+          "interpretation": "応用のもとになる原理を探る",
+          "gloss": "基礎の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "a1487fa612be1b78dc5ccb07c073dfe9ae4c13506f7543e2cb8d74a927858077",
+          "core": "c1",
+          "interpretation": "次の学びの足場となる",
+          "gloss": "基礎的な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3a/1",
+          "fingerprint": "3ebd16f68c9dff1173a32ccaf95ff17b5d8556d9b8f3260ea28f275afe514393",
+          "core": "c2",
+          "interpretation": "酸と対になる物質の性質",
+          "gloss": "塩基性の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3b/1",
+          "fingerprint": "8d8947a6c956ba045a68a0daeecb75b379b7cc9b6d7557a447ea4d6aa2d82c15",
+          "core": "c2",
+          "interpretation": "水溶液が塩基性の側に傾く",
+          "gloss": "アルカリ性の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4/1",
+          "fingerprint": "a934f605c48875c1355da9a38ccd2a641747c861a37e77ed9c525fd4c94494a9",
+          "core": "c2",
+          "interpretation": "ケイ酸分の少なさで分類した岩の",
+          "gloss": "塩基性の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "b3e4fbd9e75e38cc5a73438af61bf4d0a45a5725b168a2436ce1e7898b2b62a3",
+          "core": "c1",
+          "interpretation": "最初に身につける土台の知識",
+          "gloss": "基本",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "b7d61395843fbe2a0201955a45dc761619f62293d3795a4d5df68f9a3406cf76",
+          "core": "c1",
+          "interpretation": "軍務の土台を作る訓練の略称",
+          "gloss": "基礎訓練",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/—/1",
+          "fingerprint": "124aadc9ff3227496888ea0171a8f8d730dac177e0afc1468b04da0d5292535d",
+          "core": "c3",
+          "interpretation": "頭文字を並べて呼ぶコンピューター言語",
+          "gloss": "ＢＡＳＩＣ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/get back to basics",
+          "fingerprint": "a49e4f9ec4c9a8e091203eb7eefb0e42108c20faf6f87c0f7cd8d6608bb77a8a",
+          "core": "c1",
+          "interpretation": "原点となる動作に立ち返る",
+          "gloss": "基本に戻る",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:602",
+      "headword": "hair",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/hair",
+        "https://www.merriam-webster.com/dictionary/hair"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "細い毛の一本一本",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 hǣr",
+                "meaning": "毛・一本の毛"
+              }
+            ],
+            "meaning": "毛・一本の毛"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "571259a51058710705f891113d5ca3233979e8eef3bceb635c7ec3e940cb11ec",
+          "core": "c1",
+          "interpretation": "ほかから離れた毛を一本と数える",
+          "gloss": "一本の毛",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1a.especially/1",
+          "fingerprint": "f124b4aaf05ab1ae3863229d81b44352d3f7d0d1eec169bf4951d48314b6fcc5",
+          "core": "c1",
+          "interpretation": "毛並みを作る一本に注目する",
+          "gloss": "毛",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "9de1cc2cb8a034b524ced2796e95e80aca21d2ced61a15d21f106fa2e63c58a7",
+          "core": "c1",
+          "interpretation": "体を覆う毛をひとまとめに捉える",
+          "gloss": "体毛",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b.especially/1",
+          "fingerprint": "3b9167f23a329a1469989be08e0dde652596d237335553400ef15248ab95ed2f",
+          "core": "c1",
+          "interpretation": "頭に生える毛全体を扱う",
+          "gloss": "髪",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "8592918115d26222ae31269c21beaba9c124b736b672fa0bd9be3194320302b8",
+          "core": "c1",
+          "interpretation": "毛一本の幅ほどの小さな差",
+          "gloss": "紙一重",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/1",
+          "fingerprint": "692f5092759abad64634904b879d5697183869c7135dd5bc62353fdfb15437e6",
+          "core": "c1",
+          "interpretation": "毛一本分のずれもない",
+          "gloss": "ぴったり",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5/1",
+          "fingerprint": "8350b7a65470be920b7edfde66906c0d648664dfc48135bafa25e599bf444b05",
+          "core": "c1",
+          "interpretation": "茎の表面から伸びる細い突起",
+          "gloss": "毛",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have one's hair cut",
+          "fingerprint": "392e7b5fb2f7cb7cd3687e1ac2319d3f242a0553f5e732d3b0e816b46df1dc55",
+          "core": "c1",
+          "interpretation": "自分の髪に人の手を入れてもらう",
+          "gloss": "髪を切ってもらう",
+          "status": "verified"
+        },
+        {
+          "key": "extra/split hairs",
+          "fingerprint": "c2fa1e2801162e0285f99251b06d47c516af2fae75a174740ef4b0530dfd839a",
+          "core": "c1",
+          "interpretation": "細い毛をさらに裂くように細部にこだわる",
+          "gloss": "重箱の隅をつつく",
+          "status": "verified"
+        },
+        {
+          "key": "extra/get out of someone's hair",
+          "fingerprint": "7a312bd188812010d491e8adc43069c34f270a44374253b8dbfcccacd47ab6c3",
+          "core": "c1",
+          "interpretation": "まとわりつくのをやめ相手を自由にする",
+          "gloss": "邪魔をしない",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:603",
+      "headword": "male",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/male",
+        "https://www.merriam-webster.com/dictionary/male"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "雄や男性の側",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 masculus",
+                "meaning": "雄の・男性の"
+              }
+            ],
+            "meaning": "雄の・男性の"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a(1)/1",
+          "fingerprint": "eae365302f00cac514942a8668b207dfd5be37478dca58eb1adc980c42b8d029",
+          "core": "c1",
+          "interpretation": "動物の雌雄のうち雄を区別する",
+          "gloss": "雄の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1a(2)/1",
+          "fingerprint": "f7d3782873b43088bdd1e5aa1381c3ec7f7cd1a7627e8f4913c6d7c9fdd47ed9",
+          "core": "c1",
+          "interpretation": "花粉を作る側の花",
+          "gloss": "雄花の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "0cb96020a64535ea2a1e77ac3a5e50d9fddc1055374652783a4910e7fd661dc4",
+          "core": "c1",
+          "interpretation": "自分の性別を男性と捉える",
+          "gloss": "男性",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1c/1",
+          "fingerprint": "8a5d6a1dc2668bd84a097bfa1cf6320b5e29c7fa3698c1bd392e06245a13c77a",
+          "core": "c1",
+          "interpretation": "男性だけで集団を構成する",
+          "gloss": "男声の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1d/1",
+          "fingerprint": "1730eff2f213e70768c5611ea1da14e1e0450ca78225485b261e04cdffd1ad0c",
+          "core": "c1",
+          "interpretation": "声の主を性別で捉える",
+          "gloss": "男性の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1e/1",
+          "fingerprint": "bf88e172a20e4f3878494ec0e3195cb756d0c4dfa573d202de85ff7550a8f6d1",
+          "core": "c1",
+          "interpretation": "使い手として男性を想定する",
+          "gloss": "男性向けの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1f/1",
+          "fingerprint": "65c06b7d1048fd4800abfd561d25faef334aed3dca14516384611844a6d7a644",
+          "core": "c1",
+          "interpretation": "担い手のうち男性に絞る",
+          "gloss": "男性の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1g/1",
+          "fingerprint": "b404f1c00cbf6bb273d733767c1d20586a985725e132f1cc03bca44d7a0d6387",
+          "core": "c1",
+          "interpretation": "男性に結びつけられた特徴を重ねる",
+          "gloss": "男性的な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3/1",
+          "fingerprint": "6a827323d0eac6e14847e03d6dcd5124df8abeaeeb52fe52dd930bf49f2cfc4a",
+          "core": "c1",
+          "interpretation": "相手の差し込み口に入る側",
+          "gloss": "差し込み側の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1a/1",
+          "fingerprint": "c75bbec19cc3189acad775ede0ebc15fe84cca67703cf49fd38b05ca8c89a788",
+          "core": "c1",
+          "interpretation": "調査対象を性別で数える",
+          "gloss": "男性",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b/1",
+          "fingerprint": "a11a174287df4dbf53d95b4ef0e806ee8ae59a14434cf964305c0ba9f4cff601",
+          "core": "c1",
+          "interpretation": "動物を雄の個体に絞る",
+          "gloss": "雄",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "07018dbe91ae90242b434515699382d769bb8270f34746e865d4cbfcabfe2238",
+          "core": "c1",
+          "interpretation": "雄花をつける木を指す",
+          "gloss": "雄株",
+          "status": "verified"
+        },
+        {
+          "key": "extra/male and female",
+          "fingerprint": "f541467839cd6f893f2c72b143ed43b3471778beba7a61fc58a1e71a6e6a778e",
+          "core": "c1",
+          "interpretation": "競技者の性別を区別する",
+          "gloss": "男子の",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:604",
+      "headword": "useful",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/useful",
+        "https://www.merriam-webster.com/dictionary/useful"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "目的に役立つ",
+          "origin": {
+            "parts": [
+              {
+                "form": "use",
+                "meaning": "用途"
+              },
+              {
+                "form": "-ful",
+                "meaning": "十分にある"
+              }
+            ],
+            "meaning": "使い道がある"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1/1",
+          "fingerprint": "77502c978c22c245e2fe4a01b07c76f25c6390d1bbcc48fdf07aea5a23cdf97d",
+          "core": "c1",
+          "interpretation": "小さくても活用する道がある",
+          "gloss": "役に立つ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1.especially/1",
+          "fingerprint": "8482778e78fd1765eb950bda2c487843a7befb23d89d08e4ae9c986af5006eec",
+          "core": "c1",
+          "interpretation": "特定の作業がしやすくなる",
+          "gloss": "便利な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "fd1961e6cf4e23a323af3924780273e7f3ff2f3a12a1420d70c028494fdfdd17",
+          "core": "c1",
+          "interpretation": "次の行動につながる収穫がある",
+          "gloss": "有意義な",
+          "status": "verified"
+        },
+        {
+          "key": "extra/come in useful",
+          "fingerprint": "9767b8c48a3f70b3619a47ca46a6b0d469181ac1adab396b1cd9fbf5c40248a8",
+          "core": "c1",
+          "interpretation": "後になって使い道が生じる",
+          "gloss": "役立つ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/find it useful to do",
+          "fingerprint": "006e07a97f58060eb3c00e928ebeca4954e12a1fc82e820f4429c8594aff2c80",
+          "core": "c1",
+          "interpretation": "ある方法の効果を自分で認める",
+          "gloss": "効果的だと感じる",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:605",
+      "headword": "restaurant",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/restaurant",
+        "https://www.merriam-webster.com/dictionary/restaurant"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "食事を出す店",
+          "origin": {
+            "parts": [
+              {
+                "form": "フランス語 restaurer",
+                "meaning": "元気を取り戻す"
+              },
+              {
+                "form": "-ant",
+                "meaning": "〜するもの"
+              }
+            ],
+            "meaning": "元気を回復させる食べ物"
+          },
+          "bridge": "滋養のある料理から、それを出す店へ。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/—/1",
+          "fingerprint": "f42573af6c7a786ad31908af1ef6c3f71229012aa7a9659a769bb11a03e8cb9c",
+          "core": "c1",
+          "interpretation": "調理した食事を客に提供する所",
+          "gloss": "レストラン",
+          "status": "verified"
+        },
+        {
+          "key": "extra/book a table at a restaurant",
+          "fingerprint": "2f849d7216c4760d87a257e631789858d6feb4fa59f4d8436df94c05d4eb4631",
+          "core": "c1",
+          "interpretation": "料理の種類で食事の場を選ぶ",
+          "gloss": "料理店",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

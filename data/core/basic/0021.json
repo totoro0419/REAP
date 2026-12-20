@@ -1,0 +1,769 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:21",
+      "headword": "do",
+      "status": "verified",
+      "sources": [
+        "https://www.collinsdictionary.com/dictionary/english/ut",
+        "https://www.etymonline.com/word/do",
+        "https://www.merriam-webster.com/dictionary/do"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "行動を実際に行う",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 dōn",
+                "meaning": "行う、引き起こす"
+              }
+            ],
+            "meaning": "する、作る"
+          },
+          "bridge": "何をするかは後ろの名詞や文脈から具体的に決まる。"
+        },
+        {
+          "id": "c2",
+          "image": "動詞の働きを引き受ける",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 dōn",
+                "meaning": "行う"
+              }
+            ],
+            "meaning": "する"
+          },
+          "bridge": "一般動詞に代わり疑問・否定・強調などを担う。前に出た動作を受け直すこともできる。"
+        },
+        {
+          "id": "c3",
+          "image": "目的にかなう",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 dōn",
+                "meaning": "行う"
+              }
+            ],
+            "meaning": "行う、成し遂げる"
+          },
+          "bridge": "必要な働きを果たせるかに注目する。"
+        },
+        {
+          "id": "c4",
+          "image": "階名のド",
+          "origin": {
+            "parts": [
+              {
+                "form": "do",
+                "meaning": "音階を歌う音節"
+              }
+            ],
+            "meaning": "階名utに代わる音節"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c5",
+          "image": "略記",
+          "origin": {
+            "parts": [
+              {
+                "form": "do.／DO",
+                "meaning": "語の一部や頭文字"
+              }
+            ],
+            "meaning": "語や語句を短く示す"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "14f87373536559f9a8129ed17a719a9c493594067fb233f9047e3cc94c97bcc2",
+          "core": "c1",
+          "interpretation": "家庭の作業を引き受ける",
+          "gloss": "買い物をする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "3c5e01152f0d1af8bdb055206e80a3af70c2b3482c3cde99f0c2bafc3ebb89af",
+          "core": "c1",
+          "interpretation": "悪い行為を実際にする",
+          "gloss": "過ちを犯す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "df82b62ffc7f138b90b9b3e98ae3ca720ee70159e40c6489d1cb8a0c902339ac",
+          "core": "c1",
+          "interpretation": "命じられた内容を行動に移す",
+          "gloss": "実行する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "97a258a68059d8ce43955f35ed28e489a9c1645c72abde802a59c93c320212fa",
+          "core": "c1",
+          "interpretation": "作業を最後まで済ませる",
+          "gloss": "完了する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4a/1",
+          "fingerprint": "e8387cfd24875185ed2aa5f93fe1df412a0adc01535918d38873a03d3cf9767d",
+          "core": "c1",
+          "interpretation": "働きかけが悪い結果を生む",
+          "gloss": "損害を与える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4b/1",
+          "fingerprint": "432e508e1b910c4d096593dc05f6097470b9a7e9861991ea116c578eda292296",
+          "core": "c1",
+          "interpretation": "行動で敬意を形にする",
+          "gloss": "栄誉をもたらす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5/1",
+          "fingerprint": "39674a30989898e203b959aebdab9c9bf7e49f51c657ff1459cdacc85224231d",
+          "core": "c1",
+          "interpretation": "できることを限界まで行う",
+          "gloss": "最善を尽くす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6/1",
+          "fingerprint": "dd2bbe77967a6360360878459cb83fcecd5f92881b643851809fe2ef4c461e87",
+          "core": "c1",
+          "interpretation": "手を動かして作品を作る",
+          "gloss": "描く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/7/1",
+          "fingerprint": "0a8ac30b669b990dd33f2251aee1d75b7140d85f5ea1dc818a09cc3f79b166c5",
+          "core": "c1",
+          "interpretation": "話題に出た練習を実行する",
+          "gloss": "やる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/8a(1)/1",
+          "fingerprint": "7c305e836cf3fe2e66791919b8c15b75811ea2df97c9719f132a13c339a62551",
+          "core": "c1",
+          "interpretation": "食器に必要な家事をする",
+          "gloss": "皿を洗う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/8a(2)/1",
+          "fingerprint": "d821181f9a2d10b474764a63e04cd3817ffac82daaf05f65893970f881ad2329",
+          "core": "c1",
+          "interpretation": "部屋をきれいにする作業を担う",
+          "gloss": "掃除する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/8b/1",
+          "fingerprint": "1f913b6a04c9da86e9e60b651c3113dcd7a919fa7736598d8dced6277842be64",
+          "core": "c1",
+          "interpretation": "食材を望む状態に仕上げる",
+          "gloss": "調理する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/8c/1",
+          "fingerprint": "965e8340b12414e3a2427395b40035ce890eee0142171bb663918718dd55c140",
+          "core": "c1",
+          "interpretation": "手を加えて髪型を整える",
+          "gloss": "髪をセットする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/8d/1",
+          "fingerprint": "3bca9d3ec7055f29086924b63791b1b207aa76252f8168976f68384de7aee629",
+          "core": "c1",
+          "interpretation": "目元に化粧を施す",
+          "gloss": "化粧する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/8e/1",
+          "fingerprint": "3af016a6f61bede78a17bb1d481cc38c8b74ecb5143f4fa77b4e2bdef0f39327",
+          "core": "c1",
+          "interpretation": "色を決めて部屋を仕上げる",
+          "gloss": "内装を整える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/9/1",
+          "fingerprint": "30003a8e6d1925d3b9a69a5b7bf1a3db7e4d7cd88871bb59e6bcf4c16e19ce89",
+          "core": "c1",
+          "interpretation": "授業の題材として取り上げる",
+          "gloss": "学ぶ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/9.especially/1",
+          "fingerprint": "029677f79a338e87735d2efcc696a6ceb212d1971b96aed787c96958628e8f86",
+          "core": "c1",
+          "interpretation": "職業として作業をする",
+          "gloss": "従事する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/10a/1",
+          "fingerprint": "ac86a7dd64cfde15cb813eecb1647d8ac8ac4a8cb4b3865b70c82a2fa686c34c",
+          "core": "c1",
+          "interpretation": "走る速さを数値で示す",
+          "gloss": "速度を出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/10b/1",
+          "fingerprint": "0ed8bca4a60de26a829990fe8e867d58e65ee1a0074fd5113afb4d19dc52ea79",
+          "core": "c1",
+          "interpretation": "一定の距離を移動し終える",
+          "gloss": "進む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/11/1",
+          "fingerprint": "ac27c6340c36bd4e28877502fcd6370ba4acc43f52e84ebb91976bbe29a7fb1e",
+          "core": "c1",
+          "interpretation": "主な見所を回って済ませる",
+          "gloss": "見て回る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/12/1",
+          "fingerprint": "2b5ef8d046e7bd57e23e4a6cfc7ea54de54f0c3db05ea2342a0827b8b6ad1d66",
+          "core": "c1",
+          "interpretation": "刑期として一定の年月を過ごす",
+          "gloss": "服役する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/13/1",
+          "fingerprint": "5d3eb95d2395d9b7108880668960f12b33a0a9b5cd767bac2a0761a162fcdc43",
+          "core": "c1",
+          "interpretation": "薬物を使う行為を指す",
+          "gloss": "使用する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/14/1",
+          "fingerprint": "08f6ef46313b0a7e6100ec58651e7445b1af981ee3121cb6db65049ba0558f89",
+          "core": "c1",
+          "interpretation": "性的な行為を指す粗野な言い方",
+          "gloss": "性交する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/15/1",
+          "fingerprint": "c994d6e63bcbd7e708a2fe40e06efce8e7193c9aad9784eec96b1277df2565fa",
+          "core": "c1",
+          "interpretation": "食事を予定に組み込む",
+          "gloss": "食事にする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/16a/1",
+          "fingerprint": "9edb4483d559386292703f32e170e646d7dc965ccefecbc014f3b84e6c88afc2",
+          "core": "c1",
+          "interpretation": "作品を舞台で実演する",
+          "gloss": "上演する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/16b/1",
+          "fingerprint": "7aabac4adfce5795403f1cccc74a7d9f992c3b55922bcacc48cbc8e1598edac7",
+          "core": "c1",
+          "interpretation": "役になって振る舞う",
+          "gloss": "演じる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/16c/1",
+          "fingerprint": "cb51ad9c9b2a9985da4e12af32bbb054336182c5e54c298f1007be780d3bc64c",
+          "core": "c1",
+          "interpretation": "特徴を演じて再現する",
+          "gloss": "まねる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/16c.also/1",
+          "fingerprint": "23fc590bc2c62186ccaf2efef3f06b20b4c34941e9c33dd0add48d836f446a2d",
+          "core": "c1",
+          "interpretation": "有名な人物と同じ行動を取る",
+          "gloss": "～のまねをする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/17/1",
+          "fingerprint": "8a2143baddb5dbbdf598c2f90474bfe31bcc4bfa74a3537d38e8368824bce798",
+          "core": "c1",
+          "interpretation": "習慣上そうすることは認められない",
+          "gloss": "普通はしない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/18/1",
+          "fingerprint": "6a6438a3b50628272da8f6ebd6d7dc39a684bd8cf65ce50e2108ebbe5a1a8686",
+          "core": "c3",
+          "interpretation": "人数分の必要を満たす",
+          "gloss": "足りる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/19/1",
+          "fingerprint": "df3d8a66e9536652a082a71250ceba7dc4d64693d0d4aa08026ba712dcbe5b3e",
+          "core": "c1",
+          "interpretation": "自分たちを手厚くもてなす",
+          "gloss": "ぜいたくする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/20a/1",
+          "fingerprint": "f61a9c40d94e1acfb0837249b2bd44504284985dfa7c1c50f668ad281d06d046",
+          "core": "c1",
+          "interpretation": "力を使い果たした状態になる",
+          "gloss": "疲れ果てる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/20b/1",
+          "fingerprint": "a024524376f0ddbfaaaf509869e72aa189122b951462abdf50bf8bb2a4f149cd",
+          "core": "c1",
+          "interpretation": "相手に暴力を振るう俗な言い方",
+          "gloss": "殴りつける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/20b.also/1",
+          "fingerprint": "5a38cdd9e909965ebd9bb73b423b98cbbba39e77aee8860ca83d9dd7097ce599",
+          "core": "c1",
+          "interpretation": "殺人の文脈で相手を手にかける",
+          "gloss": "殺す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/21/1",
+          "fingerprint": "3c01f2021590867727d6f37b8b3763259d7c4680dcaf33b82c9a9198678e7ab6",
+          "core": "c1",
+          "interpretation": "人からどんな扱いを受けたかを示す",
+          "gloss": "ひどい扱いを受ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/21.especially/1",
+          "fingerprint": "47c8fd79e402a0d341930cd711e5b6f08312ed79eda683ca246468ac43463865",
+          "core": "c1",
+          "interpretation": "だまして手に入るはずの物を失わせる",
+          "gloss": "だまし取る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "c1ea690558e7af8607fa9293389f6fa7d83c266651b5ff701d08dcce9d7839cb",
+          "core": "c1",
+          "interpretation": "見本の人と同じ行動をする",
+          "gloss": "そのとおりにする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2a/1",
+          "fingerprint": "fb41b9a939f4a3e282437fd489e1ea5c921b6c3bdba8c15e13bf1a3f74098419",
+          "core": "c1",
+          "interpretation": "どう日々を送っているかを問う",
+          "gloss": "調子はどうだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2b/1",
+          "fingerprint": "7e7b99856973dc20d039a2533cd6d14cccdd1ebcfdcdccaac4c5b1398435ed89",
+          "core": "c3",
+          "interpretation": "必要な物がなくても生活を成り立たせる",
+          "gloss": "～なしで済ませる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3/1",
+          "fingerprint": "d9890017c5df19b50d8e983db7201e03153b0772e2323c8e7c20f80afc62395d",
+          "core": "c3",
+          "interpretation": "特別な条件なしで用が足りる",
+          "gloss": "間に合う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/4/1",
+          "fingerprint": "8e457bcfbc898b8ae54cd76e7451cb0ace376a9972db30f2368ca26a34b3d4e1",
+          "core": "c3",
+          "interpretation": "行動が許容範囲に収まらない",
+          "gloss": "～してはならない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/5/1",
+          "fingerprint": "f68d268f56ea0c3a2c5eaffe4dfeb35a66aaef7d25486d762d197c6f926f2e9a",
+          "core": "c2",
+          "interpretation": "前に出た好みを動詞ごと受ける",
+          "gloss": "同じように好きだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/5/2",
+          "fingerprint": "1d58a0124bf3bf142022a21173ca168131874573340fabef58dcce57b51d5b18",
+          "core": "c2",
+          "interpretation": "誘われた行動を繰り返さずに受ける",
+          "gloss": "行くかもしれない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/6/1",
+          "fingerprint": "840d332399331b84a9b8491c47668e03b2d1226b6e8964fc5647b2c7233327fe",
+          "core": "c1",
+          "interpretation": "人の動きや出来事がない",
+          "gloss": "何も起きていない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/7/1",
+          "fingerprint": "3bc4744830f835ab4d9e842593ce421a113338b4464f17113280a8bfbb688d79",
+          "core": "c1",
+          "interpretation": "その物を使う用が済む",
+          "gloss": "～を使い終わる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/8/1",
+          "fingerprint": "4b07b4db49628891dca1a53bb8f524681778c13ca0fa87771fffef89993695ae",
+          "core": "c1",
+          "interpretation": "起きて活動を始めている",
+          "gloss": "活動している",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/9/1",
+          "fingerprint": "082d82caec4ccfca78a7ec7636f21c5b121df87df73750d1256944c72c3153d5",
+          "core": "c2",
+          "interpretation": "命令の後から勧めを強める",
+          "gloss": "ぜひ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary verb/1a/1",
+          "fingerprint": "9157bdb7f4dcc104ed8621372385c59f09ebee32fb7333efc93fce7f209fc76b",
+          "core": "c2",
+          "interpretation": "否定に近い語を文頭に置き倒置を支える",
+          "gloss": "めったに～ない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary verb/1a/2",
+          "fingerprint": "cac9e4cb7161889506ff33386d010f2b29badda70c786fd13c338e21620987b7",
+          "core": "c2",
+          "interpretation": "行為が済んだかを過去形で問う",
+          "gloss": "～したか",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary verb/1a/3",
+          "fingerprint": "0efa9d9d0f78787b9e70998e2707023813cb907aaa2e8eb8df925e83c8300f5f",
+          "core": "c2",
+          "interpretation": "一般動詞に代わり否定を担う",
+          "gloss": "～しない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary verb/1a/4",
+          "fingerprint": "81a6cc1b332e1e81e07a280e35abc24f4fdb77e736704167cdbb622e9315ccf2",
+          "core": "c2",
+          "interpretation": "命令文の内容を打ち消す",
+          "gloss": "～するな",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary verb/1b/1",
+          "fingerprint": "ad09ac6f5cb14195420eec1d102455003ebf939572f7d546339a49286ddf36b3",
+          "core": "c2",
+          "interpretation": "宣言を今ここで明確に行う",
+          "gloss": "ここに～する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary verb/1b/2",
+          "fingerprint": "cc528752644c8d64a4400466d2df4b2e1213c4b46c11725c4d63a401160f3a62",
+          "core": "c2",
+          "interpretation": "詩の中で動作の過去を担う",
+          "gloss": "～した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary verb/2/1",
+          "fingerprint": "c7debb7132e2796443b31eec579fc42584bfbd4a4a8b8b374483a1760bad3116",
+          "core": "c2",
+          "interpretation": "疑いに反して実際にしたと強調する",
+          "gloss": "確かに～した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary verb/2/2",
+          "fingerprint": "cfe28af80003113bdd45a76f7843c67b6f32a8467ffbcab26e7353f53a60291e",
+          "core": "c2",
+          "interpretation": "命令に積極的な勧めを添える",
+          "gloss": "ぜひ～して",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "b30724df55af66615a69e9fac3bd03ad1b4700eabd1a19c831c926158ffd1643",
+          "core": "c1",
+          "interpretation": "するべき行動を項目として並べる",
+          "gloss": "すべきこと",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "badc4a997f447da19c99eac4b6be20c330115b3b4e8d90f736a96bbd37742471",
+          "core": "c1",
+          "interpretation": "髪に手を加えた仕上がり",
+          "gloss": "髪型",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3a/1",
+          "fingerprint": "df00f8e8fab478c84baca9c94b97f465447ee0377a4c88ff4a4f8ecfd2d2acfe",
+          "core": "c1",
+          "interpretation": "人を集めて催す行事",
+          "gloss": "集まり",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3b/1",
+          "fingerprint": "563f6c5ff84ed6708b48f8e91797baa55eb3221c8f2dec3c80f8308eb57aedd9",
+          "core": "c1",
+          "interpretation": "一まとまりの出来事をくだけて呼ぶ",
+          "gloss": "一件",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4/1",
+          "fingerprint": "ead51979c8ff62eb51e090ae73b37d92b019ee0c316f4d656ea35b076db8302d",
+          "core": "c1",
+          "interpretation": "相手をだます行為を指す",
+          "gloss": "いかさま",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/—/1",
+          "fingerprint": "6952710415eb84c2ac8a698e4b38622df34ea68339cd6987cda8f7da29f4645e",
+          "core": "c4",
+          "interpretation": "音階の基準にする第一音",
+          "gloss": "ド",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/abbreviation/1/1",
+          "fingerprint": "9768833a72107219fee3f1537452604cda0813b21ca57a641908a791e5abb09e",
+          "core": "c5",
+          "interpretation": "dittoを縮めて前の記載を繰り返す",
+          "gloss": "同上",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/abbreviation or noun/—/1",
+          "fingerprint": "2e657986b0abf610003ff01a0c56a7324cf9a674d6d00deef8388458c67fbb3d",
+          "core": "c5",
+          "interpretation": "DoctorとOsteopathicの頭文字",
+          "gloss": "オステオパシー医学医師",
+          "status": "verified"
+        },
+        {
+          "key": "extra/短答",
+          "fingerprint": "0c7b135c7243f0d1d6f5a3e0f39a000b7f94f5150ee687984fdbb72f36a3e9ec",
+          "core": "c2",
+          "interpretation": "質問の動詞を受けて肯定する",
+          "gloss": "はい、話せます",
+          "status": "verified"
+        },
+        {
+          "key": "extra/付加疑問",
+          "fingerprint": "42cb0e1277823ea1c992bc8f294c81a9a4a367b6b567896f198d6fc6ff540f0b",
+          "core": "c2",
+          "interpretation": "直前の動作を受けて確認する",
+          "gloss": "～したよね",
+          "status": "verified"
+        },
+        {
+          "key": "extra/so do I",
+          "fingerprint": "4e7bcd7169e9caed9116c2cb1dbd07355bbeeb72cb76200f5dc6570ad9e5cf13",
+          "core": "c2",
+          "interpretation": "相手と同じことが自分にも当てはまる",
+          "gloss": "私もそうだ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/neither do I",
+          "fingerprint": "32ea372b9934e0f13756896f1f2122c433a04ae144777fecd21fb0d4426e3da7",
+          "core": "c2",
+          "interpretation": "相手の否定を自分にも当てはめる",
+          "gloss": "私も～しない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/do so",
+          "fingerprint": "92aaedd85c004fbcb86acdeb4c69147d02c37add49d201c1ed61c0dbfd996fa4",
+          "core": "c2",
+          "interpretation": "前の行動をそのまま指し直す",
+          "gloss": "そうする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/do one's best to do",
+          "fingerprint": "581e96573912edddb56fad21867c3e70390defb83f4783dfb8631cd858c2262f",
+          "core": "c1",
+          "interpretation": "できる範囲で最大限に行う",
+          "gloss": "最善を尽くす",
+          "status": "verified"
+        },
+        {
+          "key": "extra/do A good",
+          "fingerprint": "1235ade113ac6a005b985d8c6ff2d2c0f8fc0bc2a56ede45d5e15fc67f663808",
+          "core": "c1",
+          "interpretation": "相手に良い作用をもたらす",
+          "gloss": "ためになる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/do A a favor",
+          "fingerprint": "830235550fd44016f55b2836dfae6be68215abd951054b615d54ddb5b29b9139",
+          "core": "c1",
+          "interpretation": "相手のために一つ親切な行動をする",
+          "gloss": "頼みを聞く",
+          "status": "verified"
+        },
+        {
+          "key": "extra/do away with",
+          "fingerprint": "eac2b402f7c1fbdca9ce17535688249e40f8c5776897bb80f49d44664d2d8c2f",
+          "core": "c1",
+          "interpretation": "制度をなくして使わないようにする",
+          "gloss": "廃止する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/make do with",
+          "fingerprint": "088e96f41425d1c49dcf4e797c901ff6c1d82018bd757180ea7862f00b883a51",
+          "core": "c3",
+          "interpretation": "不十分な物を工夫して役立てる",
+          "gloss": "～で間に合わせる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/could do with",
+          "fingerprint": "2bf2143219d88ce4cec63dd76f5f0de715335902d07e60a1ab8f4ddf0d1db725",
+          "core": "c3",
+          "interpretation": "今の自分にちょうど役立つ",
+          "gloss": "～が欲しい",
+          "status": "verified"
+        },
+        {
+          "key": "extra/what to do with",
+          "fingerprint": "0a36bcfd4f956f8916769004e2460e05e35a4398e455c5f34248fa7a64b01c2e",
+          "core": "c1",
+          "interpretation": "対象にどんな処置をするかを問う",
+          "gloss": "～をどう扱う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have nothing to do with",
+          "fingerprint": "f2877d59ec7d83e3c8032926bce4b7ec6e79f1c963dc77765344592c60146beb",
+          "core": "c1",
+          "interpretation": "二つの間に共通の関わりがない",
+          "gloss": "無関係だ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/do justice to",
+          "fingerprint": "26c7969d4d309e0262d61157472654bd624a998f7463fea8f4b54f618efdda10",
+          "core": "c1",
+          "interpretation": "本来の価値に見合う表現をする",
+          "gloss": "魅力を十分伝える",
+          "status": "verified"
+        },
+        {
+          "key": "extra/do the trick",
+          "fingerprint": "e78b3f0ce5014d9c8beb383bc637afdb180443357abd777dbdf28ffed356b442",
+          "core": "c3",
+          "interpretation": "必要な効果を出して問題を解決する",
+          "gloss": "うまくいく",
+          "status": "verified"
+        },
+        {
+          "key": "extra/do up",
+          "fingerprint": "50e15d098cd7e9ac0915ae1fd903e4ce7ab2cdb2d9949fb61eb242e0cc81342c",
+          "core": "c1",
+          "interpretation": "外れている部分を留め合わせる",
+          "gloss": "ボタンを留める",
+          "status": "verified"
+        },
+        {
+          "key": "extra/do over",
+          "fingerprint": "5cad9343c00575ee0791fb1d102cf046a879119fc82b00b17088e83bb07d2da5",
+          "core": "c1",
+          "interpretation": "同じ作業を初めからもう一度行う",
+          "gloss": "やり直す",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be done with",
+          "fingerprint": "e53ca363ba2f07daa9770354cf4f371d48a0840b5e6b8a865cd7a0a25908bde1",
+          "core": "c1",
+          "interpretation": "その行動をこれ以上続ける気がない",
+          "gloss": "もうこりごりだ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/do nothing but",
+          "fingerprint": "28fcc7c5c298991a4d998697e590c361d320a3cd13fef022edc0d12f29b3fc00",
+          "core": "c1",
+          "interpretation": "ほかの行動は一切しなかった",
+          "gloss": "～してばかりいる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/will do",
+          "fingerprint": "ae5e722b2deac986d80eed1ba2ee8dbf31295bf96944de3c03b3d214e9af83c1",
+          "core": "c2",
+          "interpretation": "頼まれた行動を引き受ける",
+          "gloss": "そうします",
+          "status": "verified"
+        },
+        {
+          "key": "extra/do someone over",
+          "fingerprint": "c6ba2a643660f22deb656102dc0a887d584dc3678232651dbb316eeef5616315",
+          "core": "c1",
+          "interpretation": "暴力で相手をひどく痛めつける",
+          "gloss": "袋だたきにする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/do someone in",
+          "fingerprint": "57ffb1c00b5b78135821aef3cdb4b49eab7e8e8acab51dae4738d6d90c9369ab",
+          "core": "c1",
+          "interpretation": "相手の命を奪う俗な言い方",
+          "gloss": "殺す",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

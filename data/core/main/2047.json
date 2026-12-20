@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:2047",
+      "headword": "inhibit",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/inhibit",
+        "https://www.merriam-webster.com/dictionary/inhibit"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "働きを抑え込む",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 in-",
+                "meaning": "中に"
+              },
+              {
+                "form": "habere",
+                "meaning": "保つ"
+              }
+            ],
+            "meaning": "中に引き留める"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "8d92c0de0b77598dcc681412c4e7c17cb4849d2dfb04dd10747619cba22ce455",
+          "core": "c1",
+          "interpretation": "法の力で行動を差し止める",
+          "gloss": "禁止する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "2e6df60c3c0211d5c93f7e5da9b68765faa0941a57d4dddf205f6b196f3aad01",
+          "core": "c1",
+          "interpretation": "成長する力を弱める",
+          "gloss": "妨げる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "8cb974d886e878721f8bcb07ba64b45837af8e27189b058b9e08754d6061b3d4",
+          "core": "c1",
+          "interpretation": "人目を意識させ自由を奪う",
+          "gloss": "萎縮させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/—/1",
+          "fingerprint": "4215235280e75463b8505a5888728b1aed63150b192d82082b0432a6daf353b9",
+          "core": "c1",
+          "interpretation": "やろうとする気持ちをそぐ",
+          "gloss": "意欲を抑える",
+          "status": "verified"
+        },
+        {
+          "key": "extra/inhibit someone from doing",
+          "fingerprint": "953de09c58ce89e93d59b0b4cbb5e8b61d1eed3db4bc0e48e5e3fb09d23a80b7",
+          "core": "c1",
+          "interpretation": "不安が発言にブレーキをかける",
+          "gloss": "ためらわせる",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:2048",
+      "headword": "hamper",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/hamper",
+        "https://www.merriam-webster.com/dictionary/hamper"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "動きを縛る",
+          "origin": {
+            "parts": [
+              {
+                "form": "中英語 hampren",
+                "meaning": "閉じ込める、妨げる"
+              }
+            ],
+            "meaning": "自由に動けなくする"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "物をまとめる大かご",
+          "origin": {
+            "parts": [
+              {
+                "form": "アングロフランス語 hanaper",
+                "meaning": "杯を収める容器"
+              }
+            ],
+            "meaning": "物を入れる容器"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "fa4ef6b53ffd656e1f46e6c06f2e978fadad19b042281d0e080f721c9f4da8f3",
+          "core": "c1",
+          "interpretation": "足の動く範囲を狭める",
+          "gloss": "動きを妨げる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "a005e0a154c90a4f39e56ede47309352f8fbb67065842d89e765ba3dbb4b7f7b",
+          "core": "c1",
+          "interpretation": "必要な仕組みが使えず進行が滞る",
+          "gloss": "支障を来す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "cfb99d80623d2f7fdf6234081ee6613e91c4e735f2f70c562e4bd48a4b4a4df7",
+          "core": "c1",
+          "interpretation": "自由に活動できる幅を狭める",
+          "gloss": "制限する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "6cf4fa7bb83694a244b627f3d52672d099a682363f68063d067fb662bf198f43",
+          "core": "c1",
+          "interpretation": "体の不調で力を出しきれなくする",
+          "gloss": "足を引っ張る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/—/1",
+          "fingerprint": "a993e547c3968dcb4bf3af680a3394da50c76a1b3e8eea3554a5ea8451a71ad2",
+          "core": "c2",
+          "interpretation": "洗う衣類をまとめておく容器",
+          "gloss": "洗濯かご",
+          "status": "verified"
+        },
+        {
+          "key": "extra/picnic hamper",
+          "fingerprint": "649afab841b3dc86da08c47b99ce10ad74e74e534d7b8351efcfa5bfc424297d",
+          "core": "c2",
+          "interpretation": "食事一式を詰めて運ぶ容器",
+          "gloss": "ピクニック用かご",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:2049",
+      "headword": "lure",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/lure",
+        "https://www.merriam-webster.com/dictionary/lure"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "魅力で引き寄せる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古仏語 loirre",
+                "meaning": "鷹を呼び戻す道具"
+              }
+            ],
+            "meaning": "鷹を誘う仕掛け"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "2779776ad2916dca561db68fb7df72a18632ea425b7d86ee023f8219189ee819",
+          "core": "c1",
+          "interpretation": "獲物に見せて鷹を呼ぶ道具",
+          "gloss": "呼び戻し用のおとり",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "30346f9d52f0f4da9dd00f8ada401ec231b2a7447bafb200f3f5cc35a80c1d16",
+          "core": "c1",
+          "interpretation": "人を呼び込む有利な条件",
+          "gloss": "誘因",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "e618b8f1a632f7b014bc3b11fe2b5d2e4fcb74e5ab79cf2bd1b2f1ba6a10e171",
+          "core": "c1",
+          "interpretation": "心を引いて離さない力",
+          "gloss": "魅力",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "08c48a8fcd9a0479706d222511e2baaa16c70256178a8207805ba93073963068",
+          "core": "c1",
+          "interpretation": "餌に見せて魚を引く仕掛け",
+          "gloss": "疑似餌",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/1",
+          "fingerprint": "09e9ec7ed911d09507c39d4747ca76c72b599f932246d1993d7028231be2ab77",
+          "core": "c1",
+          "interpretation": "獲物を近寄らせる体の一部",
+          "gloss": "誘引突起",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "23a686d6b68e6e011daa6b6a6e96e9514f8d79949b36fc98db78a701c957dece",
+          "core": "c1",
+          "interpretation": "感覚に訴えて中へ誘う",
+          "gloss": "引き寄せる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/lure someone into doing",
+          "fingerprint": "cc16f8e821545252d0efd238999dba8eec15bc95b52de78b057eb16eb328a095",
+          "core": "c1",
+          "interpretation": "魅力に負けて行動するよう仕向ける",
+          "gloss": "誘い込む",
+          "status": "verified"
+        },
+        {
+          "key": "extra/lure away from",
+          "fingerprint": "b2c3777227e77ddf9df290070b38ce4dce734347d7576f808608c00331b64f27",
+          "core": "c1",
+          "interpretation": "他の楽しみから関心を奪う",
+          "gloss": "呼び込む",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:2050",
+      "headword": "reassure",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/reassure",
+        "https://www.merriam-webster.com/dictionary/reassure"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "安心を取り戻させる",
+          "origin": {
+            "parts": [
+              {
+                "form": "re-",
+                "meaning": "再び"
+              },
+              {
+                "form": "assure",
+                "meaning": "確信させる"
+              }
+            ],
+            "meaning": "確信を取り戻させる"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "c9475b6d83b5a4d380630ca59bce76bc66dadc35eab4ee7c4dd27c8c63a85a24",
+          "core": "c1",
+          "interpretation": "確かな返答で疑いをなくす",
+          "gloss": "念を押して安心させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "8e8cb3c86f082b96792c4b8bcbbc74cbc8888ae2727dac9a8186cec7729d6f4d",
+          "core": "c1",
+          "interpretation": "慣れたものが不安を取り去る",
+          "gloss": "安心させる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/reassure someone about",
+          "fingerprint": "cb1914e7dc738ef554c3cf3fa4dfbd9c85ea60e6477ee673a341d7106d2d3709",
+          "core": "c1",
+          "interpretation": "見通しを与えて心配を和らげる",
+          "gloss": "不安を解く",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be reassured to hear",
+          "fingerprint": "31edbf32249676abb350d0fe89b4f43920d9557c7a08a16c9b2fa56266809ee0",
+          "core": "c1",
+          "interpretation": "無事だと分かって緊張が解ける",
+          "gloss": "ほっとする",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

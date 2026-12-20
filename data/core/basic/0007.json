@@ -1,0 +1,558 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:7",
+      "headword": "in",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/sit-in",
+        "https://www.etymonline.com/word/in-",
+        "https://www.etymonline.com/word/in",
+        "https://www.merriam-webster.com/dictionary/in"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "範囲の内側",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 in",
+                "meaning": "中に、中へ"
+              }
+            ],
+            "meaning": "中に、中へ"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "綴りを縮めた記号",
+          "origin": {
+            "parts": [
+              {
+                "form": "in.／In／IN",
+                "meaning": "語頭の文字など"
+              }
+            ],
+            "meaning": "長さ・元素・州名などの略記"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c3",
+          "image": "打ち消す",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 in-",
+                "meaning": "否定"
+              }
+            ],
+            "meaning": "～でない"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c4",
+          "image": "中に入れる",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 in-",
+                "meaning": "～の中に"
+              }
+            ],
+            "meaning": "中へ"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c5",
+          "image": "その場での集団行動",
+          "origin": {
+            "parts": [
+              {
+                "form": "英語 sit",
+                "meaning": "座る"
+              },
+              {
+                "form": "in",
+                "meaning": "中に"
+              }
+            ],
+            "meaning": "中に居続ける行動"
+          },
+          "bridge": "sit-inのような表現から、集団で行う活動の名に広がった。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/preposition/1a/1",
+          "fingerprint": "a09083c2313541ef3746b45dffcd0da9f55fb0fb3594d57a0da42886ffc6af2b",
+          "core": "c1",
+          "interpretation": "囲まれた空間の内側にある",
+          "gloss": "～の中に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/1b/1",
+          "fingerprint": "8493f2cf6f4501e36663d9e934c17363ff998536eacdf273c96eeebf3c03d406",
+          "core": "c1",
+          "interpretation": "移した結果その中に収まる",
+          "gloss": "～の中へ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/2/1",
+          "fingerprint": "12ff1b31062b1fb92d43ebe4d16b6eff4170a189202d70fa0670ce8b4882bae9",
+          "core": "c1",
+          "interpretation": "決まった表記形式の中で書く",
+          "gloss": "～で",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/3a/1",
+          "fingerprint": "046bcda2c63343c4ebd01eb58829a8227058d8daa1a340f945e873e5a2ce8e3f",
+          "core": "c1",
+          "interpretation": "比べる範囲を一つの面に絞る",
+          "gloss": "～の点で",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/3b/1",
+          "fingerprint": "2583ab2978c5e313d40b86f3f26e078164a281b25e70195ded03b4968c07c4d0",
+          "core": "c1",
+          "interpretation": "分かれた結果の形を示す",
+          "gloss": "二つに",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/4/1",
+          "fingerprint": "4edb9da2939582ef7506f686373f48e109995ab3405af0855cd4cc90d59ca41e",
+          "core": "c1",
+          "interpretation": "行為に込める目的を示す",
+          "gloss": "～を記念して",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/5/1",
+          "fingerprint": "c3c4014486b64bf69995ee442d69c8e69dcc7962024cd0a4d42ab867e6bfc64e",
+          "core": "c1",
+          "interpretation": "母数の中に含まれる割合を示す",
+          "gloss": "～人に一人",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/1a(1)/1",
+          "fingerprint": "c0be28f51581a8b17e6810096ae09221f05ac7671fcbc8798d831bc8d2e444e1",
+          "core": "c1",
+          "interpretation": "外からこちら側の空間へ移る",
+          "gloss": "中へ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/1a(2)/1",
+          "fingerprint": "af23f0e8df4c47c6c95c30309169b89c067e45c0f7269433cce923828be8633f",
+          "core": "c1",
+          "interpretation": "目的地の内側に入る",
+          "gloss": "到着する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/1a(3)/1",
+          "fingerprint": "adf64e3e48e461f35507adcba421ecbea4f1fae6862aa204fd14b1106cde1452",
+          "core": "c1",
+          "interpretation": "対象に近い範囲まで寄る",
+          "gloss": "近づいて",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/1b/1",
+          "fingerprint": "78b7633c1b84088500707b8edf8f0c764faddd0018521fb9534d06a63a72e0ee",
+          "core": "c1",
+          "interpretation": "外から材料を加えて中になじませる",
+          "gloss": "混ぜ込む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/1c/1",
+          "fingerprint": "e49ecd5dd6adea7eecffa944ee11bfc02ccc350ffdb9393913c97e0534c1c7dc",
+          "core": "c1",
+          "interpretation": "決まった空間にぴたりと収まる",
+          "gloss": "はまる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/2a/1",
+          "fingerprint": "3f10c86796823321fe2f70f3365ce9a1d87c82c8b2bb7b9940a4f9912b9231cc",
+          "core": "c1",
+          "interpretation": "全員がもう外にはいない",
+          "gloss": "中にいる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/2a.especially/1",
+          "fingerprint": "5f8953e7e73cd4d020dce898958634a719e75c589e460ebf7ad670619622ba29",
+          "core": "c1",
+          "interpretation": "勤務場所の内側にいる",
+          "gloss": "在席している",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/2b/1",
+          "fingerprint": "9f23c45465eee6d95c677e980e6831aa69f10a45533936ddd74c8a9a979c853a",
+          "core": "c1",
+          "interpretation": "事情を共有する側に加わっている",
+          "gloss": "一枚かんでいる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/2c(1)/1",
+          "fingerprint": "0998c125128debee6ec66da4dbe6fb4096752011deb50d4daf3466392f38fa48",
+          "core": "c1",
+          "interpretation": "相手の仲間の輪に入っている",
+          "gloss": "親しい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/2c(2)/1",
+          "fingerprint": "e0b4f8829e8d0d3ad61e2677aa77c907688064c6b4ba12a291540ee5d56a8819",
+          "core": "c1",
+          "interpretation": "相手との関係が悪い状態にある",
+          "gloss": "不興を買っている",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/2c(3)/1",
+          "fingerprint": "c3e5f9d09f16c3dcd14d97c9d3307e8e833f8cea3262827dec457785a3de533a",
+          "core": "c1",
+          "interpretation": "選ばれる側に入ったも同然",
+          "gloss": "当選した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/2d/1",
+          "fingerprint": "d56df3a5a302a61da32ab70a40dd2df0ca54d9add46bad2a01076111cac617da",
+          "core": "c1",
+          "interpretation": "流行の範囲に再び入る",
+          "gloss": "はやっている",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/2f/1",
+          "fingerprint": "8c72ef3580b465290a17e3ff818aa06d1d34ea624ae982114f74cd5498f7e8a0",
+          "core": "c1",
+          "interpretation": "情報が集める側の手元に届く",
+          "gloss": "出そろう",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/2g/1",
+          "fingerprint": "0cba21dc368beb60cab507cae93e06495afb13a42d0ed769824d89163a4633de",
+          "core": "c1",
+          "interpretation": "見えない状態から画面に現れる",
+          "gloss": "浮かび上がる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/1a/1",
+          "fingerprint": "13c421dfe5db38ef169c45c7a96a23c3c104243d614b102f7ee4998bce6545f1",
+          "core": "c1",
+          "interpretation": "外側と対になる内向きの面",
+          "gloss": "内側の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/1b/1",
+          "fingerprint": "59a72f42db263c1780330ac0d6bea1984e69b232a9f9e371e20f801a3cea5460",
+          "core": "c1",
+          "interpretation": "政権の座にいる側の",
+          "gloss": "与党の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/1c/1",
+          "fingerprint": "96c084b6ee997e1e020a4b1b94dc52a0105fa0dac6ea2afffdc0d655d9350056",
+          "core": "c1",
+          "interpretation": "仲間の中だけで通じる",
+          "gloss": "内輪の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/2/1",
+          "fingerprint": "d138f567ec959a3424bc3214c5e250aad0b33e78cefc8b527877f3076e72607d",
+          "core": "c1",
+          "interpretation": "中心地に向かって入ってくる",
+          "gloss": "到着する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/3a/1",
+          "fingerprint": "1c2c7bbe20be82352f5f6f6154745f6635ba20e4c7cb205d025d3fd9270251ce",
+          "core": "c1",
+          "interpretation": "流行の中心に位置する",
+          "gloss": "人気の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/3b/1",
+          "fingerprint": "a411908d37dac46d0b319410362627b9475b926898080a0b2967a160106d55bd",
+          "core": "c1",
+          "interpretation": "流行に乗って目立つ集団の",
+          "gloss": "いけている",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/1/1",
+          "fingerprint": "1398311a14c6bb10d60f6a46242bf171005ecb25d6020c7a497febf1ca7ad802",
+          "core": "c1",
+          "interpretation": "権力の中枢にいる人たち",
+          "gloss": "政権側",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/2/1",
+          "fingerprint": "3f79b0989d43ba7b693b81986ddb5e0ff0fd77ab15651104a94ddf534973a3d8",
+          "core": "c1",
+          "interpretation": "内側に入る手助けをするつながり",
+          "gloss": "つて",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/abbreviation/1/1",
+          "fingerprint": "c92905e9871355e14a013d3c1234a7e600ff983f253a4199bb8e5c42f930b187",
+          "core": "c2",
+          "interpretation": "inchを冒頭二文字で縮める",
+          "gloss": "インチ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/6/symbol/—/1",
+          "fingerprint": "48f77f1c3075c986dfe96c5de9a5fd7d5ba71c41cf866a2e919a9c370d3a4bab",
+          "core": "c2",
+          "interpretation": "indiumを元素記号で示す",
+          "gloss": "インジウム",
+          "status": "verified"
+        },
+        {
+          "key": "mw/7/abbreviation/—/1",
+          "fingerprint": "3f5ca5418fd4bd128011fd3b634442c163cb4c52001f05a6f836e897a5235fee",
+          "core": "c2",
+          "interpretation": "州名Indianaを二文字で表記する",
+          "gloss": "インディアナ州",
+          "status": "verified"
+        },
+        {
+          "key": "mw/8/prefix/—/1",
+          "fingerprint": "f5be7a1ee4dae858314d7400061769d6638c5a232f361ab71bddbe8f9144d7d1",
+          "core": "c3",
+          "interpretation": "完全という性質を打ち消す",
+          "gloss": "不～",
+          "status": "verified"
+        },
+        {
+          "key": "mw/9/prefix/1/1",
+          "fingerprint": "2596198e4a9b3d10f2f1de5986aa7ffeca0a88173d8a903f05da84bd07d42d02",
+          "core": "c4",
+          "interpretation": "対象を中に収める",
+          "gloss": "～の中へ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/9/prefix/2/1",
+          "fingerprint": "48c008e0ada0f099dd2962db3a5f8b14764df98f66f3e1619531ad7c6bb6a174",
+          "core": "c4",
+          "interpretation": "危険という状態に置く",
+          "gloss": "～に陥れる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/11/noun combining form/—/1",
+          "fingerprint": "0f72966420c622e6a6f67d8d0bef73bb85e862826b1eb4a74c7cab99f2c4ee08",
+          "core": "c5",
+          "interpretation": "その場に座り続ける抗議行動",
+          "gloss": "座り込み",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in + 月・年",
+          "fingerprint": "014322b7c40d76bbc3b6037a7adce2ca4358880a8774628556e8d0827df7958a",
+          "core": "c1",
+          "interpretation": "ある期間のどこかに位置する",
+          "gloss": "～に",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in + 期間（今から）",
+          "fingerprint": "c3d03872adf2c4212cd94be3dc7fef0410bdac8f691d8ec54b45035e6028917b",
+          "core": "c1",
+          "interpretation": "今からその時間が経った地点",
+          "gloss": "～後に",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in + 期間（所要時間）",
+          "fingerprint": "1eee0f75314295c9a5783790a2697c411f825d26d3932e947e7f67a88456eb95",
+          "core": "c1",
+          "interpretation": "完了までを一定の時間枠に収める",
+          "gloss": "～で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/否定文 + in + 期間",
+          "fingerprint": "522d3dc51783e2c47d42d73cffd2f9b54a3b6e37a20dada4b04690ee01c9cdb3",
+          "core": "c1",
+          "interpretation": "期間全体を否定の対象にする",
+          "gloss": "～の間ずっと",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in doing",
+          "fingerprint": "ed721e9f4250b14e62573fbe2cb16a8bde8ec4e0c272bc832a7800e2654c1a7e",
+          "core": "c1",
+          "interpretation": "ある行動の過程で別のことが起きる",
+          "gloss": "～する中で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in that",
+          "fingerprint": "0098caef7d8dcff215b03c3b90d9233b0e19a99816f4adb3d877acf5b346ffc0",
+          "core": "c1",
+          "interpretation": "特徴が当てはまる点を文で示す",
+          "gloss": "～という点で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in + 言語",
+          "fingerprint": "fd52ef461b94f18ec2344d011282bd07997a1a703d7783a0baee10859859e296",
+          "core": "c1",
+          "interpretation": "表現する言語の枠を選ぶ",
+          "gloss": "～語で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in + 服装",
+          "fingerprint": "9b6860df8d83d264f92de3d7fdfb17ab0de1563014ad3f9abb2c3ccf3e061261",
+          "core": "c1",
+          "interpretation": "体が衣服に包まれている",
+          "gloss": "～を着た",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in time for",
+          "fingerprint": "0fbc8114e574b36b02a18ddbab88d7acd8c0692571a726a503a108c72685c602",
+          "core": "c1",
+          "interpretation": "間に合う時間の範囲に収まる",
+          "gloss": "間に合って",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in case",
+          "fingerprint": "38375caae2596cb114d8887d38c97825927b6d2ca497a0c3c6501b4ff57faffb",
+          "core": "c1",
+          "interpretation": "起こりうる状況を見越して備える",
+          "gloss": "～するといけないので",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in case of",
+          "fingerprint": "cd39ec7a0fd096a06695c920c3e7b7b863f1855e37e822bb4231c88e89f2c083",
+          "core": "c1",
+          "interpretation": "特定の状況に入ったときの対応を示す",
+          "gloss": "～の場合には",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in spite of",
+          "fingerprint": "d212db946d004c08193b62a85e3a1cd7692b0bb912b17930f4877df952bfdf4d",
+          "core": "c1",
+          "interpretation": "妨げがあっても結果は変わらない",
+          "gloss": "～にもかかわらず",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in terms of",
+          "fingerprint": "e7d4d52623fe670fe91483008807738d557d6d7b1e31683cfd63ee3722bdd1c1",
+          "core": "c1",
+          "interpretation": "比べる枠組みを決める",
+          "gloss": "～の点では",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in the long run",
+          "fingerprint": "7e8fc1c71939b385748eb9821a616b790d434f9e3e58a56150c02dcd36f95926",
+          "core": "c1",
+          "interpretation": "長い期間全体で結果を見る",
+          "gloss": "長い目で見れば",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in return for",
+          "fingerprint": "095bfa3c1cb6dd7f4ad519db7b9c7455a0de8acaabc06763685571fb787a4de3",
+          "core": "c1",
+          "interpretation": "受けたことに応える形で返す",
+          "gloss": "～のお返しに",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in favor of",
+          "fingerprint": "2db8c82e1485eef0a5058756bff55e2cfcf2098ac475bfab09268851002ecbfa",
+          "core": "c1",
+          "interpretation": "賛成する側に立つ",
+          "gloss": "～に賛成して",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in charge of",
+          "fingerprint": "f9c1c347f20290d385b188657d7c074538f0ee43b1f6994dae99d7b9a6b1cd5a",
+          "core": "c1",
+          "interpretation": "責任を担う立場にいる",
+          "gloss": "～を担当して",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in person",
+          "fingerprint": "55b801896eea2d34502abd6dcf16fb0b1a81d9b03d5266b33f41f15199bf2314",
+          "core": "c1",
+          "interpretation": "代理や通信を介さず本人がその場にいる",
+          "gloss": "直接",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be in for",
+          "fingerprint": "04c70fa95ccb530415043f2ee100a7247b9e9a4897ddc3cd1bd4ff2db43a6f4a",
+          "core": "c1",
+          "interpretation": "これから経験する状況が待っている",
+          "gloss": "～を経験することになる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/count someone in",
+          "fingerprint": "a34b6df87afb7fb1493cd6639e24af14df4187f3ef0431a9657d648eb543ed7c",
+          "core": "c1",
+          "interpretation": "参加者の中に数え入れる",
+          "gloss": "仲間に入れる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in and out of",
+          "fingerprint": "f6c10dcf52c2a683fe321e65de365fdd5429ff4819fd88adda29875483595666",
+          "core": "c1",
+          "interpretation": "内と外を行き来する",
+          "gloss": "出たり入ったり",
+          "status": "verified"
+        },
+        {
+          "key": "extra/the ins and outs of",
+          "fingerprint": "6bfb32188fa50cb1bac50828da5af7c53721112ea6b18e8e0c66df7ffc04d84f",
+          "core": "c1",
+          "interpretation": "表から見えない仕組みまで含める",
+          "gloss": "隅々までの事情",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

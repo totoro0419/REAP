@@ -1,0 +1,844 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:509",
+      "headword": "cent",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/cent",
+        "https://www.merriam-webster.com/dictionary/cent"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "百分の一の金額",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 centum",
+                "meaning": "百"
+              }
+            ],
+            "meaning": "百"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "世紀の略記",
+          "origin": {
+            "parts": [
+              {
+                "form": "century",
+                "meaning": "百年"
+              }
+            ],
+            "meaning": "百年"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "a3b49d53ba177d2cded7dfa22a63dc4a8f542e1a75143f4dd2168ec6d35368a8",
+          "core": "c1",
+          "interpretation": "基本通貨の百分の一で差を測る",
+          "gloss": "セント",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "d79ec5b19aa82697fe89c7bfb74f0b260f9e6d0d0cdb402c50f755dfddf60e83",
+          "core": "c1",
+          "interpretation": "百分の一の価値を持つ硬貨",
+          "gloss": "一セント硬貨",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/abbreviation/4/1",
+          "fingerprint": "86225266b16059b68ddbad7fd5eff3622d2b626010079015511fc5d629843556",
+          "core": "c2",
+          "interpretation": "百年の区切りを略して書く",
+          "gloss": "世紀",
+          "status": "verified"
+        },
+        {
+          "key": "extra/not a cent",
+          "fingerprint": "883c2405731849feafbf776782c463ca77a85a59c96ebd5a779e86a0193d4189",
+          "core": "c1",
+          "interpretation": "最小の金額まで否定する",
+          "gloss": "一銭も",
+          "status": "verified"
+        },
+        {
+          "key": "extra/every cent",
+          "fingerprint": "e829e2c83e0fed940ed7680f34d4d9e1c4573f030ae96aa0f62480381c2c7e74",
+          "core": "c1",
+          "interpretation": "払ったお金の端数まで価値を認める",
+          "gloss": "払っただけの価値",
+          "status": "verified"
+        },
+        {
+          "key": "extra/put in one's two cents",
+          "fingerprint": "8185899c3c69d0836b94f83663ab826a205f57a4bb9e6195a2df1dc88c57432f",
+          "core": "c1",
+          "interpretation": "少額にたとえて控えめに意見を添える",
+          "gloss": "一言意見を言う",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:510",
+      "headword": "season",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/season",
+        "https://www.merriam-webster.com/dictionary/season"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "何かが巡ってくる時期",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 satio",
+                "meaning": "種まき"
+              }
+            ],
+            "meaning": "種まき"
+          },
+          "bridge": "種をまく時期から、物事に適した時期へ。"
+        },
+        {
+          "id": "c2",
+          "image": "ほどよく仕上げる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古フランス語 saisonner",
+                "meaning": "熟させる・味をつける"
+              }
+            ],
+            "meaning": "熟させる・味をつける"
+          },
+          "bridge": "果実が旬に熟して味がよくなることから。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "903e1a16dbc79a7c77edc7b6236bb7ad64fdd899ae2935c98bfc59fa3e6fe9db",
+          "core": "c1",
+          "interpretation": "ある状態が続く一時期",
+          "gloss": "時代",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "802f04c19423c9403c6f444087088f01b971d5a9b07e759d2d1229603fb9c9fd",
+          "core": "c1",
+          "interpretation": "行動にふさわしい時がある",
+          "gloss": "潮時",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c/1",
+          "fingerprint": "9025d7362f148080f5540b620438497c1949de3b75933cf88d5a08098131c7a5",
+          "core": "c1",
+          "interpretation": "長さを決めず一区切りの間",
+          "gloss": "しばらく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "d3187c59e415f97c3ff51fdcfd705d22f2774d9d4a2ce0140782866b12ee928b",
+          "core": "c1",
+          "interpretation": "特定の症状が出やすい時期",
+          "gloss": "季節",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a(1)/1",
+          "fingerprint": "cb7da848dc72f32e5e495ac2b97204dab048573facb5acfba0b102707bdbd22c",
+          "core": "c1",
+          "interpretation": "農作業が集中する時期",
+          "gloss": "収穫期",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a(2)/1",
+          "fingerprint": "530bf356f939cbe78b886c5dbadc1082e5547283d1ad7e89e6a2fffa05806f03",
+          "core": "c1",
+          "interpretation": "生き物が子を残す時期",
+          "gloss": "繁殖期",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a(2).also/1",
+          "fingerprint": "2622649e57a9ff2f895e3698047033c6f777e6d0a2d4b7710e670fe7f0585ba0",
+          "core": "c1",
+          "interpretation": "繁殖できる時期に入っている",
+          "gloss": "発情期で",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a(3)/1",
+          "fingerprint": "0d538243594eb9ecd9edfe373f2224883c246814ff49bf7e252645b4ebd6bb9c",
+          "core": "c1",
+          "interpretation": "同じ天候が続く一年の一部",
+          "gloss": "乾季",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a(4)/1",
+          "fingerprint": "17a5608a09dd1ec9cb2f7aae14bf155a7e28eb45861a31c0bda9678b06eb9f05",
+          "core": "c1",
+          "interpretation": "特定の活動に適した時期",
+          "gloss": "シーズン",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a(5)/1",
+          "fingerprint": "a92ec6f1fce85b8a29086ad5fb85d5a3ecf5136c312d788dba312e33276d3d73",
+          "core": "c1",
+          "interpretation": "人出が最も多くなる時期",
+          "gloss": "最盛期",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "ae8e88e3206c767e178a0ec3b8c9b2e46b8a75fc53b922225d4863cfdaf795ca",
+          "core": "c1",
+          "interpretation": "一年の気候の移り変わりを区切る",
+          "gloss": "季節",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2c/1",
+          "fingerprint": "949dc856e64d1d604a4b80ba4bf5d40e75414488a9412e2dcac7fc10e83f193d",
+          "core": "c1",
+          "interpretation": "祝祭が続くひとまとまりの期間",
+          "gloss": "祝祭シーズン",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2d/1",
+          "fingerprint": "0a494e815e34242036d1f240283b8101cacb89170d25d8e829c904ec7a6d12b9",
+          "core": "c1",
+          "interpretation": "続けて放送する回を一組にする",
+          "gloss": "シーズン",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "940e75a219b19a82dcd247d139a1cce7da369e92373dcd457a8e41397396eccd",
+          "core": "c1",
+          "interpretation": "季節の巡りで年齢を数える",
+          "gloss": "歳",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "c87e5c89802ac1bb97bf13c3aa68c1148f464ed35a351addc20708361d73ed32",
+          "core": "c2",
+          "interpretation": "料理の味を整えるもの",
+          "gloss": "味付け",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5/1",
+          "fingerprint": "b31a59e0c284868f6bd7c750d342ecbdf627d0b35941d3e99d15a66c0c4b72ae",
+          "core": "c1",
+          "interpretation": "試合を続けて行う期間",
+          "gloss": "競技シーズン",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6/1",
+          "fingerprint": "09793316e45483f2207662f4230bc77e99f41253c24940fa81fca426f2d8780f",
+          "core": "c1",
+          "interpretation": "次の営業期まで休みに入る",
+          "gloss": "今季の営業を終える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1a/1",
+          "fingerprint": "8c85927669548ad29a7577d9def88c535be9fe1ad6ea20657dd93658dc39d3ec",
+          "core": "c2",
+          "interpretation": "調味料で味を整える",
+          "gloss": "味付けする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1b/1",
+          "fingerprint": "37ee0747ba81c578b4b8415252ec4a9596e1daa58bdb89b6e283e668280f2122",
+          "core": "c2",
+          "interpretation": "文章に特色を加えて味わいを出す",
+          "gloss": "彩りを添える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1b.especially/1",
+          "fingerprint": "a059bb93d2ce920076d7cfb419cdcd6fca231e43e74092140ae4670528a2d927",
+          "core": "c2",
+          "interpretation": "単調さをなくす材料を混ぜる",
+          "gloss": "織り交ぜる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2a/1",
+          "fingerprint": "46e46cd2a769b93eb57e9e56db3ee4a27fa35969e1350d23c8f1bd93ad5c6f85",
+          "core": "c2",
+          "interpretation": "時間をかけて木を使える状態にする",
+          "gloss": "乾燥させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2b/1",
+          "fingerprint": "187a3f5b3d8a236216cecd609c73637aeaddfdb2a7b590ff5c6042b21f489204",
+          "core": "c2",
+          "interpretation": "経験を積ませて力を磨く",
+          "gloss": "鍛える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/—/1",
+          "fingerprint": "1eb29ff509e181ba8309e9bf2731b5a962a1d8ee6cf491bcf42c62e66f8a1d24",
+          "core": "c2",
+          "interpretation": "木材の水分が抜けて安定する",
+          "gloss": "乾燥する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in season",
+          "fingerprint": "3e8bc5d69dc902af19fe33edb2e05efc7fb0ac7ddcbb652a24cd0c87ac5c12c1",
+          "core": "c1",
+          "interpretation": "食べ頃の時期にある",
+          "gloss": "旬で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/out of season",
+          "fingerprint": "241307d6d10f911eb4e08482a5b7fdf630de4d13a1603b6af904cc2127607e62",
+          "core": "c1",
+          "interpretation": "収穫に適した時期から外れる",
+          "gloss": "季節外れに",
+          "status": "verified"
+        },
+        {
+          "key": "extra/season ticket",
+          "fingerprint": "6bb1d3c6a6f4249905919616d929bb248c7d58efd0bb5742750bbc5bb6c2cb1e",
+          "core": "c1",
+          "interpretation": "一期間を通して使える",
+          "gloss": "シーズン通しの",
+          "status": "verified"
+        },
+        {
+          "key": "extra/seasoned + 名詞",
+          "fingerprint": "a2a4d48679548f18b4b2b01bbb94a23668321aea7a335eccb2fc3d81abc3b4e4",
+          "core": "c2",
+          "interpretation": "経験を重ねて判断力が備わった",
+          "gloss": "熟練した",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:511",
+      "headword": "floor",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/floor",
+        "https://www.merriam-webster.com/dictionary/floor"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "足元を支える面",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 flōr",
+                "meaning": "床・地面・底"
+              }
+            ],
+            "meaning": "床・地面・底"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "096abc9b81f7d7c26c4ca2747a9a12f64b2cf2cb556fa10cb36be6c686022650",
+          "core": "c1",
+          "interpretation": "部屋で体を支える平面",
+          "gloss": "床",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "07e99319e9836e9ba63a7d38dc5d7d309183f33b5d6b2f7538466ae7b924c637",
+          "core": "c1",
+          "interpretation": "洞穴の中で足の着く面",
+          "gloss": "底",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "eb752ef9f05c539e0ad9e180a348c3e71b5304341ee30b2110480f271a85fde4",
+          "core": "c1",
+          "interpretation": "木々の下に広がる地面",
+          "gloss": "林床",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "041701935a35e496bae0ef3d3d092ab70de6a229cb42517cc6fff723a7ca024e",
+          "core": "c1",
+          "interpretation": "上下の空間を隔てる水平な構造",
+          "gloss": "床",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a.also/1",
+          "fingerprint": "8be101cdeb3ebc16819e5970cd237f5357e35c69b534c484b55b9887969faa27",
+          "core": "c1",
+          "interpretation": "同じ高さの床を共有する階層",
+          "gloss": "階",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/1",
+          "fingerprint": "7cfc35ab4748f2eeaa153c571c7536fe38d31da5dca666964642cd80f8d7e6d5",
+          "core": "c1",
+          "interpretation": "同じ階にいる人々をまとめる",
+          "gloss": "階の全員",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "2e8600a6e2dd94ff725db0da420b2c5c287fef45974af29d4dd8cd4195c75858",
+          "core": "c1",
+          "interpretation": "橋の上で通行を支える板",
+          "gloss": "床板",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5/1",
+          "fingerprint": "6fea74d5b30f76d5c88c6d975651749438d75962fe067a9cabc9c46b2f37fe31",
+          "core": "c1",
+          "interpretation": "機械を置き作業を行う場所",
+          "gloss": "工場の作業場",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5a/1",
+          "fingerprint": "3caf593433141e97af974a290de3101179440efc8cbd64ac8010403d33410242",
+          "core": "c1",
+          "interpretation": "傍聴席より下で議員が討論する場",
+          "gloss": "議場",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5b/1",
+          "fingerprint": "feb06655752d793621c76ae362fdf15a664ae300e537b829f965306ec38aa24a",
+          "core": "c1",
+          "interpretation": "選手が試合を行う床面",
+          "gloss": "コート",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6a/1",
+          "fingerprint": "7c608e14af30ea3128ed9c4ccdfd59530753e09457c87ae3328bc82fce23ac30",
+          "core": "c1",
+          "interpretation": "壇上に対して下にいる聴衆",
+          "gloss": "会場の聴衆",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6b/1",
+          "fingerprint": "85f203a4c4364513a1ff6a07f89676a3272e2ea145135490854989eb47034a72",
+          "core": "c1",
+          "interpretation": "議場で発言する機会を渡す",
+          "gloss": "発言権",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/7/1",
+          "fingerprint": "bff740f52a5adcb4adc31351ee5cadf6c63f70ce12aaa2456d3e39c1af811bd1",
+          "core": "c1",
+          "interpretation": "下に落ちないよう支える最低水準",
+          "gloss": "下限",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1/1",
+          "fingerprint": "2ec595789254ea10bfd4f0d4367cc1f2993f5a26c0b5047ccf3043851fcb6e48",
+          "core": "c1",
+          "interpretation": "一面に材料を敷き床にする",
+          "gloss": "床を張る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2a/1",
+          "fingerprint": "86601494179ba570d3070063185230eb2e226bc61d4daf75594774e9dba9a15a",
+          "core": "c1",
+          "interpretation": "打撃で床まで倒す",
+          "gloss": "打ち倒す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2b/1",
+          "fingerprint": "0148ae82f9f2d317626c7442f83953b07c03f9250db0f85749b7d29b92ea8fe6",
+          "core": "c1",
+          "interpretation": "倒れるほど困らせ答えを奪う",
+          "gloss": "途方に暮れさせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3/1",
+          "fingerprint": "3506566e076c7a447adc440364d8b978d30ecd0659ac064f7d87a30ba5828dcb",
+          "core": "c1",
+          "interpretation": "床に届くまでペダルを踏む",
+          "gloss": "踏み込む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3.also/1",
+          "fingerprint": "21f997a79b393596312ef2f5a803d6289ef26092756c9b68827c21efc6c6da6c",
+          "core": "c1",
+          "interpretation": "ペダルを底まで踏んで加速する",
+          "gloss": "急加速する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/take the floor",
+          "fingerprint": "41301414fa2042125e8497f485611310477136355044920d80ed2444ff74b06f",
+          "core": "c1",
+          "interpretation": "会場で発言する立場に立つ",
+          "gloss": "発言を始める",
+          "status": "verified"
+        },
+        {
+          "key": "extra/open the floor to",
+          "fingerprint": "a496e6800a89dbd982860004976b999c3e90f9df7504f4c7de6a514716fd0072",
+          "core": "c1",
+          "interpretation": "会場の人に話す機会を開く",
+          "gloss": "質問を受け付ける",
+          "status": "verified"
+        },
+        {
+          "key": "extra/ground floor",
+          "fingerprint": "9f11285b79b0c459f366558d4389497a53f1464191b57bb176c4b7ada5c243de",
+          "core": "c1",
+          "interpretation": "地面の高さにある階",
+          "gloss": "地上階",
+          "status": "verified"
+        },
+        {
+          "key": "extra/from floor to ceiling",
+          "fingerprint": "fa380eb5e9e6f02d36f97170f379be230c0970eebc407992dc97184c277f6f8f",
+          "core": "c1",
+          "interpretation": "壁の下端から上端まで埋める",
+          "gloss": "床から天井まで",
+          "status": "verified"
+        },
+        {
+          "key": "extra/take to the floor",
+          "fingerprint": "2a443875f47207a42184d08c5025dab96c3b8fd0b274330d530b0b9cda535038",
+          "core": "c1",
+          "interpretation": "踊るための場所に進み出る",
+          "gloss": "踊り始める",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:512",
+      "headword": "wide",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/wide",
+        "https://www.merriam-webster.com/dictionary/wide"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "両端が遠く広がる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 wīd",
+                "meaning": "広々とした"
+              }
+            ],
+            "meaning": "広々とした"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "751e61641a54d73fb41b8092cbd74d8d513cc655c5ced07f8b3fca4e9f9e6434",
+          "core": "c1",
+          "interpretation": "場所の広がりが大きい",
+          "gloss": "広い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "bedb405217bfa0ca69636644a31892ab63332dd4b6fd9517ceea78454cb7a535",
+          "core": "c1",
+          "interpretation": "多くの人にまで評価が届く",
+          "gloss": "幅広い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1c/1",
+          "fingerprint": "9a67359adf5d7eac77018bf8c616bcc3b6422481da9386af65fa9325661209b4",
+          "core": "c1",
+          "interpretation": "範囲が構内の隅々に及ぶ",
+          "gloss": "全学の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1d/1",
+          "fingerprint": "4894c4686d0087f1356c0e66d6abcb274c1ca22339ca3d277c324bb9609438fa",
+          "core": "c1",
+          "interpretation": "話題の種類が多方面に及ぶ",
+          "gloss": "幅広い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a/1",
+          "fingerprint": "fbce80e7a4007e27355df145d1cc0f73b7e1e8b6d81ca6c999ae80656d9515dd",
+          "core": "c1",
+          "interpretation": "端から端までの距離を測る",
+          "gloss": "幅が〜ある",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2b/1",
+          "fingerprint": "be2551d19614a3d9783be240e4819c5d0980a2b9fc72f42e34570931a1b2b59b",
+          "core": "c1",
+          "interpretation": "横方向に十分な余裕がある",
+          "gloss": "幅の広い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2c/1",
+          "fingerprint": "e9de399dd74861db8c0e8462363118367a4f131425c5c76f3076a65974a5be3e",
+          "core": "c1",
+          "interpretation": "まぶたが大きく離れて開く",
+          "gloss": "見開いた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3a/1",
+          "fingerprint": "a0f79c4505ed5837c0d95b118ef2b5b50cbb1a9a77c733425b4e3d1b4ccda704",
+          "core": "c1",
+          "interpretation": "二つの数値が大きく離れる",
+          "gloss": "大きな",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3b/1",
+          "fingerprint": "ded41fb7c8d0516905f6bea3b10a50994f70918ae7a048512f477002feab02e0",
+          "core": "c1",
+          "interpretation": "事実を基準に大きく外れる",
+          "gloss": "かけ離れた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/1a/1",
+          "fingerprint": "350b21ab2db41014dc216a22ebd1c0a1ee41c0223decf4a17801c4ae956aa256",
+          "core": "c1",
+          "interpretation": "遠くの様々な場所まで足を延ばす",
+          "gloss": "広範囲に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/1b/1",
+          "fingerprint": "fa54be0c7e23a2422b4b1f2d7df79e614b5f51c5f060cf8d39fa47d9ea92d825",
+          "core": "c1",
+          "interpretation": "全体の隅々まで及ぶ",
+          "gloss": "システム全体に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/2a/1",
+          "fingerprint": "74fa1d8c3df829fff9caeb9951d798f97059df42f8b2ec8e87eb0d4e58ae2949",
+          "core": "c1",
+          "interpretation": "両足の間に大きな幅を取る",
+          "gloss": "大きく離して",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/2b/1",
+          "fingerprint": "27c1c45baca12249386c65781202e7d5c29ef66aa800745b7208d06dd5044c94",
+          "core": "c1",
+          "interpretation": "狙った枠から横へそれる",
+          "gloss": "外れて",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/3/1",
+          "fingerprint": "ba43270cef79e05ac9c22134e423c9c05f2b6be3a9248c48e34b63cca516b5b9",
+          "core": "c1",
+          "interpretation": "開く幅をできる限り大きくする",
+          "gloss": "大きく",
+          "status": "verified"
+        },
+        {
+          "key": "extra/wide awake",
+          "fingerprint": "c58b372c1f6e0505e94a62139991c5fd13ee8765ece9fde916e5b7f10afe6553",
+          "core": "c1",
+          "interpretation": "目覚めの程度を最大まで強める",
+          "gloss": "すっかり",
+          "status": "verified"
+        },
+        {
+          "key": "extra/wide open（未確定）",
+          "fingerprint": "f68da1ade59a8d13a5fd0c53a7528a5fbe5c689e6e9b0190fbd1855052222a31",
+          "core": "c1",
+          "interpretation": "可能性が多くの側に開かれている",
+          "gloss": "全く先が読めない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/give ... a wide berth",
+          "fingerprint": "648a4df3e0fa1e662fa954808f84828e03700c21d82bf6cad7f84dd68e572f1c",
+          "core": "c1",
+          "interpretation": "十分な間隔を空けて通り過ぎる",
+          "gloss": "大きく迂回する",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:513",
+      "headword": "anyone",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/anyone",
+        "https://www.merriam-webster.com/dictionary/anyone"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "人を特定しない",
+          "origin": {
+            "parts": [
+              {
+                "form": "any",
+                "meaning": "どの〜でも"
+              },
+              {
+                "form": "one",
+                "meaning": "一人"
+              }
+            ],
+            "meaning": "どの一人でも"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/pronoun/—/1",
+          "fingerprint": "d45d824eb76ce58762d08720a2d9176a2e96ad347af705c8ef0e2c274f245408",
+          "core": "c1",
+          "interpretation": "参加できる人に制限を置かない",
+          "gloss": "誰でも",
+          "status": "verified"
+        },
+        {
+          "key": "extra/疑問文",
+          "fingerprint": "652e05c5eb73dc6d1204094228a6421f53d545378f93b1b910effa8da2f1ed86",
+          "core": "c1",
+          "interpretation": "該当する人が一人でもいるか尋ねる",
+          "gloss": "誰か",
+          "status": "verified"
+        },
+        {
+          "key": "extra/否定文",
+          "fingerprint": "6cfe31f52d5c19a37600a96b66d6868083391c550dc193ce8bceef8474bb7506",
+          "core": "c1",
+          "interpretation": "一人でも知る人がいることを否定する",
+          "gloss": "誰も〜ない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/if anyone",
+          "fingerprint": "56afcfa4779aa0965da46d3aad162b48f4b696d1f0ce6b328d1b48004cfeed3d",
+          "core": "c1",
+          "interpretation": "誰からかを問わず条件に含める",
+          "gloss": "誰か",
+          "status": "verified"
+        },
+        {
+          "key": "extra/anyone who",
+          "fingerprint": "85be81257538b4e556b53b0701617913125d1fbbe6dc76bb4ad359b3c86c776c",
+          "core": "c1",
+          "interpretation": "望む人なら一人ずつ受け入れる",
+          "gloss": "〜する人は誰でも",
+          "status": "verified"
+        },
+        {
+          "key": "extra/anyone else",
+          "fingerprint": "0c9b5494baa169fa1070571e92415ecf7f7b4ae2e15bbb739990d1c25e8b9d5e",
+          "core": "c1",
+          "interpretation": "すでに出た人以外にも範囲を広げる",
+          "gloss": "ほかに誰か",
+          "status": "verified"
+        },
+        {
+          "key": "extra/hardly anyone",
+          "fingerprint": "cb0aaa4c2c89810ec35b528e21f1b4086b10bab999ce56e94bb7e0106038f4e8",
+          "core": "c1",
+          "interpretation": "当てはまる人がゼロに近い",
+          "gloss": "ほとんど誰も〜ない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/anyone but",
+          "fingerprint": "f372dad5bd146dfeb25d7689ecc1d3907b7db7b1ed24e7f2385f7ec357280de6",
+          "core": "c1",
+          "interpretation": "一人だけ除きほかは問わない",
+          "gloss": "〜以外なら誰でも",
+          "status": "verified"
+        },
+        {
+          "key": "extra/better than anyone else",
+          "fingerprint": "3475904ef7cae22871d3401091565855f7a7c4535258023bca7c5978078825f1",
+          "core": "c1",
+          "interpretation": "比べる相手をほかの全員に広げる",
+          "gloss": "ほかの誰よりも",
+          "status": "verified"
+        },
+        {
+          "key": "extra/anyone's guess",
+          "fingerprint": "7562910304c064ccd38a882fcb1bb72a65f4c3c316476e8b1f0df9f88b26961f",
+          "core": "c1",
+          "interpretation": "誰の推測にも確かな根拠がない",
+          "gloss": "誰にもわからない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/anyone と any one of ...",
+          "fingerprint": "47858546f40d95ae4d1871f50ef300c31529c849e49d39290b3fa0b900a51cdc",
+          "core": "c1",
+          "interpretation": "一員なら誰でもよく一人を選べる",
+          "gloss": "誰でも",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

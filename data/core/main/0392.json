@@ -1,0 +1,826 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:392",
+      "headword": "indeed",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/indeed",
+        "https://www.merriam-webster.com/dictionary/indeed"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "実際にそうだと確かめる",
+          "origin": {
+            "parts": [
+              {
+                "form": "in",
+                "meaning": "～において"
+              },
+              {
+                "form": "deed",
+                "meaning": "行為・事実"
+              }
+            ],
+            "meaning": "実際の出来事に照らして"
+          },
+          "bridge": "事実と認めたり、本当かと問い返したりする。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adverb/1/1",
+          "fingerprint": "051ade612120e98a8e6a223ee1278fc3dc80e779ef009db05100daf46d7da86d",
+          "core": "c1",
+          "interpretation": "程度の強さを念押しする",
+          "gloss": "実に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2/1",
+          "fingerprint": "8a7139e0b5b9ba634a2e41f6a3011d948d2c4325ac516e8af286cc8d40123537",
+          "core": "c1",
+          "interpretation": "確かめた事実と一致する",
+          "gloss": "本当に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/3/1",
+          "fingerprint": "0fc24c6937071487cef814e3f69f748418ae04be963f7d06e81292df34cfb998",
+          "core": "c1",
+          "interpretation": "前の発言を事実で裏付ける",
+          "gloss": "実際",
+          "status": "verified"
+        },
+        {
+          "key": "extra/疑いを示す応答",
+          "fingerprint": "1b606938abb8e848c445700c2d04320ba6ab9df5ee33409cf9b313e17fc7c2a8",
+          "core": "c1",
+          "interpretation": "本当に事実かと聞き返す",
+          "gloss": "本当にそうなのか",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:393",
+      "headword": "even",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/even",
+        "https://www.merriam-webster.com/dictionary/even"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "差やむらがなくそろう",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 efen",
+                "meaning": "平らな・等しい"
+              }
+            ],
+            "meaning": "高低や偏りがない"
+          },
+          "bridge": "高さや速さ、取り分の差がない。"
+        },
+        {
+          "id": "c2",
+          "image": "まさにそこまで含める",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 efne",
+                "meaning": "ちょうど・まさに・同じく"
+              }
+            ],
+            "meaning": "ある点にぴたりと焦点を合わせる"
+          },
+          "bridge": "予想を超える例まで含めて強める。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "f23115bf1d64e7f01504c028b42232e6e500a41b591029763c48367b9155332e",
+          "core": "c1",
+          "interpretation": "地面に高低差がない",
+          "gloss": "平らな",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "8ab57da65fb911fbeed50bae2f047a28a80bf5f6386dfe715d6f197bec97b901",
+          "core": "c1",
+          "interpretation": "端の高さを一線にそろえる",
+          "gloss": "そろった",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1c/1",
+          "fingerprint": "cd7aa3dadfc087769657d2ed8d6f6df44155d086444066b31129a493348c03f0",
+          "core": "c1",
+          "interpretation": "二つの面の高さが一致する",
+          "gloss": "同じ高さだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a/1",
+          "fingerprint": "68c388e0058a5bf7f7483d3e5ba9d32608c403c576b28870321e31ed56c000b4",
+          "core": "c1",
+          "interpretation": "速さにばらつきがない",
+          "gloss": "一定の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2b/1",
+          "fingerprint": "7c53f1ea80ec1e754421621f2aeef985fac91c2786163e7686b040bc5bebf44d",
+          "core": "c1",
+          "interpretation": "どの場所も同じ密度になる",
+          "gloss": "均一な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3a/1",
+          "fingerprint": "88f4a005cb1929d9628e1747df65b57a1722d60be1f77df62f8346d65853a84c",
+          "core": "c1",
+          "interpretation": "分けた量に差がない",
+          "gloss": "同じ取り分",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3b(1)/1",
+          "fingerprint": "149f4b617e730fc69a44c425bdf92094d3d2407e0297c1a354833cd7e840ddd7",
+          "core": "c1",
+          "interpretation": "返済で双方の差がなくなる",
+          "gloss": "貸し借りがない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3b(2)/1",
+          "fingerprint": "69a1a6e0bfba5a48f6a041025c4a74e537fe0fb6caa8c5b0bcf3556ed1b54dc5",
+          "core": "c1",
+          "interpretation": "やり返して貸し借りをなくす",
+          "gloss": "仕返しする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3c/1",
+          "fingerprint": "2b650425d2f63c0c399b4c4d240622183c64139525cc0fe4137a4fc4ae28316d",
+          "core": "c1",
+          "interpretation": "左右にかかる重みが同じになる",
+          "gloss": "釣り合った",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3c/2",
+          "fingerprint": "177a9494219cfe235686bfc1a5ed406558627e93493d35dff1d1f9cbe8bfecb7",
+          "core": "c1",
+          "interpretation": "出ていく額と入る額が等しい",
+          "gloss": "収支がとんとんだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4a/1",
+          "fingerprint": "958ff414fb76a0bb9d0d1ec1a1b31ab68711d2c04cf461c2852d3c1b89fbe273",
+          "core": "c1",
+          "interpretation": "二つに等しく分けられる数",
+          "gloss": "偶数の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4b/1",
+          "fingerprint": "56b4ef35f688690c51cff12a69a10c80fb3ed8a0429ee55dacb26ddae093d8ab",
+          "core": "c1",
+          "interpretation": "二で割り切れる番号が付く",
+          "gloss": "偶数番号の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4c/1",
+          "fingerprint": "429e06700f5b1e042adb008d44ac9b18006c9723a1dec722760b5c531210d68e",
+          "core": "c1",
+          "interpretation": "入力の符号を変えても値が同じ",
+          "gloss": "偶関数の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5/1",
+          "fingerprint": "806ea3b1def6abfe24add6b61a23f7b18793b852cc12a4193705f4dc046abf4e",
+          "core": "c1",
+          "interpretation": "端数がなくきりがよい",
+          "gloss": "ちょうどの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/6/1",
+          "fingerprint": "dcc2ac0fe85fef4d7b546e8e280d10886cedd8360a1999e628653a6fecc847ec",
+          "core": "c1",
+          "interpretation": "二つの結果の見込みが等しい",
+          "gloss": "五分五分の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/1a/1",
+          "fingerprint": "4e2de98bb1f85af95c9593b77fd4cbdd5fe75c133a7f6646175a12ac396fac95",
+          "core": "c2",
+          "interpretation": "できそうな人まで例に含める",
+          "gloss": "～でさえ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/1b/1",
+          "fingerprint": "8c798bb37d70139e7723204d7fd8629f4f46a8bda03845e2bda1cf5aa35087a7",
+          "core": "c2",
+          "interpretation": "比較した差をもう一段強める",
+          "gloss": "さらに",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/1c/1",
+          "fingerprint": "9fda4d1faf17485edc238977d1d3b321634a40e0cd72a8fb5ddf18708ba53cbe",
+          "core": "c2",
+          "interpretation": "最低限の行為まで否定する",
+          "gloss": "～さえしない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/1d/1",
+          "fingerprint": "90c730c0c11ccfc659c8e66ac10eb66e28adf0342413d0659ac2db6837915f18",
+          "core": "c2",
+          "interpretation": "より強い表現にまで踏み込む",
+          "gloss": "～とさえいえる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/2a/1",
+          "fingerprint": "f31924d2e004d3cb9ad34743a89c36119a97b6e74ada695664524049caef41ac",
+          "core": "c2",
+          "interpretation": "最後の一点まで例外なく含める",
+          "gloss": "最後の最後まで",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/2b/1",
+          "fingerprint": "ce6ef84fb3316f093b808bc748e7c2e7254512f8ec7f06fc21f56f58e108df0a",
+          "core": "c2",
+          "interpretation": "まさにその瞬間に焦点を当てる",
+          "gloss": "まさに～している間にも",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/2c/1",
+          "fingerprint": "60bd24a62c780da357ed7bfe47cc786cf05c03a842166278f6e5fbcdec8efd31",
+          "core": "c2",
+          "interpretation": "述べたとおりだと念を押す",
+          "gloss": "まさしくそのとおり",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/—/1",
+          "fingerprint": "1393d3732a9ce5a91f6b2f127a6bc78a0dd51cb1038afdea5bdfe8af2b867be1",
+          "core": "c1",
+          "interpretation": "高さの違いを取り除く",
+          "gloss": "水平にする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vi/—/1",
+          "fingerprint": "ecba27ab95915bf831a9c999d14def3c12ef9cd16801781bb35070895bfd8b57",
+          "core": "c1",
+          "interpretation": "強弱のむらがなくなっていく",
+          "gloss": "一定になる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/even if",
+          "fingerprint": "46b109fcb54ffd65f9671889432140667d21b7deb227137010147dcfb4e67e0b",
+          "core": "c2",
+          "interpretation": "極端な仮定を含めても言い切る",
+          "gloss": "たとえ～でも",
+          "status": "verified"
+        },
+        {
+          "key": "extra/even though",
+          "fingerprint": "d0bf50c3ba90fc908f1ae527c03249034943296d7fa08ffdeb555c6d680df4e3",
+          "core": "c2",
+          "interpretation": "予想と逆の事実があっても成立する",
+          "gloss": "～にもかかわらず",
+          "status": "verified"
+        },
+        {
+          "key": "extra/even so",
+          "fingerprint": "81d16651280d9c977814ddea361ab49d99ecebf1c10546fd2fc2352437e0c18d",
+          "core": "c2",
+          "interpretation": "前の事情を含めても予想を超える",
+          "gloss": "それでも",
+          "status": "verified"
+        },
+        {
+          "key": "extra/break even",
+          "fingerprint": "d97ce592328df615103603f83a04d888c64e28b38db117b35f0931e167311459",
+          "core": "c1",
+          "interpretation": "収入と費用の差がなくなる",
+          "gloss": "損益が釣り合う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/not even close",
+          "fingerprint": "48a07bbd197ff860b2a46164774f526bb939c23a7ec66d458bbad3a9245e07ca",
+          "core": "c2",
+          "interpretation": "近いという最低線にも届かない",
+          "gloss": "まるで違う",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:394",
+      "headword": "exactly",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/exactly",
+        "https://www.merriam-webster.com/dictionary/exactly"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "ずれが一つもなく",
+          "origin": {
+            "parts": [
+              {
+                "form": "exact",
+                "meaning": "正確な"
+              },
+              {
+                "form": "-ly",
+                "meaning": "～な仕方で"
+              }
+            ],
+            "meaning": "細部まで正確に"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adverb/1a/1",
+          "fingerprint": "d04c09fc041506f3247105615bd1d7c91e5cc957615da29a204f21e8c222a359",
+          "core": "c1",
+          "interpretation": "時間の長さに端数がない",
+          "gloss": "ちょうど",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/1b/1",
+          "fingerprint": "df7de1cbd59fa569d598fe12e3fee64ada7237837eb332c676cd6eca3a61fea7",
+          "core": "c1",
+          "interpretation": "求める条件とぴたりと合う",
+          "gloss": "まさに",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2/1",
+          "fingerprint": "992d7f59a051d7390706eb539e8aae2d304a82715e4e55a382417bf5ff834295",
+          "core": "c1",
+          "interpretation": "相手の理解と完全に一致する",
+          "gloss": "そのとおり",
+          "status": "verified"
+        },
+        {
+          "key": "extra/not exactly",
+          "fingerprint": "2630a7c0f7c14a176fabc43c49d4d405ed4938faee303f1642623b61c4a50dcd",
+          "core": "c1",
+          "interpretation": "ぴたりとは当てはまらないとぼかす",
+          "gloss": "お世辞にも～とはいえない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/疑問詞 + exactly",
+          "fingerprint": "af7e1bba806da65238f8de0c16fb971dc8e3200b8bd920f56b7bd23360701b7c",
+          "core": "c1",
+          "interpretation": "曖昧さを残さず場所を尋ねる",
+          "gloss": "正確には",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:395",
+      "headword": "gradually",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/gradually",
+        "https://www.merriam-webster.com/dictionary/gradually"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "小さな段階を重ねて",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 gradus",
+                "meaning": "一歩・段階"
+              },
+              {
+                "form": "-al",
+                "meaning": "～に関する"
+              },
+              {
+                "form": "-ly",
+                "meaning": "～な仕方で"
+              }
+            ],
+            "meaning": "段階を追って"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adverb/—/1",
+          "fingerprint": "ae3a3f6061ce8714033d1d71e041cc7eb407d581aa5c58a84227196dd21b0ed1",
+          "core": "c1",
+          "interpretation": "小さな変化が積み重なる",
+          "gloss": "次第に",
+          "status": "verified"
+        },
+        {
+          "key": "extra/gradually come to do",
+          "fingerprint": "aecbff15f0c6662bf823631864d5d03b3de006647ae0a47a511ec8de87f76225",
+          "core": "c1",
+          "interpretation": "段階を追って理解が深まる",
+          "gloss": "だんだん",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:396",
+      "headword": "therefore",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/therefore",
+        "https://www.merriam-webster.com/dictionary/therefore"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "それを根拠にすると",
+          "origin": {
+            "parts": [
+              {
+                "form": "there",
+                "meaning": "そのこと"
+              },
+              {
+                "form": "fore（for）",
+                "meaning": "～を理由に"
+              }
+            ],
+            "meaning": "その理由で"
+          },
+          "bridge": "直前の内容から結論を導く。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adverb/—/1",
+          "fingerprint": "f0a0cc4974b7beb653059df31b1be124956ea190c0c2b4d16dfc9c7534352209",
+          "core": "c1",
+          "interpretation": "示された条件から結論を導く",
+          "gloss": "したがって",
+          "status": "verified"
+        },
+        {
+          "key": "extra/and therefore",
+          "fingerprint": "314eb91bcfa354aac939fcf88dfa5eb21a030d5f0b83fd399fc703db4c9a53f3",
+          "core": "c1",
+          "interpretation": "前の性質を根拠に判断する",
+          "gloss": "それゆえ",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:397",
+      "headword": "instead",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/instead",
+        "https://www.merriam-webster.com/dictionary/instead"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "別のものがその位置に入る",
+          "origin": {
+            "parts": [
+              {
+                "form": "in",
+                "meaning": "～に"
+              },
+              {
+                "form": "stead",
+                "meaning": "位置・場所"
+              }
+            ],
+            "meaning": "ほかのものの位置に"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adverb/1/1",
+          "fingerprint": "620a1ac01201e7f94b995d4f9a392b75e24b7f1496e559e5407c725fe0fa9166",
+          "core": "c1",
+          "interpretation": "空いた役割を別の物で補う",
+          "gloss": "代わりに",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2/1",
+          "fingerprint": "2aba03b40837cdebe9201bdeb0e80f842d34e5b7c6a4b8867482e6b6e6b3183e",
+          "core": "c1",
+          "interpretation": "予想に代わって逆の事態が起きる",
+          "gloss": "ところが実際には",
+          "status": "verified"
+        },
+        {
+          "key": "extra/instead of doing",
+          "fingerprint": "b35c585325902367e077454909394efc48bdf81edc3c1dbb603610b5eb5e45b9",
+          "core": "c1",
+          "interpretation": "一つの行動を別の行動に替える",
+          "gloss": "～する代わりに",
+          "status": "verified"
+        },
+        {
+          "key": "extra/instead of + noun",
+          "fingerprint": "741d1942455890e3918a51f397deb725c9bcbd9830d72fc2e61f42fd6f7701f9",
+          "core": "c1",
+          "interpretation": "本来使う材料の位置に別の物を置く",
+          "gloss": "～の代わりに",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:398",
+      "headword": "until",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/until",
+        "https://www.merriam-webster.com/dictionary/until"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "その時点まで続く",
+          "origin": {
+            "parts": [
+              {
+                "form": "un-",
+                "meaning": "～に至るまで"
+              },
+              {
+                "form": "till",
+                "meaning": "～まで"
+              }
+            ],
+            "meaning": "ある境までずっと"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/preposition/2/1",
+          "fingerprint": "c5103212bf06fa3180477a7800a09d74858c81210eb89469e031beb0e798ff73",
+          "core": "c1",
+          "interpretation": "状態が続く終点を時刻で示す",
+          "gloss": "～まで",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/3/1",
+          "fingerprint": "22aa9d4fba66c4b3a55190290c6e5d3d845c6be878a0e9cd08ff26129bf9f4c9",
+          "core": "c1",
+          "interpretation": "その時刻まで不在が続く",
+          "gloss": "～までない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/conjunction/—/1",
+          "fingerprint": "765add88177db400eaf6ad5e99449e9d8de4b154f167d3e7bb9c13e0994b47d7",
+          "core": "c1",
+          "interpretation": "出来事を待つ時間の終点にする",
+          "gloss": "～するまで",
+          "status": "verified"
+        },
+        {
+          "key": "extra/it wasn't until ... that",
+          "fingerprint": "4ca3a85b490a44fcf20bdcc51be41eef3cb0ad6a49d424c15fc7c96b4d7e08e1",
+          "core": "c1",
+          "interpretation": "気づかずにいた期間の終点を強調する",
+          "gloss": "～して初めて",
+          "status": "verified"
+        },
+        {
+          "key": "extra/倒置 Not until",
+          "fingerprint": "0eb0ba550d1fa137815961d2dd1adeebd792db14a95db08e53cdb12407a7488c",
+          "core": "c1",
+          "interpretation": "それまで続いた不可能が解ける",
+          "gloss": "～してようやく",
+          "status": "verified"
+        },
+        {
+          "key": "extra/until then",
+          "fingerprint": "6054e1bc02854ccfad5edd545109d3c0e3f99de7668ba36c4e59604627d91761",
+          "core": "c1",
+          "interpretation": "先に挙げた時点を区切りにする",
+          "gloss": "それまでは",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:399",
+      "headword": "besides",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/besides",
+        "https://www.merriam-webster.com/dictionary/besides"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "すでにあるものの横に加える",
+          "origin": {
+            "parts": [
+              {
+                "form": "beside",
+                "meaning": "そばに"
+              },
+              {
+                "form": "-s",
+                "meaning": "副詞を作る"
+              }
+            ],
+            "meaning": "横に並べてさらに"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/preposition/1/1",
+          "fingerprint": "6cbe3bb0df6c59e34e3fe5db2bda6d6c568d3b85b85d71b3e990c3408c160f48",
+          "core": "c1",
+          "interpretation": "既にいる人に別の人を加える",
+          "gloss": "～のほかに",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/2/1",
+          "fingerprint": "4901523cc154bb70a306242c747cc4b7444d7d0883c347f9b5a4668e4aebd5e7",
+          "core": "c1",
+          "interpretation": "一つの仕事に別の役目を加える",
+          "gloss": "～するほかに",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/1/1",
+          "fingerprint": "0e8419022d2e4c99ef08a54b64c0e4c4e60afaefed5a630b05e56509f1efaab1",
+          "core": "c1",
+          "interpretation": "挙げた品にさらに別の品を足す",
+          "gloss": "そのほかにも",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/2/1",
+          "fingerprint": "b401e15ddd6f40e2fa909f6078efc67680039570faaf1725dddb9e956d93555a",
+          "core": "c1",
+          "interpretation": "前の理由にもう一つ添える",
+          "gloss": "それに",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/—/1",
+          "fingerprint": "b7bd849c15764900734458eaf6bb7d813dac0011bf2db57be8a861701e222ef1",
+          "core": "c1",
+          "interpretation": "挙げた行動に加えてできること",
+          "gloss": "そのほかには",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:400",
+      "headword": "except",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/except",
+        "https://www.merriam-webster.com/dictionary/except"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "全体から取り出して外す",
+          "origin": {
+            "parts": [
+              {
+                "form": "ex-",
+                "meaning": "外へ"
+              },
+              {
+                "form": "capere",
+                "meaning": "取る"
+              }
+            ],
+            "meaning": "取り出す・除外する"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/preposition/—/1",
+          "fingerprint": "47433b178f4fe05ac1af120c6fe77de245a04b85819f3c5fea813db9b5bcfc91",
+          "core": "c1",
+          "interpretation": "集団から一人だけを外す",
+          "gloss": "～を除いて",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/—/1",
+          "fingerprint": "118f1d2e2afba3f1bc96325cf8392eb93b8502f6ee360fa745765a6c0ca73dbe",
+          "core": "c1",
+          "interpretation": "規則が及ぶ範囲から外れる",
+          "gloss": "適用を除外される",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/—/1",
+          "fingerprint": "ab1f0f926565b090195243572130cc8d45b686567132e5c60f9396682593bc3f",
+          "core": "c1",
+          "interpretation": "判断に従えない点を取り出す",
+          "gloss": "異議を申し立てる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/conjunction/1/1",
+          "fingerprint": "dd6c0d2ab904b79948fc484afab066b409a3720ed4ab3cc191deb9e328604f76",
+          "core": "c1",
+          "interpretation": "条件が満たされる場合だけを外す",
+          "gloss": "～しない限り",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/conjunction/2/1",
+          "fingerprint": "666a72cea7dac6454c3bf811c3219e815ec04d5043cfe61aee1bf72b61792d16",
+          "core": "c1",
+          "interpretation": "可能な手段を一つだけ残す",
+          "gloss": "～以外では",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/conjunction/3/1",
+          "fingerprint": "32ad023ef806ad2500dfddafac88931e389b53465f1808ef4deeb1b73720b3dc",
+          "core": "c1",
+          "interpretation": "実現を妨げる事情を一つ挙げる",
+          "gloss": "ただ～なので",
+          "status": "verified"
+        },
+        {
+          "key": "extra/except for",
+          "fingerprint": "c78af5c6e09bf959ec95f6f1868dbbc5618e07d7368816b17c98b47a3bd24b0c",
+          "core": "c1",
+          "interpretation": "一つだけ評価の対象から外す",
+          "gloss": "～を別にすれば",
+          "status": "verified"
+        },
+        {
+          "key": "extra/do nothing except do",
+          "fingerprint": "56a84e541330a46a20e8dc3e319e63d5f7b03b612460b853b91b9fde940e1128",
+          "core": "c1",
+          "interpretation": "何もしない中で唯一の行動を示す",
+          "gloss": "～する以外",
+          "status": "verified"
+        },
+        {
+          "key": "extra/except when",
+          "fingerprint": "b78f12d123fd9216a9082ca57a776b3749d524963bd2c425f29fa0cc3425ae4b",
+          "core": "c1",
+          "interpretation": "いつもの行動をしない場合を示す",
+          "gloss": "～するときを除いて",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

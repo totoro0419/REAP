@@ -1,0 +1,991 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:369",
+      "headword": "model",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/model",
+        "https://www.merriam-webster.com/dictionary/model"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "特徴を写す型",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 modus",
+                "meaning": "尺度"
+              },
+              {
+                "form": "-ulus",
+                "meaning": "小さい"
+              }
+            ],
+            "meaning": "小さな尺度"
+          },
+          "bridge": "実物を縮めた型から、再現や手本のための型へ。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "8470ead9c29e6c1ab126ae5cde18b8492a16db7f7856010a4df49abd7d2a88f6",
+          "core": "c1",
+          "interpretation": "比率を保って小さく写す",
+          "gloss": "縮尺模型",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1.also/1",
+          "fingerprint": "7a55254bd99b25a31358358b9717ef4748da5230c1c0fff4cebd8ee0ca835f92",
+          "core": "c1",
+          "interpretation": "完成品の形を先に作っておく",
+          "gloss": "原型",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "4fbd7f8488abc3c96d8e6297596d94b795f85a3ce529cacbf6a2bfac1597362d",
+          "core": "c1",
+          "interpretation": "同じ製品を機能の違いで分ける",
+          "gloss": "機種",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "fb778396075b3756fb49587a9caa25c759f9b3ebcfb9802a33fcd5f74f9d9356",
+          "core": "c1",
+          "interpretation": "形の違いで商品を区別する",
+          "gloss": "型",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "380ce636280412976433056fde6fa65b8c7d84e1d96f1a285b8ef7bcc44019b0",
+          "core": "c1",
+          "interpretation": "現実の関係を数式に写す",
+          "gloss": "数理モデル",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b(1)/1",
+          "fingerprint": "581d11c7dc3413aece69dfcdf2960e920d36ceadba7ea67341fd321c7a35c769",
+          "core": "c1",
+          "interpretation": "データから判別の仕方を学んだ型",
+          "gloss": "学習モデル",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b(1).also/1",
+          "fingerprint": "93a2fbadf469038cfdae2bd767c75839198eaff54a8164cf572ca76b1a8419a7",
+          "core": "c1",
+          "interpretation": "予測のもとになる関係の型",
+          "gloss": "予測モデル",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b(2)/1",
+          "fingerprint": "573cbc8070ba4731dbb78dcefa013c45a59385538c3b5773f148ef20f9af5164",
+          "core": "c1",
+          "interpretation": "現象の仕組みを計算で再現する",
+          "gloss": "シミュレーション",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "32d78a75294a592cf15103a5b993efd8a7b6d991ae738d878149dfea6f7baae4",
+          "core": "c1",
+          "interpretation": "特徴をそっくり備えた代表例",
+          "gloss": "典型",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5/1",
+          "fingerprint": "d7e653ed459a78dcd3a6993aa3cb24a6502e6b1f12eeef0014d9eba96471a658",
+          "core": "c1",
+          "interpretation": "見習うべき行動を形にした例",
+          "gloss": "模範",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6/1",
+          "fingerprint": "87ab33560f7934b5544fd6f64116347a9f25cdd0026fe00334af4a97d616eb81",
+          "core": "c1",
+          "interpretation": "服の着こなしを実際に見せる人",
+          "gloss": "モデル",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/7/1",
+          "fingerprint": "42e58e5d65a8c4e81a454ade178dfd4d91610b6fe2d88ca8adb82a6acfe5a3d0",
+          "core": "c1",
+          "interpretation": "描く形のもとになった実物",
+          "gloss": "題材",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/7.especially/1",
+          "fingerprint": "9d3bb205d23470faa6185cbed83b4aea88af58a1be2424de43b7f0237b53674e",
+          "core": "c1",
+          "interpretation": "描き手に姿を見せる人",
+          "gloss": "モデル",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/8/1",
+          "fingerprint": "7e0f640a4ee5cb35439f17751536f15b9d485f8fe6624a719152b679dd65a598",
+          "core": "c1",
+          "interpretation": "開発段階の形を具体化したもの",
+          "gloss": "試作機",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/9/1",
+          "fingerprint": "fcf8918033b19d20fb2ac4d174dd33ca18ace2ff873d6999ddf9721df26e8930",
+          "core": "c1",
+          "interpretation": "現象の性質を別の形に置き換える",
+          "gloss": "モデル",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/10/1",
+          "fingerprint": "9c1c7a1dd1dc8ca02ee7e832a171972d7b78cfbde6451511e625275d0131b69d",
+          "core": "c1",
+          "interpretation": "作りを写し取るもと",
+          "gloss": "手本",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/12/1",
+          "fingerprint": "51fc5c78b9d2e58cf51641a5f224c8d3c0e2c6fbdc183911a7f26a44b91bd41b",
+          "core": "c1",
+          "interpretation": "共通点を生かして研究に使う代わり",
+          "gloss": "モデル",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1/1",
+          "fingerprint": "269c5b57c1d04b54e5a6ae550dc6e21b966c56716d9474c27c739479c48735cc",
+          "core": "c1",
+          "interpretation": "もとの話の型を借りて作る",
+          "gloss": "手本にする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2a/1",
+          "fingerprint": "427b35d948e8e56106883706be2c8dca52e0f6dd47ab7da311caa74b3c6c3816",
+          "core": "c1",
+          "interpretation": "素材に対象の形を与える",
+          "gloss": "形作る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2b/1",
+          "fingerprint": "608129858bacb60d76da69f7440296616e1c77d0a5eba35fba6af53d961c43d4",
+          "core": "c1",
+          "interpretation": "現象を扱いやすい形で再現する",
+          "gloss": "モデル化する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3/1",
+          "fingerprint": "3b8b62f53374fd9d5a0b4c08cb7964024794f46213238907d1ac31c64f0e17a4",
+          "core": "c1",
+          "interpretation": "身につけて見本を示す",
+          "gloss": "着て見せる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/4/1",
+          "fingerprint": "07f8fb9fc33207c5166a60b20a8f262955660c5c930cd35b57a0de1fe69d9109",
+          "core": "c1",
+          "interpretation": "実際の流れに沿って組み立てる",
+          "gloss": "〜を模している",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1/1",
+          "fingerprint": "67517edf50eff49a2950381f839bce4501dc59ac80279d1c2510f3b69472dc6c",
+          "core": "c1",
+          "interpretation": "商品を身につけ姿を見せる",
+          "gloss": "モデルを務める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/2/1",
+          "fingerprint": "b22409cce85c301841d89d1c95407b76fdc718dab60a66909ed289fe2dca9998",
+          "core": "c1",
+          "interpretation": "素材を練って形を作る",
+          "gloss": "造形する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/1/1",
+          "fingerprint": "6112f8d6c147ac4ffd4a671ecd31353fd4d83e23a1a303d2a7098a5780793278",
+          "core": "c1",
+          "interpretation": "他の手本となるように作った",
+          "gloss": "模範的な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/2/1",
+          "fingerprint": "0f8cc2060fd971dc3cddfd8bdd1bdcce38ff4fbb2d91e2bbca86051309dc8585",
+          "core": "c1",
+          "interpretation": "実物の形を縮めて写した",
+          "gloss": "模型の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/role model",
+          "fingerprint": "fc780215fcdba92375b5b08dbb8367baba21ace914b6d23dc6364f7490439058",
+          "core": "c1",
+          "interpretation": "生き方を見習う相手",
+          "gloss": "お手本",
+          "status": "verified"
+        },
+        {
+          "key": "extra/business model",
+          "fingerprint": "4bf46b81d409ff918d7edbdc6770bc856ee43bc3410948884d0da38f783b3a34",
+          "core": "c1",
+          "interpretation": "収益を生み出す仕組みの型",
+          "gloss": "事業の仕組み",
+          "status": "verified"
+        },
+        {
+          "key": "extra/model behavior",
+          "fingerprint": "e7bea6ac0a501d5e93f7f5888c107e0c0f845ad81d40e3ef9a3e822b9318da80",
+          "core": "c1",
+          "interpretation": "望ましい行動を自らやって見せる",
+          "gloss": "手本を示す",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:370",
+      "headword": "front",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/front",
+        "https://www.merriam-webster.com/dictionary/front"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "前に面する側",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 frons",
+                "meaning": "額・正面"
+              }
+            ],
+            "meaning": "額・正面"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "人に見せる顔",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 frons",
+                "meaning": "額・正面"
+              }
+            ],
+            "meaning": "額・正面"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a(1)/1",
+          "fingerprint": "4f9dd2cd686462ae09ecac7476ba8004ec44749c05d9c42b0e786dc277f4cc0e",
+          "core": "c1",
+          "interpretation": "体が向く方にある面",
+          "gloss": "胸元",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1a(1).also/1",
+          "fingerprint": "26dddb6972c23dde332f1a3b10a0ab59f0bb63f1c852be9872fbd1c06a306e35",
+          "core": "c2",
+          "interpretation": "感情が表に出る顔つき",
+          "gloss": "表情",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1a(2)/1",
+          "fingerprint": "80d5e62c676cd25bbbc835e39fd141ceeeca1a54873d1755a32b9ff06218518f",
+          "core": "c1",
+          "interpretation": "体の前面を覆う衣服の部分",
+          "gloss": "服の前",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "e27212b995eb32132826febbb2b1f8e897dd8337d2ea1640c0752519bdf3e1d8",
+          "core": "c2",
+          "interpretation": "内心を隠す表情を作る",
+          "gloss": "ふり",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a(1)/1",
+          "fingerprint": "8423111ad8f474f255ab1946f6d9b22d2e058ca1e292109eaf9e225d63df8711",
+          "core": "c1",
+          "interpretation": "進む方の一番前に立つ",
+          "gloss": "先頭",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a(2)/1",
+          "fingerprint": "92bef50b6f62f6e76340dd169886e9b7640eab78360d5da56ec927e9fc6cfc75",
+          "core": "c1",
+          "interpretation": "両軍が向き合う境界線",
+          "gloss": "戦線",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a(3)/1",
+          "fingerprint": "06d82f2ff37c0a6819352dcd46bae98dfe1dbbc54a45f2999749e8cc156e8474",
+          "core": "c1",
+          "interpretation": "敵に向き合う最前部",
+          "gloss": "前線",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b(1)/1",
+          "fingerprint": "683782c54c17f8334fd88b18fe65629d18e15cea20e6b2492c5d22631cc57cfe",
+          "core": "c2",
+          "interpretation": "問題に向き合う姿勢を外に示す",
+          "gloss": "態度",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b(2)/1",
+          "fingerprint": "ead882f931a5b65f4c8db18d0ae4d4f062f62def1b5930767569f7895da3d3df",
+          "core": "c1",
+          "interpretation": "課題に向き合う一つの領域",
+          "gloss": "方面",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b(3)/1",
+          "fingerprint": "9a74a9287aebc8d3f9bf9e30c8e9225624c6f2fed83c1ff98debf9bb9a398d16",
+          "core": "c1",
+          "interpretation": "並んで同じ相手に向き合う",
+          "gloss": "共同戦線",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b(3).especially/1",
+          "fingerprint": "0a56d1eb0179e5d013bbd1b579bb1c5f0388c73ae7393ca0a4ab81a714b6c031",
+          "core": "c1",
+          "interpretation": "共通の相手に立ち向かう連合",
+          "gloss": "連合",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "8da92fa27bb568c849588c26504fe7fd133277d0524413d2109aa276386a3edb",
+          "core": "c1",
+          "interpretation": "通りに顔を向けた建物の面",
+          "gloss": "正面",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3.especially/1",
+          "fingerprint": "fc8ecd2b0896f5702b1ac1cd2a1eadb29da92766af1ccedc71ac958745172894",
+          "core": "c1",
+          "interpretation": "入口のある側を基準にする",
+          "gloss": "正面",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4a/1",
+          "fingerprint": "f0c26922a2e8d6ca2dd708650acee4a0b6550b9edb63c53cc9b1cf124e2bc393",
+          "core": "c1",
+          "interpretation": "人の目に向ける側の面",
+          "gloss": "表",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4b(1)/1",
+          "fingerprint": "b3033719e4671c489bb761bf31e3fab479006958177fa222f4fbea28e9b5b4ba",
+          "core": "c1",
+          "interpretation": "道に面する敷地の幅",
+          "gloss": "間口",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4b(2)/1",
+          "fingerprint": "a3d8a089ec491055501c4448533a33a118b1ba05f2878d1cb4faba65917f665a",
+          "core": "c1",
+          "interpretation": "海に面して延びる通り",
+          "gloss": "海岸通り",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4d/1",
+          "fingerprint": "7aaf94db1cf19597bb62267adaac03aa9207341b207a6ae7da1d5b3c69c978ff",
+          "core": "c1",
+          "interpretation": "気団どうしが向き合う境目",
+          "gloss": "前線",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6a(1)/1",
+          "fingerprint": "53713ce735613b08f68c1324d952ff31b5e039db170f2182e3053d046b2e2892",
+          "core": "c1",
+          "interpretation": "列が進む方向の端",
+          "gloss": "先頭",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6b/1",
+          "fingerprint": "a219d7035eaca953732e186ed82bccd47218626b5d8b658d8a2747ed8f372c43",
+          "core": "c1",
+          "interpretation": "競争で他より先を行く位置",
+          "gloss": "最先端",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/7a/1",
+          "fingerprint": "81c8bacfb5cc0975f554eb79dc68b138fa31a83eab99a359bff33cea1cd434d8",
+          "core": "c2",
+          "interpretation": "裏の活動を隠す表向きの組織",
+          "gloss": "隠れみの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/7b/1",
+          "fingerprint": "5d6c85b5dff7e629a5967c6380a2b7cdc230f1c1f87a979349f3930d3c66579b",
+          "core": "c2",
+          "interpretation": "実権を持つ人の代わりに表に出る",
+          "gloss": "名目上の代表",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1/1",
+          "fingerprint": "fdb6fb387eb2dbd97669ea4a16abb61934ef175ca9d1c5b7b59977f5fc1869b5",
+          "core": "c1",
+          "interpretation": "正面をその方向に向ける",
+          "gloss": "面する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1.also/1",
+          "fingerprint": "2f1762e3dfcc1afc3236e442772edbbc43dfca9d9d4d064e2c8cd83563364c0a",
+          "core": "c1",
+          "interpretation": "土地の一辺が水辺に沿う",
+          "gloss": "接する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/2a/1",
+          "fingerprint": "ceb4553cb58a32ebe5f0ab2d46f7ea1f09a8a42867a24b1131c3c09640a79a98",
+          "core": "c2",
+          "interpretation": "背後の人に代わって表に立つ",
+          "gloss": "隠れみのになる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/2b/1",
+          "fingerprint": "bd9471bed551a193e6c3d4b8e9119e11410f8eae9a0764a63cc8cc9309cc6e98",
+          "core": "c2",
+          "interpretation": "本心と違う顔を見せる",
+          "gloss": "強がる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1a/1",
+          "fingerprint": "0b90767ce84ef3e37286b412320bcb470e6f9226b7b058e923a234b87ad585d5",
+          "core": "c1",
+          "interpretation": "逃げずに相手の正面に立つ",
+          "gloss": "立ち向かう",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1b/1",
+          "fingerprint": "78423ec2a827b3c565328c3d4687aff558fc66c4adafcdaabb5eba7e390b6e39",
+          "core": "c1",
+          "interpretation": "視界の正面に現れる",
+          "gloss": "目の前に広がる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2a/1",
+          "fingerprint": "43228dcb41dc4035ea0dc433240372d44d3a341942a78422c5cae3d185bc6325",
+          "core": "c1",
+          "interpretation": "建物の前に並んで立つ",
+          "gloss": "正面に並ぶ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2b/1",
+          "fingerprint": "73d741452ccca270b9388e1c4fba895f8f6b8f52305a597ff55ec3f9f3b0149c",
+          "core": "c1",
+          "interpretation": "演奏者の前に立って率いる",
+          "gloss": "率いる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3/1",
+          "fingerprint": "d6f8304bffc595936c791ad00ac4bc4065107c5c5fe713ba18ba45624f0eefeb",
+          "core": "c1",
+          "interpretation": "建物の正面を向ける",
+          "gloss": "〜に面する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/4/1",
+          "fingerprint": "92abb5c273b9ba71af20d885eefc58e0179e4cb9a91fe16fb7f063ea4a5f3184",
+          "core": "c1",
+          "interpretation": "正面をある素材で覆う",
+          "gloss": "正面を張る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/5b/1",
+          "fingerprint": "c3a2670f15acf58ce4e40985adfd8f9f10d84b876e0ef3f92edf516ee795d7bf",
+          "core": "c1",
+          "interpretation": "語を文の先頭へ移す",
+          "gloss": "前に出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/7/1",
+          "fingerprint": "a4dcd76293a57d8d8e0525ee5501e5ccbe176f79a1bf727f47156a44f19a233e",
+          "core": "c1",
+          "interpretation": "支払う時を先へ繰り上げる",
+          "gloss": "立て替える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/1a/1",
+          "fingerprint": "96f820db136733a6b0e552631d48b10abb0f91bd5d82e45ca06b81487b05e795",
+          "core": "c1",
+          "interpretation": "進む側に近い位置の",
+          "gloss": "前の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/1b/1",
+          "fingerprint": "a4b1762e2683d394a24358a027bfd6b89d4db1c317a3784d1f08399040e8a70c",
+          "core": "c2",
+          "interpretation": "背後の実態を隠すための",
+          "gloss": "表向きの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/3/1",
+          "fingerprint": "f8643c7ac09bfa60537777cd38b97313184c7a49b2ec12350a4106b01f837098",
+          "core": "c1",
+          "interpretation": "順序の前半に当たる",
+          "gloss": "前半の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in front of",
+          "fingerprint": "f1aaf4240e1c56ef15fe0cc01f72d5d4d9033703ac421e728c19416622a906d3",
+          "core": "c1",
+          "interpretation": "正面のすぐ先に位置する",
+          "gloss": "〜の前に",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in front of an audience",
+          "fingerprint": "6b10ff459135989a4637159fb9a02e139466b725e2d532be54d7d37ae6dc0794",
+          "core": "c1",
+          "interpretation": "人の視線を正面から受ける",
+          "gloss": "〜の前で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/up front（前払い）",
+          "fingerprint": "e00a42248e9aac3e02a104612073beec212b628ad8f8caea168ec5c8b03424ac",
+          "core": "c1",
+          "interpretation": "取引の初めに支払う",
+          "gloss": "前払いで",
+          "status": "verified"
+        },
+        {
+          "key": "extra/up front about",
+          "fingerprint": "0d30c5f75b0d53a3b91a971172af4e32a7d3770e9cc4510b693e8dcb1760e6e7",
+          "core": "c2",
+          "interpretation": "隠さず初めから表に出す",
+          "gloss": "率直な",
+          "status": "verified"
+        },
+        {
+          "key": "extra/out front",
+          "fingerprint": "cd5b8f80c039218d41bbf3822f7e8272792564044b1ac2ff4098bccfee2327b9",
+          "core": "c1",
+          "interpretation": "建物を出た正面の場所",
+          "gloss": "正面の外で",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:371",
+      "headword": "door",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/door",
+        "https://www.merriam-webster.com/dictionary/door"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "内外を隔てる戸",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 dor・duru",
+                "meaning": "戸・門"
+              }
+            ],
+            "meaning": "戸・門"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "096b732b2afd77dfdb781bdc525419ae385e2ec6c0dbdcf6bfc5462b80b2cd8f",
+          "core": "c1",
+          "interpretation": "出入り口をふさぐ可動部分",
+          "gloss": "ドア",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1.also/1",
+          "fingerprint": "d3a2f8e67337962baa4f52df2d9119f2211fe0482682840d14caa2922136d4fa",
+          "core": "c1",
+          "interpretation": "収納の中を開け閉めする板",
+          "gloss": "扉",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "5bdfdad2b8a209c8ee7a8a7b4edf32250917623fb988f32749170a1457e4d268",
+          "core": "c1",
+          "interpretation": "戸を開けて通れる空間",
+          "gloss": "出入り口",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "dc2b08db74e68e642212f61053a0bb22008fddc8d9054c43671d37510be24ae3",
+          "core": "c1",
+          "interpretation": "閉ざされた進路に通り道を作る",
+          "gloss": "道を開く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "86366c7aa42e2290a2f2ece6fec088d4ae7da554194ab2f715db9248f42515b9",
+          "core": "c1",
+          "interpretation": "観客を中に通し始める時刻",
+          "gloss": "開場",
+          "status": "verified"
+        },
+        {
+          "key": "extra/at the door",
+          "fingerprint": "1c16b600e56d4465891c47f50427fa51971910f9f7e194abd139f0774b631d02",
+          "core": "c1",
+          "interpretation": "外から人が訪ねてくる所",
+          "gloss": "玄関",
+          "status": "verified"
+        },
+        {
+          "key": "extra/next door to",
+          "fingerprint": "ea4154f0de5a92f45de82e66080db761786802ab7ddb024a9cc8fc6477a0c57f",
+          "core": "c1",
+          "interpretation": "戸口が隣り合う位置",
+          "gloss": "隣",
+          "status": "verified"
+        },
+        {
+          "key": "extra/two doors down",
+          "fingerprint": "b66fb6d574ee68f26a1d3d35f5e823ded9bbb4ff8b31133b5f23f7cfe6d3aa17",
+          "core": "c1",
+          "interpretation": "戸口を一軒ずつ数える",
+          "gloss": "軒",
+          "status": "verified"
+        },
+        {
+          "key": "extra/behind closed doors",
+          "fingerprint": "4217acd8a82c2e9513c6d013e8036fe5460ac594ed1b6841508644a49892c10a",
+          "core": "c1",
+          "interpretation": "戸を閉めて外に話を漏らさない",
+          "gloss": "非公開で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/get a foot in the door",
+          "fingerprint": "6cafd6b7d9de39acaf6773b1ab9db0ec6748b962213ca65a076bdad90b93216a",
+          "core": "c1",
+          "interpretation": "入口に足をかけて中へ進む機会を得る",
+          "gloss": "足がかりを得る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/door to door",
+          "fingerprint": "18607f72a3debae5173df7bcf5dbe52f8de850725b1978e420beac7f6ba1afd1",
+          "core": "c1",
+          "interpretation": "出発の戸口から到着の戸口まで",
+          "gloss": "戸口から戸口まで",
+          "status": "verified"
+        },
+        {
+          "key": "extra/show someone the door",
+          "fingerprint": "e62532dbc111faeaeb7791a2382d189b0c2ea46e5c51e175a709a16a088be9aa",
+          "core": "c1",
+          "interpretation": "出口を示して外へ行かせる",
+          "gloss": "退去を求める",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:372",
+      "headword": "outside",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/outside",
+        "https://www.merriam-webster.com/dictionary/outside"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "境の外側",
+          "origin": {
+            "parts": [
+              {
+                "form": "out",
+                "meaning": "外"
+              },
+              {
+                "form": "side",
+                "meaning": "側"
+              }
+            ],
+            "meaning": "外の側"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a(1)/1",
+          "fingerprint": "c7a732baea78e9901c701256abc7361e6fd58867571a0609af37ec5310ac1f0f",
+          "core": "c1",
+          "interpretation": "塀の外で暮らす社会",
+          "gloss": "外の世界",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b(1)/1",
+          "fingerprint": "acd841501fedd9c9a0f0a43e3f6013d567a57820888e2d245b8f67acc13ef814",
+          "core": "c1",
+          "interpretation": "打者から遠い側の端",
+          "gloss": "外角",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b(2)/1",
+          "fingerprint": "3e166425599cf0c378205af99f71e9236f3371d866dfedf90d3b62a505b35cce",
+          "core": "c1",
+          "interpretation": "中央を離れた両端の区域",
+          "gloss": "サイド",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b(3)/1",
+          "fingerprint": "43a1bccc13909d7b5ff5a5bf2f0660768dc2db7d4f4ece9e833f2e7617c558bd",
+          "core": "c1",
+          "interpretation": "ゴールから距離を取った範囲",
+          "gloss": "外側",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "e3c8fd8c16c122d716d095548b9459a3b8110336e3b61153663095bea47c5ee5",
+          "core": "c1",
+          "interpretation": "中身を囲む外向きの面",
+          "gloss": "外側",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "6c4351eb3a974eda4b87ea048c55671759734511114f6fc8b142cbb9ee538ac2",
+          "core": "c1",
+          "interpretation": "内心を隠して人に見える部分",
+          "gloss": "外見上は",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "311912e8efd9ca7df0d5267dba81af3f1ef69b8c6611d8c5d811b8275a088623",
+          "core": "c1",
+          "interpretation": "見積もりの幅を外へ広げた限界",
+          "gloss": "長くても",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1a/1",
+          "fingerprint": "0446999235d2a8d3f0af0b1ba172c821e66e6e2a6b5054aa2443d5fe2ab04e66",
+          "core": "c1",
+          "interpretation": "中心から最も遠い縁",
+          "gloss": "外側の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1b/1",
+          "fingerprint": "4f33c449f2350431952a4b2ab0041f71df5c1c9f8792b6129660cf77d6237dd6",
+          "core": "c1",
+          "interpretation": "内のコースを囲む位置",
+          "gloss": "外側の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1c/1",
+          "fingerprint": "5ef95b826d4e9a8d06323a381dc131b450a0bd5d7eaa3cd9ca87a502890a5a5c",
+          "core": "c1",
+          "interpretation": "打者の体から遠い方を通る",
+          "gloss": "外角の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/2a/1",
+          "fingerprint": "8e041858592f84f94f7e2700da45248fe6267e8fcc7acffabb3eb8f94250474e",
+          "core": "c1",
+          "interpretation": "建物の壁の外にある",
+          "gloss": "屋外の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/2b/1",
+          "fingerprint": "c745c8f86564e0f37d2bd5cdd38ebc8f464d246a4b9c94f50c26dd1d2a4b6945",
+          "core": "c1",
+          "interpretation": "組織の内と外をつなぐ",
+          "gloss": "外線の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/3/1",
+          "fingerprint": "0d9c0fcf3cdde85b4b8836f1b2ed12807c99a4d2409767d39b02d39701ef66ed",
+          "core": "c1",
+          "interpretation": "許される幅の一番先にある",
+          "gloss": "最終の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/4a/1",
+          "fingerprint": "0ef0ef8a5d85aebb9d79daf0667427112263c86d4583bc0f318cbd27a6d911ad",
+          "core": "c1",
+          "interpretation": "組織に所属しない人の",
+          "gloss": "外部の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/4b/1",
+          "fingerprint": "b791c4a605a12b5f82d6169c13ee475266d9f9809f753e256aec923c32c579a2",
+          "core": "c1",
+          "interpretation": "本来の所属先を離れて行う",
+          "gloss": "課外の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/5/1",
+          "fingerprint": "d30d91afe8425137431a501ef7927c353aaaaa2315561b2c47760913b7155068",
+          "core": "c1",
+          "interpretation": "見込みの範囲の端にかろうじて残る",
+          "gloss": "わずかな",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/6/1",
+          "fingerprint": "c96ba69bbe11d76f79c9a15596fa96b802e4b9adcca68f39b26d383133ad84ca",
+          "core": "c1",
+          "interpretation": "ゴールから離れた所から狙う",
+          "gloss": "遠距離の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/1/1",
+          "fingerprint": "ce2dfcc12a4dc6b7ff7f735e0e4102368cbdf84b20b5de4ea1e39d90586a88eb",
+          "core": "c1",
+          "interpretation": "中に対して目に触れる面では",
+          "gloss": "外見は",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/2/1",
+          "fingerprint": "800584ed68d6b2d30bb5b67e19beedff7012e571164501a387bf7b317d55895a",
+          "core": "c1",
+          "interpretation": "建物の囲いを出た場所で",
+          "gloss": "外で",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/preposition/1/1",
+          "fingerprint": "5d943da9e3d77e24c953bbfada72ca471e84cb2032669317dd95720b058a2cf9",
+          "core": "c1",
+          "interpretation": "境を越えたすぐ先に",
+          "gloss": "〜のすぐ外に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/preposition/2/1",
+          "fingerprint": "025df48f46795a4b8a09952fb748d71992dc9de3dfc4a99cc8fdf63310388fe4",
+          "core": "c1",
+          "interpretation": "知識が及ぶ範囲を越える",
+          "gloss": "〜の範囲外",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/preposition/3/1",
+          "fingerprint": "10f0a82fd1a0ff049570d92f4117897c213d59287873d54c7748ce48aa9fc1aa",
+          "core": "c1",
+          "interpretation": "身内という輪に入らない",
+          "gloss": "〜以外の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/outside of",
+          "fingerprint": "41fb79b5bae603b7c7c8234d4a89bd8d16db13d0221360e595aa264b4714dab9",
+          "core": "c1",
+          "interpretation": "活動の場を限定して除く",
+          "gloss": "〜以外では",
+          "status": "verified"
+        },
+        {
+          "key": "extra/from outside",
+          "fingerprint": "45e044cd50be740c14aeecb17e975aaa420b94c052364ed1d47694dda594c307",
+          "core": "c1",
+          "interpretation": "境の向こうに音の出所がある",
+          "gloss": "〜の外から",
+          "status": "verified"
+        },
+        {
+          "key": "extra/just outside a city",
+          "fingerprint": "79ff4a7aaded26546e0aa958156c948ca47594794f6341b00570340b660338bf",
+          "core": "c1",
+          "interpretation": "市域の境を少し越えた所",
+          "gloss": "〜のすぐ郊外に",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

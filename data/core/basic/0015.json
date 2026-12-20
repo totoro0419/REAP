@@ -1,0 +1,557 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:15",
+      "headword": "that",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/that",
+        "https://www.merriam-webster.com/dictionary/that"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "そちらを指す",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 þæt",
+                "meaning": "あれ、その"
+              }
+            ],
+            "meaning": "あれ、その"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "内容を文で示す",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 þæt",
+                "meaning": "～ということ、～するように"
+              }
+            ],
+            "meaning": "～ということ"
+          },
+          "bridge": "後ろに一つの文を置き、発言・判断・結果などの中身を示す。"
+        },
+        {
+          "id": "c3",
+          "image": "後ろから絞り込む",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 þæt",
+                "meaning": "先行する語を受ける関係詞"
+              }
+            ],
+            "meaning": "その、～するところの"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/pronoun/1a/1",
+          "fingerprint": "c586e896a10d4a240558d4b553d372db174bd843f88ef2315ea466af4013be3d",
+          "core": "c1",
+          "interpretation": "聞いた情報を指して受ける",
+          "gloss": "そのことを",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/pronoun/1b/1",
+          "fingerprint": "7f1a6e43605082e3ea4b4c9e5db4c67d6654a402c3cb2f0117b6a4c54c864082",
+          "core": "c1",
+          "interpretation": "先に触れた出来事を時の目印にする",
+          "gloss": "その後",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/pronoun/1c/1",
+          "fingerprint": "448900ed8c75aaddc15e4eb204fbb8fd6e62e42361aa625e9a477dacd4828c03",
+          "core": "c1",
+          "interpretation": "同じ名詞の繰り返しを避けて指す",
+          "gloss": "その助言",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/pronoun/1d/1",
+          "fingerprint": "e2520422fa558fd648499898eea69112862fa5087bb60d62bea89a178caa7f22",
+          "core": "c1",
+          "interpretation": "今挙げた特徴をまとめて指す",
+          "gloss": "そういう人こそ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/pronoun/2a/1",
+          "fingerprint": "fa253f8d827610fff7894ce74cb621e6655f7133aa6afcf738101155ac3aee57",
+          "core": "c1",
+          "interpretation": "手元の物と離れた物を区別する",
+          "gloss": "あれは",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/pronoun/2b/1",
+          "fingerprint": "d1500c08c179c0bf08db827a17f19633bdf5cc7c4ecdbb4273f5284fa7b9e532",
+          "core": "c1",
+          "interpretation": "違う話題をあれこれと指す",
+          "gloss": "あれこれ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/pronoun/3a/1",
+          "fingerprint": "5387f44028052672c44f0494ae4272e7171a790362ba88c375b30c44f58df3c2",
+          "core": "c1",
+          "interpretation": "前の出来事を受け直して事情を添える",
+          "gloss": "しかも",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/pronoun/3b/1",
+          "fingerprint": "5aed8f2ef42e1a06c4241d292cf5dba64c147e849e39f124113e8f67b10b6cef",
+          "core": "c1",
+          "interpretation": "相手の言ったことを前に出して肯定する",
+          "gloss": "まさにそのとおり",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/pronoun/4a/1",
+          "fingerprint": "36d4260730f99bf865bc517c9aac0ea3c4ae6eced8d6e8b464aa823dc4a0a8b7",
+          "core": "c1",
+          "interpretation": "後ろで説明する物を先に指す",
+          "gloss": "～するもの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/pronoun/4b/1",
+          "fingerprint": "bf1b87f63938592ce18fb800a758eeeb322f694b003185b274141953c0aa563a",
+          "core": "c1",
+          "interpretation": "条件に当てはまる複数の人を指す",
+          "gloss": "～する人々",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/conjunction/1a(1)/1",
+          "fingerprint": "49ecb376191ba690cce3d2fc8f21d1b96488eb35448398b75d0c161c8a4dbed2",
+          "core": "c2",
+          "interpretation": "伝えた内容を一文で置く",
+          "gloss": "～ということを",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/conjunction/1a(2)/1",
+          "fingerprint": "917c68c3d41d3b610dfd2f2d37237107e7e7bd26df24c3a7214094a20fa639dd",
+          "core": "c2",
+          "interpretation": "驚きの対象を後で明かす",
+          "gloss": "～ということが",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/conjunction/1a(3)/1",
+          "fingerprint": "d0bb568e35a21b559dbbcf300744007b1e7afa4eb7a0aae612c4f3693f7085a4",
+          "core": "c2",
+          "interpretation": "前の名詞の具体的な中身を示す",
+          "gloss": "～という",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/conjunction/1a(4)/1",
+          "fingerprint": "590847ea75edf2692413318bc386cc3f725cbd6c6328c03d09ee436d1eb42e6b",
+          "core": "c3",
+          "interpretation": "どの場所かを後ろの条件で絞る",
+          "gloss": "～する所",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/conjunction/1b/1",
+          "fingerprint": "6af1da275fca42e55fb3cddf2b75c08794b0c47b928b7dda9a7c43ead8204f87",
+          "core": "c2",
+          "interpretation": "事態だけを取り出し驚きを込める",
+          "gloss": "～するなんて",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/conjunction/2a(1)/1",
+          "fingerprint": "af12252cbf5fb755dbcc83595414fed771131729bb20a9f5337fa88255106a94",
+          "core": "c2",
+          "interpretation": "実現してほしい目的を続ける",
+          "gloss": "～するように",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/conjunction/2a(2)/1",
+          "fingerprint": "5e372b382da2937e24d3718478e37ab4e35e487fb5f57f3acf1797e7d69263bd",
+          "core": "c2",
+          "interpretation": "喜びの理由になった事実を示す",
+          "gloss": "～したことを",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/conjunction/2a(3)/1",
+          "fingerprint": "eea23915a2fbc92d026cd5ad98092de127b94b82e78a1bd98996badf976bec8a",
+          "core": "c2",
+          "interpretation": "程度の大きさを結果で示す",
+          "gloss": "～するほど",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/conjunction/2b/1",
+          "fingerprint": "e045164043da6e7fed12060aa6846e91d75ec8d099b53cd174c453d2be08c6e9",
+          "core": "c2",
+          "interpretation": "願う内容だけを文として掲げる",
+          "gloss": "～できたらなあ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/1a/1",
+          "fingerprint": "75a3c3843955ca2c9db1e7a4a641c8c6e0f67c87ca27b5c4e6f94638720c4493",
+          "core": "c1",
+          "interpretation": "互いに覚えている時期を指す",
+          "gloss": "あの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/1b/1",
+          "fingerprint": "9431888a5f57722e9fea6cfecb88bb39d5d5772cafe6b4b2eb5f7b9a510122ad",
+          "core": "c1",
+          "interpretation": "相手の物を感情を込めて指す",
+          "gloss": "あの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/1c/1",
+          "fingerprint": "735b0f23dce00c4e0e21c1d119fef4fc7523ed417758c8e2bb0371ca7010af7a",
+          "core": "c1",
+          "interpretation": "具体的に思い描いた規模を示す",
+          "gloss": "それほど",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/2/1",
+          "fingerprint": "6184c47e2f5563ccc527ec1d0867887195675085864ec513d33451c91219e967",
+          "core": "c1",
+          "interpretation": "離れたところの一つを指し示す",
+          "gloss": "あの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/pronoun/1/1",
+          "fingerprint": "dd81271b7153c1affa88525f991cbd640d81a207cc41f86599f6e8a8f94df17c",
+          "core": "c3",
+          "interpretation": "後の動作をするものに絞る",
+          "gloss": "～する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/pronoun/2a/1",
+          "fingerprint": "db399847759f24d27821afc305917f716d5cede5987d3e6632da785e91ca8131",
+          "core": "c3",
+          "interpretation": "起きた出来事でその時を特定する",
+          "gloss": "～した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/pronoun/2b/1",
+          "fingerprint": "5621bc16a95b3931788863de5223cab8e7094955286365163ee14fe9c4b1f088",
+          "core": "c2",
+          "interpretation": "自分の知る範囲に答えを限る",
+          "gloss": "知る限りでは違う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/adverb/1/1",
+          "fingerprint": "52edd106fb45d76dcd862cbd0b4eecd4e2e60edbc15208b36bb11b4b835c9609",
+          "core": "c1",
+          "interpretation": "手本で示した幅を指す",
+          "gloss": "それだけ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/adverb/2/1",
+          "fingerprint": "e6d805f27d86a5e4eeb2427a67c5498e5d8bbcdf9cd6694051f8c0b815294d12",
+          "core": "c1",
+          "interpretation": "否定と組んで程度の高さを退ける",
+          "gloss": "それほど",
+          "status": "verified"
+        },
+        {
+          "key": "extra/主語の that 節",
+          "fingerprint": "aee9dc371964e822166239c1dc3ff3401b4ed01e54af794194ae600e44c8d6ca",
+          "core": "c2",
+          "interpretation": "一文全体を話の主題にする",
+          "gloss": "～したことが",
+          "status": "verified"
+        },
+        {
+          "key": "extra/目的語の that 節",
+          "fingerprint": "ddc74abf4432cae95a1e674af8d2a45863c97ab9a2fabe8620863e66330a06a2",
+          "core": "c2",
+          "interpretation": "推測の中身を示す",
+          "gloss": "～ではないかと",
+          "status": "verified"
+        },
+        {
+          "key": "extra/補語の that 節",
+          "fingerprint": "facbba8457d4cbb3cbcfce909a02608c2e990c1fe11529570ba5288b27aa4f9d",
+          "core": "c2",
+          "interpretation": "問題の中身を説明する",
+          "gloss": "～ということだ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/形容詞＋that 節",
+          "fingerprint": "58b4aee84b69f412c5c8c50a91837a77041da4d431acf33fcff51c64100cb87c",
+          "core": "c2",
+          "interpretation": "何を確信するかを示す",
+          "gloss": "～ということを",
+          "status": "verified"
+        },
+        {
+          "key": "extra/要求・提案の that 節",
+          "fingerprint": "53f6a9870af9c71b4645c20e4a385d71d904c7dff29c3afefbf9301620222e8e",
+          "core": "c2",
+          "interpretation": "実現を提案する内容を続ける",
+          "gloss": "～するように",
+          "status": "verified"
+        },
+        {
+          "key": "extra/関係代名詞の目的格",
+          "fingerprint": "f3b56f1c4c3e029d693fe3c6910b4980c4aa2dad6a0c6e1ebdaa6a9ecd9f593e",
+          "core": "c3",
+          "interpretation": "後の行為の対象となる物を絞る",
+          "gloss": "～した",
+          "status": "verified"
+        },
+        {
+          "key": "extra/前置詞を後ろに残す関係節",
+          "fingerprint": "0fbb4eaa89911968b35929d919f2e2cedf482afcf59e3a326b26fd62d32abab2",
+          "core": "c3",
+          "interpretation": "前置詞の相手を前の名詞に結びつける",
+          "gloss": "～について…した",
+          "status": "verified"
+        },
+        {
+          "key": "extra/強調構文",
+          "fingerprint": "8d2bd0f4b7ef0f27c339fdbfc2b8a7ba3d34681a6e5a602cb7bf4f5dc344566d",
+          "core": "c2",
+          "interpretation": "強調した場所に残りの文を結ぶ",
+          "gloss": "～したのは…だ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/比較の that",
+          "fingerprint": "8d73bccce172928d223ce42b587e72ec3d831b613aed48a1597c14462c8b2e24",
+          "core": "c1",
+          "interpretation": "比較する同じ種類のものを受け直す",
+          "gloss": "～のもの",
+          "status": "verified"
+        },
+        {
+          "key": "extra/比較の those",
+          "fingerprint": "fab614da93ce4175eadd903b9d64ca4a87464cae0634e384b2e8fb1a3c2c95a1",
+          "core": "c1",
+          "interpretation": "複数の物同士を比べるために受ける",
+          "gloss": "～のもの",
+          "status": "verified"
+        },
+        {
+          "key": "extra/such ... that",
+          "fingerprint": "784c6d1da738fe01667a963476c1418f530658537fae7a29d15a24a9c7b947b8",
+          "core": "c2",
+          "interpretation": "前に述べた性質から結果へ進む",
+          "gloss": "その結果",
+          "status": "verified"
+        },
+        {
+          "key": "extra/so that",
+          "fingerprint": "66ac7ba278863a3b516de2e30465d129eaf40b34fd9f0754f0cff82325290e45",
+          "core": "c2",
+          "interpretation": "目指す結果を文で続ける",
+          "gloss": "～できるように",
+          "status": "verified"
+        },
+        {
+          "key": "extra/now that",
+          "fingerprint": "8161eac9fbdbea86a3e350b5c60a3b9d1620a1f564e69a158c0b7ebbffadd11a",
+          "core": "c2",
+          "interpretation": "今成立したことを理由として示す",
+          "gloss": "今や～なので",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in that",
+          "fingerprint": "0f25ed2db1a64bfef9620e20973775590009ac94a8f3250faf3d896e23eba23f",
+          "core": "c2",
+          "interpretation": "違いがある点を具体的に述べる",
+          "gloss": "～という点で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/that is",
+          "fingerprint": "ccbb564610f0920dc18f10bb811fdc4f553bf4521dc80844f4e5f065e7a7f0e2",
+          "core": "c1",
+          "interpretation": "前の表現を指し直し具体化する",
+          "gloss": "すなわち",
+          "status": "verified"
+        },
+        {
+          "key": "extra/that's why",
+          "fingerprint": "6b6ed91d993dda902c63d0fcf9a7ca23ed1f9cfd403221e54c9fdc9e7db6cb86",
+          "core": "c1",
+          "interpretation": "直前の出来事を理由として指す",
+          "gloss": "だから",
+          "status": "verified"
+        },
+        {
+          "key": "extra/that's because",
+          "fingerprint": "11ae841c8da2b6d0c9091bbb2f6284c21aecbf6b4a99838320220b5e6731ee8f",
+          "core": "c1",
+          "interpretation": "説明したい結果を受け理由を続ける",
+          "gloss": "それは～だから",
+          "status": "verified"
+        },
+        {
+          "key": "extra/at that",
+          "fingerprint": "8ef849a02f22f04af2bbf416c7f9c199750257a0201579faa219e163af8debd2",
+          "core": "c1",
+          "interpretation": "さらに際立つ点を付け加える",
+          "gloss": "しかも",
+          "status": "verified"
+        },
+        {
+          "key": "extra/that's it",
+          "fingerprint": "717b01d90c5292a671d2fd5e3c1922d632bfd81b32272e6941f212e2c9850677",
+          "core": "c1",
+          "interpretation": "扱うことはこれで全部と区切る",
+          "gloss": "これで終わり",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:16",
+      "headword": "we",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/we",
+        "https://www.merriam-webster.com/dictionary/we"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "自分を含む側",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 wē",
+                "meaning": "私たち"
+              }
+            ],
+            "meaning": "私とほかの人"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "曜日の略記",
+          "origin": {
+            "parts": [
+              {
+                "form": "Wednesday",
+                "meaning": "水曜日"
+              }
+            ],
+            "meaning": "水曜日の略"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/pronoun/1/1",
+          "fingerprint": "e802e410844252828b80e0d509d3d89a7e4c2369abfd54fd34eaa2c7753ca2e9",
+          "core": "c1",
+          "interpretation": "話し手と聞き手で行動を共にする",
+          "gloss": "一緒に～しようか",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/pronoun/1/2",
+          "fingerprint": "d51cebe951ad30f558f6000f2c958000f17f02a632ca45bd7acd7803698c8c00",
+          "core": "c1",
+          "interpretation": "相手も加えた集まりを指す",
+          "gloss": "私たちみんな",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/pronoun/1/3",
+          "fingerprint": "fe632c27902b52ed1ef9288d65e2b4aaa566e00ac4645a0d359997416e735801",
+          "core": "c1",
+          "interpretation": "聞き手を含めず話し手の側を指す",
+          "gloss": "私たちは",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/pronoun/2/1",
+          "fingerprint": "311b6127f1806fb545823d87d0a6e2fc5fa22f6507435f9a7224ae1bcc955565",
+          "core": "c1",
+          "interpretation": "一人の君主が公的な立場で語る",
+          "gloss": "余は",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/pronoun/2/2",
+          "fingerprint": "09a35e5fe852f35407fc8332805304db50563f0816f48cdaec614937f63caaa6",
+          "core": "c1",
+          "interpretation": "書き手が読み手を議論に招く",
+          "gloss": "ここでは～する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/pronoun/3/1",
+          "fingerprint": "0292ca8dc45478024ffcf85419dcb5ec3ab6c5747b55bb8aede2d5c9ba6224a6",
+          "core": "c1",
+          "interpretation": "子どもに寄り添い一緒の立場で問う",
+          "gloss": "～しようか",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/abbreviation/—/1",
+          "fingerprint": "8f2320c541a29dd0f34a971be11c7c54b87afe6ba871554010e3a048fe2a0f9f",
+          "core": "c2",
+          "interpretation": "曜日名の最初の二文字を使う",
+          "gloss": "水曜",
+          "status": "verified"
+        },
+        {
+          "key": "extra/一般の人々",
+          "fingerprint": "1d9fb7a720f6d6a8ec634eca4f03247a1ed2948b18e328ed2ff2965923fee835",
+          "core": "c1",
+          "interpretation": "自分も含めて人一般を指す",
+          "gloss": "私たち人間は",
+          "status": "verified"
+        },
+        {
+          "key": "extra/we＋名詞",
+          "fingerprint": "d57297b09aed60c5df7832d348a949960b1601d0251785998eaf17a236c51f63",
+          "core": "c1",
+          "interpretation": "話し手が属する集団を明示する",
+          "gloss": "私たち学生",
+          "status": "verified"
+        },
+        {
+          "key": "extra/we'd better",
+          "fingerprint": "f4df56235c0b69d6175ae37ef2db142c74110d0afe7453738256d71266a66aff",
+          "core": "c1",
+          "interpretation": "判断を共有して行動を促す",
+          "gloss": "私たちは～しよう",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,828 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:610",
+      "headword": "newspaper",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/newspaper",
+        "https://www.merriam-webster.com/dictionary/newspaper"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "ニュースを載せる紙",
+          "origin": {
+            "parts": [
+              {
+                "form": "news",
+                "meaning": "報道"
+              },
+              {
+                "form": "paper",
+                "meaning": "紙"
+              }
+            ],
+            "meaning": "知らせを載せた紙"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "16d126cffa394014e19296b5416dad9742b15ded21aa7dfe361398f1e2f1da54",
+          "core": "c1",
+          "interpretation": "地域の出来事を定期的に伝える読み物",
+          "gloss": "新聞",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "4d56a41010cb2bb1a8d7cf278c9cd6281201b944ac39eb4fc3546905f844b1be",
+          "core": "c1",
+          "interpretation": "紙面を作って発行する組織",
+          "gloss": "新聞社",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "62617a2c25c08a4d53d4f69b66accc1efa6d5ecdaea18d8e628b7bbefaf17447",
+          "core": "c1",
+          "interpretation": "読み物を包むための素材として使う",
+          "gloss": "新聞紙",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/—/1",
+          "fingerprint": "89bbc58ef70b8586c0d43f95849e876d90c755dba3c38c76ec31593c5e079353",
+          "core": "c1",
+          "interpretation": "紙面を作る仕事に携わる",
+          "gloss": "新聞記者をする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in the newspaper",
+          "fingerprint": "3e799dd0c74277ec3642ca8a80b4be4c858acb916dbc4227df0b23e8d3278218",
+          "core": "c1",
+          "interpretation": "情報が掲載された場として捉える",
+          "gloss": "新聞紙上",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:611",
+      "headword": "conclusion",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/conclusion",
+        "https://www.merriam-webster.com/dictionary/conclusion"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "話や過程を締めくくる",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 con-",
+                "meaning": "一緒に"
+              },
+              {
+                "form": "clus",
+                "meaning": "閉じる"
+              },
+              {
+                "form": "-ion",
+                "meaning": "行為・結果"
+              }
+            ],
+            "meaning": "まとめて閉じること"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "632f47c73249bfd4d814f204941060be90b1134cc6db14689b7495d7fd8fcd6b",
+          "core": "c1",
+          "interpretation": "数字を検討した末に引き出す判断",
+          "gloss": "結論",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "ffaa99921861de46e6b615a72d961bba82fdf96196f427f1220781ad6ebf461a",
+          "core": "c1",
+          "interpretation": "前提から道筋をたどって届く答え",
+          "gloss": "結論",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b.especially/1",
+          "fingerprint": "bf274dd10d92b72d06e67b4c2ea338f22c615eb04947d7e3131cb33e5bcf1bd7",
+          "core": "c1",
+          "interpretation": "推論の最後に得られる命題",
+          "gloss": "結論",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "f35528d235262480925acc7074a6d0b3ef663b56e45dd27885a19b57d0a57ead",
+          "core": "c1",
+          "interpretation": "作品の流れが終わる時点",
+          "gloss": "終了",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "75fc60701f8f42e1155968d8a3ae5e83ace8160e5a0b272bdee28774014cf476",
+          "core": "c1",
+          "interpretation": "話し合いが決着すること",
+          "gloss": "決着",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "119a69a938b2cff8e88ded2cbb5d28baf5be61964f9b79569e8cadf93fc3933a",
+          "core": "c1",
+          "interpretation": "戦ってどちらが勝つか決着をつける",
+          "gloss": "勝負を決する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2c/1",
+          "fingerprint": "aa1279ea7c913e595dc91dd4b3026dd6eae71a2f95c407b50e936ddc826c1614",
+          "core": "c1",
+          "interpretation": "内容を最後にまとめる部分",
+          "gloss": "結び",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2d/1",
+          "fingerprint": "594b4da471138f1b5712bf68d17082ff98148bbd0309b0a3a8c0f30b503aa080",
+          "core": "c1",
+          "interpretation": "審理を終えて示す法的な判断",
+          "gloss": "判断",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "e541de2ca0da1d3fe9fe309d9b18169adeea6452fbd0d2f422f163d3d95bb6f8",
+          "core": "c1",
+          "interpretation": "交渉を終え正式な約束にする",
+          "gloss": "締結",
+          "status": "verified"
+        },
+        {
+          "key": "extra/jump to conclusions",
+          "fingerprint": "6af57b1ef613715f39d0b517a00d34a3e2d42ac0b93241fd5e301826bc5a8731",
+          "core": "c1",
+          "interpretation": "検討の途中を飛ばして判断する",
+          "gloss": "早合点する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in conclusion",
+          "fingerprint": "07dc6b264bf7cecc0e77aaf6fb0912941d4c1ab350e1f738426d0b16d01fa21c",
+          "core": "c1",
+          "interpretation": "話を最後のまとめに移す",
+          "gloss": "最後に",
+          "status": "verified"
+        },
+        {
+          "key": "extra/come to the conclusion that",
+          "fingerprint": "0c4e100afe50b2e0473988673293d467c244604e014e29ae007f36cf722f2f6a",
+          "core": "c1",
+          "interpretation": "考えを重ねて一つの判断に届く",
+          "gloss": "結論に至る",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:612",
+      "headword": "clock",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/clock",
+        "https://www.merriam-webster.com/dictionary/clock"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "刻んで測る",
+          "origin": {
+            "parts": [
+              {
+                "form": "中期オランダ語 clocke（推定）",
+                "meaning": "時計"
+              }
+            ],
+            "meaning": "時計"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "強くぶつける",
+          "origin": {
+            "parts": [
+              {
+                "form": "俗語 clock",
+                "meaning": "顔（推定）"
+              }
+            ],
+            "meaning": "顔（推定）"
+          },
+          "bridge": "顔を殴る俗語から、体のほかの部分にも。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "11b2aa16ccc4f5782d2586f56f83ecdaea7b6e75db4b84335dccd94777b950fb",
+          "core": "c1",
+          "interpretation": "規則的に動いて時刻を示す物",
+          "gloss": "時計",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1.broadly/1",
+          "fingerprint": "b8675d0845d56b42acfa0cd98fe435646e206384737f414b2aa41d06f471fd33",
+          "core": "c1",
+          "interpretation": "周期的な変化を時の目安にする",
+          "gloss": "時計代わり",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "dd094921bce40d7bdfc133662faf8e94d8267f4ad0d4d6cf0398c296b8f7b380",
+          "core": "c1",
+          "interpretation": "経過に応じて料金を刻む計器",
+          "gloss": "料金メーター",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/2",
+          "fingerprint": "fa4bbdd84a921043b1ecd52c33681b0eabdfdd1125ca2e0c101e8c056f7887ca",
+          "core": "c1",
+          "interpretation": "走った距離が積み上がる計器",
+          "gloss": "走行距離計",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "c09775fb9b2c712b4f54dfa31a7e34a83ea60daba9ecbefa9cc662b5fa9f36f7",
+          "core": "c1",
+          "interpretation": "勤務の始まりや終わりを記録する",
+          "gloss": "打刻する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "9dfbbfd74bca3755ff4f35f0e8603bddcd029ad81dd4383bf82a66a0c0993d9e",
+          "core": "c1",
+          "interpretation": "一定の間隔で処理の足並みをそろえる",
+          "gloss": "クロック",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5/1",
+          "fingerprint": "649f7bafbb93e0a44b31c3a2af5d49e4a4f55fd23cb66b77b48ab52ef5d61f44",
+          "core": "c1",
+          "interpretation": "体の周期を調整する仕組み",
+          "gloss": "体内時計",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1a/1",
+          "fingerprint": "4f69c8570ff3864aa07fbd71797fa1a2bdfcc5d891fa8d365348360e7abc6284",
+          "core": "c1",
+          "interpretation": "一人ずつかかった時間を測る",
+          "gloss": "計時する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1b/1",
+          "fingerprint": "8c5a34f33de128312c1e11e570edaf1327446e51f875c02388fe5c948b7ae22f",
+          "core": "c1",
+          "interpretation": "測った時間が成績として残る",
+          "gloss": "記録する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "d5e4188b1685cc7c37b6a46198e87d12b0ae52924db01baa02d193d8713f2443",
+          "core": "c1",
+          "interpretation": "動く物の速さを数値で捉える",
+          "gloss": "速度を測る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3/1",
+          "fingerprint": "832e7a5a81099c02d1f6b7f2e495b6e6bfc5ff923ca3e8b085f3b1d4e9963678",
+          "core": "c2",
+          "interpretation": "硬い物が体に勢いよく当たる",
+          "gloss": "強打する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/4/1",
+          "fingerprint": "17fa004103c52c577976497b5a4cbe29352c8f236f7dca7bb043ba37b70eefdd",
+          "core": "c1",
+          "interpretation": "数を積み上げて節目に達する",
+          "gloss": "累計で記録する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/5a/1",
+          "fingerprint": "af3fe41c148c6c205ff1ac16c6f74771336bcc7087c531c618b17ecbf22cf4be",
+          "core": "c1",
+          "interpretation": "移動した距離を積み上げる",
+          "gloss": "走破する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/5b/1",
+          "fingerprint": "344c2f6a438aaa57dcbe90d904afed1e266b615601d878b03ec2d04bf93aef07",
+          "core": "c1",
+          "interpretation": "働いた時間を合計して記録する",
+          "gloss": "勤務する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1/1",
+          "fingerprint": "8da7bd2e1956c8d5c0a4a21feea06e990ba4611efef9b063ab294c8196abc8f5",
+          "core": "c1",
+          "interpretation": "計ってみると全体がその時間になる",
+          "gloss": "長さが〜ある",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1.broadly/1",
+          "fingerprint": "85fe695fb0188660704dc6931826fa0323ad1f0b5a84cc19dacb5cdddaf45191",
+          "core": "c1",
+          "interpretation": "時間以外の測定値にも広げる",
+          "gloss": "重さが〜ある",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/2/1",
+          "fingerprint": "a77277001b8aff8c55d8af89f72a80fbcdf9f9f3b36f42150254756501083951",
+          "core": "c1",
+          "interpretation": "仕事を終えた時刻を記録する",
+          "gloss": "退勤する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/around the clock",
+          "fingerprint": "720c07977683e198fa83f0f8cc8b378e2bfa029a11a037a01d192c5ec514adfa",
+          "core": "c1",
+          "interpretation": "時計の針が一周しても休まず続く",
+          "gloss": "昼夜を問わず",
+          "status": "verified"
+        },
+        {
+          "key": "extra/against the clock",
+          "fingerprint": "3997232d6b451b61ace92a0306e1b0b7127707c0c7a40a4480f2855fb5e960df",
+          "core": "c1",
+          "interpretation": "進む時計と競うように急ぐ",
+          "gloss": "時間に追われて",
+          "status": "verified"
+        },
+        {
+          "key": "extra/turn back the clock",
+          "fingerprint": "43ba957710fb896029449255ea87d30b85aedd9af64425c5164a6695bcb50e10",
+          "core": "c1",
+          "interpretation": "針を戻すように過去に帰る",
+          "gloss": "時間を戻す",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:613",
+      "headword": "everybody",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/everybody",
+        "https://www.merriam-webster.com/dictionary/everybody"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "全員を一人残らず",
+          "origin": {
+            "parts": [
+              {
+                "form": "every",
+                "meaning": "どの〜も"
+              },
+              {
+                "form": "body",
+                "meaning": "人"
+              }
+            ],
+            "meaning": "どの人も"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/pronoun/—/1",
+          "fingerprint": "a4d15ac0878ea1e5668007e6e41cf5064dc8a9a401d993b1e83a8f3d49331704",
+          "core": "c1",
+          "interpretation": "例外なく各人に当てはまる",
+          "gloss": "誰にでも",
+          "status": "verified"
+        },
+        {
+          "key": "extra/not everybody",
+          "fingerprint": "07e7117efb2d3fb610bf8c8e62a78cec4fde1f8c5af628225c1d1d7bb101a021",
+          "core": "c1",
+          "interpretation": "全員に共通することを否定する",
+          "gloss": "全員が〜とは限らない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/everybody else",
+          "fingerprint": "341488713b2013e91fec457344689b7927e83de764385afdb8eb12163b213e65",
+          "core": "c1",
+          "interpretation": "取り上げた人を除き残りをまとめる",
+          "gloss": "ほかのみんな",
+          "status": "verified"
+        },
+        {
+          "key": "extra/everybody their",
+          "fingerprint": "b6c87b84a1f1167ef031ce10b65b53327bd2e1f8531de2f10014e9336841e90b",
+          "core": "c1",
+          "interpretation": "一人も抜けていないか確かめる",
+          "gloss": "みんな",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:614",
+      "headword": "weekend",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/weekend",
+        "https://www.merriam-webster.com/dictionary/weekend"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "週末のひと区切り",
+          "origin": {
+            "parts": [
+              {
+                "form": "week",
+                "meaning": "週"
+              },
+              {
+                "form": "end",
+                "meaning": "終わり"
+              }
+            ],
+            "meaning": "週の終わり"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/—/1",
+          "fingerprint": "e2122404c0c44607bccbcabca6593e535b847955fb7b5221735afa0aef13fdb0",
+          "core": "c1",
+          "interpretation": "平日の活動を終え休みに移る",
+          "gloss": "週末",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/—.especially/1",
+          "fingerprint": "2ec20fe6bc67f28bfbf55c58310f9157fdc43c7f781176b86fa17b91cefe4ad0",
+          "core": "c1",
+          "interpretation": "土曜から日曜まで通して捉える",
+          "gloss": "週末中",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/—/1",
+          "fingerprint": "4f45069025259fe88c75ef44e35330d164bb949382346bb6dd133779520df44a",
+          "core": "c1",
+          "interpretation": "決まった場所で週の終わりを過ごす",
+          "gloss": "週末を過ごす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/—/1",
+          "fingerprint": "3a32eb7c445317d0aa67e9c5e84ddbff7018ce4e99cf00e25322ec47b3d1171b",
+          "core": "c1",
+          "interpretation": "平日の本職を離れて活動する",
+          "gloss": "週末だけの",
+          "status": "verified"
+        },
+        {
+          "key": "extra/over the weekend",
+          "fingerprint": "f4ba5ed3e1d79d1a6a824fa1333c62bd799b387c1bd2c7db8e3efe9f1f23b902",
+          "core": "c1",
+          "interpretation": "週末という期間の中で起こる",
+          "gloss": "週末に",
+          "status": "verified"
+        },
+        {
+          "key": "extra/on weekends",
+          "fingerprint": "2e9e0d14c196fa3847a92307f5a597ed6b82d2dcbaa55e0154ac186c39d36b04",
+          "core": "c1",
+          "interpretation": "毎週の休みに繰り返す",
+          "gloss": "週末ごとに",
+          "status": "verified"
+        },
+        {
+          "key": "extra/at the weekend",
+          "fingerprint": "df50246d641430e23d49769bfdfae3eee2f41ff29fc2146e09463ee748988834",
+          "core": "c1",
+          "interpretation": "今度の週の終わりに時を置く",
+          "gloss": "今週末に",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:615",
+      "headword": "professional",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/professional",
+        "https://www.merriam-webster.com/dictionary/professional"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "専門の仕事として担う",
+          "origin": {
+            "parts": [
+              {
+                "form": "profession",
+                "meaning": "専門職"
+              },
+              {
+                "form": "-al",
+                "meaning": "〜に関する"
+              }
+            ],
+            "meaning": "専門職の"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "14d0c7e490e46e387fa28b46262637666b7cac9f902c0eb901bbd65218aaa0d1",
+          "core": "c1",
+          "interpretation": "仕事に必要な力をさらに磨く",
+          "gloss": "職能の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "b486c1eea8861b4912b11fd82fd325e4036a38815a0ee621244a0e8ed49c227a",
+          "core": "c1",
+          "interpretation": "専門知識を要する仕事に就く",
+          "gloss": "専門職の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1c(1)/1",
+          "fingerprint": "2d3eb2aa5be30ca191b4d0fdf282cbaef48e46b08dcfbe5bfe45b264ea0139cc",
+          "core": "c1",
+          "interpretation": "職業上求められる水準の",
+          "gloss": "職務上の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1c(2)/1",
+          "fingerprint": "f6ecab7e30fe7b1a8f4aa2a0d912e903ac780933d73ebcc59b0b6d22203272c1",
+          "core": "c1",
+          "interpretation": "感情に流されず職務にふさわしく動く",
+          "gloss": "プロらしい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a/1",
+          "fingerprint": "d483d0d7aeb711283da418b92eef8b0f8e28a27a5908661fa8bbb6d6d5968cee",
+          "core": "c1",
+          "interpretation": "競技で生計を立てる",
+          "gloss": "プロの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2b/1",
+          "fingerprint": "5bf4ad9f3d9304268bce0d2bf068613d9c9b72965a23b5f1bbafdea6d574a49b",
+          "core": "c1",
+          "interpretation": "一時的でなく職業として務める",
+          "gloss": "職業軍人の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2c/1",
+          "fingerprint": "762d4f8c132be53144e60c4918a3d48ef5ce32610bce1435fbd3450ba25cb4f5",
+          "core": "c1",
+          "interpretation": "競技を仕事にする人たちによる",
+          "gloss": "プロの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3/1",
+          "fingerprint": "98df245cefcfc4955f608b11277d50135520829c040ded29780b07e8553ab1f1",
+          "core": "c1",
+          "interpretation": "本職のように繰り返すと皮肉る",
+          "gloss": "筋金入りの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/—/1",
+          "fingerprint": "996fbeea6c2ca1b1e45451568927cde5b1aa49e2bed410fa8456a643da13954a",
+          "core": "c1",
+          "interpretation": "専門資格と技術を持つ人",
+          "gloss": "専門家",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/—.especially/1",
+          "fingerprint": "24d4ab83ad6d3accdfa44f4b6dfb590b9fad625cc007bfc572a57e3408d07c65",
+          "core": "c1",
+          "interpretation": "仕事として経験を積んだ競技者",
+          "gloss": "プロ選手",
+          "status": "verified"
+        },
+        {
+          "key": "extra/turn professional",
+          "fingerprint": "e2a21e9f89ca8d04b4d8958cbce0b7f5aad4abd536066dc8ba551a7ef6b18394",
+          "core": "c1",
+          "interpretation": "競技を本職に切り替える",
+          "gloss": "プロに転向する",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:616",
+      "headword": "memory",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/memory",
+        "https://www.merriam-webster.com/dictionary/memory"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "後で取り出せるよう残す",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 memor",
+                "meaning": "覚えている"
+              },
+              {
+                "form": "-ia",
+                "meaning": "状態"
+              }
+            ],
+            "meaning": "覚えていること"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "2d8da5cd7a726f4523362bddc23fc75ca738c56876c7608682f3c6784c4f4139",
+          "core": "c1",
+          "interpretation": "覚えて思い出す脳の働き",
+          "gloss": "記憶力",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "6b43a64bccbca95e0f6eae75afe8a644e59940f87dcae0a27d82ae53de7c5c77",
+          "core": "c1",
+          "interpretation": "特定の情報をとどめる力",
+          "gloss": "記憶力",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "1693ea425da74a1d8e1956e31f80def5429c4d93c958c812b5d7bd742c5c760b",
+          "core": "c1",
+          "interpretation": "亡くなった人を心に残すために",
+          "gloss": "〜をしのんで",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "9f9b1b1e88afa8d3a38060a0581a442b3188ba3311d901c478de923276ee94fa",
+          "core": "c1",
+          "interpretation": "最近を思い返せる範囲に限る",
+          "gloss": "近年の記憶",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "792d881b3beb0955f72a7b70ada8a4a27172bf205cf43938a9b9ecb63f194e49",
+          "core": "c1",
+          "interpretation": "したことを思い出す手がかりがない",
+          "gloss": "覚え",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/1",
+          "fingerprint": "ec8b8fcec0deb9cb3708b7639d248bdb04edb73d3c618a63afb4e9add3af2499",
+          "core": "c1",
+          "interpretation": "体験が心に残ってよみがえる",
+          "gloss": "思い出",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3c/1",
+          "fingerprint": "1f22eb36ba7e15184e67e470740fac307c1d9459913b91948edc8dcf79a44b4b",
+          "core": "c1",
+          "interpretation": "今生きる人がさかのぼれる範囲",
+          "gloss": "人々の記憶にある限り",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4a/1",
+          "fingerprint": "ccb4ccda209111e442ea9af280250d9b7b05be4ff51c8cf1ab74ed37b8157722",
+          "core": "c1",
+          "interpretation": "機器の内部で設定を残す場所",
+          "gloss": "記憶装置",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4a.especially/1",
+          "fingerprint": "1399b7715b9585b7e4c34db37f6b25bd49aa8c959506d1359b82ef99d7455751",
+          "core": "c1",
+          "interpretation": "処理中の情報を置く場所",
+          "gloss": "メモリー",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4b/1",
+          "fingerprint": "77f6faf968f81db80526aecabeaf9a809661933377088bbbfa56c4c2e5d7fd20",
+          "core": "c1",
+          "interpretation": "情報を一時的に置ける量",
+          "gloss": "メモリー容量",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5/1",
+          "fingerprint": "76345795639374bb221b8215ed04da97a087b5ef149d5b9f8f535ed578293004",
+          "core": "c1",
+          "interpretation": "元の形を保持し再現する性質",
+          "gloss": "形状記憶",
+          "status": "verified"
+        },
+        {
+          "key": "extra/from memory",
+          "fingerprint": "b4fb4d4cf5d1f21c2965badd193cfe8f843e1de0ce544bc0abf0db8817451e6b",
+          "core": "c1",
+          "interpretation": "覚えた像だけを頼りに再現する",
+          "gloss": "記憶を頼りに",
+          "status": "verified"
+        },
+        {
+          "key": "extra/if memory serves",
+          "fingerprint": "ba3de01134967d3bc6490c10e9fb33badf7f8556b31130e5c61a83be3eb3e824",
+          "core": "c1",
+          "interpretation": "覚えている内容が正しければと断る",
+          "gloss": "記憶が確かなら",
+          "status": "verified"
+        },
+        {
+          "key": "extra/commit to memory",
+          "fingerprint": "608e057c6ccf8f77a2329f2b92fd192fddf4b6bd520cd9aba099918c301f7b8b",
+          "core": "c1",
+          "interpretation": "後で再現できるまで頭に刻む",
+          "gloss": "暗記する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/jog someone's memory",
+          "fingerprint": "b5e10d51971d195db133cea1528fa38b6ab8f2560728d1c13ebc2a56da8ff82b",
+          "core": "c1",
+          "interpretation": "手がかりで眠った記憶を動かす",
+          "gloss": "記憶を呼び覚ます",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,429 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:60",
+      "headword": "very",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/very",
+        "https://www.merriam-webster.com/dictionary/very"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "まさにそのもの",
+          "origin": {
+            "parts": [
+              {
+                "form": "古仏語 verai",
+                "meaning": "真実の"
+              }
+            ],
+            "meaning": "本物の、真実の"
+          },
+          "bridge": "本当にそうだと際立たせることから、程度を強める用法へ。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adverb/1/1",
+          "fingerprint": "1edcfaa9b48071312562a97b0dde99636440d3a2e355a4a5b0aa43333c53079d",
+          "core": "c1",
+          "interpretation": "当てはまる度合いが高い",
+          "gloss": "とても",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2/1",
+          "fingerprint": "140d1b251ed8270b750570468a0032e7b141c2d79931edf0e452fd73dce66862",
+          "core": "c1",
+          "interpretation": "同じという点にずれがない",
+          "gloss": "全く同じ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1a/1",
+          "fingerprint": "4149c10f65e2eadbf7d5355c46ec65dff87f5ef71232679fa79f84b6227458da",
+          "core": "c1",
+          "interpretation": "場所を端の一点まで絞る",
+          "gloss": "ちょうど",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1b/1",
+          "fingerprint": "6ce8e5718269bd2b2398ac44492a85aeb2207d538c98e7ba6b4777440ad92ddc",
+          "core": "c1",
+          "interpretation": "必要な物とぴったり重なる",
+          "gloss": "まさに",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/2a/1",
+          "fingerprint": "ebae4a52694f7cc4ac12f39bf5ac91948ead912d6064bd0c57bd139e1bb2ede1",
+          "core": "c1",
+          "interpretation": "性質の際立ちに驚きを込める",
+          "gloss": "なんという",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/2b/1",
+          "fingerprint": "e7146af464bc6d8f6773ab15dfd1fe31f73ed286880f546148526d27ff36aacd",
+          "core": "c1",
+          "interpretation": "初心者らしさが極端な人に絞る",
+          "gloss": "全くの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/3/1",
+          "fingerprint": "4ef43ab23361042122d31833cfa169517e044bfba46d720976d7483e73f20a2f",
+          "core": "c1",
+          "interpretation": "自分自身のものだと念を押す",
+          "gloss": "ほかならぬ自分の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/4/1",
+          "fingerprint": "3606917a575199d319034b9730e8f3e72d460c880a0caa90bb8b8551fe51a9fa",
+          "core": "c1",
+          "interpretation": "それに触れるだけでも十分だと強調する",
+          "gloss": "～だけでさえ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/5/1",
+          "fingerprint": "2876487798ac7363b039ee0995ac3df4d632566eaed3c8f8c017b9e91d521164",
+          "core": "c1",
+          "interpretation": "ほかにない特定の物を指し示す",
+          "gloss": "まさにその",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/6/1",
+          "fingerprint": "34688b2deadc561b8a0230ab05e3709f0ef025341c1a6dc9eeafd829cd5f7c18",
+          "core": "c1",
+          "interpretation": "中心にあるものそのものを示す",
+          "gloss": "～そのもの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/7a/1",
+          "fingerprint": "7b3d0fc7ba7f6b98ef8dd55ff9122e1edeca6e0677298cb173eddf9a469b519a",
+          "core": "c1",
+          "interpretation": "その名にふさわしい性質を備える",
+          "gloss": "真の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/7b/1",
+          "fingerprint": "ef9154fdca5457e900f326ea3c769eb959a08ba7cd94732c3c645a45384a5145",
+          "core": "c1",
+          "interpretation": "思い描いた物が目の前に実在する",
+          "gloss": "そのものの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/7c/1",
+          "fingerprint": "19686bd0591f0fcc1fc4f924bd57f45edab0b12d9e51e395d7ef2a98fa608076",
+          "core": "c1",
+          "interpretation": "真実に間違いないと重ねて強める",
+          "gloss": "実のところ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/not very",
+          "fingerprint": "16256fb76d2d3d49069c6e58fe558d5b15c6b24f5453f6c431077e883c566e47",
+          "core": "c1",
+          "interpretation": "高い程度に届くことを否定する",
+          "gloss": "あまり～ない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/very much",
+          "fingerprint": "97efa621d6cead21b3aeb9b540274a5ecc9d2406c2be51207b0e17f94f74306b",
+          "core": "c1",
+          "interpretation": "動詞の程度をmuchとともに強める",
+          "gloss": "大いに",
+          "status": "verified"
+        },
+        {
+          "key": "extra/very much＋過去分詞",
+          "fingerprint": "a2e7b5ac4a3c4bf141997e1c243d99e4e9365b18e2359dfcc7ca04aaa3cbdd2c",
+          "core": "c1",
+          "interpretation": "感謝の深さを強める",
+          "gloss": "心から",
+          "status": "verified"
+        },
+        {
+          "key": "extra/the very best",
+          "fingerprint": "82ca3d74ea9b2d97a355fa5718789824246c0ee3ef50f770dccc5d5b15409883",
+          "core": "c1",
+          "interpretation": "最上級の限界まで力を尽くす",
+          "gloss": "できる限りの",
+          "status": "verified"
+        },
+        {
+          "key": "extra/very few",
+          "fingerprint": "eb708c5bb0326d43d7e058aa12afb2d73df3a8e29a9eecdc6027cde3a2d1ae52",
+          "core": "c1",
+          "interpretation": "数の少なさを強める",
+          "gloss": "ごく少数の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/very little",
+          "fingerprint": "62931e3ea07258914febdd4da5a3e1ab373d0cc6193e139c3533e578398b4928",
+          "core": "c1",
+          "interpretation": "量の少なさを強める",
+          "gloss": "ほんのわずかな",
+          "status": "verified"
+        },
+        {
+          "key": "extra/at the very least",
+          "fingerprint": "a8edba8ca4b958633c6778647b2774023838767308c4a89d478f21fde3b93053",
+          "core": "c1",
+          "interpretation": "これだけは譲れない下限を示す",
+          "gloss": "どんなに少なくとも",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:61",
+      "headword": "just",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/just",
+        "https://www.merriam-webster.com/dictionary/just"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "正しい基準に合う",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 ius",
+                "meaning": "法、権利"
+              },
+              {
+                "form": "-tus",
+                "meaning": "形容詞を作る"
+              }
+            ],
+            "meaning": "法や道理にかなう"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "過不足なくそこに合う",
+          "origin": {
+            "parts": [
+              {
+                "form": "古仏語 juste",
+                "meaning": "正しい、適切な"
+              }
+            ],
+            "meaning": "正確に、ちょうど"
+          },
+          "bridge": "基準に合うことから、一点への限定や強調へ。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "2e8ecb56ced93c51d46cc993060e7534a14d9aba0c88297b65e3fdfa5764f97e",
+          "core": "c1",
+          "interpretation": "心配に見合う根拠がある",
+          "gloss": "もっともな",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "e18f091dc2ffe3de2ad314fa62d489a5fc90f4cd1e6a30bda6594566880fff3d",
+          "core": "c1",
+          "interpretation": "長所と短所を偏らず量る",
+          "gloss": "公平な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a(1)/1",
+          "fingerprint": "7373334d514a007d69de755f1dc5923942540514519e547370844817809333a8",
+          "core": "c1",
+          "interpretation": "人を公平に扱う原則にかなう",
+          "gloss": "公正な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a(2)/1",
+          "fingerprint": "1d591cd1cbbba52e6b2c2faf97315faec990ad3345e001a059e7287647989404",
+          "core": "c1",
+          "interpretation": "努力に対して釣り合いが取れている",
+          "gloss": "ふさわしい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2b/1",
+          "fingerprint": "0361b2073b75de8f5ec8576ed5955529eb5ce3d976ab6fd198cbe2a76ea9165b",
+          "core": "c1",
+          "interpretation": "認められるべき権利に基づく",
+          "gloss": "正当な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/1a/1",
+          "fingerprint": "c37c1f88a9dc2523a7ef5c7af209eaec7a2184a0d47e60fd2d9c0665a0a0e60a",
+          "core": "c2",
+          "interpretation": "求めていた物とぴったり一致する",
+          "gloss": "まさに",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/1b/1",
+          "fingerprint": "8ea57d8673319a91072702818f01415a5b6ac31bc9a38912d48d38754da90fe6",
+          "core": "c2",
+          "interpretation": "現在との時間差がごく小さい",
+          "gloss": "たった今",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/2a/1",
+          "fingerprint": "50585fddd5138ce3f035b281833cb6a141dd3eb99543d6b6f64a14fd4c1c09fa",
+          "core": "c2",
+          "interpretation": "必要な高さをほんの少し上回る",
+          "gloss": "ぎりぎり",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/2b/1",
+          "fingerprint": "28bfd74be98c151b371636988c180bdf607bf64d3ace6ecd589f43649a135fec",
+          "core": "c2",
+          "interpretation": "場所をすぐ近い一点に絞る",
+          "gloss": "すぐ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/3a/1",
+          "fingerprint": "ad29d0444f5489da4cf10c04be8c9a331a5dfbdc7e2fb94d2ed5bbb0356adfc8",
+          "core": "c2",
+          "interpretation": "それ以上の立場ではない",
+          "gloss": "ただの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/3b/1",
+          "fingerprint": "86b843b7e781365d22c9d2a54f441d423475a1748438b4a761b194c30d818d79",
+          "core": "c2",
+          "interpretation": "ほかに言いようがないほど強く感じる",
+          "gloss": "本当に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/4/1",
+          "fingerprint": "0134a4573e7c2b26fd969411f924ea864993c4b1a7acc85a9c15d350332ae68e",
+          "core": "c2",
+          "interpretation": "可能性をわずかに残す",
+          "gloss": "ひょっとすると",
+          "status": "verified"
+        },
+        {
+          "key": "extra/just as ... as",
+          "fingerprint": "37ab5474f9174db377593709b07d418e84de9c5b7cf518d73fc126ef2bb5edf0",
+          "core": "c2",
+          "interpretation": "二つの程度がぴったり並ぶ",
+          "gloss": "全く同じくらい",
+          "status": "verified"
+        },
+        {
+          "key": "extra/just as 時",
+          "fingerprint": "70049f1f2fa1fc62db21348106866ba2f1f0c75c1707d54d8dc590b1355f4882",
+          "core": "c2",
+          "interpretation": "二つの出来事の時点が重なる",
+          "gloss": "ちょうど～した時",
+          "status": "verified"
+        },
+        {
+          "key": "extra/just as ... so ...",
+          "fingerprint": "ede2f3e3a3f732f330fb770954dc7b8a18d639d8184ae9672656c89656ae619d",
+          "core": "c2",
+          "interpretation": "二つの関係がぴたりと対応する",
+          "gloss": "～と全く同じように",
+          "status": "verified"
+        },
+        {
+          "key": "extra/just in case",
+          "fingerprint": "27e0ffd0d9710608063498fdbc2c9cf2e77b2cf99e89c03e3d63fe192e9ef7ab",
+          "core": "c2",
+          "interpretation": "万一の場合だけに備える",
+          "gloss": "念のため",
+          "status": "verified"
+        },
+        {
+          "key": "extra/just in time",
+          "fingerprint": "2dfb549eeddddf5d8c2814d2929a59dcf5e7dc8dc42aa2c51ac3f7c99e500924",
+          "core": "c2",
+          "interpretation": "必要な時刻にかろうじて収まる",
+          "gloss": "ぎりぎり間に合って",
+          "status": "verified"
+        },
+        {
+          "key": "extra/not just ... but ...",
+          "fingerprint": "3bd90b7732c185a4e02f7ba862b3b1d9d55c2e0993a4ac9521fbc003cbce6460",
+          "core": "c2",
+          "interpretation": "対象を一つに絞ることを否定する",
+          "gloss": "～だけでなく",
+          "status": "verified"
+        },
+        {
+          "key": "extra/just about",
+          "fingerprint": "96ba025307e660739c6d4ace23a9f37ff62461a43bb18db01442d44abfe8d0bd",
+          "core": "c2",
+          "interpretation": "目標にあと少しで届くほど",
+          "gloss": "ほとんど",
+          "status": "verified"
+        },
+        {
+          "key": "extra/just now 直前",
+          "fingerprint": "a6f05cb63e409721b3ee103bf4adca85a2284716dd49f1c69b360ae283ee95f0",
+          "core": "c2",
+          "interpretation": "今からわずかにさかのぼる",
+          "gloss": "ついさっき",
+          "status": "verified"
+        },
+        {
+          "key": "extra/just now 現在",
+          "fingerprint": "a0b32e1a742f8e5b2ebf1bd7b4b3f189a62ac3e833016e4a217d7046122a926d",
+          "core": "c2",
+          "interpretation": "今この時点に限る",
+          "gloss": "ちょうど今",
+          "status": "verified"
+        },
+        {
+          "key": "extra/just yet",
+          "fingerprint": "69a017821620fd70f662bd842bb127e73fa4e462d1dc808b7bcbd11b15f30b31",
+          "core": "c2",
+          "interpretation": "現時点ではまだ早い",
+          "gloss": "今はまだ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/just can't",
+          "fingerprint": "1f41813bfec7449507125856dc6bbd48f9dceb5082025b63ae106a56ae7dbc24",
+          "core": "c2",
+          "interpretation": "どう試しても無理だと強調する",
+          "gloss": "どうしても",
+          "status": "verified"
+        },
+        {
+          "key": "extra/just the same",
+          "fingerprint": "9321d3817990106fefd1458fd6e76498a424bb88a68b3bb00906f802ce0625de",
+          "core": "c2",
+          "interpretation": "事情が変わっても結果は同じ",
+          "gloss": "それでも",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

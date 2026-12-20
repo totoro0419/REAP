@@ -1,0 +1,954 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:74",
+      "headword": "give",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/give",
+        "https://www.merriam-webster.com/dictionary/give"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "自分から相手へ渡す",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 giefan",
+                "meaning": "授ける、手渡す"
+              }
+            ],
+            "meaning": "与える、委ねる"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "外に出して生じさせる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 giefan",
+                "meaning": "与える"
+              }
+            ],
+            "meaning": "与える"
+          },
+          "bridge": "受け手よりも、出てくる動きや結果に焦点を当てる。"
+        },
+        {
+          "id": "c3",
+          "image": "押されて譲る",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 giefan",
+                "meaning": "与える、譲る"
+              }
+            ],
+            "meaning": "譲り渡す"
+          },
+          "bridge": "相手に一歩譲るように、力に押されて物がたわむ。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "f60d47ff68045a896f0e4c8a2d888d83aad05702d85384bdf4b218f32dd08b23",
+          "core": "c1",
+          "interpretation": "自分の物を祝いとして相手に渡す",
+          "gloss": "贈る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "2eb6f74c4a93d2fc234c6a309a1c303b5ba504b8e6af9b01731eef1495307a9a",
+          "core": "c1",
+          "interpretation": "権限のある側から資格を授ける",
+          "gloss": "授与する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "7e8bbec9ad9a3597fa5c5f399e92835e6dfd72997dab59b2a886c85671eab8f3",
+          "core": "c1",
+          "interpretation": "自分の注意を一人に集中させる",
+          "gloss": "注意を向ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3a/1",
+          "fingerprint": "b91f1ef23d7ae2b898d13db4cf6dda7de89692fa08b55e7d072ca0094a91dd96",
+          "core": "c1",
+          "interpretation": "知っている情報を相手に渡す",
+          "gloss": "教える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3b(1)/1",
+          "fingerprint": "ce05bec08c6f06e577bb5b05a5a13643d657cba0cfa95a1b7e2225e50d573bf9",
+          "core": "c1",
+          "interpretation": "儀式で信者に聖体を授ける",
+          "gloss": "聖体を授ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3b(2)/1",
+          "fingerprint": "db152daaa117400eab6d7a802ab8ab4da41b3ed66405766fb524ff1ae06bee3b",
+          "core": "c1",
+          "interpretation": "決まった量の薬を患者に与える",
+          "gloss": "投与する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3c/1",
+          "fingerprint": "471be12c8b43e2f74804fb868ec5460c0666da2cf15e76b1f4981072aec23383",
+          "core": "c1",
+          "interpretation": "管理を任せて手渡す",
+          "gloss": "預ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3d/1",
+          "fingerprint": "a45e4bdf9174f3fec98fe51ba0600376d8eff768f10cb3eac3aeed8234ae2462",
+          "core": "c1",
+          "interpretation": "人の身柄を別の管理者へ移す",
+          "gloss": "引き渡す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3f/1",
+          "fingerprint": "55e9a4a50e760998f2001f504746cb0167e6084fac41f310e291da649ec3411c",
+          "core": "c1",
+          "interpretation": "自分の思いを相手に届けてもらう",
+          "gloss": "伝える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4a/1",
+          "fingerprint": "0589e21b00e0650c52f014dc57a4009e4019475cd24cfdd54d6c5d0647fc414c",
+          "core": "c1",
+          "interpretation": "支えにできるよう腕を相手に差し出す",
+          "gloss": "腕を貸す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5a/1",
+          "fingerprint": "7d56e5b6db48591bd951739fd34e46eb8c5a4d1444e76f442fab9c9c7fe7cf89",
+          "core": "c2",
+          "interpretation": "人前で演技を披露する",
+          "gloss": "公演する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5b/1",
+          "fingerprint": "277dcdefc311c5c8081a6d9bbe00a17e8258f97ef6b280cd7f7d6e924f08d2ca",
+          "core": "c2",
+          "interpretation": "うなずきを合図として送る",
+          "gloss": "軽くうなずく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6/1",
+          "fingerprint": "6ef7190e95fce330f8566ff9affdcb1843dbd7f23a341bc6cdab2a02ddaaebfe",
+          "core": "c1",
+          "interpretation": "人を招いて祝う場を提供する",
+          "gloss": "開く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/7/1",
+          "fingerprint": "3883bc863c5febf107519bf4c167fbd93d737f5afe8d186bad10df321f9dadd6",
+          "core": "c1",
+          "interpretation": "人々の前に主役を紹介する",
+          "gloss": "ご紹介します",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/8a/1",
+          "fingerprint": "07d9a773a4701cb3fda3fdb290b0536e14d4597291006549c05aea2a85296549",
+          "core": "c1",
+          "interpretation": "使える時間を人に振り分ける",
+          "gloss": "時間を与える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/8b/1",
+          "fingerprint": "3f6cde6e0fd065ee0d6b83f44065e482c2cc266dbd92f4aaa6a68b08b8286f36",
+          "core": "c1",
+          "interpretation": "呼び名を対象に付ける",
+          "gloss": "名づける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/8c/1",
+          "fingerprint": "cf2731fbd61e3c273177d2e17a037b96fdafe6b04491ac0755d0aa62ecd52421",
+          "core": "c1",
+          "interpretation": "解くための条件を読み手に示す",
+          "gloss": "条件として示す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/8d/1",
+          "fingerprint": "292249da955d974c6aaff498b45c416c5f5a69163338af98fd617ecc746c8d19",
+          "core": "c1",
+          "interpretation": "評価を受けるべき人に功績を譲る",
+          "gloss": "手柄とする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/9a/1",
+          "fingerprint": "a7237f330be874a2b0fd6b433c517b80782703874f50b33e2ffa7dbc6c9d2b0d",
+          "core": "c2",
+          "interpretation": "操作から一つの数値が出る",
+          "gloss": "答えが～になる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/9b/1",
+          "fingerprint": "7073d886fc313fbd63cc7494412a3059411b80639840f9a391f32dc7c4cb9a09",
+          "core": "c2",
+          "interpretation": "木が実を生み出す",
+          "gloss": "実をつける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/10a/1",
+          "fingerprint": "360479e63bc059d34769724320920388445ec57e0faec3f3253da4e43a18f56b",
+          "core": "c1",
+          "interpretation": "対価として自分の側から金を渡す",
+          "gloss": "支払う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/10b/1",
+          "fingerprint": "1764e6a694cef4bb78b6057082aef5b5ce53eb0e0697804c60d47a0fa44ee782",
+          "core": "c1",
+          "interpretation": "代金を受け取って品を手渡す",
+          "gloss": "売る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/11a/1",
+          "fingerprint": "8532f8e53fc2e82d7080dd5d79aeaff2360c93ad2482e6a5674d1d2f7f3b382e",
+          "core": "c2",
+          "interpretation": "対象に一度力を及ぼす",
+          "gloss": "軽く引く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/11b/1",
+          "fingerprint": "0ab887ad395d12fc1d14f69af4475d7fb9f7e06dafdfe6528b7de982ec68fef9",
+          "core": "c2",
+          "interpretation": "短い身ぶりを一度する",
+          "gloss": "肩をすくめる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/11c/1",
+          "fingerprint": "57cd6ba4d4ec6acc4526e52d4840a11c27f1fed17de8abfecc42cd0b107b1b62",
+          "core": "c1",
+          "interpretation": "制裁の印を相手に示す",
+          "gloss": "カードを出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/11d/1",
+          "fingerprint": "620aeeb5f362a5fbb002421258bc0d936aa1ccd2a500e1e8e4314843c18f0730",
+          "core": "c1",
+          "interpretation": "公式な判断を当事者に伝える",
+          "gloss": "判決を言い渡す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/12/1",
+          "fingerprint": "bd3cdb11a6530367f38e6e4934e3bad803397eb07f14a85f53437e8b9ae169a1",
+          "core": "c1",
+          "interpretation": "相手の理解のために具体例を示す",
+          "gloss": "例を挙げる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/13a/1",
+          "fingerprint": "4a50043ca329a9276bea656cd168fa4dac50e7e05d94239b7439203f55866872",
+          "core": "c1",
+          "interpretation": "人を救うため自分の命を差し出す",
+          "gloss": "命を捧げる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/13b/1",
+          "fingerprint": "58225bdf79107ad2f682517a2985c0148cbfd04fc66b068af493970f91843539",
+          "core": "c1",
+          "interpretation": "感謝を言葉にしてささげる",
+          "gloss": "感謝する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/13c/1",
+          "fingerprint": "29d49241894b274277db0cfe7127194f1e1ec151ccfbcfff5f68368ae1a9e6b2",
+          "core": "c1",
+          "interpretation": "一つの目的にすべての時間を注ぐ",
+          "gloss": "生涯を捧げる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/13d/1",
+          "fingerprint": "003b8641f0edc03026015ea537e3443436b95f8750eee309a49b34ab29ec8e61",
+          "core": "c1",
+          "interpretation": "守るべき言葉を相手に渡す",
+          "gloss": "約束する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/14a/1",
+          "fingerprint": "611b8c0fd4beb46895b1796ffba89eaae08f353daf95a8b45758e379eea0fc37",
+          "core": "c2",
+          "interpretation": "原因が人の体に不調を生む",
+          "gloss": "頭痛を起こさせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/14b/1",
+          "fingerprint": "078194fac801af15e90e004d664e5a4e87f116b13246dbf6941a4ec201fd781a",
+          "core": "c1",
+          "interpretation": "病気が自分から他人へ移る",
+          "gloss": "風邪をうつす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/15a/1",
+          "fingerprint": "000e5b34001aead0d7bb22301170010de02e7668ddcb894a4474073302ea48fd",
+          "core": "c1",
+          "interpretation": "人に行動できる機会を用意する",
+          "gloss": "機会を与える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/15b/1",
+          "fingerprint": "b208b2bd91b9bb9d93074362873fb9da0c065c8e4b74a1607a0578332573bc2c",
+          "core": "c1",
+          "interpretation": "伝えられた内容からそう理解する",
+          "gloss": "～と聞かされている",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/16/1",
+          "fingerprint": "30cd86564fdee18fdc9a634fa803ef58d767e46aeb2ec4c3b05826cd63c1b4d4",
+          "core": "c1",
+          "interpretation": "わずかな関心すら向けない",
+          "gloss": "全く気にしない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "9407a85bb00d331cfd3d7a03def5d90254a1a591b7bf12f9a6a8c12cd11136dd",
+          "core": "c1",
+          "interpretation": "持っている物を人のために差し出す",
+          "gloss": "寄付する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2a/1",
+          "fingerprint": "cb4e80708f19501cfc299a5e950e52e337cd3c5be849969067f314d4d23579f3",
+          "core": "c3",
+          "interpretation": "重みに押されて形を変える",
+          "gloss": "しなる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2b/1",
+          "fingerprint": "07cfb77dd4a40ff3e9cff73d6fd45beca08eeefefa9e2d10dfc00e20d1dfb8ac",
+          "core": "c3",
+          "interpretation": "重さに抵抗しきれず崩れる",
+          "gloss": "抜ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2c/1",
+          "fingerprint": "096060418febc5427e3e3962fa3f481edc6c08b299c66ed343cce3ae09102837",
+          "core": "c3",
+          "interpretation": "相手に合わせ主張の一部を引く",
+          "gloss": "譲歩する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3/1",
+          "fingerprint": "fadec6cee1746a166d659cb87164363004b715ce9a2df1d899c28b3434dcce5d",
+          "core": "c2",
+          "interpretation": "開口部の先に空間が広がる",
+          "gloss": "～に通じる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/4/1",
+          "fingerprint": "37f81bed875de42d8100b3f0563df2ae3cf97ec284cad1d31733f2d05895770b",
+          "core": "c1",
+          "interpretation": "持てる力を惜しみなく観客に届ける",
+          "gloss": "全力を出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/5/1",
+          "fingerprint": "d5f8d83cd159b681b1350b6994b5faa0db90bfcf12fd8dc359bce4ae22ff92fd",
+          "core": "c2",
+          "interpretation": "普段と違う様子に理由をたずねる",
+          "gloss": "どうしたの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "ad62188556ae0f485f93672e929651db19a52571ff9306be7ff6bb5c0e55cbd5",
+          "core": "c3",
+          "interpretation": "立場を変えられる余地",
+          "gloss": "譲歩の余地",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "1bebf2efd95977b4e39c9eb1c53b5561548a716fc6c1b1bb291d21f414ce54ab",
+          "core": "c3",
+          "interpretation": "押し広げると伸びる性質",
+          "gloss": "伸縮性",
+          "status": "verified"
+        },
+        {
+          "key": "extra/give A to B",
+          "fingerprint": "ecd7f0391aec56c4d3de7884b680c349a2947f4f4539611d3cac5f5ac4cb473f",
+          "core": "c1",
+          "interpretation": "toの後に受け手を置く",
+          "gloss": "譲る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/give up on",
+          "fingerprint": "b691803b70e6a5209256b0df19c230cc3f942aaf36d90f99bc417860c75b9a83",
+          "core": "c3",
+          "interpretation": "困難に押されて努力を手放す",
+          "gloss": "見限る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/give in to",
+          "fingerprint": "bfd1257c039053a48a017cd886ed00c8040604472e715b87190396f9abeaf78c",
+          "core": "c3",
+          "interpretation": "抵抗をやめて相手に譲る",
+          "gloss": "屈する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/give away 寄付",
+          "fingerprint": "ad15034b43166a1079211891fa4f530fb9b9bc853fb0422ba566ce1297129f77",
+          "core": "c1",
+          "interpretation": "対価を求めず手元から離す",
+          "gloss": "無料で譲る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/give away 秘密",
+          "fingerprint": "8b47dd5606cba272733d9c3cecc0985bfc0812bfc3a3504d24e724ac6071fedf",
+          "core": "c2",
+          "interpretation": "隠したい情報が外に漏れる",
+          "gloss": "ばらす",
+          "status": "verified"
+        },
+        {
+          "key": "extra/give off",
+          "fingerprint": "3a68d0ebb43d1754efd2ec071fdb8f905354bed0a8d0289d5f803b0aa41d9020",
+          "core": "c2",
+          "interpretation": "内側からにおいなどを放つ",
+          "gloss": "発する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/give out 配布",
+          "fingerprint": "ee5a4410e506a4aff7b28a20bb498c3de5bf2ce2447a7252169180f011aee4aa",
+          "core": "c1",
+          "interpretation": "手元の物を一人ずつに渡す",
+          "gloss": "配る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/give out 尽きる",
+          "fingerprint": "b9311dbb14ef5949de1aeda4951d3ad29fe55b22c0e39f59cec6905d2a92274d",
+          "core": "c3",
+          "interpretation": "耐える力が尽きて機能を失う",
+          "gloss": "力が尽きる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/give back",
+          "fingerprint": "0a511f212cfbbe0fcd1c39ef54fd05eae3778d0c8617436500ff573e15250f6d",
+          "core": "c1",
+          "interpretation": "元の持ち主の手に戻す",
+          "gloss": "返す",
+          "status": "verified"
+        },
+        {
+          "key": "extra/give rise to",
+          "fingerprint": "6486a4785cf58fbdf1692c7bfa413d2c625074cebacfae86b6a0a7aece2922db",
+          "core": "c2",
+          "interpretation": "新しい状況が生まれるきっかけになる",
+          "gloss": "引き起こす",
+          "status": "verified"
+        },
+        {
+          "key": "extra/give way to",
+          "fingerprint": "c1508d17a16b18004ba7f1a940d4f4d3eda66329c4b380ffe5ca99fdf5afba9d",
+          "core": "c3",
+          "interpretation": "前の景色が次の景色に場所を譲る",
+          "gloss": "～に変わる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/give birth to",
+          "fingerprint": "26363a9e50a430b8954ea670fffb448f220e1608e17b8bb8da66c7937385ece9",
+          "core": "c2",
+          "interpretation": "新しい命を世に送り出す",
+          "gloss": "産む",
+          "status": "verified"
+        },
+        {
+          "key": "extra/give A a hand",
+          "fingerprint": "6d17f0b5699bb152c19469d634e9ba7a0dab17132a537b4828b45a5291075607",
+          "core": "c1",
+          "interpretation": "自分の手を相手のために貸す",
+          "gloss": "手伝う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/give it a try",
+          "fingerprint": "def584a3102dc30f59ee2c8a80701f645a36c73a50b98c5f884426d5bdd88c4e",
+          "core": "c2",
+          "interpretation": "一度の試みに移す",
+          "gloss": "やってみる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/give or take",
+          "fingerprint": "2a6a121e0b65bb7e3a6044935dc3a82f2a024227590863244247c600ce31c14e",
+          "core": "c1",
+          "interpretation": "基準に少し足しても引いてもよい",
+          "gloss": "～ほど前後して",
+          "status": "verified"
+        },
+        {
+          "key": "extra/given that",
+          "fingerprint": "c5da28fa490414bd84e20f2c73912677f6d395d21d69339d1154be416257826a",
+          "core": "c1",
+          "interpretation": "与えられた事実を判断の前提に置く",
+          "gloss": "～を考慮すると",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:75",
+      "headword": "new",
+      "status": "verified",
+      "sources": [
+        "https://etymology.en-academic.com/25080/new",
+        "https://www.merriam-webster.com/dictionary/new"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "今までと違う新しさ",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 niwe",
+                "meaning": "新しい、未経験の"
+              }
+            ],
+            "meaning": "新鮮な、最近の"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1/1",
+          "fingerprint": "6f1a592e350c24a9360c4b60ba15541c11d514fa6f497403aed967d652bacf8d",
+          "core": "c1",
+          "interpretation": "できてから間がない",
+          "gloss": "新設の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a(1)/1",
+          "fingerprint": "219999d0894c48cd3998aa4722dafc4e7798c60053b2929a091b4c76abb09e32",
+          "core": "c1",
+          "interpretation": "その時点でまだなじみが薄い",
+          "gloss": "目新しい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a(2)/1",
+          "fingerprint": "062e46ceffe9b1ca32b211a7934f4c0288544e45f054d0104ca9a348746a816d",
+          "core": "c1",
+          "interpretation": "自分にとって経験したことがない",
+          "gloss": "初めての",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2b/1",
+          "fingerprint": "659211cc26022e49aacfa5fe760f27b6f722aba8f64211089d93a747667bbddf",
+          "core": "c1",
+          "interpretation": "製造時期より自分が入手した時に注目する",
+          "gloss": "新しく手に入れた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3/1",
+          "fingerprint": "8200da45ad73bfa30f2b33726a5254e846311b32d66107067ee25de5eba48e0e",
+          "core": "c1",
+          "interpretation": "来て日が浅く土地に不慣れだ",
+          "gloss": "来たばかりだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4a/1",
+          "fingerprint": "94c6378d09f82a748ee912b4cdd2afad9dad34f8c85abc08ab7b69052dd71c95",
+          "core": "c1",
+          "interpretation": "前の区切りが終わり次が始まる",
+          "gloss": "次の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4b/1",
+          "fingerprint": "18906c3d54baba98a5a602aa85db874461a9d674741b1a7cb2f3365868fac2db",
+          "core": "c1",
+          "interpretation": "以前と違って生まれ変わったようだ",
+          "gloss": "別人のように元気な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4c/1",
+          "fingerprint": "294f417ea15699fcd6a5be2f0cd9779820d6cabc0f8f009ba50d29655db8aab7",
+          "core": "c1",
+          "interpretation": "月の満ち欠けが一巡し初めに戻る",
+          "gloss": "新月",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5/1",
+          "fingerprint": "ac5736e9de04fddf63236a784475ced27e3fae8c05a31c2f055eccf160862654",
+          "core": "c1",
+          "interpretation": "従来の流れを変える新しい潮流",
+          "gloss": "新しい波",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/6/1",
+          "fingerprint": "19584e6b5a8bf018dcaa38c263c7b606e774461e3746169d105edcaf596e3a37",
+          "core": "c1",
+          "interpretation": "改良で新たに生み出された",
+          "gloss": "新品種の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/—/1",
+          "fingerprint": "ed49ed5590ead046dc158be690dd28d09f33d1c032faf0a0db92cb7a5bdced0f",
+          "core": "c1",
+          "interpretation": "その動作から時間が経っていない",
+          "gloss": "刈りたての",
+          "status": "verified"
+        },
+        {
+          "key": "extra/new to 人",
+          "fingerprint": "e2f4c6904fef0f63efa72c76a3f1416a070dc96feadd380aa140d256a4f0da45",
+          "core": "c1",
+          "interpretation": "聞く人の知識に今までなかった",
+          "gloss": "初耳だ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/something new",
+          "fingerprint": "d8e24a95806e210c2b85c815a7b15a7ebff41e11b39c661ea4f1b2a0450595ed",
+          "core": "c1",
+          "interpretation": "今まで知らなかった情報",
+          "gloss": "新しいこと",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as good as new",
+          "fingerprint": "a4b5ff88f51aa2a98049cc39b2b9dc2f9382e1fa6d57e637860cf848b03fb1e6",
+          "core": "c1",
+          "interpretation": "使い始めの状態に近い",
+          "gloss": "新品同様の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/brand new",
+          "fingerprint": "d6a04dc5d8775f19676ba4318ff5dc4f05cddd7ebccce4fb059f2a6786a75dc8",
+          "core": "c1",
+          "interpretation": "使われたことがない点を強調する",
+          "gloss": "真新しい",
+          "status": "verified"
+        },
+        {
+          "key": "extra/what's new",
+          "fingerprint": "fb82cfc3c6f61b76c2ffe8a2a43a0ca4997910d14bfc94d6fa75539408141e9b",
+          "core": "c1",
+          "interpretation": "前に会った時からの変化を問う",
+          "gloss": "何か変わったことは",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:76",
+      "headword": "find",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/find",
+        "https://www.merriam-webster.com/dictionary/find"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "出会って気づく",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 findan",
+                "meaning": "偶然出会う、調べて発見する"
+              }
+            ],
+            "meaning": "出くわす、探し当てる"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "103d084eb0f43b7802cf189af8878bf49ec86679b59fc7bf87affe6ab707dde4",
+          "core": "c1",
+          "interpretation": "意図せず目の前に現れる",
+          "gloss": "偶然見つける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "a833e87e13ab3d33588aca25d2df889c2e58e10d11c396adc679a5f525b29323",
+          "core": "c1",
+          "interpretation": "人に示した案が反応を得る",
+          "gloss": "支持を得る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "5a711e1b5fdd5d384630a704536496ccfa3442cf05c49e5bca88ac6aed37d86e",
+          "core": "c1",
+          "interpretation": "条件に合うものに探した末に行き当たる",
+          "gloss": "探し出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "897d5d21677cd34108c615959b420bf5ddd706d3d34b91239d5310939fc4815d",
+          "core": "c1",
+          "interpretation": "調査によって新たな事実をつかむ",
+          "gloss": "発見する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2c/1",
+          "fingerprint": "bda42bf1b8f551ceffc9c7b64d989bb02b05808d8499244ddd49bc7ffe24f891",
+          "core": "c1",
+          "interpretation": "予定の中から使える時間を見つけ出す",
+          "gloss": "時間を作る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2d/1",
+          "fingerprint": "64726de52d2b2d06dd3ce88e16687254154e475d690c5d1fd649a7b96ba94cb3",
+          "core": "c1",
+          "interpretation": "放った球が受け手に届く",
+          "gloss": "つながる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3a(1)/1",
+          "fingerprint": "55e44bc25d96bdbf180720cc7f09dd16ff2c953f32f8c49b1feccfc8567251b6",
+          "core": "c1",
+          "interpretation": "あるものに触れて安らぎを得る",
+          "gloss": "慰めを見いだす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3a(2)/1",
+          "fingerprint": "51f64aaf30e35c228c719f61bb14f06f4b208b2d58f9ff7333f5baf76fd6e69a",
+          "core": "c1",
+          "interpretation": "体験した自分の感覚で判断する",
+          "gloss": "不快に感じる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3b/1",
+          "fingerprint": "960dcd65d0d215d358c361dfd1816c24a0afed0272cacc2c40691dd504a75c9f",
+          "core": "c1",
+          "interpretation": "自分の置かれた状況にふと気づく",
+          "gloss": "気づくと～にいた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3c/1",
+          "fingerprint": "af4cb1900305157e1eb866da96093fcbd22c59a666b165d58b61693183d87862",
+          "core": "c1",
+          "interpretation": "失った話す力を探り当てる",
+          "gloss": "声を取り戻す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3d/1",
+          "fingerprint": "0e903f268458d6d72ce0beed4ab7e53db5c1401d2f5ad62d0ce0e44772c57297",
+          "core": "c1",
+          "interpretation": "経験の末に本来の自分を知る",
+          "gloss": "自分を見つける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4a/1",
+          "fingerprint": "6fab9cb3eb7376d403d41d76658e84515f536f4b601a102f674778ba5f739080",
+          "core": "c1",
+          "interpretation": "人のために必要な場所を探して確保する",
+          "gloss": "用意する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4b/1",
+          "fingerprint": "76c27e903db421372095a94ea2e314d92478e734ee9c3fb5ce7b6ba24bbc0100",
+          "core": "c1",
+          "interpretation": "必要な物が雇い主から確保される",
+          "gloss": "賄われる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5/1",
+          "fingerprint": "9bdf6d1526d5af75a4f42cf0a38cae611464efabcb98915406034dc8f6550189",
+          "core": "c1",
+          "interpretation": "証拠を検討して法的な結論に達する",
+          "gloss": "評決を下す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/—/1",
+          "fingerprint": "48cdf90e237fda59789ac2e7c67eea4120e1460abe909488211d6bcd7403da17",
+          "core": "c1",
+          "interpretation": "審理の結果一方の主張を認める",
+          "gloss": "勝訴とする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "d9b863ca2d13dc5b9298538c226d3c5b5d77188465e3fd85f120ac766efd16b6",
+          "core": "c1",
+          "interpretation": "それまで知られなかった物を見つけた出来事",
+          "gloss": "発見",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2a/1",
+          "fingerprint": "ef0a628d1bf225899ad2290cec6ad7a49082f11a591dff073934dea71be6c0f4",
+          "core": "c1",
+          "interpretation": "掘って見つかった物そのもの",
+          "gloss": "出土品",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2b/1",
+          "fingerprint": "d35d84f654cf8957dd36de40378cea9f156ac7f333032a45fdee6380fdaa144f",
+          "core": "c1",
+          "interpretation": "思いがけず価値ある人に出会った成果",
+          "gloss": "掘り出し物",
+          "status": "verified"
+        },
+        {
+          "key": "extra/find it 形容詞 to do",
+          "fingerprint": "3019a5a4e5413f489f1af1bc1b8c9d63203e1b857cfe7d7c4789ab05b9092a65",
+          "core": "c1",
+          "interpretation": "実際にしてみた難しさを判断する",
+          "gloss": "難しいと感じる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/find A doing",
+          "fingerprint": "f4869df990d2db1829677cca8b7d710853ba3b7b1f1dee5f43117dc7e0ce6791",
+          "core": "c1",
+          "interpretation": "目の前の人がどんな状態かに気づく",
+          "gloss": "～しているのを見つける",
+          "status": "verified"
+        },
+        {
+          "key": "extra/find A done",
+          "fingerprint": "741348d02cdf41b089f053f8f7fb5dac7f8c915e36954b5db19e44b531471955",
+          "core": "c1",
+          "interpretation": "戻った結果初めて事態に気づく",
+          "gloss": "～だとわかる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/find oneself doing",
+          "fingerprint": "46ae477d451cbe8ffb418837e1c27006d1ad96ac558b771737bc429bac205bcf",
+          "core": "c1",
+          "interpretation": "意識せずしていた行動に気づく",
+          "gloss": "気づくと～している",
+          "status": "verified"
+        },
+        {
+          "key": "extra/find out that",
+          "fingerprint": "17997df871d43fc61144b4343b1dba5540dcbb42ccd543cc0a0f9ae6eb656ef2",
+          "core": "c1",
+          "interpretation": "知らなかった事実が明らかになる",
+          "gloss": "突き止める",
+          "status": "verified"
+        },
+        {
+          "key": "extra/find one's way",
+          "fingerprint": "7af1d57944d82b9647538aa8ab6e361e9639752c87c025c8972dd02d1723134e",
+          "core": "c1",
+          "interpretation": "進むべき道筋を探り当てる",
+          "gloss": "道を見つける",
+          "status": "verified"
+        },
+        {
+          "key": "extra/find fault with",
+          "fingerprint": "7fada46ffecf5c4997c1b6f9012d069d6e4fc2ceeef2847c342a8df34df5a224",
+          "core": "c1",
+          "interpretation": "悪い点ばかり探し出す",
+          "gloss": "あら探しする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/nowhere to be found",
+          "fingerprint": "10c004e5956b45dd03df51a4cef27298ab3ba21f77ce6c68d455042da5918882",
+          "core": "c1",
+          "interpretation": "どこを探しても姿がない",
+          "gloss": "見当たらない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/find A to be B",
+          "fingerprint": "1813886ef1d325c7e3aaee9d2f4621cc893187d7a059e1fb67141b2e19a45765",
+          "core": "c1",
+          "interpretation": "実際と照らして判断がつく",
+          "gloss": "～だと確かめる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/how do you find ...",
+          "fingerprint": "7b6e261386e8277bd9c21c695f48f7d8aec6630e5ed64ea7909dfff70935918a",
+          "core": "c1",
+          "interpretation": "経験に基づく印象を問う",
+          "gloss": "どう感じる",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

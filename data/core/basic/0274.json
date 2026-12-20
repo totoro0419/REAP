@@ -1,0 +1,677 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:274",
+      "headword": "record",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/record",
+        "https://www.merriam-webster.com/dictionary/record"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "後で確かめられる形に残す",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 re",
+                "meaning": "再び"
+              },
+              {
+                "form": "cord",
+                "meaning": "心"
+              }
+            ],
+            "meaning": "心に呼び戻す"
+          },
+          "bridge": "心で思い出すことから書き留めることへ。"
+        },
+        {
+          "id": "c2",
+          "image": "過去の記録を超える",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 re",
+                "meaning": "再び"
+              },
+              {
+                "form": "cord",
+                "meaning": "心"
+              }
+            ],
+            "meaning": "心に呼び戻す"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c3",
+          "image": "音や映像を残す",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 re",
+                "meaning": "再び"
+              },
+              {
+                "form": "cord",
+                "meaning": "心"
+              }
+            ],
+            "meaning": "心に呼び戻す"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a(1)/1",
+          "fingerprint": "da307f29fe33c12ad85bab6e58ed47e0cc2c5f5698d3da541ff80ebf4fe86b0e",
+          "core": "c1",
+          "interpretation": "日付を文字で残す",
+          "gloss": "書き留める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1a(2)/1",
+          "fingerprint": "8e780b2acc960f42de749f03a3fb09586b3603a7733f3682e63c107d70148ce8",
+          "core": "c1",
+          "interpretation": "権利関係を公の帳簿に載せる",
+          "gloss": "登記する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "7411640fda04758da6196edebc2f068947305cbd12ce48da6891518b08955dc5",
+          "core": "c1",
+          "interpretation": "意見を正式な文書に残す",
+          "gloss": "記録に残す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1c(1)/1",
+          "fingerprint": "a1353efaa36b5653dc86f29b805abb9fb6e07100b4f2c601c136c921a5b078da",
+          "core": "c1",
+          "interpretation": "動きを数値として刻む",
+          "gloss": "記録する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1c(2)/1",
+          "fingerprint": "24d441828f33d600e9a1da1298dc6d2d195f9ad8da5cade92799aab04039f5c2",
+          "core": "c1",
+          "interpretation": "測った値を示す",
+          "gloss": "示す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "fec394253459e32595b4f56a3b72a7cc88c03bc0b1eb94a1e6c175014b4170d5",
+          "core": "c1",
+          "interpretation": "自然の変化が跡として残る",
+          "gloss": "刻む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "b2ae198fc54cdd07abca3797f127f043dadb2b07f61942d05f4626624f12b6ae",
+          "core": "c3",
+          "interpretation": "後で見られるよう映像を残す",
+          "gloss": "録画する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/—/1",
+          "fingerprint": "3bba809cb01628182c4920d44c673f53a5f8ad7699596f8749f4f1fb853261f3",
+          "core": "c3",
+          "interpretation": "機器が映像を保存し続ける",
+          "gloss": "撮影する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "1abd1105263e1f9284c3141b3a6e18e92171ea94ea2af674d74395330d71a3c0",
+          "core": "c1",
+          "interpretation": "公に確認できる資料に載る",
+          "gloss": "公的記録",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2a/1",
+          "fingerprint": "f35acae23fef1d5a42d4fbb1ecd9dc12fda0a65b4fb08e9394036a927f50b14d",
+          "core": "c1",
+          "interpretation": "当時の暮らしを伝える資料",
+          "gloss": "記録",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2b/1",
+          "fingerprint": "c28b777d5e0583dbe25f027e36917eb0d8fa9090bd68a33a3dda03a1729156d7",
+          "core": "c1",
+          "interpretation": "議事の内容を残した文書",
+          "gloss": "議事録",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2c/1",
+          "fingerprint": "92e4725f90b9b9771c9cb9624a5075c4391838211320c33a6e971e8246afc46b",
+          "core": "c1",
+          "interpretation": "公的に保管する登録情報",
+          "gloss": "登記記録",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2d/1",
+          "fingerprint": "c18ecc0d27293a640ca69350ab98af2b7ab9a5141ac741fb83c6d881ed982dc4",
+          "core": "c1",
+          "interpretation": "裁判の経過をまとめた資料",
+          "gloss": "訴訟記録",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3a(1)/1",
+          "fingerprint": "38eb737b726d3ba84596b568c7eca63c8493633b758991228cca6ea03ad12bce",
+          "core": "c1",
+          "interpretation": "過去の安全運航の積み重ね",
+          "gloss": "実績",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3a(2)/1",
+          "fingerprint": "1301ab05579a727bd862c8006c8f3cc706ac55c2ab2c24124b0fdfbcfd3964e1",
+          "core": "c1",
+          "interpretation": "一件分をまとめたデータ",
+          "gloss": "レコード",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3b(1)/1",
+          "fingerprint": "b4991672ba962598d732304a1d73f3e56ea3042e0aa78dde02a1ead0e70d5b18",
+          "core": "c2",
+          "interpretation": "過去の最高値を塗り替える",
+          "gloss": "最高記録",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3b(2)/1",
+          "fingerprint": "3d65dcae772acca5084ee5a51c9d51a5ce6100d1d60c99ad19c96c8e85cf5a60",
+          "core": "c2",
+          "interpretation": "過去にない数値を残す",
+          "gloss": "新記録",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4/1",
+          "fingerprint": "8953c9a44e1723011fea3e8e10c85db6053eb371a9fd34b070c8f4a95f2997fb",
+          "core": "c3",
+          "interpretation": "後世に残された声の資料",
+          "gloss": "音声記録",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4/2",
+          "fingerprint": "1b0b0872c83b33f0df1b47c89d36ded635a893b96e6e7f09d14e5f45247d07d2",
+          "core": "c3",
+          "interpretation": "音を刻み込んだ円盤",
+          "gloss": "レコード",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/—/1",
+          "fingerprint": "e703ebda56f11ad9fe47bf095036e465ebbaba69e412893c8cb54e8e25546841",
+          "core": "c2",
+          "interpretation": "従来の人数を上回る",
+          "gloss": "記録的な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/—/1",
+          "fingerprint": "226d392226f06676c44799a2fd1e9657284cea4ddc6e2ad16cea09f8f306faf3",
+          "core": "c3",
+          "interpretation": "記録を始める操作の表示",
+          "gloss": "録画",
+          "status": "verified"
+        },
+        {
+          "key": "extra/keep a record of",
+          "fingerprint": "c01a01c747b2e0d62104bc491cfae6e3cb3a72c050735bcd4cd6bebfe84a5ea7",
+          "core": "c1",
+          "interpretation": "支出を後から追えるようにする",
+          "gloss": "記録をつける",
+          "status": "verified"
+        },
+        {
+          "key": "extra/on record",
+          "fingerprint": "48801a306b94b7356658d9586e001638613c3b04072db7ccc67bd714dc027b6d",
+          "core": "c1",
+          "interpretation": "残る資料の全期間で比べる",
+          "gloss": "観測史上",
+          "status": "verified"
+        },
+        {
+          "key": "extra/off the record",
+          "fingerprint": "890b8d25329bb2e0692b987b7dd0663f43fb683920d479506b063fa519e8ba22",
+          "core": "c1",
+          "interpretation": "公開される記録から外す",
+          "gloss": "非公表にする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/go on record as",
+          "fingerprint": "2465e3cef63a2d726e582323b9e937f8302c4770af19dc7f9ead09bcd0745f0c",
+          "core": "c1",
+          "interpretation": "立場を公式に残す",
+          "gloss": "公言する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/for the record",
+          "fingerprint": "faa7102c071636040c7ce2f16845a09aa57c818f02f1f1acdcf7295b6616a03e",
+          "core": "c1",
+          "interpretation": "事実をはっきり残しておく",
+          "gloss": "明言しておくが",
+          "status": "verified"
+        },
+        {
+          "key": "extra/set the record straight",
+          "fingerprint": "0b56f491857a327150706ab7a7558d0d54850cafb17f23d70a727be831ea2676",
+          "core": "c1",
+          "interpretation": "誤った記録や認識を正す",
+          "gloss": "誤解を正す",
+          "status": "verified"
+        },
+        {
+          "key": "extra/track record",
+          "fingerprint": "ae403105978ee2581ec64d7793e39a562c13416008cc4d13caee40709074e321",
+          "core": "c1",
+          "interpretation": "実際の成果を積み上げた履歴",
+          "gloss": "実績",
+          "status": "verified"
+        },
+        {
+          "key": "extra/criminal record",
+          "fingerprint": "048f88e7e34ae7a5505512496535462fa0185542b586922c96671e86799921fc",
+          "core": "c1",
+          "interpretation": "罪を犯した過去の記録",
+          "gloss": "前科",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in record time",
+          "fingerprint": "625f66362c4b837018f8e1c3e45085b0fd9155bcb88565b0915dd0603bf6823b",
+          "core": "c2",
+          "interpretation": "従来にない短さで終える",
+          "gloss": "記録的な速さで",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:275",
+      "headword": "stay",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/stay",
+        "https://www.merriam-webster.com/dictionary/stay"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "その場や状態にとどまる",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 stāre",
+                "meaning": "立ち止まる"
+              }
+            ],
+            "meaning": "立ち止まる"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "張って支える綱",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 stæg",
+                "meaning": "マストを支える綱"
+              }
+            ],
+            "meaning": "マストを支える綱"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c3",
+          "image": "崩れないよう支える",
+          "origin": {
+            "parts": [
+              {
+                "form": "古仏語 estaie",
+                "meaning": "支柱"
+              }
+            ],
+            "meaning": "支柱"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c4",
+          "image": "動きを止める",
+          "origin": {
+            "parts": [
+              {
+                "form": "古仏語 estare",
+                "meaning": "とどまる"
+              }
+            ],
+            "meaning": "とどまる"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "b06d3dfd33702141ce234ef8c6d50f6ff90623074f9ac4c3a71a2393a453d388",
+          "core": "c2",
+          "interpretation": "マストを前後から支える索",
+          "gloss": "支索",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "6d3d386c938c3ea3646c53a3392e1f0982c5cb5ce0eba7a20fb219101430edd7",
+          "core": "c2",
+          "interpretation": "柱を張力で固定するもの",
+          "gloss": "支線",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1/1",
+          "fingerprint": "c385530857d89f4d679682a76b881d2e095881ca6a5a48eba453464efa2db040",
+          "core": "c2",
+          "interpretation": "鋼索を張って倒れないようにする",
+          "gloss": "支える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vi/1/1",
+          "fingerprint": "8f7a34d1bd5eb456e7d10bcc83311ed68c8b498c195cdf2deda9f7b5b57258a6",
+          "core": "c1",
+          "interpretation": "先を聞くまでそこにいる",
+          "gloss": "残る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vi/2/1",
+          "fingerprint": "679cd97bb830fa148a07a99cfdaa2e4182129a02dc9cf1579a3f5b8326d9d550",
+          "core": "c4",
+          "interpretation": "進行中の動作をやめる",
+          "gloss": "待つ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vi/3/1",
+          "fingerprint": "4be4fa19aecc902e73a40c99375c7cc1f49319c228f57a6ff37d9583b1281c5d",
+          "core": "c1",
+          "interpretation": "開いた状態を保ち続ける",
+          "gloss": "開いたままだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vi/4/1",
+          "fingerprint": "3794094a26d800575df4dc45758f7fb16d10d718b6fd52b2be6c363e9fb33a6c",
+          "core": "c1",
+          "interpretation": "立場を変えず持ちこたえる",
+          "gloss": "踏みとどまる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vi/5/1",
+          "fingerprint": "2efa4267de2f4885c825a889726c6d5d636ec07deae8f93855ac1493ab5ef00f",
+          "core": "c1",
+          "interpretation": "人の家を一時の居場所にする",
+          "gloss": "泊まる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vi/6/1",
+          "fingerprint": "71c02b092645d80fa3111f1560d75e747ae8ff017d08dbf8d531cc697d07e108",
+          "core": "c1",
+          "interpretation": "同じ位置を離れず走る",
+          "gloss": "ついていく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/1/1",
+          "fingerprint": "139134c9928e3ad018df0344e5a9125486e4d7100ab865bf7c5fb02bd59c5dc3",
+          "core": "c1",
+          "interpretation": "返事が来るまでそこにいる",
+          "gloss": "待つ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/2/1",
+          "fingerprint": "424c32a7eb0066d8f9bb048b8d9f2db4f641161efb97da57f93aea93a2fb5b87",
+          "core": "c1",
+          "interpretation": "進路を変えず最後まで進む",
+          "gloss": "やり抜く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/3/1",
+          "fingerprint": "e3e97095f5257b75e344d7ba5eb53fb75ebcec922b968965ee7f992336179864",
+          "core": "c1",
+          "interpretation": "時間いっぱいその場にいる",
+          "gloss": "居続ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/4a/1",
+          "fingerprint": "8543f4f3da4f25b05c33efded8d4ab98c331d1cfac711709dde993019bcfc014",
+          "core": "c4",
+          "interpretation": "行動に移す直前で制止する",
+          "gloss": "手を止めさせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/4b/1",
+          "fingerprint": "4b69aa77ab7bc43a728460bf91c6a6d18829f540de007731c4cc0d97705f9446",
+          "core": "c4",
+          "interpretation": "広がりを食い止める",
+          "gloss": "抑える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/4c/1",
+          "fingerprint": "99d670644c8e36f49af50bce7f14b57a983de6c72dc01a3de05ed50fd6e6dd14",
+          "core": "c4",
+          "interpretation": "高まった感情を鎮める",
+          "gloss": "静める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/4d/1",
+          "fingerprint": "bfa31610587d5fb453f6259e1f5a96ac3f93e4696825640e876ee7ce4efcb542",
+          "core": "c4",
+          "interpretation": "一時的に空腹を抑える",
+          "gloss": "しのぐ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/4e/1",
+          "fingerprint": "2a23c85d61a518a8fddeb52bce2ec3c8612da99679d2dd1a02e4493f274273a0",
+          "core": "c4",
+          "interpretation": "決定の効力を一時止める",
+          "gloss": "執行を停止する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/1a/1",
+          "fingerprint": "413fc57cf6db7d769b6fe2a884d598661e4ab0ecade7a3e56aec602071f73968",
+          "core": "c4",
+          "interpretation": "続いていた戦闘が途切れる時間",
+          "gloss": "一時休止",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/1b/1",
+          "fingerprint": "48eaf2293aa0a491059886752f495c8675b4954f62be2841b57ab65ff58221a5",
+          "core": "c4",
+          "interpretation": "命令の実施を先へ延ばすこと",
+          "gloss": "執行猶予",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/3/1",
+          "fingerprint": "54d558cda7226a737e4eae89474a2416e7399035332251d2461dac83730b53b4",
+          "core": "c1",
+          "interpretation": "一つの場所で過ごす期間",
+          "gloss": "滞在",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/4/1",
+          "fingerprint": "f07e73429196e864512965b0024d94d0f7d00de120d88b7cd068d44366d1b49b",
+          "core": "c1",
+          "interpretation": "長く走り続けられる力",
+          "gloss": "持久力",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/noun/1/1",
+          "fingerprint": "ad4655c8de375d5ca43bc1554b79b22710eda8282f9b7b96b681846c29183d80",
+          "core": "c3",
+          "interpretation": "苦しい時に心を保つ助け",
+          "gloss": "心の支え",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/noun/2/1",
+          "fingerprint": "854c0f00383e8bd4ee82ef119d289bb2cb8e89b9df021c002473a4f0551413f7",
+          "core": "c3",
+          "interpretation": "襟の形を保つ補強材",
+          "gloss": "襟芯",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/noun/3/1",
+          "fingerprint": "afb775d4d8c7ea8c4ef05741ef40e662d629029e511a77db157747c096a2617e",
+          "core": "c3",
+          "interpretation": "胴を支えて形を整える衣類",
+          "gloss": "コルセット",
+          "status": "verified"
+        },
+        {
+          "key": "mw/6/vt/1/1",
+          "fingerprint": "2eb554eff032fdbdf10264f21790f0548b3fbf11a2162af6e698f66ff77a5d6f",
+          "core": "c3",
+          "interpretation": "困難の中で心を支える",
+          "gloss": "支える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/6/vt/2/1",
+          "fingerprint": "249a5132470341cae18c31b9e8629a3e69b1177ad6f3de533addd867e71f990e",
+          "core": "c3",
+          "interpretation": "助けの約束を希望のより所にする",
+          "gloss": "託す",
+          "status": "verified"
+        },
+        {
+          "key": "extra/stay up",
+          "fingerprint": "928edbc73a42840c27ad0f2d5cde6f071a0440fee2f943001aa4d0f16177c458",
+          "core": "c1",
+          "interpretation": "眠らず起きた状態を保つ",
+          "gloss": "夜更かしする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/stay out of",
+          "fingerprint": "7094cfe975f96b233a8745ef0ab4836e885b4d313770fcf88377f681d40cc9dc",
+          "core": "c1",
+          "interpretation": "争いの外にとどまる",
+          "gloss": "関わらない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/stay away from",
+          "fingerprint": "d75e6388c585d371c152ebabaca54a968c0d7d8db39d8531ae20259af90a8681",
+          "core": "c1",
+          "interpretation": "離れた位置を保つ",
+          "gloss": "近づかない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/stay in touch with",
+          "fingerprint": "ad2c2a808df94eefe65e61ee3b443257ecea06c204451e344e8d6cad6f37d2b1",
+          "core": "c1",
+          "interpretation": "交流がある状態を保つ",
+          "gloss": "連絡を取り続ける",
+          "status": "verified"
+        },
+        {
+          "key": "extra/stay put",
+          "fingerprint": "10e623680c003e2d7116555980fa3d7b263785cf7d5515ca881488c561c67a07",
+          "core": "c1",
+          "interpretation": "今の位置を変えない",
+          "gloss": "じっとしている",
+          "status": "verified"
+        },
+        {
+          "key": "extra/stay on",
+          "fingerprint": "6e7fa41890ee4df46de51de12871737222063ba2c1a29bb0ce6710da1e207181",
+          "core": "c1",
+          "interpretation": "予定の区切りを越えて残る",
+          "gloss": "残る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/stay in",
+          "fingerprint": "70305dc08f762ce38937a48a7a6dc7b4129a85c280383b96684b21abffa3aeff",
+          "core": "c1",
+          "interpretation": "外出せず家にとどまる",
+          "gloss": "家で過ごす",
+          "status": "verified"
+        },
+        {
+          "key": "extra/stay behind",
+          "fingerprint": "bc4d8b12cfae6c1675fe13aa5458db3b15a8919cc87ca86c59fcdae48ee11706",
+          "core": "c1",
+          "interpretation": "他の人が去った後もいる",
+          "gloss": "居残る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/here to stay",
+          "fingerprint": "aedb4f5049f40c637bbbcc9573243f53770076a55cdea70c2e875b01ae1fa8fb",
+          "core": "c1",
+          "interpretation": "一時的な流行で終わらず残る",
+          "gloss": "定着する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/stay with（心に残る）",
+          "fingerprint": "a78b747ecba67959583f37126c8c0819fa57f241caaca5fe065d71621f891765",
+          "core": "c1",
+          "interpretation": "記憶の中から消えずにいる",
+          "gloss": "心に残る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/stay + 名詞",
+          "fingerprint": "ca81820addcb425b89282919b47f77bf5b595b3092504a68449d311089d400f5",
+          "core": "c1",
+          "interpretation": "関係が変わらず続く",
+          "gloss": "友達であり続ける",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

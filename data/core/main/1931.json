@@ -1,0 +1,770 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:1931",
+      "headword": "prose",
+      "status": "verified",
+      "sources": [
+        "https://dictionary.findlaw.com/definition/pro-se.html",
+        "https://www.etymonline.com/word/prose",
+        "https://www.merriam-webster.com/dictionary/prose"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "韻に縛られない文章",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 prosa oratio",
+                "meaning": "飾らない言葉"
+              }
+            ],
+            "meaning": "まっすぐ進む語り"
+          },
+          "bridge": "詩と対照させると、詩情を欠く日常も指す。"
+        },
+        {
+          "id": "c2",
+          "image": "自分で法廷に立つ",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 pro",
+                "meaning": "～のために"
+              },
+              {
+                "form": "se",
+                "meaning": "自分自身"
+              }
+            ],
+            "meaning": "自分自身のために"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "b6ae6b0c961b66ba649d3649abc178527821a8ddb7b569fa0dd5488bac05bf1a",
+          "core": "c1",
+          "interpretation": "普段の言葉で続けて書いた文章",
+          "gloss": "普通の文章",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "53328ab3ebc5538cc81fb5ece7a60603d8cb64883a5ed7376f928bb704279fd3",
+          "core": "c1",
+          "interpretation": "韻や定型に縛られずに書く文体",
+          "gloss": "散文",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "8c76d4334639ef8f0416066cd33d71638cb20f65ddc6a045a379902427694eda",
+          "core": "c1",
+          "interpretation": "詩的な華やかさを欠く日々",
+          "gloss": "平凡な日常",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1/1",
+          "fingerprint": "e16d251909129397c46392943dab6b743472356c52f0f8de9bf4810de47c0571",
+          "core": "c1",
+          "interpretation": "韻文を普通の文章に移した",
+          "gloss": "散文の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/2/1",
+          "fingerprint": "55037a5c3c48f05b95110805ec5d43f3c6805b692dec1ec0563e1fa695c35b34",
+          "core": "c1",
+          "interpretation": "詩情を感じさせない現実の",
+          "gloss": "味気ない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vi/1/1",
+          "fingerprint": "be294d9a84730493823fc7d00000623f73bb00b190dc8fe75cfd74ddcdff6a30",
+          "core": "c1",
+          "interpretation": "韻文と対照的な文章を書く",
+          "gloss": "散文を書く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vi/2/1",
+          "fingerprint": "65bfaa58301b342b69fefb83a8142f9cdbbb93facafcd63d8609502d09efd4d8",
+          "core": "c1",
+          "interpretation": "変化のない話をだらだら続ける",
+          "gloss": "長々と話す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective or adverb/—/1",
+          "fingerprint": "35fe3caadecacfd148696dd89aeec2d4b364ce5ae7ad7e68e4f9891e9e3bb877",
+          "core": "c2",
+          "interpretation": "代理人を立てず本人が弁論する",
+          "gloss": "弁護士を立てずに",
+          "status": "verified",
+          "note": "pro se はラテン語の法律表現。散文を指す prose とは別の語。"
+        }
+      ]
+    },
+    {
+      "id": "main:1932",
+      "headword": "narrative",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/narrative",
+        "https://www.merriam-webster.com/dictionary/narrative"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "筋をつけて語る",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 narrare",
+                "meaning": "語る"
+              },
+              {
+                "form": "-ive",
+                "meaning": "性質を持つ"
+              }
+            ],
+            "meaning": "物語ることに関わる"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "8132134e55e16913b9bbfce48fb7ef81ab631f4c57adf7c612f15a6a89e2c2ec",
+          "core": "c1",
+          "interpretation": "出来事を順につないだ話",
+          "gloss": "体験談",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "2e3cb4c179249f44d20358bb49d0f35a97450b3b8da4a0c5b7234a6d03091cde",
+          "core": "c1",
+          "interpretation": "事実を一つの筋書きで解釈したもの",
+          "gloss": "見方",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "6400cdabb569a9bb1dfd6b5439f81fc144793a3772b43fbe91621a82a5ad8dee",
+          "core": "c1",
+          "interpretation": "出来事を筋立てて伝える方法",
+          "gloss": "物語る技法",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "252bcea40374ee1e692b50626444d267d65e43aae41e60e8439c533520e90d48",
+          "core": "c1",
+          "interpretation": "視覚で出来事をつないで伝えること",
+          "gloss": "物語表現",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3.also/1",
+          "fingerprint": "55ebac9c11c5e109ae9d4b2dc41547950a127020f4d3d54f8db1799a7132f610",
+          "core": "c1",
+          "interpretation": "出来事の流れを絵で伝える",
+          "gloss": "物語を描く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1/1",
+          "fingerprint": "dbdbdbfa699fd227eefd678a65825e83e775bff024b9a1aadc632462587ca973",
+          "core": "c1",
+          "interpretation": "順に出来事を語る構成の",
+          "gloss": "物語形式の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/2/1",
+          "fingerprint": "2db97c4be0adbda1d74e1ca0ee94b803c9fc7b18a2fd41863c3e2cf9f7f89432",
+          "core": "c1",
+          "interpretation": "誰がどう話を伝えるかに関わる",
+          "gloss": "語りの",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1933",
+      "headword": "plot",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/plot",
+        "https://www.merriam-webster.com/dictionary/plot"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "区切って位置を示す",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 plot",
+                "meaning": "一区画の土地"
+              }
+            ],
+            "meaning": "形の定まった小区画"
+          },
+          "bridge": "土地の形を示す図から、位置や数値を記した図へ。"
+        },
+        {
+          "id": "c2",
+          "image": "先の展開を組み立てる",
+          "origin": {
+            "parts": [
+              {
+                "form": "英語 plot",
+                "meaning": "計画"
+              }
+            ],
+            "meaning": "計画、たくらみ"
+          },
+          "bridge": "古仏語 complot（共同の計画）の影響も考えられる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "74f190ee171037a880ed0044aef079b12ef9abf74c75410b23e819f2d0ac42e0",
+          "core": "c1",
+          "interpretation": "栽培のため区切った小さな土地",
+          "gloss": "畑の一区画",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "dd76eea12d3aa969ea785fbcf96fd879a793a95b054f4f56411b479ce8604bc4",
+          "core": "c1",
+          "interpretation": "一族の墓用に区切った土地",
+          "gloss": "墓所",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c/1",
+          "fingerprint": "dac1810e3e0f317b5df13f1a2836708b88b6c3317ed9348e03886345f458ee2d",
+          "core": "c1",
+          "interpretation": "境を決めひとまとまりにした土地",
+          "gloss": "一区画",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "13009075022a794bf0bbec0fbda50677f0239bb14d399aba6a9875e00bf4a326",
+          "core": "c1",
+          "interpretation": "土地の位置関係を写し取った図",
+          "gloss": "図面",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "01aa369c577092957dd042ce9f2cfe66142a6c88d341e5dccdb535448c3b9f55",
+          "core": "c2",
+          "interpretation": "出来事を順に組み合わせた骨組み",
+          "gloss": "筋",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "4703abdf53741ff6c7c9542eb75a5bea06cf53f697c9790508474de9c46e518d",
+          "core": "c2",
+          "interpretation": "人目を避けて練った悪事の計画",
+          "gloss": "陰謀",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5/1",
+          "fingerprint": "c0486444cc0d41dd8a4a97de77095b031da97d94f82e77dbefbf1fb513398494",
+          "core": "c1",
+          "interpretation": "数値の関係を点や線で示した図",
+          "gloss": "グラフ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1a/1",
+          "fingerprint": "0c3f007a2e12723deee52fd0384bcb64e67a341aa8dfc2026e36c509dd689046",
+          "core": "c1",
+          "interpretation": "通る場所を紙の上でつなぐ",
+          "gloss": "地図に描く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1b/1",
+          "fingerprint": "e6708d4c0891961f62b9b11bcdaf8abb84e86f61ab7801a2f9d39f6d478cd914",
+          "core": "c1",
+          "interpretation": "位置を一つずつ図上に示す",
+          "gloss": "記入する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "868b85cf663994ffdaa9899c8e0a5e8bc94063588f0f62a2efc71577ed4e2920",
+          "core": "c1",
+          "interpretation": "土地に境を引いて小分けにする",
+          "gloss": "区画分けする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3a/1",
+          "fingerprint": "b7564fdc77df525ceddb0bb7d049a2cdfde0dba1c6008b811330c8fde6317299",
+          "core": "c1",
+          "interpretation": "数の組に対応する位置を記す",
+          "gloss": "点を打つ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3b/1",
+          "fingerprint": "faf2775bb0d44bdbfa87097f257cf2e7cedfadbcc8e53b45d3857347a641862b",
+          "core": "c1",
+          "interpretation": "点のつながりを線として示す",
+          "gloss": "曲線を描く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3c/1",
+          "fingerprint": "c8116adeee8d8674373ed50d0b0f82a5c79a7458da0b9d6c88279be30b37d2dd",
+          "core": "c1",
+          "interpretation": "式が定める点の集まりを図にする",
+          "gloss": "グラフを描く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/4/1",
+          "fingerprint": "ce2b8336fec8730220c3203cfbc0cd9b7b049dc5647ff83009e63564d5bdeea2",
+          "core": "c2",
+          "interpretation": "目的のため裏で段取りを組む",
+          "gloss": "画策する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/5/1",
+          "fingerprint": "9bcdeb43cd82f401cea33bd51d7077318674853fe4ed7bac3a1b5fdb61c60daa",
+          "core": "c2",
+          "interpretation": "出来事の順序や関係を設計する",
+          "gloss": "筋を練る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1/1",
+          "fingerprint": "44855c930779d60dcdb78e327d643c98c9c1e6aea22c48e72524ad9fe13a60a4",
+          "core": "c2",
+          "interpretation": "相手に不利な計画を内密に進める",
+          "gloss": "陰謀を企てる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/2/1",
+          "fingerprint": "ecf7bf365dea242480ce78a7185b0324fabe9d609019ea4c690aeb8c1a30342a",
+          "core": "c1",
+          "interpretation": "座標の示す位置に並ぶ",
+          "gloss": "図上に位置する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/plot twist",
+          "fingerprint": "f96952985be3fef548d00fd1b7d7541a63852ba18dfc3093bcc89ca3f42e3114",
+          "core": "c2",
+          "interpretation": "筋書きが思わぬ方へ曲がること",
+          "gloss": "意外な展開",
+          "status": "verified"
+        },
+        {
+          "key": "extra/lose the plot",
+          "fingerprint": "810ac6ac537cb297096e4ddd5cce2cb5ff7352bebe02f5bd42ecf356e9f1fb28",
+          "core": "c2",
+          "interpretation": "出来事のつながりを見失う",
+          "gloss": "筋が分からなくなる",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1934",
+      "headword": "draft",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/draft",
+        "https://www.merriam-webster.com/dictionary/draft",
+        "https://www.etymonline.com/word/draught"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "引く力と引き出す量",
+          "origin": {
+            "parts": [
+              {
+                "form": "中英語 draught",
+                "meaning": "引くこと（draftは異綴り）"
+              }
+            ],
+            "meaning": "引くこと"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "輪郭を引く",
+          "origin": {
+            "parts": [
+              {
+                "form": "中英語 draught",
+                "meaning": "引くこと"
+              }
+            ],
+            "meaning": "引くこと"
+          },
+          "bridge": "線で形を示すことから、仕上げる前の案へ。"
+        },
+        {
+          "id": "c3",
+          "image": "集団から引き抜く",
+          "origin": {
+            "parts": [
+              {
+                "form": "中英語 draught",
+                "meaning": "引くこと"
+              }
+            ],
+            "meaning": "引くこと"
+          },
+          "bridge": "人を選び出して特定の役割に就ける。"
+        },
+        {
+          "id": "c4",
+          "image": "流れと抜け道",
+          "origin": {
+            "parts": [
+              {
+                "form": "中英語 draught",
+                "meaning": "引くこと"
+              }
+            ],
+            "meaning": "引くこと"
+          },
+          "bridge": "引き込まれる空気や水の動き、物を引き抜く余地に注目。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "17e598c4f42357d228f6345bbcd6dab5c49338becf2621b84622333d96f970eb",
+          "core": "c1",
+          "interpretation": "網を手元にたぐる一動作",
+          "gloss": "ひと引き",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "ad98d1f21b95dccf93deab81121d1179626ce11ccc582516b9b0518b7695463b",
+          "core": "c1",
+          "interpretation": "一度の網で引き上げた量",
+          "gloss": "一網の漁獲",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "5efc083db3661eab673f0cc34262f0142125c386ff4f4899861e8edc085ce68a",
+          "core": "c1",
+          "interpretation": "一度にのどへ流し込む量",
+          "gloss": "ひと飲み",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a.also/1",
+          "fingerprint": "f97eda1a50f456ccbef5c8a9e5d40b9cd7a53a438d5863a73eecf44b8cbd0091",
+          "core": "c1",
+          "interpretation": "一度に肺に引き込む量",
+          "gloss": "ひと息",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "cb655c6dcac2f4468fdb2cfc62f11e67ddfe48fba7c03258e8ef158a3e373e5a",
+          "core": "c1",
+          "interpretation": "一度に飲む分の液体",
+          "gloss": "飲み物一杯",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "9b4bc090aeee7ac251d396dfac94f28df982962c397ccf126a3806224172a098",
+          "core": "c1",
+          "interpretation": "道具を手前へ動かす力",
+          "gloss": "牽引力",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/1",
+          "fingerprint": "74923545e49275060d9cb5810c8bfd61e6939c62f65f3e849dd0a9361d626274",
+          "core": "c1",
+          "interpretation": "動物が引ける重さの限度",
+          "gloss": "牽引能力",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4a/1",
+          "fingerprint": "fd1070cac140377afd651740e1ae147cdf389d562770d5966438a64a71bd4c98",
+          "core": "c1",
+          "interpretation": "荷を引いて運ぶ働き",
+          "gloss": "牽引",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4b/1",
+          "fingerprint": "373c70a28c277446eef26c1f703e9cfd02ea8af59bb3edfdc63a596c5ad21ac5",
+          "core": "c1",
+          "interpretation": "荷車を一緒に引く動物の組",
+          "gloss": "一隊",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5a/1",
+          "fingerprint": "b9dec8171d76dead9a8418c93ca018367896c25e477cd4da34916a20c5838781",
+          "core": "c2",
+          "interpretation": "線を引いて建物の形を示す図",
+          "gloss": "図面",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5b/1",
+          "fingerprint": "492cfb3f9acfa0e94356aa6bb7b3156779610b125d0720090016e0f84116247d",
+          "core": "c2",
+          "interpretation": "仕組みの骨格を先に示したもの",
+          "gloss": "構想案",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5c/1",
+          "fingerprint": "601f2679327f8b9855ff145ad7bee3f5da03941f14fcc84b94c29aa8befe17b6",
+          "core": "c2",
+          "interpretation": "完成前に一度書き上げたもの",
+          "gloss": "下書き",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/7a/1",
+          "fingerprint": "ac6dd060b1e5315b7736f5cc245db3ea8fd823095b540e81c998cf000a868c5b",
+          "core": "c1",
+          "interpretation": "水を下から吸い上げること",
+          "gloss": "くみ上げ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/7b/1",
+          "fingerprint": "80601984cf32a5c50c5c14f24e8a2f92ee06d2a9d471f8d05af85aa58a69561f",
+          "core": "c1",
+          "interpretation": "一度に井戸からくみ出す量",
+          "gloss": "一杯分",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/7c/1",
+          "fingerprint": "60c36a84eb4460aaf676e57c9ac8ec4dc4e99d711ef09f1952d00ce63f3e42c8",
+          "core": "c1",
+          "interpretation": "樽から直接注いだ飲み物",
+          "gloss": "樽出しのビール",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/8/1",
+          "fingerprint": "20360ff1e0bf1b9fdcd0a2197dca703c1f0c2618fa366e2f27e009cd07742eda",
+          "core": "c1",
+          "interpretation": "船が水中に沈む深さ",
+          "gloss": "喫水",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/9a(1)/1",
+          "fingerprint": "10cf6bf0ce529fd58309ef9bd2dec011ce36810eb8a4f189439133067c01edfe",
+          "core": "c3",
+          "interpretation": "市民を軍務に選び出す仕組み",
+          "gloss": "徴兵制",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/9a(2)/1",
+          "fingerprint": "87eaa3d88545e36adb50ab435acd089526e4402b08ab99c117a4e9c5d18ce192",
+          "core": "c3",
+          "interpretation": "本人を押して候補に引き出す運動",
+          "gloss": "擁立運動",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/9b/1",
+          "fingerprint": "30b129492b9a39ce2d98d6ec3dcea0fbc699a99ad85b4d43d96e26cd85af8743",
+          "core": "c3",
+          "interpretation": "まとめて選び出された人々",
+          "gloss": "徴集兵の一団",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/9c/1",
+          "fingerprint": "17333c8ed944ec89f5b973a27eb16baeafa32963c0f2c63239b0037f436ee865",
+          "core": "c3",
+          "interpretation": "候補者から選手を選ぶ制度",
+          "gloss": "ドラフト",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/10a/1",
+          "fingerprint": "22b9b40ae439c8b05f0e13f0de847021c75dcb445646dad5096cb3b3f6f0ad11",
+          "core": "c1",
+          "interpretation": "銀行から代金を引き出すための証書",
+          "gloss": "銀行振出小切手",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/10b/1",
+          "fingerprint": "0d072c897c6bca82c79a9bc1021df0cc024360b7eddbab1b84a6a2ee495c6cce",
+          "core": "c1",
+          "interpretation": "蓄えから引き出して使うこと",
+          "gloss": "消耗",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/11a/1",
+          "fingerprint": "b3f57d659a7dcdf7a180daa49aa9cf4e53db61e25b0f47a8a7c35ee7885a677d",
+          "core": "c4",
+          "interpretation": "狭い所から引き込まれる空気",
+          "gloss": "隙間風",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/11b/1",
+          "fingerprint": "5f73fe76c12ecfba9ecd05af40de8c981b9c98aaffbf6a6e0d8c50fe0e18b970",
+          "core": "c4",
+          "interpretation": "燃焼のため引き込む空気の流れ",
+          "gloss": "通風",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/12/1",
+          "fingerprint": "ac0aff4b984558c373e29a0b4966faaedb9e0f6e6c17f6b54bcd8246b0ef6e13",
+          "core": "c4",
+          "interpretation": "型から抜きやすくするための傾き",
+          "gloss": "抜き勾配",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/13/1",
+          "fingerprint": "acfba7da8d01233621920e7b69f54622714a81ba2fe7dafcd3cbba362d438915",
+          "core": "c4",
+          "interpretation": "先行者が作る抵抗の小さい空気の流れ",
+          "gloss": "後流",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/13.also/1",
+          "fingerprint": "77a51695c515a0781d7fa134e198726a03beabe7ed9ef6896e1425186a808466",
+          "core": "c4",
+          "interpretation": "前の人が作った後流を利用すること",
+          "gloss": "後ろについて走ること",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1/1",
+          "fingerprint": "da0c3af1cd81500cad150de74b25bd634b764a6c4cb77139193221d20af70eb4",
+          "core": "c1",
+          "interpretation": "重い荷を引くための",
+          "gloss": "荷役用の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/2/1",
+          "fingerprint": "29705fc3327a0b7108267d6971939d1c37319d5f363348547c6417a5f2ed3f16",
+          "core": "c1",
+          "interpretation": "樽から直接引き出して注ぐ",
+          "gloss": "樽出しの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/1a/1",
+          "fingerprint": "7beba941ca5f942ca6c7a185685fe7ac28affe2892071a22d71877d061131f66",
+          "core": "c3",
+          "interpretation": "本人の希望によらず軍に選ぶ",
+          "gloss": "徴兵する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/1b/1",
+          "fingerprint": "366ad8e4b27653bfe58cad70a28147b6b1d6bf4da37af13c94feea38586f3cf0",
+          "core": "c3",
+          "interpretation": "制度に従って選手を選び出す",
+          "gloss": "指名する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/2a/1",
+          "fingerprint": "a7c87e3ed6fc50050471f2ce747880ab623c93fbb61a027b63a296ee2747decc",
+          "core": "c2",
+          "interpretation": "線を引いて設計を示す",
+          "gloss": "製図する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/2b/1",
+          "fingerprint": "472685c4d211ccb708c47bfd43e348cb3cdac22dcb6a93ebbf68921fed5327a3",
+          "core": "c2",
+          "interpretation": "正式な文章の形をひとまず作る",
+          "gloss": "起草する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/3/1",
+          "fingerprint": "84579e63da59eca38122393a8ac8c4f94b220c7bb3010553cd72c734ad971c99",
+          "core": "c4",
+          "interpretation": "水の流れを外に導く",
+          "gloss": "水を引く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/4/1",
+          "fingerprint": "d1775a08a07e54c4b476999cbdee19a869c8c88b0c4f7e51be7ba2858edea342",
+          "core": "c4",
+          "interpretation": "相手の後流に入って走る",
+          "gloss": "直後につく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vi/1/1",
+          "fingerprint": "1a6bc896349d214206e0e7e4e5e66b735ff922fa96ac7d65aee5aa64bba2ae82",
+          "core": "c2",
+          "interpretation": "寸法や形を線で表す",
+          "gloss": "製図する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vi/2/1",
+          "fingerprint": "fa10bff7b2bba7035f100b0864ce8f37b56a714c76fb194e7bd1e75fe93b86de",
+          "core": "c4",
+          "interpretation": "前を走る人を風よけにする",
+          "gloss": "後続して走る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/draft someone in",
+          "fingerprint": "33584bf7a84c75ebce323025925b917f992aa4581bdf959445b1819324735b2a",
+          "core": "c3",
+          "interpretation": "助けが必要な場に人を引き込む",
+          "gloss": "応援に呼ぶ",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

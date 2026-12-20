@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:19",
+      "headword": "this",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/this",
+        "https://www.merriam-webster.com/dictionary/this"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "こちらに引き寄せて指す",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 þis",
+                "meaning": "これ、この"
+              }
+            ],
+            "meaning": "これ、この"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/pronoun/1a(1)/1",
+          "fingerprint": "711a464b479b0a7d58c7ecde73d51fd3929f23e5ab4798a50b252d06af4ee2c1",
+          "core": "c1",
+          "interpretation": "手元にある物を指し示す",
+          "gloss": "これ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/pronoun/1a(2)/1",
+          "fingerprint": "729d3fe0cfd1b7b050f72a6e3d8d6e124aed1ff177d9a02e11c940b67f058d07",
+          "core": "c1",
+          "interpretation": "今から話す中身に注意を集める",
+          "gloss": "このこと",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/pronoun/1b/1",
+          "fingerprint": "0b878377f319ddbe6aae447a7c1b4ff57610440bb11f970a61e0c54fe829bc5a",
+          "core": "c1",
+          "interpretation": "今いる時点を境にする",
+          "gloss": "今",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/pronoun/2a/1",
+          "fingerprint": "e0973064be01f8de2e88a87cd69e1f644619e8f7c2b3dd8044acfc2d9e123991",
+          "core": "c1",
+          "interpretation": "近くの物を遠くの物と対比する",
+          "gloss": "こちら",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/pronoun/2b/1",
+          "fingerprint": "e45fbf2daa4dc5bdb242e800ab887c1c6f16ba66a6625023338dfb2e31d1ca64",
+          "core": "c1",
+          "interpretation": "話の中で直近に挙げた方を指す",
+          "gloss": "後者",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1a/1",
+          "fingerprint": "639e3779ff1929cdabc83687d9ff9bf83ff77cbc52c24a8fe0b226f0b17cedb1",
+          "core": "c1",
+          "interpretation": "今目を向けている対象を示す",
+          "gloss": "この",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1b/1",
+          "fingerprint": "496900d6886a402c2ef0acf3d5529d6edeaffc3258a76fe9f7240c288546e328",
+          "core": "c1",
+          "interpretation": "これから述べる問いを先に指す",
+          "gloss": "次の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1c/1",
+          "fingerprint": "1a06223dafa1bda43ed456656b91086585ec243413c5b3e8ec28712188679575",
+          "core": "c1",
+          "interpretation": "今に最も近い過去の時期を選ぶ",
+          "gloss": "この前の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1c/2",
+          "fingerprint": "76b6d0cbda2571a617a221cb24ac8fc79c4c6816c418bc543b560b37ae2452c5",
+          "core": "c1",
+          "interpretation": "今から最も近い次の曜日を示す",
+          "gloss": "今度の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1d/1",
+          "fingerprint": "ed0d3e963bb11f16418674df43b9691a207742c394b1e513cac16ce89634eaa5",
+          "core": "c1",
+          "interpretation": "初登場の人を目の前のように語る",
+          "gloss": "ある",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/2/1",
+          "fingerprint": "d5038814c76cc1be5ca9e8bcd1d327ed098eaf2ea33a4bcf63bf87ec326462a4",
+          "core": "c1",
+          "interpretation": "近い選択肢をほかと区別する",
+          "gloss": "こちらの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/—/1",
+          "fingerprint": "7e73020ecf139887039d3f39c60022fb4653f3dee9862b83c10dacd96152c721",
+          "core": "c1",
+          "interpretation": "目の前の程度を基準にする",
+          "gloss": "これほど",
+          "status": "verified"
+        },
+        {
+          "key": "extra/電話で名乗る",
+          "fingerprint": "8bd53cf25dafd18791dc91dd8c020d6f21621d540132884074dea683da5e7cbe",
+          "core": "c1",
+          "interpretation": "電話のこちら側の人物を示す",
+          "gloss": "こちらは",
+          "status": "verified"
+        },
+        {
+          "key": "extra/人の紹介",
+          "fingerprint": "e8504a1a852cad8513292275f204b4f0507e91ec6c4823d1135148569c10f274",
+          "core": "c1",
+          "interpretation": "そばにいる人に注意を向ける",
+          "gloss": "こちらは",
+          "status": "verified"
+        },
+        {
+          "key": "extra/these days",
+          "fingerprint": "ca4a0bdd786fb94e21bee002b97c5362c7c83ec043d076e86692ee22a3701cf0",
+          "core": "c1",
+          "interpretation": "今を含む近い期間をまとめる",
+          "gloss": "最近",
+          "status": "verified"
+        },
+        {
+          "key": "extra/by this time",
+          "fingerprint": "264994d445894b96ec8c4337f106e71f5fd9dd731c10154e23c988f0cefdff55",
+          "core": "c1",
+          "interpretation": "今の時刻を別の日に重ねる",
+          "gloss": "今ごろ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/this is the first time",
+          "fingerprint": "49382eb2acab391c3aa639453bc61d879d25575c80bea9c737531d8b1ecf3ade",
+          "core": "c1",
+          "interpretation": "今の経験を初めての一回に数える",
+          "gloss": "今回が初めてだ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/this way",
+          "fingerprint": "e9597dcc2b9612e0a1f6494431a0717e8f14c50e400d0d28e864d4a52da6a040",
+          "core": "c1",
+          "interpretation": "自分が示す方向へ案内する",
+          "gloss": "こちらへ",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:20",
+      "headword": "I",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/I",
+        "https://www.merriam-webster.com/dictionary/i"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "文字としてのI",
+          "origin": {
+            "parts": [
+              {
+                "form": "ギリシャ語 iōta",
+                "meaning": "文字イオタ"
+              }
+            ],
+            "meaning": "アルファベットの第九字"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "話し手自身",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 ic",
+                "meaning": "一人称単数の主格"
+              }
+            ],
+            "meaning": "私が"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c3",
+          "image": "記号や略記",
+          "origin": {
+            "parts": [
+              {
+                "form": "i／I",
+                "meaning": "文字を使った表記"
+              }
+            ],
+            "meaning": "分野ごとに定めた記号"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "5e4fc3d6f4f2c0f9526a204219d7088243f00d801ae9a0b39209c02745f0b44a",
+          "core": "c1",
+          "interpretation": "字母の並びの一つを指す",
+          "gloss": "小文字のi",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "aed85aacd01d9350ac41207c8181e5f574b0b8119f9a0a38dcc4f29be2f69436",
+          "core": "c1",
+          "interpretation": "大文字の形に注目する",
+          "gloss": "大文字のI",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c/1",
+          "fingerprint": "e24c39469e34c98deaa63b04438a1e647b01a5c312e69efb3f38e57e041fcbc0",
+          "core": "c1",
+          "interpretation": "つづりの一文字を発音と結ぶ",
+          "gloss": "iの音",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "8a056796b29295afd3f4c08977427fa0c8fc3dd51fd1b5d827d7f907bea0ff18",
+          "core": "c3",
+          "interpretation": "ローマ数字で一番目を示す",
+          "gloss": "第1巻",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "6b5ebdd06526b5fdc3ee22cbd0a2db1eb5c771be9d3e20037e5ea31f8e719314",
+          "core": "c1",
+          "interpretation": "文字を入力するキーを指す",
+          "gloss": "iキー",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "08b73a9772a0b53e34e920b1ab4f3263a4a1af228ec0389c8c37b8727cd764af",
+          "core": "c1",
+          "interpretation": "文字の並びで区分に名を付ける",
+          "gloss": "第I節",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5/1",
+          "fingerprint": "e8a2f21b3e9c440944e31f20792713aa9aeff64df94986119838200b9daba959",
+          "core": "c1",
+          "interpretation": "文字の輪郭を形に見立てる",
+          "gloss": "I字形",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6/1",
+          "fingerprint": "0ffd23d4a53ca37c80634fd079c4dd49d09ba66f5f4d98560d5ce14a34f902cf",
+          "core": "c3",
+          "interpretation": "座標の一方向を示す基準のベクトル",
+          "gloss": "x方向の単位ベクトル",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/7a/1",
+          "fingerprint": "dd241b18c515acb8521baeb145f4b44ff643ecb19c3f320ebe758527afae19e2",
+          "core": "c3",
+          "interpretation": "Incompleteの頭文字で保留を示す",
+          "gloss": "未完了",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/7b/1",
+          "fingerprint": "55b0455c9cda59f2bcc6f19c89a20a08e69ed0967c14a2af49b34da9e0fb1ace",
+          "core": "c3",
+          "interpretation": "同じ成績記号を件数として数える",
+          "gloss": "未完了の科目",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/abbreviation/5/1",
+          "fingerprint": "af22e39b9df3c798c8b2d0f8d194d2fd1ebb1145e2d2f79ae757b800ac1a110f",
+          "core": "c3",
+          "interpretation": "走査方式を頭文字で示す",
+          "gloss": "インターレース",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/symbol/—/1",
+          "fingerprint": "78af6bd2d055f1e8fb14548b85d7f1ccf4786b630a8e3b1cbb73afd92714d68f",
+          "core": "c3",
+          "interpretation": "二乗して負の一になる数を表す",
+          "gloss": "虚数単位",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/pronoun/—/1",
+          "fingerprint": "ba683b0e8deea6816c152a471bd58435976a32e00a767a8a7a278ea85433d501",
+          "core": "c2",
+          "interpretation": "自分を記憶の持ち主として指す",
+          "gloss": "私は",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/noun/—/1",
+          "fingerprint": "5a113c9bb59b9754f3a0b1761372c2aaee941f9d48c71b84896ac4210c852895",
+          "core": "c2",
+          "interpretation": "自分を一つの概念として取り上げる",
+          "gloss": "自我",
+          "status": "verified"
+        },
+        {
+          "key": "mw/6/abbreviation/1/1",
+          "fingerprint": "644ba13671d6d24d15c828b4e31768616eeecd0277e75f2a35f5f41c05e2735c",
+          "core": "c3",
+          "interpretation": "回路を流れる電流の記号",
+          "gloss": "電流",
+          "status": "verified"
+        },
+        {
+          "key": "mw/6/abbreviation/3/1",
+          "fingerprint": "9af652788de40a9c959ca6b0bed1286f43642afd289af3dcbf8be63679a0f731",
+          "core": "c3",
+          "interpretation": "Interstateの頭文字を道路名に付ける",
+          "gloss": "州間高速道路",
+          "status": "verified"
+        },
+        {
+          "key": "mw/7/symbol/—/1",
+          "fingerprint": "cd1f64263aa996dd9e66ee92fed20374d9250f6cb225e0482cb3b5a5f07c57a6",
+          "core": "c3",
+          "interpretation": "元素名iodineを頭文字で示す",
+          "gloss": "ヨウ素",
+          "status": "verified"
+        },
+        {
+          "key": "extra/等位主語",
+          "fingerprint": "fd245f619af268e1ee6556e89b2fdb6093996d17846752f2eb82f27df1f2eab2",
+          "core": "c2",
+          "interpretation": "ほかの人と自分を主語に並べる",
+          "gloss": "～と私は",
+          "status": "verified"
+        },
+        {
+          "key": "extra/比較節",
+          "fingerprint": "6d37e981353603e3b4017ba63d4492c66ab18231fa0ea263a99ace32b7619044",
+          "core": "c2",
+          "interpretation": "比べる節の中で自分が主語になる",
+          "gloss": "私が",
+          "status": "verified"
+        },
+        {
+          "key": "extra/付加疑問",
+          "fingerprint": "596f5667b9e1542db5e196ab0b275846c98fbad0a8e169c0ed0321299cda695b",
+          "core": "c2",
+          "interpretation": "自分の順番を相手に確認する",
+          "gloss": "私だよね",
+          "status": "verified"
+        },
+        {
+          "key": "extra/I wish",
+          "fingerprint": "695f3136c72d264dc416e0bd33b345803edcc0d396007d31f161aaadb98d442e",
+          "core": "c2",
+          "interpretation": "自分の現状と違う願いを述べる",
+          "gloss": "私は～ならと思う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/If I were you",
+          "fingerprint": "655db028d9ddc47e69ef7b56c0aa0b69453ab22c2ee2b0e3b4aec91c99c26ff6",
+          "core": "c2",
+          "interpretation": "自分を相手の立場に仮に置く",
+          "gloss": "私なら",
+          "status": "verified"
+        },
+        {
+          "key": "extra/I wonder if",
+          "fingerprint": "a7e5a845c684e2648fdd7e8f8f6489addfc55cb518293e71a1c27ca4dec50535",
+          "core": "c2",
+          "interpretation": "自分の疑問として控えめに問う",
+          "gloss": "～だろうか",
+          "status": "verified"
+        },
+        {
+          "key": "extra/I mean",
+          "fingerprint": "0daec28e9b3d1ca6a66726f0284dedbc661d944c2994df45b97075d157556130",
+          "core": "c2",
+          "interpretation": "自分の意図を示して言い直す",
+          "gloss": "いや、つまり",
+          "status": "verified"
+        },
+        {
+          "key": "extra/I see",
+          "fingerprint": "a0f458cb81396c9b79a60f0831b0135a1868857c55705398dd132493bc2e911c",
+          "core": "c2",
+          "interpretation": "自分の理解が追いついたと伝える",
+          "gloss": "なるほど",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

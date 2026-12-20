@@ -1,0 +1,650 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:301",
+      "headword": "social",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/social",
+        "https://www.merriam-webster.com/dictionary/social"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "人と関わり合う",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 socius",
+                "meaning": "仲間"
+              },
+              {
+                "form": "-ālis",
+                "meaning": "〜に関する"
+              }
+            ],
+            "meaning": "仲間と共にいる"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "社会の仕組みに関わる",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 socius",
+                "meaning": "仲間"
+              },
+              {
+                "form": "-ālis",
+                "meaning": "〜に関する"
+              }
+            ],
+            "meaning": "仲間と共にいる"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "02594409635c88ddd1caa7f765625bc018a9480ec11ae462607cd794212f24ff",
+          "core": "c1",
+          "interpretation": "友人と過ごす活動のまとまり",
+          "gloss": "交友生活",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "0a33fd22dfc8ae76e308ba188d07fa36ef104fc3e0a41c268379f82c1a9fa487",
+          "core": "c1",
+          "interpretation": "人との付き合いを好む",
+          "gloss": "社交的な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1c/1",
+          "fingerprint": "eb22cc8fe83c03ad9523a1dd6a4fbccefb454667c51dd748a230dfb59914c80d",
+          "core": "c1",
+          "interpretation": "人と知り合う機会を作る",
+          "gloss": "交流のための",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "abd6174646b6f681bc8b0ff29fc126efc0307d9962ed0233a6c20f3ce7c6a698",
+          "core": "c2",
+          "interpretation": "個人を超えて社会に広がる",
+          "gloss": "社会的な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3a/1",
+          "fingerprint": "fe2552a5e0ae7725b87f6d0abd2ce66e914b3d594fad1500427fb59390ee1703",
+          "core": "c1",
+          "interpretation": "他人とうまく接するための力",
+          "gloss": "対人技能",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3b/1",
+          "fingerprint": "1492d6ce2054076c9b7c513a6fe3a395eaee1685906514453c5655acf781046b",
+          "core": "c1",
+          "interpretation": "仲間と分業して生活する",
+          "gloss": "社会性の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4a/1",
+          "fingerprint": "0a096253684c4f2c25a92e3db2fe7b842984a367b0eb604964491a3a1233dab7",
+          "core": "c2",
+          "interpretation": "集団の序列の中の位置",
+          "gloss": "社会的地位",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4b/1",
+          "fingerprint": "b25c73ce7dd07804930e84cd49909c6340ae8a6e98941d0d12e254b07c980df3",
+          "core": "c1",
+          "interpretation": "上流の人々が交流する時期",
+          "gloss": "社交シーズン",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4c/1",
+          "fingerprint": "e30cf997cd45e6f61414db5e3449675ed522b76bf117e6c837af471614409044",
+          "core": "c1",
+          "interpretation": "人の集まりに出るための装い",
+          "gloss": "社交用の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5/1",
+          "fingerprint": "6f8d9248a3694ac4ed7641f8dd675c1b4502df6052ec869b63fdf99a0d3b6bd0",
+          "core": "c1",
+          "interpretation": "人付き合いの場に限った",
+          "gloss": "人といる時だけの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/6/1",
+          "fingerprint": "92d5661f2b0968c0aace585645e8d482fe863995aab79b2b1ed124378bc007be",
+          "core": "c1",
+          "interpretation": "仲間として結ばれた諸都市を指す",
+          "gloss": "同盟市の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "00bfcb2c1c662ab90a763e9a92f0058c2f1ec95e62e815ce8d8f8301e88affe9",
+          "core": "c1",
+          "interpretation": "人と親しくなるための催し",
+          "gloss": "交流会",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "deae675d8d97ec047a317aedaa6ab8514543e534594adf64e1db5dfc508f4177",
+          "core": "c2",
+          "interpretation": "社会保障番号を短く呼ぶ",
+          "gloss": "社会保障番号",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3a/1",
+          "fingerprint": "593d0079e223d20e50d8f5578c2ea7fb75483817f8ae88fe7d2058df534b12df",
+          "core": "c1",
+          "interpretation": "交流用のネット媒体の総称",
+          "gloss": "ＳＮＳ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3b/1",
+          "fingerprint": "30fe5e3de99bd405f18c9cadf605cf3d1923382ff9a6400a56dea585bafcaf98",
+          "core": "c1",
+          "interpretation": "交流用の個々の発信先",
+          "gloss": "ＳＮＳアカウント",
+          "status": "verified"
+        },
+        {
+          "key": "extra/social media",
+          "fingerprint": "659aff7fbcb7e7c87640f941237b40d1ded61e3ba40819346cce9429e25df131",
+          "core": "c1",
+          "interpretation": "利用者同士が発信し合う媒体",
+          "gloss": "交流メディア",
+          "status": "verified"
+        },
+        {
+          "key": "extra/social networking",
+          "fingerprint": "5afe4686f2924394965ead82b858abd91f10d26127c03ce76d0a481ce7059140",
+          "core": "c1",
+          "interpretation": "ネット上で人間関係を築くこと",
+          "gloss": "オンライン交流",
+          "status": "verified"
+        },
+        {
+          "key": "extra/social worker",
+          "fingerprint": "d423d1d54617fd23351e923891442655304ab5aefce64f818ef193de2c2bba67",
+          "core": "c2",
+          "interpretation": "暮らしを支える福祉の専門職",
+          "gloss": "福祉相談員",
+          "status": "verified"
+        },
+        {
+          "key": "extra/social norms",
+          "fingerprint": "482f9c0e72ae2222fa361a79f03ddcd8495756c3ddf7f7af32b2693545da019e",
+          "core": "c2",
+          "interpretation": "集団が共有する行動の基準",
+          "gloss": "社会規範",
+          "status": "verified"
+        },
+        {
+          "key": "extra/social mobility",
+          "fingerprint": "1dccc8b2dd435b7cefcabe68e03baa8b5a958106e41c85ff16d16d866f1bc9fa",
+          "core": "c2",
+          "interpretation": "社会階層を移れる度合い",
+          "gloss": "社会的流動性",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:302",
+      "headword": "period",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/period",
+        "https://www.merriam-webster.com/dictionary/period"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "ひとまとまりの区切り",
+          "origin": {
+            "parts": [
+              {
+                "form": "ギリシャ語 peri",
+                "meaning": "周囲を"
+              },
+              {
+                "form": "hodos",
+                "meaning": "道"
+              }
+            ],
+            "meaning": "一巡する道筋"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "一巡して繰り返す",
+          "origin": {
+            "parts": [
+              {
+                "form": "ギリシャ語 peri",
+                "meaning": "周囲を"
+              },
+              {
+                "form": "hodos",
+                "meaning": "道"
+              }
+            ],
+            "meaning": "一巡する道筋"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c3",
+          "image": "終わりを打つ",
+          "origin": {
+            "parts": [
+              {
+                "form": "ギリシャ語 peri",
+                "meaning": "周囲を"
+              },
+              {
+                "form": "hodos",
+                "meaning": "道"
+              }
+            ],
+            "meaning": "一巡する道筋"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "0f61da0db69f8f270e8a47ab7eb6303f4fdf26443d8a525102bae71d5088cfff",
+          "core": "c3",
+          "interpretation": "長く続いた争いを終える",
+          "gloss": "終止符",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a(1)/1",
+          "fingerprint": "687639810cc94bbcd02ec19957fbdcd77574655b240c7333d10d797df83e6f10",
+          "core": "c1",
+          "interpretation": "長い文が完結するまでの一単位",
+          "gloss": "一文",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a(2)/1",
+          "fingerprint": "0a8de5d9363c0b0c5ed54fd240b006d653a7f47040ca7157e875b0523d5b01e2",
+          "core": "c1",
+          "interpretation": "複数の節を一つに整えた文",
+          "gloss": "整った一文",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "058a5846d5d93a61a628105e4627ba8061c8641b12e383a88e705506a47ed557",
+          "core": "c1",
+          "interpretation": "複数の楽句がまとまる単位",
+          "gloss": "楽節",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "373ff1cd105588f7f60601552ee7b87b294b8240b0d9d683c053a73937e5c853",
+          "core": "c3",
+          "interpretation": "文の終端に置くしるし",
+          "gloss": "句点",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/1",
+          "fingerprint": "739256f2aad270918d0d43cf807204ab52544ae34b5ccdb26dd699c57ef285bc",
+          "core": "c3",
+          "interpretation": "活動の継続に区切りをつける",
+          "gloss": "終止符を打つ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5a(1)/1",
+          "fingerprint": "bc4a8688bd9240a972d7dc9e7272ed045c2ee6577f2521cab7f80c0f30e9e26a",
+          "core": "c3",
+          "interpretation": "平叙文の終わりを示す点",
+          "gloss": "ピリオド",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5a(2)/1",
+          "fingerprint": "85e899ca82f92b764abc67289e9feb1f74d8ce02ebfba3da58fd41cb6153ea08",
+          "core": "c3",
+          "interpretation": "議論の余地を残さず言い切る",
+          "gloss": "以上だ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6a/1",
+          "fingerprint": "f05b90430d441482d54d79d36ff14a91ba128ff7c2e5e7b9ce9328a7f749272a",
+          "core": "c2",
+          "interpretation": "同じ潮位の山から次まで",
+          "gloss": "潮汐周期",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6b(1)/1",
+          "fingerprint": "4adc3a7609fef45fce9fac00d440abd04fbdc61b84543afec5e37fca98add27f",
+          "core": "c2",
+          "interpretation": "同じ運動状態に戻るまでの時間",
+          "gloss": "周期",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6b(2)/1",
+          "fingerprint": "5f340ed1d538ad3cfcc5e5ffc12b61843070820facb7d34bd6de48274e01205e",
+          "core": "c2",
+          "interpretation": "ずらしても関数の値が変わらない幅",
+          "gloss": "周期",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6b(2).especially/1",
+          "fingerprint": "76472fc120ff684aab55c3e916f4e2eee16549d30f5e3e6076e9be619b19b7dd",
+          "core": "c2",
+          "interpretation": "最短の正の繰り返し幅",
+          "gloss": "基本周期",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6c/1",
+          "fingerprint": "4fc3ee03c4bd93c7f0e976c32c7d80473871e4829538dafd254994a0ef903fe9",
+          "core": "c2",
+          "interpretation": "周期的に起こる出血",
+          "gloss": "生理",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/7a/1",
+          "fingerprint": "b3727fe50e56d40b9966e3fb0fc1f7d8ea4c8f01f8c7b9c8d93d07a0222aae4f",
+          "core": "c1",
+          "interpretation": "変化の特徴で区切った年月",
+          "gloss": "時期",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/7b/1",
+          "fingerprint": "fe10444691ba360886e445643f86975508a0f3ab0412144824d98ab18075559c",
+          "core": "c1",
+          "interpretation": "地質年代を区分する単位",
+          "gloss": "紀",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/7c/1",
+          "fingerprint": "c3114297fd5a6d9363a45958b54394bb54f1e4112cd7b1b2f00f2d6503fd6a28",
+          "core": "c1",
+          "interpretation": "文化の特徴で区切った歴史",
+          "gloss": "時代",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/8a/1",
+          "fingerprint": "359729f58dfc2b83d14eea0756df4a9d350572aa5840fd53ae4500cf0ab97835",
+          "core": "c1",
+          "interpretation": "時間割の一つの枠",
+          "gloss": "時限",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/8b/1",
+          "fingerprint": "2ca0332d30d5382b3abf4771d0f7bdac5d3fddfa45cbe424e09ec2dc7628d36c",
+          "core": "c1",
+          "interpretation": "試合時間を分けた一区間",
+          "gloss": "ピリオド",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/—/1",
+          "fingerprint": "a29dfdb57905bb6a6160ef53f82fd78c616b2750893b10c8a26989fcea83e738",
+          "core": "c1",
+          "interpretation": "当時の様式を反映した",
+          "gloss": "時代物の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/over a period of",
+          "fingerprint": "76f07ce76575fd9f656af1226e2bb9b71e98f92cc09be76f7f5d555f02914f57",
+          "core": "c1",
+          "interpretation": "最初から最後までの長さ",
+          "gloss": "期間",
+          "status": "verified"
+        },
+        {
+          "key": "extra/for a short period",
+          "fingerprint": "c8468292a94c5a38b1115d536fce0e81fc7032aa3ed04e27b0ae2fb70182d8ab",
+          "core": "c1",
+          "interpretation": "限られた間だけ続くこと",
+          "gloss": "短期間",
+          "status": "verified"
+        },
+        {
+          "key": "extra/trial period",
+          "fingerprint": "1f12ec48ec0ba4c5cd46717017053b3c763ec366e8239c48c6b660bdce9b2c1e",
+          "core": "c1",
+          "interpretation": "試して使える時間の枠",
+          "gloss": "試用期間",
+          "status": "verified"
+        },
+        {
+          "key": "extra/period of time",
+          "fingerprint": "b5dd800d5d4803dd1d99a3f79eed2b89d9dc6cb42e4f15f0fae9ff9a1f6c01a3",
+          "core": "c1",
+          "interpretation": "ある状態が続くひとまとまり",
+          "gloss": "期間",
+          "status": "verified"
+        },
+        {
+          "key": "extra/period drama",
+          "fingerprint": "f108561bbd606a8381677e29c7f04e709337b8e838bb12656a8981be34ed2662",
+          "core": "c1",
+          "interpretation": "過去の時代を舞台にした",
+          "gloss": "時代劇の",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:303",
+      "headword": "across",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/across",
+        "https://www.merriam-webster.com/dictionary/across"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "一方から向こうへ",
+          "origin": {
+            "parts": [
+              {
+                "form": "アングロ仏語 an",
+                "meaning": "〜の上に"
+              },
+              {
+                "form": "cros",
+                "meaning": "十字"
+              }
+            ],
+            "meaning": "十字に交わって"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "道筋が交わる",
+          "origin": {
+            "parts": [
+              {
+                "form": "アングロ仏語 an",
+                "meaning": "〜の上に"
+              },
+              {
+                "form": "cros",
+                "meaning": "十字"
+              }
+            ],
+            "meaning": "十字に交わって"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/preposition/1a/1",
+          "fingerprint": "224e5c769e552732172f5ba79eb3f59c2a0587447b352957da8dd479983047bf",
+          "core": "c1",
+          "interpretation": "岸から反対の岸へ渡る",
+          "gloss": "〜を横切って",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/1b/1",
+          "fingerprint": "5cb82a0f1e27c210dc759bb621a6d71ef13e08503d7ef25f2a5d0075ca663ed6",
+          "core": "c1",
+          "interpretation": "道を挟んで反対側にある",
+          "gloss": "道の向かいに",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/2/1",
+          "fingerprint": "c35364e3873b4558ac0f3f08fb4306bf5392de1611a4c41026685a02f93cb314",
+          "core": "c1",
+          "interpretation": "一辺から別の辺まで通す",
+          "gloss": "横切って",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/3/1",
+          "fingerprint": "4a3133cd0ae6c38163a3018f01400e0b675fd904e038bc5d172fb5bd306560b2",
+          "core": "c2",
+          "interpretation": "探していない物と出会う",
+          "gloss": "偶然見つける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/4a/1",
+          "fingerprint": "2e231fd41bfd42e32462a0b385da2264680932068803db8be05caa451f98dfec",
+          "core": "c1",
+          "interpretation": "国の端から端まで広がる",
+          "gloss": "全国で",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/4b/1",
+          "fingerprint": "534d74ce252ccf78f01fe11194003c6cee9913fc2ab6af6d1cd56ae3e979a383",
+          "core": "c1",
+          "interpretation": "年齢区分の境を越えて比べる",
+          "gloss": "〜にまたがって",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/1/1",
+          "fingerprint": "e9c334a2e493663951603f9969c45a8f79cca76d495ef41dc60360d0fdda8dc7",
+          "core": "c1",
+          "interpretation": "端から端までの長さを測る",
+          "gloss": "幅が",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/2/1",
+          "fingerprint": "d77697a61655e1ad8024156fdc7c6858173849f304aec52b1fcfda274a487dfc",
+          "core": "c1",
+          "interpretation": "反対の岸へ移動させる",
+          "gloss": "向こう岸へ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/3/1",
+          "fingerprint": "7ae98282a09d38cda5983b592c5cc4bf77dbdd637b6539a6ae5be6778bcbdae6",
+          "core": "c1",
+          "interpretation": "考えを相手の理解まで届ける",
+          "gloss": "要点を伝える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/—/1",
+          "fingerprint": "1c0f39a57ecdb11fe004d2824e6ead7446d4b1c075a327dfe172cf9f7b3cf2d6",
+          "core": "c2",
+          "interpretation": "腕同士が交差する形を作る",
+          "gloss": "腕を交差させて",
+          "status": "verified"
+        },
+        {
+          "key": "extra/come across as",
+          "fingerprint": "19755cb214cdee1e79042cdae2afc8048aad6ad80dc9bfbde67cb56dd38dda3b",
+          "core": "c1",
+          "interpretation": "相手側にある印象が届く",
+          "gloss": "〜という印象を与える",
+          "status": "verified"
+        },
+        {
+          "key": "extra/run across",
+          "fingerprint": "af7ffc110d4d542236c4dc2485362e362b8d45e4fb8803cb4413bec7e629ad02",
+          "core": "c2",
+          "interpretation": "移動中に人と出くわす",
+          "gloss": "偶然出会う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/across from",
+          "fingerprint": "a6e4cf0055c32fd0ab43538612c5d9cd4758fedfff72951d82b803a1a4d27d8f",
+          "core": "c1",
+          "interpretation": "間を挟んで正面にいる",
+          "gloss": "〜の向かいに",
+          "status": "verified"
+        },
+        {
+          "key": "extra/across the board",
+          "fingerprint": "0efa9a3d96bfdf56bc50f0fddbf4e2474456e0e02ceb52203cd4f8ff5d5f39b1",
+          "core": "c1",
+          "interpretation": "対象の全範囲に一様に及ぶ",
+          "gloss": "一律に",
+          "status": "verified"
+        },
+        {
+          "key": "extra/put ... across",
+          "fingerprint": "7f456fd9580c431d21f1d448c71bd40aa1cfaefed423cb6d5c1f147341ffc101",
+          "core": "c1",
+          "interpretation": "考えを相手に分かる形で届ける",
+          "gloss": "分かりやすく伝える",
+          "status": "verified"
+        },
+        {
+          "key": "extra/come across（伝わる）",
+          "fingerprint": "369fe58dcc8a965f4cc5485f71bbc1c78cd8472fcd912a726044ed17c638b07f",
+          "core": "c1",
+          "interpretation": "媒体を越えて気持ちが届く",
+          "gloss": "伝わる",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

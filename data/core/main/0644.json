@@ -1,0 +1,786 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:644",
+      "headword": "strike",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/strike",
+        "https://www.merriam-webster.com/dictionary/strike"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "勢いよく当たる・打つ",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 strīcan",
+                "meaning": "なでる・こする"
+              }
+            ],
+            "meaning": "表面をこするように動く"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "ある方向へさっと進む",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 strīcan",
+                "meaning": "行く・進む"
+              }
+            ],
+            "meaning": "先へ進む"
+          },
+          "bridge": "勢いよく進み、何かに行き当たる。"
+        },
+        {
+          "id": "c3",
+          "image": "ひとなでして消す・下ろす",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 strīcan",
+                "meaning": "表面をなでて平らにする"
+              }
+            ],
+            "meaning": "なでてならす"
+          },
+          "bridge": "線で消す動きや帆を下ろす動きへ。"
+        },
+        {
+          "id": "c4",
+          "image": "仕事を止めて抗議する",
+          "origin": {
+            "parts": [
+              {
+                "form": "英語 strike",
+                "meaning": "作業を拒否する"
+              }
+            ],
+            "meaning": "集団で仕事を止める",
+            "detail": "要求を通すため集団で仕事を止める"
+          },
+          "bridge": "船員が抗議で帆を下ろしたことに由来する説も。"
+        },
+        {
+          "id": "c5",
+          "image": "一つの形に決める",
+          "origin": {
+            "parts": [
+              {
+                "form": "中英語 striken",
+                "meaning": "打つ・取り決める"
+              }
+            ],
+            "meaning": "合意に至る",
+            "detail": "合意などに至る"
+          },
+          "bridge": "条件や数値を一つにまとめる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "cd1aa6a5391c3ebb28f2a53926df252d49666e73a32f6dbcb488910979906910",
+          "core": "c2",
+          "interpretation": "新しい方向へ思い切って進む",
+          "gloss": "横切って進み出た",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2a/1",
+          "fingerprint": "4526a7ac7d81c1c859e3d62c4ba336b8b9c98846ffd3178c670e63e45f001e56",
+          "core": "c1",
+          "interpretation": "獲物へ一気に飛びつく",
+          "gloss": "飛びかかる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2b/1",
+          "fingerprint": "1407ef812caaa853787abd3731ece9c476edf51eacb94cdce19375941decad2c",
+          "core": "c1",
+          "interpretation": "災害が突然やってくる",
+          "gloss": "襲った",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2c/1",
+          "fingerprint": "af8f527aa37710969b5e43660ebe5d3b6bfa62e5a34cf2b6ca471533f06819ba",
+          "core": "c1",
+          "interpretation": "大切な部分に直接打撃を与える",
+          "gloss": "根幹を脅かす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3/1",
+          "fingerprint": "3b724f5af9a45f9cb29e900fb12e41b0004332d047851de7a01f3e5d24828153",
+          "core": "c1",
+          "interpretation": "勢いよく互いにぶつかる",
+          "gloss": "衝突した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/4/1",
+          "fingerprint": "db9a599d455419cdbf714900a7faf028fb520c81b47d086f5498afd7dc97b48e",
+          "core": "c3",
+          "interpretation": "発言を記録から消すよう求める",
+          "gloss": "証言の削除を求める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/5/1",
+          "fingerprint": "ce2ddfff345555d578593613f105902f4ca6e715648712a5449359df4ac913f9",
+          "core": "c3",
+          "interpretation": "旗を下げて降伏を示す",
+          "gloss": "旗を降ろす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/6a/1",
+          "fingerprint": "f54548735e548ed539609874d97b839bec9f3211e873929120218a1e5cdc4e3b",
+          "core": "c1",
+          "interpretation": "鐘の音がその時刻を知らせる",
+          "gloss": "真夜中を告げる鐘が鳴った",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/6b/1",
+          "fingerprint": "404b63f529a5e9352734df97124403ed0d15e998f5b8a78aece0d35478c0c145",
+          "core": "c1",
+          "interpretation": "鐘を打って時刻を知らせる",
+          "gloss": "時を打つ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/7/1",
+          "fingerprint": "0a684ca3b89a52639725482d2c5a96b85174205bf4b512bbf6b48976abf974f9",
+          "core": "c1",
+          "interpretation": "冷たさが覆いを突き抜ける",
+          "gloss": "しみ通った",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/8a/1",
+          "fingerprint": "4359ce6b576227faed7744e13db4684462e85950001625bc39cc5b9e1bef5871",
+          "core": "c1",
+          "interpretation": "相手に最初の一撃を加える",
+          "gloss": "攻撃を仕掛ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/8b/1",
+          "fingerprint": "33ebbd6fff63604127f128cb6947d05d685ad8edf70244c43ce3f4777cf118be",
+          "core": "c1",
+          "interpretation": "空から目標に打撃を与える",
+          "gloss": "空襲した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/9/1",
+          "fingerprint": "54896cfbae67438faed3d37dcb2c720bde396ce772e27a0be5314ec22d2efbc6",
+          "core": "c1",
+          "interpretation": "こすった勢いで発火する",
+          "gloss": "火がつく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/10/1",
+          "fingerprint": "da35ecb63717579922b20876baee12d8247bc48159607a309c8bb7e18d6776f8",
+          "core": "c2",
+          "interpretation": "考えを巡らせて解決策に行き当たる",
+          "gloss": "思いついた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/11a/1",
+          "fingerprint": "7433b4229cdbff875aa41ebf911a4eefc6250a4eea109c03629bdaa5edbf642d",
+          "core": "c1",
+          "interpretation": "竿をさっと引いて針を掛ける",
+          "gloss": "合わせた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/11b/1",
+          "fingerprint": "312756166d57859d6eff01e58026d00d24ff3828cd5bcd84c5932d35b2151e08",
+          "core": "c1",
+          "interpretation": "餌に勢いよく飛びつく",
+          "gloss": "食いついた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/12/1",
+          "fingerprint": "9d65dec61e92e2f0421bb4574e5f28e91b62dce0e79ae5afa09e63a65d081fcf",
+          "core": "c2",
+          "interpretation": "炎が外へ勢いよく伸びる",
+          "gloss": "噴き出した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/13a/1",
+          "fingerprint": "7b561ebff3d817eff0c7a58e7d8e22b715285bc397ec2121a91ec7c20d2a09e1",
+          "core": "c2",
+          "interpretation": "挿した枝が土に根を伸ばす",
+          "gloss": "根付いた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/13b/1",
+          "fingerprint": "9a7bfc0a6424053e5663534239adb6eda9e21871809581f8a5c01a2a024b693d",
+          "core": "c2",
+          "interpretation": "種から芽が伸び始める",
+          "gloss": "芽を出した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/14/1",
+          "fingerprint": "82bda75346a25e5888082c1e2acb6096ecb5ed9103c5ab91bc5d4ae10e03773d",
+          "core": "c1",
+          "interpretation": "強い印象が心の奥まで届く",
+          "gloss": "最も心を打った",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/15/1",
+          "fingerprint": "b68a3d0e3e039c9ce6b05775e0c46cb91bfb0f0fdbd939625e0e9522eec39155",
+          "core": "c4",
+          "interpretation": "要求を通すため仕事を止める",
+          "gloss": "ストを決行する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/16/1",
+          "fingerprint": "12ff521b0df39e47fe7442a12410ba0ea995f95fa2f22b8d06c13c320f82238c",
+          "core": "c2",
+          "interpretation": "自分の道へ踏み出す",
+          "gloss": "独立して歩み出た",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/17/1",
+          "fingerprint": "33d5daa88a780ed41d61b9cb00e4607ade23ab25ac083f2e5c7c03671137d783",
+          "core": "c2",
+          "interpretation": "進行中の話に横から入る",
+          "gloss": "割って入った",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/18/1",
+          "fingerprint": "3c7e512d4fd41282fda0080ea274b5cf4077eaf3b086ede9b5b3ad9e584be927",
+          "core": "c2",
+          "interpretation": "目標に向かって力を尽くす",
+          "gloss": "懸命に目指した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "ace0f01bd4cf62b2bd7954af16ebe754e3150522ce24067718ea89fb622231b3",
+          "core": "c1",
+          "interpretation": "振り下ろした物が当たる",
+          "gloss": "打った",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "7524b59b368b078007d71d323058d6924356baa9b8d4eb5cc29322a28dbb3566",
+          "core": "c1",
+          "interpretation": "一気に力を加えて手から離す",
+          "gloss": "吹き飛ばした",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1c/1",
+          "fingerprint": "1b0532987a9ac27fd2867672e89677e48b6679a753614fbfaf1e24890565849a",
+          "core": "c1",
+          "interpretation": "獲物を狙って急襲する",
+          "gloss": "襲いかかった",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1d/1",
+          "fingerprint": "996f482b62ea66fd2b09ab9ae0507119dfa925760d57d04e2f15c73c3685fde0",
+          "core": "c1",
+          "interpretation": "勢いを込めて相手を打つ",
+          "gloss": "一撃を加えた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1e/1",
+          "fingerprint": "db86032810bb5f83ff2ea9fc7ebbc3de062198fec81848ce52321ab2fdb85dbe",
+          "core": "c1",
+          "interpretation": "衝撃で火花を生じさせる",
+          "gloss": "火花を散らした",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1f/1",
+          "fingerprint": "a1d8b64b3f0f0cfb55735bfd9cf06d3078426787f3d81341cf7fff26ffb8f8c8",
+          "core": "c1",
+          "interpretation": "一撃で一部を切り離す",
+          "gloss": "たたき落とした",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "5d3cd6b985bdb1ebe83efa95f82dca3675a9b73b6a95a7ac8c5e90fe23bfe569",
+          "core": "c3",
+          "interpretation": "掲げていた旗を下げる",
+          "gloss": "旗を降ろした",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "07e74dd53a5b69bdd851089c9f841d5d84d68a4e125b55cc8eca615c13aad6fb",
+          "core": "c3",
+          "interpretation": "組み立てた装置を解いて片付ける",
+          "gloss": "舞台装置を撤去した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2c/1",
+          "fingerprint": "f545591894843df693dc7c709b7c6ce9c0a3a46ec1a635ad0169eabf23981f95",
+          "core": "c3",
+          "interpretation": "張った天幕を畳んで立ち去る",
+          "gloss": "野営地を引き払った",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "640d00aef0fea1f599bcc7525cbefed1a5694ed7e2584a96d89a2ed96b68c2cb",
+          "core": "c1",
+          "interpretation": "病気が突然人を見舞う",
+          "gloss": "襲った",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4a/1",
+          "fingerprint": "15418d203310d4edaaf34383b2113e63ca2ababc3d4177e4bb90e82736ff735c",
+          "core": "c1",
+          "interpretation": "両軍がぶつかり合う",
+          "gloss": "戦われた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4b/1",
+          "fingerprint": "02a1eb621821beb7b9292c0cbbc469a6c912f8e774f0bc5da12f9f14609bab81",
+          "core": "c1",
+          "interpretation": "標的に爆撃を加える",
+          "gloss": "攻撃した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5/1",
+          "fingerprint": "101819f0601ef99dd0c844c7247a9b2fecd4a7bb47f4f55a0986412b8a3b042f",
+          "core": "c3",
+          "interpretation": "記載された項目を消す",
+          "gloss": "削除する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6a/1",
+          "fingerprint": "82557f304168d3e592b94f1df77a30747e0befb950819091a193b7d052140379",
+          "core": "c1",
+          "interpretation": "冷気が体を鋭く刺激する",
+          "gloss": "刺すように感じられた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6b/1",
+          "fingerprint": "c6ea26eaf8327b56788305ee11f4a5cf03dba3e2e08d6512c9fcce0837462141",
+          "core": "c1",
+          "interpretation": "勢いをつけて深く突き刺す",
+          "gloss": "打ち込んだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6c/1",
+          "fingerprint": "f8463db9f3429578b84bd644a814e2f9d96a6ddec606421b3dceef4916ca1e07",
+          "core": "c2",
+          "interpretation": "接した所から根を出す",
+          "gloss": "根を伸ばした",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/7a/1",
+          "fingerprint": "61928dc9212855a6dfe1751edf940f95cf6660f225fecc52ee0d15a82a3694a7",
+          "core": "c3",
+          "interpretation": "表面をなでて余分な分を落とす",
+          "gloss": "すり切りにした",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/8/1",
+          "fingerprint": "d8c6c6fe6affe429334e950b3bc98a674e97acf6ca283d34a64080d3d10e1e61",
+          "core": "c1",
+          "interpretation": "鐘の打数で時刻を伝える",
+          "gloss": "六時を告げた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/9a(1)/1",
+          "fingerprint": "a93a6f0baa8d7d3ff0a0000e063709743547168ab41880150faf30489634cd25",
+          "core": "c1",
+          "interpretation": "動いた体の一部を硬い物に当てる",
+          "gloss": "ぶつけた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/9a(2)/1",
+          "fingerprint": "20ab4e43cbc661389499f8f1e304050684ffb337cf8561309c10b418c9978a6b",
+          "core": "c1",
+          "interpretation": "手を合わせて合意の印にする",
+          "gloss": "握手した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/9a(3)/1",
+          "fingerprint": "f6613bf64e55db16dd86b804f0895ccfe09d97d64bc2ac8c54b57f9d9b6fc6e6",
+          "core": "c2",
+          "interpretation": "手を目標へ素早く伸ばす",
+          "gloss": "さっと差し出した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/9b/1",
+          "fingerprint": "88922f361c005a24bda28ac4d38518339eb6c9e1835e497985ad91059e54c33c",
+          "core": "c1",
+          "interpretation": "進む船が障害物にぶつかる",
+          "gloss": "衝突した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/9c/1",
+          "fingerprint": "3954e5b2e46ce28bdf88098a84bc783df49fde9a90d5777610678c98e5bddbd3",
+          "core": "c1",
+          "interpretation": "光が対象の表面に届く",
+          "gloss": "照らした",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/9d/1",
+          "fingerprint": "1f7f9db627ce696479083cf455d690e6765b9136783aa854e3da35db5db39717",
+          "core": "c1",
+          "interpretation": "音がふいに耳へ届く",
+          "gloss": "耳に入った",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/10a/1",
+          "fingerprint": "d02f616ef1e6e415af8faad2a5163cc5507d36b22e2d5e2c6a1c9663aa964c9e",
+          "core": "c1",
+          "interpretation": "予想外の印象を強く受ける",
+          "gloss": "驚かされた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/10b/1",
+          "fingerprint": "61e018e81bce5e7963a6f17d7df6e79b1c53944888fb7934fddcb8e038b84a24",
+          "core": "c1",
+          "interpretation": "衝撃で心に恐怖を生む",
+          "gloss": "恐怖を抱かせた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/10c/1",
+          "fingerprint": "bd2e1a09e270faf6948636a3c79f88c90550055193e1fe5e541fc31717f61d95",
+          "core": "c1",
+          "interpretation": "衝撃で言葉が出なくなる",
+          "gloss": "言葉を失わせた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/11a/1",
+          "fingerprint": "23c9585ddcc0fb56c6b79ee77a4eff1c84407bf6aee2b87a54bb96bc84e0d4d3",
+          "core": "c1",
+          "interpretation": "金属に型を打ちつけて形を作る",
+          "gloss": "硬貨を打ち出した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/11b(1)/1",
+          "fingerprint": "03f8ec96b60e1c7d294429fd3dbdb050c232e75ef1aeeea2f26eba36f2fb6567",
+          "core": "c1",
+          "interpretation": "硬い物を打ち合わせて火を出す",
+          "gloss": "火花を起こした",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/11b(2)/1",
+          "fingerprint": "84f16c9df532c45a8779b026ab19fd89e947c957cf52d032af014410c7dbb425",
+          "core": "c1",
+          "interpretation": "摩擦で火を起こす",
+          "gloss": "マッチをすった",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/12/1",
+          "fingerprint": "51540c7cd8cbb6c6b0abdeb56ad145273127e9373d0e30e3dd91f4eb8756fcb5",
+          "core": "c5",
+          "interpretation": "交渉を一つの合意にまとめる",
+          "gloss": "契約を結んだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/13a/1",
+          "fingerprint": "731048fccac1d8a4dae9045a7336747932e398c135c8d53e0d7e8eed1845bf20",
+          "core": "c1",
+          "interpretation": "鍵盤を同時に打って音を出す",
+          "gloss": "和音を鳴らした",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/13b/1",
+          "fingerprint": "ec39ccd38dc3e72827be94071f27fe08105b559ef362ccf0ffa82c5eb8121ee8",
+          "core": "c1",
+          "interpretation": "言葉で特定の雰囲気を響かせる",
+          "gloss": "希望を感じさせた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/14a/1",
+          "fingerprint": "6892444b082dfef4d0095523be9346e6f4b239c2984bea83745555bb9a349123",
+          "core": "c1",
+          "interpretation": "糸を引いて針を食い込ませる",
+          "gloss": "魚を針に掛けた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/14b/1",
+          "fingerprint": "a8502b08d0d6bd6dfd32b40a1b8038483457c82eed8c9341b6b0f6d90f056c68",
+          "core": "c1",
+          "interpretation": "狙った餌に飛びつく",
+          "gloss": "食いついた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/15a/1",
+          "fingerprint": "e68c30aba397f9592f35e5fac66c2ea2cbd75ff05537aaa05c64e9071dd87a40",
+          "core": "c1",
+          "interpretation": "考えが突然心に浮かぶ",
+          "gloss": "ふと思い当たった",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/15b/1",
+          "fingerprint": "81310784346936d6a0c8f31875d0b9154ba8b1c1aea9585e87e95d8a268ad0e4",
+          "core": "c1",
+          "interpretation": "ある印象を相手に与える",
+          "gloss": "妙に思われる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/16/1",
+          "fingerprint": "11179f8d90d1eb62ed1c223d6eabedf7556a3181f73af4e3585943a1df5a238b",
+          "core": "c1",
+          "interpretation": "災いを突然降りかからせる",
+          "gloss": "呪いをかけた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/17/1",
+          "fingerprint": "f73f001b42a8e931ff86b325caabcb7803f3b32b23485aba0af3acf8ca6bb66e",
+          "core": "c5",
+          "interpretation": "差し引いて金額を確定する",
+          "gloss": "残高を算出した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/18a/1",
+          "fingerprint": "187c71880f3957cbd76b1ce980fc0590f9d734bcb58d63d355e5b1fe3b5f9a86",
+          "core": "c2",
+          "interpretation": "進んだ先で別の道に行き当たる",
+          "gloss": "大通りに出た",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/18b/1",
+          "fingerprint": "adca9a64d4386a9508f0a13d4a9f0bbd96a8647a3c23df78e099d936e5f3fbc6",
+          "core": "c2",
+          "interpretation": "掘り進んだ先で資源を見つける",
+          "gloss": "掘り当てた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/19/1",
+          "fingerprint": "7f0cf755ae643d3024d8f840dc28744fec116611ca6bfcecd32e32dc515d5430",
+          "core": "c4",
+          "interpretation": "特定の雇い主に対し労働を止める",
+          "gloss": "ストを仕掛けた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/20/1",
+          "fingerprint": "2bd0c5f852d7e54dc63f69ed86ccfc7c056d5b08e1c3c1d749c25a791afb0cc5",
+          "core": "c5",
+          "interpretation": "見せたい姿勢をぴたりと取る",
+          "gloss": "ポーズを決めた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/21a/1",
+          "fingerprint": "1db09ade310a83b5b78596b6903cd1b6975b01516e6167eb77ebe0b3a94813b9",
+          "core": "c2",
+          "interpretation": "根を出させるため枝を挿す",
+          "gloss": "挿し木にした",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/21b/1",
+          "fingerprint": "e1485130f0ebd40b65018fc131512551367b2db29fcbe40a431633dcd64b0bdf",
+          "core": "c2",
+          "interpretation": "枝に根を出させて株を増やす",
+          "gloss": "挿し木で育てた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/22/1",
+          "fingerprint": "eb5a224ea882881c91049a797097a26e6be2dd376200a2662d5a21627c111236",
+          "core": "c2",
+          "interpretation": "進んだ先で目的の道に達する",
+          "gloss": "道に出た",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "4750b4f76595c0d1f854ea79bd0b9231b6ee779c1c13bc14c13236463b81c50b",
+          "core": "c1",
+          "interpretation": "雷が地上に落ちる一撃",
+          "gloss": "落雷",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3a/1",
+          "fingerprint": "d4698c2aa2507b82da1e7931c3ee9859f7e84b08c6eddc6e9fbc205ddec70c72",
+          "core": "c4",
+          "interpretation": "要求のため集団で仕事を止めること",
+          "gloss": "ストライキ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3b/1",
+          "fingerprint": "3182dc21daab69a9ea891761987e95f056b6591d44c1423ff8165b5285a40cda",
+          "core": "c4",
+          "interpretation": "授業に出ず集団で抗議すること",
+          "gloss": "同盟休校",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/5a/1",
+          "fingerprint": "4bf540cd1cff282fe30259d5a500b146f71c0cb56899eaca79ed41d3b974b3d0",
+          "core": "c1",
+          "interpretation": "針を掛けるための素早い引き",
+          "gloss": "合わせ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/5b/1",
+          "fingerprint": "879b67ab7d9f80acfa1365350b34893c29be44e6ab5cd555b4581bb970855526",
+          "core": "c1",
+          "interpretation": "魚が餌に食いついた衝撃",
+          "gloss": "魚の当たり",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/6/1",
+          "fingerprint": "229c90811a1a1d5db350c044d33bd8dac27f1c4a8eb07bcda96f16f8794627c5",
+          "core": "c2",
+          "interpretation": "掘り進んで金に行き当たること",
+          "gloss": "金の発見",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/7a/1",
+          "fingerprint": "4c0edbaf913881e4e1c535c0e93ba5aef59b3f0ab68a5a26521dda9cdf55db1a",
+          "core": "c1",
+          "interpretation": "打者に不利な判定の一つ",
+          "gloss": "ストライク",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/7b/1",
+          "fingerprint": "4f335734c93dbe88e5b09fdc5ba6e76344cf5fe8e49d50567b3a7c206442507f",
+          "core": "c1",
+          "interpretation": "狙った所にぴたりと届く球",
+          "gloss": "正確な送球",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/8/1",
+          "fingerprint": "30525ee10e52c2a21cd19d05f4adbd4878930c8ca72f6f82313267b7c6cbb77b",
+          "core": "c1",
+          "interpretation": "評価を下げる一つの打撃",
+          "gloss": "不利な材料",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/9/1",
+          "fingerprint": "808b026a75d322b74ddfd0bc7ab04b9120b1f76610e6fa6bf0e807ec6deb9414",
+          "core": "c1",
+          "interpretation": "一投で全てのピンを倒すこと",
+          "gloss": "ストライク",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/12a/1",
+          "fingerprint": "311334839c869527b0cbc0309e98cf83659ddc1a988a86857113b66faa25173f",
+          "core": "c1",
+          "interpretation": "上空から標的を襲う攻撃",
+          "gloss": "空爆",
+          "status": "verified"
+        },
+        {
+          "key": "extra/strike a balance between",
+          "fingerprint": "4860bd61f1800b01f78e1356e76066032cbb3176eebb0a7eb697485046a5e5d9",
+          "core": "c5",
+          "interpretation": "両方を満たす配分を見つける",
+          "gloss": "釣り合いを取る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/strike up",
+          "fingerprint": "89367a5df3f99557d23c9894a3447a7223542bb5b9d4886119361bd3943c7c99",
+          "core": "c2",
+          "interpretation": "その場で話に入っていく",
+          "gloss": "会話を始めた",
+          "status": "verified"
+        },
+        {
+          "key": "extra/strike a chord",
+          "fingerprint": "366a06069a2860aa6e10e8e4d0aea376a004bf351babd2c3a6bbd03670a282a7",
+          "core": "c1",
+          "interpretation": "心の弦に触れて共感を呼ぶ",
+          "gloss": "心に響いた",
+          "status": "verified"
+        },
+        {
+          "key": "extra/strike out",
+          "fingerprint": "a2787c6927703179e6480cf373dbaad912ed5c10626d84f2d934e8a74478c028",
+          "core": "c1",
+          "interpretation": "三つ目のストライクで打者を退ける",
+          "gloss": "三振に取った",
+          "status": "verified"
+        },
+        {
+          "key": "extra/strike back",
+          "fingerprint": "0d4bd868ffcec41cf25bb5f57cfe0e03ea13e345edfc6cf615b64136af06c512",
+          "core": "c1",
+          "interpretation": "受けた攻撃に打撃を返す",
+          "gloss": "反撃した",
+          "status": "verified"
+        },
+        {
+          "key": "extra/strike while the iron is hot",
+          "fingerprint": "4a26425a17056da5df7cccaf3c8a2198edc9f1ec2c3962e5231079b6914210fc",
+          "core": "c1",
+          "interpretation": "鉄が打てるうちに行動に移す",
+          "gloss": "好機を逃さず動く",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

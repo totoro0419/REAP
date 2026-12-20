@@ -1,0 +1,747 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:2241",
+      "headword": "dairy",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/dairy",
+        "https://www.merriam-webster.com/dictionary/dairy"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "乳を扱う場と産物",
+          "origin": {
+            "parts": [
+              {
+                "form": "中英語 daie",
+                "meaning": "乳を扱う女性"
+              },
+              {
+                "form": "-erie",
+                "meaning": "場所、仕事"
+              }
+            ],
+            "meaning": "乳を扱う仕事場"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "2840ba91e9de23e7df6a339387864c0ece083e14ab34e7d7d157699036eac37b",
+          "core": "c1",
+          "interpretation": "牛乳を冷やして保管する部屋",
+          "gloss": "牛乳貯蔵室",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "5b9f0e733785ad681a20a7909d79f3d70d4c72b9c8e5122df5f96f89c8d430c5",
+          "core": "c1",
+          "interpretation": "乳を得て出荷する事業",
+          "gloss": "酪農部門",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "552afbf1df730b152c3409b8c833e9be1daf2bcec52fd8b1dee0de09472bb8a6",
+          "core": "c1",
+          "interpretation": "乳を生産する家畜を飼う農場",
+          "gloss": "酪農場",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "cfdb4ee338e13a9eb3c3a9c30749dba732d4dccd6ddec2e14a1d0c96be2256ff",
+          "core": "c1",
+          "interpretation": "牛乳を処理して届ける業者",
+          "gloss": "牛乳販売店",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "1bff823ad72b9dfda519afded7cd59502a9a6cb8ce7470a9fd9b5a564c7d0d5b",
+          "core": "c1",
+          "interpretation": "動物の乳から作ったもの",
+          "gloss": "牛乳や乳製品",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4.also/1",
+          "fingerprint": "585de410acdf111f65cec29924d2b7227c09781a3006e74671cd4a860cff5c91",
+          "core": "c1",
+          "interpretation": "乳を原料として含む食品",
+          "gloss": "乳製品",
+          "status": "verified"
+        },
+        {
+          "key": "extra/dairy products",
+          "fingerprint": "8411d85af1c0c001afb36d4736a2e8d9e0c0beb8eff6ab5d0b49c936631ba613",
+          "core": "c1",
+          "interpretation": "乳から作られた",
+          "gloss": "乳製品の",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:2242",
+      "headword": "stray",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/stray",
+        "https://www.merriam-webster.com/dictionary/stray"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "本来の所を離れる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古仏語 estraier",
+                "meaning": "さまよう"
+              }
+            ],
+            "meaning": "決まった所を離れて歩く"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "0b9a3c59137e44f3043e017f8d0940e55644648f6f05ae80e611cbf352c8b8f1",
+          "core": "c1",
+          "interpretation": "飼い主のもとを離れた動物",
+          "gloss": "野良猫",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "2d52a1cf30accf3d0b893de27d02edeb7283eca110c2427a857555db1a794835",
+          "core": "c1",
+          "interpretation": "一行から外れてしまった人",
+          "gloss": "はぐれた人",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/a/1",
+          "fingerprint": "7cf8c4d4988d20ee51f6ef591cafc595eaa933a199c1f3f89bcf63d5422a760f",
+          "core": "c1",
+          "interpretation": "まとまりから離れて行く",
+          "gloss": "はぐれる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/b/1",
+          "fingerprint": "1a294de5f56e67845bce03ceb24452242dc5e16fc6bbc5df6c5c098b37e8162d",
+          "core": "c1",
+          "interpretation": "決まった道を取らず歩く",
+          "gloss": "ぶらつく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/c/1",
+          "fingerprint": "adbd9ccc341ede3bd2d90c7f7403a67c05440a7f8e8f58d477fec121cd1e085e",
+          "core": "c1",
+          "interpretation": "道が曲がりながら続く",
+          "gloss": "縫うように延びる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/d/1",
+          "fingerprint": "0de0bb869d15b9fc50122e56365f820d03be93833b7032c9607a39388e1cea2e",
+          "core": "c1",
+          "interpretation": "視線が意図せず横に移る",
+          "gloss": "ふと目が行く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/e/1",
+          "fingerprint": "78e5e1cd310bb55aadd55417bf1bb75f5e767454343b235634d3d3c4b8d0726d",
+          "core": "c1",
+          "interpretation": "話が中心からずれる",
+          "gloss": "脱線する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/f/1",
+          "fingerprint": "833b7993dceafbe5896b067dabbd4c825cc09f24bc34cce39c07725571c293d8",
+          "core": "c1",
+          "interpretation": "決められた道を離れる",
+          "gloss": "道を外れる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/g/1",
+          "fingerprint": "5bc151fef0585e87affaf81abaf417705c5d870fda89b314a5ac1361f4d9a504",
+          "core": "c1",
+          "interpretation": "正しい生き方を踏み外す",
+          "gloss": "過ちを犯す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/1/1",
+          "fingerprint": "a0c90399d991491e6da5cbe99426b4f6d6634b7542794f7ff167dba9569fdb98",
+          "core": "c1",
+          "interpretation": "狙った方向をそれて飛んできた",
+          "gloss": "それた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/2/1",
+          "fingerprint": "9d5c51247cf747cf9ea4ffc0536570bd2391dc0f564b1047d3ed72e89d67c0c6",
+          "core": "c1",
+          "interpretation": "群れから外れたようにまばらな",
+          "gloss": "ぽつぽつ降る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/3/1",
+          "fingerprint": "d8659678e84439d9d482cd384b549ca11ca17cebf6a683ba454fe6486103d2a3",
+          "core": "c1",
+          "interpretation": "本来の経路から外れて入る光",
+          "gloss": "迷光",
+          "status": "verified"
+        },
+        {
+          "key": "extra/one's mind strays",
+          "fingerprint": "d7b312bd410d2b9361235b90bd1d8c896cc376fadfa19b96532c8d04425873c2",
+          "core": "c1",
+          "interpretation": "注意が目の前から別のことに移る",
+          "gloss": "心がそれる",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:2243",
+      "headword": "dormant",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/dormant",
+        "https://www.merriam-webster.com/dictionary/dormant"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "眠ったように潜む",
+          "origin": {
+            "parts": [
+              {
+                "form": "フランス語 dormir",
+                "meaning": "眠る"
+              },
+              {
+                "form": "-ant",
+                "meaning": "～している"
+              }
+            ],
+            "meaning": "眠っている"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/2a/1",
+          "fingerprint": "83737b0d8a6d82e1aa9509c2ba21adea2e748a8cc948ad87c8b6e3b61ce8a15d",
+          "core": "c1",
+          "interpretation": "再開し得るが今は噴火しない",
+          "gloss": "休眠中の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2b/1",
+          "fingerprint": "f571fe4b1a5421fb6d4db4f322129e81db01c08e34bfb73eaf44cf33045d228b",
+          "core": "c1",
+          "interpretation": "権限はあるが行使されていない",
+          "gloss": "使われていない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3a/1",
+          "fingerprint": "056759885111e51e1d781579b3775d664c6645f7665cd626c388fd3ead6a9101",
+          "core": "c1",
+          "interpretation": "まだ人々の活動が始まっていない",
+          "gloss": "寝静まった",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3b/1",
+          "fingerprint": "82befcb3f85e60a21d87f94a4de7594a061ca198021b90e84fbc8441aface6c6",
+          "core": "c1",
+          "interpretation": "働くはずの力が眠ったままの",
+          "gloss": "働かない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3c(1)/1",
+          "fingerprint": "94ad50e4d78f93cc922f0572aa0e72ae9e886e45ee7785e5cc01711c791ea04f",
+          "core": "c1",
+          "interpretation": "厳しい環境で活動を抑えている",
+          "gloss": "休眠した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3c(2)/1",
+          "fingerprint": "ede815c8db941556c16f74450e3e3498fe2c415517812552e7e9a86b41a5be81",
+          "core": "c1",
+          "interpretation": "成長の時を待って止まっている",
+          "gloss": "休眠中の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4/1",
+          "fingerprint": "6afeb4146c14e0915d84288786b1eeb00ea357c6c76c9d8c4e58c1e8d9dfc452",
+          "core": "c1",
+          "interpretation": "樹木が成長を休む時期の",
+          "gloss": "休眠期の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/lie dormant",
+          "fingerprint": "0891acfbc8c64f4d82c5e91cab37f8bda4b0840bd3d29cd1d2bc9484d43af757",
+          "core": "c1",
+          "interpretation": "発揮される機会を待って内にある",
+          "gloss": "潜在する",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:2244",
+      "headword": "comprehensive",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/comprehensive",
+        "https://www.merriam-webster.com/dictionary/comprehensive"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "全体を一つに捉える",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 com-",
+                "meaning": "一緒に"
+              },
+              {
+                "form": "prehendere",
+                "meaning": "つかむ"
+              },
+              {
+                "form": "-ive",
+                "meaning": "性質を持つ"
+              }
+            ],
+            "meaning": "まとめてつかむ"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1/1",
+          "fingerprint": "dd9eefe5590c4bb324434bbcbbb425673b44ee6640f84dcd688189e6bc75b8aa",
+          "core": "c1",
+          "interpretation": "幅広い時代を漏らさず含む",
+          "gloss": "包括的な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "d2ffd0fdd15e003c7ec0ac6010525d907558a60019da9b24f87ed38838007f10",
+          "core": "c1",
+          "interpretation": "各分野のつながりまで見渡せる",
+          "gloss": "総合的な",
+          "status": "verified"
+        },
+        {
+          "key": "extra/comprehensive school",
+          "fingerprint": "5c029efe98d56fe3efbc746ae2b2a3f0b27991fa6cf0a15e4d35303e5698ba27",
+          "core": "c1",
+          "interpretation": "学力で選別せず幅広く生徒を受け入れる",
+          "gloss": "総合制の",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:2245",
+      "headword": "edible",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/edible",
+        "https://www.merriam-webster.com/dictionary/edible"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "食べてよいもの",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 edere",
+                "meaning": "食べる"
+              },
+              {
+                "form": "-ibilis",
+                "meaning": "できる"
+              }
+            ],
+            "meaning": "食べられる"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/—/1",
+          "fingerprint": "cd8bae4d2f1823b8346c3673312186116a88c28f1b4ff6c34bee7dd6cb25c98f",
+          "core": "c1",
+          "interpretation": "味は別として口に入れてもよい",
+          "gloss": "食用になる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "911950fc33e87741fc8398ebe3465a7300cd3382100e4dd2a8a8833e2a53003a",
+          "core": "c1",
+          "interpretation": "食べるために持っていく物",
+          "gloss": "食料",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "a490ef35344369e885e3496b29b5567ec15d8d4b3621bdbc21c0860c15aeec8f",
+          "core": "c1",
+          "interpretation": "特定の成分を食品に入れたものを指す語",
+          "gloss": "THC含有食品",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:2246",
+      "headword": "perishable",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/perishable",
+        "https://www.merriam-webster.com/dictionary/perishable"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "長持ちしない",
+          "origin": {
+            "parts": [
+              {
+                "form": "perish",
+                "meaning": "滅びる、傷む"
+              },
+              {
+                "form": "-able",
+                "meaning": "し得る"
+              }
+            ],
+            "meaning": "傷みやすい"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/—/1",
+          "fingerprint": "f94e46726e383dbf5b4acb563c77d6c7b5542b3824ed0386babde0d50e60cfd9",
+          "core": "c1",
+          "interpretation": "短い時間で鮮度が失われる",
+          "gloss": "腐りやすい",
+          "status": "verified"
+        },
+        {
+          "key": "extra/perishables（名詞）",
+          "fingerprint": "05e24b2a02bd3aa07ac037896ed110ec459dc3f8989c7396d6d0139789fffe82",
+          "core": "c1",
+          "interpretation": "品質が落ちやすく保冷を要する食品",
+          "gloss": "生鮮品",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:2247",
+      "headword": "naive",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/naive",
+        "https://www.merriam-webster.com/dictionary/naive"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "手を加えない素朴さ",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 nativus",
+                "meaning": "生まれつきの"
+              }
+            ],
+            "meaning": "生まれたままの"
+          },
+          "bridge": "飾りのなさが長所にも、経験不足が弱点にもなる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1/1",
+          "fingerprint": "4c1b2ca746c01abbcd57383756c3a05361bb65d5429a28924e8d74c11b3fc198",
+          "core": "c1",
+          "interpretation": "計算や気取りが混じらない",
+          "gloss": "無邪気な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a/1",
+          "fingerprint": "e2b6d8f388c7e0d72013abbec5a8b72ab11ce9af61bb3ca76a6449c7696f3013",
+          "core": "c1",
+          "interpretation": "現実に即した経験が足りない",
+          "gloss": "考えの甘い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a.especially/1",
+          "fingerprint": "c9c4eb719c5a8e00302b2355ae042d66ccf051d1108942c5086a0ffb50ae72d4",
+          "core": "c1",
+          "interpretation": "疑うことを知らないほど素直な",
+          "gloss": "だまされやすい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2b/1",
+          "fingerprint": "4ed668d28ed618188587bd86b3feb0954df7bf9a8257403b52eab0d575830ea0",
+          "core": "c1",
+          "interpretation": "前もって経験したことがない",
+          "gloss": "未経験の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3a/1",
+          "fingerprint": "126ebfcc28a5d316094d1149c0a3cd0203a9ff5fa6b8643b8491509d27f9e063",
+          "core": "c1",
+          "interpretation": "正規の美術教育に頼らず描く",
+          "gloss": "素朴派の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3b/1",
+          "fingerprint": "ae90f72580b4ffb5e99c1c41765e5cd460caecc32b939cd39d075f2f1198ea12",
+          "core": "c1",
+          "interpretation": "技巧を感じさせない素直な",
+          "gloss": "素朴な",
+          "status": "verified"
+        },
+        {
+          "key": "extra/it is naive to assume",
+          "fingerprint": "0eafd34b843cc2638aa0de6544512d46686e4e047a9eb85a1a3d13e73cad8f14",
+          "core": "c1",
+          "interpretation": "現実の複雑さを見落としている",
+          "gloss": "楽観的すぎる",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:2248",
+      "headword": "zealous",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/zealous",
+        "https://www.merriam-webster.com/dictionary/zealous"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "信じることに熱を注ぐ",
+          "origin": {
+            "parts": [
+              {
+                "form": "zeal",
+                "meaning": "熱意"
+              },
+              {
+                "form": "-ous",
+                "meaning": "～に満ちた"
+              }
+            ],
+            "meaning": "熱意にあふれる"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/—/1",
+          "fingerprint": "011e7211de9c25bed58fcb45744caed6146d056ec2c98299e097758d59624845",
+          "core": "c1",
+          "interpretation": "信念を守ろうと進んで行動する",
+          "gloss": "熱心な",
+          "status": "verified"
+        },
+        {
+          "key": "extra/zealous in doing",
+          "fingerprint": "402b90ac23890995fa75dad3bdb9e3d02020f609a674bedc8a8ac8afb955fed0",
+          "core": "c1",
+          "interpretation": "目的に強い情熱を注ぐ",
+          "gloss": "熱心に取り組む",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:2249",
+      "headword": "timid",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/timid",
+        "https://www.merriam-webster.com/dictionary/timid"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "怖くて踏み出せない",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 timere",
+                "meaning": "恐れる"
+              },
+              {
+                "form": "-idus",
+                "meaning": "傾向のある"
+              }
+            ],
+            "meaning": "怖がりな"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1/1",
+          "fingerprint": "f38680b7675b1f78a4118037834ecbf69ae4a5b8db9193fcfade60566201f9c5",
+          "core": "c1",
+          "interpretation": "断られる不安で自分から動けない",
+          "gloss": "臆病な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "8f82577f1e27218e8ce5d45b2dd751ec20cb05442fa4da84008cffc06236e1ae",
+          "core": "c1",
+          "interpretation": "失敗を恐れて踏み込みが足りない",
+          "gloss": "消極的な",
+          "status": "verified"
+        },
+        {
+          "key": "extra/timid about doing",
+          "fingerprint": "cc9ee5cac6393f98728c0f9cd910d5c9f718d5aa3c540cd0f1b263376abba85e",
+          "core": "c1",
+          "interpretation": "人の反応が怖くてためらう",
+          "gloss": "尻込みする",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:2250",
+      "headword": "delinquent",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/delinquent",
+        "https://www.merriam-webster.com/dictionary/delinquent"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "果たすべきことを外す",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 de-",
+                "meaning": "離れて"
+              },
+              {
+                "form": "linquere",
+                "meaning": "残す"
+              },
+              {
+                "form": "-ent",
+                "meaning": "～する"
+              }
+            ],
+            "meaning": "すべきことを放っておく"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/a/1",
+          "fingerprint": "0977ccde92518c4ae588dd1b6b6239bdc75e8c83c3691ab0a02cf802013d6c80",
+          "core": "c1",
+          "interpretation": "社会の決まりに背いた若者",
+          "gloss": "非行少年",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/b/1",
+          "fingerprint": "e4ea0cd2d3c97e17b0c8c713979d123a406b45a47c3a74eb0fe324e36a780c06",
+          "core": "c1",
+          "interpretation": "期限までに税を納めなかった人",
+          "gloss": "滞納者",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1/1",
+          "fingerprint": "872300d15f51e3549376f3d48f7df3680b0e7a81d3007fe9c9b17d752e7f094c",
+          "core": "c1",
+          "interpretation": "引き受けた責務を果たさない",
+          "gloss": "怠慢な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/2/1",
+          "fingerprint": "b72f8318664bd54c2d2064e76e332eb92cd716b497d781bedc0a0841fa96ca71",
+          "core": "c1",
+          "interpretation": "期限を過ぎても支払われていない",
+          "gloss": "延滞した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/3/1",
+          "fingerprint": "f58be06a30b308c170545bd1e3c969e7ead253a8eeca00aae784be5a40445a83",
+          "core": "c1",
+          "interpretation": "社会の決まりから外れた",
+          "gloss": "非行に当たる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/delinquent on",
+          "fingerprint": "7d2a2e9720100e0627a57da0d0d3a2700fe1be98cf17117a50c70c4e7aba8575",
+          "core": "c1",
+          "interpretation": "払うべき金額が期限後も残っている",
+          "gloss": "滞納している",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

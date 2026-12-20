@@ -85,8 +85,12 @@ function marked(text,head,e){
 }
 function coreHTML(c,i){
  const parts=c.origin.parts.map(p=>'<b>'+esc(p.form)+'</b>（'+esc(p.meaning)+'）').join(' ＋ ');
- if(current.cores.length>1)return '<details><summary><span>'+(i+1)+'</span>'+esc(c.image)+icon('down')+'</summary><div>語源　'+parts+'<br>→ '+esc(c.origin.meaning)+'</div><p>'+esc(c.bridge)+'</p></details>';
- return '<section class="core"><div class="kicker">コアイメージ'+(current.cores.length>1?'　'+(i+1):'')+'</div><h2>'+esc(c.image)+'</h2><details '+(current.cores.length===1?'open':'')+'><summary>語源とつながり'+icon('down')+'</summary><div>'+parts+'<br>→ '+esc(c.origin.meaning)+'</div><p>'+esc(c.bridge)+'</p></details></section>';
+ const multi=current.cores.length>1;
+ const summary=multi?'<span>'+(i+1)+'</span>'+esc(c.image):(c.bridge?'語源とつながり':'語源');
+ const origin='<div>'+parts+'<br>→ '+esc(c.origin.meaning)+'</div>';
+ const detail=c.origin.detail?'<details class="history"><summary>語源の補足'+icon('down')+'</summary><div>'+esc(c.origin.detail)+'</div></details>':'';
+ const content='<details'+(multi?'':' open')+'><summary>'+summary+icon('down')+'</summary>'+origin+(c.bridge?'<p>'+esc(c.bridge)+'</p>':'')+detail+'</details>';
+ return multi?content:'<section class="core"><div class="kicker">コアイメージ</div><h2>'+esc(c.image)+'</h2>'+content+'</section>';
 }
 function example(e,i){
  const c=current.cores.find(c=>c.id===e.core);

@@ -1,0 +1,368 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:1608",
+      "headword": "render",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/render",
+        "https://www.merriam-webster.com/dictionary/render"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "相手に返し渡す",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 re-",
+                "meaning": "元へ"
+              },
+              {
+                "form": "dare",
+                "meaning": "与える"
+              }
+            ],
+            "meaning": "返す、差し出す"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "形にして出す",
+          "origin": {
+            "parts": [
+              {
+                "form": "古仏語 rendre",
+                "meaning": "返す、与える"
+              }
+            ],
+            "meaning": "差し出す"
+          },
+          "bridge": "差し出す結果に注目すると、表現や加工後の姿が焦点になる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "f6c39c520bf9bdd8e6ffdbbe3914644316352aff39ae9a99215ebb1e682811de",
+          "core": "c2",
+          "interpretation": "目的語を補語の示す状態に変える",
+          "gloss": "～の状態にする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b(1)/1",
+          "fingerprint": "d64df169290952ea3e6602f225b27e3b71de402f2b3fe14d4be9f7654c9bf4ea",
+          "core": "c2",
+          "interpretation": "光の印象を色に置き換える",
+          "gloss": "描き出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b(2)/1",
+          "fingerprint": "5ddc06f485ee775bc43a62f4ca37643ae2a4513559097a92b0b1aeaa4b81e12a",
+          "core": "c2",
+          "interpretation": "楽譜を歌声にして届ける",
+          "gloss": "歌い上げる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b(3)/1",
+          "fingerprint": "dbc8219649451297c0eeb918e7008d5cb9f64dc8b742f049f364ffa2bcb484ca",
+          "core": "c2",
+          "interpretation": "図案を色違いの形に仕上げる",
+          "gloss": "作成する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b(4)/1",
+          "fingerprint": "2179c1765038ca144e86d15154da8b832646958b3e442027f2e63123157d2082",
+          "core": "c1",
+          "interpretation": "相手に礼を動作で示す",
+          "gloss": "敬礼する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1c/1",
+          "fingerprint": "75c471128a76a4f91bf4d02714ac91874b8280c72e1200ea0218a97c7b4d8489",
+          "core": "c2",
+          "interpretation": "詩の内容を別の言葉に移す",
+          "gloss": "訳す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1d/1",
+          "fingerprint": "9829aab622a1ac3c20212f9a049edcb2a44c6379f6111da8edace5ccc913cf95",
+          "core": "c2",
+          "interpretation": "計算結果を画像にする",
+          "gloss": "描画する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "360eaf3af55cda081341db824977795e8a5f0380bff5b77bf974a61a508cf693",
+          "core": "c1",
+          "interpretation": "預かったものを宛先に届ける",
+          "gloss": "手渡す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "a345b40ebaca1d44986b1ba7e14ba99c6f199b95d1dcdb728ceb61ff7ea5a43a",
+          "core": "c1",
+          "interpretation": "敗者が武器を手放して渡す",
+          "gloss": "明け渡す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2c/1",
+          "fingerprint": "c0f49fba3e96e121e1a4313ce8207aae61b6ff26b475498a05f2bae31d565871",
+          "core": "c1",
+          "interpretation": "支出の説明を求めに応じて出す",
+          "gloss": "報告する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2c(1)/1",
+          "fingerprint": "39130515d8d5903e07090ec2edbc93075fe952e9b994d89afbbd2b4deeead85f",
+          "core": "c1",
+          "interpretation": "裁判所が判断を公に告げる",
+          "gloss": "言い渡す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2c(2)/1",
+          "fingerprint": "baee7884bbce073d73bc089ee3f2202c0f4e95479f78a98068da0aa1579973ed",
+          "core": "c1",
+          "interpretation": "審議の結論を正式に提出する",
+          "gloss": "評決を出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3a/1",
+          "fingerprint": "6900b83574523ee785bac8161d2e9723893e35302baf7d2457841a0495a395cb",
+          "core": "c1",
+          "interpretation": "受けた仕打ちを同じ形で返す",
+          "gloss": "やり返す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3b(1)/1",
+          "fingerprint": "b946d2995f0bb0c41e88ce558bea308f1f9bd73aeded0f3e1bff460bcb6d44ab",
+          "core": "c1",
+          "interpretation": "飲み込んだ物を外へ返す",
+          "gloss": "吐き出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3b(2)/1",
+          "fingerprint": "e31dedb70dcfd237789ddfec413e1219167a1607c1cb350561094c640e8ed408",
+          "core": "c1",
+          "interpretation": "受けた音を跳ね返す",
+          "gloss": "反響させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3c/1",
+          "fingerprint": "bf4866c3f3a254379e8f09f15dd6743ffa8ffdc2875d6825fbf1251a3d5d46ff",
+          "core": "c1",
+          "interpretation": "義務として支配者に差し出す",
+          "gloss": "納める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3d/1",
+          "fingerprint": "a0a630178e5a8f9f4df26331408914324be840f1ba817e551a67c93f577a705a",
+          "core": "c1",
+          "interpretation": "労力を人のために差し出す",
+          "gloss": "奉仕する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4a/1",
+          "fingerprint": "36a6437b2b0c18728e711c263547179c1b1eae67725d6325526c242ab969d859",
+          "core": "c2",
+          "interpretation": "熱で固い脂を液状にする",
+          "gloss": "溶かす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4a.also/1",
+          "fingerprint": "2c5c240fea03d95f998415c2383d3d954f9f1456a4f3bbafa1a0a4d2135e78d1",
+          "core": "c2",
+          "interpretation": "加熱して皮の中の脂を取り出す",
+          "gloss": "溶かし出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4b/1",
+          "fingerprint": "f272e02db5e0da63ff3b370a2f5bbf27139056518fc16e4f49022e264fd3115d",
+          "core": "c2",
+          "interpretation": "副産物を使える形に変える",
+          "gloss": "加工する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5/1",
+          "fingerprint": "12c854fface0322eef35f21e554a2b01ca765153f405ff356c09084d9340bdf8",
+          "core": "c1",
+          "interpretation": "人に当然与えるべき公正を尽くす",
+          "gloss": "公正に裁く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6/1",
+          "fingerprint": "993c3a72ed6d46169ecf07c8f144ea8388936818fa0d4576a21b607d9772cd64",
+          "core": "c2",
+          "interpretation": "壁の表面を塗り材で仕上げる",
+          "gloss": "上塗りする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "5613796ab739272b57c44aa30e84ad2ea99cd9323e5c0c48cd454af75410567b",
+          "core": "c2",
+          "interpretation": "データが画面上で形を取る",
+          "gloss": "表示される",
+          "status": "verified"
+        },
+        {
+          "key": "extra/render someone unable to do",
+          "fingerprint": "9dd7ea6add99cc67faf7b33091305944758f3dbfaa98c29e7b0745a774568748",
+          "core": "c2",
+          "interpretation": "力を奪い、できない状態にする",
+          "gloss": "～できなくする",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1609",
+      "headword": "impair",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/impair",
+        "https://www.merriam-webster.com/dictionary/impair"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "力を損なう",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 im-",
+                "meaning": "ある状態へ"
+              },
+              {
+                "form": "peior",
+                "meaning": "より悪い"
+              }
+            ],
+            "meaning": "より悪い状態にする"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/—/1",
+          "fingerprint": "49dea0e32ae8ba48d9a956aaa7ebf062f7d1fbe4afd033e91e49164112d6fd99",
+          "core": "c1",
+          "interpretation": "注意を保つ力を弱める",
+          "gloss": "集中力を落とす",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be impaired by",
+          "fingerprint": "4708d6d3376045e73adc33108fca369957ee5f5335b282f139b544933b40cc47",
+          "core": "c1",
+          "interpretation": "遠くまで見える範囲を狭める",
+          "gloss": "視界を悪くする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/impaired judgment",
+          "fingerprint": "5330e1f085f8f35fa775e5131cdbcb748ba1f1b2dadd23a42f4cff2681d8dd0c",
+          "core": "c1",
+          "interpretation": "的確に判断する力を弱める",
+          "gloss": "鈍らせる",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1610",
+      "headword": "undermine",
+      "status": "verified",
+      "sources": [
+        "https://www.ahdictionary.com/word/search.html?q=undermine",
+        "https://www.merriam-webster.com/dictionary/undermine"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "足元から崩す",
+          "origin": {
+            "parts": [
+              {
+                "form": "under",
+                "meaning": "下を"
+              },
+              {
+                "form": "mine",
+                "meaning": "坑道を掘る"
+              }
+            ],
+            "meaning": "下を掘る"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "904e8ec9ab26c2ee03bf6524d3530c4fc3e6bfca3d523b248a99a1e82cb0e9ca",
+          "core": "c1",
+          "interpretation": "陰から人望の土台を崩す",
+          "gloss": "権威を損なう",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "38b11e95f6c74efbe8dce874fffaded13c6b3b4448d04f01696ea68e13b6f524",
+          "core": "c1",
+          "interpretation": "小さな失望が信用を削る",
+          "gloss": "信頼を弱める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "364e24cd2abd2682f4b18d9de984e7dbcf08a383824e13ae91743650b8e6677d",
+          "core": "c1",
+          "interpretation": "支える土が下から失われる",
+          "gloss": "土台を侵食する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4/1",
+          "fingerprint": "b1f8936e2b2884b7213ec3b6fda8731022d897bca3bf75c153e1e744f1cd332e",
+          "core": "c1",
+          "interpretation": "壁を支える地面に穴を掘る",
+          "gloss": "下に坑道を掘る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/undermine efforts to do",
+          "fingerprint": "0b9346dfe7199d825120fa7524885a57a4a1bf9ee56e80cc3d0a76842d9c00cf",
+          "core": "c1",
+          "interpretation": "矛盾が情報発信の効き目を削る",
+          "gloss": "効果を弱める",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

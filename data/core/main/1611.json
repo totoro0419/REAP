@@ -1,0 +1,497 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:1611",
+      "headword": "cope",
+      "status": "verified",
+      "sources": [
+        "https://www.ahdictionary.com/word/search.html?q=cope",
+        "https://www.etymonline.com/word/cope",
+        "https://www.merriam-webster.com/dictionary/cope"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "相手と渡り合う",
+          "origin": {
+            "parts": [
+              {
+                "form": "古仏語 colp",
+                "meaning": "一撃"
+              },
+              {
+                "form": "-er",
+                "meaning": "動詞を作る"
+              }
+            ],
+            "meaning": "打撃を加える"
+          },
+          "bridge": "戦いの相手から、立ち向かう困難へ。"
+        },
+        {
+          "id": "c2",
+          "image": "上から覆うもの",
+          "origin": {
+            "parts": [
+              {
+                "form": "後期ラテン語 cappa",
+                "meaning": "フード付きの外套"
+              }
+            ],
+            "meaning": "外套"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vi/1a/1",
+          "fingerprint": "17b5ba581fca2abde964c20c3759c793c8ca4a0c2616b3dc621d4486a0ad7251",
+          "core": "c1",
+          "interpretation": "重圧に押されずにやっていく",
+          "gloss": "対処する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1b/1",
+          "fingerprint": "f8384fb5a0d92f21c99d7f18e0e2c033b42a5c2ce32787e0d22eed51c1c35691",
+          "core": "c1",
+          "interpretation": "強敵に負けずに戦う",
+          "gloss": "渡り合う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "6644191dd4883e7d04d9aa1e7030936ae445d2a320df2dae62141566d6e5a42f",
+          "core": "c2",
+          "interpretation": "肩から体を覆う儀式用の衣",
+          "gloss": "祭服",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2a/1",
+          "fingerprint": "e4fa1e82ecdb4f748ddc3b68c7d3d24c01a0b2345ff579d1f809c472f5bff830",
+          "core": "c2",
+          "interpretation": "空から一面にかぶさる覆い",
+          "gloss": "マント状の覆い",
+          "status": "verified"
+        },
+        {
+          "key": "extra/cope on one's own",
+          "fingerprint": "cf433516405f9a15e0ed7c19c238a0d846755bdf9d161e3e964ee06bd7eae1d5",
+          "core": "c1",
+          "interpretation": "仕事量に負けず処理する",
+          "gloss": "こなす",
+          "status": "verified"
+        },
+        {
+          "key": "extra/struggle to cope",
+          "fingerprint": "7a854d29808705417cad701176eb1617f3614c9dd1e310334ab30d9a7e29386c",
+          "core": "c1",
+          "interpretation": "増えた需要に何とか応じる",
+          "gloss": "対応する",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1612",
+      "headword": "tackle",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/tackle",
+        "https://www.merriam-webster.com/dictionary/tackle"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "作業に使う道具一式",
+          "origin": {
+            "parts": [
+              {
+                "form": "中英語 takel",
+                "meaning": "道具、船の装備"
+              }
+            ],
+            "meaning": "装備、道具"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "相手に組みつく",
+          "origin": {
+            "parts": [
+              {
+                "form": "中英語 takel",
+                "meaning": "装備"
+              }
+            ],
+            "meaning": "道具を取り付ける"
+          },
+          "bridge": "物をしっかりつかむ動作から、相手や難題に向かう姿へ。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "c30530b530150764af91fce4b1acf25f53438097e8008af6b31105468b35f3e1",
+          "core": "c1",
+          "interpretation": "魚を捕るための用具一式",
+          "gloss": "釣り道具",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "fe1379bbbe2a76d594f8e0d22cb94105b1fd0afc50987c05e4a272289af29e94",
+          "core": "c1",
+          "interpretation": "帆などを操るロープ類",
+          "gloss": "船の索具",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "0487880b1cac8fe46bd37ea69e705759583930761596687ca0fb9a47e5fe7672",
+          "core": "c1",
+          "interpretation": "綱と滑車を組んで重量を動かす装置",
+          "gloss": "滑車装置",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "0d9a39939f1fba1d63163c0f22d3c24808db936764322710f0016a21f62eb700",
+          "core": "c2",
+          "interpretation": "体をぶつけて前進を止めるプレー",
+          "gloss": "タックル",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b(1)/1",
+          "fingerprint": "9273ed31bf1f72dcb3e627103c9626093b4ad3dd51b9bc1c0336bf1881a0d882",
+          "core": "c2",
+          "interpretation": "左側で相手の突進を防ぐ攻撃選手",
+          "gloss": "レフトタックル",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b(2)/1",
+          "fingerprint": "a13b414480a06e9ce19bbd3f2fe56684b76ef8dfd7a1db74c643075ace0f070c",
+          "core": "c2",
+          "interpretation": "中央付近で相手を止める守備選手",
+          "gloss": "守備タックル",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1a/1",
+          "fingerprint": "c129e2cf5dae6ac15e224d68be3f72b7fcabce358b5678db286858a929ff6edc",
+          "core": "c2",
+          "interpretation": "逃げる相手に組みついて止める",
+          "gloss": "取り押さえる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1b/1",
+          "fingerprint": "6c4e1c4e9cf1065f09391e741dd539557782c24461f2662552d6ebd8ade4e244",
+          "core": "c2",
+          "interpretation": "ボールを持つ相手の前進を止める",
+          "gloss": "タックルで止める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "44debc29bed54ea56b5da2b117480e78e7109dd3234a68f07abc6ebacf54c6ed",
+          "core": "c2",
+          "interpretation": "難題に正面から向き合う",
+          "gloss": "取り組む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/—/1",
+          "fingerprint": "8aa9d0a6919850a8faff78f2bcf9f93acd807bbbf2652184ce90cdf439760d65",
+          "core": "c2",
+          "interpretation": "体を使って相手の動きを止める",
+          "gloss": "タックルする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/tackle a task",
+          "fingerprint": "1e9c978312e88adb0f558b1af862423db45827b743f281066e859be93f8ab2c9",
+          "core": "c2",
+          "interpretation": "難しい仕事に自ら向かう",
+          "gloss": "取りかかる",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1613",
+      "headword": "demolish",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/demolish",
+        "https://www.merriam-webster.com/dictionary/demolish"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "跡形もなく崩す",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 de-",
+                "meaning": "取り去る"
+              },
+              {
+                "form": "moliri",
+                "meaning": "築く"
+              }
+            ],
+            "meaning": "築いたものを取り壊す"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "59a7046faee434c3adfd0b2fc8fc068d39064271097f1b3ed1b491e3b7536d68",
+          "core": "c1",
+          "interpretation": "建物を壊して用地を空ける",
+          "gloss": "解体する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "8040f66fc333c8ae4ca0f1c1d704ae55d05deaf2008dc4c5838fa0163e40b2f1",
+          "core": "c1",
+          "interpretation": "元の形が残らないほど壊す",
+          "gloss": "粉砕する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "869fc0d48469956a698f6c300434d1782bd7aee94da26c2ddf9d286e75f7b8c3",
+          "core": "c1",
+          "interpretation": "可能性を根こそぎ消す",
+          "gloss": "望みを絶つ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2c/1",
+          "fingerprint": "2de6da5f72360be3dd2cc43a916530088e6304fc734c61be7a962e1f805fb239",
+          "core": "c1",
+          "interpretation": "主張の根拠を完全に崩す",
+          "gloss": "アリバイを崩す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "ada8b6f59561d6654d33941f343b5ed5d807c1dad117ee9292ed7ee683551af2",
+          "core": "c1",
+          "interpretation": "相手の抵抗を圧倒的な差で崩す",
+          "gloss": "圧勝する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4/1",
+          "fingerprint": "0556b845e15701a5a804a9aa2bfd40951a9c71d73d54a6e9cbb73f9b32a2e32c",
+          "core": "c1",
+          "interpretation": "残らないほど勢いよく食べる",
+          "gloss": "平らげる",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1614",
+      "headword": "confine",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/confine",
+        "https://www.merriam-webster.com/dictionary/confine"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "範囲を区切る",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 con-",
+                "meaning": "共に"
+              },
+              {
+                "form": "finis",
+                "meaning": "境界"
+              }
+            ],
+            "meaning": "境を共有する"
+          },
+          "bridge": "隣り合う場所の境から、動ける範囲の限界へ。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "76e67375481849a61706af903c31fb950485fc73b3cda362058d70b7142bc970",
+          "core": "c1",
+          "interpretation": "街の内外を分ける線",
+          "gloss": "境界",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1a.also/1",
+          "fingerprint": "6d7833a2d788dedfd114b2225036ab17abd1827b2f938735c8880b1ddc6b2635",
+          "core": "c1",
+          "interpretation": "行動の自由を狭める慣習の枠",
+          "gloss": "縛り",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "bce600f1c02f035152e4b21a284177c81139718421232774891e2d8a00573932",
+          "core": "c1",
+          "interpretation": "調査が及ぶ範囲の境",
+          "gloss": "対象範囲",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1a/1",
+          "fingerprint": "dbf5a66ba74f1d4566c2a28b93252c1a55d0715551761a97c685a20decc6c71e",
+          "core": "c1",
+          "interpretation": "境界を越えて出ないようにする",
+          "gloss": "中にとどめる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1b/1",
+          "fingerprint": "6e60ce172b6505a8a6b7942f5bf42efba8839a88b0f93ba6f319c1b8501b03ab",
+          "core": "c1",
+          "interpretation": "狭い空間に自由を封じる",
+          "gloss": "閉じ込める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "700177a7e243f94779cbe17f5b0278544de533dc51f2f12fbcdb463f26bb83a3",
+          "core": "c1",
+          "interpretation": "話題が広がりすぎないようにする",
+          "gloss": "絞る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be confined to bed",
+          "fingerprint": "13e13eeb5c325f84eb537e87bd2a549e0e277e0d64d6251c20ad74b161196f61",
+          "core": "c1",
+          "interpretation": "病気でベッドを離れられなくする",
+          "gloss": "寝たきりにする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/confine oneself to doing",
+          "fingerprint": "25abc067f04ff8fbce4cfc4604570fa91765509ceceae963bc0847ea2caee4a1",
+          "core": "c1",
+          "interpretation": "自分の行動に上限を設ける",
+          "gloss": "とどめる",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1615",
+      "headword": "designate",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/designate",
+        "https://www.merriam-webster.com/dictionary/designate"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "印をつけて決める",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 de-",
+                "meaning": "際立たせて"
+              },
+              {
+                "form": "signare",
+                "meaning": "印をつける"
+              }
+            ],
+            "meaning": "印をつけて区別する"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "003478a9072c5a55b49e5bc16c91b6eba40240ca1bb29227618f10e1fd261c3a",
+          "core": "c1",
+          "interpretation": "場所を特定の用途に決める",
+          "gloss": "割り当てる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "87a58e4e8431c9d9b41f94e07f314781c1555af2449a69540f14b0cf78335f85",
+          "core": "c1",
+          "interpretation": "印で場所を特定する",
+          "gloss": "示す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "c838485fdb99eeb72b1c73c8b59b485d0dbd15c55ae8262b58dd132206502b1d",
+          "core": "c1",
+          "interpretation": "特別な地位を公式に認める",
+          "gloss": "指定する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2c/1",
+          "fingerprint": "66e3377f1a1ed3d7f23e01896a7d7a2ac2eb540caf2266b5291aaccc25521a8f",
+          "core": "c1",
+          "interpretation": "期日をはっきり書き示す",
+          "gloss": "明記する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "647f0af5e868595d2a9bb45a825e2002c5212891bd105e735e56ccba9bb26aea",
+          "core": "c1",
+          "interpretation": "記号で特定の量を指す",
+          "gloss": "表す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4/1",
+          "fingerprint": "2bdc2bb115333e7e35ad7b753d5d88441804eedb1ea152e540169cbb97b40cba",
+          "core": "c1",
+          "interpretation": "区別できるように名を与える",
+          "gloss": "名づける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/—/1",
+          "fingerprint": "b6c511aecbda09e43c5fba96d14ff69b40dcf86512f2eb1cdd171f43d8d0f615",
+          "core": "c1",
+          "interpretation": "就任前だが人選は済んでいる",
+          "gloss": "次期の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/designate someone to do",
+          "fingerprint": "e0b63e1d0c77cc3c9e0716c33c19b8860e866c6abecd9343ce03cdebbe9ddc10",
+          "core": "c1",
+          "interpretation": "役を担う人を選び出す",
+          "gloss": "指名する",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

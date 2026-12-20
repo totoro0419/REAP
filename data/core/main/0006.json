@@ -22,7 +22,7 @@
             ],
             "meaning": "落ち度を指摘する"
           },
-          "bridge": "非難する言葉と、その矛先が向く責任を結びつける。"
+          "bridge": "人の落ち度に原因を求める"
         }
       ],
       "examples": [
@@ -30,7 +30,7 @@
           "key": "mw/1/vt/1/1",
           "fingerprint": "0922b4bca3fd6e15e48b2edbcf6af62657506306394c0a1cc2dc4b0216a00991",
           "core": "c1",
-          "interpretation": "早く帰るのも無理はなく、あなたに非を向けられない",
+          "interpretation": "そうしたことを非とは言えない",
           "gloss": "責められない",
           "status": "verified"
         },
@@ -38,7 +38,7 @@
           "key": "mw/1/vt/2a/1",
           "fingerprint": "398d48550321d378853269f22e6c19cb0dc5213f6f235fb54faea5446fd32b7a",
           "core": "c1",
-          "interpretation": "遅れについて責任を負う人として操縦士を名指す",
+          "interpretation": "悪い結果の原因を人に求める",
           "gloss": "〜のせいにする",
           "status": "verified"
         },
@@ -46,7 +46,7 @@
           "key": "mw/1/vt/2b/1",
           "fingerprint": "3054513534564dbe0a0fee5e18d65f27c751f536bb214894a56c05978dec7a79",
           "core": "c1",
-          "interpretation": "ミスを先に示し、onの後の私にその責任を載せようとする",
+          "interpretation": "自分の落ち度を人のせいにする",
           "gloss": "責任を押し付ける",
           "status": "verified"
         },
@@ -54,7 +54,7 @@
           "key": "mw/2/noun/1/1",
           "fingerprint": "c357728a772b2a138fe960da21c54ef64feb85b0f27f1016c96a2b6e20bae8de",
           "core": "c1",
-          "interpretation": "声に誰かの非をとがめる響きがあるかに注目する",
+          "interpretation": "相手に非があると責める気持ち",
           "gloss": "非難",
           "status": "verified"
         },
@@ -62,7 +62,7 @@
           "key": "mw/2/noun/2a/1",
           "fingerprint": "c501a472c9dff773412d0128998494fbcb19859ca1d862a33ccb5bf717b69b0d",
           "core": "c1",
-          "interpretation": "どちらの運転者にも事故を招いた落ち度が残る",
+          "interpretation": "悪い結果を招いた側の落ち度",
           "gloss": "責任",
           "status": "verified"
         },
@@ -70,7 +70,7 @@
           "key": "mw/2/noun/3/1",
           "fingerprint": "9e739833ac20cc1bb17b17c0926e449d353340641c6323c35b9799babd2b3b93",
           "core": "c1",
-          "interpretation": "混乱について非難を受ける立場を自ら引き受ける",
+          "interpretation": "失敗の責めを自分で引き受ける",
           "gloss": "責任を取る",
           "status": "verified"
         },
@@ -78,7 +78,7 @@
           "key": "extra/to blame",
           "fingerprint": "ce58e2ed67fc4ada2006314b490ac22a4091ae9b518c84bacd5ca28b7446dfa5",
           "core": "c1",
-          "interpretation": "to blameはここでは責めを負う側を指し、混乱の原因を作った人を問う",
+          "interpretation": "悪い結果の責めを負う立場にある",
           "gloss": "責任がある",
           "status": "verified"
         }
@@ -103,9 +103,10 @@
                 "meaning": "明らかにする"
               }
             ],
-            "meaning": "証明する（古仏語 arguerを経由）"
+            "meaning": "証明する",
+            "detail": "証明する（古仏語 arguerを経由）"
           },
-          "bridge": "根拠を並べて結論を示す。互いに譲らなければ言い争いにもなる。"
+          "bridge": "根拠で主張を支える"
         }
       ],
       "examples": [
@@ -113,7 +114,7 @@
           "key": "mw/1/vi/1/1",
           "fingerprint": "94fa0fb9097de6d22ca0a8977e32e3c974108674dea81d7d7c1835dca5bacb1c",
           "core": "c1",
-          "interpretation": "againstが反対の立場を示し、減便すべきでない理由を述べる",
+          "interpretation": "反対の立場を理由で支える",
           "gloss": "理由を挙げて反対する",
           "status": "verified"
         },
@@ -121,7 +122,7 @@
           "key": "mw/1/vi/2/1",
           "fingerprint": "7c4ec992e4a1916b0b4867b87f4b3aa3913d95f5ddd456d281c8080e85239435",
           "core": "c1",
-          "interpretation": "料理の当番をめぐって互いに自分の言い分をぶつける",
+          "interpretation": "互いに自分の言い分をぶつける",
           "gloss": "言い争う",
           "status": "verified"
         },
@@ -129,7 +130,7 @@
           "key": "mw/1/vt/1/1",
           "fingerprint": "29033cde774cd3706c77484ae6e62c2ddd4ab6e4bc5e7a036bfabc493651fc33",
           "core": "c1",
-          "interpretation": "細かな記録自体が、周到に計画したと判断できる材料になる",
+          "interpretation": "事実が無言の証拠となる",
           "gloss": "物語る",
           "status": "verified"
         },
@@ -137,7 +138,7 @@
           "key": "mw/1/vt/2/1",
           "fingerprint": "e1e2da790c76010a5ac2e160b57c52107c9bd2955323ba6f98ccb4b7f8d2d377",
           "core": "c1",
-          "interpretation": "二つの候補地の利点を論点に、委員が根拠を出し合う",
+          "interpretation": "双方の利点を理由とともに検討する",
           "gloss": "議論する",
           "status": "verified"
         },
@@ -145,7 +146,7 @@
           "key": "mw/1/vt/3/1",
           "fingerprint": "d3d5ca53b23bf563c00b77cba99af9811287f955bfbee00ddc6225b8c967708b",
           "core": "c1",
-          "interpretation": "無料化の効果について自分の結論をthat以下に示す",
+          "interpretation": "根拠を示して持論を述べる",
           "gloss": "主張する",
           "status": "verified"
         },
@@ -153,7 +154,7 @@
           "key": "mw/1/vt/4/1",
           "fingerprint": "714f976f6180744cff12933238a2c5626d9b8c13a5b333b778d5b267e217f744",
           "core": "c1",
-          "interpretation": "理由を挙げて家主を動かし、into以下の修理にまで至らせる",
+          "interpretation": "理を尽くして相手を行動へ導く",
           "gloss": "説得して〜させる",
           "status": "verified"
         },
@@ -161,7 +162,7 @@
           "key": "extra/argue for",
           "fingerprint": "da7551cec9fe98eb921ea87c3232983d33357f9b08883d0a845ab538fb4fbbe7",
           "core": "c1",
-          "interpretation": "報告書の論拠がforの後の少人数学級を支持する",
+          "interpretation": "ある案を支持する理由を並べる",
           "gloss": "導入を主張する",
           "status": "verified"
         }
@@ -178,7 +179,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "自分の言い分や取り分を掲げる",
+          "image": "言い分や権利を掲げる",
           "origin": {
             "parts": [
               {
@@ -186,9 +187,10 @@
                 "meaning": "声を上げる"
               }
             ],
-            "meaning": "公に言い立てる（古仏語 clamer）"
+            "meaning": "公に言い立てる",
+            "detail": "公に言い立てる（古仏語 clamer）"
           },
-          "bridge": "事実だと言い切る場合と、自分に権利があると申し出る場合がある。"
+          "bridge": ""
         }
       ],
       "examples": [
@@ -196,7 +198,7 @@
           "key": "mw/1/vt/1a/1",
           "fingerprint": "cd7470c27678463827cf1e1a3b786d66ed55ea54c1cd6b894e584b7a4b587dde",
           "core": "c1",
-          "interpretation": "返金を受ける権利があるとして手続きをする",
+          "interpretation": "受け取る権利を行使する",
           "gloss": "請求する",
           "status": "verified"
         },
@@ -204,7 +206,7 @@
           "key": "mw/1/vt/1b/1",
           "fingerprint": "52e9c735b9f1516a6dd3c32cfe271a92f4bac35c90cc73b47afffbf55f22d69e",
           "core": "c1",
-          "interpretation": "助けを求める声が私の注意を自分に向けるよう迫る",
+          "interpretation": "注意を自分の方へ引き寄せる",
           "gloss": "注意を引く",
           "status": "verified"
         },
@@ -212,7 +214,7 @@
           "key": "mw/1/vt/1c/1",
           "fingerprint": "3d8d81d8546dc1f848e30fe24619b56a786a539a1225f6c48d1785dc829a7803",
           "core": "c1",
-          "interpretation": "洪水が命を自分の取り分のように持ち去るという比喩",
+          "interpretation": "命まで自分のものとして奪う",
           "gloss": "命を奪う",
           "status": "verified"
         },
@@ -220,7 +222,7 @@
           "key": "mw/1/vt/2/1",
           "fingerprint": "9adce8d9827029626d61e8b8a43343035e63c1b8135d364a92306d7246ea451f",
           "core": "c1",
-          "interpretation": "自分の鍵だと申し出て受け取る",
+          "interpretation": "自分の物だと名乗り出る",
           "gloss": "自分の物として引き取る",
           "status": "verified"
         },
@@ -228,7 +230,7 @@
           "key": "mw/1/vt/3a/1",
           "fingerprint": "f2870fb4274efd97091f672445764e5b54d4ce70238e2224f0319d31594dfb30",
           "core": "c1",
-          "interpretation": "狼を見たというのは本人の言い分で、話し手は真偽を保証しない",
+          "interpretation": "真偽は別に本人がそう述べる",
           "gloss": "言い張る",
           "status": "verified"
         },
@@ -236,7 +238,7 @@
           "key": "mw/1/vt/3b/1",
           "fingerprint": "446e5eefafeb174ac4700a88a071773cb81d1c6eb04dee443d075e167465421d",
           "core": "c1",
-          "interpretation": "千人を超える会員を自分たちの実績として掲げる",
+          "interpretation": "自分たちの実績として掲げる",
           "gloss": "〜を擁すると称する",
           "status": "verified"
         },
@@ -244,7 +246,7 @@
           "key": "mw/1/vt/3c/1",
           "fingerprint": "05703349cb565a33dab6a6ba9993421626e5bf84edcd04940edc2021c5091206",
           "core": "c1",
-          "interpretation": "両国とも島を自国のものと宣言する",
+          "interpretation": "自国のものだと声を上げる",
           "gloss": "領有権を主張する",
           "status": "verified"
         },
@@ -252,7 +254,7 @@
           "key": "mw/2/noun/1/1",
           "fingerprint": "82b5b91d908febd0dadf9931e2013743ae426a62eedc466f8c1cfdb3fe6e4c30",
           "core": "c1",
-          "interpretation": "嵐による被害を根拠に補償を求める申し出",
+          "interpretation": "損害を埋めるよう求めること",
           "gloss": "補償請求",
           "status": "verified"
         },
@@ -260,7 +262,7 @@
           "key": "mw/2/noun/2a/1",
           "fingerprint": "5fffa7d2c79d90274fc2392b20c5ee57aeec7de6d81c22e77e62ca2ec04b1948",
           "core": "c1",
-          "interpretation": "遺産の半分を自分の取り分として求められる法的根拠",
+          "interpretation": "自分の取り分を求められる権利",
           "gloss": "請求権",
           "status": "verified"
         },
@@ -268,7 +270,7 @@
           "key": "mw/2/noun/2b/1",
           "fingerprint": "9522e99b5a171f91f73c2d11b48d40c26480efd3a1b2d7dba953ab3f9fc664e6",
           "core": "c1",
-          "interpretation": "証拠で裏づける対象は事実だと述べられた内容",
+          "interpretation": "正しいとして掲げる言い分",
           "gloss": "主張",
           "status": "verified"
         },
@@ -276,7 +278,7 @@
           "key": "mw/2/noun/3/1",
           "fingerprint": "ee7be4d42f9803faec2cb34da349234e7778b88bf5b84997136e8a3ac78c8c14",
           "core": "c1",
-          "interpretation": "採掘の権利を申し立てた土地そのものを杭で囲う",
+          "interpretation": "自分が掘る権利を主張する土地",
           "gloss": "採掘権を主張する区画",
           "status": "verified"
         },
@@ -284,7 +286,7 @@
           "key": "extra/claim to",
           "fingerprint": "1eb4e0de0a344b1b26f98a2a8536a0ffaa2035b2072681a841ae03dfb14a3cf0",
           "core": "c1",
-          "interpretation": "to以下の知識を持つと本人が述べている",
+          "interpretation": "自分についてそうだと言い切る",
           "gloss": "〜だと称する",
           "status": "verified"
         },
@@ -292,7 +294,7 @@
           "key": "extra/claim responsibility",
           "fingerprint": "83de2fe8c6a8a5cbd11f5edac19c14247823c60ebbbb8e06239f21430302f3cd",
           "core": "c1",
-          "interpretation": "襲撃を自分たちの行為だと名乗り出る団体がない",
+          "interpretation": "自分たちの行為だと名乗り出る",
           "gloss": "犯行声明を出す",
           "status": "verified"
         }
@@ -321,9 +323,10 @@
                 "meaning": "胸を打つ・嘆く"
               }
             ],
-            "meaning": "胸を打って嘆く（俗ラテン語推定形 *complangere）"
+            "meaning": "胸を打って嘆く",
+            "detail": "胸を打って嘆く（俗ラテン語推定形 *complangere）"
           },
-          "bridge": "苦しさを表に出す点は、待遇への不満にも体の不調にも共通する。"
+          "bridge": "心の痛みを声に出す"
         }
       ],
       "examples": [
@@ -331,7 +334,7 @@
           "key": "mw/1/vi/1/1",
           "fingerprint": "ec6a81214d9639a26f8720c0bc79a102fdcbc17cca8a6253c6ab28a8a4d5065f",
           "core": "c1",
-          "interpretation": "騒音への不満をaboutで、受け止めてほしい相手をtoで示す",
+          "interpretation": "不満を対処できる相手に伝える",
           "gloss": "苦情を言う",
           "status": "verified"
         },
@@ -339,7 +342,7 @@
           "key": "mw/1/vi/2/1",
           "fingerprint": "f9f89dc8528e080f59fff2dfe7fa5883c0e5dfbda57dc2c798795612659af1ac",
           "core": "c1",
-          "interpretation": "不満を公的な機関に正式な手続きで届ける",
+          "interpretation": "不満を正式な手続きで訴える",
           "gloss": "苦情を申し立てる",
           "status": "verified"
         },
@@ -347,7 +350,7 @@
           "key": "extra/complain of",
           "fingerprint": "e5743bed606d7ac6bd4a054bf7fc6084577641977e6786d7b64fbceabca8f6c3",
           "core": "c1",
-          "interpretation": "of以下は本人が感じている体の異常を表す",
+          "interpretation": "体の不調を言葉にして伝える",
           "gloss": "症状を訴える",
           "status": "verified"
         }
@@ -376,9 +379,10 @@
                 "meaning": "運ぶ"
               }
             ],
-            "meaning": "相手の前に運ぶ（offerre）"
+            "meaning": "前に運ぶ",
+            "detail": "相手の前に運ぶ（offerre）"
           },
-          "bridge": "相手が受け取れるように出すことから、機会や行動が目の前に現れる場面も捉えられる。"
+          "bridge": ""
         }
       ],
       "examples": [
@@ -386,7 +390,7 @@
           "key": "mw/1/vt/1a/1",
           "fingerprint": "b251ceb15cbab1f35ca1d892cddb578505c1ad5615a30deb1470d9432f83b2e0",
           "core": "c1",
-          "interpretation": "神前に敬意を込めて花を置く",
+          "interpretation": "敬意を込めて神前に置く",
           "gloss": "供える",
           "status": "verified"
         },
@@ -394,7 +398,7 @@
           "key": "mw/1/vt/1b/1",
           "fingerprint": "0a438ef103f1d2f5781e8f2ba7af1b676a1e4dbeec02bda223e593a1cff3d700",
           "core": "c1",
-          "interpretation": "平和を願う心を祈りの形で神に向ける",
+          "interpretation": "心の中の願いを神に差し出す",
           "gloss": "ささげる",
           "status": "verified"
         },
@@ -402,7 +406,7 @@
           "key": "mw/1/vt/2a/1",
           "fingerprint": "158f3564c238df6ac54a7afb7d5965b4e5355aad3c01dad0af1eb2847d4a053e",
           "core": "c1",
-          "interpretation": "窓際の席を私が使えるように勧める",
+          "interpretation": "自分が使えるものを人に差し出す",
           "gloss": "席を譲ろうとする",
           "status": "verified"
         },
@@ -410,7 +414,7 @@
           "key": "mw/1/vt/2b/1",
           "fingerprint": "b2b3dbf4dcc2940bea031614b7011cfcb4cb74efcccb3da6128ea812d5f86df0",
           "core": "c1",
-          "interpretation": "審査する側が確認できるように居住証明を出す",
+          "interpretation": "求められた証拠を相手に出す",
           "gloss": "提出する",
           "status": "verified"
         },
@@ -418,7 +422,7 @@
           "key": "mw/1/vt/3a/1",
           "fingerprint": "fc12031afb09317b990526fc83c914772fa3e1e7cf93f0f5f002a928a84606ed",
           "core": "c1",
-          "interpretation": "相手が検討できるよう別の説明を場に出す",
+          "interpretation": "検討してもらう考えを示す",
           "gloss": "提示する",
           "status": "verified"
         },
@@ -426,7 +430,7 @@
           "key": "mw/1/vt/3b/1",
           "fingerprint": "0f1e8fac8de8a11cc09230e8ab16b26225c3e1184d3a87ace8ca8ef04cf73837",
           "core": "c1",
-          "interpretation": "自分が家まで送るという行動を相手に選んでもらえるようにする",
+          "interpretation": "自分にできる行動を申し出る",
           "gloss": "申し出る",
           "status": "verified"
         },
@@ -434,7 +438,7 @@
           "key": "mw/1/vt/4a/1",
           "fingerprint": "6325914aa624225ee081961697985b52a5607b2f5d712f72ecd287968fff93a7",
           "core": "c1",
-          "interpretation": "扉を押す力に対して押し返す力がほとんど出ない",
+          "interpretation": "加わる力に対して反発を返す",
           "gloss": "抵抗を示す",
           "status": "verified"
         },
@@ -442,7 +446,7 @@
           "key": "mw/1/vt/4b/1",
           "fingerprint": "34ddb33cea8d0957364dd62d42aa0e70fca7bd3ad76b2f0db69ec1a15eb12626",
           "core": "c1",
-          "interpretation": "拳を上げ、今にも殴るという意志を相手に見せつける",
+          "interpretation": "今にも手を出す構えを見せる",
           "gloss": "殴るぞと脅す",
           "status": "verified"
         },
@@ -450,7 +454,7 @@
           "key": "mw/1/vt/5/1",
           "fingerprint": "328776b0deccbd4faccd7f05b1eb63b476f16886f3879aa6368162c9b322b4fb",
           "core": "c1",
-          "interpretation": "宿泊客が使えるサービスとして駐車場を用意する",
+          "interpretation": "客が使えるように用意する",
           "gloss": "提供する",
           "status": "verified"
         },
@@ -458,7 +462,7 @@
           "key": "mw/1/vt/6/1",
           "fingerprint": "c6d05dafe29cab79a2934e8dd5a4fc81e8c13e9acf3f48ccc9b33b6d53bda482",
           "core": "c1",
-          "interpretation": "聴衆の前に民謡を選んで披露する",
+          "interpretation": "聴衆に向けて歌を披露する",
           "gloss": "演奏する",
           "status": "verified"
         },
@@ -466,7 +470,7 @@
           "key": "mw/1/vt/7/1",
           "fingerprint": "da90c23553a085b39cf33a43211a0d26878ad3a0734f23d2274c9dfcbc08be0f",
           "core": "c1",
-          "interpretation": "自転車と引き換えに自分が払う額を売り手に示す",
+          "interpretation": "支払う用意のある額を示す",
           "gloss": "値を付ける",
           "status": "verified"
         },
@@ -474,7 +478,7 @@
           "key": "mw/1/vi/1/1",
           "fingerprint": "941e1222c7fca9e523d96b2d2bdc400a6e13331e55e368534770f6571c4e63f3",
           "core": "c1",
-          "interpretation": "祭壇という場から、何を差し出したかを言わずに奉納を表す",
+          "interpretation": "神前に捧げ物を差し出す",
           "gloss": "供え物をする",
           "status": "verified"
         },
@@ -482,7 +486,7 @@
           "key": "mw/1/vi/3/1",
           "fingerprint": "e2d162a851baa2be3218ef71f50bd23698b9c49a412090e6a210ab0ab00c233e",
           "core": "c1",
-          "interpretation": "機会そのものが主語で、利用できる時が目の前に来る",
+          "interpretation": "機会の方から目の前に現れる",
           "gloss": "機会が訪れる",
           "status": "verified"
         },
@@ -490,7 +494,7 @@
           "key": "mw/1/vi/4/1",
           "fingerprint": "69352304f4cf00760590f8d8b284dc635b24ff33eeeedeb0ac6f892ab8c6debe",
           "core": "c1",
-          "interpretation": "古風な言い方で、彼女に差し出す申し出の内容は結婚",
+          "interpretation": "結婚の申し出を相手にする",
           "gloss": "求婚する",
           "status": "verified"
         },
@@ -498,7 +502,7 @@
           "key": "mw/2/noun/1a/1",
           "fingerprint": "99c50bf5b33bd67742b77065d5b17ebd38f40d368ed23ec098ba73ea6b5f9c52",
           "core": "c1",
-          "interpretation": "車に乗せてもらうという選択肢を彼女が示したこと",
+          "interpretation": "相手の返事を待つ提案",
           "gloss": "申し出",
           "status": "verified"
         },
@@ -506,7 +510,7 @@
           "key": "mw/2/noun/1b/1",
           "fingerprint": "2587aced9b1af72c2cf61020bf02457d9a6c7cac37f758a7c4a0155b453cdb72",
           "core": "c1",
-          "interpretation": "雇う側が二人の推薦を条件に仕事を提示する",
+          "interpretation": "働く場を相手に提示すること",
           "gloss": "採用の申し出",
           "status": "verified"
         },
@@ -514,7 +518,7 @@
           "key": "mw/2/noun/3/1",
           "fingerprint": "a148fa5538c953a7bced8c99678cdd073b7e54772cc32b16c58ef57c9eb1e606",
           "core": "c1",
-          "interpretation": "買い手が最初に提示した取引条件を売り手が退けた",
+          "interpretation": "交渉相手に差し出した金額",
           "gloss": "提示額",
           "status": "verified"
         },
@@ -522,7 +526,7 @@
           "key": "mw/2/noun/4a/1",
           "fingerprint": "0c5869e3fae5fd3301c451ec88acb548e74d6f207753a51cf46c8d42f97de4d1",
           "core": "c1",
-          "interpretation": "おじぎの動きをしかけたところで姿勢が崩れる",
+          "interpretation": "動作を始めようと身を動かす",
           "gloss": "試み",
           "status": "verified"
         },
@@ -530,7 +534,7 @@
           "key": "mw/2/noun/4b/1",
           "fingerprint": "6dd311df36b4108f308434d4c47b0f2ed855f970270131a3775b6d08d9ced8f9",
           "core": "c1",
-          "interpretation": "立とうとする動きの出だしさえ見せない",
+          "interpretation": "行動に移ろうとする気配",
           "gloss": "そぶり",
           "status": "verified"
         },
@@ -538,7 +542,7 @@
           "key": "extra/on offer",
           "fingerprint": "392cced24465b00ca001d40686e61cd21b60339e10da3996d5155447414e180d",
           "core": "c1",
-          "interpretation": "on offerは学生が選べるよう授業が用意されている状態",
+          "interpretation": "受講できる選択肢として並ぶ",
           "gloss": "開講されている",
           "status": "verified"
         }
@@ -568,9 +572,10 @@
                 "meaning": "運ぶ"
               }
             ],
-            "meaning": "持ち上げる・促す（suggerere、過去分詞suggestus）"
+            "meaning": "持ち上げる・促す",
+            "detail": "持ち上げる・促す（suggerere、過去分詞suggestus）"
           },
-          "bridge": "考えを相手の意識に浮かび上がらせると捉える。"
+          "bridge": "考えを意識に浮かび上がらせる"
         }
       ],
       "examples": [
@@ -578,7 +583,7 @@
           "key": "mw/1/vt/1a/1",
           "fingerprint": "6c5cdbfd2797f7977293e35af3bc31106a4b1410a3a28ef238bc046ebe31f2ed",
           "core": "c1",
-          "interpretation": "はっきり口にせずとも私がうそをついたと受け取れるのかを問う",
+          "interpretation": "口にせず相手に察しさせる",
           "gloss": "ほのめかす",
           "status": "verified"
         },
@@ -586,7 +591,7 @@
           "key": "mw/1/vt/1b/1",
           "fingerprint": "cf7474ffa3c0f976659a904ac40ae4d59db1b5ca65ab5cb02f9b166d62a3f34a",
           "core": "c1",
-          "interpretation": "早い列車に乗ることを選択肢として出す",
+          "interpretation": "選べる行動を相手の頭に浮かべる",
           "gloss": "提案する",
           "status": "verified"
         },
@@ -594,7 +599,7 @@
           "key": "mw/1/vt/1c/1",
           "fingerprint": "f446f4c58398bb8260d570667404525de27a6f183fda33767bdde59c6d4a26c1",
           "core": "c1",
-          "interpretation": "光と睡眠の関係を検討に値する可能性として示す",
+          "interpretation": "可能性の一つとして考えを示す",
           "gloss": "示唆する",
           "status": "verified"
         },
@@ -602,7 +607,7 @@
           "key": "mw/1/vt/2a/1",
           "fingerprint": "6b976266d037b7965afbbdb22633dba873d447c8ea438bf52a255afe90442d84",
           "core": "c1",
-          "interpretation": "曲線を見た人の頭に波の形が浮かぶ",
+          "interpretation": "似た形から別の姿が浮かぶ",
           "gloss": "連想させる",
           "status": "verified"
         },
@@ -610,7 +615,7 @@
           "key": "mw/1/vt/2b/1",
           "fingerprint": "7865818a81e4e5b7d910c558e0a63e8fd6d4e728a4e6489e36e8885364709bda",
           "core": "c1",
-          "interpretation": "子供時代の記憶が物語の筋を思いつくきっかけになる",
+          "interpretation": "記憶が新しい発想を呼び起こす",
           "gloss": "着想を与える",
           "status": "verified"
         },
@@ -618,7 +623,7 @@
           "key": "mw/1/vt/3a/1",
           "fingerprint": "f8030bbabf54119bdddb73c0aee402a2e5f1984a9ba698a9d2bd464c2284c734",
           "core": "c1",
-          "interpretation": "人のいない通りが見る人の中に寂しさを呼び起こす",
+          "interpretation": "目にした光景が感情を呼ぶ",
           "gloss": "感じさせる",
           "status": "verified"
         },
@@ -626,7 +631,7 @@
           "key": "extra/suggest that",
           "fingerprint": "08cb188be0d039d5f2ce1368b87973051a4b21582adf4cdb67ded1c3651b1c15",
           "core": "c1",
-          "interpretation": "that以下の原形goは、彼に先に行ってもらうという案を表す",
+          "interpretation": "人が取るべき行動を案として示す",
           "gloss": "〜するよう提案する",
           "status": "verified"
         }
@@ -655,9 +660,10 @@
                 "meaning": "委ねる・推す"
               }
             ],
-            "meaning": "世話を託す、価値を認めて推す（中世ラテン語 recommendare）"
+            "meaning": "世話を託す・推す",
+            "detail": "世話を託す、価値を認めて推す（中世ラテン語 recommendare）"
           },
-          "bridge": "相手の判断や保護に委ねてもよいという信頼に注目する。"
+          "bridge": ""
         }
       ],
       "examples": [
@@ -665,7 +671,7 @@
           "key": "mw/1/vt/1a/1",
           "fingerprint": "e2ef990ff9f464390439c2ab5f7a5d38a1de0f6a79e1882a2ea0c08219aedf61",
           "core": "c1",
-          "interpretation": "静かに過ごすのに適した店を選んで教えてもらう",
+          "interpretation": "自分がよいと思う候補を挙げる",
           "gloss": "おすすめを教える",
           "status": "verified"
         },
@@ -673,7 +679,7 @@
           "key": "mw/1/vt/1b/1",
           "fingerprint": "ebaee577aab3cc78a7c8505b365a65b0f234fdb131699385c1917a52b9d2555c",
           "core": "c1",
-          "interpretation": "チームにふさわしい人材として私を選考側に推す",
+          "interpretation": "実力を認めて人を候補に推す",
           "gloss": "推薦する",
           "status": "verified"
         },
@@ -681,7 +687,7 @@
           "key": "mw/1/vt/2/1",
           "fingerprint": "3f54e3f55a2e1188770ee16a111f963ad2574cd91f5ab1fb42d04aab31c5ff9f",
           "core": "c1",
-          "interpretation": "前もって予約するのが確かな方法だと伝える",
+          "interpretation": "よい結果につながる方法を推す",
           "gloss": "勧める",
           "status": "verified"
         },
@@ -689,7 +695,7 @@
           "key": "mw/1/vt/3/1",
           "fingerprint": "0dc5a7c7e682bcd974d9d4e5900557da23b4d463ef61f5471cfee884698f804f",
           "core": "c1",
-          "interpretation": "眺望以外にその部屋を人に推せるだけの長所が乏しい",
+          "interpretation": "人に勧めたくなる長所となる",
           "gloss": "魅力となる",
           "status": "verified"
         },
@@ -697,7 +703,7 @@
           "key": "mw/1/vt/4/1",
           "fingerprint": "9306db01fda75b0c1434e0f3286f0a07bf92a153d446a3a67481856e78abf71a",
           "core": "c1",
-          "interpretation": "魂を守ってくださる方として神に委ねる",
+          "interpretation": "信頼する相手に保護を委ねる",
           "gloss": "託す",
           "status": "verified"
         },
@@ -705,7 +711,7 @@
           "key": "extra/recommend that",
           "fingerprint": "1e722e43bf8fdae048e7bbc0256af0d971607a3b084497928d10d62086ffde7f",
           "core": "c1",
-          "interpretation": "閉鎖を望ましい措置と判断し、実行する側に正式に示す",
+          "interpretation": "専門的な判断に基づいて対策を促す",
           "gloss": "勧告する",
           "status": "verified"
         }
@@ -722,7 +728,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "ありがたく感じる・感じさせる",
+          "image": "感謝が湧く・湧かせる",
           "origin": {
             "parts": [
               {
@@ -734,9 +740,10 @@
                 "meaning": "〜に満ちた"
               }
             ],
-            "meaning": "ラテン語gratusに由来し、喜ばしい、感謝に満ちたの両義がある"
+            "meaning": "喜ばしい・感謝に満ちた",
+            "detail": "喜ばしい・感謝に満ちた（ラテン語gratus）"
           },
-          "bridge": "ありがたさを感じる人と、感じさせる物のどちらに焦点があるかを見る。"
+          "bridge": ""
         }
       ],
       "examples": [
@@ -744,7 +751,7 @@
           "key": "mw/1/adjective/1a/1",
           "fingerprint": "6338db891da67756149a1fb0a19fe1410fed6beb045ae8389be56830daaf2b6d",
           "core": "c1",
-          "interpretation": "耳を傾けてくれたことをfor、ありがたく思う相手をtoで示す",
+          "interpretation": "受けた親切をありがたく思う",
           "gloss": "感謝している",
           "status": "verified"
         },
@@ -752,7 +759,7 @@
           "key": "mw/1/adjective/1b/1",
           "fingerprint": "4b842ff05018f22b8e75653eb93800d8296ddfcf352b1a6a848a9c08471598f7",
           "core": "c1",
-          "interpretation": "救助された人のありがたい気持ちが手紙に表れている",
+          "interpretation": "ありがたく思う気持ちが表れる",
           "gloss": "感謝のこもった",
           "status": "verified"
         },
@@ -760,7 +767,7 @@
           "key": "mw/1/adjective/2a/1",
           "fingerprint": "83259904c0a7ab3aa94b98e98159bc471fc97de126280021a3c6921b62a38c2b",
           "core": "c1",
-          "interpretation": "車の音が続いた耳に音楽への変化がうれしく感じられる",
+          "interpretation": "ほっとして喜びを感じる",
           "gloss": "心地よい",
           "status": "verified"
         },
@@ -768,7 +775,7 @@
           "key": "mw/1/adjective/2b/1",
           "fingerprint": "94340aca95e7a3c0a5729e132b726c6f0caf93575cfa0e14967f9fc804dad8b0",
           "core": "c1",
-          "interpretation": "暑さを和らげる木陰がそこにいる人に喜ばれる",
+          "interpretation": "つらさを和らげてくれる",
           "gloss": "ありがたい",
           "status": "verified"
         },
@@ -776,7 +783,7 @@
           "key": "extra/would be grateful",
           "fingerprint": "7f087a5ce2b1faccfbc6e1bb1779cfc168fa98b379cb0f23ae6077e24f153207",
           "core": "c1",
-          "interpretation": "返事をもらえた場合の感謝を先に示して丁寧に頼む",
+          "interpretation": "感謝を先に示して丁寧に頼む",
           "gloss": "〜していただけるとありがたい",
           "status": "verified"
         }
@@ -806,9 +813,10 @@
                 "meaning": "動詞にする"
               }
             ],
-            "meaning": "ギリシャ語apologiaは弁明。英語の動詞も当初は弁護する意で、後に非を認めてわびる意が定着"
+            "meaning": "弁明する",
+            "detail": "弁明（ギリシャ語apologia）。英語でも弁護から謝罪へ"
           },
-          "bridge": "現代の日常用法では、問題に対して申し訳ないという気持ちを伝える。"
+          "bridge": "非を問われて応じる場面が共通"
         }
       ],
       "examples": [
@@ -816,7 +824,7 @@
           "key": "mw/1/vi/—/1",
           "fingerprint": "f02e56601cdf19d35fc317334ed24bae46e2fd1505832622139aec08ce123b76",
           "core": "c1",
-          "interpretation": "toでわびる相手を、forで自分が悪かった行為を示す",
+          "interpretation": "自分の行為の非を相手にわびる",
           "gloss": "謝る",
           "status": "verified"
         }
@@ -845,9 +853,10 @@
                 "meaning": "訴え・非難"
               }
             ],
-            "meaning": "訴えから解放する（excusare）"
+            "meaning": "訴えから解放する",
+            "detail": "訴えから解放する（excusare）"
           },
-          "bridge": "とがめられずに済む理由を出す側と、それを認める側がある。"
+          "bridge": "責任や義務から解き放つ"
         }
       ],
       "examples": [
@@ -855,7 +864,7 @@
           "key": "mw/1/vt/1a/1",
           "fingerprint": "b78544bf378f8a102c68b50a65035b178ad8371df585fd07c651eae44767486a",
           "core": "c1",
-          "interpretation": "返信の遅れをとがめずに受け入れてほしいと頼む",
+          "interpretation": "至らない点を責めずに済ませる",
           "gloss": "許す",
           "status": "verified"
         },
@@ -863,7 +872,7 @@
           "key": "mw/1/vt/1b/1",
           "fingerprint": "f17ff89fea81dd135408a6fe8925c37453314b8d57c57ce472632240e86b40b8",
           "core": "c1",
-          "interpretation": "責任をコーチに移して息子を非難から守ろうとする",
+          "interpretation": "別の理由を示して人を責めから守る",
           "gloss": "かばう",
           "status": "verified"
         },
@@ -871,7 +880,7 @@
           "key": "mw/1/vt/2/1",
           "fingerprint": "ac0125f684eb4d9ee1083f0a90137d791fbd262e2f4002cc6fdd7483e0447cb5",
           "core": "c1",
-          "interpretation": "今回のミスに限って責任を問わずに済ませる",
+          "interpretation": "落ち度があっても責めずにおく",
           "gloss": "大目に見る",
           "status": "verified"
         },
@@ -879,7 +888,7 @@
           "key": "mw/1/vt/3a/1",
           "fingerprint": "ea7bf2794e745fdba14ce49dbd7e02353073b2a705fbc8db109b92905b0dd2a0",
           "core": "c1",
-          "interpretation": "医療上の理由でfrom以下の参加義務を解かれる",
+          "interpretation": "参加する義務を解かれる",
           "gloss": "免除される",
           "status": "verified"
         },
@@ -887,7 +896,7 @@
           "key": "mw/1/vt/3b/1",
           "fingerprint": "f69acc75ddb98633501962c52be11ee73d362dd7b55bdbba1483cb5ff5525722",
           "core": "c1",
-          "interpretation": "食事の席に居続けることを求めず離れてよいか尋ねる",
+          "interpretation": "その場に残る義務を解かれる",
           "gloss": "退席を許される",
           "status": "verified"
         },
@@ -895,7 +904,7 @@
           "key": "mw/1/vt/4/1",
           "fingerprint": "fcb7e2490f418102acd78e49c8c9ef03a65fc53b1433d820fb6464b88618828c",
           "core": "c1",
-          "interpretation": "疲労という事情があっても無礼への非難は消えない",
+          "interpretation": "非を問わずに済む理由になる",
           "gloss": "正当化する",
           "status": "verified"
         },
@@ -903,7 +912,7 @@
           "key": "mw/2/noun/1/1",
           "fingerprint": "4da023c7bb988bb9b82378f8d28ca8d55a432f606af7f883c9c21f400df9bea7",
           "core": "c1",
-          "interpretation": "自分の落ち度をすぐに不問にする態度が反感を招く",
+          "interpretation": "自分の非を自分で不問にすること",
           "gloss": "自分を許すこと",
           "status": "verified"
         },
@@ -911,7 +920,7 @@
           "key": "mw/2/noun/2a/1",
           "fingerprint": "30a765cf35a697963a4b5cff4c0e90645b275bac44c03855525f0c596f2385c8",
           "core": "c1",
-          "interpretation": "家にいることをとがめられないよう雨を理由に使う",
+          "interpretation": "責めを逃れるために挙げる理由",
           "gloss": "口実",
           "status": "verified"
         },
@@ -919,7 +928,7 @@
           "key": "mw/2/noun/2b/1",
           "fingerprint": "05b8c38e7636eb396e9b622dd1c08cc61f43ca4c2edd6df651e9b3eb5004c0dd",
           "core": "c1",
-          "interpretation": "立ち去っても失礼にならないよう事情を述べる",
+          "interpretation": "席を外す理由を述べて許しを求める",
           "gloss": "断りを言う",
           "status": "verified"
         },
@@ -927,7 +936,7 @@
           "key": "mw/2/noun/2c/1",
           "fingerprint": "8171d2533fd0fb8e38e30a988c5f99d9c06267a4218b6c7e7d6e6ea721eee716",
           "core": "c1",
-          "interpretation": "保護者が欠席などを認めてもらうため事情を書いたもの",
+          "interpretation": "免除の根拠を示す書面",
           "gloss": "理由書",
           "status": "verified"
         },
@@ -935,7 +944,7 @@
           "key": "mw/2/noun/3/1",
           "fingerprint": "ddb76168e726bdd6b99d68d2efbd13fe567698165bca92808e17a0d731194faf",
           "core": "c1",
-          "interpretation": "不正をしても責められずに済む理由は一つもない",
+          "interpretation": "責めを免れられるだけの理由",
           "gloss": "弁解の余地",
           "status": "verified"
         },
@@ -943,7 +952,7 @@
           "key": "extra/excuse me",
           "fingerprint": "dd76713429155f9193475ee591ebc1556dd53d3f2bbf4fd0b65be73f2c1f59b1",
           "core": "c1",
-          "interpretation": "声をかけて相手の時間を取る失礼をあらかじめわびる",
+          "interpretation": "声をかける非礼を先にわびる",
           "gloss": "すみません",
           "status": "verified"
         }
@@ -972,9 +981,10 @@
                 "meaning": "動詞にする"
               }
             ],
-            "meaning": "celebrareは集まって敬意を示す、たたえる"
+            "meaning": "集まって敬意を示す",
+            "detail": "celebrareは集まって敬意を示す、たたえる"
           },
-          "bridge": "大切な出来事や価値を目に見える形で認める。"
+          "bridge": ""
         }
       ],
       "examples": [
@@ -982,7 +992,7 @@
           "key": "mw/1/vt/1a/1",
           "fingerprint": "908a6f6a62ea079fed55105192c28b36f5d3a965c4dcb882da2bfd395851ea28",
           "core": "c1",
-          "interpretation": "ピザを囲むことで勝利を特別な出来事として喜ぶ",
+          "interpretation": "特別な成果を喜び合う",
           "gloss": "祝う",
           "status": "verified"
         },
@@ -990,7 +1000,7 @@
           "key": "mw/1/vt/1b/1",
           "fingerprint": "f8f6f11336947c9eee416def87703f5927a5ea3e6ecf00c2a93f117ff487ecd0",
           "core": "c1",
-          "interpretation": "町ぐるみの行列で新年の到来を記念する",
+          "interpretation": "節目の日に特別な行事をする",
           "gloss": "祝う",
           "status": "verified"
         },
@@ -998,7 +1008,7 @@
           "key": "mw/1/vt/2/1",
           "fingerprint": "76c7bb4b1e0e5a5c87afbd1a9c28c12c1987f09675c1a354c580154596a7372d",
           "core": "c1",
-          "interpretation": "映画が普通の人々の勇気に光を当て、その価値を示す",
+          "interpretation": "作品を通じて価値をたたえる",
           "gloss": "称賛する",
           "status": "verified"
         },
@@ -1006,7 +1016,7 @@
           "key": "mw/1/vt/3/1",
           "fingerprint": "cb5ae5b0b2df1b783d7824fe622f2077884406f849ea958bb21d962a34df992e",
           "core": "c1",
-          "interpretation": "司祭が定められた儀式に従って聖なる行事を行う",
+          "interpretation": "特別な儀式を正式に行う",
           "gloss": "ミサを執り行う",
           "status": "verified"
         },
@@ -1014,7 +1024,7 @@
           "key": "mw/1/vi/1/1",
           "fingerprint": "e14df5c870332760c43554cb6b9b248d084bb5cd3ced5b40e09c08e1c0d54973",
           "core": "c1",
-          "interpretation": "合格という喜ばしい出来事は直前に出たので目的語を省ける",
+          "interpretation": "うれしいことを皆で喜ぶ",
           "gloss": "お祝いする",
           "status": "verified"
         },
@@ -1022,7 +1032,7 @@
           "key": "mw/1/vi/2/1",
           "fingerprint": "2043848eabc27765bb01cefbda984fc4b2abdca64aa2277925065e73688c541f",
           "core": "c1",
-          "interpretation": "村全体が復活祭の祝いに加わる",
+          "interpretation": "祭日に皆で祝いの行事をする",
           "gloss": "祝祭を行う",
           "status": "verified"
         }
@@ -1039,7 +1049,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "相手の喜びを共に喜ぶ",
+          "image": "喜びを分かち合う",
           "origin": {
             "parts": [
               {
@@ -1051,9 +1061,10 @@
                 "meaning": "喜びを示す"
               }
             ],
-            "meaning": "相手と喜びを共にする（congratulari）"
+            "meaning": "共に喜ぶ",
+            "detail": "相手と喜びを共にする（congratulari）"
           },
-          "bridge": "よい結果を得た人に、その喜びを言葉で返す。"
+          "bridge": ""
         }
       ],
       "examples": [
@@ -1061,7 +1072,7 @@
           "key": "mw/1/vt/1/1",
           "fingerprint": "69c3deeed22a97f567b963bcbd7b62312d27d1cbc896bdf675162d19753d5e71",
           "core": "c1",
-          "interpretation": "勝った本人を目的語に置き、onで祝う理由を添える",
+          "interpretation": "相手の成功を一緒に喜ぶ",
           "gloss": "祝福する",
           "status": "verified"
         },
@@ -1069,7 +1080,7 @@
           "key": "mw/1/vt/1.also/1",
           "fingerprint": "b37ef7a00bd3e05372abf81007d711c7e31f681460bad1be66d4c1279cad91e9",
           "core": "c1",
-          "interpretation": "喜びを向ける相手が自分自身なので、予備の鍵を持った自分の判断をほめる",
+          "interpretation": "自分の好判断を自分でたたえる",
           "gloss": "自分をほめる",
           "status": "verified"
         }
@@ -1098,9 +1109,10 @@
                 "meaning": "驚嘆する"
               }
             ],
-            "meaning": "驚きの目で見る（admirari）"
+            "meaning": "驚きの目で見る",
+            "detail": "驚きの目で見る（admirari）"
           },
-          "bridge": "すばらしさに心を引かれ、そこに目を向ける。"
+          "bridge": "驚くほどのよさに目を奪われる"
         }
       ],
       "examples": [
@@ -1108,7 +1120,7 @@
           "key": "mw/1/vt/1/1",
           "fingerprint": "0592794f1b8210512c77a0c99e5342f553ba75d60a4cfc731e100da3eac0413e",
           "core": "c1",
-          "interpretation": "過ちを認めた態度に人としての立派さを感じる",
+          "interpretation": "人の行動に感心し敬意を抱く",
           "gloss": "敬服する",
           "status": "verified"
         },
@@ -1116,7 +1128,7 @@
           "key": "extra/admire the view",
           "fingerprint": "d825c9e3bfd3d3174eb8a0f480f2f0a32665f20f8e0261ec52309e507aaf33ba",
           "core": "c1",
-          "interpretation": "風景の美しさに引かれ足を止めてじっくり見る",
+          "interpretation": "美しさに心を引かれて見入る",
           "gloss": "見とれる",
           "status": "verified"
         }
@@ -1145,9 +1157,10 @@
                 "meaning": "押す"
               }
             ],
-            "meaning": "押し付けて印をつける（imprimereの過去分詞impressus）"
+            "meaning": "押して印をつける",
+            "detail": "押し付けて印をつける（imprimereの過去分詞impressus）"
           },
-          "bridge": "物に残る跡を、人の心や作品に残る影響に重ねる。"
+          "bridge": ""
         },
         {
           "id": "c2",
@@ -1165,7 +1178,7 @@
             ],
             "meaning": "軍務に就かせる"
           },
-          "bridge": "本人の希望や本来の用途にかかわらず役目を割り当てる。"
+          "bridge": ""
         }
       ],
       "examples": [
@@ -1173,7 +1186,7 @@
           "key": "mw/1/vt/1a/1",
           "fingerprint": "358b0a2ef1cd71d2557f78172bdfd29f413b6291572b16975adc9f31a8470a27",
           "core": "c1",
-          "interpretation": "落ち着いた返答が審査員の心に好ましい跡を残す",
+          "interpretation": "相手の心によい印象を刻む",
           "gloss": "好印象を与える",
           "status": "verified"
         },
@@ -1181,7 +1194,7 @@
           "key": "mw/1/vt/1b/1",
           "fingerprint": "6a781d9bda91d33aa2adb8c9e0c505080600a66dccc3de5574efe5650ad77726",
           "core": "c1",
-          "interpretation": "記録の大切さをuponの相手の心に刻むよう強調する",
+          "interpretation": "忘れぬよう大切さを心に刻む",
           "gloss": "強く言い聞かせる",
           "status": "verified"
         },
@@ -1189,7 +1202,7 @@
           "key": "mw/1/vt/2a/1",
           "fingerprint": "e01a5de7758698141cad8eb3817703be1f69226401343b73188a8e4c6d913de7",
           "core": "c1",
-          "interpretation": "柔らかい粘土に葉がめり込むよう力を加える",
+          "interpretation": "跡が残るように押し込む",
           "gloss": "押し付ける",
           "status": "verified"
         },
@@ -1197,7 +1210,7 @@
           "key": "mw/1/vt/2b/1",
           "fingerprint": "abf510ee60166f4d5e9276656df3a3381415f4fdd4d259c53ab3c8196e3f25ec",
           "core": "c1",
-          "interpretation": "ふたに押した結果として残す星形を目的語にする",
+          "interpretation": "型を押して形を残す",
           "gloss": "型押しする",
           "status": "verified"
         },
@@ -1205,7 +1218,7 @@
           "key": "mw/1/vt/2c/1",
           "fingerprint": "55855c85fb0ea489b5d7db064f25e45c977483b9bdde1432f0cbd8f98bed7498",
           "core": "c1",
-          "interpretation": "押される石けんが主語で、残るバラ模様をwithで示す",
+          "interpretation": "表面に押した模様が残る",
           "gloss": "模様を刻む",
           "status": "verified"
         },
@@ -1213,7 +1226,7 @@
           "key": "mw/1/vt/3/1",
           "fingerprint": "12ddea87550f35e4dcaa88b6f2d845e9ed5adfd030a6b02a1bd4cbec93a46169",
           "core": "c1",
-          "interpretation": "ピストンが流体を押すときの力の作用に焦点がある",
+          "interpretation": "外から押す力を伝える",
           "gloss": "力を加える",
           "status": "verified"
         },
@@ -1221,7 +1234,7 @@
           "key": "mw/1/vi/—/1",
           "fingerprint": "c923d454c0254aa96464b79820946a1bc20122291d9fd133312842db29883bde",
           "core": "c1",
-          "interpretation": "読者を明示せず、小説が心に残るほどの効果を上げられなかったと述べる",
+          "interpretation": "心に強い印象を残す",
           "gloss": "感銘を与える",
           "status": "verified"
         },
@@ -1229,7 +1242,7 @@
           "key": "mw/2/noun/1/1",
           "fingerprint": "29e03dd397e3e4ed77bf8d696bc62bf0571c0e0be30d25b4bdae4f245bf2ae8e",
           "core": "c1",
-          "interpretation": "庭の造りに残った特徴から設計者らしさが読み取れる",
+          "interpretation": "作品に残る作り手らしさ",
           "gloss": "個性の跡",
           "status": "verified"
         },
@@ -1237,7 +1250,7 @@
           "key": "mw/2/noun/2/1",
           "fingerprint": "05c290534eb5bb5ddae8c390738b013fa32f9256a92d00d6ed1bace779d4c9a9",
           "core": "c1",
-          "interpretation": "戦争を経験した跡が文章に長く深く残る",
+          "interpretation": "後の作品にも残る経験の跡",
           "gloss": "影響",
           "status": "verified"
         },
@@ -1245,7 +1258,7 @@
           "key": "mw/2/noun/3/1",
           "fingerprint": "bdacecf7f9396cc5cc353fb7ebe03cd7e2be48343a26346e55b26fdef6af091a",
           "core": "c1",
-          "interpretation": "ろうがへこむ原因となった、印を押す作用を指す",
+          "interpretation": "跡をつけるほどの圧力",
           "gloss": "押し付ける力",
           "status": "verified"
         },
@@ -1253,7 +1266,7 @@
           "key": "mw/2/noun/4a/1",
           "fingerprint": "650abbfcc8217762fa449fdcd0f806744f90bf3cafb0b83ed6d1d2e56a574468",
           "core": "c1",
-          "interpretation": "靴底が泥を押して残したくぼみを指す",
+          "interpretation": "足で踏んで残したくぼみ",
           "gloss": "足跡",
           "status": "verified"
         },
@@ -1261,7 +1274,7 @@
           "key": "mw/2/noun/4b/1",
           "fingerprint": "2b3137e6f50812abf9a14c0eb3391f31f05c057895de3a7aa4a990b6d1973295",
           "core": "c1",
-          "interpretation": "ろうに押し移された王冠の形に注目する",
+          "interpretation": "印を押して残った形",
           "gloss": "印影",
           "status": "verified"
         },
@@ -1269,7 +1282,7 @@
           "key": "mw/2/noun/4c/1",
           "fingerprint": "4a41ff20d0a1403514a9fb0eb4b53e9115e3c5f4c3fa9adcc1bbffc90364b51d",
           "core": "c1",
-          "interpretation": "法的な訓練を受けた思考の特徴が文体に写し取られている",
+          "interpretation": "考え方が文章に刻まれたもの",
           "gloss": "表れ",
           "status": "verified"
         },
@@ -1277,7 +1290,7 @@
           "key": "mw/3/vt/1/1",
           "fingerprint": "4c711e5689406afa873bf725d6155ef74137033d7dcb342db92f1e9e1fde5dbf",
           "core": "c2",
-          "interpretation": "船乗りが本人の意思に関係なく海軍に組み込まれる",
+          "interpretation": "本人の意思を問わず兵に取る",
           "gloss": "強制徴募する",
           "status": "verified"
         },
@@ -1285,7 +1298,7 @@
           "key": "mw/3/vt/2a/1",
           "fingerprint": "e4bc1acd705ffe82c8bce1a254d345ce9310ef5496dd9b23e2a714bbcccb65e1",
           "core": "c2",
-          "interpretation": "親類にまで頼み込んでinto以下の作業に引っ張り込む",
+          "interpretation": "半ば強引に手伝わせる",
           "gloss": "駆り出す",
           "status": "verified"
         },
@@ -1293,7 +1306,7 @@
           "key": "mw/3/vt/2b/1",
           "fingerprint": "c041bc1cf89964ab0e85c22eab5604c0123380dac0c8de6495e8723542390e3b",
           "core": "c2",
-          "interpretation": "本来は荷物を入れる物にテーブルの役を急に担わせる",
+          "interpretation": "本来と違う役目に急きょ使う",
           "gloss": "間に合わせに使う",
           "status": "verified"
         },
@@ -1301,7 +1314,7 @@
           "key": "mw/4/noun/—/1",
           "fingerprint": "f0a4d5915b62dbc0eabf7babc75ded96cbad88f10a7aa97354ae49b60114e7a1",
           "core": "c2",
-          "interpretation": "商船の乗組員を本人の意思に反して軍務に取る行為",
+          "interpretation": "無理に人を兵役に就かせること",
           "gloss": "強制徴募",
           "status": "verified"
         },
@@ -1309,7 +1322,7 @@
           "key": "extra/be impressed by",
           "fingerprint": "c7bfdb4e70164d12c01a8a8bfaa763d4bddb9e27844d6e13e84bf244427d9cb9",
           "core": "c1",
-          "interpretation": "遅れに冷静に対応した姿が私の心に強く残る",
+          "interpretation": "心に残るほどすごいと感じる",
           "gloss": "感心する",
           "status": "verified"
         }
@@ -1338,9 +1351,10 @@
                 "meaning": "見守る"
               }
             ],
-            "meaning": "よく見て判断する（eswarderから英仏語awarder）"
+            "meaning": "よく見て判断する",
+            "detail": "よく見て判断する（eswarderから英仏語awarder）"
           },
-          "bridge": "審査の末に誰が何を受け取るかが決まる。"
+          "bridge": "誰に何を与えるか決める"
         }
       ],
       "examples": [
@@ -1348,7 +1362,7 @@
           "key": "mw/1/vt/1/1",
           "fingerprint": "956fb60bac5b7a4f97b48e2940c722678c622d3a661fe04933db45bf68b0098e",
           "core": "c1",
-          "interpretation": "学校が選考の結果、彼女を奨学金の受け手に決める",
+          "interpretation": "審査して受け取る人を決める",
           "gloss": "授与する",
           "status": "verified"
         },
@@ -1356,7 +1370,7 @@
           "key": "mw/1/vt/2/1",
           "fingerprint": "62dafd10cc54da3a98a57e9f9f561a2d101245bda50f2870e1edec215151b0e5",
           "core": "c1",
-          "interpretation": "裁判所が彼に賠償金を受け取る権利を認める",
+          "interpretation": "裁判で賠償を受ける権利を認める",
           "gloss": "支払いを命じる",
           "status": "verified"
         },
@@ -1364,7 +1378,7 @@
           "key": "mw/2/noun/1/1",
           "fingerprint": "63424a2655a77ee37a9cf72419ac0c79fce8596cda041c8ea021a5efdd942d8f",
           "core": "c1",
-          "interpretation": "審査で映画に与えられた栄誉を数えている",
+          "interpretation": "審査で功績を認めたしるし",
           "gloss": "賞",
           "status": "verified"
         },
@@ -1372,7 +1386,7 @@
           "key": "mw/2/noun/2a/1",
           "fingerprint": "45d2c31d52ae2f4924734772f4413564f032f5ea77c5dde05d454d598a39abc5",
           "core": "c1",
-          "interpretation": "争いを調べた仲裁人が下した結論を指す",
+          "interpretation": "言い分を審査して下した結論",
           "gloss": "仲裁判断",
           "status": "verified"
         },
@@ -1380,7 +1394,7 @@
           "key": "mw/2/noun/2b/1",
           "fingerprint": "852ee63df86a3a7a3df43ebb522a3552a9f662e67c9f9b0160595ff46922a75d",
           "core": "c1",
-          "interpretation": "判断の内容を記し署名した文書そのものが届く",
+          "interpretation": "仲裁の結論を記した文書",
           "gloss": "仲裁判断書",
           "status": "verified"
         }
@@ -1409,9 +1423,10 @@
                 "meaning": "平らな"
               }
             ],
-            "meaning": "平らにする・明らかにする（explanare）"
+            "meaning": "平らにする・明らかにする",
+            "detail": "平らにする・明らかにする（explanare）"
           },
-          "bridge": "折り重なったものを広げるように、見えなかった関係を見せる。"
+          "bridge": "障害をならして分かりやすくする"
         }
       ],
       "examples": [
@@ -1419,7 +1434,7 @@
           "key": "mw/1/vt/1a/1",
           "fingerprint": "55047d2a69a6021daf6daac8bc4a5beb91d35b004c58a1d6d23a6b4b512e218f",
           "core": "c1",
-          "interpretation": "提案の中身を理事会が理解できる形で示す",
+          "interpretation": "考えの筋道を相手に示す",
           "gloss": "説明する",
           "status": "verified"
         },
@@ -1427,7 +1442,7 @@
           "key": "mw/1/vt/1b/1",
           "fingerprint": "c5310cc2b189cc51afbde1a840043bfb9ecf5c87d4b38cae7f016356338bac6d",
           "core": "c1",
-          "interpretation": "鍵の動作の仕組みを順を追って明らかにする",
+          "interpretation": "動く仕組みを順に明かす",
           "gloss": "仕組みを説明する",
           "status": "verified"
         },
@@ -1435,7 +1450,7 @@
           "key": "mw/1/vt/2/1",
           "fingerprint": "bb2532675cb66b7ed327ec3f368cb0bc6f20f70e0bcbe2a14092be4c1ea42d62",
           "core": "c1",
-          "interpretation": "管の破損がわかると圧力が急に落ちた理由が見える",
+          "interpretation": "原因が分かり結果に合点がいく",
           "gloss": "原因である",
           "status": "verified"
         },
@@ -1443,7 +1458,7 @@
           "key": "mw/1/vt/3/1",
           "fingerprint": "d537b1840b1fd85e8976947f878ce3634ef27d200cd4812aa82c7c38352651f1",
           "core": "c1",
-          "interpretation": "模型によって需要から価格へどう影響が及ぶかがわかる",
+          "interpretation": "現象の裏にある関係を明かす",
           "gloss": "解明する",
           "status": "verified"
         },
@@ -1451,7 +1466,7 @@
           "key": "mw/1/vi/—/1",
           "fingerprint": "850dac68b24a735d92717bcb74908ebd00df1caed7bafdc0f575a00805fc8ea2",
           "core": "c1",
-          "interpretation": "聞き手がまだ知らない事情を話せば納得してもらえると訴える",
+          "interpretation": "訳を話して納得してもらう",
           "gloss": "事情を話す",
           "status": "verified"
         },
@@ -1459,7 +1474,7 @@
           "key": "extra/explain away",
           "fingerprint": "505b3e8794e826875e9f03fe8a14cf15e174997472337c3812eea9cbaa1491eb",
           "core": "c1",
-          "interpretation": "awayは説明によって記録の抜けを問題でなくしてしまう方向を添える",
+          "interpretation": "理由をつけて疑問を消そうとする",
           "gloss": "説明して片付ける",
           "status": "verified"
         },
@@ -1467,7 +1482,7 @@
           "key": "extra/explain oneself",
           "fingerprint": "72f3804f81ae9adaa2e7e8aad35950e6cb65c841d0c346904c11935a309ea2e4",
           "core": "c1",
-          "interpretation": "myselfは自分の言動の意図や事情を明らかにすることを示す",
+          "interpretation": "自分の言動の訳を明らかにする",
           "gloss": "釈明する",
           "status": "verified"
         }
@@ -1496,9 +1511,10 @@
                 "meaning": "書く"
               }
             ],
-            "meaning": "書き写す・描く（describere）"
+            "meaning": "書き写す・描く",
+            "detail": "書き写す・描く（describere）"
           },
-          "bridge": "言葉でも線でも、特徴をたどれば形が浮かぶ。"
+          "bridge": ""
         }
       ],
       "examples": [
@@ -1506,7 +1522,7 @@
           "key": "mw/1/vt/1/1",
           "fingerprint": "43be126aac7af9be6d4f2a70946a84df1351a6dc5b08ceff0e602f5d4427b15d",
           "core": "c1",
-          "interpretation": "聞き手が紛失したかばんを思い浮かべられるよう特徴を伝える",
+          "interpretation": "言葉で姿が浮かぶようにする",
           "gloss": "特徴を説明する",
           "status": "verified"
         },
@@ -1514,7 +1530,7 @@
           "key": "mw/1/vt/2/1",
           "fingerprint": "19158972143455dd034948316da6f7b67cc687ad2ac4167de15df25f1c921296",
           "core": "c1",
-          "interpretation": "海岸の入り組んだ輪郭を地図上の線で再現する",
+          "interpretation": "線で実際の形を写し取る",
           "gloss": "描き示す",
           "status": "verified"
         },
@@ -1522,7 +1538,7 @@
           "key": "mw/1/vt/4/1",
           "fingerprint": "c67d23699eacb351d993c55f63be5f654016b59af69760d36d4de167b3e0f01a",
           "core": "c1",
-          "interpretation": "球が通った点をつなぐと空中に大きな弧が浮かぶ",
+          "interpretation": "動いた跡が一つの形になる",
           "gloss": "弧を描く",
           "status": "verified"
         },
@@ -1530,7 +1546,7 @@
           "key": "extra/describe as",
           "fingerprint": "40fd3b37ccb7dfcb04be5fec86b377777930a28681d982402a3b47453f738248",
           "core": "c1",
-          "interpretation": "as以下で登山のどんな特徴を切り取って伝えたかを示す",
+          "interpretation": "どう感じたかを言葉で描く",
           "gloss": "〜だと評する",
           "status": "verified"
         }
@@ -1559,9 +1575,10 @@
                 "meaning": "動詞にする"
               }
             ],
-            "meaning": "共通のものにする（communicare）"
+            "meaning": "共通のものにする",
+            "detail": "共通のものにする（communicare）"
           },
-          "bridge": "一方にあるものが他方にも届く経路を考える。"
+          "bridge": "伝えて共有する"
         }
       ],
       "examples": [
@@ -1569,7 +1586,7 @@
           "key": "mw/1/vt/1a/1",
           "fingerprint": "f2816a9d880f8c7419f2c97f77b01c07936e89acc868b709aad31574517dd2d9",
           "core": "c1",
-          "interpretation": "変更点を職員も知っている状態にする",
+          "interpretation": "必要な知らせを相手に届ける",
           "gloss": "伝達する",
           "status": "verified"
         },
@@ -1577,7 +1594,7 @@
           "key": "mw/1/vt/1b/1",
           "fingerprint": "e83c208d93185326c0c5c0d2c66cd693514a3f43436862c12be8680010126e30",
           "core": "c1",
-          "interpretation": "言葉がなくても手の震えを通して恐怖が周囲に伝わる",
+          "interpretation": "身ぶりを通して心情が伝わる",
           "gloss": "物語る",
           "status": "verified"
         },
@@ -1585,7 +1602,7 @@
           "key": "mw/1/vt/2/1",
           "fingerprint": "a7f98c5f31a30bbe6809a6775ae779b2e52ff857bca3a76165ecc4fd414d0a02",
           "core": "c1",
-          "interpretation": "唾液が人から人へ病気が移る経路になる",
+          "interpretation": "病原体が人から人へ移る",
           "gloss": "感染する",
           "status": "verified"
         },
@@ -1593,7 +1610,7 @@
           "key": "mw/1/vi/1/1",
           "fingerprint": "04b41e85d69730dbcbd9e7948a373880b3f51f02c499e7d6a71f3fe7e41631b6",
           "core": "c1",
-          "interpretation": "絵を通じて互いの考えが双方に届く",
+          "interpretation": "手段を工夫して思いを伝え合う",
           "gloss": "意思を通わせる",
           "status": "verified"
         },
@@ -1601,7 +1618,7 @@
           "key": "mw/1/vi/2/1",
           "fingerprint": "41eb1c7bddabe9080e7511cfa2b0983707c355696f44451a6ad629c7b69327a6",
           "core": "c1",
-          "interpretation": "細い通路が間をつなぎ二室を行き来できる",
+          "interpretation": "離れた空間の間を行き来できる",
           "gloss": "通じている",
           "status": "verified"
         },
@@ -1609,7 +1626,7 @@
           "key": "mw/1/vi/3/1",
           "fingerprint": "1239a3fcce8171576177ef12a9604dbad9c233934e873335d184d71529a86ef1",
           "core": "c1",
-          "interpretation": "教会の文脈では信徒が共にあずかる聖餐を指す決まった用法",
+          "interpretation": "聖餐を共にして信仰を分かち合う",
           "gloss": "聖餐を受ける",
           "status": "verified"
         }
@@ -1626,7 +1643,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "内にあるものを形にして出す",
+          "image": "内から形にして出す",
           "origin": {
             "parts": [
               {
@@ -1638,9 +1655,10 @@
                 "meaning": "押す"
               }
             ],
-            "meaning": "押し出す（exprimereの過去分詞expressus）"
+            "meaning": "押し出す",
+            "detail": "押し出す（exprimereの過去分詞expressus）"
           },
-          "bridge": "中のものを外に出す動きを、考えが見える形になることにも重ねる。"
+          "bridge": "心の内から外へ"
         },
         {
           "id": "c2",
@@ -1652,9 +1670,10 @@
                 "meaning": "はっきり示された"
               }
             ],
-            "meaning": "古仏語expresを経て明示的な、特別にという意味がある"
+            "meaning": "明示的な・特別に",
+            "detail": "古仏語expresを経て明示的な、特別にという意味がある"
           },
-          "bridge": "何のためかをはっきり限定する。"
+          "bridge": ""
         },
         {
           "id": "c3",
@@ -1666,9 +1685,10 @@
                 "meaning": "特別にあてた"
               }
             ],
-            "meaning": "特別の使者、急送の便。列車では特定の駅へ走る便を指した"
+            "meaning": "特別の使者・急送の便",
+            "detail": "特別の使者、急送の便。列車では特定の駅へ走る便を指した"
           },
-          "bridge": "特別に仕立てた便のうち、現代では途中の手間や停車を省く速さが目立つ。"
+          "bridge": ""
         }
       ],
       "examples": [
@@ -1676,7 +1696,7 @@
           "key": "mw/1/vt/1a/1",
           "fingerprint": "1a8d1459aa13fb35f2111a809c24f24e3006867dc4fb66e205700b4c14313f57",
           "core": "c1",
-          "interpretation": "心にある心配を書面にして相手に見せる",
+          "interpretation": "心の内を文字にして伝える",
           "gloss": "表明する",
           "status": "verified"
         },
@@ -1684,7 +1704,7 @@
           "key": "mw/1/vt/1b/1",
           "fingerprint": "e68a7713bfa67c39fb193356c5f9e5ac032a7b0d5b26f49fca8c769820ef06f9",
           "core": "c1",
-          "interpretation": "myselfは自分の内面を指し、日本語ならそれを言葉にしやすい",
+          "interpretation": "自分の思いを言葉にする",
           "gloss": "自分の考えを表す",
           "status": "verified"
         },
@@ -1692,7 +1712,7 @@
           "key": "mw/1/vt/1c/1",
           "fingerprint": "711fa305f7ea8f3f4082aeba09aed59956dba23b441ab000603febbb08ce9478",
           "core": "c1",
-          "interpretation": "踊りという身体の動きに自分の内面を映す",
+          "interpretation": "体の動きで内面を伝える",
           "gloss": "自己表現する",
           "status": "verified"
         },
@@ -1700,7 +1720,7 @@
           "key": "mw/1/vt/1d/1",
           "fingerprint": "b986257a994c5fd0c8551866094007297428b094ad8bb489999dbfa909dfafe8",
           "core": "c1",
-          "interpretation": "本人が言わなくても安心した気持ちが顔に出る",
+          "interpretation": "感情が表情となって外に出る",
           "gloss": "表す",
           "status": "verified"
         },
@@ -1708,7 +1728,7 @@
           "key": "mw/1/vt/1e/1",
           "fingerprint": "ec4fff2204f575f88790ba01642a5ee529c988165de9a3a31a21749375f6a8da",
           "core": "c1",
-          "interpretation": "同じ答えをas以下で指定された分数の形に直す",
+          "interpretation": "同じ値を別の形で書き表す",
           "gloss": "表記する",
           "status": "verified"
         },
@@ -1716,7 +1736,7 @@
           "key": "mw/1/vt/1f/1",
           "fingerprint": "55309b4466165699ae39c0bed6ee78039dd6898f2725c31d03f92ed3ccdca064",
           "core": "c1",
-          "interpretation": "わずかな線が鳥の姿を目に見える形にする",
+          "interpretation": "線を使って形を浮かび上がらせる",
           "gloss": "描き出す",
           "status": "verified"
         },
@@ -1724,7 +1744,7 @@
           "key": "mw/1/vt/2/1",
           "fingerprint": "f1f82ea432ea7b0d8342b7107fa67e82969c83ff124ab0638d8c3f9983dab9c3",
           "core": "c3",
-          "interpretation": "書類を通常より早く届く便に載せる",
+          "interpretation": "特別扱いで急いで届ける",
           "gloss": "速達で送る",
           "status": "verified"
         },
@@ -1732,7 +1752,7 @@
           "key": "mw/1/vt/3a/1",
           "fingerprint": "67564d04ee500f261b2e689fbf75e97c42ae5710b5fe32b1723bf6c45f265f25",
           "core": "c1",
-          "interpretation": "レモンを押して外に取り出す液体が目的語になる",
+          "interpretation": "押して中の液を取り出す",
           "gloss": "搾り出す",
           "status": "verified"
         },
@@ -1740,7 +1760,7 @@
           "key": "mw/1/vt/3b/1",
           "fingerprint": "516b6fe0f19fefd90857f9a32855dd8b30a65ddb2d84960dd1165ce545ab6303",
           "core": "c1",
-          "interpretation": "こちらは油を出すために圧力をかけられる種子が主語になる",
+          "interpretation": "中身が出るまで圧力をかける",
           "gloss": "圧搾する",
           "status": "verified"
         },
@@ -1748,7 +1768,7 @@
           "key": "mw/1/vt/4/1",
           "fingerprint": "f735912ab5ab7150a91f5c3bb48ab6bce5f10e427b98db10748b4df55bee7623",
           "core": "c1",
-          "interpretation": "遺伝子の情報が働き、産物が作られるのが夜に限られる",
+          "interpretation": "遺伝情報を働く形にする",
           "gloss": "遺伝子を発現する",
           "status": "verified"
         },
@@ -1756,7 +1776,7 @@
           "key": "mw/1/vt/4.also/1",
           "fingerprint": "73d8d7358d20e1e159e15faaa5868276de94f01d7718141df9ed1b8359451f62",
           "core": "c1",
-          "interpretation": "遺伝情報から作られたタンパク質が細胞の表面に現れる",
+          "interpretation": "遺伝情報をもとにタンパク質を作る",
           "gloss": "タンパク質を発現する",
           "status": "verified"
         },
@@ -1764,7 +1784,7 @@
           "key": "mw/2/adjective/1a/1",
           "fingerprint": "e64e80749717d5662c6e7a14a33cedbd0176491af70640cf5dff3a9e37791668",
           "core": "c2",
-          "interpretation": "黙認では足りず、許可がはっきり示される必要がある",
+          "interpretation": "言葉などで明確に示された",
           "gloss": "明示的な",
           "status": "verified"
         },
@@ -1772,7 +1792,7 @@
           "key": "mw/2/adjective/1b/1",
           "fingerprint": "a4e677f3abe68ec8913b0c37ef7b44459ca4e71184cd7a3afcf6de9a13dacfd4",
           "core": "c2",
-          "interpretation": "言い換えを挟まず本人が実際に使った言葉を指す",
+          "interpretation": "本人が口にしたとおりの",
           "gloss": "まさにその",
           "status": "verified"
         },
@@ -1780,7 +1800,7 @@
           "key": "mw/2/adjective/2a/1",
           "fingerprint": "7233b40c9c8682d4470dba6181aadc30941d5283c038d415ae43744a3fad424c",
           "core": "c2",
-          "interpretation": "訪問の目的を会うこと一点に絞って強調する",
+          "interpretation": "目的をその一点に絞った",
           "gloss": "ほかでもない",
           "status": "verified"
         },
@@ -1788,7 +1808,7 @@
           "key": "mw/2/adjective/2b/1",
           "fingerprint": "32bbc7172057e4a564d316c5a44604fc1cb4e50ffb76e948f8767d6540a82a11",
           "core": "c2",
-          "interpretation": "施設の用途を冷凍食品の取り扱いに限定する",
+          "interpretation": "特定の用途に限って設けた",
           "gloss": "専用の",
           "status": "verified"
         },
@@ -1796,7 +1816,7 @@
           "key": "mw/2/adjective/3a/1",
           "fingerprint": "0e074c823d3c5de0c3f83b6c95e4a61cef8b9e075a3d7c217f308ab3a9df2d3b",
           "core": "c3",
-          "interpretation": "途中駅をいくつか飛ばし到着を早める",
+          "interpretation": "停車駅を絞って早く着く",
           "gloss": "急行の",
           "status": "verified"
         },
@@ -1804,7 +1824,7 @@
           "key": "mw/2/adjective/3b/1",
           "fingerprint": "1229f23ba01570a2da7fd3290c4fc7a98e3646f7b6414d1006b12cdfb1b83b29",
           "core": "c3",
-          "interpretation": "少量の買い物客だけを通し会計の待ち時間を短くする",
+          "interpretation": "対象を絞って早く通す",
           "gloss": "少量客専用の",
           "status": "verified"
         },
@@ -1812,7 +1832,7 @@
           "key": "mw/2/adjective/3c(1)/1",
           "fingerprint": "692b798bd6ef69241c12de585fb36ab34f5cba34be52f05d188eb4e93aebb433",
           "core": "c3",
-          "interpretation": "通常の配送より早く届く便を選べるか尋ねる",
+          "interpretation": "普通より優先して届ける",
           "gloss": "速達の",
           "status": "verified"
         },
@@ -1820,7 +1840,7 @@
           "key": "mw/2/adjective/3c(2)/1",
           "fingerprint": "ded0b3c9e1d9a141ab791179582a61f576cefe6bec445e5e8c5bfaf8fcd89905",
           "core": "c3",
-          "interpretation": "封筒を急いで扱うべきことをラベルが示す",
+          "interpretation": "優先して運ぶ目印となる",
           "gloss": "速達用の",
           "status": "verified"
         },
@@ -1828,7 +1848,7 @@
           "key": "mw/3/noun/1a(1)/1",
           "fingerprint": "b0cd3d435cf3f11e47ee133a0c79135c8d891dc064d1e7df0203cab85d3d72ea",
           "core": "c3",
-          "interpretation": "byの後で小包を早く届ける輸送方法を指す",
+          "interpretation": "優先して届ける配送方式",
           "gloss": "速達便",
           "status": "verified"
         },
@@ -1836,7 +1856,7 @@
           "key": "mw/3/noun/1a(2)/1",
           "fingerprint": "55f5242e09119b55a35885adfb72c130f1f522bac420c3879a7a9331061cefca",
           "core": "c3",
-          "interpretation": "貨物の急送を引き受ける地元の業者を指す",
+          "interpretation": "急ぎの荷物を扱う業者",
           "gloss": "急送会社",
           "status": "verified"
         },
@@ -1844,7 +1864,7 @@
           "key": "mw/3/noun/1b/1",
           "fingerprint": "02af45b7306f05589971a3706b68a327c614f76ca5efd854749d9fff2148fdc3",
           "core": "c3",
-          "interpretation": "王が急ぎの用件のため特別に送り出す人",
+          "interpretation": "急ぎの知らせを運ぶ人",
           "gloss": "急使",
           "status": "verified"
         },
@@ -1852,7 +1872,7 @@
           "key": "mw/3/noun/1c/1",
           "fingerprint": "e120277397359e84438d4f2f3eabb247b5549b2e4d4b7940d31926be87cdbfa9",
           "core": "c3",
-          "interpretation": "急いで届けられた勝利の知らせそのものを指す",
+          "interpretation": "急いで届けられた知らせ",
           "gloss": "急報",
           "status": "verified"
         },
@@ -1860,7 +1880,7 @@
           "key": "mw/3/noun/1d/1",
           "fingerprint": "10b5caa40173fcdab9ce9e736b94e37db59b36a4e35bbfa68ae43aea50a289d9",
           "core": "c3",
-          "interpretation": "手紙が通常より早い特別な経路で到着した",
+          "interpretation": "優先扱いの便を使って",
           "gloss": "速達で",
           "status": "verified"
         },
@@ -1868,7 +1888,7 @@
           "key": "mw/3/noun/2/1",
           "fingerprint": "fd9f3663f56180a1df7d18703c59ed66c0a3dd47ad1710d035b2fba716166d8e",
           "core": "c3",
-          "interpretation": "朝に乗ったものなので停車駅の少ない列車を指す",
+          "interpretation": "途中の駅を通過して急ぐ列車",
           "gloss": "急行列車",
           "status": "verified"
         },
@@ -1876,7 +1896,7 @@
           "key": "mw/4/adverb/1/1",
           "fingerprint": "076820cc918b34e0c679203d46094b6a2c737217e6fdfdd9867bfa4cbcf08018",
           "core": "c3",
-          "interpretation": "送る動作に直接添え、急ぐ扱いを指定する",
+          "interpretation": "通常より早く届く扱いで",
           "gloss": "速達で",
           "status": "verified"
         }
@@ -1893,7 +1913,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "先のことを確かなものとして示す",
+          "image": "先のことを保証する",
           "origin": {
             "parts": [
               {
@@ -1905,9 +1925,10 @@
                 "meaning": "送る"
               }
             ],
-            "meaning": "前もって保証する（promittere、名詞promissum）"
+            "meaning": "前もって保証する",
+            "detail": "前もって保証する（promittere、名詞promissum）"
           },
-          "bridge": "将来のことを先に示すのが人の言葉なら約束、今見える兆しなら期待になる。"
+          "bridge": ""
         }
       ],
       "examples": [
@@ -1915,7 +1936,7 @@
           "key": "mw/1/noun/1a/1",
           "fingerprint": "25083396dac73b25988d72fc3be484a75fd26247640a794b573e5abedcd6c2b4",
           "core": "c1",
-          "interpretation": "帰宅時刻について相手が当てにできる言葉を与えた",
+          "interpretation": "将来の行動を保証する言葉",
           "gloss": "約束",
           "status": "verified"
         },
@@ -1923,7 +1944,7 @@
           "key": "mw/1/noun/1b/1",
           "fingerprint": "cb68171edafb2025184026dc6bc83e79bf64dba4d3f53d2302c64ca09c4c7f3e",
           "core": "c1",
-          "interpretation": "将来の行動についての言明に法的な拘束力が認められた",
+          "interpretation": "法的な効力を持つ取り決め",
           "gloss": "約束",
           "status": "verified"
         },
@@ -1931,7 +1952,7 @@
           "key": "mw/1/noun/2/1",
           "fingerprint": "21f393edd236c5fe057448e2c2acc1d2aa747cec6a3f8c000d061dcbfffca5f6",
           "core": "c1",
-          "interpretation": "今の演奏が将来の活躍を期待させる",
+          "interpretation": "将来の活躍を期待させる兆し",
           "gloss": "将来性",
           "status": "verified"
         },
@@ -1939,7 +1960,7 @@
           "key": "mw/1/noun/3/1",
           "fingerprint": "898e18e7acdff08975ba8e1725258dddf5f4ec8aab3a5d9db9a41482a73b6b75",
           "core": "c1",
-          "interpretation": "当選後に実現すると有権者に示した具体的な事業",
+          "interpretation": "当選後の行動を有権者に誓うこと",
           "gloss": "公約",
           "status": "verified"
         },
@@ -1947,7 +1968,7 @@
           "key": "mw/2/vt/1/1",
           "fingerprint": "68acb0313d0ab3dc1bd1306864796b9dd4b13ab9ba467953fd2fc0df094110b3",
           "core": "c1",
-          "interpretation": "父が当てにできるよう電話すると請け合う",
+          "interpretation": "将来の行動を相手に誓う",
           "gloss": "約束する",
           "status": "verified"
         },
@@ -1955,7 +1976,7 @@
           "key": "mw/2/vt/4/1",
           "fingerprint": "62b6ccc15cf0a6b25d13c6618c320a2c8c9e9c9c769ffc05c32c08946556ed05",
           "core": "c1",
-          "interpretation": "試合前から接戦を見込める材料がある",
+          "interpretation": "今の様子が先の展開を予告する",
           "gloss": "〜になりそうだ",
           "status": "verified"
         },
@@ -1963,7 +1984,7 @@
           "key": "mw/2/vi/1/1",
           "fingerprint": "c62959d476e7613c527091ea873681c636aa6e253e24f87de62b84c23b2b877f",
           "core": "c1",
-          "interpretation": "出席するという直前の言葉を確かだと念押しする",
+          "interpretation": "必ず実行すると念を押す",
           "gloss": "約束する",
           "status": "verified"
         },
@@ -1971,7 +1992,7 @@
           "key": "mw/2/vi/2/1",
           "fingerprint": "a99ef52405a9a8afe8df4b6357e053e6d307de1ec9adeb770bc90963d396e6f8",
           "core": "c1",
-          "interpretation": "三連勝が今季の好成績を予感させる",
+          "interpretation": "よい結果を予感させる",
           "gloss": "幸先がよい",
           "status": "verified"
         },
@@ -1979,7 +2000,7 @@
           "key": "extra/keep a promise",
           "fingerprint": "3b85124b55dc11ea01723d9bce2812bf71a213f6c4200963eb3b1e032d2d7d2f",
           "core": "c1",
-          "interpretation": "先に言っておいた訪問を実際に続けて言葉どおりにする",
+          "interpretation": "言葉で保証したことを実行する",
           "gloss": "約束を守る",
           "status": "verified"
         }

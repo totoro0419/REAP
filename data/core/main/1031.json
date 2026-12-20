@@ -1,0 +1,622 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:1031",
+      "headword": "pain",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/pain",
+        "https://www.merriam-webster.com/dictionary/pain"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "身や心にこたえる苦しみ",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 poena",
+                "meaning": "罰、刑罰"
+              }
+            ],
+            "meaning": "罰として受ける苦しみ"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a(1)/1",
+          "fingerprint": "2c119cd3e252cc766d18dbc196bc2de9c73c6074069f5ea9739beb1499ad57f3",
+          "core": "c1",
+          "interpretation": "体の一部を鋭い苦痛が走る",
+          "gloss": "痛み",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1a(1).also/1",
+          "fingerprint": "c988f9467def29049c0db7c864e84c590e9ced510c6ff352a497982257ebe94d",
+          "core": "c1",
+          "interpretation": "体に苦痛を感じている",
+          "gloss": "痛がっている",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1a(2)/1",
+          "fingerprint": "546d56cb234ea3f150b64ab19d11635fcb391c217b70ac3b21d232d98330dc10",
+          "core": "c1",
+          "interpretation": "痛みを受け取る感覚",
+          "gloss": "痛覚",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "f7182bc49649d9228b7edb1c9cd25434d7f8ebb264cfc20c92f74d64bb47a47c",
+          "core": "c1",
+          "interpretation": "仲間を失った心の痛み",
+          "gloss": "つらさ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "04a3b1af05b3dd57b0661afcf911d4c7f42b29680bb4b7ea387819b7d7c6945e",
+          "core": "c1",
+          "interpretation": "手間がかかって苦になること",
+          "gloss": "面倒なこと",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "df36f2e2cffee853fac520216ec03a4f8ff413f7106d659c2b40a70569789cfb",
+          "core": "c1",
+          "interpretation": "苦労を惜しまず細部まで確かめる",
+          "gloss": "大変な手間をかける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "eea61a3ff19f65675c9acec645f711b28c0cf553626ea0722e0ddf1cee483f90",
+          "core": "c1",
+          "interpretation": "出産に伴い繰り返す痛み",
+          "gloss": "陣痛",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5/1",
+          "fingerprint": "6e8637af35ad5ea435fcb75e14d672a2b26ed62d1edf327f230ffe0c2ad0d3e4",
+          "core": "c1",
+          "interpretation": "法が違反者に科す苦しみ",
+          "gloss": "刑罰",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1/1",
+          "fingerprint": "e96cd63aff4aa54605adab72b36b8840f8c29a6bf0938fab3c3f8d162c667dcc",
+          "core": "c1",
+          "interpretation": "言い争いを見ると胸が痛む",
+          "gloss": "心を痛めさせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1/1",
+          "fingerprint": "e63f04dc85977b92ba6c7fffaae0d0fde79302710649dc78374862744a58c51a",
+          "core": "c1",
+          "interpretation": "古傷から苦痛が生じる",
+          "gloss": "痛む",
+          "status": "verified"
+        },
+        {
+          "key": "extra/on pain of",
+          "fingerprint": "9791891fa463729d4b3eae8592f7387cb3fdaeea88bae91b1883c5b08d007e53",
+          "core": "c1",
+          "interpretation": "違反すれば罰が待っている",
+          "gloss": "〜の罰を受ける条件で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be at pains to",
+          "fingerprint": "2e7c4fdec0c7757e6774363138c3aff9e8e927fd60ff952f650a4a245dd9764d",
+          "core": "c1",
+          "interpretation": "苦労をいとわず念を押す",
+          "gloss": "懸命に努める",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1032",
+      "headword": "strain",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/strain",
+        "https://www.merriam-webster.com/dictionary/strain"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "受け継がれる一筋の特徴",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 streon",
+                "meaning": "子をもうけること"
+              }
+            ],
+            "meaning": "子孫を生むこと"
+          },
+          "bridge": "血筋から、集団を通じて流れる特徴へ。"
+        },
+        {
+          "id": "c2",
+          "image": "ひと続きに響く調子",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 stringere",
+                "meaning": "ぴんと張る"
+              }
+            ],
+            "meaning": "張りを与える"
+          },
+          "bridge": "声を張る歌い方に由来するとも。旋律から語調へ。"
+        },
+        {
+          "id": "c3",
+          "image": "力をかけて張り詰める",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 stringere",
+                "meaning": "引き締める、圧迫する"
+              }
+            ],
+            "meaning": "きつく引き締める"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c4",
+          "image": "細かい目を通して分ける",
+          "origin": {
+            "parts": [
+              {
+                "form": "古フランス語 estreindre",
+                "meaning": "強く締める、絞る"
+              }
+            ],
+            "meaning": "絞る"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "538ed45eb2b14bffd8662bebfa6dbe862fe4641ef06a8328ab5279ea299297c7",
+          "core": "c1",
+          "interpretation": "王家から代々つながる家系",
+          "gloss": "血筋",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "312aa3b6dda85a849732102c127bebdfbf30fddaed300c8171a18c6d14591e79",
+          "core": "c1",
+          "interpretation": "同じ特徴を受け継ぐウイルスの一群",
+          "gloss": "株、型",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c/1",
+          "fingerprint": "b0358cf16d3a65574c784769a776058efbd1f8723483dc6615c2210d96c1e14a",
+          "core": "c1",
+          "interpretation": "共通の作風でつながる一群",
+          "gloss": "系統",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "91183868323b9d1ddf52b24f22b646e6a951c53fef831f5b14b4acb5451335ba",
+          "core": "c1",
+          "interpretation": "代々受け継がれる性格の特徴",
+          "gloss": "気質",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "56ebcb002b22076103dce0f2038f7c5ae43bc7301d36b3efcc9eb36fbcb5b09b",
+          "core": "c1",
+          "interpretation": "冗談に残酷さが少しのぞく",
+          "gloss": "一面",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "f25a6e3430d4dcc08ac5504df0bcd383e4ca8ce2c4386646f59a543bb74cccf5",
+          "core": "c2",
+          "interpretation": "音がひと続きになって流れる",
+          "gloss": "旋律",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/1",
+          "fingerprint": "a45b936b06374156411a5806e63bbbc3ef14727242d0ca9982400793e32880c1",
+          "core": "c2",
+          "interpretation": "冒頭に流れるひと続きの音",
+          "gloss": "出だしの調べ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3c/1",
+          "fingerprint": "e09587f6267ee8ed1a96c3db0c3e6a27c1a9e7fcc2d2db3b819a29865e4bf174",
+          "core": "c2",
+          "interpretation": "抗議の言葉を貫く熱っぽさ",
+          "gloss": "口調",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4a/1",
+          "fingerprint": "71868d2fcd3ded588c61a48bd32b074c97ca8fbbe883ce588a5b77d01e1c6ef9",
+          "core": "c2",
+          "interpretation": "前の人の論調を引き継ぐ",
+          "gloss": "同じ調子",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4b/1",
+          "fingerprint": "245d220ccc26a9d1e4646b7f40c51c484cee190881389879b19bb95dd3f2b827",
+          "core": "c2",
+          "interpretation": "詩の底を流れる悲しげな響き",
+          "gloss": "物悲しい調べ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1a/1",
+          "fingerprint": "2dc5161638a6d0f9b8813876fd1317c210dcd806dbc9c706e268896a45dca675",
+          "core": "c3",
+          "interpretation": "荷物に縄を張り渡して締める",
+          "gloss": "きつく引く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1b/1",
+          "fingerprint": "6681443fc20358f9034150ba4ee98ecf8a03c02e0b6d4d12e3ca173f432fc712",
+          "core": "c3",
+          "interpretation": "風が帆を限界まで張る",
+          "gloss": "張り詰めさせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2a/1",
+          "fingerprint": "c21dcb56640379c8d45617891531fb62f7b62e4d3777755eef08e70762f622fc",
+          "core": "c3",
+          "interpretation": "見ようと目に力を込める",
+          "gloss": "目を凝らす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2b/1",
+          "fingerprint": "e389c27994f1f87217717f1a59d841cc80f6a6ede8e53c6b486ab07846f0ea43",
+          "core": "c3",
+          "interpretation": "筋肉に無理な力がかかる",
+          "gloss": "筋肉を痛める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2c/1",
+          "fingerprint": "3a05fc9425145971f5b77dcb7abcebbb3170872fbfa1855f4cf05780a1dab103",
+          "core": "c3",
+          "interpretation": "荷重で鋼の形がわずかに変わる",
+          "gloss": "ひずませる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3a/1",
+          "fingerprint": "a4db0dce4973ddb046acc1d07cbd9bc684e8b4398c5ced8c9d2c4fa03c056d3a",
+          "core": "c3",
+          "interpretation": "腕に力を込めて胸に引き寄せる",
+          "gloss": "ぎゅっと抱き寄せる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3b/1",
+          "fingerprint": "1a00bb3526fee668a532c1129a7a9fc526328b504d563990dde8d4c9d8b3a9d8",
+          "core": "c3",
+          "interpretation": "襟が張って首を圧迫する",
+          "gloss": "締めつける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/4a/1",
+          "fingerprint": "05fa72c92cc7de3b45e7981117a0d233d128d799a42ed11f70723e83ebf2afb1",
+          "core": "c4",
+          "interpretation": "網目を通して固形物を分ける",
+          "gloss": "こす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/4b/1",
+          "fingerprint": "61f667862b05768f463064080d7c5951499b48cbb4f7380ffc3db6c7731a263f",
+          "core": "c4",
+          "interpretation": "網に残った種を取り除く",
+          "gloss": "こし取る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/5/1",
+          "fingerprint": "9d509b9719dbed69dab75d44df80262989df986c2bf0758c39676ca5a1b71875",
+          "core": "c3",
+          "interpretation": "信じられる限度を超えかける",
+          "gloss": "信じがたい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1a/1",
+          "fingerprint": "1b1e4dd60215cd870f7c98c8c9cd376445c0b8be8aee9f48f58ead2d53755774",
+          "core": "c3",
+          "interpretation": "見ようと全身に力を込める",
+          "gloss": "懸命に身を乗り出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1b/1",
+          "fingerprint": "f746d4d58958d6f0811c376356820483e9731a944af15d0c200fa0be4a0f2d73",
+          "core": "c3",
+          "interpretation": "ひもに逆らって体に力を込める",
+          "gloss": "ぐいぐい引く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1c/1",
+          "fingerprint": "470570483a79707269e796d5c70ff1fbece2383d9c88449a9540f782ff9ce79c",
+          "core": "c3",
+          "interpretation": "筋肉に力を込めて押し出す",
+          "gloss": "いきむ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/2/1",
+          "fingerprint": "cc01f2b3ca3e9ba1a133c5b0ebb54224d503dc1a3fabac4e402da834dcb5fe10",
+          "core": "c4",
+          "interpretation": "液体だけが布目を抜ける",
+          "gloss": "こされて通る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/3/1",
+          "fingerprint": "3832a50932e483454ea49dccadd02508be9c651f237d17c330f7604ee79d8f57",
+          "core": "c4",
+          "interpretation": "細かくこすように少額の出費を問題にする",
+          "gloss": "〜に難色を示す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/1a/1",
+          "fingerprint": "141ff1337999f2ffdb50820040af5ed499a1ac1d4fb5bf0d51b1a7e257646998",
+          "core": "c3",
+          "interpretation": "無理に伸ばして筋肉が傷つくこと",
+          "gloss": "筋肉の損傷",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/1b/1",
+          "fingerprint": "9dcc6193a6c8d4a7769728f8755949b41151a5a3a15c66da5009ec712279cc5b",
+          "core": "c3",
+          "interpretation": "体に大きな負担がかかる仕事",
+          "gloss": "重労働",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/1c/1",
+          "fingerprint": "12dd2f069be73aaf9f63bdc7fa11805c87af4f0b73e4f571818354e305330035",
+          "core": "c3",
+          "interpretation": "心が張り詰めるほどの負担",
+          "gloss": "重圧",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/1c.also/1",
+          "fingerprint": "c3e958ed4721cd44bfdbaf3449c02caadafb68d7d8f5b0573b6c8c12a7aa2a6e",
+          "core": "c3",
+          "interpretation": "家計のゆとりを奪う出費",
+          "gloss": "負担",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/1d/1",
+          "fingerprint": "2b630122a11c7ca6a403c5c52434034f1c18d8d8bb63df21332f05eb8fdb38f4",
+          "core": "c3",
+          "interpretation": "力を受けて生じた形の変化",
+          "gloss": "ひずみ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/2/1",
+          "fingerprint": "41cceb2a37adf665dc7d17a81c0e9879c278e2cf95290b975df7cf2d0f1bb788",
+          "core": "c3",
+          "interpretation": "気持ちが張り詰めた度合い",
+          "gloss": "緊張の度合い",
+          "status": "verified"
+        },
+        {
+          "key": "extra/strained relations",
+          "fingerprint": "e9885f406af9ce1379311f075b0d26ca095020b1f12955e2f56cfea981d4b725",
+          "core": "c3",
+          "interpretation": "緊張が解けず打ち解けられない",
+          "gloss": "ぎくしゃくした",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1033",
+      "headword": "remedy",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/remedy",
+        "https://www.merriam-webster.com/dictionary/remedy"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "不具合を取り除いて回復させる",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 re-",
+                "meaning": "再び、または強意"
+              },
+              {
+                "form": "mederi",
+                "meaning": "治す"
+              }
+            ],
+            "meaning": "治療を施す"
+          },
+          "bridge": "病気を治すように困った状態に対処して正常に戻す。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "b4dc279132aa2185a41a097b2ded8a3cd83d7230815f8f8911ccece0108f2ae8",
+          "core": "c1",
+          "interpretation": "歯の痛みを取り除く薬",
+          "gloss": "治療薬",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "816d5d3ac68325941fce64719d9afc5d077586869e24a3fd41f88f73ffca47f5",
+          "core": "c1",
+          "interpretation": "混雑の原因を取り除く手立て",
+          "gloss": "解決策",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "85c73c1fe38752262709b5120feed701f65aa280bdcf582c2dfa1c7792dd5ee9",
+          "core": "c1",
+          "interpretation": "法の力で損失を取り戻す方法",
+          "gloss": "法的救済手段",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/—/1",
+          "fingerprint": "bdffac50b0ebeb11c1dde9b8a2be79e8c27b1823a74a32f16e7fac740dce8df2",
+          "core": "c1",
+          "interpretation": "間違いを直し正しい形に戻す",
+          "gloss": "訂正する",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1034",
+      "headword": "pharmacy",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/pharmacy",
+        "https://www.merriam-webster.com/dictionary/pharmacy"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "薬を調え扱うことや場所",
+          "origin": {
+            "parts": [
+              {
+                "form": "ギリシャ語 pharmakeia",
+                "meaning": "薬、薬による処置"
+              }
+            ],
+            "meaning": "薬を用いること"
+          },
+          "bridge": "調剤の専門分野からその場所や薬へ。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "17e00b72082c4e86631ea922dc5e499f5a587956dcbd5e746db5e3df18583ad5",
+          "core": "c1",
+          "interpretation": "薬の働きや扱いを学ぶ分野",
+          "gloss": "薬学",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "b83bcb342662b740904c140c42c82105a350ff5037ef101b3436c63260e0cb92",
+          "core": "c1",
+          "interpretation": "処方に合わせて薬を調える所",
+          "gloss": "薬局",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "841dd31cc5376a7cc65a75e473e4eac4949bd44e1ce75c08b5ea7e345d760334",
+          "core": "c1",
+          "interpretation": "薬に加えて日用品も扱う店",
+          "gloss": "ドラッグストア",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "f730b46288ec046d176d2c4cd93467432c808343df86c5da55c523eb162f880d",
+          "core": "c1",
+          "interpretation": "薬局のようにそろえた薬",
+          "gloss": "ひとそろいの薬",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1035",
+      "headword": "physician",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/physician",
+        "https://www.merriam-webster.com/dictionary/physician"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "病を診て治す人",
+          "origin": {
+            "parts": [
+              {
+                "form": "古フランス語 fisique",
+                "meaning": "医術"
+              },
+              {
+                "form": "-ian",
+                "meaning": "専門とする人"
+              }
+            ],
+            "meaning": "医術を行う人"
+          },
+          "bridge": "physicは医術。ここではその担い手。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "6f4de896472b007c3608fb9a1f1a367886eb1cbdc838fa228957e431d5cd5dcd",
+          "core": "c1",
+          "interpretation": "普段から家族の病を診る人",
+          "gloss": "かかりつけ医",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "7a42607f49ce312930f294273bc863c3c83dbc710ffd84c770d27581c24bc0a3",
+          "core": "c1",
+          "interpretation": "心の傷を治す医者に見立てる",
+          "gloss": "癒やし手",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

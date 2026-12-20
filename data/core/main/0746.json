@@ -1,0 +1,803 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:746",
+      "headword": "guilty",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/guilty",
+        "https://www.merriam-webster.com/dictionary/guilty"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "自分に非がある",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 gylt",
+                "meaning": "罪、過ち"
+              },
+              {
+                "form": "-ig",
+                "meaning": "〜を帯びた"
+              }
+            ],
+            "meaning": "罪を負っている"
+          },
+          "bridge": "実際の責任と本人の感じる責任を区別。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1/1",
+          "fingerprint": "72c8a993973606a71e1584efc59886b120a16053ff6072e0ac9ac710acbf24be",
+          "core": "c1",
+          "interpretation": "犯罪の責任があると認められる",
+          "gloss": "有罪の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a/1",
+          "fingerprint": "cc5f450d1fddb39a1e34115a0443c97c090525ce46741dce21b446ba38c6620c",
+          "core": "c1",
+          "interpretation": "悪いことをした気持ちが顔に出る",
+          "gloss": "ばつの悪そうな",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2b/1",
+          "fingerprint": "581b5bbbd3413ea31f5e026e531cf86a7004537472a513a24129b509d52d5a2a",
+          "core": "c1",
+          "interpretation": "人任せにした自分を責める",
+          "gloss": "罪悪感がある",
+          "status": "verified"
+        },
+        {
+          "key": "extra/plead guilty to",
+          "fingerprint": "0c3a63980b552f5738d60eaeedcb3b0f263f375bfd0c7487c59e2b439aa57ba1",
+          "core": "c1",
+          "interpretation": "違反の責任を自ら認める",
+          "gloss": "罪を認める",
+          "status": "verified"
+        },
+        {
+          "key": "extra/a guilty pleasure",
+          "fingerprint": "4ef43508fd094add0148f23783472fe4ce593a0c96654870d5340c423834ef83",
+          "core": "c1",
+          "interpretation": "好きでも少し後ろめたさが残る",
+          "gloss": "後ろめたい楽しみ",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:747",
+      "headword": "innocent",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/innocent",
+        "https://www.merriam-webster.com/dictionary/innocent"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "悪いことに染まっていない",
+          "origin": {
+            "parts": [
+              {
+                "form": "in-",
+                "meaning": "〜ない"
+              },
+              {
+                "form": "ラテン語 nocens",
+                "meaning": "害を与える"
+              }
+            ],
+            "meaning": "人に害を及ぼさない"
+          },
+          "bridge": "悪意のなさから純粋さへ。innocent of は完全な欠如にも。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "3649625cbbc1b6d57cdaa389b2ffd21d82803bc5fc8729c5438bbda8708acab3",
+          "core": "c1",
+          "interpretation": "問われた罪に関わっていない",
+          "gloss": "無実の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1a.also/1",
+          "fingerprint": "85f77e75d1970a229db70d941c6e58be5cdaf7510eb68f70a1736dd64d831ee7",
+          "core": "c1",
+          "interpretation": "金銭のやり取りに不正がない",
+          "gloss": "やましい点がない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "5e0921546e1ea8e994b2f4e269e44b26cf0151b9771a3b03fb223ae8a153c9ad",
+          "core": "c1",
+          "interpretation": "悪事に何一つ関わっていない",
+          "gloss": "何も悪いことをしていない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1c/1",
+          "fingerprint": "685f77dff8f5532aae243b56184d859817e3974e0aad5869c6d1cef34858b71b",
+          "core": "c1",
+          "interpretation": "相手を傷つける意図がない",
+          "gloss": "悪気のない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1c.also/1",
+          "fingerprint": "9ff23ef3641ce1721e0b4dd280919c414976d7c134851f5babe4815fb1b409ea",
+          "core": "c1",
+          "interpretation": "隠し事のない気持ちが表れる",
+          "gloss": "屈託のない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a/1",
+          "fingerprint": "d90dd306cfd38dd7b3af9774d156bc7efffe1318fec4e331aa503045da9dffae",
+          "core": "c1",
+          "interpretation": "人を疑うことをまだ知らない",
+          "gloss": "世間知らずの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2b/1",
+          "fingerprint": "dd71b0de922c91f68f6f4fb2299cbfe0f194b1fa4a7436f40b9f3410f2cb63f1",
+          "core": "c1",
+          "interpretation": "言葉の知識がほぼ空っぽ",
+          "gloss": "全く心得がない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2b.also/1",
+          "fingerprint": "43f4c16196db66af894beca621263469aff35e030f6f0eebd2e08f58fba2d795",
+          "core": "c1",
+          "interpretation": "自分が招いた問題を知らずにいる",
+          "gloss": "気づいていない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3/1",
+          "fingerprint": "668d007273385322c8f6d6f456316a86c3753a454ea1acc9d478c17b8d3d904c",
+          "core": "c1",
+          "interpretation": "ほこりが一点も付いていない",
+          "gloss": "全くない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/a/1",
+          "fingerprint": "76ba0889bedaf30f190831addfb1e160805388a3e0768dd2483720a131024f86",
+          "core": "c1",
+          "interpretation": "まだ世の悪を知らない子たち",
+          "gloss": "無垢な幼子",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/b/1",
+          "fingerprint": "127c47a6461e66850e072bbe986a75c89f2796ad542b8d9d3744b63b8c3e636b",
+          "core": "c1",
+          "interpretation": "駆け引きを知らずに人を信じる",
+          "gloss": "うぶな人",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/c/1",
+          "fingerprint": "459784bd7e9f2909c18b95cb6eee268b177ae79425716ddab7b1e16c7e60d44d",
+          "core": "c1",
+          "interpretation": "争いに何の責めもない人々",
+          "gloss": "罪のない人々",
+          "status": "verified"
+        },
+        {
+          "key": "extra/presumed innocent",
+          "fingerprint": "4873255c829bc7bee72c816b1a8dcded805edbdb89f4b7b22265092133e64298",
+          "core": "c1",
+          "interpretation": "証明までは罪がないものとする",
+          "gloss": "無罪の",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:748",
+      "headword": "sincere",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/sincere",
+        "https://www.merriam-webster.com/dictionary/sincere"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "混じり気がない",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 sincerus",
+                "meaning": "純粋な、混ぜ物のない"
+              }
+            ],
+            "meaning": "余計なものが混じっていない"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "dc4e273c19e66ea4c60438977bf962fdcf782e39e2a63a9397bf4f3eaeaf9e77",
+          "core": "c1",
+          "interpretation": "言葉に偽りがないと感じられる",
+          "gloss": "心からのように聞こえる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "621e30be21c3d81fc5a419893bb75c0e784b1f48ad1776db7374723b5affda9c",
+          "core": "c1",
+          "interpretation": "ほかの物を混ぜていない",
+          "gloss": "純粋な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "0701b48ff528ffa58b790c93ab2fa7c87e42d6f707a954e97f35d9cbca1c2432",
+          "core": "c1",
+          "interpretation": "本当の気持ちだけでわびる",
+          "gloss": "心からの",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be sincere about",
+          "fingerprint": "c83225ebb800fbe4c5cadd7c222f640f73d85393913781b21dc4f1756cdb99d0",
+          "core": "c1",
+          "interpretation": "変わりたいという気持ちに偽りがない",
+          "gloss": "本気の",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:749",
+      "headword": "modest",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/modest",
+        "https://www.merriam-webster.com/dictionary/modest"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "度を越さず控えめにする",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 modus",
+                "meaning": "尺度、程度"
+              }
+            ],
+            "meaning": "ほどを守った（modestus）"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "d636d1ffdc0944244189a96c1c5923bfe7a116890e05a95f51f36889b8161df1",
+          "core": "c1",
+          "interpretation": "成果を自分だけの手柄にしない",
+          "gloss": "謙虚な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "485d13cd7efeb2d34ae7f9ccecf5be2394ed06444f98252d8900ecd8080a984d",
+          "core": "c1",
+          "interpretation": "自分を前に出すのを控える",
+          "gloss": "遠慮深い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "c200dea29a981593bcc4dfd0d7208f7d32b0a72ae5853f1a4ac6e4077574d4c0",
+          "core": "c1",
+          "interpretation": "誇らしさを顔に出しすぎない",
+          "gloss": "控えめな",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3a/1",
+          "fingerprint": "2077615693bc9ca665509bccc6855ebc4327e144b0b762e0de8b4d45761d9e81",
+          "core": "c1",
+          "interpretation": "人に肌を見せるのを慎む",
+          "gloss": "慎み深い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3b/1",
+          "fingerprint": "51ab62b62e78b6c3f6106f1703a41454fca29d3e91925f1c5798d0aafd4ebbdc",
+          "core": "c1",
+          "interpretation": "肌をあまり見せない作り",
+          "gloss": "露出を抑えた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4a/1",
+          "fingerprint": "71290c3daac8d8eef9aa209e0d09923e410541147dd174ddc76a0701848eb35e",
+          "core": "c1",
+          "interpretation": "増加の幅が小さくとどまる",
+          "gloss": "小幅な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4b/1",
+          "fingerprint": "83a22a9fd7f12940f3df0440e39bf2224f9affbf07c6b1c8efc6886fce86d566",
+          "core": "c1",
+          "interpretation": "ぜいたくを抑えた暮らしぶり",
+          "gloss": "つつましい",
+          "status": "verified"
+        },
+        {
+          "key": "extra/of modest means",
+          "fingerprint": "16732399ed5fa96b9a318f105f9e95d5068ec3bfd495bde2ea6529290970a11d",
+          "core": "c1",
+          "interpretation": "経済力の乏しさを控えめに言う",
+          "gloss": "あまり裕福でない",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:750",
+      "headword": "stupid",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/stupid",
+        "https://www.merriam-webster.com/dictionary/stupid"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "頭の働きが鈍い",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 stupere",
+                "meaning": "ぼうぜんとする"
+              },
+              {
+                "form": "-idus",
+                "meaning": "〜の状態にある"
+              }
+            ],
+            "meaning": "ぼうっとして判断が働かない"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "cf871194f2498dbc8cb5af7b0da92f4b4d7378c50b3f4b93b0614b0564dc32bc",
+          "core": "c1",
+          "interpretation": "物を理解する力が乏しい",
+          "gloss": "頭が悪い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "fb2a8e1518f38075f3f05150d65772a0b6b9ab6802665b92d2171bd6750966bf",
+          "core": "c1",
+          "interpretation": "先のことまで考えが回らない",
+          "gloss": "軽率だった",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1c/1",
+          "fingerprint": "54318506bf106750c744ac8d2b1223679adad0d8fac8284b4ace919c53f5cefa",
+          "core": "c1",
+          "interpretation": "考える力に欠けた存在として描く",
+          "gloss": "愚鈍な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "8e316619d6d1a5b24b8be6db5101a254d671848873945d57a36da7d80666299d",
+          "core": "c1",
+          "interpretation": "眠気で頭が十分に働かない",
+          "gloss": "寝ぼけた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3/1",
+          "fingerprint": "8fc7eb188084dd0f1f1f5efacf0019c4a3364249baa7e718ab59e6328ffa790e",
+          "core": "c1",
+          "interpretation": "考える価値もないほどつまらない",
+          "gloss": "ばかばかしい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4a/1",
+          "fingerprint": "e8a3f8319dd195d9ab4dbc96ab417216c777d1da1006ddef7131a8b587009414",
+          "core": "c1",
+          "interpretation": "時間をかける値打ちがない",
+          "gloss": "くだらない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4b/1",
+          "fingerprint": "f1b86dc777c11c77d55a5c325ff72c7e5493cc0f618c6585470d747f76424a4f",
+          "core": "c1",
+          "interpretation": "思いどおりに動かず腹が立つ",
+          "gloss": "いまいましい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/—/1",
+          "fingerprint": "ba4ac369305bc0d2240ec97ae221882c08385ebaba1b000d5dcc1af0cf486052",
+          "core": "c1",
+          "interpretation": "相手の物分かりの悪さを責める",
+          "gloss": "ばか",
+          "status": "verified"
+        },
+        {
+          "key": "extra/feel stupid",
+          "fingerprint": "659eb3d863b368f16d5baf172059c749ecd388eb0467d8812c04e28ee11d784d",
+          "core": "c1",
+          "interpretation": "自分のうかつさが恥ずかしくなる",
+          "gloss": "間抜けに思える",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:751",
+      "headword": "indifferent",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/indifferent",
+        "https://www.merriam-webster.com/dictionary/indifferent"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "特に差をつけない",
+          "origin": {
+            "parts": [
+              {
+                "form": "in-",
+                "meaning": "〜ない"
+              },
+              {
+                "form": "ラテン語 differens",
+                "meaning": "異なる"
+              }
+            ],
+            "meaning": "違いがない、特に選ばない"
+          },
+          "bridge": "差をつけない公平さと、差を気にしない無関心。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "e727f6b94b6eaf6d3cbce32dc728d04efa3c1bb0b0f934ea18ccc32f3590b40e",
+          "core": "c1",
+          "interpretation": "苦しみを前にしても心が動かない",
+          "gloss": "無関心な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "589d5d15b6a4237141a1b2d2e07702a885871955112f45b536e1316947ae2645",
+          "core": "c1",
+          "interpretation": "どの席にも好みの差がない",
+          "gloss": "どちらでもよい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a/1",
+          "fingerprint": "6fe8ad09db4f15d9b62c63c30d4c84256abe63dec2c90aab8f639bb87a6db73a",
+          "core": "c1",
+          "interpretation": "際立って良くも悪くもない",
+          "gloss": "平凡な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2b/1",
+          "fingerprint": "15b681cf9d17aded09cc62108b10a0389fe029ad116a4053bcc3f11c07c87fba",
+          "core": "c1",
+          "interpretation": "どちらを選んでも善悪に差がない",
+          "gloss": "善悪に関わらない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3/1",
+          "fingerprint": "4742a7d3fff494e6eec1d61c9a1d5e47909a639fbf668ebef1198394ad7d847c",
+          "core": "c1",
+          "interpretation": "特に大きくも小さくもない",
+          "gloss": "ごく普通の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4/1",
+          "fingerprint": "0b7746e490dc3d1aafcea219183b0b581f046ac99b6f4f1ecf7daff269be854e",
+          "core": "c1",
+          "interpretation": "どちらの側にも肩入れしない",
+          "gloss": "公平な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5a/1",
+          "fingerprint": "8cec3538201c2c3635f02bb8676fe0ce5bfeceb38b26043fbe53f3856503de0f",
+          "core": "c1",
+          "interpretation": "どの道を選んでも大差がない",
+          "gloss": "どうでもよい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5b/1",
+          "fingerprint": "1ca6608bed1b4fcae4bca131147159458ec863595d3925b06ff8debf3dd6bbd5",
+          "core": "c1",
+          "interpretation": "取り立てるほど重要でない話題",
+          "gloss": "たわいない",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:752",
+      "headword": "punctual",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/punctual",
+        "https://www.merriam-webster.com/dictionary/punctual"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "決まった時点にぴたりと合わせる",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 punctus",
+                "meaning": "ひと突き、点"
+              },
+              {
+                "form": "-al",
+                "meaning": "〜に関する"
+              }
+            ],
+            "meaning": "点に関わる、細かな点まで正確な"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/—/1",
+          "fingerprint": "eabeb91a218238bb1966cc32219bac52404b5af4bbc83388fa3556ea22a02d66",
+          "core": "c1",
+          "interpretation": "約束した時刻に合わせて来る",
+          "gloss": "時間を守る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/punctual in doing",
+          "fingerprint": "dcdf312fa4f6d36674ebbf9059231f8930ee5881f0b97493429ec63554e9a2d3",
+          "core": "c1",
+          "interpretation": "決められた支払日に遅れない",
+          "gloss": "期日を守る",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:753",
+      "headword": "coward",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/coward",
+        "https://www.merriam-webster.com/dictionary/coward"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "怖さに負けて引き下がる人",
+          "origin": {
+            "parts": [
+              {
+                "form": "古フランス語 coe",
+                "meaning": "尾"
+              },
+              {
+                "form": "-ard",
+                "meaning": "〜する人"
+              }
+            ],
+            "meaning": "尾にちなむ臆病者の呼び名"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/—/1",
+          "fingerprint": "81827740c788e529d426abab153d3162608c7d7c93a04ddefff81fb2d85603b5",
+          "core": "c1",
+          "interpretation": "怖くて声を上げられない人",
+          "gloss": "臆病者",
+          "status": "verified"
+        },
+        {
+          "key": "extra/too much of a coward to",
+          "fingerprint": "b0593aad91e46045fbbee62e7544ce1c83841753537c24273680291ed19214a4",
+          "core": "c1",
+          "interpretation": "怖さから自分の非を認めない人",
+          "gloss": "意気地なし",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:754",
+      "headword": "precise",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/precise",
+        "https://www.merriam-webster.com/dictionary/precise"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "曖昧な幅を切り落とす",
+          "origin": {
+            "parts": [
+              {
+                "form": "pre-（prae-）",
+                "meaning": "前に"
+              },
+              {
+                "form": "cis",
+                "meaning": "切る"
+              }
+            ],
+            "meaning": "切り詰める、切り離す"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1/1",
+          "fingerprint": "0e8f3f2009dff22b58f707336aaf2fadd20c05cacf5d691ffa4652af4ad9abaa",
+          "core": "c1",
+          "interpretation": "位置を一点に絞って伝える",
+          "gloss": "正確な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "41a9118a68a54e451f16002205bff626f1b8888fa30d8823070195a74ea0e30a",
+          "core": "c1",
+          "interpretation": "指定の長さからずれがない",
+          "gloss": "きっかりの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3/1",
+          "fingerprint": "9648a8812f9d46f739c9eaa7634661d7514328f65d601d4eb1156f40312a6d40",
+          "core": "c1",
+          "interpretation": "一人ずつの動きがぴたりと合う",
+          "gloss": "寸分の乱れもない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4/1",
+          "fingerprint": "c9ca6e8dd62dcd24faa00e640ac321f94bf6e5904f957dce3d48af2d3113ddeb",
+          "core": "c1",
+          "interpretation": "ほかでもないその一瞬を指す",
+          "gloss": "まさにその",
+          "status": "verified"
+        },
+        {
+          "key": "extra/to be precise",
+          "fingerprint": "c9ed3f424995fd7ca8bb4b681cf1e9e05873cc6ce5971965720fe9b62286fc64",
+          "core": "c1",
+          "interpretation": "おおよその日数を正確に言い直す",
+          "gloss": "正確に言うと",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:755",
+      "headword": "accurate",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/accurate",
+        "https://www.merriam-webster.com/dictionary/accurate"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "実際の値や狙いに合う",
+          "origin": {
+            "parts": [
+              {
+                "form": "ac-（ad-）",
+                "meaning": "〜へ"
+              },
+              {
+                "form": "ラテン語 curare",
+                "meaning": "注意を払う"
+              }
+            ],
+            "meaning": "注意を尽くして仕上げた"
+          },
+          "bridge": "注意を尽くすほど狙いとのずれが減る。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1/1",
+          "fingerprint": "4a70293758a894e39877a7c0d5322392d8d1e48d7e145dd0e6f177b4d8b02108",
+          "core": "c1",
+          "interpretation": "計算結果が実際の合計に合う",
+          "gloss": "正しい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "390bf7d85b24607da40d01aebacdff483dfb156a6d4b9f98957fe9f94c47266b",
+          "core": "c1",
+          "interpretation": "当時の暮らしをそのまま映す",
+          "gloss": "忠実な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3/1",
+          "fingerprint": "df88cee9b4347289e0af150b69f8270cc67e35435d3084032fd4d4065bdf1530",
+          "core": "c1",
+          "interpretation": "測った値が実際の温度に近い",
+          "gloss": "正確な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4/1",
+          "fingerprint": "66e37f394412312367f0b7770d114b6ae0a5aec187743280af02bc6eeb4c1f19",
+          "core": "c1",
+          "interpretation": "狙った所へぴたりと球が届く",
+          "gloss": "的確な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5/1",
+          "fingerprint": "91bc250aafab392747abcb99cfddc2936329f8d708a40d4116b412598aa96257",
+          "core": "c1",
+          "interpretation": "狙った所へ正しく蹴り込める",
+          "gloss": "狙いの正確な",
+          "status": "verified"
+        },
+        {
+          "key": "extra/accurate to",
+          "fingerprint": "c8f14a4fffd7742e43590aba2d88d24dcd870ffdb7c7179abcb966191c1d6c23",
+          "core": "c1",
+          "interpretation": "実際の重さとのずれが一定内",
+          "gloss": "誤差が〜以内の",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

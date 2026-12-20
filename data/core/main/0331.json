@@ -1,0 +1,646 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:331",
+      "headword": "story",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/story",
+        "https://www.merriam-webster.com/dictionary/story"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "出来事をつないで語る",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 historia",
+                "meaning": "歴史・出来事の記述"
+              }
+            ],
+            "meaning": "過去をひと続きに語ったもの",
+            "detail": "過去の出来事をひと続きに語ったもの"
+          },
+          "bridge": "事実も創作も筋を通して語れる。"
+        },
+        {
+          "id": "c2",
+          "image": "建物を上下に区切った一層",
+          "origin": {
+            "parts": [
+              {
+                "form": "英国の中世ラテン語 historia",
+                "meaning": "建物の階"
+              }
+            ],
+            "meaning": "床から天井までの一区画"
+          },
+          "bridge": "建物の装飾画に由来する説があるが不詳。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "a46ac691f5f614f95ad4628663bdf1c560fc4b9ff5f6d0bb04bcc480899b8f75",
+          "core": "c1",
+          "interpretation": "そこに至る流れを順に語る",
+          "gloss": "いきさつ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "0b6887b9f81deaf936b159aa8a00382f7ebaa4c36a9d5c9bab4f247262175334",
+          "core": "c1",
+          "interpretation": "自分の立場から経緯を語る",
+          "gloss": "言い分",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c/1",
+          "fingerprint": "ff2a0c4aae50ef91ba2aebe0df061e5ee79c45222d5870c30bc743645e460742",
+          "core": "c1",
+          "interpretation": "体験を人に聞かせる形にする",
+          "gloss": "面白い話",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "c6799a1afdce8a55b4288bb1e3ceb2e7461c96b543e3b8aea4c421d5b2b7db90",
+          "core": "c1",
+          "interpretation": "創作した出来事を短くまとめる",
+          "gloss": "短編小説",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "62d36dbceffe2f81ca60a17f634a310bb2f9184aa46983c1926d1dfc6a461001",
+          "core": "c1",
+          "interpretation": "作品の出来事をつなぐ流れ",
+          "gloss": "筋",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "3bda3348b4fbadf407b79f62bd807d77c9c986c00b112b68998430de51623c3f",
+          "core": "c1",
+          "interpretation": "人から人へ語り継がれる未確認の話",
+          "gloss": "うわさ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "97b2e503e6ece6080219f6ccb85b79268015460717fc63a30373f538f145ad5e",
+          "core": "c1",
+          "interpretation": "つじつまが合うよう話を作る",
+          "gloss": "作り話",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5/1",
+          "fingerprint": "0bddb3afa52917198197a2df902624999b293f6eaaa545e298adb126ac814f47",
+          "core": "c1",
+          "interpretation": "語り継いで人物の記憶を残す",
+          "gloss": "物語",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6/1",
+          "fingerprint": "716086050cf765b524f15e14852716b249f61cb5b906fb7890cb79cfe43085ed",
+          "core": "c1",
+          "interpretation": "取材した事実を一本にまとめる",
+          "gloss": "記事",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/7a/1",
+          "fingerprint": "c187450d02d48060bb419a7b36e749f4622124f0e8df20d99a4d11a65a35ee10",
+          "core": "c1",
+          "interpretation": "話の筋が変わり事情も変わる",
+          "gloss": "別問題",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/7b/1",
+          "fingerprint": "e9bd7ba6cbd00a70565011e81913b8e9089f1b580501590b49019ebb480bafee",
+          "core": "c1",
+          "interpretation": "目に見える結果に至る経緯",
+          "gloss": "事情",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/1a/1",
+          "fingerprint": "efaabb73daa3de40c329569b2924e9014c0686b7ea2947ad3542ab2c36ff5d09",
+          "core": "c2",
+          "interpretation": "下から一層ずつ数える",
+          "gloss": "階",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/1b/1",
+          "fingerprint": "4488685124e06de32c9a7042051b1d10b756410b35defd2620ce8ebd74710a68",
+          "core": "c2",
+          "interpretation": "重なった層の一番上",
+          "gloss": "最上階",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/1c/1",
+          "fingerprint": "01e8fdf2bfaaed5ff82d32c17577ac7a26c88b015384174dbc336b869a231352",
+          "core": "c2",
+          "interpretation": "建物の層を高さの物差しにする",
+          "gloss": "階分",
+          "status": "verified"
+        },
+        {
+          "key": "extra/to cut a long story short",
+          "fingerprint": "fc988895a28aef6466f3b253b70a3c3ccd114ee3a7c7659df9cbbbe062af5883",
+          "core": "c1",
+          "interpretation": "途中の経緯を省き結末だけ語る",
+          "gloss": "手短に言うと",
+          "status": "verified"
+        },
+        {
+          "key": "extra/two-story",
+          "fingerprint": "9900dab277267d53447f6758661b552819d9e731392dc7b2e796d989d50dac06",
+          "core": "c2",
+          "interpretation": "建物の重なる層の数を示す",
+          "gloss": "～階建ての",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:332",
+      "headword": "site",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/site",
+        "https://www.merriam-webster.com/dictionary/site"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "何かが位置する特定の場所",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 situs",
+                "meaning": "位置・場所"
+              }
+            ],
+            "meaning": "あるものが置かれた地点"
+          },
+          "bridge": "物や出来事を手掛かりに場所を絞る。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "7b33d4e29bedc1b090d0ab7bba21b29f530a1e5232b2eb1c93116181be24d28a",
+          "core": "c1",
+          "interpretation": "これから建物を置く場所",
+          "gloss": "用地",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "4ba989f43b3bbbe453bb1e321aae5a3605797524c38d45ddf57043731b63c71c",
+          "core": "c1",
+          "interpretation": "作業の行われる場所を指す",
+          "gloss": "現場",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "96a1f345e82250f014e7378b0e9617004c7e5b519c752b952b7565f72a4a0e71",
+          "core": "c1",
+          "interpretation": "出来事があった地点を指す",
+          "gloss": "跡地",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "634d01631d577bc048df6a54cc9b655aaf1e126ef8c99b49246d55a50fcc39f4",
+          "core": "c1",
+          "interpretation": "情報の置き場所をネット上に見る",
+          "gloss": "ウェブサイト",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/—/1",
+          "fingerprint": "072c92ba26e46388f13ad6df239adef838f93db3a88da310a65eb240e67e60e9",
+          "core": "c1",
+          "interpretation": "周囲との関係で位置を決める",
+          "gloss": "配置する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/on site",
+          "fingerprint": "2f82490e86735b0bae90f01127b344e551af342be5d86bfcc38ce6da05ceef1c",
+          "core": "c1",
+          "interpretation": "活動の場から離れずに行う",
+          "gloss": "その場で",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:333",
+      "headword": "yard",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/yard",
+        "https://www.merriam-webster.com/dictionary/yard"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "用途を決めて区切った屋外の場所",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 geard",
+                "meaning": "囲われた場所・庭"
+              }
+            ],
+            "meaning": "囲いで区切られた土地"
+          },
+          "bridge": "用途に応じて庭や作業場になる。"
+        },
+        {
+          "id": "c2",
+          "image": "長い棒とその長さ",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 gierd",
+                "meaning": "棒・長さの単位"
+              }
+            ],
+            "meaning": "棒、またそれを基準にした尺度"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "63436b3b16f5c2b8b733e4d57c257c6fda566942621f4aed0f49c95b22f1cfe2",
+          "core": "c1",
+          "interpretation": "建物に接した屋外の一区画",
+          "gloss": "中庭",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "c8c03bd71e0df038150992717a7ba5a376e501a10b2986c62a3c33014dae0b39",
+          "core": "c1",
+          "interpretation": "学校の敷地内の開けた場所",
+          "gloss": "校庭",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "0d6ac537ecee61f2b8ddcadc3ead778c7016b1d741d3801d71c9fddcb0c60b2e",
+          "core": "c1",
+          "interpretation": "家の正面に取った屋外の空間",
+          "gloss": "前庭",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "34678b3cdac49d5c70e14f46fe77e5ed82cda60944b7930c2d8c2a3491b93001",
+          "core": "c1",
+          "interpretation": "動物が出ないよう区切った場所",
+          "gloss": "囲い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b(1)/1",
+          "fingerprint": "f4571c3f7fd504ce384ca2e09b20984a024b6d9d40ed72c1d053210b32e1e794",
+          "core": "c1",
+          "interpretation": "船を造る作業のための区画",
+          "gloss": "造船所",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b(2)/1",
+          "fingerprint": "92304724fb080c3853d79ab66e1ddee4e21e563961e935d7e5df8aaba0d357d8",
+          "core": "c1",
+          "interpretation": "物を保管する屋外の区画",
+          "gloss": "置き場",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3c/1",
+          "fingerprint": "6c6db8f29545f15ddbf5f75eea027f392994141a782c7bfd1df0ce5aa5db793a",
+          "core": "c1",
+          "interpretation": "車両をまとめて扱う専用の区画",
+          "gloss": "操車場",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1/1",
+          "fingerprint": "c86cd6d757e26e450152cff0129d30f761e8063ab271fd5b7d823ee09af3132d",
+          "core": "c1",
+          "interpretation": "庭の境を出入りするための",
+          "gloss": "庭の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/2/1",
+          "fingerprint": "55272f95db676caae59b45dc2f816516dd7a4909fc01efee078536071885472f",
+          "core": "c1",
+          "interpretation": "鉄道作業の区画で働く",
+          "gloss": "操車場の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/1/1",
+          "fingerprint": "b006ee1a000ed796bff89214670ecc3b95a6268ce632b07a07c2998640c605b9",
+          "core": "c1",
+          "interpretation": "動物を決めた区画に集める",
+          "gloss": "囲いに追い込む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vi/—/1",
+          "fingerprint": "1c016ac6be96c1b515e883afa5cce6625313e106f962bb8b2bf8075993488288",
+          "core": "c1",
+          "interpretation": "一か所に集まり冬の居場所にする",
+          "gloss": "集まって冬を越す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/1a/1",
+          "fingerprint": "244b6fc817f1549cf57c4981db3f10247cb9d34c913b6530560bca877d3a1ca4",
+          "core": "c2",
+          "interpretation": "一定の棒の長さを一単位にする",
+          "gloss": "ヤード",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/1b/1",
+          "fingerprint": "69d7a006bafb7f4e6f8ef1417df5c645d09eab8015368b3e1f2e44b0f930dc0b",
+          "core": "c2",
+          "interpretation": "一辺一ヤードの立方体で量る",
+          "gloss": "立方ヤード",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/2a/1",
+          "fingerprint": "96e647f5fc91413a09808a591763b87c6de3df20b198076bf72e685fce45c2e6",
+          "core": "c2",
+          "interpretation": "何本分もの長さで多さを示す",
+          "gloss": "延々と続く量",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/3/1",
+          "fingerprint": "e7978a6dd2a62771f4a20d3aa8953ffdb7fc97d492b5c1bffaf2d5e15a174783",
+          "core": "c2",
+          "interpretation": "帆を横に広げて支える棒",
+          "gloss": "帆桁",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/4/1",
+          "fingerprint": "3a35ddae269e2cd81eb97aa1e91fc501aefd388e69de7fcecd05ba4509d4c1b0",
+          "core": "c2",
+          "interpretation": "長さで背の高い器を呼ぶ",
+          "gloss": "ヤードグラス",
+          "status": "verified"
+        },
+        {
+          "key": "extra/the whole nine yards",
+          "fingerprint": "9523fa0209763e0040cb1f9dcd36b98d9ecb0fb248e67cb854920946327658d2",
+          "core": "c2",
+          "interpretation": "端まで残さず全部を含める",
+          "gloss": "何から何まで",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:334",
+      "headword": "bottom",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/bottom",
+        "https://www.merriam-webster.com/dictionary/bottom"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "いちばん下まで行き着く所",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 botm",
+                "meaning": "地面・土台・最深部"
+              }
+            ],
+            "meaning": "下へたどった先の底"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "5834668597287d3b6b5092552efd90a57cfd6526b76cad6633c88c9f3f884a87",
+          "core": "c1",
+          "interpretation": "物を置くと下になる面",
+          "gloss": "底面",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "6d738312f5a11241d6895f0a1fe6822209f9a362c9ed10eefcddc55a894b683b",
+          "core": "c1",
+          "interpretation": "座る人を下から支える部分",
+          "gloss": "座面",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c/1",
+          "fingerprint": "739cb62bb90b83a44512a675ffbb411b132f0300375d34528e68392446f87b3b",
+          "core": "c1",
+          "interpretation": "座る時に一番下になる部分",
+          "gloss": "お尻",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "34057271f42a82d3ba6cf4d29fbc4979447ebf5779f31535bf0d839577494c57",
+          "core": "c1",
+          "interpretation": "流れる水の下にある地面",
+          "gloss": "川底",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "ddf4d22b2c6e1306c94f9038ad71d4c3a3ff3fcf89ebe2c554544fc4bbcb6e29",
+          "core": "c1",
+          "interpretation": "船体の水中で下を向く部分",
+          "gloss": "船底",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4a/1",
+          "fingerprint": "8c5a9729d822d285902da46efc4f56611ea31d1109a9c434aba08e1d467faf9f",
+          "core": "c1",
+          "interpretation": "紙面を下までたどった所",
+          "gloss": "最下部",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4b/1",
+          "fingerprint": "2d0eddb099306c35399a206df82084fd1b09d41c8852436c5a3252c28fee766d",
+          "core": "c1",
+          "interpretation": "入口から奥まで進んだ先",
+          "gloss": "庭の奥",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4c/1",
+          "fingerprint": "a56b878c5057a22a1dd33741ee5190d903f1045219fe2e748294cf80c0639e2c",
+          "core": "c1",
+          "interpretation": "順位を下までたどった先",
+          "gloss": "最下位",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4d/1",
+          "fingerprint": "557e422b2b301954b3c32db592117bfd50d04c1afe2b1f0a8b5a29013e7077b3",
+          "core": "c1",
+          "interpretation": "上下のうち下半身を覆う方",
+          "gloss": "ズボン",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4e/1",
+          "fingerprint": "bb103ca982e7432bb64d49cae7f0ffe4c4ada450f2ea42c06e54691185e7b872",
+          "core": "c1",
+          "interpretation": "一回を上下に分けた後半",
+          "gloss": "裏",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5/1",
+          "fingerprint": "280f38b76e8fa0409a0ebc396be7475a54168cb64881989875bb9b09ab997e9c",
+          "core": "c1",
+          "interpretation": "水辺で周囲より低い土地",
+          "gloss": "川沿いの低地",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6/1",
+          "fingerprint": "e0b15eec8e5398b08842e9a4efc8dde5485515ed6135e9d9924af8366da078ef",
+          "core": "c1",
+          "interpretation": "表面から掘り下げた先の理由",
+          "gloss": "原因",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1/1",
+          "fingerprint": "b3a1abe011a409bb22796bcd5cf87c7571c2b4f1ff4282eb07482966e3ed6fb1",
+          "core": "c1",
+          "interpretation": "座る人を下から支える面を作る",
+          "gloss": "座面を張る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "a6973feda5358a1800aa6e0a6ebd6567b14c8fbcfb8dcb6d863783c44124da30",
+          "core": "c1",
+          "interpretation": "判断の土台に別の判決を置く",
+          "gloss": "根拠を置く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3/1",
+          "fingerprint": "5fd5c47a1f81a91b8c753ec6e1fea1416f99ee08dc01f8421fb43aeb0496e824",
+          "core": "c1",
+          "interpretation": "水中の物を底まで沈める",
+          "gloss": "着底させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/4/1",
+          "fingerprint": "87761a27025361c7472d9ef7eef787397b2211e2d1d9fe464cbccb1d8c7ec6a1",
+          "core": "c1",
+          "interpretation": "謎の一番深い所までたどる",
+          "gloss": "解き明かす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1/1",
+          "fingerprint": "965195d8f514e698336f0630f8699ee22081c5125203307299d59bfad51d3c6a",
+          "core": "c1",
+          "interpretation": "考えを下で支える前提がある",
+          "gloss": "～に基づく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/2/1",
+          "fingerprint": "b25fb03ae1264b705a833bfc8027987c8902fcec431fbb3a11d2860c3bf6b27a",
+          "core": "c1",
+          "interpretation": "船の最下部が地面に触れる",
+          "gloss": "底がつかえる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/3/1",
+          "fingerprint": "3cb9e63caba767511cd2ed63d286e20b9d640f7fcbd1617d891d6e4f10f92201",
+          "core": "c1",
+          "interpretation": "これ以上下がらない点に達する",
+          "gloss": "底を打つ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/1/1",
+          "fingerprint": "35f75482cd43d589ef44b9ab422f34876482ae7afbcb5be377bf7d0fa4dd3e48",
+          "core": "c1",
+          "interpretation": "積み重なりの最下段にある",
+          "gloss": "一番下の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/2/1",
+          "fingerprint": "dad99cde6323e1abdf5dce0dc8157b5daa512f84e81c662f44811e61f32b4430",
+          "core": "c1",
+          "interpretation": "水の一番下を居場所とする",
+          "gloss": "底にすむ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/from the bottom of my heart",
+          "fingerprint": "5632df9cda6810573932724abe09d58fa452dc13fd5309b251ed6808b08cb4b3",
+          "core": "c1",
+          "interpretation": "心の最も深い所から出る",
+          "gloss": "心の底から",
+          "status": "verified"
+        },
+        {
+          "key": "extra/the bottom line",
+          "fingerprint": "a2cb56321f12653fdc70fd62de6563837d1967f8bed4a1e1f9e1ed294c724b51",
+          "core": "c1",
+          "interpretation": "最終行に残る結論を取り出す",
+          "gloss": "要するに",
+          "status": "verified"
+        },
+        {
+          "key": "extra/from top to bottom",
+          "fingerprint": "bce73aaa6dfd081178064b05a57efaef0c8bf350a4fa17c9f34458f8627b227d",
+          "core": "c1",
+          "interpretation": "最上部から最下部まで尽くす",
+          "gloss": "隅々まで",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

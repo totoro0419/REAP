@@ -1,0 +1,486 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:144",
+      "headword": "might",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/might",
+        "https://www.merriam-webster.com/dictionary/might"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "可能性を残す",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 mihte",
+                "meaning": "magan（できる）の過去形"
+              }
+            ],
+            "meaning": "できた、してよかった"
+          },
+          "bridge": "過去を語るほか、現実や断言から一歩引いて可能性を考える。"
+        },
+        {
+          "id": "c2",
+          "image": "物事を動かす力",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 miht",
+                "meaning": "力"
+              }
+            ],
+            "meaning": "能力、強さ"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/auxiliary verb/1/1",
+          "fingerprint": "484664b7dff4bed4b136d85c11e04196e2f8363a68395aaf23bff85e390d3de1",
+          "core": "c1",
+          "interpretation": "過去に許された選択肢を伝える",
+          "gloss": "～してよいと言われた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary verb/2a/1",
+          "fingerprint": "46034b02afd149ff1648495a977ce7d1cd5f1b41cef9d48fe350b69f623e3714",
+          "core": "c1",
+          "interpretation": "先の変化を一つの可能性と見る",
+          "gloss": "～かもしれない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary verb/2b/1",
+          "fingerprint": "0583dd5d15494204ad6c0e4daf279888d54d48e85589519a3de1256151ce8b42",
+          "core": "c1",
+          "interpretation": "相手の見方をいったん認めて譲る",
+          "gloss": "確かに～だろう",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary verb/3/1",
+          "fingerprint": "d240f8a84fef7889bfedd90de329f7b1c4856f1685a22537911d4ed91f6e2b87",
+          "core": "c1",
+          "interpretation": "仮定が成り立つ世界での見込みを述べる",
+          "gloss": "～できるかもしれない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary verb/4a/1",
+          "fingerprint": "b98b8586f0ec42d9589b8770eca266c02129d29874b2774a26a71f81df680833",
+          "core": "c1",
+          "interpretation": "相手の許可を控えめに探る",
+          "gloss": "～してもよろしいですか",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary verb/4b/1",
+          "fingerprint": "12abcf2b4ac042d70e96312664fbfe695716013c2a2844aa112d6f5e47765778",
+          "core": "c1",
+          "interpretation": "最低限できることを挙げて不満を示す",
+          "gloss": "～くらいしてくれてもいい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary verb/5/1",
+          "fingerprint": "be3afcffe37234436e186427bf43e9c3d4d75f68e673ef05c34231f8806dc872",
+          "core": "c1",
+          "interpretation": "実は予想できたはずだと振り返る",
+          "gloss": "予想できたはずだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary verb/6/1",
+          "fingerprint": "8d2700c31bbe004c4da92f12a0deef0687553e4eeff61f74d95f8d9c04457318",
+          "core": "c1",
+          "interpretation": "直接問い詰めるのを避けていぶかしむ",
+          "gloss": "いったいどこへ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1a/1",
+          "fingerprint": "58cd10f6b526e713f0eb84b71bb386824331d908d86a0e2fec2ec51ebe4711dc",
+          "core": "c2",
+          "interpretation": "組織が持つ力を合わせたもの",
+          "gloss": "総力",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b(1)/1",
+          "fingerprint": "4958cd3a803a60dfd7db48d4850792387a07a0e231976263a331e34c19be6e8f",
+          "core": "c2",
+          "interpretation": "体が出せる力の限り",
+          "gloss": "筋力",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b(2)/1",
+          "fingerprint": "b07a9ad9be8c59aac5811e0426b204e522c577b3a9037eacc63483a831b64a8b",
+          "core": "c2",
+          "interpretation": "できる限りの力を一度に出す",
+          "gloss": "力いっぱい",
+          "status": "verified"
+        },
+        {
+          "key": "extra/might have done as past possibility",
+          "fingerprint": "a7239118a982d131e6e8c0e7114b08116fde43b06539e763b897753ac14832fa",
+          "core": "c1",
+          "interpretation": "過去に起きたかどうかを保留する",
+          "gloss": "～したかもしれない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/might have done as unrealized possibility",
+          "fingerprint": "39f8414b364a6945d4097c80e34e9d5b7e23ad518c869b302881f9522bad6134",
+          "core": "c1",
+          "interpretation": "違う条件ならあり得た過去を考える",
+          "gloss": "～していたかもしれない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/might have done as reproach",
+          "fingerprint": "63508d8170b62f2b3027d320e44d7b31ea7eea93ba39e7ddce28f605998903f3",
+          "core": "c1",
+          "interpretation": "できたはずなのにしなかったと責める",
+          "gloss": "～してくれてもよかったのに",
+          "status": "verified"
+        },
+        {
+          "key": "extra/might be doing",
+          "fingerprint": "552f2e67a0f6bb54116d0d449435e5cf81e5352af15c62fa763a7027f059c7ee",
+          "core": "c1",
+          "interpretation": "進行中かもしれない状況を思い描く",
+          "gloss": "～しているかもしれない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/might not",
+          "fingerprint": "4462375ebbe08da98f94d35b31759d4a8463102ea3297ce5179e701401746a79",
+          "core": "c1",
+          "interpretation": "否定した内容もあり得ると見る",
+          "gloss": "～しないかもしれない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/might as well",
+          "fingerprint": "e871cf6f02fc9afac8db468dbbe799535b09475661e99b79fd5054c9a12d64be",
+          "core": "c1",
+          "interpretation": "ほかに良い案もないので選んでよいと見る",
+          "gloss": "～する方がましだ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/might as well ... as",
+          "fingerprint": "4b5eebf4b9b1635d2a7ec4c7edd812860602002ffec2b837ec13611ef649f084",
+          "core": "c1",
+          "interpretation": "どちらを選んでも同じほど無駄だと比べる",
+          "gloss": "～するのも同然だ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/might well",
+          "fingerprint": "1097b08c88a2c9f036b79c7d72106b433db93c549b9812c8e41bad91f84646f8",
+          "core": "c1",
+          "interpretation": "十分あり得る候補として挙げる",
+          "gloss": "～でもおかしくない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/might want to",
+          "fingerprint": "437f70a2c76d75e35d63838bb6c7826eaeb43a63935021a8f78fd3c0e683278c",
+          "core": "c1",
+          "interpretation": "相手が望むかもしれない形で提案する",
+          "gloss": "～しておくとよい",
+          "status": "verified"
+        },
+        {
+          "key": "extra/try as ... might",
+          "fingerprint": "f0f893feead69329ed796aac6dccd2a0a9ca4a7ea48e81583198fbd8f592c6df",
+          "core": "c1",
+          "interpretation": "可能な限り試しても結果は変わらない",
+          "gloss": "どんなに～しても",
+          "status": "verified"
+        },
+        {
+          "key": "extra/so that ... might",
+          "fingerprint": "134c06b28ac0b02af98abd881313a807c15026a569d29b5d568f30c983995a27",
+          "core": "c1",
+          "interpretation": "動作で相手に可能性を開く",
+          "gloss": "～できるように",
+          "status": "verified"
+        },
+        {
+          "key": "extra/reported possibility",
+          "fingerprint": "278a6d40b1d4e7de1f69d33bbb0c154d19bd36ec6cf5cc8bea3d8ad4107a03d0",
+          "core": "c1",
+          "interpretation": "以前の時点から相手の必要を推し量る",
+          "gloss": "～かもしれないと思った",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as you might expect",
+          "fingerprint": "a03519ef11d6261d17916fb9daed6777aac0778029beecd03c0aa993c67b1647",
+          "core": "c1",
+          "interpretation": "相手もそう予想できそうだと見込む",
+          "gloss": "ご想像のとおり",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:145",
+      "headword": "must",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/musty",
+        "https://www.etymonline.com/word/must",
+        "https://www.merriam-webster.com/dictionary/must"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "ほかに道がない",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 moste",
+                "meaning": "motan（許される、義務がある）の過去形"
+              }
+            ],
+            "meaning": "許される、必要がある"
+          },
+          "bridge": "行動なら必要性、判断ならほかの結論を考えにくいという確信になる。"
+        },
+        {
+          "id": "c2",
+          "image": "搾ったままの果汁",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 mustum",
+                "meaning": "新鮮なぶどうの搾り汁"
+              }
+            ],
+            "meaning": "新しいぶどう酒"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c3",
+          "image": "かびのにおい",
+          "origin": {
+            "parts": [
+              {
+                "form": "英語 musty",
+                "meaning": "かび臭い（ここからの逆成説）"
+              }
+            ],
+            "meaning": "かび、かび臭さ"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/auxiliary verb/1a/1",
+          "fingerprint": "4abc26ac789fc6ec75f24e64ba3f618d08fd7095ddd055238ff056e8f426a87a",
+          "core": "c1",
+          "interpretation": "規則がほかの行動を認めない",
+          "gloss": "～しなければならない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary verb/1b/1",
+          "fingerprint": "321315750ff5c6c15e2d2152f1ddba724e6a3057fa0dd2058e20e7c3166503e0",
+          "core": "c1",
+          "interpretation": "外せないほど勧めたいと強く誘う",
+          "gloss": "ぜひ～してほしい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary verb/2/1",
+          "fingerprint": "bad68003765cd060d842d384db6c1552341933aaa26c4bbf7fdbf481b2ccc5e3",
+          "core": "c1",
+          "interpretation": "体の仕組みからその動作が欠かせない",
+          "gloss": "～する必要がある",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary verb/2/2",
+          "fingerprint": "d8f59ff13583e2c663ff66d6ac511b088fd75591370efbefe1e29c4ea6916b7e",
+          "core": "c1",
+          "interpretation": "目標から逆算して必要条件を示す",
+          "gloss": "～しなければならない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary verb/3a/1",
+          "fingerprint": "aed0f677ccdc8dc00973da458b7d9cb03956d641811ac62d6d0f795fb94f6e58",
+          "core": "c1",
+          "interpretation": "感謝せずには済まないと切り出す",
+          "gloss": "ぜひお礼を言いたい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary verb/3b/1",
+          "fingerprint": "99b87ceec6f29b9e6c53afc3a90e1c5b9cfea371020e43d10c6a633f9b45181c",
+          "core": "c1",
+          "interpretation": "道義上ほかの選択を認めない",
+          "gloss": "～すべきだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary verb/3c/1",
+          "fingerprint": "8fc188388ac49bf82c591fd12877a7616951a68affb1fd87ea185c5ff979fbb7",
+          "core": "c1",
+          "interpretation": "どうしてもそうしたい相手の意向を受ける",
+          "gloss": "どうしても～するなら",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary verb/3d/1",
+          "fingerprint": "d488f6d4b1d36aba37c9c4099c7d44906bb7c22b6ac3e2b7dd71eac4628c61c1",
+          "core": "c1",
+          "interpretation": "それが不可欠なのかと問い不満を示す",
+          "gloss": "～せずにいられないのか",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary verb/4/1",
+          "fingerprint": "d8e1109af235bc7a487374dca9952092c23706905e9f959eac0015d02eb89c1b",
+          "core": "c1",
+          "interpretation": "手がかりが一つの結論を強く指す",
+          "gloss": "～に違いない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary verb/5/1",
+          "fingerprint": "721b72ece66ff79adcb8ea0a706683348268281c6d0869738a4d938c496601b6",
+          "core": "c1",
+          "interpretation": "自然の成り行きから逃れられない",
+          "gloss": "必ず～する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary verb/6/1",
+          "fingerprint": "11f9c7fe90acb322b34c52a054549e58c5cc8a5be27b1cc89cb0189b1c25efe7",
+          "core": "c1",
+          "interpretation": "今ある根拠から過去を確信する",
+          "gloss": "～したに違いない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "431c3be3bff7571f65e48d68319a3ca1a625739ca5f5388107f68935be041ee6",
+          "core": "c1",
+          "interpretation": "欠かせない行動を名詞として扱う",
+          "gloss": "必須のこと",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "87afbae2b26c390034856d879e27eef9effbda878c745dfdf565e57fc53ace84",
+          "core": "c1",
+          "interpretation": "目的のために外せない物",
+          "gloss": "必需品",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/—/1",
+          "fingerprint": "c0b169997a555ca245378913d56afb07918f54149333872d4224b48d8d6425f9",
+          "core": "c2",
+          "interpretation": "発酵前のぶどうの搾り汁",
+          "gloss": "ぶどう果汁",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/2/1",
+          "fingerprint": "257634589bd2e2cb53a480ce949fe009456310b5311b905b0dea4a472deecf4b",
+          "core": "c3",
+          "interpretation": "古い物に染みつく湿ったにおい",
+          "gloss": "かび臭さ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/must not as prohibition",
+          "fingerprint": "2fd2deccb6d686962c24717b511758e8656afb14dafd0800a2eb328f35855a38",
+          "core": "c1",
+          "interpretation": "しないことが義務になる",
+          "gloss": "～してはいけない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/must not as inference",
+          "fingerprint": "37a314d3686dde90ccb7bfb09519635166b4e4d89c21d0b9aca85cfcbecafcc7",
+          "core": "c1",
+          "interpretation": "できないという結論を強く信じる",
+          "gloss": "～できないに違いない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/must be doing",
+          "fingerprint": "91940c5b96e64c4056a571a81927dd935003389842ead73d75786bca28fb0ee0",
+          "core": "c1",
+          "interpretation": "今まさに起きていることを確信する",
+          "gloss": "～しているに違いない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/must have been doing",
+          "fingerprint": "82d1fde2be3068f891b01c1fa679273348357c88f1dbd8da479bfe70e2e6100b",
+          "core": "c1",
+          "interpretation": "痕跡から過去の活動を推定する",
+          "gloss": "～していたに違いない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/must be done",
+          "fingerprint": "38c29731d00a82fa23ecffcce220b0afc10b9510436b1e252287a74e8402e5d0",
+          "core": "c1",
+          "interpretation": "誰がするかを問わず完了を求める",
+          "gloss": "必ず～されること",
+          "status": "verified"
+        },
+        {
+          "key": "extra/must say",
+          "fingerprint": "11210f1714966a056af9b348c1b199671d44a217d3af232ec198e67ac12c273c",
+          "core": "c1",
+          "interpretation": "言わずにいられないほどの感想を添える",
+          "gloss": "実に",
+          "status": "verified"
+        },
+        {
+          "key": "extra/must admit",
+          "fingerprint": "2eb24df5d23590da42bb121989bf1538e258f4a765b1d9bf6af633857d80b11b",
+          "core": "c1",
+          "interpretation": "認めざるを得ないと前置きする",
+          "gloss": "正直に認めると",
+          "status": "verified"
+        },
+        {
+          "key": "extra/there must be",
+          "fingerprint": "36860eee68e453a73d1ad5647e8ad61f9e94dd73f555ae03183fafdf5f6281d9",
+          "core": "c1",
+          "interpretation": "存在しないとは考えにくい",
+          "gloss": "きっと～がある",
+          "status": "verified"
+        },
+        {
+          "key": "extra/must-see",
+          "fingerprint": "714ab5057b4b9f385b51ca7722a8932aee946f6143c5a6d2632db471bd87bedd",
+          "core": "c1",
+          "interpretation": "見ることが外せないほど勧める",
+          "gloss": "必見の",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

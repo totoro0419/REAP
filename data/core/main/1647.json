@@ -1,0 +1,716 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:1647",
+      "headword": "implement",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/implement",
+        "https://www.merriam-webster.com/dictionary/implement"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "必要なものをそろえる",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 implere",
+                "meaning": "満たす"
+              },
+              {
+                "form": "-ment",
+                "meaning": "もの、結果"
+              }
+            ],
+            "meaning": "不足を満たすもの"
+          },
+          "bridge": "仕事に必要な道具と、それを使って目的を果たす動作に分かれる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "c512c12ccda03ef0083e324a8bf017ec59fe13fdf83ec04d26d2c35cda46a402",
+          "core": "c1",
+          "interpretation": "農作業に必要な道具",
+          "gloss": "農具",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "eb095c501e7e865c44869ad0a51c44e2c9f5bca441b1059270a84b8605db814b",
+          "core": "c1",
+          "interpretation": "自分の目的を果たす手段にされる人",
+          "gloss": "道具",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "c470c97779ad5182a01519b915aaab1b797bfcaaf7839a946b279d7889bd7f89",
+          "core": "c1",
+          "interpretation": "探検のために用意した品々",
+          "gloss": "装備品",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1/1",
+          "fingerprint": "cb3d5fce88f730d35cdd1c807617e6d5eb0a64566300dc51cad3247cc47a69f4",
+          "core": "c1",
+          "interpretation": "決めた時間割を実際に運用する",
+          "gloss": "実施する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1.especially/1",
+          "fingerprint": "982a7c107a1f98b72c76b4c151ea06ede239f1e0c06fdaef21d0c7c3a7ee7a96",
+          "core": "c1",
+          "interpretation": "合意した内容を現実の行動に移す",
+          "gloss": "履行する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "4bbceb14348c5acb0c1e3079ba003b185a41ffafd5d2e858a12e86101de3e959",
+          "core": "c1",
+          "interpretation": "望みがかなう仕組みを整える",
+          "gloss": "実現する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/implement a feature",
+          "fingerprint": "27eea153dbe7b77ef2470cf481c0a82cd3f1556dc1fc1fefcbffad5ff33a1ebf",
+          "core": "c1",
+          "interpretation": "設計した機能を実際に使えるようにする",
+          "gloss": "実装する",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1648",
+      "headword": "execute",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/execute",
+        "https://www.merriam-webster.com/dictionary/execute"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "最後までやり遂げる",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 ex-",
+                "meaning": "最後まで"
+              },
+              {
+                "form": "sequi",
+                "meaning": "従う、追う"
+              }
+            ],
+            "meaning": "最後まで追っていく"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "550546bda48a9da78bc51feb2f44e8d490779ebe2c56eb5d57779ec432d07181",
+          "core": "c1",
+          "interpretation": "計画の手順を最後まで進める",
+          "gloss": "遂行する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "c271dc6607df68d66e5a2a519947255ff24f7cca2db4ca5c9034f66594050eab",
+          "core": "c1",
+          "interpretation": "法的な指示を現実のものにする",
+          "gloss": "執行する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "e8b717189e1a7110d968383f2b810a6963e9d8bf008c3787f12c90539c7342c9",
+          "core": "c1",
+          "interpretation": "死刑の判決を実際に執行する",
+          "gloss": "処刑する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4/1",
+          "fingerprint": "8d2964b2a74f93b5b2bb57c55303c2c8b9b0e1434d504d28b2e869f948d9a3f0",
+          "core": "c1",
+          "interpretation": "構想を絵として仕上げる",
+          "gloss": "描く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5/1",
+          "fingerprint": "b58e6971c90ae2a78ea5e0236ceda4aa2f86d1e2985198defb9193b1321eee47",
+          "core": "c1",
+          "interpretation": "正式な手続きを経て文書を完成する",
+          "gloss": "正式に作成する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6/1",
+          "fingerprint": "1d63ce75e2690dd754ae61144d4759fb0859a0aad9331800a1bbf005c294d5a4",
+          "core": "c1",
+          "interpretation": "狙った動きを正確にやり切る",
+          "gloss": "技を決める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/7/1",
+          "fingerprint": "9e6357b140d95726bd62b039b2d4cba4076f26636b0a5a69eb4fd2cb2a71c298",
+          "core": "c1",
+          "interpretation": "与えられた命令を処理する",
+          "gloss": "実行する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "b1caf3a0ab8081feeede9620ba42365ade4fb7776c0f666b5d444eadfe10edfd",
+          "core": "c1",
+          "interpretation": "作戦どおりの動きを実戦で行う",
+          "gloss": "プレーを遂行する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "962b071923aacc68ecb6e45c72b38e4540cd56399b508479050d470f71bcf3f9",
+          "core": "c1",
+          "interpretation": "書かれた処理が実際に動く",
+          "gloss": "実行される",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1649",
+      "headword": "host",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/host",
+        "https://www.merriam-webster.com/dictionary/host",
+        "https://www.ahdictionary.com/word/search.html?q=host"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "迎え入れる側",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 hospes",
+                "meaning": "もてなす人、客"
+              }
+            ],
+            "meaning": "客を迎える人"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "ミサの聖なるパン",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 hostia",
+                "meaning": "供え物"
+              }
+            ],
+            "meaning": "神へのささげ物"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c3",
+          "image": "大きな集団",
+          "origin": {
+            "parts": [
+              {
+                "form": "古仏語 ost",
+                "meaning": "軍隊"
+              }
+            ],
+            "meaning": "軍勢"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "072f68fd6d52a7cfd0eacec4b8b6116ac9220de1cc448535ec94e272a9e12bf1",
+          "core": "c1",
+          "interpretation": "招いた客をもてなす人",
+          "gloss": "招待主",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "3ef9c2bbefb46283cfe9d2252754c8b69aa989a5e50ec92a48e2a8b30f3fb5da",
+          "core": "c1",
+          "interpretation": "催しを自分の場に迎える団体",
+          "gloss": "主催者",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c/1",
+          "fingerprint": "e0e4cbc0c101057909c5574dbdb2dc1ad0561e9fa81d4c31dea6243ef3b2e4e5",
+          "core": "c1",
+          "interpretation": "移住してくる人を迎える側の",
+          "gloss": "受け入れ側の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "f8a8a21243dd82821db2ec9319ef6340b3293b449a9a5af0922aeea90a98d2f6",
+          "core": "c1",
+          "interpretation": "寄生する生物に栄養を与える体",
+          "gloss": "宿主",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "a298521ae72cc3c7de314de73ab2e0411a0f513e02d656d47cadbe80a8d756d1",
+          "core": "c1",
+          "interpretation": "他の生物にすみかを提供する側",
+          "gloss": "共生相手",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2c/1",
+          "fingerprint": "56981fa6d843956a43eb0578ff4a1718ffcbf4b346f8febb9ec733e557aeb8a4",
+          "core": "c1",
+          "interpretation": "新しい臓器を体に受け入れる人",
+          "gloss": "移植を受ける人",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "2c037868b7d690634d628ab140f6a1a3985519c0fc1e4d70b9ad608da8bebb8d",
+          "core": "c1",
+          "interpretation": "番組に客を迎えて話を進める人",
+          "gloss": "司会者",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "f49170dc9429203b379f93a7f14687d13879e4a1f11f44511bccd17b3fa6ac3b",
+          "core": "c1",
+          "interpretation": "結晶を内部に含む岩石",
+          "gloss": "母岩",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5/1",
+          "fingerprint": "4d431fc540b888a9a560e4d21f9a293fa5ac29b22f4f95e84e49d5fcbabe44b7",
+          "core": "c1",
+          "interpretation": "端末の接続を受けて処理するコンピューター",
+          "gloss": "ホスト機",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5.also/1",
+          "fingerprint": "a27136306449b7c6aea51fbfcae0a39d8393d7905c5fed29b6ba1766011e747a",
+          "core": "c1",
+          "interpretation": "サイトのデータを置く場所を提供する機器",
+          "gloss": "ホストサーバー",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1a/1",
+          "fingerprint": "de3776b6aec76ce7328433101267f5dbb1ad05e14bd2fddb161af0d1e40a7152",
+          "core": "c1",
+          "interpretation": "食事の場を用意して客を迎える",
+          "gloss": "夕食会を開く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1b/1",
+          "fingerprint": "f3f166287db5894e6c4baedc68a91e2e632298ce44de6cd9e5fd39a9afaa2006",
+          "core": "c1",
+          "interpretation": "自分の家に滞在する人を迎える",
+          "gloss": "泊める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "8a5507fea0e5dfebafc40cabc23e27e6061449d3b83abc31dff158a881331d03",
+          "core": "c1",
+          "interpretation": "番組を取り仕切って進める",
+          "gloss": "司会をする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3/1",
+          "fingerprint": "f90935ffb472d2d8a55813495810a824a21d967a54c158923e2d942ea97a75ca",
+          "core": "c1",
+          "interpretation": "利用者にサーバー環境を提供する",
+          "gloss": "設置・管理する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3.also/1",
+          "fingerprint": "2b8d457e3e5d9e6f171d1d34f4f5f0d8dcfa9b6e96d58eb16bff0efc6b8f4ce6",
+          "core": "c1",
+          "interpretation": "自社の機器でサイトを公開できるようにする",
+          "gloss": "サーバーに置く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/—/1",
+          "fingerprint": "89c820b945cf0ebc0baf8263227f92698364e2314f318e09ea6d33097a75e68e",
+          "core": "c2",
+          "interpretation": "ミサで聖別されたパン",
+          "gloss": "聖体のパン",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/1/1",
+          "fingerprint": "da601f26a964eb460fe56de5b01e63f27ba676cf1c29d75060c5d3b946bcbe89",
+          "core": "c3",
+          "interpretation": "疑問が群れのように次々と生じる",
+          "gloss": "数多くの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/2/1",
+          "fingerprint": "591f72c595375295843593c336cc7f81430b534be0164a4afce71f990c1c3f89",
+          "core": "c3",
+          "interpretation": "多数の兵士が一団をなす",
+          "gloss": "大軍",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/vi/—/1",
+          "fingerprint": "38ebb7c01b581561c67ee403554efdf06d6d5f851beb8cd83446f0b925cfe916",
+          "core": "c3",
+          "interpretation": "戦士が軍勢として一所に集まる",
+          "gloss": "軍勢を整える",
+          "status": "verified"
+        },
+        {
+          "key": "extra/play host to",
+          "fingerprint": "d0d6fe3df007230221b6e3b55db4c1fea001d5f8e8a4834fddfb1ad89a57df20",
+          "core": "c1",
+          "interpretation": "渡り鳥が過ごす場を提供する",
+          "gloss": "迎え入れる",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1650",
+      "headword": "mount",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/mount",
+        "https://www.merriam-webster.com/dictionary/mount"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "高く上がる",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 mons（語幹 mont-）",
+                "meaning": "山"
+              }
+            ],
+            "meaning": "山、高まり"
+          },
+          "bridge": "古仏語 monter は「上る」。山のような高まりから、そこへ上がる動きへ。"
+        },
+        {
+          "id": "c2",
+          "image": "載せて据える",
+          "origin": {
+            "parts": [
+              {
+                "form": "古仏語 monter",
+                "meaning": "上る、上げる"
+              }
+            ],
+            "meaning": "上に置く"
+          },
+          "bridge": "台に載せて使えるようにすることから、活動の準備を整え実施することへ。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "241c6e890066b9ccabe1364b4f4e3d7d01707d95c4df769a6bd284c4f175e714",
+          "core": "c1",
+          "interpretation": "固有名の前で高い地形を示す",
+          "gloss": "～山",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "65f13f557e03371ae2eda288c7d4fb911899c26919edf4902ed2bdea043e62e5",
+          "core": "c1",
+          "interpretation": "周りより高く土を積んだ所",
+          "gloss": "盛り土",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1/1",
+          "fingerprint": "6c78fc89bd0fff35925539782c1a93bf2383d1e1d869f07d13722a1d42bc547b",
+          "core": "c1",
+          "interpretation": "煙が空へ向かって上がる",
+          "gloss": "立ち上る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/2/1",
+          "fingerprint": "045a2a58c97dd4f62549ab502ef4d17f7bc956fb4924db57b4a9bc1f54058c82",
+          "core": "c1",
+          "interpretation": "圧力の度合いが上がる",
+          "gloss": "強まる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/3/1",
+          "fingerprint": "3e88d498e563860f54c362f8973d9b78e0c4de41bdffbee554c6f03aede2da8c",
+          "core": "c1",
+          "interpretation": "演技を始める位置まで体を上げる",
+          "gloss": "器具に上がる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/3.especially/1",
+          "fingerprint": "b3e51ca1594bb742c37c09d1cf0ba4666d0c3a3486d99b0a4e7176f766afa4c9",
+          "core": "c1",
+          "interpretation": "馬の背に体を引き上げる",
+          "gloss": "騎乗する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1a/1",
+          "fingerprint": "f58593e6846b213099f46c3645e08cfa4900d0d192787a2169be592c106ece54",
+          "core": "c1",
+          "interpretation": "段を一つずつ高い方へ進む",
+          "gloss": "上る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1b(1)/1",
+          "fingerprint": "3bda0ecfa771d91f5c85b66a6437c1e8c3068c1964919c793d349b1ec79bce50",
+          "core": "c1",
+          "interpretation": "乗り物の座席に体を載せる",
+          "gloss": "またがる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1b(2)/1",
+          "fingerprint": "12a76b944223f5795ff6c745b0d61c24a46c6c3f3ae988e7a58992c0e311ead0",
+          "core": "c1",
+          "interpretation": "交尾のために相手の背に乗る",
+          "gloss": "乗る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2a/1",
+          "fingerprint": "8487642ccf0611d6fc850ba7cb766932e2e0e4bde7a10be1d01578db549529a0",
+          "core": "c1",
+          "interpretation": "前脚を上げて木の上に置く",
+          "gloss": "前脚をかける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2b(1)/1",
+          "fingerprint": "7b8c7d73fe775e88105b0d520ed28ca3698c77a1e521ffd28a1b551cf320c667",
+          "core": "c2",
+          "interpretation": "撮影できる位置に機材を固定する",
+          "gloss": "設置する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2b(2)/1",
+          "fingerprint": "855b5883abbdf7170f191fc27db2631edb1d2f06ce9141f5bd170e83dfd620c4",
+          "core": "c2",
+          "interpretation": "船に機器を据えて使えるようにする",
+          "gloss": "装備する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2c(1)/1",
+          "fingerprint": "ad06a9ab730cb824937f211460b2e4c8e1122d5d345519efde7fcde13422931f",
+          "core": "c2",
+          "interpretation": "派遣できるよう人員と装備を整える",
+          "gloss": "編成し装備する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2c(2)/1",
+          "fingerprint": "2575fee0b46e2da24102f0427eed5fdbe4fe6ef684c6a6ca90fad5db560d475e",
+          "core": "c2",
+          "interpretation": "人を集め組織的な行動を始める",
+          "gloss": "運動を展開する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3/1",
+          "fingerprint": "07890533c6e58186d0c337348dbe941b4ccd547c4c3a4242c6addc8169355344",
+          "core": "c2",
+          "interpretation": "像を支える台の上に置く",
+          "gloss": "台に載せる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/4a/1",
+          "fingerprint": "94418d39c3841e1c4cff82a8ee1b0e09ca6f6afd7411a27089e2243a2c452919",
+          "core": "c2",
+          "interpretation": "子どもの体を馬の上へ移す",
+          "gloss": "馬に乗せる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/4b/1",
+          "fingerprint": "ec5e0b7f217ab064b96d96eff3b467a1cabac989d43b8a1c1b721268eab5247d",
+          "core": "c2",
+          "interpretation": "人が乗れるよう馬をあてがう",
+          "gloss": "馬を用意する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/5/1",
+          "fingerprint": "0f618ea8e8840f7951d9b74d41843078319e5a5561341398f56fa58dafd8d057",
+          "core": "c2",
+          "interpretation": "警戒に必要な人を配置する",
+          "gloss": "見張りを立てる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/6a/1",
+          "fingerprint": "29703dab80005af1082b58a43fe6a8a685bad6d0447215287ca3062b2a375837",
+          "core": "c2",
+          "interpretation": "使う場所に動かないよう据える",
+          "gloss": "固定する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/6b/1",
+          "fingerprint": "56eca5342ccccbb0279f7d95e81b161f19d69f38ef94230be4bd176a0b11f959",
+          "core": "c2",
+          "interpretation": "作品をそろえて公開の場を整える",
+          "gloss": "展覧会を開く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/7a/1",
+          "fingerprint": "84af922b609f144817ce3631224e056745c827bb46809fbe4a634f24aaed6cf9",
+          "core": "c2",
+          "interpretation": "展示できる形に骨を固定する",
+          "gloss": "組み立てる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/7b/1",
+          "fingerprint": "737ca33b1280121c3b460fc9f9b71db9a2c034494407553448cd1114ecb06983",
+          "core": "c2",
+          "interpretation": "劇を舞台に載せて観客に見せる",
+          "gloss": "上演する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/1/1",
+          "fingerprint": "0a8744f21ff097303d8ef6557be1622124801aaec366ff214ed6f5273fb7cc54",
+          "core": "c1",
+          "interpretation": "演技のため器具に上がる動作",
+          "gloss": "乗り技",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/1/2",
+          "fingerprint": "1f4e4fcb1db74d35427ae478c7b069844612ae0993f86a7e1b67bd74d17174ea",
+          "core": "c1",
+          "interpretation": "競走馬に乗る機会",
+          "gloss": "騎乗の機会",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/2a/1",
+          "fingerprint": "9e6da4229812b01a45428c1a616b7eb604f7ea2d16adfe06ae0481691087b7e1",
+          "core": "c2",
+          "interpretation": "写真を載せて支える厚紙",
+          "gloss": "台紙",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/2b/1",
+          "fingerprint": "04e4d9973e80cf97f5315b07ece88a27a18c3b1a9b134a4b1b8ea23c15c74736",
+          "core": "c2",
+          "interpretation": "石をはめて支える土台",
+          "gloss": "台座",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/2c(1)/1",
+          "fingerprint": "3e1d9464b20f2bcad2f245a9a9f508d74c06177f253309035f05db110b299b0d",
+          "core": "c2",
+          "interpretation": "機械を所定の位置で支える部品",
+          "gloss": "支持部品",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/2c(2)/1",
+          "fingerprint": "0ad1d425892ce8bd769a84798b6b83eb5cea0fd89cb12454120729322e252cc1",
+          "core": "c2",
+          "interpretation": "レンズを本体に固定する接合部",
+          "gloss": "取り付け口",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/2d/1",
+          "fingerprint": "26275f7ba3224130a92d16c84bebdc92fddcc6e7c05578bc469bff72c002064d",
+          "core": "c2",
+          "interpretation": "切手を台紙に保つための入れ物",
+          "gloss": "ホルダー",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/2e/1",
+          "fingerprint": "b228912b79d6d51691f849a258e43e0a523f4cc52d33fff091804ef88c37c57f",
+          "core": "c2",
+          "interpretation": "試料をガラスに載せた観察用標本",
+          "gloss": "プレパラート",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/3/1",
+          "fingerprint": "88837705db8169818d96f2de917c1fb2f4462a02336eb1ec157d8143c4a12528",
+          "core": "c1",
+          "interpretation": "人が上に乗って移動するもの",
+          "gloss": "乗り物",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/3.especially/1",
+          "fingerprint": "9eda30ce98a3debce93bd706f319a64b675b40476ba742752cbe66fec5a146e7",
+          "core": "c1",
+          "interpretation": "人が背に乗る動物",
+          "gloss": "乗馬用の馬",
+          "status": "verified"
+        },
+        {
+          "key": "extra/mount up",
+          "fingerprint": "206915b8682ab5f10da31460bf695b8a82ebc8260879a87b3614024cb4c13228",
+          "core": "c1",
+          "interpretation": "少額ずつ加わり総額が高くなる",
+          "gloss": "積み重なる",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:171",
+      "headword": "since",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/since",
+        "https://www.merriam-webster.com/dictionary/since"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "起点から先をたどる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 siððan",
+                "meaning": "その後、それ以降"
+              }
+            ],
+            "meaning": "それより後に"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "前提から結論へ進む",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 siððan",
+                "meaning": "それ以降"
+              }
+            ],
+            "meaning": "その後に"
+          },
+          "bridge": "理由の用法では、すでに成り立っている事実を判断の出発点に置く。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adverb/1/1",
+          "fingerprint": "e2b0ad8cb32624b8548d2ca3f897b57bb4df8b751a93047b705984f77e3c4f62",
+          "core": "c1",
+          "interpretation": "直前の出来事を起点に今まで続く",
+          "gloss": "それ以来ずっと",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2/1",
+          "fingerprint": "54e44725cf41141bbd7dd1cc3e0ed87abf7ecc42629f59b171fdb65b09d2d0c8",
+          "core": "c1",
+          "interpretation": "出来事からすでに長い時が過ぎた",
+          "gloss": "とうの昔に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/3/1",
+          "fingerprint": "f7e750bd750727d1bbc341fe2e9e1c6339f245de3d888594d3f54e0ab90dfb3a",
+          "core": "c1",
+          "interpretation": "先に示した時点から今までの間に",
+          "gloss": "その後",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/conjunction/1/1",
+          "fingerprint": "c98a08f99b89b8613ece716257432f3d5b51e2b55c5fe79b6ad6d415e170e624",
+          "core": "c1",
+          "interpretation": "引っ越しを起点に回数を数える",
+          "gloss": "～して以来",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/conjunction/1/2",
+          "fingerprint": "e4ea616ecb9a2ef7b428f69bfe601b9b9c11deb758ac1b4bdf460112a08e153b",
+          "core": "c1",
+          "interpretation": "始まりから今まで切れ目がないと強調する",
+          "gloss": "～の頃からずっと",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/conjunction/3/1",
+          "fingerprint": "17f5af0448a276550fed277a17d8de438d8f46cebfdcf713f800fa6f4f41fa5d",
+          "core": "c2",
+          "interpretation": "共有できる事情を提案の根拠にする",
+          "gloss": "～なのだから",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/preposition/—/1",
+          "fingerprint": "12dc2823970a7fa670c1f7cfbaae42a682cabfcb2720ae7fcae6f88070341117",
+          "core": "c1",
+          "interpretation": "年をそのまま時間の出発点に置く",
+          "gloss": "～年から",
+          "status": "verified"
+        },
+        {
+          "key": "extra/it has been ... since",
+          "fingerprint": "69204e4327672eac6876c7a52035f5859e2634311c09e606053607cf13ad2ab2",
+          "core": "c1",
+          "interpretation": "最後の出来事からの長さを測る",
+          "gloss": "～してから",
+          "status": "verified"
+        },
+        {
+          "key": "extra/it is ... since",
+          "fingerprint": "7196cd5684d5117b5bb03e2f9857cf1ef482dd0cfb249c22cf541d5030f8c582",
+          "core": "c1",
+          "interpretation": "前の機会を起点に間隔の長さを強調する",
+          "gloss": "～してから久しい",
+          "status": "verified"
+        },
+        {
+          "key": "extra/past perfect + since",
+          "fingerprint": "f58b1bc02711d77928cedefe677786f1116dfbdd0c24bd1ec2c489fc03484023",
+          "core": "c1",
+          "interpretation": "起点から過去の基準時までの間を示す",
+          "gloss": "～以来",
+          "status": "verified"
+        },
+        {
+          "key": "extra/since doing",
+          "fingerprint": "2c124ab14bbad9966c3ae7513b8c15ab12967a2f7e0c85354f0dc14c56067bb2",
+          "core": "c1",
+          "interpretation": "ある行動をその後の変化の起点とする",
+          "gloss": "～してから",
+          "status": "verified"
+        },
+        {
+          "key": "extra/since when",
+          "fingerprint": "4fd950bdf4c78d755568d6c649d253946c1e46fbeb2ee79616f0f4db129dfb0a",
+          "core": "c1",
+          "interpretation": "始まりを問い予想外の変化に驚く",
+          "gloss": "いつから",
+          "status": "verified"
+        },
+        {
+          "key": "extra/since then",
+          "fingerprint": "51ccd45878f0d9e79ca4afe8a00a63c30675bd59988b80e043428fb5278166d0",
+          "core": "c1",
+          "interpretation": "その時を起点に新しい状況を追う",
+          "gloss": "それ以来",
+          "status": "verified"
+        },
+        {
+          "key": "extra/since + ongoing state",
+          "fingerprint": "7353fddf27ec49de83253b12f8b035d6f9fe0b9b13cbcd64e965c923b6cb9878",
+          "core": "c1",
+          "interpretation": "状態が始まった時からの経験を数える",
+          "gloss": "～するようになってから",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

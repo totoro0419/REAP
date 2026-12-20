@@ -1,0 +1,739 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:277",
+      "headword": "figure",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/figure",
+        "https://www.merriam-webster.com/dictionary/figure"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "見分けられる形や姿",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 figura",
+                "meaning": "形・姿・比喩"
+              }
+            ],
+            "meaning": "目に見える形や表現"
+          },
+          "bridge": "輪郭が目に映る人影から、社会で目立つ人物へ。"
+        },
+        {
+          "id": "c2",
+          "image": "数字にして見積もる",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 figura",
+                "meaning": "形・記号"
+              }
+            ],
+            "meaning": "数の記号・それを使う計算",
+            "detail": "数を表す記号、英語でその数字を使って計算すること"
+          },
+          "bridge": "数字で答えを出すように、状況から結論を推し量る。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "ff7cff2f000ecb6395c616b9f3df561bb002e1effb433b596675a6d0480f661b",
+          "core": "c2",
+          "interpretation": "数を書き表す一つの記号",
+          "gloss": "数字",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "25be1fb5b4b56d8320ef7dc81dc87960795b7cf8c01628644875ae0391ff24f1",
+          "core": "c2",
+          "interpretation": "数にして表した具体的な値",
+          "gloss": "数値",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c/1",
+          "fingerprint": "84535a10f60ecae49b2cfd2b5dad99ec17b9e466066a32b0456f708798c9f6ca",
+          "core": "c1",
+          "interpretation": "意味を伝えるために刻まれた形",
+          "gloss": "記号",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1d/1",
+          "fingerprint": "837b057ca600ac3eab057fdcee849721f9c39601e4804cd2a92fc63492e1016d",
+          "core": "c2",
+          "interpretation": "取引の値段を数字で示したもの",
+          "gloss": "金額",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1e/1",
+          "fingerprint": "5afa03a767bdcd3136c634aca286ce2319e041b7a02694edc413421839b147d2",
+          "core": "c2",
+          "interpretation": "数字が六つ並ぶ大きさ",
+          "gloss": "六桁",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "a84b9d6f01176bc8314b2f97eb335fbeae2904f83d5c999cc63cf47387f39295",
+          "core": "c1",
+          "interpretation": "線で囲んで表した形",
+          "gloss": "図形",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "f3bbe0f5bca13c4b4eb0e22722d10a8f954bb5fb41246118fce72bd2dbdf6200",
+          "core": "c1",
+          "interpretation": "体全体が描き出す輪郭",
+          "gloss": "体形",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2c/1",
+          "fingerprint": "7b2d03b78f6d01a5d7a156dd6837e298ad48bd1fb504b7ab6902d9c3f5a46b75",
+          "core": "c1",
+          "interpretation": "人と分かる程度の輪郭",
+          "gloss": "人影",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "2d9fb45a2ccbc8e29fe417cf1666e2b2b22ec411f8cb8055b2f2e86271184ba4",
+          "core": "c1",
+          "interpretation": "人の姿を絵にしたもの",
+          "gloss": "人物像",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/1",
+          "fingerprint": "a5182f138c76b9a4021fbac374db1a49c891fb8f8400c046ddfd98c136af8d63",
+          "core": "c1",
+          "interpretation": "仕組みを目に見える形にしたもの",
+          "gloss": "図",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "186451976012be441cd3e5d4a99542937e07d5d7c236f25e39608dea49ba0b90",
+          "core": "c1",
+          "interpretation": "別の姿に重ねて示したもの",
+          "gloss": "比喩",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5a/1",
+          "fingerprint": "c3dc8e67e1d7010efe25d585418cdfc582587230b7766be6fedeb1d0a7caa3b3",
+          "core": "c1",
+          "interpretation": "抽象的な意味を姿に託す表現",
+          "gloss": "比喩表現",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/7/1",
+          "fingerprint": "8d96effabb0b834f6e91d42d0d98232835246ebaaaa42d18c4278f26ac43e8e1",
+          "core": "c1",
+          "interpretation": "木の表面に浮かぶ独特の模様",
+          "gloss": "木目",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/8/1",
+          "fingerprint": "e6e3bd97f262d28778b7c502503b439009a8626494e17a6830d69021ef6dd00a",
+          "core": "c1",
+          "interpretation": "人の目に際立つ印象を残す姿",
+          "gloss": "目を引く姿",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/9a/1",
+          "fingerprint": "3e1e6a8b7e556c14dc8bf6fa4aa7322234dfd01464a0c10bef57d9abf1dfd145",
+          "core": "c1",
+          "interpretation": "動きの組み合わせが作る一定の形",
+          "gloss": "踊りの型",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/9b/1",
+          "fingerprint": "14411953fe57599579ec5f1e74761f100e8c53adf42b6fd7d0306dfa024a1874",
+          "core": "c1",
+          "interpretation": "数字の八をなぞった形",
+          "gloss": "八の字",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/10/1",
+          "fingerprint": "2a4b9208b88351e1c0b1b36c036cb4248d0710f4a6498b1752f86d23f1c51f28",
+          "core": "c1",
+          "interpretation": "集団の中で際立った存在",
+          "gloss": "重要人物",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/11/1",
+          "fingerprint": "77621889c822ab45b18b025011b133e2b5c87876a793cf33bca2c9cde9f09a94",
+          "core": "c1",
+          "interpretation": "音の並びからなる短いまとまり",
+          "gloss": "音型",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1/1",
+          "fingerprint": "b9059af7aade9db3d15ba93d31e9def646da63a235108bcf99ac18ef5aaa3e9a",
+          "core": "c1",
+          "interpretation": "特定の形を使って位置を示す",
+          "gloss": "図示する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "65918bb55a13e513373adfe165e06e6b3815e75aa4d13aedf5954224fa5386d3",
+          "core": "c1",
+          "interpretation": "くっきりした形を表面に描く",
+          "gloss": "模様を入れる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3/1",
+          "fingerprint": "7c1a8f6bb34fe9b7b79420bb998537cbf7539b9f5049c4a03dc5b5c3db89a822",
+          "core": "c2",
+          "interpretation": "計算して結果を数字で示す",
+          "gloss": "算出する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/4a/1",
+          "fingerprint": "8cf47d35c792750cc1d06930f02806299a0ea10e448249578756213d0f53b018",
+          "core": "c2",
+          "interpretation": "数値を組み合わせて答えを出す",
+          "gloss": "計算する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/4b/1",
+          "fingerprint": "0c35a95619e6042d1601a01e007a1c0f2487b40c431b0cd429e64ed2aa6736aa",
+          "core": "c2",
+          "interpretation": "状況を材料に結論を出す",
+          "gloss": "判断する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/4b.also/1",
+          "fingerprint": "73ac7ab0cf8c427e88221900963f994ce5da07b660a8226cc1de2cfb8b69d8f5",
+          "core": "c2",
+          "interpretation": "事情から先のことを予想する",
+          "gloss": "〜だろうと思う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/4c/1",
+          "fingerprint": "f06ecefc2625700fb2e33e87146f0471f9a0bb4f4bf666c9c7b921df378fc641",
+          "core": "c2",
+          "interpretation": "手掛かりから人物像を見積もる",
+          "gloss": "〜と見なす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/4d/1",
+          "fingerprint": "cb1cc627c29bfea1cdd13a1e768a6f08f4922203f9db4f6af0323d70610e39f6",
+          "core": "c2",
+          "interpretation": "条件から勝つと予想される",
+          "gloss": "勝ちそうだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1a/1",
+          "fingerprint": "6e0701950244dce74b643c8e77f85e34b2baefcca3b9b5de5663c5fb7a9ba51c",
+          "core": "c1",
+          "interpretation": "作品中で際立つ存在として現れる",
+          "gloss": "目立って登場する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1b/1",
+          "fingerprint": "d77d5e13b05431c4261ea2128ef40fe2583e2aac5590f4b9fc25b6643777aee8",
+          "core": "c1",
+          "interpretation": "関係するものとして姿を現す",
+          "gloss": "出てくる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/3/1",
+          "fingerprint": "22a41506e22638aa289bcd8bbeebdb32f5af3ae49265de9064ed606455141f0d",
+          "core": "c2",
+          "interpretation": "数字を使って答えを求める",
+          "gloss": "計算する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/4/1",
+          "fingerprint": "e885709cfc203ab5dcd60a12885eaffa160d3b9d2aacd6d6130a61c2f3211760",
+          "core": "c2",
+          "interpretation": "予想と結果が合っていて納得する",
+          "gloss": "やっぱりね",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/5/1",
+          "fingerprint": "22ad74cd1316a98a988b5777c020e9a037035c752db776f1c71dccb1603f2e5b",
+          "core": "c2",
+          "interpretation": "考えても説明がつかずあきれる",
+          "gloss": "どういうわけだろう",
+          "status": "verified"
+        },
+        {
+          "key": "extra/figure out",
+          "fingerprint": "4ceb4f00078e70857235b96aefa10aeb27ec6bf0e4ad0af246c522a88416df50",
+          "core": "c2",
+          "interpretation": "手掛かりをつないで答えにたどり着く",
+          "gloss": "突き止める",
+          "status": "verified"
+        },
+        {
+          "key": "extra/figure on",
+          "fingerprint": "0aa0967cb3ffb797dbc85f4b496f435d91acb10f38a29309bcf30f321154ddc8",
+          "core": "c2",
+          "interpretation": "先の見通しにあらかじめ含める",
+          "gloss": "見込んでおく",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:278",
+      "headword": "lack",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/lack",
+        "https://www.merriam-webster.com/dictionary/lack"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "必要なものが欠けている",
+          "origin": {
+            "parts": [
+              {
+                "form": "中英語 lak",
+                "meaning": "不足・欠如"
+              }
+            ],
+            "meaning": "必要なものが足りない",
+            "detail": "必要なものが足りない。さらに古い由来は未確定"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "c58a8f387e4ccfe1c227372f204ab57183f8e5fb0f90ed9a70ed9631eba8b2e3",
+          "core": "c1",
+          "interpretation": "そろうべきものが抜けている",
+          "gloss": "欠けている",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "af742ca82b14ffa8b73288150d655f85d955adb5d68d48bf11bd1cf0a2d0c6f2",
+          "core": "c1",
+          "interpretation": "求めるものが十分に手に入らない",
+          "gloss": "〜に事欠く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/—/1",
+          "fingerprint": "f2e0812d6c2924c69bf169a584c5e06979950a7c03672369f6bcce8078c51b82",
+          "core": "c1",
+          "interpretation": "持っている量が必要な額に届かない",
+          "gloss": "足りない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "b8c778f1095737f9d23045e8a23721151a04386a82bbafe14e94c3fdfcc00b8b",
+          "core": "c1",
+          "interpretation": "必要な量に届いていないこと",
+          "gloss": "不足",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "9b8278919a9b41c146bbef73ff8397d0d892b84500bbe06ec7d5e60609af73c5",
+          "core": "c1",
+          "interpretation": "あるべきなのに見当たらないもの",
+          "gloss": "欠けているもの",
+          "status": "verified"
+        },
+        {
+          "key": "extra/for lack of",
+          "fingerprint": "3f8cc4327aaa40d215dc730e8e603a4a171ce196774ee667578254666cccbd53",
+          "core": "c1",
+          "interpretation": "必要な数に届かないことが原因で",
+          "gloss": "〜不足のため",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be lacking in",
+          "fingerprint": "177c1c2bb83c44bce77667e82c3d8ed0e09becbd4886ee6810ef78d35385feaf",
+          "core": "c1",
+          "interpretation": "中身を支える情報が足りない",
+          "gloss": "乏しい",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:279",
+      "headword": "extra",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/extra",
+        "https://www.merriam-webster.com/dictionary/extra"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "通常の枠を越えた分",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 extra",
+                "meaning": "外に"
+              },
+              {
+                "form": "ordinem",
+                "meaning": "通常の順序・枠"
+              }
+            ],
+            "meaning": "通常の枠の外に",
+            "detail": "普通の枠外にある extraordinary の短縮とみられる"
+          },
+          "bridge": "量なら追加、質なら格別、行動ならやりすぎにもなる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "6d96b581498a00398368b18209c3afe19dfdfd0f3311f4be00e1f9a10e523934",
+          "core": "c1",
+          "interpretation": "必要な数にもう一つ加えた",
+          "gloss": "予備の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "58cf7b1e6b8a1c98a2c6a6c2aade0f9a69f64401b1dd048166f13b3fec597373",
+          "core": "c1",
+          "interpretation": "基本の料金に含まれない",
+          "gloss": "別料金の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "eaae1d223b8faef69d4ff79cbd4e89ac7468415791b54a123ddfcfdcc5480ff3",
+          "core": "c1",
+          "interpretation": "普通の等級を超えて優れた",
+          "gloss": "特級の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3a/1",
+          "fingerprint": "a2e36d8f83167a21ffb547704d535d07f8edf9fa09a47d80e9a8fd5709df207b",
+          "core": "c1",
+          "interpretation": "必要な範囲を超えて凝りすぎた",
+          "gloss": "ずいぶん大げさな",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3b/1",
+          "fingerprint": "31e56830bca0bd8cf40b4c6cb4ffcaef93e1cf5419c8967fc6fafadcd990b9dc",
+          "core": "c1",
+          "interpretation": "反応が度を越している",
+          "gloss": "大げさな",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1a/1",
+          "fingerprint": "c7991568e5aa703822286b1891c5327d72ac8ec0eddc2175b1ccb6c74144d9cc",
+          "core": "c1",
+          "interpretation": "定期の発行とは別に出す新聞",
+          "gloss": "号外",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b/1",
+          "fingerprint": "90ee3c914760191ce8947ff4cca5797cacb408c832cde2a23e7191cf5f71444a",
+          "core": "c1",
+          "interpretation": "基本の代金に加わる費用",
+          "gloss": "追加料金",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1c/1",
+          "fingerprint": "0db2b913066362fc4d9c70ec852c9469ca1067e2978468327cb1a2d58b038b37",
+          "core": "c1",
+          "interpretation": "主な配役のほかに加わる出演者",
+          "gloss": "エキストラ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1d/1",
+          "fingerprint": "7115173c1aed3e7b403d7252e6506d9d3a9be578c73832783022e22807ad9d16",
+          "core": "c1",
+          "interpretation": "標準の装備に付け加えるもの",
+          "gloss": "追加装備",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "00dc51445e626449f21e16e68b7db38e29cb085e36b5135f57928855e78d16c9",
+          "core": "c1",
+          "interpretation": "普通の等級より上に置かれた品",
+          "gloss": "特級品",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/—/1",
+          "fingerprint": "61f758fc03173ee428dc74dd6200d70a0e5e2258e619a733df0e31a27d140cc3",
+          "core": "c1",
+          "interpretation": "いつもの程度を超えて",
+          "gloss": "いつも以上に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/prefix/—/1",
+          "fingerprint": "d1cdef0fcebe11c9983a13f1d7a64b2d7d53760182d4a3b6fc00407f46236c1a",
+          "core": "c1",
+          "interpretation": "正規の学習の枠から外に出た",
+          "gloss": "課外の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/go the extra mile",
+          "fingerprint": "df4ac4c9e1e1461cc4d0b169527873051d31e97aae9fc9b7a6ab1a674bc0a0a7",
+          "core": "c1",
+          "interpretation": "期待された以上に労力をかける",
+          "gloss": "ひと手間余分にかける",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:280",
+      "headword": "ready",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/ready",
+        "https://www.merriam-webster.com/dictionary/ready"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "すぐ次の動きに移れる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 ræde",
+                "meaning": "備えの整った"
+              },
+              {
+                "form": "中英語 -i",
+                "meaning": "形容詞を作る語尾"
+              }
+            ],
+            "meaning": "必要なものが整った",
+            "detail": "必要なものが整った（中英語 redi）"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "c3fc0a6ea397ad4b2459bf088679b68b0007dacd0a2b42674996f9f877daa583",
+          "core": "c1",
+          "interpretation": "話し始められる心の状態にある",
+          "gloss": "話す心の準備ができている",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "bcb7496f667c77450cfe0893b34a257c3b4ccfeb4c798055789460cbde09d9e7",
+          "core": "c1",
+          "interpretation": "必要な物が整いすぐ使える",
+          "gloss": "用意ができた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a/1",
+          "fingerprint": "5d4c1aa2171c68ccbf8cdb35d440e08631bd542ebae1973128ffb806c61b3fa4",
+          "core": "c1",
+          "interpretation": "ためらわずすぐ行動に移せる",
+          "gloss": "進んで手を貸す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2b/1",
+          "fingerprint": "2a994603c32aba7b62e266b96065f96654c7aa4b6d372dff3aad4756fadbe038",
+          "core": "c1",
+          "interpretation": "変化が起きる寸前まで来ている",
+          "gloss": "今にも〜しそうな",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3/1",
+          "fingerprint": "576fcf0bbb44c539e7b23ab147f8e1aec84b8488d8d0b1b96db60805a6c0f835",
+          "core": "c1",
+          "interpretation": "求められれば自然にすぐ出る",
+          "gloss": "すぐ浮かぶ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4/1",
+          "fingerprint": "8f163f46d0095951f35daf6f03d6b8714488595f63ee767e232886cdf20b04be",
+          "core": "c1",
+          "interpretation": "待たずにすぐ利用できる",
+          "gloss": "容易な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/—/1",
+          "fingerprint": "fe7f32134f9dd4c119d7e8c38b4cfda83e63a31f8f04af6f28f189eeffd0873b",
+          "core": "c1",
+          "interpretation": "次の動作に移れる状態にする",
+          "gloss": "準備を整える",
+          "status": "verified"
+        },
+        {
+          "key": "extra/get ready for",
+          "fingerprint": "af3df8e2f7e28833613682c8d92e20a7e6cace74194e036b7c9f3965fce35ca5",
+          "core": "c1",
+          "interpretation": "出かけられる状態を整える",
+          "gloss": "支度をする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/at the ready",
+          "fingerprint": "af6408d503ca0a1e275e81f165e3c9c3fa7d3c50f02800816b002b625edef55c",
+          "core": "c1",
+          "interpretation": "必要な瞬間にすぐ使える姿勢で",
+          "gloss": "すぐ使えるように構えて",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:281",
+      "headword": "prepare",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/prepare",
+        "https://www.merriam-webster.com/dictionary/prepare"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "先回りして整える",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 prae-",
+                "meaning": "前もって"
+              },
+              {
+                "form": "parare",
+                "meaning": "用意する"
+              }
+            ],
+            "meaning": "あらかじめ準備する",
+            "detail": "あらかじめ準備する（praeparare）"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "9a3493a4d8193d77426ddb3c01e4ff074cb6e2cdb852aa3de09510f188c132d9",
+          "core": "c1",
+          "interpretation": "目的に合わせて場所を先に整える",
+          "gloss": "会場を整える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "b8036298f8c8e6a7d4a374f36a05be685fc28cc125fcb0f0a137ffd109f6d22c",
+          "core": "c1",
+          "interpretation": "起こることに心を備えさせる",
+          "gloss": "心の準備をさせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "acbecac311a06f672945c6f73cd0f7cb83dfc7af202376165f5fd1a1cd69b6c3",
+          "core": "c1",
+          "interpretation": "先の展開を見越して策を立てる",
+          "gloss": "練る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3a/1",
+          "fingerprint": "27f4e730cb46d6f42f6ff8da2c4d557a9a53d4f03f81a4b9176a7dcdc088a8d0",
+          "core": "c1",
+          "interpretation": "食べられるように材料を調える",
+          "gloss": "食事を作る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3b/1",
+          "fingerprint": "f380b158d1e509b75e1bc32201298206dcf5f0a340962b4e48cbbe17c5d6bda2",
+          "core": "c1",
+          "interpretation": "後で使える形に情報をまとめる",
+          "gloss": "作成する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/—/1",
+          "fingerprint": "0924b5f918b86a02799aa6612a67d814ded193c088434173ee5cae5421837ade",
+          "core": "c1",
+          "interpretation": "本番に備えて必要なことをしておく",
+          "gloss": "対策をする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/prepare to do",
+          "fingerprint": "9d6d991825a0169782b89a36de8b96bace79a2ffdf0e7c5a17ab161e67911bc1",
+          "core": "c1",
+          "interpretation": "次の行動に向けて支度を進める",
+          "gloss": "出発の支度をする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be prepared to do",
+          "fingerprint": "f0ea944b4dcf8f8cf9fc07e33215548f7ef6ef215fb2c004f8bc017b4662e93a",
+          "core": "c1",
+          "interpretation": "そうする心づもりができている",
+          "gloss": "待つつもりがある",
+          "status": "verified"
+        },
+        {
+          "key": "extra/prepare someone to do",
+          "fingerprint": "9645e44196833bbfa9038aa92d477170107a620bf05c1ccddb56bdcab1c1437d",
+          "core": "c1",
+          "interpretation": "将来必要になる能力を育てる",
+          "gloss": "力を身につけさせる",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

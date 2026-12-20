@@ -1,0 +1,586 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:8",
+      "headword": "have",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/have",
+        "https://www.merriam-webster.com/dictionary/have"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "自分の側にある",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 habban",
+                "meaning": "持つ、保つ"
+              }
+            ],
+            "meaning": "持つ、手元に置く"
+          },
+          "bridge": "物に限らず、経験や関係も自分の側にあるものとして捉える。"
+        },
+        {
+          "id": "c2",
+          "image": "ある状況を抱える",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 habban",
+                "meaning": "持つ、保つ"
+              }
+            ],
+            "meaning": "持つ、保つ"
+          },
+          "bridge": "目的語の後ろにその動作や状態を置く。自分でそうするときも、そうされるときもある。"
+        },
+        {
+          "id": "c3",
+          "image": "基準時までを見渡す",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 habban",
+                "meaning": "持つ、保つ"
+              }
+            ],
+            "meaning": "持つ、保つ"
+          },
+          "bridge": "過去分詞と組み、ある時点までの経験・継続・結果などを捉える。"
+        },
+        {
+          "id": "c4",
+          "image": "必要がある",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 habban",
+                "meaning": "持つ"
+              }
+            ],
+            "meaning": "持つ"
+          },
+          "bridge": "自分の前に残された課題から、行動の必要性へ。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "1e7b117fc2fbaa3997e90cf6ab82b8e170a6a89e866435761b0fb865c7c8a69b",
+          "core": "c1",
+          "interpretation": "財産として自分に属する",
+          "gloss": "所有する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "56a90cbe8bbed661f5499a95d100c64fc3c71548aa00a451b3fc90962c2b4f7b",
+          "core": "c1",
+          "interpretation": "必要な量が手元にある",
+          "gloss": "持っている",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1c/1",
+          "fingerprint": "d4ac9e7b2c011a3ec8f686736a5e29232cb6e3f0e58b8d98c57bb7aba544a694",
+          "core": "c1",
+          "interpretation": "全体の一部として備わる",
+          "gloss": "～がある",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "1fc9791b4274e7b8daf4ad478ce69e0bf4fd0513c5668e4007c57f94304fc5c4",
+          "core": "c1",
+          "interpretation": "これからする課題を抱えている",
+          "gloss": "～するものがある",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "6660f8630ffd92291063fea8e4b64ce19c616bab5b1302b1076f8509c0b18c06",
+          "core": "c1",
+          "interpretation": "自分との間に親族関係がある",
+          "gloss": "～がいる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4a/1",
+          "fingerprint": "dac763147fa6813039deae134620321534834eaad6987d17a587e49a2498c6e1",
+          "core": "c1",
+          "interpretation": "手元に入れる側から見た受け身",
+          "gloss": "手に入る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4b/1",
+          "fingerprint": "23a9ec03f8f08cce29aad941582ad3ef8e3c0dd6b3708304b2affbc381174936",
+          "core": "c1",
+          "interpretation": "相手から受け取る許可を求める",
+          "gloss": "いただく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4c/1",
+          "fingerprint": "ffdf64705e06cb57ca7e3c1d8646d03a5cf9eb868ba1fba38daca3af8170286f",
+          "core": "c1",
+          "interpretation": "差し出された物を自分の側に入れる",
+          "gloss": "受け取る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4c/2",
+          "fingerprint": "9b563de4b0dd342f7b6e6a008543517b9e22b399ee1ab8fe83d434fa0d29a6a0",
+          "core": "c1",
+          "interpretation": "結婚相手として受け入れる",
+          "gloss": "結婚相手に選ぶ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4d/1",
+          "fingerprint": "e3651dc24c07206021d33d2f9d6a83421585f0ef03f1cdf0a71579eca2c7a261",
+          "core": "c1",
+          "interpretation": "性的な関係を持つという婉曲な言い方",
+          "gloss": "関係を持つ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5a/1",
+          "fingerprint": "eaffc68613965f8452fe7452173e3424c6d1fd9848efb37afd16be5311dc262e",
+          "core": "c1",
+          "interpretation": "自分の能力として備えている",
+          "gloss": "～に優れる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5b/1",
+          "fingerprint": "6fdf7246149d5d92121e13581fdff8a1149e701370c1448fc7688d931f260241",
+          "core": "c1",
+          "interpretation": "行動するだけの厚かましさがある",
+          "gloss": "よくも～する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5c/1",
+          "fingerprint": "f0c6344f704ffafa5e6f84094ff2d717882a0763d77b2a9be4edc19dfc931628",
+          "core": "c1",
+          "interpretation": "心に余裕を保つ",
+          "gloss": "辛抱する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6a(1)/1",
+          "fingerprint": "afb7750e657cd48f68bc90efd88ae2bcd98f9f0e0cf62af78afd920663da44d9",
+          "core": "c1",
+          "interpretation": "一定の時間を自分の経験とする",
+          "gloss": "過ごす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6a(2)/1",
+          "fingerprint": "1828b914c9655a5fa4e6577ab881b3104c141249c64ee2c34be261321fd3d30b",
+          "core": "c1",
+          "interpretation": "体の不調を抱えている",
+          "gloss": "～がする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6b/1",
+          "fingerprint": "f0fb35c2bb6faaccc6436025d3aba40c9a739347f034bea94125385f529ed6c9",
+          "core": "c1",
+          "interpretation": "相手と短い会話の時間を持つ",
+          "gloss": "話をする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6c/1",
+          "fingerprint": "dba57eef6ab0ab2b9ff84d56073453ce473f9e03704c260ae39eca80f6379d9d",
+          "core": "c1",
+          "interpretation": "ある感覚が心の中にある",
+          "gloss": "～な気がする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/7a/1",
+          "fingerprint": "9d58364cf8c32753cf4f4612d24c079e8c417a03c44adaad5e2749374bd7b64b",
+          "core": "c2",
+          "interpretation": "相手に働きかけて動作を実現させる",
+          "gloss": "～してもらう",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/7b/1",
+          "fingerprint": "96f7f40cc873b9a707f158f70c9c5ff5f47fdd68015798a383255a81eb261551",
+          "core": "c2",
+          "interpretation": "必要な状態にして手元に置く",
+          "gloss": "～にしておく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/8/1",
+          "fingerprint": "43f003d902ba3230902f447c4773d1b84499c43ae120fbc530a39d3b1a2d1590",
+          "core": "c2",
+          "interpretation": "好ましくない行動を許す余地はない",
+          "gloss": "～させておかない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/9/1",
+          "fingerprint": "0a7c7bc0a46bfc02e1dcf068ea53f365fc66810876e8691e5fd1eb89bd9478fa",
+          "core": "c1",
+          "interpretation": "使えるだけの言葉の知識がある",
+          "gloss": "～ができる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/10a/1",
+          "fingerprint": "c6e49b2f2c460faa1985bf649dac75720658aede4c4df74aa4e8a3c7979a7c09",
+          "core": "c1",
+          "interpretation": "相手を自分の支配下に置く",
+          "gloss": "追い詰める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/10b/1",
+          "fingerprint": "ca71712abc8d5a442d6032f47774c54d4688e6c6db6962026a28929c934940f4",
+          "core": "c1",
+          "interpretation": "相手の思うつぼにはまった",
+          "gloss": "だまされた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/10c/1",
+          "fingerprint": "23f1b7a13fee13ce51ae482681f292ddab49c0a199b33393296a9bfd26b46cb7",
+          "core": "c1",
+          "interpretation": "相手に不利な情報を握っている",
+          "gloss": "弱みを握る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/11/1",
+          "fingerprint": "acd2585b7b1fc0e6a812aea8957d2de06e6b36db800e2dcc882f79419c076ccc",
+          "core": "c1",
+          "interpretation": "子を生んで家族に迎える",
+          "gloss": "産む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/12/1",
+          "fingerprint": "64e2557105904a42bb2727f61f01aa0de26360f10095248bfcee8d92197c0598",
+          "core": "c1",
+          "interpretation": "飲食物を体に取り込む",
+          "gloss": "食べる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/13/1",
+          "fingerprint": "34d7480bf6e44e32e228781ba7186efbf21697d949b3cdb7b015f1bed6a01d12",
+          "core": "c1",
+          "interpretation": "金で相手の意思を手中に収める",
+          "gloss": "買収する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary verb/1/1",
+          "fingerprint": "58a7c4473744160f5b98d8a60162139e567feb85fdadf1eef1e73cf59281477e",
+          "core": "c3",
+          "interpretation": "今までに行為が済んでいる",
+          "gloss": "もう～した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary verb/2/1",
+          "fingerprint": "e0dc2912aa3ef1758b190145988836bb4124ec42cf14146c5499c3796f4be6cd",
+          "core": "c4",
+          "interpretation": "事情から避けられない行動がある",
+          "gloss": "～しなければならない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary verb/3/1",
+          "fingerprint": "89a2ac461a050c3beebd4c20de23129b3fbaaf17aedb4e5d5e05301f5d6d8b19",
+          "core": "c1",
+          "interpretation": "手に入れた結果、今手元にある",
+          "gloss": "持っている",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/—/1",
+          "fingerprint": "e6997d2fffd2b767435176434135bc155cfd4e9962489f33b40eb3fb24091600",
+          "core": "c1",
+          "interpretation": "財産を持っている側の人々",
+          "gloss": "持てる者",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have + O + 過去分詞（依頼）",
+          "fingerprint": "163a28dcb6b2c0ea519f08bae43184d0d1853b808b476549e110a0fdf5e145ca",
+          "core": "c2",
+          "interpretation": "他人の作業で望む結果を得る",
+          "gloss": "～してもらう",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have + O + 過去分詞（被害）",
+          "fingerprint": "d0a7de8f7d2018217303dc7362ae981bc68bb0961e0470ea065b323b747f5e68",
+          "core": "c2",
+          "interpretation": "自分の持ち物に被害が及ぶ",
+          "gloss": "～される",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have + O + doing（引き起こす）",
+          "fingerprint": "37e878c60dabd5d7a9ed5cc95780153dc443ece56e41dca6ca4da4e52ffe0987",
+          "core": "c2",
+          "interpretation": "働きかけて相手が動作を続ける",
+          "gloss": "～させる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have + O + doing（状況）",
+          "fingerprint": "adf26e0b62ff4f629b04a8ddbc8c4eae78db3518c03e9bdddc40e2f5e9f40241",
+          "core": "c2",
+          "interpretation": "周りで起き続ける事態を経験する",
+          "gloss": "～されて困る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have difficulty doing",
+          "fingerprint": "f705a25e9ccec8422437d87b0794074cb570b953e5c93eeb54dbe1336b44edbc",
+          "core": "c1",
+          "interpretation": "動作の中で困難を抱える",
+          "gloss": "～するのに苦労する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have no choice but to do",
+          "fingerprint": "5695d3b84dc1a95627268a7165aae3c9e28ca79eb1c76ff0b5f79155f1d5d4a2",
+          "core": "c1",
+          "interpretation": "残っている選択肢が一つしかない",
+          "gloss": "～するしかない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have something to do with",
+          "fingerprint": "02466a4e1da92ce9d8e8c2ed418fdb7fef6c462d73523cd3fe8c98dd69330844",
+          "core": "c1",
+          "interpretation": "二つの間につながりがある",
+          "gloss": "～に関係がある",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have nothing to do with",
+          "fingerprint": "3631dd6f35562db8874ebe2ef2f674526ad0ce6fac2c3b372380b8384f079fdc",
+          "core": "c1",
+          "interpretation": "関わりを全く持たない",
+          "gloss": "～と無関係だ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have access to",
+          "fingerprint": "7f53b356f526e8e636cb2523f7a9cadf9c846708d6ada9a689bc66532a269e8a",
+          "core": "c1",
+          "interpretation": "利用できる機会や権利を持つ",
+          "gloss": "利用できる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have someone over",
+          "fingerprint": "971492841dd893b209b070d9bafe74a55c90bfb65631eb6e7d7ed18beff6eb72",
+          "core": "c1",
+          "interpretation": "人を自分の家に迎え入れる",
+          "gloss": "招く",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have yet to do",
+          "fingerprint": "776adc8ea46e6cd051f63b79a5699b7836926db405b4ffde5a32696714ad8ae1",
+          "core": "c4",
+          "interpretation": "まだ行っていないことが残る",
+          "gloss": "まだ～していない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have been doing",
+          "fingerprint": "a5ef3ea001bd62bc27c6474dbe2aaa1743fe17640621b6996ff9ada29ce2b21e",
+          "core": "c3",
+          "interpretation": "過去から今まで動作が続く",
+          "gloss": "ずっと～している",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have done（経験）",
+          "fingerprint": "03e33662ee411efd1f7857c04824c799bbfea3bcc5ab7fa5b370f863fe717b94",
+          "core": "c3",
+          "interpretation": "今までのどこかで経験したかを問う",
+          "gloss": "～したことがある",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have done（継続）",
+          "fingerprint": "78649d9b9adfca859fe27f2ef52ae9fce8916e2277b95885c2b8c39d820e8c24",
+          "core": "c3",
+          "interpretation": "始まった関係が今も続いている",
+          "gloss": "ずっと～だ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have done（現在の結果）",
+          "fingerprint": "d2364da0b0eef7a5984221414a49b3ea36b08dd1396847d32804e31d80948ba8",
+          "core": "c3",
+          "interpretation": "以前の変化の結果が今も残る",
+          "gloss": "～してしまった",
+          "status": "verified"
+        },
+        {
+          "key": "extra/had done",
+          "fingerprint": "7bbe304952d64c182c651ea311beffd5ce4493540e8b9d3543c8a2141e44bd8f",
+          "core": "c3",
+          "interpretation": "過去の基準点より先に終わっていた",
+          "gloss": "すでに～していた",
+          "status": "verified"
+        },
+        {
+          "key": "extra/will have done",
+          "fingerprint": "9c4c8af6290c7586f90ccd7b134fe6a0aff999f875dcc3a498e3b9741d3f2468",
+          "core": "c3",
+          "interpretation": "未来の時点でそれだけの期間になる",
+          "gloss": "～していることになる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/had I done（仮定の倒置）",
+          "fingerprint": "be87a92864ca71d23464592ec1c7b4b1c29fcc2a29882d52d569b51bc92ba9db",
+          "core": "c3",
+          "interpretation": "実際と異なる過去を倒置で仮定する",
+          "gloss": "もし～していたら",
+          "status": "verified"
+        },
+        {
+          "key": "extra/should have done",
+          "fingerprint": "6de30862698b7836505053b041bbc49e47d4f724827fec93ecb12477c5e09bfe",
+          "core": "c3",
+          "interpretation": "過去にすべきだったことを振り返る",
+          "gloss": "～すべきだった",
+          "status": "verified"
+        },
+        {
+          "key": "extra/don't have to",
+          "fingerprint": "f3cdec0d7f6ef592c0c9fb4c615e1c13c17328193afc4ec72d38c4f0643e0fde",
+          "core": "c4",
+          "interpretation": "する必要そのものを否定する",
+          "gloss": "～しなくてよい",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have got to",
+          "fingerprint": "374c585ea4a8b2d02ff09e0a38aef95278641deb3d108639edfa9f9b994420e8",
+          "core": "c4",
+          "interpretation": "今まさにする必要に迫られている",
+          "gloss": "～しなければ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have to（確信）",
+          "fingerprint": "74f38128a454db976d822a7e6d5f678c86d856dcac079531bf21c39b15a425c7",
+          "core": "c4",
+          "interpretation": "ほかの結論は考えにくい",
+          "gloss": "～に違いない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/had better not",
+          "fingerprint": "dba0bccec7533fbc9769d5fca935697812c56bef6d57fc0c1e1374c9ac51b1da",
+          "core": "c4",
+          "interpretation": "避ける方が賢明だと勧める",
+          "gloss": "～しない方がいい",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have had enough of",
+          "fingerprint": "d1151d2eaf2d1ac2a60a770b52c15fc4f60b73c4d7143aa3449e9fc10cf50661",
+          "core": "c3",
+          "interpretation": "許容できる量にもう達した",
+          "gloss": "もううんざりだ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have had it",
+          "fingerprint": "a558b789d0ea9a1638bd3d8ba000a0fc4ec4caa9bfa09328f70ab71284ab724a",
+          "core": "c3",
+          "interpretation": "使える限界まで来ている",
+          "gloss": "もうだめだ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have it that",
+          "fingerprint": "0f40d69b3b378f66e6f5480e5d5f6b0686b30c55862cdf9b8780721b622dc7bf",
+          "core": "c1",
+          "interpretation": "言い伝えがその内容を伝えている",
+          "gloss": "言い伝えでは",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as luck would have it",
+          "fingerprint": "f3cc36c8200f3bad1e50a7099805de5c694098f0b8b5fe0372c7a6ea2a889c31",
+          "core": "c1",
+          "interpretation": "巡り合わせがそうなるように働く",
+          "gloss": "運よく",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have it out with",
+          "fingerprint": "620f4ee6ded4bfe06840eb02f9676b8e73d9acd11895455e7d7de47c1d4c241b",
+          "core": "c2",
+          "interpretation": "わだかまりを表に出して決着をつける",
+          "gloss": "腹を割って話す",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have one's way",
+          "fingerprint": "9d4c52908e26258e06673129dedeb2479090b2d0305b85c45d42a929d2fc17c0",
+          "core": "c2",
+          "interpretation": "自分の望む状態を実現する",
+          "gloss": "思いどおりにする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have in common",
+          "fingerprint": "189a43b6642f4481bee8803b7b8684dc4156bd8290f9d827fcee992027d0efbb",
+          "core": "c1",
+          "interpretation": "同じ特徴をそれぞれが備える",
+          "gloss": "共通して持つ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have a go at",
+          "fingerprint": "92d805f15d8b332d5e618ea4d5870b6725b7fc61274a40ffbef2ddc369937833",
+          "core": "c1",
+          "interpretation": "試しに一度取り組む機会を得る",
+          "gloss": "やってみる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have on（着用）",
+          "fingerprint": "4cd4623558a550aa69078c8bb3066f993da79815390994903134f666956a595d",
+          "core": "c2",
+          "interpretation": "身につけた状態を保っている",
+          "gloss": "着ている",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have only to do",
+          "fingerprint": "5453dd8b7aeddb5f6cfe0005f54cbf11da398d09f697d935ab8312707eb506c4",
+          "core": "c4",
+          "interpretation": "必要なことはその一つだけ",
+          "gloss": "～しさえすればよい",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

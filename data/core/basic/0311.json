@@ -1,0 +1,683 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:311",
+      "headword": "receive",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/receive",
+        "https://www.merriam-webster.com/dictionary/receive"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "外から受け取る",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 re-",
+                "meaning": "戻って（ここでの働きは不明確）"
+              },
+              {
+                "form": "cipere",
+                "meaning": "取る"
+              }
+            ],
+            "meaning": "自分の側に取り入れる"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "017b343dfaa2aeb1f9248a9ed3790345cd183da7d66d14b5c278151025efb2de",
+          "core": "c1",
+          "interpretation": "送った物が手元に届く",
+          "gloss": "受け取る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "5cc2ef030df4914d1adde23a660c8d1e779a7ced4a5cc5e22ea70ef441130b21",
+          "core": "c1",
+          "interpretation": "外から来る水が流れ込む",
+          "gloss": "水を受ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "8d94590f44df6eb1ab670a75c509a6fc441bec1dcda16e759b6f266ffac5f342",
+          "core": "c1",
+          "interpretation": "外部の信号を取り込む",
+          "gloss": "受け取る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3a/1",
+          "fingerprint": "ff314d62749fe47bfee29d0b0e57c86ca3d7b90f88256ff97bb6bb1650cb99b7",
+          "core": "c1",
+          "interpretation": "訪れた人を中に迎える",
+          "gloss": "受け入れる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3b/1",
+          "fingerprint": "e12bfa28d2d81ffc33661693bdaa2fef5c09b62d42b43e167520fdea6a1eb66c",
+          "core": "c1",
+          "interpretation": "客として正式に会う",
+          "gloss": "引見する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3c/1",
+          "fingerprint": "623d5f3fb9dab6e28661da43334a6055b55e0e5e3fa8dd7801924d893826ed09",
+          "core": "c1",
+          "interpretation": "知らせに対する反応を示す",
+          "gloss": "受け止める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4/1",
+          "fingerprint": "746ffcd0420e450df1e90685947bd9b094ef8cee8d0ad2e71e71641aac0b0a6a",
+          "core": "c1",
+          "interpretation": "示された内容を真実と認める",
+          "gloss": "受け入れる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5a/1",
+          "fingerprint": "8108b8e21496b2159f0a1518a1817a3dd3a5639d041d9f51f9f27f08d0edd4f8",
+          "core": "c1",
+          "interpretation": "上から加わる荷重を引き受ける",
+          "gloss": "支える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5b/1",
+          "fingerprint": "c7ea7a69e4d90464c9f1439c7c3265e77016c8f4474b1cd76c295c65b3ac3fad",
+          "core": "c1",
+          "interpretation": "押された形が表面に残る",
+          "gloss": "跡がつく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5c/1",
+          "fingerprint": "a8f5b51baa7b607a633b78fc12e078f62f27dfcd416bde8963096fc431f08eb3",
+          "core": "c1",
+          "interpretation": "指導される側に立つ",
+          "gloss": "訓練を受ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5d/1",
+          "fingerprint": "366e5ce905c2d9ac0fbc0356a57c8137ad4a05359fa5c30bcfb68f1f66c3b82b",
+          "core": "c1",
+          "interpretation": "外からの力で傷を負う",
+          "gloss": "けがをする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "7706fc1af79803905dfaaa403eb0096e3e20392fdcb2e286873936590cd22ff1",
+          "core": "c1",
+          "interpretation": "贈る側に対してもらう側になる",
+          "gloss": "もらう",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "34674a8308e6235a43aca47df28cac96046f06993071f0459cf2514aa225ba1a",
+          "core": "c1",
+          "interpretation": "決まった時間に客を迎える",
+          "gloss": "接客する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3/1",
+          "fingerprint": "3b6088abe6d2e2dc2ad9f3ead6cf65f9a655ed90e8627adddfc7db32bd908eb1",
+          "core": "c1",
+          "interpretation": "外からの電波を捉える",
+          "gloss": "受信する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/4/1",
+          "fingerprint": "0b84ae960e6fa1d22fa2d53a9012e6e6c7802e72f2939e930c509a95b92e4e8d",
+          "core": "c1",
+          "interpretation": "相手からの球を受ける側になる",
+          "gloss": "レシーブする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/receive ... from",
+          "fingerprint": "dd854a0d226524dae269afcf17a01f847f86bc3e3681a7098521e13c5e29a6aa",
+          "core": "c1",
+          "interpretation": "差出人から手元に届く",
+          "gloss": "受け取る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be well received",
+          "fingerprint": "65ce19884000f9a85a5e71e3e6826232451cbfd213abcd404760bd94ae8738e0",
+          "core": "c1",
+          "interpretation": "受け手が好意的に評価する",
+          "gloss": "好評を得る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/receive attention",
+          "fingerprint": "1aa09e0e54c584dc99a4c40138c834b7572662f6c31e412fd754b736597240bb",
+          "core": "c1",
+          "interpretation": "人の関心がこちらへ向く",
+          "gloss": "注目を集める",
+          "status": "verified"
+        },
+        {
+          "key": "extra/on the receiving end of",
+          "fingerprint": "8101a71dd153a95c0533f267fc3bbc7449ffad725d03129cdb1f9278fb1bc84a",
+          "core": "c1",
+          "interpretation": "行為を向けられる立場になる",
+          "gloss": "受ける側",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:312",
+      "headword": "moment",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/moment",
+        "https://www.merriam-webster.com/dictionary/moment"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "一瞬の時",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 movēre",
+                "meaning": "動かす"
+              },
+              {
+                "form": "-mentum",
+                "meaning": "働き・結果"
+              }
+            ],
+            "meaning": "動き・動かす力"
+          },
+          "bridge": "わずかな動きの間を時間で捉える。"
+        },
+        {
+          "id": "c2",
+          "image": "結果を左右する重み",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 movēre",
+                "meaning": "動かす"
+              },
+              {
+                "form": "-mentum",
+                "meaning": "働き・結果"
+              }
+            ],
+            "meaning": "動き・動かす力"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c3",
+          "image": "回転させる働き",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 movēre",
+                "meaning": "動かす"
+              },
+              {
+                "form": "-mentum",
+                "meaning": "働き・結果"
+              }
+            ],
+            "meaning": "動き・動かす力"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "1572f6931e00d1b0227ee020ebf1ee3bf22f9d99b8eb158c064b8f5286788dcc",
+          "core": "c1",
+          "interpretation": "出来事の時点を一点に絞る",
+          "gloss": "瞬間",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "ea3ea33aabe7bbfe6c3b795179f0389f231917fc2e84f774c5278cc9a0e783f0",
+          "core": "c1",
+          "interpretation": "相手に求める時間を短く示す",
+          "gloss": "少しの間",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "9df8862c40c7a44b6095c8b46759026bfd4b6e2ff7eb36efbc79b9a5895a3448",
+          "core": "c1",
+          "interpretation": "現在の一点に話を限る",
+          "gloss": "今のところ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "6d646003a3c8aa3aa9d54423532d6469d57e815ac289a5400a475a9cffc46763",
+          "core": "c1",
+          "interpretation": "活躍が際立つ短い時間",
+          "gloss": "晴れの瞬間",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "3d71744b25d97ca02df4af9c48d413c0ab285ffbd9bb590dc9a3328621eac2b6",
+          "core": "c2",
+          "interpretation": "物事の行方を左右する重み",
+          "gloss": "重要性",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5/1",
+          "fingerprint": "c2d3c2ac97ce2330c5bb42bdddb373a3e1132cca26cc2f84fbb6ff507dc5025c",
+          "core": "c2",
+          "interpretation": "その後を決める分かれ目",
+          "gloss": "決定的な瞬間",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6a/1",
+          "fingerprint": "2028983464f3bee445880acd9a6c0675f18c9092038fdf8cde48943f511853bc",
+          "core": "c3",
+          "interpretation": "同じ力でも支点に近いほど回しにくい",
+          "gloss": "力のモーメント",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6b/1",
+          "fingerprint": "30014b2117d6b34801883c4631fe8bb931c7902ba33eb4443dc2d74218015631",
+          "core": "c3",
+          "interpretation": "力と作用線までの腕の長さで決まる",
+          "gloss": "力のモーメント",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/phrase/—/1",
+          "fingerprint": "1fdf9dcae972bb2e1457a053ed9d88a8005de9b4b907e0fa71781a896a68d39d",
+          "core": "c1",
+          "interpretation": "二つの出来事に時間差がない",
+          "gloss": "〜した瞬間に",
+          "status": "verified"
+        },
+        {
+          "key": "extra/for the moment",
+          "fingerprint": "f64bb1461f4aa88c928c411dd1ab96c1c988d516f7cb061cb79e646f024f395a",
+          "core": "c1",
+          "interpretation": "今の短い期間だけに限る",
+          "gloss": "ひとまず",
+          "status": "verified"
+        },
+        {
+          "key": "extra/any moment now",
+          "fingerprint": "e6206beee22f31ca40e6c6a3b26ced981bb9bd1f67e8c25b1735139e838a3570",
+          "core": "c1",
+          "interpretation": "どの瞬間に起こってもおかしくない",
+          "gloss": "今にも",
+          "status": "verified"
+        },
+        {
+          "key": "extra/at the last moment",
+          "fingerprint": "4a7d014be4f2b85922ac9a36865589ff591da3c6e13c46f4d81537b4b18a6b68",
+          "core": "c1",
+          "interpretation": "残された時間の最後の一点",
+          "gloss": "土壇場",
+          "status": "verified"
+        },
+        {
+          "key": "extra/not for a moment",
+          "fingerprint": "7d51e5607904303911257dd5d69b2fcf991c4585241af2104b37f54917656b71",
+          "core": "c1",
+          "interpretation": "一瞬という最小の時間も否定する",
+          "gloss": "一瞬たりとも〜ない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in a moment",
+          "fingerprint": "c4af72f688ae6b1f082d789f67c345a3cc5a3714c0b667e72c931d5419fba046",
+          "core": "c1",
+          "interpretation": "ごく短い間の後で",
+          "gloss": "すぐに",
+          "status": "verified"
+        },
+        {
+          "key": "extra/at a moment's notice",
+          "fingerprint": "4850a1e97124033c3ed0532dda9cc382477a5fc1fb16ba22ac56d2cc106da6d0",
+          "core": "c1",
+          "interpretation": "通知から行動まで間を置かない",
+          "gloss": "急な知らせでも",
+          "status": "verified"
+        },
+        {
+          "key": "extra/on the spur of the moment",
+          "fingerprint": "ee6f37fa38c155dfd254712f457b3eb43a5061ff830e48e00f90daa41e09646b",
+          "core": "c1",
+          "interpretation": "その瞬間の勢いに動かされる",
+          "gloss": "思い立って",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have one's moments",
+          "fingerprint": "bb121523d74e32c17e60d307cd107d2a98e3a217ed7ea08161ea358457a82b4d",
+          "core": "c1",
+          "interpretation": "全体の中で光る瞬間がある",
+          "gloss": "見どころがある",
+          "status": "verified"
+        },
+        {
+          "key": "extra/the moment + 現在形",
+          "fingerprint": "85570a47900aea526929b1661bb1a8cc31fcd76c24367586cdf8f116db6bae56",
+          "core": "c1",
+          "interpretation": "ある出来事が次の行動の即時の合図",
+          "gloss": "〜したらすぐ",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:313",
+      "headword": "sale",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/sale",
+        "https://www.merriam-webster.com/dictionary/sale"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "売り手から買い手へ",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 sala",
+                "meaning": "売ること"
+              }
+            ],
+            "meaning": "売ること"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "値を下げる売り出し",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 sala",
+                "meaning": "売ること"
+              }
+            ],
+            "meaning": "売ること"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "296c7243be45eb46ec5e6b601b2df4bca22ada17a28dad5ab2d46100a3aa2999",
+          "core": "c1",
+          "interpretation": "品を渡して代金を得る行為",
+          "gloss": "販売",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1/2",
+          "fingerprint": "344a830d58ff0f175f76516309945969af656dec9c2034e3d3afb51db047f5c9",
+          "core": "c1",
+          "interpretation": "所有権を代金と引き換えに移す",
+          "gloss": "売却",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "f0e5c6616852a08509c036002f8c8bddb998797fb106fe7a878a0f63c41aba3d",
+          "core": "c1",
+          "interpretation": "品が買い手に渡る勢い",
+          "gloss": "売れ行き",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "6564ff22258e9ecca62b9b1cac163190b874e16969545138ab194ee2ee1a01d7",
+          "core": "c1",
+          "interpretation": "市場に品を届ける仕事",
+          "gloss": "販売",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "740e9a5deab95a0e4732cdce6590260b990a710c7f8ae0bc6d3e0812111a5b1a",
+          "core": "c1",
+          "interpretation": "まとめて品を売る催し",
+          "gloss": "売却会",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "bf52061f00016c75998e416d8eea7a0e7cfe647121f045b3985624539f84fef7",
+          "core": "c2",
+          "interpretation": "期間を限って安く売る",
+          "gloss": "特売",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5a/1",
+          "fingerprint": "6e9088b4add6bbbab03d954b0677d5dbea0ad9bb3ecd4c1b04ac0efb2bfd15ac",
+          "core": "c1",
+          "interpretation": "商品を売る仕事を担う部門",
+          "gloss": "営業",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5b/1",
+          "fingerprint": "2f0b9637ee792bc6bf982bdd3ca670ed37fae0f515e3838e6fe5b81347b0afda",
+          "core": "c1",
+          "interpretation": "取引で得た代金を合算する",
+          "gloss": "売上高",
+          "status": "verified"
+        },
+        {
+          "key": "extra/for sale",
+          "fingerprint": "6baf419ab50434d320229624d811743f93e7df2444be8f58ba20f878e0b12969",
+          "core": "c1",
+          "interpretation": "買い手を探せる状態に置く",
+          "gloss": "売りに出す",
+          "status": "verified"
+        },
+        {
+          "key": "extra/go on sale（発売）",
+          "fingerprint": "38ede55f0f26a250a6a700394df1b3e3b120bc66dafed453df383fa561e32556",
+          "core": "c1",
+          "interpretation": "客が購入できる状態になる",
+          "gloss": "発売される",
+          "status": "verified"
+        },
+        {
+          "key": "extra/on sale（値引き）",
+          "fingerprint": "80572a866c510706d564fa1b53ca836143bc7b6f9e8df486ff630c0ec0cc8751",
+          "core": "c2",
+          "interpretation": "通常価格を下回って売られる",
+          "gloss": "特売中の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/make a sale",
+          "fingerprint": "69ed961de7d03b2fbba110d9ed2e96c3e278837b3a955b21f34b26834167e314",
+          "core": "c1",
+          "interpretation": "一件の取引が成立する",
+          "gloss": "売買成立",
+          "status": "verified"
+        },
+        {
+          "key": "extra/sales figures",
+          "fingerprint": "4c155beba7e4f8ae53aecb29f45463fa55fe4c2390d1f5bca8168da701dee7a8",
+          "core": "c1",
+          "interpretation": "売れた量や金額を数字にする",
+          "gloss": "販売実績",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:314",
+      "headword": "further",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/further",
+        "https://www.merriam-webster.com/dictionary/further"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "今よりさらに先へ",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 furðor",
+                "meaning": "もっと先へ"
+              }
+            ],
+            "meaning": "もっと先へ"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adverb/1/1",
+          "fingerprint": "17bb1e3e2a5e130fc079a85ba84242dc75aca37228866679718e9dd5a724181e",
+          "core": "c1",
+          "interpretation": "今いる位置から先へ進む",
+          "gloss": "もう少し先へ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2/1",
+          "fingerprint": "41c7e7d722e39408bd90576bf89a946246e3e808f5fa1b991e8111cf7ac118a5",
+          "core": "c1",
+          "interpretation": "既に高い水準から上がる",
+          "gloss": "さらに",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/3/1",
+          "fingerprint": "0583a30292e6b087db66bb70ded2af49ba61d438411aa550c32913150136aaf5",
+          "core": "c1",
+          "interpretation": "話を一歩進めて理由を足す",
+          "gloss": "その上",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1/1",
+          "fingerprint": "dfba7968e2572808573a013f21a8872119a1f7e979ef17d9b4e17ef9a4505259",
+          "core": "c1",
+          "interpretation": "二つのうち遠い側の",
+          "gloss": "向こうの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/2/1",
+          "fingerprint": "f6bf7504f2d5d5325bff821d5604eaa52467f8ca38ee0d8d65a31d6cf36e7082",
+          "core": "c1",
+          "interpretation": "今ある内容に加えて求める",
+          "gloss": "追加の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/—/1",
+          "fingerprint": "0200a652c7d5c77d2a7c1b654d21c6350d5b8a6e7068000d2f825ca29a33970a",
+          "core": "c1",
+          "interpretation": "今の段階から先へ進ませる",
+          "gloss": "促進する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/comparative/—/1",
+          "fingerprint": "d935b73376d224cb9db331bbdfbf42d8bb1d08e9afc2285d063c22c972af708f",
+          "core": "c1",
+          "interpretation": "想定した距離を上回る",
+          "gloss": "もっと遠くに",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/comparative/—/2",
+          "fingerprint": "ff6c6fbad2d7cc0d9bc7a4baf987ddee0179dfc514de6683af2daf038c51c121",
+          "core": "c1",
+          "interpretation": "二地点のうち距離が長い方",
+          "gloss": "遠い方",
+          "status": "verified"
+        },
+        {
+          "key": "extra/take ... further",
+          "fingerprint": "06734901722e5bcbcbffad3dad54220b15c96abc34f55bf0d54027a7379a149c",
+          "core": "c1",
+          "interpretation": "案を次の段階に進める",
+          "gloss": "一歩進める",
+          "status": "verified"
+        },
+        {
+          "key": "extra/until further notice",
+          "fingerprint": "a1444a9f41d4e01d49f4b7a101e8c5f934712738b1078b9ddf222147a17d592d",
+          "core": "c1",
+          "interpretation": "今の指示を更新する連絡まで",
+          "gloss": "次の通知まで",
+          "status": "verified"
+        },
+        {
+          "key": "extra/without further ado",
+          "fingerprint": "eb46c73d2352f5f412fa4efd07ddbbbd5e6a091d49465ea518a63838f14f539b",
+          "core": "c1",
+          "interpretation": "これ以上時間をかけずに",
+          "gloss": "早速",
+          "status": "verified"
+        },
+        {
+          "key": "extra/go no further",
+          "fingerprint": "726df96eecc995dbbad2a09b4c49d2ecb6d91751653c42949370b9d8a06478aa",
+          "core": "c1",
+          "interpretation": "情報を今の範囲で止める",
+          "gloss": "これ以上広めない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/look no further than",
+          "fingerprint": "270683ac194993089554d2bea959402507b968728657358eba52bb0f5ccfd50f",
+          "core": "c1",
+          "interpretation": "それより先に例を探す必要がない",
+          "gloss": "〜を見れば十分",
+          "status": "verified"
+        },
+        {
+          "key": "extra/further to（書簡）",
+          "fingerprint": "7bccc8d6f7c0f1705763ec09cd6a2253c902c41a198cb16693532ed7a5087f3e",
+          "core": "c1",
+          "interpretation": "前のやり取りに続けて述べる",
+          "gloss": "〜の続きで",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

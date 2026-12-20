@@ -1,0 +1,666 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:779",
+      "headword": "positive",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/positive",
+        "https://www.merriam-webster.com/dictionary/positive"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "はっきり「ある」と置く",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 posit-",
+                "meaning": "置いた、定めた"
+              },
+              {
+                "form": "-ive",
+                "meaning": "〜の性質の"
+              }
+            ],
+            "meaning": "明確に定められた"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "対になるもののうち正とする側",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 positivus",
+                "meaning": "取り決めで定めた"
+              }
+            ],
+            "meaning": "取り決めで定まった"
+          },
+          "bridge": "数や電荷の正負に良しあしはない。"
+        },
+        {
+          "id": "c3",
+          "image": "よい方向へ向ける",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 ponere",
+                "meaning": "置く"
+              }
+            ],
+            "meaning": "はっきり立場を置く"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "55349b0ac6fd640a81f714ebc07a725c6866f3250fb910bbbd258bf41da25ba5",
+          "core": "c1",
+          "interpretation": "人が明文で定めた法",
+          "gloss": "実定法の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "c6b366d6f73291abeb0af5fae2c275d09dd878ec4c9ee173b3830dd06fff319c",
+          "core": "c1",
+          "interpretation": "指示に迷う余地がない",
+          "gloss": "明確な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1c/1",
+          "fingerprint": "8541d115b663454cfd3a25108681ce5accc2c6b73be0f62bac4b6aef3b594909",
+          "core": "c1",
+          "interpretation": "事実だと疑いなく信じる",
+          "gloss": "確信している",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a/1",
+          "fingerprint": "93b52044d65f338ecc21ced73fbd60e879aac0752be024d9c233c4a640a2719f",
+          "core": "c1",
+          "interpretation": "比較を加えず性質だけを置く",
+          "gloss": "原級の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2b(1)/1",
+          "fingerprint": "e0be2066e8fc2a5b2e8da93f8e5527fa5453984dbb2d3ecaf0d28cf79eee4c32",
+          "core": "c1",
+          "interpretation": "支払いが確実に保証される",
+          "gloss": "確固とした",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2c(1)/1",
+          "fingerprint": "f950e71837a4cf52a49aac1722564a461fe05e847bdf731b22c50ea067189654",
+          "core": "c1",
+          "interpretation": "存在を疑いなく裏付ける",
+          "gloss": "決定的な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2c(2)/1",
+          "fingerprint": "1a40fd0ff766c58c08c7c5c454d85a8a69a511e8999384db9c10c2d0637b21cb",
+          "core": "c1",
+          "interpretation": "迷惑以外の何物でもない",
+          "gloss": "まったくの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3a/1",
+          "fingerprint": "45cf6564b4fe87f3ba8a2ad2008a9aa9d2b80b68548b0615ae3affbdefa65322",
+          "core": "c1",
+          "interpretation": "危険が現実に存在している",
+          "gloss": "現実の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3b/1",
+          "fingerprint": "b1de6185e0873337128a1ba0c4dd8dc45e583c62dd50ff93f45149f3f0f26363",
+          "core": "c3",
+          "interpretation": "改善へ自ら働きかける役目",
+          "gloss": "積極的な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4a/1",
+          "fingerprint": "3374e9fc8cea4b9d0dd695ed4ce8f6489c5e64572ea7251b48f62168fb1f4dff",
+          "core": "c1",
+          "interpretation": "物事がそうだと言い切る",
+          "gloss": "肯定の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4b/1",
+          "fingerprint": "e8824d491317a4629100734ab32279086ccd05f3fec62edefea8021de4f2e286",
+          "core": "c2",
+          "interpretation": "元の明暗を逆転させずに写す",
+          "gloss": "ポジの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4c/1",
+          "fingerprint": "6b76f59362e85443a05541b86b28fc2f2941eef973f534806e1fa2fb7a0c99e2",
+          "core": "c2",
+          "interpretation": "増減のうち増える側にある",
+          "gloss": "プラスの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4d/1",
+          "fingerprint": "a55009293be1c8638e0cf33e03fdd196692ed40df7b3eba001af51d1e15bfc66",
+          "core": "c2",
+          "interpretation": "刺激源に向かう方へ伸びる",
+          "gloss": "正の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4e/1",
+          "fingerprint": "bc36c479e1496ee695c025105072067a400caf5954e0531bf115034986eaf3a5",
+          "core": "c2",
+          "interpretation": "数直線でゼロの右側に来る",
+          "gloss": "正の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5a(1)/1",
+          "fingerprint": "57460b89e97d89206be37bc3b8a43f9b79436a991835c9cbbf7b17105ca678e4",
+          "core": "c2",
+          "interpretation": "電荷のうち陽子が帯びる側",
+          "gloss": "正の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5a(2)/1",
+          "fingerprint": "d2a01603f9867325e98893e41b390339f43c74b5b3cbe42dcf40826e82ba2003",
+          "core": "c2",
+          "interpretation": "電子を失い正の電気が上回る",
+          "gloss": "陽イオンの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5b(1)/1",
+          "fingerprint": "ce7b16a0b4634258728a443283beb6952b79eabc45cfc0fe9d4c744bbd453e83",
+          "core": "c2",
+          "interpretation": "電位が高い側の端子",
+          "gloss": "正極の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/6a/1",
+          "fingerprint": "1ecfd1db0a06467600088324fc5e317ddcfc99fd2cf572bd645a9d08212ec65f",
+          "core": "c3",
+          "interpretation": "提案をよいものと受け止める",
+          "gloss": "好意的な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/6b/1",
+          "fingerprint": "e8035c8074db28ea3535546f2a771588e5144b8f69c3b98fb741d153ab3fa092",
+          "core": "c1",
+          "interpretation": "検査で鉛の存在が示される",
+          "gloss": "検出された",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/6b.also/1",
+          "fingerprint": "39b16cfd5801bba1302e4e0734a716fce643f330e5dbcc08a6cbb272d8d577ba",
+          "core": "c1",
+          "interpretation": "検査が感染の兆しを示す",
+          "gloss": "陽性の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/7/1",
+          "fingerprint": "3e120c899e711d74dd3b4661bbdc3e61dad23af384495a81ff9dc7c24e279628",
+          "core": "c2",
+          "interpretation": "光を一点に集める側のレンズ",
+          "gloss": "正の（光を集める）",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/8a/1",
+          "fingerprint": "986637bcf501b57a18ace5b04a99ffafdf06af60e35e05dc16e68457188d657c",
+          "core": "c3",
+          "interpretation": "集中力を高める方向に働く",
+          "gloss": "よい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/8b/1",
+          "fingerprint": "7eed58457e5433bcd96d688999e2d7c598da05fa2c78671e6138f7798e2c5b07",
+          "core": "c3",
+          "interpretation": "よい可能性に目を向け続ける",
+          "gloss": "前向きな",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/a(1)/1",
+          "fingerprint": "8d180ab14e6c263b7ec014aa43a1790b152ec489b9cd90e0790baa2ff8ffc04f",
+          "core": "c1",
+          "interpretation": "比較を加える前の形",
+          "gloss": "原級",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/a(2)/1",
+          "fingerprint": "b480751dff27a4d718eabace1befd1109e3c53c196b7bfa140a94e4f6c699415",
+          "core": "c1",
+          "interpretation": "比較の度合いを外した元の形",
+          "gloss": "原級",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/b/1",
+          "fingerprint": "72ff53d7887e8541c23ea02af41477f26ae73b3b002d1bac53258cfff1d0450a",
+          "core": "c1",
+          "interpretation": "何かの欠如でなくそれ自体で存在する",
+          "gloss": "それ自体で存在するもの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/c/1",
+          "fingerprint": "7888bf7da6c97417d575a141930a030c6c59c4429ca5b42d84a0eb072051a882",
+          "core": "c2",
+          "interpretation": "明暗を元に戻した写真",
+          "gloss": "ポジ写真",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/d/1",
+          "fingerprint": "6c1def4b6af863beb6c7c66b9ccc58038b2e5ba593d80c953083a48b00aebc45",
+          "core": "c1",
+          "interpretation": "検査で対象ありと出た一件",
+          "gloss": "陽性結果",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/d.also/1",
+          "fingerprint": "f61ce0be16437846fd55774cdd5a669e2ba4417b53600d993bc6287119139564",
+          "core": "c1",
+          "interpretation": "検出の反応が出た試料",
+          "gloss": "陽性の検体",
+          "status": "verified"
+        },
+        {
+          "key": "extra/on the positive side",
+          "fingerprint": "70caa1fb42f4abd9f18982cf691a889d88214459244169afcadeaf04c2c14431",
+          "core": "c3",
+          "interpretation": "有利になる面に目を向ける",
+          "gloss": "よい面",
+          "status": "verified"
+        },
+        {
+          "key": "extra/false positive",
+          "fingerprint": "9c31ced80114d8384f0a5a9476415bdd1980e69fd8fb385c3f03ec2580c94d52",
+          "core": "c1",
+          "interpretation": "実際にはないものをありと判定",
+          "gloss": "偽陽性",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:780",
+      "headword": "pure",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/pure",
+        "https://www.merriam-webster.com/dictionary/pure"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "ほかのものが混じらない",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 purus",
+                "meaning": "清らかな、混じり気のない"
+              }
+            ],
+            "meaning": "混ぜ物がない"
+          },
+          "bridge": "混じり気のなさを動機にも重ねる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a(1)/1",
+          "fingerprint": "1f99879e08bd0062d140804fe6cf4a8163e95cb0c5a1961be9a789e38cc456e1",
+          "core": "c1",
+          "interpretation": "銀以外の金属が混じらない",
+          "gloss": "純銀の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1a(2)/1",
+          "fingerprint": "f1d00ecaf5aa6abcc258c2a744c2131afadbafecaa7a6509ea11beac4140fb9c",
+          "core": "c1",
+          "interpretation": "空気に汚れが混じらない",
+          "gloss": "澄んだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1a(3)/1",
+          "fingerprint": "0f073798931cea254fe0f3ceda90248d1bd8eacdc53f32ac2075dc3b411a3e59",
+          "core": "c1",
+          "interpretation": "白にほかの色が混じらない",
+          "gloss": "真っ白な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "04fa539e9c0cb037c938e8068a864510130d74aa209af1ae4c9e0815b0fd5ac7",
+          "core": "c1",
+          "interpretation": "雑音が混じらず澄んで響く",
+          "gloss": "澄んだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1c/1",
+          "fingerprint": "9d101fc784f5eb3812f1c3b9be1b787cf766dd89f0fe997aa97cbe5d40e0995e",
+          "core": "c1",
+          "interpretation": "一つの母音の質を変えず伸ばす",
+          "gloss": "音色を変えない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a/1",
+          "fingerprint": "c90ad1abc53769981634b18d475ace58ceaed59edc5fc51fbf57d867d927c5ca",
+          "core": "c1",
+          "interpretation": "運だけが結果を決めた",
+          "gloss": "まったくの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2b(1)/1",
+          "fingerprint": "ec5e0ee7c9dac8a549d6e240de96686c856333410def24371711c51048d24913",
+          "core": "c1",
+          "interpretation": "応用を離れ数学自体を追究する",
+          "gloss": "純粋数学の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2b(2)/1",
+          "fingerprint": "379f58e790c9771ca480f864e42c7b888d710a35677ed2a2725ac77cf89c3c8f",
+          "core": "c1",
+          "interpretation": "経験に頼らず理性だけで考える",
+          "gloss": "純粋な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2c/1",
+          "fingerprint": "b59e0fcdd51f1fa821d3dc9f2370ffb4ec1cfa2d6847d828f007388ce6a5a39c",
+          "core": "c1",
+          "interpretation": "ほかに目的を置かず芸術を求める",
+          "gloss": "純粋な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2d/1",
+          "fingerprint": "0adf765d660cd25083491df1f528bfa8bc32a863fdbea5c639b88a695fb3480d",
+          "core": "c1",
+          "interpretation": "描く対象を離れ色や形に絞る",
+          "gloss": "それ自体の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3a(1)/1",
+          "fingerprint": "279cf8bb0ec5f44297efa0740b2513bc55117df7b3b346cca33ade71cb1485f8",
+          "core": "c1",
+          "interpretation": "外部の思惑を勝負に入れない",
+          "gloss": "公正な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3a(2)/1",
+          "fingerprint": "ec8e49a0cf4ffae9f15d6141239cbe5cae162348f13e98c41b3c321a45120fe3",
+          "core": "c1",
+          "interpretation": "地の文を交えず会話で通す",
+          "gloss": "会話だけの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3b/1",
+          "fingerprint": "74f764825b8b5f26103e6311adf6e48ac87e76e84400ca5574fff4aeb45052bd",
+          "core": "c1",
+          "interpretation": "動機に自分の損得が混じらない",
+          "gloss": "私心のない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3c/1",
+          "fingerprint": "001129758db58894c5a9b3914de6640bf992e966572bacc299bf3ad5879a350d",
+          "core": "c1",
+          "interpretation": "心身にけがれを入れずに保つ",
+          "gloss": "純潔な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3d(1)/1",
+          "fingerprint": "dcdffdf2a65c1e23176308430495d64e3f4d99ea233491872c1ad748f29f223d",
+          "core": "c1",
+          "interpretation": "ほかの品種の血が混じらない",
+          "gloss": "純血の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3d(2)/1",
+          "fingerprint": "0d8ccf5d5c8b7269a6f6dc89d4d64916fcfac53ca55fc585ef32d195af31b659",
+          "core": "c1",
+          "interpretation": "形質が代々安定して伝わる",
+          "gloss": "純系の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3e/1",
+          "fingerprint": "366951dbcee80bb563d6ffd3223f1d24f74d2ddc0eaccfb1d87eefeb1164e82e",
+          "core": "c1",
+          "interpretation": "儀式の上でけがれのない状態",
+          "gloss": "清められた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4/1",
+          "fingerprint": "21530c4872f56de89e14b7f582e861e8995171ba87f374e4e9122b14be5e9a7c",
+          "core": "c1",
+          "interpretation": "短距離に徹した持ち味がある",
+          "gloss": "生粋の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/pure and simple",
+          "fingerprint": "ad1a7bdfd2529389249e79c424412ff4b2a9ac98859648ede4c0c5326846d484",
+          "core": "c1",
+          "interpretation": "ほかに言いようがなく盗みそのもの",
+          "gloss": "まぎれもなく",
+          "status": "verified"
+        },
+        {
+          "key": "extra/out of pure curiosity",
+          "fingerprint": "774708a02c69f1f827c07432c83adc0e09313a8a68ce14336fda61643fca8310",
+          "core": "c1",
+          "interpretation": "知りたい気持ちだけで動く",
+          "gloss": "純粋な",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:781",
+      "headword": "steady",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/steady",
+        "https://www.merriam-webster.com/dictionary/steady"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "ぶれずに保つ",
+          "origin": {
+            "parts": [
+              {
+                "form": "stead",
+                "meaning": "場所、位置"
+              },
+              {
+                "form": "-y",
+                "meaning": "〜の性質の"
+              }
+            ],
+            "meaning": "しっかり位置が定まった"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "2f0359e64c8f618a760b21adaf5f8620dd84ffc314e8d55931b7e84170a9535d",
+          "core": "c1",
+          "interpretation": "筆先が横にぶれず進む",
+          "gloss": "ぶれのない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "2d190de21543ce03fdb0bdef74758c7536102e21fee976e8d2cd2533073c5d95",
+          "core": "c1",
+          "interpretation": "動かないように支えておく",
+          "gloss": "ぐらつかないように",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1c/1",
+          "fingerprint": "81aef39ffeaa97d4cbc3af79b9d4b19928cc4d65c809d4d9ccfbe06c08e28d84",
+          "core": "c1",
+          "interpretation": "波を受けても傾きが小さい",
+          "gloss": "安定した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a/1",
+          "fingerprint": "583e52155b0f505ab666931a8a0a08d994c91d276de09a9e5afd50a33b735b20",
+          "core": "c1",
+          "interpretation": "同じ温度から動かない",
+          "gloss": "一定の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2b/1",
+          "fingerprint": "807cc5d59d0b86974ceb854040198b68d49c2a3d3102934cfd3e9749164f4b59",
+          "core": "c1",
+          "interpretation": "途中で大きくぶれずに伸びる",
+          "gloss": "着実な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3/1",
+          "fingerprint": "32afabf8bf59c811b4b01c8fbf4059496b404c9f57d58055e4294ffc48a7e23a",
+          "core": "c1",
+          "interpretation": "緊張の中でも心が揺れない",
+          "gloss": "動じない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4a(1)/1",
+          "fingerprint": "893043fdf1874009fe73fbd31a0e86bdf4fa242433695b693de4f75a674bebcd",
+          "core": "c1",
+          "interpretation": "苦しい時期にも心が離れない",
+          "gloss": "変わらず支えてくれる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4a(2)/1",
+          "fingerprint": "61f5e86924858bb1d0fd6b69152fa2e86925b95062f1ef434e608d3c26dc7aef",
+          "core": "c1",
+          "interpretation": "一人の相手と長く交際する",
+          "gloss": "決まった",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4b/1",
+          "fingerprint": "698086ca86f08e9e092b3b821bd0b078b260b921823257aa64c7dc9bd93857f8",
+          "core": "c1",
+          "interpretation": "仕事ぶりにむらがなく頼れる",
+          "gloss": "堅実な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4c/1",
+          "fingerprint": "c9afc864698426cdcbda25c939bc8d6c55311dd58ddc385b0932dc38b15ed91e",
+          "core": "c1",
+          "interpretation": "決まった収入が途切れない",
+          "gloss": "安定した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5/1",
+          "fingerprint": "1893de39adfd9040798a2832910792b370f0a74518ed01f49ee4e964cc35dfca",
+          "core": "c1",
+          "interpretation": "日々の生活に大きな波がない",
+          "gloss": "落ち着いた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/—/1",
+          "fingerprint": "2572497b1d92d8129448c3e6f2ce732ed205f25e612fcca0586225e5373b2d80",
+          "core": "c1",
+          "interpretation": "支えをつかんで体の揺れを止める",
+          "gloss": "体を支える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/—/1",
+          "fingerprint": "2a050a13b72c132ec5e0f26a27d89f5ab7d313765af7c3afe6f4b4669a2c607f",
+          "core": "c1",
+          "interpretation": "声の震えが次第に収まる",
+          "gloss": "落ち着く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/1/1",
+          "fingerprint": "1a4714f6336395c99a9af121ed2d54ebcea0388a3c8476c39ac6d43eeff9bb12",
+          "core": "c1",
+          "interpretation": "速さにむらを作らず進む",
+          "gloss": "一定のペースで",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/2/1",
+          "fingerprint": "9ce3cb219702772e82374e15a2dde994b32714a634124fc08194a62912df47dd",
+          "core": "c1",
+          "interpretation": "今の針路から船をそらさない",
+          "gloss": "そのままの針路で",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/—/1",
+          "fingerprint": "4a3b00a08a5419f9f05ac9f27ed0ec26a884b4bc2f02cd258ebc6f4c5ecf815f",
+          "core": "c1",
+          "interpretation": "交際が続く決まった相手",
+          "gloss": "決まった恋人",
+          "status": "verified"
+        },
+        {
+          "key": "extra/go steady with",
+          "fingerprint": "ba3b7c6cf8b753d0da0a5453421a1b0d6ff6f471dcf68da06ada3cff667d5b2a",
+          "core": "c1",
+          "interpretation": "一人の相手と交際を続ける",
+          "gloss": "特定の人と付き合う",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

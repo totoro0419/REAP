@@ -1,0 +1,674 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:191",
+      "headword": "word",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/word",
+        "https://www.merriam-webster.com/dictionary/word"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "意味を伝えるひと単位",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 word",
+                "meaning": "言葉・発言"
+              }
+            ],
+            "meaning": "言葉・発言"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "人に伝わる知らせ",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 word",
+                "meaning": "知らせ"
+              }
+            ],
+            "meaning": "知らせ"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c3",
+          "image": "責任を持つ一言",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 word",
+                "meaning": "発言"
+              }
+            ],
+            "meaning": "発言"
+          },
+          "bridge": "発言そのものが保証になる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a(1)/1",
+          "fingerprint": "38bd2dd6a9de1e7bac30fdebd2e8f89aeea63c603dba8cbd18bf784280e0526f",
+          "core": "c1",
+          "interpretation": "特定の音と意味が結び付いた単位",
+          "gloss": "言葉",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1a(2)/1",
+          "fingerprint": "e956a1b825b1cf7f66dd3633f37a72e9f0474440d0dad8ca8d283889bd899d11",
+          "core": "c1",
+          "interpretation": "手の動きで一つの意味を伝える単位",
+          "gloss": "手話の単語",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1a(3)/1",
+          "fingerprint": "bb66ee23be51900d7bbf06a306231d490fc9c183eb21ea3d484a0aae8f0f8328",
+          "core": "c1",
+          "interpretation": "形が変わっても同じ語に属する",
+          "gloss": "単語",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b(1)/1",
+          "fingerprint": "a9422aa75a734ff44f8afb0db27372ccdb8ff4219d469bf4453123ed27ac8fdd",
+          "core": "c1",
+          "interpretation": "文字の並びが伝える一つの意味",
+          "gloss": "語",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b(2)/1",
+          "fingerprint": "04e61eafff1da654014bbb3102adfb845af5d13499585b44d174ae4bd614b7c8",
+          "core": "c1",
+          "interpretation": "文章の長さを測る言語単位",
+          "gloss": "語",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "a713f29d9e16e37d070d6236ad74f4e96e4d35d9f77c4403e6785f3caa2e92a8",
+          "core": "c1",
+          "interpretation": "短いやり取りを一言にまとめる",
+          "gloss": "少し話す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "967932928c31da35efce3e17df0899275f80adaf5d07955c9557cd529d31046b",
+          "core": "c1",
+          "interpretation": "口にした内容が相手の心に届く",
+          "gloss": "言葉",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2c(1)/1",
+          "fingerprint": "99fcae6ed04dbb64531fe4d2a29fb292f12227cd3cafe86197aad73496cba0a8",
+          "core": "c1",
+          "interpretation": "行動を伴わない発言に限る",
+          "gloss": "口先",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2c(2)/1",
+          "fingerprint": "564c8ddf8fd3f3078f6575d72f40e5c09c07974a1370ae87765fa40dc276c3b5",
+          "core": "c1",
+          "interpretation": "旋律に乗せて歌う言葉",
+          "gloss": "歌詞",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "94b1091981764b21202087234fe2dc1b2a974da3354bdb7339537a3cd19c5f75",
+          "core": "c1",
+          "interpretation": "行動の開始を告げる一言",
+          "gloss": "合図",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4a/1",
+          "fingerprint": "16bbbe2c41ae03ca9c5b9aca7cee0e665b8859b920c3ca22c813dc5521b3dc87",
+          "core": "c2",
+          "interpretation": "人から届く知らせ",
+          "gloss": "連絡",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4b/1",
+          "fingerprint": "d5002b41bd8052ca879efc4b50b4f17f11c0a4a07dc3b498a1d790bd88e43342",
+          "core": "c2",
+          "interpretation": "人づてに伝わっている話",
+          "gloss": "うわさ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5/1",
+          "fingerprint": "216ae54c26d6e273ee2c7de6f7e7db90d70806b99e169a6563149e7e521fee15",
+          "core": "c3",
+          "interpretation": "自分の発言を履行の保証にする",
+          "gloss": "約束",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6/1",
+          "fingerprint": "816ea17f76dbbf226f6c078b704dbc2066bfd7d19ce0fea80e7dd5f2c2ac721c",
+          "core": "c1",
+          "interpretation": "互いにきつい言葉を交わす",
+          "gloss": "口論する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/7a/1",
+          "fingerprint": "2ed93a76810d5fd2f337ab939bcd1e01602340e4cbee6721eeff27d6818c480d",
+          "core": "c1",
+          "interpretation": "信仰の中で神から伝えられる教え",
+          "gloss": "神の言葉",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/7b/1",
+          "fingerprint": "c9118467c362ad45351f9ccd457e09fe8d3b0494a749f7405578069cfa4f31f7",
+          "core": "c1",
+          "interpretation": "人々に伝え広めるキリストの教え",
+          "gloss": "福音",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/7c/1",
+          "fingerprint": "ca84caf1850e51cea76d14d0bfdbb0717ed4ef617057e9de579d7af85d9bd3ba",
+          "core": "c1",
+          "interpretation": "キリストを神の自己表現と捉える",
+          "gloss": "言（ロゴス）",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/8/1",
+          "fingerprint": "4a43499831c07f2025015f145f2722996d3dac32b62a7653756d59e40a286bc8",
+          "core": "c1",
+          "interpretation": "行いと対にした発言の面",
+          "gloss": "言葉",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/9/1",
+          "fingerprint": "88a1211473709a318b2dcd3bfbe3e03cfef693b0138c68db61c0e10f795f0696",
+          "core": "c1",
+          "interpretation": "仲間の間で言い伝えられる短い教え",
+          "gloss": "言い伝え",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/10/1",
+          "fingerprint": "24dc8259be9a933db8685dce4a0ff0b63fd1f3d3d130f1289a6fe6661829b853",
+          "core": "c1",
+          "interpretation": "機械が一度に扱うビットのまとまり",
+          "gloss": "ワード",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/11/1",
+          "fingerprint": "0f7f17863d9164a9b01a1d8ec43415f8fe5048d96712704c9fcd9012c39fd484",
+          "core": "c1",
+          "interpretation": "特定の掛け声を動作の起点にする",
+          "gloss": "合図",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/12/1",
+          "fingerprint": "3330530e852b2d2e4f81994ae54c1178d2e863b83304aca09cda79e13119ad42",
+          "core": "c1",
+          "interpretation": "相手の言葉を肯定する口語の応答",
+          "gloss": "その通り",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/—/1",
+          "fingerprint": "6fe9bf7ffaa2097985cfe604d12a8dee396f46e7ac4730950153e74474dce8ec",
+          "core": "c1",
+          "interpretation": "伝えたい内容に合う言葉を選ぶ",
+          "gloss": "文面を作る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in other words",
+          "fingerprint": "9a460f5236f675b6fde78acfc1236952a4e17a93aa9ff3c807c85c1dee1501fa",
+          "core": "c1",
+          "interpretation": "同じ趣旨を別の表現に移す",
+          "gloss": "言い換えれば",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in a word",
+          "fingerprint": "61fa02489c2719024a38ae3fc6170b7c581c63cdbfbc2b3810b24301a4fd1e96",
+          "core": "c1",
+          "interpretation": "要点を一つの表現に絞る",
+          "gloss": "一言で言えば",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in one's own words",
+          "fingerprint": "89997ab36103c0b325a7bd3ad0880779b52b5ce5b49083feb5b18703a424af49",
+          "core": "c1",
+          "interpretation": "借り物の表現を使わずに述べる",
+          "gloss": "自分の言葉で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/word for word",
+          "fingerprint": "f31e8ca6f752ab8625151012ff21f461913e6073e60ce9c43cc2bf3f2434847a",
+          "core": "c1",
+          "interpretation": "一語ずつ元の通りに再現する",
+          "gloss": "一字一句そのまま",
+          "status": "verified"
+        },
+        {
+          "key": "extra/by word of mouth",
+          "fingerprint": "9aeb4859e37a7f8bdd89dd48eeac0a76da576f7c99e136543b375c3c10466dd2",
+          "core": "c2",
+          "interpretation": "話が人から人へ伝わる",
+          "gloss": "口コミで",
+          "status": "verified"
+        },
+        {
+          "key": "extra/put in a good word for",
+          "fingerprint": "03ba518c736aeb7aa99b79d3a33961a914b3c39b47b915f4ea50632bd8e56ce1",
+          "core": "c1",
+          "interpretation": "人の評価を上げる一言を添える",
+          "gloss": "口添えする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/take someone's word for it",
+          "fingerprint": "60c17eec2cebc60d3859bae534b188028a88e244fb78c993ce1b0e13625036ad",
+          "core": "c3",
+          "interpretation": "相手の発言を十分な根拠とする",
+          "gloss": "言葉を信じる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/get word out",
+          "fingerprint": "41a521ab06ce677e1b7aff8f5bc781602a024d5104993a53b60c3992d317ca77",
+          "core": "c2",
+          "interpretation": "知らせを外へ広く届ける",
+          "gloss": "周知する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have the last word",
+          "fingerprint": "050b59d23503d4927d18a655e8c49aebeed82338a561924a84782a097041d616",
+          "core": "c1",
+          "interpretation": "最後に言い返して議論を締める",
+          "gloss": "最後に一言言う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/go back on one's word",
+          "fingerprint": "1773cf5cb3b3831e7648bcffd79fa08ced7a31bd74a2ab8190903b8df1181716",
+          "core": "c3",
+          "interpretation": "口にした内容に責任を持つ",
+          "gloss": "約束する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/euphemistic letter + word",
+          "fingerprint": "503f5444563164f5e1f7cd8ab8c36a40f1ad82ec0f4cf32da229ed82fe5c95fe",
+          "core": "c1",
+          "interpretation": "頭文字で直接言いたくない語を指す",
+          "gloss": "Ｍで始まる例の言葉",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:192",
+      "headword": "market",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/market",
+        "https://www.merriam-webster.com/dictionary/market"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "売り手と買い手が出会う",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 mercātus",
+                "meaning": "売買・市場"
+              }
+            ],
+            "meaning": "売買・市場"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a(1)/1",
+          "fingerprint": "3591c9fb344b0df9270d3afeb23abf75277e5ff7c65578d6ce4d10f63b076610",
+          "core": "c1",
+          "interpretation": "人が集まって売買する催し",
+          "gloss": "市",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1a(2)/1",
+          "fingerprint": "1d9ae0c2cd0df53c5d2c6f2b98d9b3c8703b3100730c84f6b8f85167900c1176",
+          "core": "c1",
+          "interpretation": "売買の場に集まった人々を指す",
+          "gloss": "市場にいる皆",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b(1)/1",
+          "fingerprint": "c08e02366f53a93265441f9702d394dd4087d34e0927afcad922f878024520f8",
+          "core": "c1",
+          "interpretation": "売り場が集まる建物",
+          "gloss": "市場",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b(1).especially/1",
+          "fingerprint": "6d3d3acd68a296d94dbf84f6d84743ee28016a136ce834909d495f173c15c89d",
+          "core": "c1",
+          "interpretation": "業者同士が大量に売買する場所",
+          "gloss": "卸売市場",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b(2)/1",
+          "fingerprint": "11bdd4e0e0c8e762c799f636d524fd1d4b2703984508bb6d86a6a5503e48e9c8",
+          "core": "c1",
+          "interpretation": "ある品を専門に売る小売店",
+          "gloss": "鮮魚店",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "73f9c7c271b017bb477d6ae4c0f63983a33e082c3720e17c1027404f7bfcb733",
+          "core": "c1",
+          "interpretation": "取引を通じて決まる一般的な価格",
+          "gloss": "相場",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4a(1)/1",
+          "fingerprint": "170224e4ead264d7669f0df9d741e5ee9ef9fd69e5f9af89bca9077e10477027",
+          "core": "c1",
+          "interpretation": "販売先を地域で区切る",
+          "gloss": "市場",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4a(2)/1",
+          "fingerprint": "3467850689b0c6da512b09678082f830592e558957b93de574ca80d23bd3f716",
+          "core": "c1",
+          "interpretation": "買い手を年齢で区切る",
+          "gloss": "顧客層",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4b/1",
+          "fingerprint": "63c87be2672a33c8f0b94693e340b88f9b37893faf510e1ac4610f2bffdf2a86",
+          "core": "c1",
+          "interpretation": "住宅の売買活動全体を捉える",
+          "gloss": "住宅市場",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4c(1)/1",
+          "fingerprint": "896cbb7913eafc5fe8f67af2faf858c2872dbbacd6f758834c355f1c9de7e57f",
+          "core": "c1",
+          "interpretation": "商品を買ってくれる人がいる場所",
+          "gloss": "販路",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4c(2)/1",
+          "fingerprint": "6634e82d3fe9ddbeeb85268580038b54f5354660d129ccb457a32572944ae3d1",
+          "core": "c1",
+          "interpretation": "働き手と雇い手が出会う場",
+          "gloss": "雇用市場",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4d/1",
+          "fingerprint": "50d9d48e2b24cbc68e1b0aebcd95d20f96b40fe60c4876c10881ca04d2a4f335",
+          "core": "c1",
+          "interpretation": "当事者が自由に売買する仕組み",
+          "gloss": "自由市場",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1/1",
+          "fingerprint": "d5514e20130a9cea6a303f7b2c382d06a0d7e470be0aa0dd23de7eb84bab1825",
+          "core": "c1",
+          "interpretation": "名前を付けて買い手に売り出す",
+          "gloss": "販売する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "cf22a13217c6e1ed1a56f3a6df8f979155776b76290f345cdac1bbc694aa387d",
+          "core": "c1",
+          "interpretation": "生産物が買い手に届くようにする",
+          "gloss": "流通させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/—/1",
+          "fingerprint": "f7772f754b7b30a2022414e601f66e02590605c6193b9d277f0b9b98537c75cf",
+          "core": "c1",
+          "interpretation": "市に出向いて必要な品を買う",
+          "gloss": "買い物をする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/on the market",
+          "fingerprint": "4c4518df0faa85838110f0631a2fe9ab6cd0204680e1838dc34aed91c76acd65",
+          "core": "c1",
+          "interpretation": "売り手が買い手を募っている",
+          "gloss": "売りに出ている",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in the market for",
+          "fingerprint": "86e81bc1e11870e46e019b456f14ba8e6ba37ce70ea48b630d18c17885894d1a",
+          "core": "c1",
+          "interpretation": "買い手として品物を探している",
+          "gloss": "購入を検討している",
+          "status": "verified"
+        },
+        {
+          "key": "extra/market share",
+          "fingerprint": "c6205589a51e07c12dc2596ef466191ef13bdc19858e74c1d10eab40376cf3ea",
+          "core": "c1",
+          "interpretation": "取引全体のうち自社が占める割合",
+          "gloss": "市場占有率",
+          "status": "verified"
+        },
+        {
+          "key": "extra/market as",
+          "fingerprint": "673e23e9380f7d555789b0b971cecef87ab96a910913376380858be6afd1a38e",
+          "core": "c1",
+          "interpretation": "買い手に特定の用途を打ち出す",
+          "gloss": "売り込む",
+          "status": "verified"
+        },
+        {
+          "key": "extra/bring to market",
+          "fingerprint": "29467a6d826f8a0db590738c1138fd2b54b3fe98762f7098de3ad7527f416f17",
+          "core": "c1",
+          "interpretation": "開発したものを買える状態にする",
+          "gloss": "市場に出す",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:193",
+      "headword": "build",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/build",
+        "https://www.merriam-webster.com/dictionary/build"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "積み重ねて形にする",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 byldan",
+                "meaning": "家を建てる"
+              }
+            ],
+            "meaning": "家を建てる"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "d6340c65cb4e374cef3edb5516b2c9eef545cc358748d23d2173bb5d0d99a10d",
+          "core": "c1",
+          "interpretation": "材料を組み合わせて形にする",
+          "gloss": "作る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "822707a8bd7ab397498294e2f4eebc2a2af5e3e991b275631b35f8edfd8a29bb",
+          "core": "c1",
+          "interpretation": "構造を組み上げて建物にする",
+          "gloss": "建設する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "c60423e02a3741c6af61e099f7692461bdd884b98a860b612b6169c74632df95",
+          "core": "c1",
+          "interpretation": "証拠を柱に論理を組み立てる",
+          "gloss": "主張を構築する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4/1",
+          "fingerprint": "f2e319b0d8681c27f8eec97d2dff3b9e1748730ac90ad82685aac97ba69c12a2",
+          "core": "c1",
+          "interpretation": "経験を重ねて気持ちを強める",
+          "gloss": "自信を育てる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "dd20d62a8be579edc6c24521073820d7252424b2f5498d1cb788ac5624c54fee",
+          "core": "c1",
+          "interpretation": "地面を土台に建物を造る",
+          "gloss": "建てる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2a/1",
+          "fingerprint": "3009f6fafaf6d0955393d1e2d4e4f746805dc5fc00e48f7dc33afe3768941d3d",
+          "core": "c1",
+          "interpretation": "強さが段階的に増して頂点に向かう",
+          "gloss": "盛り上がる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2b/1",
+          "fingerprint": "494f7f04035069d817ab9b327a2c1bd6ddca8b3d3a196b21ebc58a9bec8fef08",
+          "core": "c1",
+          "interpretation": "雲が重なり厚みを増す",
+          "gloss": "発達する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "aabd7c8099449abba9f213c077198d7f9b0a8812782c8d07ac73505ff55f2ca0",
+          "core": "c1",
+          "interpretation": "各部を組み合わせた全体の形",
+          "gloss": "造り",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1.especially/1",
+          "fingerprint": "b9bcf205724894b8d9631ffc52e45df03d3296451b721ea09f0a7e5cbd624bf6",
+          "core": "c1",
+          "interpretation": "骨格や筋肉が作る体の形",
+          "gloss": "体格",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "201d9bb1cac28f6ad6b8a7b620d3937226cb81bb82521376065888a9b0543d25",
+          "core": "c1",
+          "interpretation": "プログラムを組み上げた特定の版",
+          "gloss": "ビルド",
+          "status": "verified"
+        },
+        {
+          "key": "extra/build on",
+          "fingerprint": "66570205df41545f64c31d227d9a73d6b3db17b58d16cc8105ea8250d16de551",
+          "core": "c1",
+          "interpretation": "既習事項を次の段階の土台にする",
+          "gloss": "〜を踏まえる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/build up",
+          "fingerprint": "6dc476db4335d36d8d9e680ddfd9332a49bf25b403a625890bfeca5a09e682c8",
+          "core": "c1",
+          "interpretation": "少しずつ重なって量が増える",
+          "gloss": "積もる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/build something up",
+          "fingerprint": "154ff88f6b3263363500de062c040c020cab59cb90543e437a13c9fbb7f862aa",
+          "core": "c1",
+          "interpretation": "時間をかけて顧客を増やす",
+          "gloss": "築き上げる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/build into",
+          "fingerprint": "b09afdfe9edb932c02d4c7ba1a334438922c6ba3f5b2530ec7d494ce212ebaa8",
+          "core": "c1",
+          "interpretation": "全体を作る段階で要素を入れる",
+          "gloss": "組み込む",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be built for",
+          "fingerprint": "7e39403e4d825e23945810e2353205f1a54a1e2a2621f290eb84ada532e9e630",
+          "core": "c1",
+          "interpretation": "用途を想定して構造を決める",
+          "gloss": "設計する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/build from scratch",
+          "fingerprint": "1d8f1862adfc644a1eb4b2c2ef68aafc440acfda6ecaa2b35a5d6a8ebfd9929d",
+          "core": "c1",
+          "interpretation": "部品から一台を完成させる",
+          "gloss": "自作する",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

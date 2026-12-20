@@ -24,7 +24,8 @@ for(const book of ['basic','main']){
  }
  assert.deepEqual(catalog.filter(x=>x.book===book).map(x=>x.number),names.map((_,i)=>i+1));
 }
-index.core=files('data/core/main').map(path=>{
+index.core={};
+for(const book of ['main','basic'])index.core[book]=files('data/core/'+book).map(path=>{
  const {words}=JSON.parse(read(path));
  for(const w of words){stats.cores+=w.cores.length;stats.interpreted+=w.examples.filter(e=>e.gloss).length}
  return [+words[0].id.split(':')[1],path.slice(5)];

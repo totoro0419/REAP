@@ -1,0 +1,644 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:53",
+      "headword": "out",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/out",
+        "https://www.merriam-webster.com/dictionary/out"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "境の外へ",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 ut",
+                "meaning": "外に"
+              }
+            ],
+            "meaning": "中から外へ"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "表に出る",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 ut",
+                "meaning": "外へ"
+              }
+            ],
+            "meaning": "外へ"
+          },
+          "bridge": "見えない内側から、人の目に触れる側へ移る。"
+        },
+        {
+          "id": "c3",
+          "image": "残らず終わる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 ut",
+                "meaning": "外へ"
+              }
+            ],
+            "meaning": "外へ"
+          },
+          "bridge": "中身が出尽くす感覚から、動作の完了や機能の停止にも使う。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adverb/1a(1)/1",
+          "fingerprint": "503f7e0962e80d0f6462e57e21bd98c5422df82150d23a00009146d65e8cf1ef",
+          "core": "c1",
+          "interpretation": "煙が内側から外側へ抜ける",
+          "gloss": "外に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/1a(2)/1",
+          "fingerprint": "ecc8de1f0f2a1e834ebe03f9fa69f99940fda1902e002c1d4a3e96513940084e",
+          "core": "c1",
+          "interpretation": "建物を境にした外側",
+          "gloss": "屋外は",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/1b/1",
+          "fingerprint": "2ce9d4179c7ecb739fd83c635612a53f97a24c946faeaffe4e74d0f01e34bfc4",
+          "core": "c2",
+          "interpretation": "集団から一人を際立たせて選ぶ",
+          "gloss": "見分ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/1c/1",
+          "fingerprint": "f476a29b6716641b5f49f1002521fde5c9693e956126c5cb136b3c4991e05e66",
+          "core": "c1",
+          "interpretation": "陸を離れて海の方へ進む",
+          "gloss": "沖へ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/1d/1",
+          "fingerprint": "d90bca8e897358a1597c811a8d79484c3ecdb88ebac2dd05cdfbfe83bb6b5384",
+          "core": "c1",
+          "interpretation": "家の外で食事をする",
+          "gloss": "外食する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/1e/1",
+          "fingerprint": "3eb4699b398c07a4a28fa48691a7ec43b511ac1140cd6e231e96984fbfcfcf22",
+          "core": "c1",
+          "interpretation": "囲まれた地形の外へ通じる",
+          "gloss": "～から出る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2a/1",
+          "fingerprint": "10ff16eed013cb0f440eb3cdf03119104a90ed8522d3ba2bfd44c14c50be7f58",
+          "core": "c1",
+          "interpretation": "数に入れるべきものを枠から外す",
+          "gloss": "入れ忘れる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2b/1",
+          "fingerprint": "15306b246c8342b54fe6e3c473816a1ce7731cda78a421acc35c2e92a2e5d65c",
+          "core": "c1",
+          "interpretation": "手元から相手のもとへ貸し出す",
+          "gloss": "貸し出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2c/1",
+          "fingerprint": "2896f1f6d7bbdb871899140b7773873e94b014b25eb52941721f66ccab6b9cd7",
+          "core": "c1",
+          "interpretation": "競争を続けられる枠から落とす",
+          "gloss": "敗退させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2d/1",
+          "fingerprint": "6cb52a23d9b15b4e2d57ebaf1133724e668200dbcbad3a9b0485120e854254da",
+          "core": "c1",
+          "interpretation": "平常の気分を乱される",
+          "gloss": "迷惑に思う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2e/1",
+          "fingerprint": "cbd0c7d5ef57fa3a9a3d51b698f1475a40301fc273141e9a29f9760f0ce379c9",
+          "core": "c1",
+          "interpretation": "自分の所から各人へ分けて渡す",
+          "gloss": "割り振る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/3a/1",
+          "fingerprint": "a6a54000008ade69442aaa5a8952dc552a4fa6b195b707c30f59c7f61a434a68",
+          "core": "c3",
+          "interpretation": "使える分が残らなくなる",
+          "gloss": "尽きる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/3a/2",
+          "fingerprint": "1e0319f70b7141bcd7c79042c943b898cd775d16331a0ed04244771cbdc76015",
+          "core": "c3",
+          "interpretation": "息で炎をなくす",
+          "gloss": "吹き消す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/3a/3",
+          "fingerprint": "42dc4f45c12b3f1bde1bcb1b3afe17c5efeb88f2e0dd2b04eaa5ad1070c4e46a",
+          "core": "c3",
+          "interpretation": "体力を残らず使わせる",
+          "gloss": "疲れ果てさせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/3b/1",
+          "fingerprint": "d14a2d73875457d93962599dc64656865e8108aacdaf1fbea3e10504a8c39f63",
+          "core": "c3",
+          "interpretation": "言い残しがないまで話す",
+          "gloss": "とことん話し合う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/3c/1",
+          "fingerprint": "132b5157db64aed6446259814ee7dbb30ed5d210386eb4979fbeeafc8baaa2e4",
+          "core": "c1",
+          "interpretation": "縮めていた体を外へ広げる",
+          "gloss": "体を伸ばす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/4a/1",
+          "fingerprint": "be94fbabdfd7f88fe3d65d723fc4269dfb41a352f13ef698f5b890303ab07b86",
+          "core": "c2",
+          "interpretation": "物陰から急に姿を見せる",
+          "gloss": "飛び出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/4b/1",
+          "fingerprint": "c323cc5ece92934cb5705fb979e30a633fd563d06326c88ab3438000e061d5c3",
+          "core": "c2",
+          "interpretation": "周囲に届くよう声を外に出す",
+          "gloss": "大声で言う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/4c/1",
+          "fingerprint": "00c3e981fc5cefbb2362261d8b18884adac44254d1941c279369b657103dfcc3",
+          "core": "c2",
+          "interpretation": "作品が一般の人の手に届くようになる",
+          "gloss": "発売される",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/5a/1",
+          "fingerprint": "9328730037bfbb64d6f80734624ac92d66616e3df2c4ade26ffafa271bc9ea2c",
+          "core": "c3",
+          "interpretation": "区切られた期間が終わる",
+          "gloss": "週が終わる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/5b/1",
+          "fingerprint": "b3242e88718d6e29010c4429d3a4e2dac11f4706c8ad2134ff5515c873573283",
+          "core": "c3",
+          "interpretation": "一時的に意識の働きが止まる",
+          "gloss": "気を失っている",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/5c/1",
+          "fingerprint": "52097e291cc9e7d78fb5664f5f2ac443bd795e17836cd3544676d9eeb8237eb8",
+          "core": "c3",
+          "interpretation": "機器が働かない状態にある",
+          "gloss": "不通だ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/5d/1",
+          "fingerprint": "29fdc452e428816818165411175e3c801da1b7adbc46e755d2ebfeafcb12812b",
+          "core": "c1",
+          "interpretation": "打つ機会を失って退く",
+          "gloss": "三振する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/6/1",
+          "fingerprint": "1f68c9e386230ce936c88b44c02d2dfc8170f16097786337a5c48c0ac73e12aa",
+          "core": "c3",
+          "interpretation": "自分の通信をここで終える",
+          "gloss": "交信終了",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1/1",
+          "fingerprint": "ee2f4abc5c975a0ee8987cf180b866dff9248bc85c2aea2f4cead2c09ad4166d",
+          "core": "c2",
+          "interpretation": "隠されていた人物の正体を公にする",
+          "gloss": "正体を明かす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1.especially/1",
+          "fingerprint": "e8652999835b2d32dbee569f3bd2d8d283795f4be977f59025493ac792e33fac",
+          "core": "c2",
+          "interpretation": "本人が公にしていない性的指向を暴く",
+          "gloss": "アウティングする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/2/1",
+          "fingerprint": "56ab1794487a5f1d4a657f35d4ccdb065fd5c7ac7979b328b3de560cfb805883",
+          "core": "c2",
+          "interpretation": "伏せられた事実が明るみに出る",
+          "gloss": "露見する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3/1",
+          "fingerprint": "c0e573778cc8c1ff207b9fa8d6954a3f7c3d21a3e090044f1aaafb47bec814a8",
+          "core": "c1",
+          "interpretation": "役職にある人をその座から外す",
+          "gloss": "追放する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/preposition/—/1",
+          "fingerprint": "ba1bd58c4a65d225cccae954e1b540df76dd13bcde185b2dc4fca1d74e05b86f",
+          "core": "c1",
+          "interpretation": "窓を境にして外へ突き出す",
+          "gloss": "～の外へ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/1a/1",
+          "fingerprint": "2a624453b28679040c34f53782b50ced413b8f05ea4178fc509d1f3a5b233ab5",
+          "core": "c1",
+          "interpretation": "囲いの外側に位置する",
+          "gloss": "外側の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/1b/1",
+          "fingerprint": "eb0c3c1f4388681c2e6ce6ed0a8cff417cde9e04fd56c81dd0ef7c03914cc759",
+          "core": "c1",
+          "interpretation": "競技の境界線を越えている",
+          "gloss": "アウトだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/2/1",
+          "fingerprint": "ce3062dd24973d02c7fbfa6512ddd8b3d79e712bbb8ec404bb94681607a46c58",
+          "core": "c1",
+          "interpretation": "中心となる地域から離れた",
+          "gloss": "離れた所の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/3/1",
+          "fingerprint": "611663b0f90d82ef700586269412dad4efccfaf07e97706ae312f730d56393d6",
+          "core": "c1",
+          "interpretation": "政権の座から外れている",
+          "gloss": "下野している",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/4/1",
+          "fingerprint": "211f1a5f70ca69ac7b7e08829bdd92f8ce88b8bc46d77455d7f5bb46a816f9b8",
+          "core": "c1",
+          "interpretation": "普段いる場所を離れている",
+          "gloss": "外出中だ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/5/1",
+          "fingerprint": "70ee9140e416685879c841ffcf686f801b8989edecf0de7dbae55896e4c2ea75",
+          "core": "c1",
+          "interpretation": "走者として残る資格を失う",
+          "gloss": "アウトになる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/6/1",
+          "fingerprint": "85c53ece31c375c1afac23504c3e6f90722e819a70ed62fe42097046ed884504",
+          "core": "c1",
+          "interpretation": "これから外部へ送る分の",
+          "gloss": "発送用の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/7/1",
+          "fingerprint": "45f9af95df6f98df7b4baae3cd13b3a0df478805d77cf2a811ba24ffa1dfc409",
+          "core": "c1",
+          "interpretation": "今の流行の範囲から外れている",
+          "gloss": "流行遅れだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/8/1",
+          "fingerprint": "93baaea46a0d205cd2dc3b2af430560cf626166db81dea7dc67f841b159803d7",
+          "core": "c1",
+          "interpretation": "選べる候補の枠から外れる",
+          "gloss": "無理だ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/9/1",
+          "fingerprint": "5856193c976e242ceb689f13f1c149bded960a8ac148ee6f18de499fad4a5032",
+          "core": "c1",
+          "interpretation": "目的の達成に向けて行動している",
+          "gloss": "～しようとしている",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/10/1",
+          "fingerprint": "9162acd4e0e7dd2c6ea34e6d5ad68ab86888df5086c40cba9f4fe819cfdae4a7",
+          "core": "c1",
+          "interpretation": "活動の場に出た一回の機会",
+          "gloss": "初戦",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/11/1",
+          "fingerprint": "7ea860e8fdfe34212028f9ca93bf3db44b6123564f86563e8ca196dcc0906798",
+          "core": "c2",
+          "interpretation": "自身の性的指向を相手に明かしている",
+          "gloss": "公表している",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/noun/1/1",
+          "fingerprint": "19f408cb5e92cf160efa84b4bd314d2d40ac45ca723a21006aad4cb18f950485",
+          "core": "c1",
+          "interpretation": "裏返した時に外に見える面",
+          "gloss": "外側",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/noun/2/1",
+          "fingerprint": "7372b893f8bcfbec1c74f80daacea5a369a7de25fae6cca59b1fe2444b1bf016",
+          "core": "c1",
+          "interpretation": "政権の外にいる人々",
+          "gloss": "野党側",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/noun/3a/1",
+          "fingerprint": "3ba499fbd11dcd5ede75fa60ff598ae56507fa1f9eb710b5232d5d74e4852cb1",
+          "core": "c1",
+          "interpretation": "競技から打者や走者を一人退けること",
+          "gloss": "アウト",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/noun/3b/1",
+          "fingerprint": "bcfc5535d9a971ecd0d83bfed9811899065ebaf94a0908c4b896637fab78865e",
+          "core": "c1",
+          "interpretation": "簡単に打ち取れる相手",
+          "gloss": "打ち取りやすい打者",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/noun/4/1",
+          "fingerprint": "422a0d387462d6b565fa8ba0818778089f902fbb6d3bfd39fb25957896da9bca",
+          "core": "c1",
+          "interpretation": "困った状況から外へ出る手段",
+          "gloss": "逃げ道",
+          "status": "verified"
+        },
+        {
+          "key": "mw/6/prefix/—/1",
+          "fingerprint": "f13662bf41956d43ae50917e38011d0b633cf99ed709e3acb8b2b1060f62b2d9",
+          "core": "c1",
+          "interpretation": "比較対象の水準を越えて先に出る",
+          "gloss": "性能で上回る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/out of 数量",
+          "fingerprint": "e6f76ea272f8a3a4f79e2d07dc49a1f52e3b1f54188aa77d00062729852e01e3",
+          "core": "c1",
+          "interpretation": "全体から該当する数を取り出す",
+          "gloss": "～のうち",
+          "status": "verified"
+        },
+        {
+          "key": "extra/out of 動機",
+          "fingerprint": "ea037a5176fbf5e6463cd76419b11f01ee8d2c8a82554b7875bc54fea1e02f05",
+          "core": "c1",
+          "interpretation": "行動が生まれた感情を起点にする",
+          "gloss": "～心から",
+          "status": "verified"
+        },
+        {
+          "key": "extra/out of 不足",
+          "fingerprint": "8be453d38335db23a46b1cdc1bd5abbe750363fd9fe6687d9195082f2bb0f189",
+          "core": "c3",
+          "interpretation": "使える在庫がなくなっている",
+          "gloss": "～を切らしている",
+          "status": "verified"
+        },
+        {
+          "key": "extra/out of reach",
+          "fingerprint": "c1287e7acf1cd6b5eeabe71ef05056f26dd20deeca15be6a4d42d963c81a135f",
+          "core": "c1",
+          "interpretation": "手が届く範囲の少し外にある",
+          "gloss": "手が届かない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/out of order",
+          "fingerprint": "57d72702013e296c9e55c26833d80ecdf5a56933834c4f2bf421467d7276a810",
+          "core": "c1",
+          "interpretation": "正常に動く状態から外れている",
+          "gloss": "故障中だ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/out of the question",
+          "fingerprint": "648a48eda647dd687125fe6c0ba6e1988773c12e782f063b74ac9466e6ba269b",
+          "core": "c1",
+          "interpretation": "検討の対象にさえ入らない",
+          "gloss": "論外だ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/out of place",
+          "fingerprint": "cc9b51a44d257e8840f78d5f1857271e434d4f82a9d4e10cbca6783cb8c3dfe9",
+          "core": "c1",
+          "interpretation": "その場に合う範囲から外れた気がする",
+          "gloss": "場違いだ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/out of the blue",
+          "fingerprint": "49832622585a21d4d93136382e594d249916b3813ad17a3b7d40fb88c8ee9f69",
+          "core": "c1",
+          "interpretation": "前触れもなく突然現れる",
+          "gloss": "突然",
+          "status": "verified"
+        },
+        {
+          "key": "extra/find out",
+          "fingerprint": "15986983411ebfcd83e5de55e04172c4b741382a22435e2e7354544abe4eb433",
+          "core": "c2",
+          "interpretation": "隠れていた答えを突き止める",
+          "gloss": "知る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/figure out",
+          "fingerprint": "a5c3b915bac69d83b2872346dbac31de8a4a8e21395ff2e55c7d3c13e90b92e4",
+          "core": "c2",
+          "interpretation": "考えて不明な点を明らかにする",
+          "gloss": "解き明かす",
+          "status": "verified"
+        },
+        {
+          "key": "extra/work out 解決",
+          "fingerprint": "2d1f14d543dc8125a4c86ea4cae6c3bd1e75786460e087b37ceda0fe2c613c44",
+          "core": "c2",
+          "interpretation": "工夫して解決策を生み出す",
+          "gloss": "考え出す",
+          "status": "verified"
+        },
+        {
+          "key": "extra/work out 結果",
+          "fingerprint": "cb6d16fb71753698c00ddd2042bcbd8e689f178b6d25aa5d73bf6b36e87ac60e",
+          "core": "c3",
+          "interpretation": "経過の末に結果が出る",
+          "gloss": "うまくいく",
+          "status": "verified"
+        },
+        {
+          "key": "extra/work out 運動",
+          "fingerprint": "1fbc19acb259332e7d4fad4a855250b514ae8f516c70e4e7c2f5a954a5b417b0",
+          "core": "c3",
+          "interpretation": "運動に取り組んで体を鍛える",
+          "gloss": "トレーニングする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/turn out to be",
+          "fingerprint": "d78c076e88317801b50a35df0a4d4ebee952e6b2958e5863f7902ea9a9531a1c",
+          "core": "c2",
+          "interpretation": "最後に本当の姿が明らかになる",
+          "gloss": "～とわかる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/point out",
+          "fingerprint": "ebf134dc7aea43748751be956cc5a591ac08289917eb34f27776413d79319039",
+          "core": "c2",
+          "interpretation": "見落とされた点に注意を向ける",
+          "gloss": "指摘する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/carry out",
+          "fingerprint": "cf779462cc68306e602ab48de082a049aa23f3aa423fce8f8e9a829e799173dc",
+          "core": "c3",
+          "interpretation": "計画を最後まで実行に移す",
+          "gloss": "実施する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/rule out",
+          "fingerprint": "e358bd4e18b477b1ef11f5e17c02a6abd3bf17c1d344f69c13483c13c021c034",
+          "core": "c1",
+          "interpretation": "候補の枠から除く",
+          "gloss": "除外する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/stand out",
+          "fingerprint": "a57bdc2a5554ce539c4bfe1831ad16d388eafe6f9786f994cc6208fb44f5850a",
+          "core": "c2",
+          "interpretation": "周囲から浮き出て見える",
+          "gloss": "目立つ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/look out for",
+          "fingerprint": "d1508afaa6fb86650560bcc4e14b5b505a0811e305b47a279e081ca1e761201a",
+          "core": "c1",
+          "interpretation": "外へ注意を向けて危険に備える",
+          "gloss": "気をつける",
+          "status": "verified"
+        },
+        {
+          "key": "extra/break out",
+          "fingerprint": "75cb5883565ed9e08b7c35eadcdc8ccb2608fc4959fc404b5adc21b702a9f409",
+          "core": "c2",
+          "interpretation": "突然それまでなかった事態が起こる",
+          "gloss": "発生する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/put out",
+          "fingerprint": "d161013baba502517749e5731a9aa9cdb3c299a49be66b404556bd8de9a7d9a1",
+          "core": "c3",
+          "interpretation": "燃えている状態を終わらせる",
+          "gloss": "消火する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/run out of",
+          "fingerprint": "f10f829ce5bdca4b677b3056b2236cfe291f4c3ed9979a587fdff2bd04706a52",
+          "core": "c3",
+          "interpretation": "残された時間を使い切る",
+          "gloss": "時間切れになる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/sort out",
+          "fingerprint": "0868b72ebc0e36b0e188a9161a45d01102ae8014210fc9e8c7c44913cba775c7",
+          "core": "c3",
+          "interpretation": "もつれを解いて正常な状態にする",
+          "gloss": "解決する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/hand out",
+          "fingerprint": "cb89f832f952892adca0b6dd536aef9fccb8608caa81df11712ae2b2c304f19f",
+          "core": "c1",
+          "interpretation": "手元から一人ずつに渡す",
+          "gloss": "配る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/miss out on",
+          "fingerprint": "80810cee7fde77a1ff6353aee2d5559f83e95948144f5902b81691fd9d77077b",
+          "core": "c1",
+          "interpretation": "機会に加われず外に残る",
+          "gloss": "参加し損なう",
+          "status": "verified"
+        },
+        {
+          "key": "extra/drop out of",
+          "fingerprint": "8e7e674eb10d77b35a05dd0499e5a663fa5d09aa6ebf2a3510bb4cac5011c80c",
+          "core": "c1",
+          "interpretation": "所属していた枠から途中で離れる",
+          "gloss": "履修をやめる",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}
