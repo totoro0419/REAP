@@ -1,0 +1,983 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:98",
+      "headword": "through",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/through",
+        "https://www.merriam-webster.com/dictionary/through"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "中を通って向こうへ",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 þurh",
+                "meaning": "通り抜けて"
+              }
+            ],
+            "meaning": "一方の端から他方の端へ"
+          },
+          "bridge": "通り道なら手段、通り切ることに注目すれば完了を示す。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/preposition/1a(1)/1",
+          "fingerprint": "3f84e5bb51b5417aa828dddaed5a97f05c7ddb4b589778c4ce81789c2c4aff74",
+          "core": "c1",
+          "interpretation": "障害物を突き抜けて反対へ",
+          "gloss": "～を貫いて",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/1a(2)/1",
+          "fingerprint": "4d96d4d0c3248ad97c545ba29f7cc6a97fc6a7aa8cab5301301e2e7b2da68603",
+          "core": "c1",
+          "interpretation": "開口部を通路として使う",
+          "gloss": "～を通って",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/1a(3)/1",
+          "fingerprint": "60602cab052d64ed342c0330b361e8aac89a62f2320b59fa1b8f3652b337d79d",
+          "core": "c1",
+          "interpretation": "光が通る物を間に置く",
+          "gloss": "～越しに",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/1a(4)/1",
+          "fingerprint": "de786b5355f6d173daf5b435f3bb709170f2d5ae9277581ce054eab19ab06612",
+          "core": "c1",
+          "interpretation": "内部を端から端へつなぐ",
+          "gloss": "～を貫く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/1a(5)/1",
+          "fingerprint": "5684ebdefacd563da0d04f8e08e2c557ba6904fd99e94e507d48bf81e0252aa7",
+          "core": "c1",
+          "interpretation": "途中の地点に止まらず抜ける",
+          "gloss": "通過する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/1b/1",
+          "fingerprint": "e5add20759241896270f920abcba4064b9e634ee32e810d87d1e764d49438254",
+          "core": "c1",
+          "interpretation": "審査の段階を順に経る",
+          "gloss": "～を経て",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/2a/1",
+          "fingerprint": "d63bbcbf13dc2cc02cfdd9bda759bd17ca3e088e06469f69a14899a568c87b99",
+          "core": "c1",
+          "interpretation": "人を結びつけた経路を示す",
+          "gloss": "～を通じて",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/2b/1",
+          "fingerprint": "8f5c6f9c42cb1db968738c639a9bcfd38be4180cab2c49198ca267a79f3452ec",
+          "core": "c1",
+          "interpretation": "結果に至った原因を示す",
+          "gloss": "～のせいで",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/2c/1",
+          "fingerprint": "9918a5136d478eeef9adde0c06dc6e2968dd175c54badb9632533f5c55139c65",
+          "core": "c1",
+          "interpretation": "血縁をたどる道筋",
+          "gloss": "～を通して",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/3a/1",
+          "fingerprint": "2e78d48792d3b2405023e791a26c400e3313ee5cb29bbe69e866c840a67dce44",
+          "core": "c1",
+          "interpretation": "地域の内部を広く行き渡る",
+          "gloss": "～中に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/3b/1",
+          "fingerprint": "cdb50414f7a0f2901832c27a1883d6650fae1534b43bb32be8c193d28da040a6",
+          "core": "c1",
+          "interpretation": "場所の内部を進んで回る",
+          "gloss": "～の中を",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/3c/1",
+          "fingerprint": "ddfd54cffb0b2a4388baa355ed56f849b2e87de00e722c653415272474e92660",
+          "core": "c1",
+          "interpretation": "人に苦しい過程を通らせる",
+          "gloss": "～を経験させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/4a/1",
+          "fingerprint": "84dfba772fb2d6db7df11a16fdf9d520f387c63687495563178f93ef538f7e94",
+          "core": "c1",
+          "interpretation": "在学期間の始めから終わりまで",
+          "gloss": "～の間ずっと",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/4b/1",
+          "fingerprint": "804c369804b2efd4618b3c748254208749f723271d575c83c55db071263b0253",
+          "core": "c1",
+          "interpretation": "途中の出来事で眠りが途切れない",
+          "gloss": "～の間眠り続ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/4c/1",
+          "fingerprint": "02ff06e15c55e0dc1c4298fbfb142d585ca5a338c5f51ecad1d6933090a89b22",
+          "core": "c1",
+          "interpretation": "最後の曜日も範囲内に含める",
+          "gloss": "～まで含めて",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/5a/1",
+          "fingerprint": "791cc172deea5e335a27126d32e97d24464157ddd797311bc018313d486d04d7",
+          "core": "c1",
+          "interpretation": "作業を最後まで処理し切る",
+          "gloss": "片づける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/5a/2",
+          "fingerprint": "9d32661fadd63886a18130762a945c8d49b693d4069e09e53c2e0ead2d17d705",
+          "core": "c1",
+          "interpretation": "一箱の中身を最後まで消費する",
+          "gloss": "使い切る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/5a/3",
+          "fingerprint": "347872d53c56f693338e9dcc21988040edabaf5321d3898092483da74529f130",
+          "core": "c1",
+          "interpretation": "難しい段階を最後まで抜ける",
+          "gloss": "突破する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/5b/1",
+          "fingerprint": "b9c28302e163e66715f20f1585f9ffcfb4cd31aa69236d176df7e13c791e2251",
+          "core": "c1",
+          "interpretation": "審議の関門を越えさせる",
+          "gloss": "通過させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/1/1",
+          "fingerprint": "333789e8efc5013738912290030410d4fa782651397565d593e82754a4d8bdb6",
+          "core": "c1",
+          "interpretation": "狭い入口の反対側に出る",
+          "gloss": "通り抜ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/2a/1",
+          "fingerprint": "126c5b3a25366f60e1d3757bb86db4480d32ef2ba21dcaa780d4273e5c1b17cb",
+          "core": "c1",
+          "interpretation": "途中で止めず終点まで演奏する",
+          "gloss": "通して",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/2b/1",
+          "fingerprint": "4c612e8a3f4f777b4d3d972fa890f76ed8153407c5b580e87d0c4cbde110f369",
+          "core": "c1",
+          "interpretation": "着手したことを最後まで進める",
+          "gloss": "やり通す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/3/1",
+          "fingerprint": "83c3c208bf62a0a9f217183868bb7eaaffcd7e9dadb21091b3972e6979c3d0c1",
+          "core": "c1",
+          "interpretation": "表から裏まで水が染みる",
+          "gloss": "芯まで",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/4/1",
+          "fingerprint": "2586a11ec4d104a1bebf2403255c7f3019f8e63642573ac7047bb6d0baf4dd9d",
+          "core": "c1",
+          "interpretation": "覆いを破って外に出る",
+          "gloss": "差し込む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/1a/1",
+          "fingerprint": "9d2a66407c4ecf2b04cd47b5c26b48933c8a86820bbf0fb2085688784c9b38d6",
+          "core": "c1",
+          "interpretation": "対象を使う作業を終えている",
+          "gloss": "済んで",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/1b/1",
+          "fingerprint": "15b8d3167ed4c3ff4410e7c630001bc82fa93ea712e4fa3dc35629052ce6282a",
+          "core": "c1",
+          "interpretation": "続けてきた道の終点にいる",
+          "gloss": "もう終わりで",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/1c/1",
+          "fingerprint": "633ff511090d06bda8b6cb44d74a69438829a4b19d5dbb01188abbbd8ccc28ea",
+          "core": "c1",
+          "interpretation": "二人の関係が終点に達した",
+          "gloss": "別れて",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/2a/1",
+          "fingerprint": "4a2fe16b20911b7be6f87642eefcfa3fa5687f8b581f087bbf114562dd3759c8",
+          "core": "c1",
+          "interpretation": "先へ抜けられる構造の",
+          "gloss": "通り抜けできる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/2b/1",
+          "fingerprint": "ca536afb05a34241a57d300ad29e4d8cd9c8aaf076ec5299c64cac57c324c7f9",
+          "core": "c1",
+          "interpretation": "板の両面を貫いている",
+          "gloss": "貫通した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/3a/1",
+          "fingerprint": "23ebeb3302cf4341299f4e8988bdd4c7203bfc6ed0cafc155878c57d26772a6c",
+          "core": "c1",
+          "interpretation": "土地を目的地とせず抜けていく",
+          "gloss": "通過する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/3b(1)/1",
+          "fingerprint": "83846780f52a1b7e3522ff7af560b06687d725c9c9424ed3984019916d4e7567",
+          "core": "c1",
+          "interpretation": "途中で乗り換えずそのまま着く",
+          "gloss": "直通の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/3b(2)/1",
+          "fingerprint": "ef4aa440c196a9696965ed9d86fdf9ba59e12712857d44153460d37576d06e30",
+          "core": "c1",
+          "interpretation": "別区間も一枚で通せる",
+          "gloss": "通しの",
+          "status": "verified"
+        },
+        {
+          "key": "extra/through doing",
+          "fingerprint": "eb3fced5a20babccd91cf41ee97632b9ce6890d5035192cb6a29ea699b8ea6a9",
+          "core": "c1",
+          "interpretation": "経験が学びに至る経路になる",
+          "gloss": "～を通じて",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be through doing",
+          "fingerprint": "ed40f585b6e11abf4cabddd1918f41c3fd8908cda0e01b45f40a8de41a8f3ba5",
+          "core": "c1",
+          "interpretation": "使用する時間の終わりに達する",
+          "gloss": "使い終える",
+          "status": "verified"
+        },
+        {
+          "key": "extra/put A through 電話",
+          "fingerprint": "ca5a5a0cc647d3967cb3c2dac4db22d3085024f3ddc307456d42eae8bdf865ce",
+          "core": "c1",
+          "interpretation": "電話の経路を相手まで通す",
+          "gloss": "つなぐ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/look through",
+          "fingerprint": "e322b83cca5b90f3c582761a515b55cf315dde0a02865bae5653cbda081bfe73",
+          "core": "c1",
+          "interpretation": "探すため全体に目を通す",
+          "gloss": "一通り見る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/pull through",
+          "fingerprint": "b39892482767e2bce7bb919350193a1f86baccd7736f8ee47c553c6a585337c6",
+          "core": "c1",
+          "interpretation": "危ない時期を抜け生き残る",
+          "gloss": "持ちこたえる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/fall through",
+          "fingerprint": "3ab44f9f905de96a54112621dbd17ed322d31c052775871d5ed8dc2da799e786",
+          "core": "c1",
+          "interpretation": "予定が実現しないまま崩れる",
+          "gloss": "流れる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/go through with",
+          "fingerprint": "1f7a34c7264509aef8e3d8adbf9fd50fc0d8274faeed3c2f22877782bf8e14ba",
+          "core": "c1",
+          "interpretation": "ためらいを越えて最後まで実行する",
+          "gloss": "やり遂げる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/through and through",
+          "fingerprint": "6687c29f0ff8f5819d281b65337cc22b86e1e005a8ffd01070e959ef78968758",
+          "core": "c1",
+          "interpretation": "どこをとっても同じ性質が貫く",
+          "gloss": "根っからの",
+          "status": "verified"
+        },
+        {
+          "key": "extra/through thick and thin",
+          "fingerprint": "73d865aa6e6c843b288cecae46cb8930a8524e8cef14253cfd913f8ec4142f35",
+          "core": "c1",
+          "interpretation": "どんな境遇も共に通り抜ける",
+          "gloss": "どんなときも",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:99",
+      "headword": "down",
+      "status": "verified",
+      "sources": [
+        "https://www.cambridge.org/core/books/abs/outcomes-in-neurodevelopmental-and-genetic-disorders/down-syndrome/11D24A0126CB4184DDE6BD530231281A",
+        "https://en.wiktionary.org/wiki/down",
+        "https://www.etymonline.com/word/down",
+        "https://www.merriam-webster.com/dictionary/down"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "高い所から低い所へ",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 of",
+                "meaning": "～から"
+              },
+              {
+                "form": "dūne",
+                "meaning": "丘（dūnの与格）"
+              }
+            ],
+            "meaning": "丘から下へ"
+          },
+          "bridge": "位置の低下は量や勢いの低下にも、道を下る動きは時間の進行にも広がる。"
+        },
+        {
+          "id": "c2",
+          "image": "決まった所に収める",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 of dūne",
+                "meaning": "丘から下へ"
+              }
+            ],
+            "meaning": "下の位置へ"
+          },
+          "bridge": "物を下ろして置く感覚から、記録や結果が定まった状態へ。"
+        },
+        {
+          "id": "c3",
+          "image": "なだらかな丘",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 dūn",
+                "meaning": "丘"
+              }
+            ],
+            "meaning": "丘陵"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c4",
+          "image": "柔らかな細い毛",
+          "origin": {
+            "parts": [
+              {
+                "form": "古ノルド語 dúnn",
+                "meaning": "綿毛"
+              }
+            ],
+            "meaning": "鳥の柔らかな羽毛"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c5",
+          "image": "人名のダウン",
+          "origin": {
+            "parts": [
+              {
+                "form": "John Langdon Down",
+                "meaning": "英国の医師"
+              }
+            ],
+            "meaning": "この症候群を記述した医師の姓"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c6",
+          "image": "仲間として受け入れる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 of dūne",
+                "meaning": "丘から下へ"
+              }
+            ],
+            "meaning": "下へ"
+          },
+          "bridge": "好意や賛同を示す口語用法は上下の方向と分けて捉える。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adverb/1a(1)/1",
+          "fingerprint": "fe0be35239bb393bf2ebf70421c5a8b8fe828022a693dd64777669d22c5ec8f8",
+          "core": "c1",
+          "interpretation": "高い位置から地面へ",
+          "gloss": "下に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/1a(2)/1",
+          "fingerprint": "9a190df87d2dd86ce223c413733491b01829209818f1c75904108f2d79bb238d",
+          "core": "c1",
+          "interpretation": "体の位置を低くして寝かせる",
+          "gloss": "横になる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/1a(3)/1",
+          "fingerprint": "0b5d33ae58f12a272e09044695c12c6539c439cb0c924e1a89058ba9585b8a06",
+          "core": "c1",
+          "interpretation": "立っていた物が地面に伏す",
+          "gloss": "倒れる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/1b/1",
+          "fingerprint": "3e30cc4fe59326c9036ab08a66aea66afba921f79220aa906cc9f32fe3a8c430",
+          "core": "c2",
+          "interpretation": "代金の一部を先に納める",
+          "gloss": "頭金として",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/1c/1",
+          "fingerprint": "f80203b8d291dc30744a876921d774e001ef60ba70bfdea987f74544d44a5ca2",
+          "core": "c2",
+          "interpretation": "文字を紙に残して固定する",
+          "gloss": "書き留める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2a/1",
+          "fingerprint": "1f602cd8275ae61a56bff9812b7a6400747a6972ae731708af1b83fd26cdf620",
+          "core": "c1",
+          "interpretation": "地図で下に当たる南へ",
+          "gloss": "南下して",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2b/1",
+          "fingerprint": "3583a3df6e535c2d2efcfe9aeb57582cfd32d0078e975fd909574f9ac0c0d980",
+          "core": "c1",
+          "interpretation": "道を先の目的地へ進む",
+          "gloss": "～まで",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2c/1",
+          "fingerprint": "db613f68d3c7255a0c091dbecba111dc97d5944cb4c5f92a050d6304c2347008",
+          "core": "c1",
+          "interpretation": "口からのどの奥へ下ろす",
+          "gloss": "飲み込む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/3/1",
+          "fingerprint": "b8dfbb154bf9feab1ccb5f1a293ff1b58e4e71f7431431426962ae14948e61bb",
+          "core": "c1",
+          "interpretation": "音量の目盛りを小さくする",
+          "gloss": "音を下げる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/4/1",
+          "fingerprint": "0dcfd5810a4f5fecfc42b2e3f40017b3ae6ab70b1911aea53e5c2c12d9d45890",
+          "core": "c1",
+          "interpretation": "順位の低い位置へ移る",
+          "gloss": "順位を落とす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/5a/1",
+          "fingerprint": "6977aa2cda25097ee8be91759aed003acdb466f3059686efcb9d3ea2a9730813",
+          "core": "c1",
+          "interpretation": "消耗が重なって体力が落ちる",
+          "gloss": "衰弱させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/5b/1",
+          "fingerprint": "c26094795b236be27b5d50425f5951d22e514595a1e608bfcbab2e2744998a53",
+          "core": "c1",
+          "interpretation": "大枠から細部まで降りていく",
+          "gloss": "～に至るまで",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/6/1",
+          "fingerprint": "344278f87fb498a6b43d53b8b13121afeb6166990ddb55086346adc97e8d13e5",
+          "core": "c1",
+          "interpretation": "上の世代から次の世代へ",
+          "gloss": "代々",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/7/1",
+          "fingerprint": "3e1445b6b27ee3e0ce4d1cb2219f50c1a74c4fe35ffb674a5c77da4e6204dc9a",
+          "core": "c1",
+          "interpretation": "進行の速さを低く抑える",
+          "gloss": "減速させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/8/1",
+          "fingerprint": "45e34c25dbf44c7e97805a7bc399a74bf1991f6a5abaa4230add3a55624099ae",
+          "core": "c1",
+          "interpretation": "元の分量より少なくする",
+          "gloss": "短くする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/9/1",
+          "fingerprint": "a6e37d4f4fbb903c55e0df53b28da82db2d883f44ec3cbb117050661debc1570",
+          "core": "c1",
+          "interpretation": "票で案を退ける",
+          "gloss": "否決する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/preposition/—/1",
+          "fingerprint": "4c2d8ec3606054317349043f45072bdfa3d246390dd68416966bf2b62bf559cb",
+          "core": "c1",
+          "interpretation": "斜面を高い方から低い方へ",
+          "gloss": "～を下って",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/preposition/—/2",
+          "fingerprint": "80851aa72827349b08bd16eb6dbcb7b104d6db74b4d1889bd47f0b2cfad415c6",
+          "core": "c1",
+          "interpretation": "道に沿って少し先へ",
+          "gloss": "～を進んで",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/preposition/—/3",
+          "fingerprint": "ca2a4ea73219674776576a22440306a67b7b4ea3a1070dff3dc19f659ce84228",
+          "core": "c1",
+          "interpretation": "世紀を時間の流れに沿ってたどる",
+          "gloss": "～にわたって",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/1a/1",
+          "fingerprint": "85c7e25bc49644f9474250e95082dc7b7b1c4957bcf7b44dcfe572943bec2fae",
+          "core": "c1",
+          "interpretation": "高い位置から地面に落とす",
+          "gloss": "倒す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/1b/1",
+          "fingerprint": "2a8bcd960e2daf0f17022f1f221aab5703089757405e165911e4617a7f65e202",
+          "core": "c1",
+          "interpretation": "のどの下へ一気に流し込む",
+          "gloss": "飲み干す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/3/1",
+          "fingerprint": "d0fe8ecfeb1dfe14b49b0e50f2a1181d7864ad5be519f77f3ee9d4f9ed36d30b",
+          "core": "c1",
+          "interpretation": "勝負で相手を倒す",
+          "gloss": "破る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vi/—/1",
+          "fingerprint": "704bdc62a06d2f38719f4fe9a1556ffb0e7f2a1774e8e6ff7728fd00c7177745",
+          "core": "c1",
+          "interpretation": "太陽が地平線の下へ移る",
+          "gloss": "沈む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/1a(1)/1",
+          "fingerprint": "878fb19ff6a874266471c0100ee49cd59520a6e3b44c25524d1802c8cf21aa75",
+          "core": "c1",
+          "interpretation": "高い位置から下ろした状態",
+          "gloss": "下りている",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/1a(1)/2",
+          "fingerprint": "ec187d2757d7ec46553cc1c86ff48fb3a9defb94f661dc188c3e2c6f7ecde166",
+          "core": "c1",
+          "interpretation": "地面に倒れた状態の",
+          "gloss": "倒れた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/1a(2)/1",
+          "fingerprint": "d9cfba8202663f3bd2411cc93cc7c93837752c4bd659764e938f2f57c032175d",
+          "core": "c1",
+          "interpretation": "低い階へ人を運ぶ",
+          "gloss": "下りの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/1b/1",
+          "fingerprint": "4dfb2e6917c0cbc5dcda78188def1bcb845ebfed4b6920f6e4e5ec2ab4253e82",
+          "core": "c1",
+          "interpretation": "価格が前より低い",
+          "gloss": "下がって",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/1d/1",
+          "fingerprint": "c06f65a6534d6e5f3380e892db8aaa39563f5c26e5dd6f7df6ae392e111c4880",
+          "core": "c1",
+          "interpretation": "得点が相手を下回って",
+          "gloss": "負けて",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/1e/1",
+          "fingerprint": "76dc46226dd4095bd6694235ae58a847324f80c02507e11da737156549412cfb",
+          "core": "c1",
+          "interpretation": "打者がすでに打ち取られて",
+          "gloss": "アウトで",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/2a/1",
+          "fingerprint": "aaca30878b4645a6c992b59421f3bb82f604da0b7651a975ea75cafd92a64ea1",
+          "core": "c1",
+          "interpretation": "業績が平年を下回る",
+          "gloss": "不調の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/2b/1",
+          "fingerprint": "57e2a50df8bbb6e4372188947de5b0996f25e8722ea381f4e0c974234a6b9150",
+          "core": "c1",
+          "interpretation": "稼働が止まり機能しない",
+          "gloss": "停止して",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/2c/1",
+          "fingerprint": "9059ff81f1fc7f29e68cc61c3118fcdfe8e70ef267067d9030a85c868df18f0d",
+          "core": "c1",
+          "interpretation": "気分が低い所に沈む",
+          "gloss": "落ち込んで",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/2c.also/1",
+          "fingerprint": "c5fab2082ff61a12cbb266ecc30b47ab0063876d89fdc88f8341e680cad08e62",
+          "core": "c1",
+          "interpretation": "見た人の気持ちを沈ませる",
+          "gloss": "暗い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/2d/1",
+          "fingerprint": "dc03e435c42c3dc00d16921849c5c07ede3e19383edc455072377e9e379aff21",
+          "core": "c1",
+          "interpretation": "病気で起き上がれない",
+          "gloss": "寝込んで",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/3/1",
+          "fingerprint": "276397989f8dfa24e57bdbb4ed3323cf1903e3437e8f9e1d23b7c811d841b716",
+          "core": "c2",
+          "interpretation": "済んだ分を数に入れる",
+          "gloss": "終わって",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/4/1",
+          "fingerprint": "214dca37fa5e5dd4433a659109b0ef7c0a6093375a7b92b8e2a3eff2ba4a4e2f",
+          "core": "c2",
+          "interpretation": "動作が確実に身についた",
+          "gloss": "完璧に覚えて",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/5a/1",
+          "fingerprint": "20112479c33e60e1aa1123b515ca2fa993c0b77fb37039d1323d6128f7d1b515",
+          "core": "c6",
+          "interpretation": "仲間から好意的に評価される",
+          "gloss": "かっこいい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/5b/1",
+          "fingerprint": "0bb4ab7d738380c086e4e2a8a2738f9aa1a9cbdab3ff7baf989a9bd44595e12b",
+          "core": "c6",
+          "interpretation": "提案に乗る気持ちがある",
+          "gloss": "賛成で",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/6/1",
+          "fingerprint": "5f97e00fb035de9a7447a947544dcf97b52473f5cde52c36ff61ba5e412b5f2c",
+          "core": "c2",
+          "interpretation": "名簿に担当を記してある",
+          "gloss": "登録して",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/noun/1/1",
+          "fingerprint": "28e8fcc50d04518d014114ac2e67ad4a255627da345955ea9465fd5447b93d35",
+          "core": "c1",
+          "interpretation": "上り調子と下り調子の繰り返し",
+          "gloss": "浮き沈み",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/noun/3a/1",
+          "fingerprint": "87c103029eb03c031ad6bc5b83b3a1bd1ffe5400d2c9ad3440f63a5a56c544e4",
+          "core": "c1",
+          "interpretation": "ボールが止まるまでの一回の攻撃",
+          "gloss": "ダウン",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/noun/3b/1",
+          "fingerprint": "e5efd7c583a01355f62c6618c86d80985823845c98c6311a6775f462fcbc6c83",
+          "core": "c1",
+          "interpretation": "次の目標までに使える攻撃機会",
+          "gloss": "攻撃権",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/noun/4/1",
+          "fingerprint": "580b89b1d394795dead8ab26941dc87bf20457593a6510ad7078b4c0dd1d680f",
+          "core": "c1",
+          "interpretation": "相手を悪く見る気持ちがある",
+          "gloss": "反感を抱く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/noun/5/1",
+          "fingerprint": "78e7f2caf2d97205af5f31e4a90fd95c00a4e531fe564c7de0383d96d21213f4",
+          "core": "c1",
+          "interpretation": "気持ちが沈む出来事",
+          "gloss": "がっかりすること",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/noun/6/1",
+          "fingerprint": "deb649b4c3a8af9e2cc84a30c2eeb25db111967f608df0f9b09ef1dd5b63a123",
+          "core": "c1",
+          "interpretation": "アップと対になる粒子の種類",
+          "gloss": "ダウン",
+          "status": "verified"
+        },
+        {
+          "key": "mw/6/noun/1/1",
+          "fingerprint": "7fe0e52d2a5d64cf623b8222b914b05130098fd84d286e44b0b31544a3d6f9f1",
+          "core": "c3",
+          "interpretation": "なだらかな高地が続く一帯",
+          "gloss": "丘陵地",
+          "status": "verified"
+        },
+        {
+          "key": "mw/7/noun/1/1",
+          "fingerprint": "6c38ea89ba297b81611e8f2058a75c747f432d1da5a3ba79d57c6da44a036b00",
+          "core": "c4",
+          "interpretation": "ひなの体を覆う細く柔らかな羽",
+          "gloss": "綿毛",
+          "status": "verified"
+        },
+        {
+          "key": "mw/7/noun/1.also/1",
+          "fingerprint": "60bcda0c223c5e8821cc6a8344a3d18c6ac3eb7354f6aa5fff4500bdc160d989",
+          "core": "c4",
+          "interpretation": "空気を含んで保温する羽",
+          "gloss": "羽毛",
+          "status": "verified"
+        },
+        {
+          "key": "mw/7/noun/2/1",
+          "fingerprint": "c779af0523183653302020007ba0e1062776765e93bf806abef3b6fbf7b9510a",
+          "core": "c4",
+          "interpretation": "鳥の綿毛に似た細かい毛",
+          "gloss": "うぶ毛",
+          "status": "verified"
+        },
+        {
+          "key": "mw/8/noun/—/1",
+          "fingerprint": "1afa36d5de6951ab7f45337d08c51ae937a593153d10011404b2eb009411db03",
+          "core": "c5",
+          "interpretation": "医師の姓を冠した症候群",
+          "gloss": "ダウン症",
+          "status": "verified"
+        },
+        {
+          "key": "extra/down to 残量",
+          "fingerprint": "3fe510ce5579f9296e2e5956ce3f8ccb3c67d23b2e86d86d546950d6528bd17e",
+          "core": "c1",
+          "interpretation": "残りがその数まで減る",
+          "gloss": "～しか残っていない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/down to 原因",
+          "fingerprint": "9e109796a6d1420da19ca1d08147b39f558cd01d7a136cbdec7ff1436a346a05",
+          "core": "c1",
+          "interpretation": "原因をたどって一つに行き着く",
+          "gloss": "～による",
+          "status": "verified"
+        },
+        {
+          "key": "extra/let down",
+          "fingerprint": "55df3bbd17e6f90da751cb5816d207b8898e36cce8f1525f2566ca784012a19e",
+          "core": "c1",
+          "interpretation": "高まった期待を落とす",
+          "gloss": "がっかりさせる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/turn down",
+          "fingerprint": "de303ecfbfee84a770f4bcbe96dfc8c3ffeb5ce1c23f2d608e8c9b10eda9500e",
+          "core": "c1",
+          "interpretation": "申し出を受け入れず退ける",
+          "gloss": "断る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/break down 故障",
+          "fingerprint": "d386a0f222d4610d59e648ea99ad783aeafc7cd23a11cba459dd870668af107c",
+          "core": "c1",
+          "interpretation": "仕組みが壊れて機能が止まる",
+          "gloss": "故障する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/break down 分解",
+          "fingerprint": "77612a062de76aa280be0735991111a34df2435f457d411f295a3d9c7aada213",
+          "core": "c1",
+          "interpretation": "大きな単位から小さな単位に分ける",
+          "gloss": "分解する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/put down",
+          "fingerprint": "3181053f87b748e5fe8dd0decf9d537e0fcc8629e158611af1fa16fb6ed60d4f",
+          "core": "c1",
+          "interpretation": "地面に移して手を離す",
+          "gloss": "下ろす",
+          "status": "verified"
+        },
+        {
+          "key": "extra/set down",
+          "fingerprint": "54782c5ac7bfbbcaa46e2d9cf8ebf1cdc3f1ed857f2822362bdf592db55f2c4c",
+          "core": "c2",
+          "interpretation": "文章にして内容を固定する",
+          "gloss": "明記する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/settle down",
+          "fingerprint": "dbd610ecfe872e4797b61f9cb55581521e2b3240a4aa0c8dc8e2f9b50a26a71d",
+          "core": "c1",
+          "interpretation": "興奮の度合いが下がる",
+          "gloss": "落ち着く",
+          "status": "verified"
+        },
+        {
+          "key": "extra/bring down",
+          "fingerprint": "f1da00abd9bb11c30aeb61cfc49659ecbb1199a045396bb5d0912d3799ab6815",
+          "core": "c1",
+          "interpretation": "費用を低い水準に動かす",
+          "gloss": "引き下げる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/narrow down",
+          "fingerprint": "ed30b5ad7f57e344ce7b93dec65004c7218875980151d2432f5fb16cc978b39a",
+          "core": "c1",
+          "interpretation": "候補の数を減らしていく",
+          "gloss": "絞り込む",
+          "status": "verified"
+        },
+        {
+          "key": "extra/track down",
+          "fingerprint": "cc6d81614f270e06657c77e5df146f8b07bdd91cb06ffc5524c5c2387db2f93f",
+          "core": "c2",
+          "interpretation": "手がかりを追って所在を突き止める",
+          "gloss": "探し当てる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/upside down",
+          "fingerprint": "7d0c94a460855694a421b39f5a252f05009148c3f877f069e48431ec06aee03d",
+          "core": "c1",
+          "interpretation": "上になるはずの側が下にある",
+          "gloss": "上下逆に",
+          "status": "verified"
+        },
+        {
+          "key": "extra/down the road",
+          "fingerprint": "df4d911e64851f8241905a1556d6edae09d2c22a6a90880a2e1a1884bcf34a5b",
+          "core": "c1",
+          "interpretation": "道の先を未来に見立てる",
+          "gloss": "この先",
+          "status": "verified"
+        },
+        {
+          "key": "extra/go down（日が沈むときの一般的な形）",
+          "fingerprint": "bcadf8c23815609ab694cc88cf198494c5518e15e55d13505c188fc9d573dc4b",
+          "core": "c1",
+          "interpretation": "太陽が地平線の下へ向かう",
+          "gloss": "沈んでいく",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}
