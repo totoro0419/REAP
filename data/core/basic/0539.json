@@ -1,0 +1,733 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:539",
+      "headword": "movement",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/movement",
+        "https://www.merriam-webster.com/dictionary/movement"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "位置や状態が移る",
+          "origin": {
+            "parts": [
+              {
+                "form": "move",
+                "meaning": "動く"
+              },
+              {
+                "form": "-ment",
+                "meaning": "行為・結果"
+              }
+            ],
+            "meaning": "動くこと"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a(1)/1",
+          "fingerprint": "841a64edd1192668485dd47a9a3aa373922a6e5ae8525c443b7f53a9db1d758b",
+          "core": "c1",
+          "interpretation": "じっとした状態から位置が変わる",
+          "gloss": "動き",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1a(1).especially/1",
+          "fingerprint": "e88898c48e21294047672f5e2d596b8ccc0f704dfb637f8ff65511b717dce041",
+          "core": "c1",
+          "interpretation": "物が別の場所に運ばれていく",
+          "gloss": "移動",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1a(2)/1",
+          "fingerprint": "7000112905cf203b86c39567efd0d726cac900be2a2813ae2f74ec88184a49a4",
+          "core": "c1",
+          "interpretation": "ひと続きの体の動きを数える",
+          "gloss": "動作",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b(1)/1",
+          "fingerprint": "7c66e11f2eab9f19e1c80636c87fa5385977fc6bce393b0411172663e9026430",
+          "core": "c1",
+          "interpretation": "部隊の位置を計画的に変える",
+          "gloss": "部隊移動",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b(2)/1",
+          "fingerprint": "6d60c33763cd724c2c62c0ca362d5f6791ef35b2183fd32244efae7688ac53d4",
+          "core": "c1",
+          "interpretation": "目的地に向かって軍が進む",
+          "gloss": "進軍",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c/1",
+          "fingerprint": "4503aac35859d145aa9143248f80b41fc9ff6cff5b1e95f38515af9170feb6b9",
+          "core": "c1",
+          "interpretation": "人がどこを移ったかを追う",
+          "gloss": "足取り",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "bbb12f939f0771306d327a21214dc1b0bef8848bd4c6fb58782fa11cf7df0901",
+          "core": "c1",
+          "interpretation": "社会の流れが一方向に変わる",
+          "gloss": "傾向",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b(1)/1",
+          "fingerprint": "8a26dd797f3ed0e907940f70c7d9867a8a6431394be980ead9a5fa0d54042cc9",
+          "core": "c1",
+          "interpretation": "人々が共通の目標へ動き続ける",
+          "gloss": "運動",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b(1).also/1",
+          "fingerprint": "0d38b9e2deebba34a535fba1a6b44f7c637f9f978ffd0f07de726cfdb480fdf2",
+          "core": "c1",
+          "interpretation": "変化を起こそうと人々が動き出す",
+          "gloss": "運動",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b(2)/1",
+          "fingerprint": "3b39b24f309e5c79bdfffec125fb7f59e6517d1ae8bb5962b5222e7f3263332d",
+          "core": "c1",
+          "interpretation": "共に動く人々をひとまとまりにする",
+          "gloss": "運動団体",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2c/1",
+          "fingerprint": "60a04495852c5c23bd4d7dd01d4addfb9663ca7785ffb8619fdec7b6cc4e3102",
+          "core": "c1",
+          "interpretation": "膠着した状態から先へ進むこと",
+          "gloss": "進展",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "64c6a2a52d2de910c5610f526e825f331f19265c565703296e4042ee7ea11667",
+          "core": "c1",
+          "interpretation": "時計の針を動かす内部の仕組み",
+          "gloss": "駆動機構",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4a/1",
+          "fingerprint": "a95d75e73b31b6a73d387001b0693aa06cd5ff06defd4960ed53f3b8e2a6e24e",
+          "core": "c1",
+          "interpretation": "音の高さが順に移っていく",
+          "gloss": "進行",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4b/1",
+          "fingerprint": "70961c8b4165dbafeb8c3148a88a0a15800b2e9c8b397034889f59d324464117",
+          "core": "c1",
+          "interpretation": "時間に沿って音が揺れ動く感じ",
+          "gloss": "リズム",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4c/1",
+          "fingerprint": "7f8605c480a04580a967e90d6252c70528fc08c531866be2e226cfc9d911e1ca",
+          "core": "c1",
+          "interpretation": "曲の流れをひとまとまりに区切る",
+          "gloss": "楽章",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4d/1",
+          "fingerprint": "f195886455298ca6b44f5d22f7ac1f1a13ccf555cf4d1d7388452b9bc741e0d8",
+          "core": "c1",
+          "interpretation": "語の強弱が生む音の流れ",
+          "gloss": "律動",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5a/1",
+          "fingerprint": "50862927b8c84400d1cd30127327c4834dbbcf6a708b4bb27448ac9cee1c32a7",
+          "core": "c1",
+          "interpretation": "静止した形から動きを感じ取る",
+          "gloss": "躍動感",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5b/1",
+          "fingerprint": "bae6d0ff1d6f4b448e2885748cf3f011f57ffd447e35f6f278b76b7e43331837",
+          "core": "c1",
+          "interpretation": "話を先へ運ぶ勢い",
+          "gloss": "展開の勢い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6a/1",
+          "fingerprint": "da33785dbef813133ed6a4f4737f11aaff4b61ee14ce6100a14092f1cfa61115",
+          "core": "c1",
+          "interpretation": "腸が動いて便が外へ出る",
+          "gloss": "排便",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6b/1",
+          "fingerprint": "e0a0e4e1f5f4eff638f8264ab023f9942e2a3ad952193ce2c25c232ced2fb21a",
+          "core": "c1",
+          "interpretation": "腸の動きで出た物を指す",
+          "gloss": "便",
+          "status": "verified"
+        },
+        {
+          "key": "extra/freedom of movement",
+          "fingerprint": "0acca0ac206f30a8355561534d618644425960d3d763d7e6f6744255e24397b5",
+          "core": "c1",
+          "interpretation": "場所を行き来できること",
+          "gloss": "移動",
+          "status": "verified"
+        },
+        {
+          "key": "extra/eye movement",
+          "fingerprint": "974a3014fd217a3c94cdd04e017da9d5fc1a18941f156b740f02192f0db8e0e3",
+          "core": "c1",
+          "interpretation": "視線が次の位置へ移ること",
+          "gloss": "眼球運動",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:540",
+      "headword": "loss",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/loss",
+        "https://www.merriam-webster.com/dictionary/loss"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "あったものを失う",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 los",
+                "meaning": "滅び・喪失"
+              }
+            ],
+            "meaning": "滅び・喪失"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "ad3b044d9b343e45ab12cdaa8e06be931edb2cf77c26be1a2b51df3281495d6c",
+          "core": "c1",
+          "interpretation": "広がっていたものが消えていく",
+          "gloss": "消失",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a(1)/1",
+          "fingerprint": "09528f9d7c1a29e21f0ffef84d4f9e75bda08d01c00edd06977e22f9129703c1",
+          "core": "c1",
+          "interpretation": "手元にあった物が見当たらなくなる",
+          "gloss": "紛失",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a(2)/1",
+          "fingerprint": "7aaee031f2331738408a661ceca0e10a58e2ea1f58d88c09325cd24536893a83",
+          "core": "c1",
+          "interpretation": "備わっていた働きが弱まる",
+          "gloss": "聴力の低下",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "35538ec00a2ab50057e647950e216021cb1047056b54ae70db0dd7224dd1c376",
+          "core": "c1",
+          "interpretation": "大切なものが消えた心の空白",
+          "gloss": "喪失感",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2c/1",
+          "fingerprint": "9f61dbecf80ab843c6d2db2a4661752d2d3fd7bb128e24431a1f7329cf576bc0",
+          "core": "c1",
+          "interpretation": "身近な人が亡くなって別れる",
+          "gloss": "死",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "3ed7fe28ad5006570db4f70175f61c0acbfdc4647c6766fc37823b02a8144c80",
+          "core": "c1",
+          "interpretation": "大切だったのに失われた物",
+          "gloss": "失ったもの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "bc7225ecd050b1398ccc5b121a848193fd9a7f3c95b4efcf16d37b0b84cfb8bd",
+          "core": "c1",
+          "interpretation": "戦える人や装備が減る",
+          "gloss": "損害",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/1",
+          "fingerprint": "38193614adfce8a56ce4a53fc9d7faba248f52739dd847f6b77e35176e963119",
+          "core": "c1",
+          "interpretation": "使えるエネルギーが別の形で逃げる",
+          "gloss": "損失",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4a/1",
+          "fingerprint": "94a599e7aa348c63a5d2790c0a5801acc6f4f71efc02d6a4d161688c22d9749d",
+          "core": "c1",
+          "interpretation": "勝ちを取り逃がした一試合",
+          "gloss": "敗戦",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4b/1",
+          "fingerprint": "5fa03ecac886a0251e0210b1431e3e6cd8de7daea762f604ed28738a815eb4f1",
+          "core": "c1",
+          "interpretation": "売上が元手に届かない",
+          "gloss": "赤字で",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5/1",
+          "fingerprint": "a6b44e8a21b2012c922641d61bbf3192bd7692504c62b36285cf7dd2fb8f8be2",
+          "core": "c1",
+          "interpretation": "保っていた高さが急に下がる",
+          "gloss": "高度低下",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6/1",
+          "fingerprint": "27adb6a5589b1c3e4af0afcc0add5b9e5ca78eeb2c1095e03bdb7ff64e6b440a",
+          "core": "c1",
+          "interpretation": "金額に換算した被害",
+          "gloss": "損害額",
+          "status": "verified"
+        },
+        {
+          "key": "extra/at a loss for words",
+          "fingerprint": "cf1bb6f2d5f4df33a715c9ce047e40cf4a0b888b00f4c6100dda540f67396ab1",
+          "core": "c1",
+          "interpretation": "口にする言葉が見つからない",
+          "gloss": "言葉を失って",
+          "status": "verified"
+        },
+        {
+          "key": "extra/at a loss as to",
+          "fingerprint": "c9f5a590a70b8e5425359d14500f4c5498d89944bdb0d63d21e5393e3890cf5b",
+          "core": "c1",
+          "interpretation": "判断の手がかりが見つからない",
+          "gloss": "途方に暮れて",
+          "status": "verified"
+        },
+        {
+          "key": "extra/make up for a loss",
+          "fingerprint": "7525044fb3163d9bdc4ac55baf5bc8c49c4aefc2f3b9eba60a9cc981b29d30c2",
+          "core": "c1",
+          "interpretation": "以前得ていた売上が減る",
+          "gloss": "売上減",
+          "status": "verified"
+        },
+        {
+          "key": "extra/cut one's losses",
+          "fingerprint": "06884b3a5fe9d276bb429588d1f0eb44bc4834f16e513214134ca123797ffedb",
+          "core": "c1",
+          "interpretation": "早めに手を引き損をこれ以上増やさない",
+          "gloss": "損切りする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/your loss",
+          "fingerprint": "d1ea7d576f5e6514ae233d75f95fe63e7ca1e74dba3114bcb8beaee1703a7e75",
+          "core": "c1",
+          "interpretation": "好機を逃して損をするのは本人だ",
+          "gloss": "損するのはそっちだ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/sorry for your loss",
+          "fingerprint": "18d747750b8149ef76768bc1bad28a548c434fafa0b597fc99f009667cff2cd9",
+          "core": "c1",
+          "interpretation": "身近な人を亡くした悲しみに寄り添う",
+          "gloss": "お悔やみ申し上げます",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:541",
+      "headword": "shall",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/shall",
+        "https://www.merriam-webster.com/dictionary/shall"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "次にそうなると見込む",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 sceal",
+                "meaning": "義務を負う"
+              }
+            ],
+            "meaning": "義務を負う"
+          },
+          "bridge": "義務から、避けられない成り行きや改まった未来へ。"
+        },
+        {
+          "id": "c2",
+          "image": "そうすると定める",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 sceal",
+                "meaning": "義務を負う"
+              }
+            ],
+            "meaning": "義務を負う"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c3",
+          "image": "次の行動を相談する",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 sceal",
+                "meaning": "義務を負う"
+              }
+            ],
+            "meaning": "義務を負う"
+          },
+          "bridge": "自分たちが何をすべきか相手の意向を聞く。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/auxiliary verb/1a/1",
+          "fingerprint": "14995e6b222f3da872114cb7fed95db09ff0dee92d07f6ecf059a0feb3531cea",
+          "core": "c1",
+          "interpretation": "条件から避けられない結果を見込む",
+          "gloss": "〜せざるを得ない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary verb/1b/1",
+          "fingerprint": "ef4c961caa9df694d8d52735c889f33457d5f1249dcaee8fd70c8c3f104f8b6e",
+          "core": "c1",
+          "interpretation": "自分の予定を改まって告げる",
+          "gloss": "〜にいる予定だ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary verb/2/1",
+          "fingerprint": "1f208bfbc98d217a55d1f38a0be54603d716b17aa1898b50e739e88a93b6535c",
+          "core": "c2",
+          "interpretation": "妨げを許さない決意を示す",
+          "gloss": "絶対に〜させない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary verb/3a/1",
+          "fingerprint": "e58e5ed56201720b7d98a3c3f80b47bdd1c3d781f7bc05b2bc995f26732bfd4f",
+          "core": "c2",
+          "interpretation": "相手のすべきことを強く指定する",
+          "gloss": "〜しなさい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary verb/3b/1",
+          "fingerprint": "0b1c22431bf7dfc9aa5a3845190e913cb12a88eade0ec7f1485ab93978f9107b",
+          "core": "c2",
+          "interpretation": "規則として権利を定める",
+          "gloss": "〜を持つものとする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/Shall I ...?（申し出）",
+          "fingerprint": "686b2ebcbf984f594e065e06ea74d8674f2993ea0280247ef1aa3e20b0bdac8a",
+          "core": "c3",
+          "interpretation": "自分が動くことを相手に申し出る",
+          "gloss": "〜しましょうか",
+          "status": "verified"
+        },
+        {
+          "key": "extra/Shall we ...?（提案）",
+          "fingerprint": "fbc1b49826bf2d5a44270f18903a49ef485766011c02c51308b964bf55bd4f5e",
+          "core": "c3",
+          "interpretation": "一緒に取る行動を提案する",
+          "gloss": "〜しませんか",
+          "status": "verified"
+        },
+        {
+          "key": "extra/疑問詞 + shall I（指示を仰ぐ）",
+          "fingerprint": "d3bac776861ebc2c9baa641ffa7eaa028e7103a3b0c297d1b8cc2beb46d51656",
+          "core": "c3",
+          "interpretation": "自分の行動について指示を求める",
+          "gloss": "どこに〜しましょうか",
+          "status": "verified"
+        },
+        {
+          "key": "extra/疑問詞 + shall we（相談）",
+          "fingerprint": "36094c69e6c6cb130f4c93579ca8955de82ccd81825a484ae09eff431bf03e52",
+          "core": "c3",
+          "interpretation": "一緒に動く時刻を相談する",
+          "gloss": "何時に〜しようか",
+          "status": "verified"
+        },
+        {
+          "key": "extra/let's ... shall we?",
+          "fingerprint": "257799ed74e17bb7d390a8a585edc6e5b635e0095fcc99be099125287bb8511c",
+          "core": "c3",
+          "interpretation": "提案に同意するか相手に確かめる",
+          "gloss": "そうしましょうか",
+          "status": "verified"
+        },
+        {
+          "key": "extra/you shall（約束）",
+          "fingerprint": "88c609b7df205c2eba24f35b502a83f07fe314bc9b83a4c1add35c1481f13a60",
+          "core": "c2",
+          "interpretation": "相手に届くことを話し手が確約する",
+          "gloss": "必ず〜します",
+          "status": "verified"
+        },
+        {
+          "key": "extra/shall not / shan't",
+          "fingerprint": "b1d6396c7b6bdb265f82fde72c30a94fc429faa43efbec5c9e52ba5b09fc8920",
+          "core": "c2",
+          "interpretation": "忘れないと強く心に決める",
+          "gloss": "決して〜しない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/shall be doing",
+          "fingerprint": "377a809d121fe260871a6e7845c08043a44d36dc65171ded85d3791548b1d74d",
+          "core": "c1",
+          "interpretation": "未来の一点で進行中の姿を描く",
+          "gloss": "〜しているだろう",
+          "status": "verified"
+        },
+        {
+          "key": "extra/shall have done",
+          "fingerprint": "10474d8acf3fe8eea93ff4b6507c046b012ccc9b94cccf5c6e73ccd86e8d1d58",
+          "core": "c1",
+          "interpretation": "未来の時点で期間が満ちると見込む",
+          "gloss": "〜になる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/we shall see",
+          "fingerprint": "c67cd95f3eabd5323fdb434845703f335cb5fdebfa0a56557c8e594031459c32",
+          "core": "c1",
+          "interpretation": "先の結果を見るまで判断を保留する",
+          "gloss": "どうなるかな",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:542",
+      "headword": "pressure",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/pressure",
+        "https://www.merriam-webster.com/dictionary/pressure"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "のしかかる力",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 press",
+                "meaning": "押す"
+              },
+              {
+                "form": "-ūra",
+                "meaning": "行為・結果"
+              }
+            ],
+            "meaning": "押すこと"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "255a63b7681637a4faf603142329214b7bac062f73b15a1fe55d515969513bbe",
+          "core": "c1",
+          "interpretation": "責任の重みが心にかかる",
+          "gloss": "重圧",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "be925034ce00506e81a9eadd62c10e147fbcf578d184e392eec9b5f62600870a",
+          "core": "c1",
+          "interpretation": "支出が使えるお金の余裕を削る",
+          "gloss": "負担",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "e6e6c42c172842ea3b4a6db1e898fc92a70eaa51c0a085e839bbc5dfd45cb685",
+          "core": "c1",
+          "interpretation": "触れた面を軽く押す力",
+          "gloss": "ひと押し",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4a/1",
+          "fingerprint": "b8534e5353e6657dbeba3dbfee078147fe9786df48c6d71be49a12b3d1030887",
+          "core": "c1",
+          "interpretation": "水が壁を押し続ける力",
+          "gloss": "水圧",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4b/1",
+          "fingerprint": "c82618795d64518baba93241fc3cc58b7462627af63379c7ae75d9f8dae00ec2",
+          "core": "c1",
+          "interpretation": "面積当たりにかかる力",
+          "gloss": "圧力",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5/1",
+          "fingerprint": "5ef76e26bd499bf411ab18e56a392a875d2207967d0dff4ae9ed1e3423595ffb",
+          "core": "c1",
+          "interpretation": "余裕を奪う力が働く中で",
+          "gloss": "重圧の中で",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6/1",
+          "fingerprint": "829ed9786f73259e67a0e9466b7cbeac593a4f9ce929f6c911d9e67d20ad0985",
+          "core": "c1",
+          "interpretation": "捕食が生存のしやすさを左右する力",
+          "gloss": "捕食圧",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/7/1",
+          "fingerprint": "6c9b3a9fbe19df6935c3a6f47f500cfd1b5bdb73bb3fef048b735333a5db3e24",
+          "core": "c1",
+          "interpretation": "空気が面を押す強さ",
+          "gloss": "気圧",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/8/1",
+          "fingerprint": "85de461c8d1ecbccbfb5db038c0af89cb4e4856cb8c0c26c51130395ae0afb13",
+          "core": "c1",
+          "interpretation": "体の一部を押される感覚",
+          "gloss": "圧迫感",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1/1",
+          "fingerprint": "be3cfef280400aa413700a240edbd9aa154607c8df4ace7b4f9535d78b4a4fdf",
+          "core": "c1",
+          "interpretation": "判断を変えさせようと人を押す",
+          "gloss": "圧力をかける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3/1",
+          "fingerprint": "321a0f48ec4fdfbd8e484599e5957c87ee3ab796714cf863f41e611a24b85c38",
+          "core": "c1",
+          "interpretation": "蒸気の圧力を利用して煮る",
+          "gloss": "加圧調理する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/pressure someone into doing",
+          "fingerprint": "91797956e1b157bb6c5a9fb3335b5d0aa22c1865d798451e8de5de268f7dc6f2",
+          "core": "c1",
+          "interpretation": "相手を押して望む行動に追い込む",
+          "gloss": "無理に〜させる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/put pressure on someone to do",
+          "fingerprint": "3dcde980148963eeb662083abd036d61959cf37acad2136a5374eec01c270697",
+          "core": "c1",
+          "interpretation": "要望を通すため外から強く働きかける",
+          "gloss": "圧力をかける",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be under pressure to",
+          "fingerprint": "da7ffa8317b8ea618dbbacc57d65d22b08c5a38c85396795162da3a9cae2c5bf",
+          "core": "c1",
+          "interpretation": "結果を求める期待がのしかかる",
+          "gloss": "重圧を受ける",
+          "status": "verified"
+        },
+        {
+          "key": "extra/peer pressure",
+          "fingerprint": "f7370004022268a312de8bfe80a7447dc4159207e5ac74299e5f74bacfb57a0e",
+          "core": "c1",
+          "interpretation": "周囲に合わせるように働く力",
+          "gloss": "同調圧力",
+          "status": "verified"
+        },
+        {
+          "key": "extra/blood pressure",
+          "fingerprint": "ad1c28d328d2b96a0f92d4d83aa7ff440d05aa0021b6be023c3bfed9ff810b15",
+          "core": "c1",
+          "interpretation": "血液が血管の壁を押す力",
+          "gloss": "血圧",
+          "status": "verified"
+        },
+        {
+          "key": "extra/take the pressure off",
+          "fingerprint": "b240aab199704d47224d1f3b2453a6cadd15ede93ec0e655888f5a79679b5999",
+          "core": "c1",
+          "interpretation": "人にかかる負担を取り除く",
+          "gloss": "負担を軽くする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/pressure-cook（一般的な動詞）",
+          "fingerprint": "a6a26b82552108d5f42e724031f7c9164d4b06bdfcbe9f4b3466e4abfee7e82b",
+          "core": "c1",
+          "interpretation": "圧力を高めて火を通す",
+          "gloss": "圧力鍋で調理する",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}
