@@ -6,9 +6,9 @@
 
 data/related/ のUTF-8 JSON配列を使用する。順番に依存せずIDで結合する。
 
-- entries.json は原本順。id と headword は原本と一致。forms が品詞違い、derivatives が派生語。各項目の pos は関連語の品詞、gloss は訳の配列。to は main:N、basic:N または ext: で始まるID。to を省いた forms は見出し語自体の別品詞であり、リンクを作らない。context は品詞や語義のつながりを補う任意の短い説明で、既存の核を書き換えない。
+- entries.json は原本順。id と headword は原本と一致。forms が品詞違い、derivatives が派生語。各項目の pos は関連語の品詞、gloss は訳の配列。to は main:N、basic:N または ext: で始まるID。to を省いた forms は見出し語自体の別品詞であり、リンクを作らない。context は品詞や語義のつながりを補う任意の短い説明で、既存の核を書き換えない。sourceCore は多義語の見出し側の cores 内のID。
 - external.json は未収録語の id、word、image。正式見出し語には加えない。正式語の綴りは entries、核は data/core の同一IDの cores を使う。複数系統のある語では比較文、訳、scope などから該当する意味を選ぶ。曖昧な場合に先頭の核だけを機械的に表示しない。
-- synonyms.json と antonyms.json は a、b を端点とする共有ペア。pos は a から見た b の品詞。show に含まれるIDだけに掲載し、反対側のIDから表示語を引く。contrast はどちらから読んでも同じ使い分け。scope は対義の内部語義情報。別カテゴリの gloss は混ぜない。派生語と対義語の兼用時も語IDは共通。参照先を再帰的に展開しない。
+- synonyms.json と antonyms.json は a、b を端点とする共有ペア。pos は a から見た b の品詞（複数なら連記）。逆向きで品詞が違う場合は reversePos を使う。coreIds は端点IDごとの核ID、sense は語義を絞る短い補足。いずれも必要な場合のみ。show に含まれるIDだけに掲載し、反対側のIDから表示語を引く。contrast はどちらから読んでも同じ使い分け。scope は対義の内部語義情報。別カテゴリの gloss は混ぜない。派生語と対義語の兼用時も語IDは共通。参照先を再帰的に展開しない。
 - 品詞は名・動・形・副・前・接・代・間・助・数・限・冠。間は間投詞、助は助動詞、限は限定詞。空配列は該当カテゴリの採用なし。対比だけ採った見出しもあるため、掲載有無は show も照合する。
 
 ## 制作と検証

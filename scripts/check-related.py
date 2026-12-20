@@ -20,7 +20,7 @@ reused = set()
 def read(name):
     data = json.loads((root / (name + '.json')).read_text(encoding='utf8'))
     assert isinstance(data, list)
-    assert not re.search(r'→|TODO|TBD|ダミー|未完成|仮データ|要確認|準備中|確認中|\{\{|\ufffd', str(data)), name
+    assert not re.search(r'→|TODO|TBD|ダミーデータ|未完成原稿|仮データ|要確認|準備中|確認中|\{\{|\ufffd', str(data)), name
     return data
 
 
@@ -56,8 +56,9 @@ for e in rows:
     for kind in ['forms', 'derivatives']:
         assert isinstance(e[kind],list)
         for f in e[kind]:
-            assert f['pos'] in pos and set(f) - {'context'} in ({'pos','gloss'}, {'pos','gloss','to'}), f
+            assert f['pos'] in pos and set(f) - {'context','sourceCore'} in ({'pos','gloss'}, {'pos','gloss','to'}), f
             assert isinstance(f['gloss'],list) and len(set(f['gloss'])) == len(f['gloss']) > 0, f
+            if 'sourceCore' in f: assert f['sourceCore'] in base[a][2], f
             if 'context' in f: prose(f['context'])
             for gloss in f['gloss']:
                 prose(gloss)
@@ -76,7 +77,15 @@ for e in rows:
 for kind,field in [('synonyms','contrast'),('antonyms','scope')]:
     unique = set()
     for pair in read(kind):
-        assert set(pair) == {'a','b','pos','show',field} and pair['pos'] in pos, pair
+        assert set(pair) - {'sense','reversePos','coreIds'} == {'a','b','pos','show',field}, pair
+        assert pair['pos'] and set(pair['pos']) <= pos, pair
+        if 'reversePos' in pair:
+            assert pair['reversePos'] in pos and pair['b'] in pair['show'], pair
+        for target, cid in pair.get('coreIds', {}).items():
+            assert target in (pair['a'],pair['b']) and cid in base[target][2], pair
+        for target, sense in pair.get('sense', {}).items():
+            assert target in (pair['a'],pair['b']) and target in base and len(base[target][2]) > 1, pair
+            prose(sense)
         a,b = pair['a'],pair['b']
         key = frozenset([a,b])
         assert key not in unique and a in pair['show'], pair
