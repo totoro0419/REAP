@@ -402,12 +402,14 @@
       "status": "verified",
       "sources": [
         "https://www.etymonline.com/word/multiply",
-        "https://www.merriam-webster.com/dictionary/multiply"
+        "https://www.merriam-webster.com/dictionary/multiply",
+        "https://www.etymonline.com/word/multiple",
+        "https://www.etymonline.com/word/ply"
       ],
       "cores": [
         {
           "id": "c1",
-          "image": "何倍にも増やす",
+          "image": "何倍にもする",
           "origin": {
             "parts": [
               {
@@ -421,6 +423,42 @@
             ],
             "meaning": "幾重にも折る"
           },
+          "bridge": "重ねた分だけ数が増える。数学では分数や負の数を掛ける場合にも使う。"
+        },
+        {
+          "id": "c2",
+          "image": "いくつもの点で",
+          "origin": {
+            "meaning": "複数の仕方で",
+            "parts": [
+              {
+                "form": "multiple",
+                "meaning": "複数の"
+              },
+              {
+                "form": "-ly",
+                "meaning": "～の仕方で"
+              }
+            ]
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c3",
+          "image": "何層も重なる",
+          "origin": {
+            "meaning": "多くの層から成る",
+            "parts": [
+              {
+                "form": "multi-",
+                "meaning": "多数の"
+              },
+              {
+                "form": "ply",
+                "meaning": "層"
+              }
+            ]
+          },
           "bridge": ""
         }
       ],
@@ -429,7 +467,7 @@
           "key": "mw/1/vt/1/1",
           "fingerprint": "f24cd5b6db2aa24b534b3b77045d695e3daf1ffe5dee0c05569212c99e07e6ce",
           "core": "c1",
-          "interpretation": "同じ時間でできる数を倍増させる",
+          "interpretation": "生み出せる量を何倍にも増やす",
           "gloss": "何倍にもする",
           "status": "verified"
         },
@@ -476,8 +514,8 @@
         {
           "key": "mw/2/adverb/—/1",
           "fingerprint": "6862c3c1922eb915c3b7fd6e80eaac5a829d0d05e3e27df3bb1c6ca85456ad72",
-          "core": "c1",
-          "interpretation": "複数の要因が重なって",
+          "core": "c2",
+          "interpretation": "複数の要因が重なって作用する",
           "gloss": "複合的に",
           "status": "verified",
           "note": "副詞の multiply は multiple に -ly が付いた形。動詞と違い、語末は「リ」の音。"
@@ -485,7 +523,7 @@
         {
           "key": "mw/3/adjective/—/1",
           "fingerprint": "d931b71bde0fc447087e71ab338ea367d79b214eb0274392cb5758a1f8ed7e52",
-          "core": "c1",
+          "core": "c3",
           "interpretation": "何枚もの層を重ねた",
           "gloss": "多層の",
           "status": "verified",
