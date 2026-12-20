@@ -28,9 +28,10 @@
                 "meaning": "手段・道具"
               }
             ],
-            "meaning": "必要な働きのために整えた道具"
+            "meaning": "目的に合わせて整えた道具",
+            "detail": "必要な働きのために整えた道具"
           },
-          "bridge": "何を実現するかに注目する。音を出すなら楽器、変化を起こすなら手段になる。"
+          "bridge": "音を出す道具なら楽器になる。"
         }
       ],
       "examples": [
@@ -38,7 +39,7 @@
           "key": "mw/1/noun/1/1",
           "fingerprint": "53250bbbc4a7c1cf7955d5d4168de1f185df9ac49c262613cc98bd345e277beb",
           "core": "c1",
-          "interpretation": "演奏を習うという目的から、音楽を奏でる道具",
+          "interpretation": "演奏のため音を出す道具",
           "gloss": "楽器",
           "status": "verified"
         },
@@ -46,7 +47,7 @@
           "key": "mw/1/noun/1.also/1",
           "fingerprint": "aa6a6e91349d60b46be47b6d24067ed05823e2f74ecaa7bc00d119c0a0eb8a31",
           "core": "c1",
-          "interpretation": "歌声を細やかな扱いが必要な演奏道具と見る",
+          "interpretation": "声そのものを演奏の道具と見る",
           "gloss": "楽器",
           "status": "verified"
         },
@@ -54,7 +55,7 @@
           "key": "mw/1/noun/2/1",
           "fingerprint": "a7d52830eb1ba1ca68ef1bea2abdefc06f8a97e254ab048de9a0a7d817ae7b52",
           "core": "c1",
-          "interpretation": "処置に使う個々の道具をトレーに並べた",
+          "interpretation": "細かな作業のための道具",
           "gloss": "器具",
           "status": "verified"
         },
@@ -62,7 +63,7 @@
           "key": "mw/1/noun/3a/1",
           "fingerprint": "3e343e491ba6a782c4a1aeddb19eed4eb631595857d77af4893f5c8e4b88cfa2",
           "core": "c1",
-          "interpretation": "気圧の微小な変化を数値で捉える装置を指す",
+          "interpretation": "変化を数値で捉える道具",
           "gloss": "計測器",
           "status": "verified"
         },
@@ -70,7 +71,7 @@
           "key": "mw/1/noun/3b/1",
           "fingerprint": "344f018a8080b3253ac3c3d85a2b0a8a03c863fe74893d0be0b4af87e0ed412b",
           "core": "c1",
-          "interpretation": "雲で外が見えない中、飛行に必要な情報を示す装置が頼りだ",
+          "interpretation": "操縦に必要な情報を示す装置",
           "gloss": "計器",
           "status": "verified"
         },
@@ -78,7 +79,7 @@
           "key": "mw/1/noun/4a/1",
           "fingerprint": "679656a439df465a529961aab90fdab8955c698f717c9fc419e70cf53bf8a1dd",
           "core": "c1",
-          "interpretation": "カメラで撮ったものが社会を動かす働きをした",
+          "interpretation": "変化を起こすために役立てる物",
           "gloss": "手段",
           "status": "verified"
         },
@@ -86,7 +87,7 @@
           "key": "mw/1/noun/4b/1",
           "fingerprint": "2362836ebe2c216da8208bfec95f51f75e83bc0c1cb2e0264c0cd1805c342243",
           "core": "c1",
-          "interpretation": "計画を立てた他人の目的のためだけに使われたと気づいた",
+          "interpretation": "他人の目的のために使われる人",
           "gloss": "道具",
           "status": "verified"
         },
@@ -94,7 +95,7 @@
           "key": "mw/1/noun/5/1",
           "fingerprint": "cc7114776ef2a53aa66e0c6d13304358d795f8763cc68406c41a0deb6f8b4fb4",
           "core": "c1",
-          "interpretation": "署名によって所有権の移転を法的に実現する文書だ",
+          "interpretation": "法的な効力を生む文書",
           "gloss": "証書",
           "status": "verified"
         },
@@ -102,7 +103,7 @@
           "key": "mw/2/vt/2/1",
           "fingerprint": "453beb587cdfc055e4347e94412e78067742d3c159b5a8a41c8310efe646f32d",
           "core": "c1",
-          "interpretation": "各音をどの楽器に担わせるかを決め、for で編成を示す",
+          "interpretation": "曲をどの楽器で鳴らすか決める",
           "gloss": "～用に楽器編成する",
           "status": "verified"
         },
@@ -110,7 +111,7 @@
           "key": "mw/2/vt/3/1",
           "fingerprint": "ba2f330527513d8cd2fdfbe52a5e6568a829bf7b5936d2da531c188ae53ce06d",
           "core": "c1",
-          "interpretation": "振動を測れるよう橋の側に必要な装置を備え付けた",
+          "interpretation": "測定できるように装置を備える",
           "gloss": "計測器を取り付ける",
           "status": "verified"
         },
@@ -118,7 +119,7 @@
           "key": "extra/musical instrument",
           "fingerprint": "156251889d14c4add4a4f51b28a1814eec0641832fad4967a155375960fd5e70",
           "core": "c1",
-          "interpretation": "用途の広い道具のうち musical が音楽用のものに絞る",
+          "interpretation": "音楽を奏でるための道具",
           "gloss": "楽器",
           "status": "verified"
         }
@@ -153,7 +154,7 @@
           "key": "mw/1/noun/1a/1",
           "fingerprint": "506e33f1b64f2b5b9e042fc17d0dae0e14b478a6d040f0e9079f1c1797eaf082",
           "core": "c1",
-          "interpretation": "耳に残って頭の中で繰り返される音の連なりを指す",
+          "interpretation": "一続きの音が記憶に残る",
           "gloss": "曲の節",
           "status": "verified"
         },
@@ -161,7 +162,7 @@
           "key": "mw/1/noun/1b/1",
           "fingerprint": "f9b8d5f2a452d548b25a80c98e4b33badb1a03c15f6899f053e8bf7d928666cb",
           "core": "c1",
-          "interpretation": "同じ節が戻ってくるように改革の必要性が何度も訴えられた",
+          "interpretation": "同じ節のように訴えを繰り返す",
           "gloss": "繰り返される主張",
           "status": "verified"
         },
@@ -169,7 +170,7 @@
           "key": "mw/1/noun/2/1",
           "fingerprint": "6b9c6887d31dc013fdf13d82a05b0c1452eaad4e6b8ba2335ea9d4b5cdbb9872",
           "core": "c1",
-          "interpretation": "一本の弦だけがそろうべき音の高さから外れている",
+          "interpretation": "周りの音と高さが合わない",
           "gloss": "音が外れている",
           "status": "verified"
         },
@@ -177,7 +178,7 @@
           "key": "mw/1/noun/3a/1",
           "fingerprint": "86e8755ac77fe824960bdd603807033db87fb6b0d5892268ca7b4f750353e8bc",
           "core": "c1",
-          "interpretation": "監督の感覚が選手の必要とするものにぴたりと合っている",
+          "interpretation": "相手と感覚の調子が合う",
           "gloss": "よく分かっている",
           "status": "verified"
         },
@@ -185,7 +186,7 @@
           "key": "mw/1/noun/3b/1",
           "fingerprint": "1d18afeeb43944a05ae120494cceb5489365d7e236f1338aacf0d8f5f71a88e5",
           "core": "c1",
-          "interpretation": "費用を知った途端にそれまでと違う調子でものを言い始めた",
+          "interpretation": "話の調子とともに態度が変わる",
           "gloss": "言い分を変える",
           "status": "verified"
         },
@@ -193,7 +194,7 @@
           "key": "mw/1/noun/4/1",
           "fingerprint": "14e946e3dd1b2e776ac30c633b64d3c5c564b8c0ba207d19519d65681462c51a",
           "core": "c1",
-          "interpretation": "金額を際立たせて負担の大きさを伝える",
+          "interpretation": "金額の大きさを際立たせる",
           "gloss": "～もの額で",
           "status": "verified"
         },
@@ -201,7 +202,7 @@
           "key": "mw/1/noun/5a/1",
           "fingerprint": "7ba45e70fd0243600eb644d04a5e079df417edb695230bb92c41ad3fb01cf1f4",
           "core": "c1",
-          "interpretation": "文末に向かって声の高さが上がるひと続きの動きを指す",
+          "interpretation": "言葉にも音の上がり下がりがある",
           "gloss": "抑揚",
           "status": "verified"
         },
@@ -209,7 +210,7 @@
           "key": "mw/2/vt/1/1",
           "fingerprint": "efd4fa84a6015431d1968b6bebf228fc5e87226b8cb156b3bcc816b45fdc5929",
           "core": "c1",
-          "interpretation": "弦の音をそれぞれ正しい高さに合わせた",
+          "interpretation": "弦ごとに音の高さを合わせる",
           "gloss": "調弦する",
           "status": "verified"
         },
@@ -217,7 +218,7 @@
           "key": "mw/2/vt/2a/1",
           "fingerprint": "6c21e471dfcf98212dadbfd5f010d8e4b6e3b105cec4e41931ac1bcf42d858df",
           "core": "c1",
-          "interpretation": "子どもごとの必要を目標にして授業の内容を合わせる",
+          "interpretation": "相手ごとにちょうどよく整える",
           "gloss": "合わせて調整する",
           "status": "verified"
         },
@@ -225,7 +226,7 @@
           "key": "mw/2/vt/2b/1",
           "fingerprint": "7ddc2df28042229edba19b0653fa768d5d816f1676fb79c71e3fd459219c6366",
           "core": "c1",
-          "interpretation": "本来の性能を出せるよう各部を調整する",
+          "interpretation": "機械がよく働く状態に戻す",
           "gloss": "整備して調子を整える",
           "status": "verified"
         },
@@ -233,7 +234,7 @@
           "key": "mw/2/vt/2c/1",
           "fingerprint": "5aabccc0aa4389cccc99cc83935409a7e3451846630f6a3fe414e266a5b2085c",
           "core": "c1",
-          "interpretation": "関係の深い結果が出るよう検索の働きを細かく合わせた",
+          "interpretation": "目的に合うように設定を整える",
           "gloss": "調整する",
           "status": "verified"
         },
@@ -241,7 +242,7 @@
           "key": "mw/2/vt/3a/1",
           "fingerprint": "6f043bc3125430a93152858b4884ea81a2cda392425271ae786c9c3a66958afc",
           "core": "c1",
-          "interpretation": "受信する周波数を地元局の電波に合わせた",
+          "interpretation": "受信する周波数を合わせる",
           "gloss": "選局する",
           "status": "verified"
         },
@@ -249,7 +250,7 @@
           "key": "mw/2/vi/1/1",
           "fingerprint": "8720d9f5dce3839a289cf5af6198cf2df1e44136226b10a0fc5b7bbf0232d525",
           "core": "c1",
-          "interpretation": "電波に合わせるように耳が土地の発音を聞き取れるようになった",
+          "interpretation": "耳が音の癖に合ってくる",
           "gloss": "耳が慣れる",
           "status": "verified"
         },
@@ -257,7 +258,7 @@
           "key": "mw/2/vi/2/1",
           "fingerprint": "7ab7b53a9a6e63ceb9d864a2bc359e948e78c61db666885c227ae4bc6f85d275",
           "core": "c1",
-          "interpretation": "放送に合わせて決勝を見た人を視聴者として数える",
+          "interpretation": "放送に周波数を合わせて見る",
           "gloss": "視聴する",
           "status": "verified"
         },
@@ -265,7 +266,7 @@
           "key": "extra/tune out",
           "fingerprint": "a8c0c9f8fe0cf496a22a323c96b6172e2a38c2dcf02e0fa162a3ae2976ee49c0",
           "core": "c1",
-          "interpretation": "話の調子から意識が外れ、内容を追わなくなる",
+          "interpretation": "意識の周波数を外してしまう",
           "gloss": "聞き流す",
           "status": "verified"
         },
@@ -273,7 +274,7 @@
           "key": "extra/stay tuned",
           "fingerprint": "b180258595de50fc3d63bcac7cd004de89136c0360d45d5dc3298291c632f29c",
           "core": "c1",
-          "interpretation": "受信先を変えず次の番組内容を待ってほしいと呼びかける",
+          "interpretation": "局を合わせたままでいる",
           "gloss": "そのままご覧ください",
           "status": "verified"
         },
@@ -281,7 +282,7 @@
           "key": "extra/call the tune",
           "fingerprint": "ddc4881f24d39fa04f05c5349b8a16867e622918faffb4494283b99ddd162f25",
           "core": "c1",
-          "interpretation": "どの曲を演奏するか決める人のように、会社全体の動きを決める",
+          "interpretation": "演奏曲を決めるように場を仕切る",
           "gloss": "決定権を握る",
           "status": "verified"
         }
@@ -310,9 +311,10 @@
                 "meaning": "状態や性質を表す"
               }
             ],
-            "meaning": "sententia（考え・判断・言い表された考え）"
+            "meaning": "考え・判断・その表現",
+            "detail": "sententia（考え・判断・言い表された考え）"
           },
-          "bridge": "言葉のまとまりなら文、裁判官の判断なら宣告"
+          "bridge": "言葉にすれば文、裁判で示せば判決。"
         }
       ],
       "examples": [
@@ -320,7 +322,7 @@
           "key": "mw/1/noun/1a/1",
           "fingerprint": "bd10787a38c48cbbcdfc17473f4d50c2e186f5751dadcd0ac39b1b1b7ccf6342",
           "core": "c1",
-          "interpretation": "一まとまりの内容を保って、問いかける形に書き換える",
+          "interpretation": "一つの考えを言葉にまとめる",
           "gloss": "文",
           "status": "verified"
         },
@@ -328,7 +330,7 @@
           "key": "mw/1/noun/1b/1",
           "fingerprint": "1e94101a6448628e277f8d092812ea72c23c4475a1e7d4255f2a5323dda9afef",
           "core": "c1",
-          "interpretation": "数と記号で一つの主張を表すので文と同様に真偽を問える",
+          "interpretation": "数と記号で一つの判断を示す",
           "gloss": "数式",
           "status": "verified"
         },
@@ -336,7 +338,7 @@
           "key": "mw/1/noun/2a/1",
           "fingerprint": "2ea332d84fc9af5682e68fab06bb152c824de9029517f51d751bd4408ab26f50",
           "core": "c1",
-          "interpretation": "裁判官がどの刑を科すかという判断を正式に示す",
+          "interpretation": "裁判官が刑の判断を示す",
           "gloss": "判決",
           "status": "verified"
         },
@@ -344,7 +346,7 @@
           "key": "mw/1/noun/2b/1",
           "fingerprint": "8c064e6492513855b86abe8fbc4257d988b0361a74a79b5048a2804601c96de3",
           "core": "c1",
-          "interpretation": "言い渡された刑のうち実際に服する期間を半分と測っている",
+          "interpretation": "言い渡された刑の長さを指す",
           "gloss": "刑期",
           "status": "verified"
         },
@@ -352,7 +354,7 @@
           "key": "mw/1/noun/3/1",
           "fingerprint": "362f4a3c4e0f195e06b85c82451697f4e90cd881b834cdf37dae234d45b216f2",
           "core": "c1",
-          "interpretation": "音楽にも文のようなまとまりがあり、休止がその終わりを示す",
+          "interpretation": "音楽で文に当たる一区切り",
           "gloss": "楽節",
           "status": "verified"
         },
@@ -360,7 +362,7 @@
           "key": "mw/2/vt/1/1",
           "fingerprint": "c322d92b4558412495dad1f18764a1733023d6f7c2bbfbe9e169af3172f51a25",
           "core": "c1",
-          "interpretation": "裁判所が人に下した判断の内容を to で、理由を for で示す",
+          "interpretation": "どんな刑にするか公に示す",
           "gloss": "刑を言い渡す",
           "status": "verified"
         },
@@ -368,7 +370,7 @@
           "key": "mw/2/vt/2/1",
           "fingerprint": "96e657c554f340698b163aa5e9b9fc59706b2ec997d84982970ef086827b57e6",
           "core": "c1",
-          "interpretation": "けがが判決のように本人の意思では変えられない長期欠場を決めた",
+          "interpretation": "判決のように先の運命を決める",
           "gloss": "～を余儀なくさせる",
           "status": "verified"
         },
@@ -376,7 +378,7 @@
           "key": "extra/a suspended sentence",
           "fingerprint": "7b1920118178f5ee9020871006f9d2cfdc9a1e025d5d92e121e2c2db04a19da9",
           "core": "c1",
-          "interpretation": "刑は言い渡されてもその執行はひとまず見送られる",
+          "interpretation": "刑の執行を待つという判断",
           "gloss": "執行猶予付きの判決",
           "status": "verified"
         }

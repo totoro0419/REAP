@@ -24,9 +24,10 @@
                 "meaning": "縄"
               }
             ],
-            "meaning": "亜麻のひも（linea と略された）"
+            "meaning": "亜麻のひも",
+            "detail": "亜麻のひも（linea と略された）"
           },
-          "bridge": "ひもを張ると両端がつながり、方向が定まり、両側が分かれる。どの性質が働くかを見る。"
+          "bridge": "ひもを張ると両端がつながり、左右が分かれる。"
         },
         {
           "id": "c2",
@@ -40,7 +41,7 @@
             ],
             "meaning": "衣服の内側に当てた亜麻布"
           },
-          "bridge": "裏地のように内面を覆う。材料が布でなくても内側に沿わせる点は共通する。"
+          "bridge": "裏地のように内側に沿わせる。"
         }
       ],
       "examples": [
@@ -48,7 +49,7 @@
           "key": "mw/1/noun/1a(1)/1",
           "fingerprint": "1e9f105f9919398b5986fceec992ae399a393bea1850fe6512ee5c7999f3e115",
           "core": "c1",
-          "interpretation": "地上とたこをつないでいた一本の糸が切れた",
+          "interpretation": "空のたこと手元をつなぐ糸",
           "gloss": "たこ糸",
           "status": "verified"
         },
@@ -56,7 +57,7 @@
           "key": "mw/1/noun/1a(2)/1",
           "fingerprint": "03cca39d95dbe2ca39b373a200f11a44f1fdc004dfb920c6f53db6bc9c9ede71",
           "core": "c1",
-          "interpretation": "シーツを掛けられるように張り渡したひもを指す",
+          "interpretation": "洗濯物を掛けるため張った綱",
           "gloss": "物干し綱",
           "status": "verified"
         },
@@ -64,7 +65,7 @@
           "key": "mw/1/noun/1a(3)/1",
           "fingerprint": "476f7b7ed75dbb732f79301855ac93442550b9dc2a8cc29ee7e138af8e13962c",
           "core": "c1",
-          "interpretation": "船と岸をつなぎ留めるために投げた綱だ",
+          "interpretation": "船と岸をつなぎ留める綱",
           "gloss": "もやい綱",
           "status": "verified"
         },
@@ -72,7 +73,7 @@
           "key": "mw/1/noun/1b(1)/1",
           "fingerprint": "2befe3ef7d5dd646a4d4bb4fb5747296f42bf8dfb641c5a328850b513928de48",
           "core": "c1",
-          "interpretation": "魚が引く力が手元に伝わる細い糸を指す",
+          "interpretation": "魚の動きを手元に伝える糸",
           "gloss": "釣り糸",
           "status": "verified"
         },
@@ -80,7 +81,7 @@
           "key": "mw/1/noun/1b(2)/1",
           "fingerprint": "b96d6a43ef85a5bd197e4b3208119c75ec9f5a506f0e591f9268052032348eb7",
           "core": "c1",
-          "interpretation": "つないだひもを長くするように、新戦術を試せる範囲を広く取った",
+          "interpretation": "糸を緩めるほど動ける幅が広がる",
           "gloss": "自由裁量",
           "status": "verified"
         },
@@ -88,7 +89,7 @@
           "key": "mw/1/noun/1c/1",
           "fingerprint": "b2cdf5e977797911323aaf3a499d1b3e7755467bb20783e7bda192e21839672a",
           "core": "c1",
-          "interpretation": "二本の柱の間に張った糸のまっすぐな筋を壁の基準にする",
+          "interpretation": "張った糸でまっすぐな筋を示す",
           "gloss": "水糸",
           "status": "verified"
         },
@@ -96,7 +97,7 @@
           "key": "mw/1/noun/1d(1)/1",
           "fingerprint": "67d4b8944536bf5ccac5d64b900da3de8605339442e4aa14b37ce23bdc586af3",
           "core": "c1",
-          "interpretation": "水を送り届けるために延びる管の途中から水が漏れた",
+          "interpretation": "水の通り道が一本につながる",
           "gloss": "水道管",
           "status": "verified"
         },
@@ -104,7 +105,7 @@
           "key": "mw/1/noun/1d(2)/1",
           "fingerprint": "c6da2f31f8f7f367c8c1f535b9238de71f5557e6c44dcb1abed726a41d79639e",
           "core": "c1",
-          "interpretation": "薬液を腕まで通す細い管を確認した",
+          "interpretation": "液を体内に送る細い通り道",
           "gloss": "点滴チューブ",
           "status": "verified"
         },
@@ -112,7 +113,7 @@
           "key": "mw/1/noun/1e(1)/1",
           "fingerprint": "d881fe6f150900dfb485701068238faad8c865113ef377e8787a7070d178937d",
           "core": "c1",
-          "interpretation": "電話の信号を運ぶ線が嵐で物理的に落ちた",
+          "interpretation": "離れた電話同士を結ぶ線",
           "gloss": "電話線",
           "status": "verified"
         },
@@ -120,7 +121,7 @@
           "key": "mw/1/noun/1e(1).also/1",
           "fingerprint": "e7f911a1676a196d8bb3767a99b2a18dd57776dd0aeeaefe3c5cabd5fd4c8235",
           "core": "c1",
-          "interpretation": "事業所間を結んでデータを通す専用の経路だ",
+          "interpretation": "情報の通り道で拠点を結ぶ",
           "gloss": "データ回線",
           "status": "verified"
         },
@@ -128,7 +129,7 @@
           "key": "mw/1/noun/1e(2)/1",
           "fingerprint": "9e1c53da17e7048be4865e62bd41c692c7649aa013cd7d07b850d8603c7b35f1",
           "core": "c1",
-          "interpretation": "途切れる原因を二人を結ぶ通信経路の不調に求める",
+          "interpretation": "声を運ぶ経路の具合を指す",
           "gloss": "回線の状態",
           "status": "verified"
         },
@@ -136,7 +137,7 @@
           "key": "mw/1/noun/1e(2).also/1",
           "fingerprint": "51d3f09d6d21e1225c670ee5362cdff70d49c6749dde9d63af1ab614fb21c062",
           "core": "c1",
-          "interpretation": "複数ある電話の接続経路を番号で区別する",
+          "interpretation": "通信の経路を番号で区別する",
           "gloss": "～番回線",
           "status": "verified"
         },
@@ -144,7 +145,7 @@
           "key": "mw/1/noun/1e(3)/1",
           "fingerprint": "ead421f228a2609343024591b0d09d0bd6a103031e48f8bcaf9bafa12ed9ad37",
           "core": "c1",
-          "interpretation": "谷を越えて電気を送る線が延びている",
+          "interpretation": "電気の通り道を長く渡す",
           "gloss": "送電線",
           "status": "verified"
         },
@@ -152,7 +153,7 @@
           "key": "mw/1/noun/2a(1)/1",
           "fingerprint": "8a6efe9f80e2f62574643304c449fb798735a6fe77d15745feb515a93ace88c3",
           "core": "c1",
-          "interpretation": "文字が横に並んだ最初のひと続きだけを読む",
+          "interpretation": "文字を一筋に並べたまとまり",
           "gloss": "行",
           "status": "verified"
         },
@@ -160,7 +161,7 @@
           "key": "mw/1/noun/2a(1).also/1",
           "fingerprint": "9362cf71879a8a42c76b9dffc2237bdb501429a69dc980f1576337ff8c3df276",
           "core": "c1",
-          "interpretation": "文字が一列入る分の空間を段落の間に残す",
+          "interpretation": "文字のない一行分の空間",
           "gloss": "空行",
           "status": "verified"
         },
@@ -168,7 +169,7 @@
           "key": "mw/1/noun/2a(2)/1",
           "fingerprint": "55af0cbc1bf7e2757e4db846030c84e174985c263ade508e5157875c4bfa2332",
           "core": "c1",
-          "interpretation": "詩を区切る一行ごとの末尾を一つおきに比べる",
+          "interpretation": "詩を一筋ずつに区切る",
           "gloss": "詩行",
           "status": "verified"
         },
@@ -176,7 +177,7 @@
           "key": "mw/1/noun/2a(3)/1",
           "fingerprint": "69742ad7c70d94d7521f717bb25360c84dd48a3a64c64fd4717beff69740efd9",
           "core": "c1",
-          "interpretation": "プログラム中の一列分の記述だけで不具合が直った",
+          "interpretation": "命令を記した一行を数える",
           "gloss": "コード一行",
           "status": "verified"
         },
@@ -184,7 +185,7 @@
           "key": "mw/1/noun/2b/1",
           "fingerprint": "5746c75c3c15d76c5f45e129077bd2e2aea1f417b6413d3447591d2a522ae016",
           "core": "c1",
-          "interpretation": "一行ほどの短い便りでよいから連絡がほしい",
+          "interpretation": "一行ほどの短い便りを送る",
           "gloss": "一筆",
           "status": "verified"
         },
@@ -192,7 +193,7 @@
           "key": "mw/1/noun/2d/1",
           "fingerprint": "5e1d93383ad7c3dc01534573ea2fccda81b8bdecbcc6197107095eafab22ff84",
           "core": "c1",
-          "interpretation": "台本に何行にもわたって書かれた役者の発言部分",
+          "interpretation": "台本の行から口にする言葉へ",
           "gloss": "せりふ",
           "status": "verified"
         },
@@ -200,7 +201,7 @@
           "key": "mw/1/noun/3a/1",
           "fingerprint": "e67cafec6de0d854952c07cedecfac2194045efc20cebb863a2ff00bfe054f9f",
           "core": "c1",
-          "interpretation": "大理石の中を一本の白い模様が走っている",
+          "interpretation": "地の色を貫く細長い模様",
           "gloss": "筋",
           "status": "verified"
         },
@@ -208,7 +209,7 @@
           "key": "mw/1/noun/3b/1",
           "fingerprint": "3bd28cc6bd9bdcefc6043a3069b130566d7c3a6bc871ac9db7f389c752098ab9",
           "core": "c1",
-          "interpretation": "笑ったとき目の周りに細い筋が何本も浮かぶ",
+          "interpretation": "皮膚に走る細い筋",
           "gloss": "小じわ",
           "status": "verified"
         },
@@ -216,7 +217,7 @@
           "key": "mw/1/noun/3c/1",
           "fingerprint": "5f33ff5afaf3d7e2b048994a3ac13884ff20a934dcb159b8f4b0db4eb9496ff3",
           "core": "c1",
-          "interpretation": "球が進むはずだった筋から風で外れた",
+          "interpretation": "進むはずの道筋を描く",
           "gloss": "軌道",
           "status": "verified"
         },
@@ -224,7 +225,7 @@
           "key": "mw/1/noun/3d(1)/1",
           "fingerprint": "f025dfda2e393c3d36b6544dad91da784437c8a4c79d970cc5b76880d3b48dd4",
           "core": "c1",
-          "interpretation": "結果を先行研究と並べてみて、同じ筋に乗り食い違わない",
+          "interpretation": "同じ筋の上に結果が並ぶ",
           "gloss": "一致している",
           "status": "verified"
         },
@@ -232,7 +233,7 @@
           "key": "mw/1/noun/3d(2)/1",
           "fingerprint": "48febdd5ae8e2d19dab6eb4b117d2a40237e4bd7dd4ff717757dad2fc9400d56",
           "core": "c1",
-          "interpretation": "乱れた列をそろえ直すように教師がクラスの行動を正した",
+          "interpretation": "乱れた列を元どおりに戻す",
           "gloss": "規律に従わせる",
           "status": "verified"
         },
@@ -240,7 +241,7 @@
           "key": "mw/1/noun/3e(1)/1",
           "fingerprint": "c85df57bf6aefab4a0fb4061c967c06dbe07c822ab8667887fee39194ee9d632",
           "core": "c1",
-          "interpretation": "川の流れに沿って二つの行政区域が分かれる",
+          "interpretation": "二つの地域を一本で隔てる",
           "gloss": "郡境",
           "status": "verified"
         },
@@ -248,7 +249,7 @@
           "key": "mw/1/noun/3e(2)/1",
           "fingerprint": "41555426561525195376849f35495ec835fcb1e70a6b15fd415c6ad7936b7301",
           "core": "c1",
-          "interpretation": "自信と傲慢を分ける線が細く、わずかな差で越えてしまう",
+          "interpretation": "よく似たものをわずかな差で分ける",
           "gloss": "微妙な境目",
           "status": "verified"
         },
@@ -256,7 +257,7 @@
           "key": "mw/1/noun/3f/1",
           "fingerprint": "10510ff03269222168d1876c2721d12e5e5eb27a4361dce6a04857b4360a54e2",
           "core": "c1",
-          "interpretation": "列車が進む道筋を倒木が横切っている",
+          "interpretation": "列車が走る筋を地上に敷く",
           "gloss": "線路",
           "status": "verified"
         },
@@ -264,7 +265,7 @@
           "key": "mw/1/noun/3g/1",
           "fingerprint": "0028eb27d40242faf1a17640ba8ec3964b0a9212f02003c961d7753c11c293a9",
           "core": "c1",
-          "interpretation": "小説に登場する粉の細長く連なった形を指す",
+          "interpretation": "粉を細長い筋にした形",
           "gloss": "一筋",
           "status": "verified"
         },
@@ -272,7 +273,7 @@
           "key": "mw/1/noun/4a/1",
           "fingerprint": "eefaf7eb3b50ad391016a6786928524cc3e83d69d4e7091ea23c2b0cc129863c",
           "core": "c1",
-          "interpretation": "違法駐車への対応で市長が一貫して取る姿勢を一本の筋と捉える",
+          "interpretation": "行動を貫く一定の方向",
           "gloss": "方針",
           "status": "verified"
         },
@@ -280,7 +281,7 @@
           "key": "mw/1/noun/4b/1",
           "fingerprint": "42e83caadf8f6fc1712587d102008127e000158a6d70de59c20fee943e367f78",
           "core": "c1",
-          "interpretation": "さまざまな仕事のうち相手がどの系統に属するかを尋ねる",
+          "interpretation": "仕事を同じ系統でくくる",
           "gloss": "職種",
           "status": "verified"
         },
@@ -288,7 +289,7 @@
           "key": "mw/1/noun/4c/1",
           "fingerprint": "45de296685f6ebc9f4189aa12a2d30a8364cf7d34e0014aa4aa8f13784d77d1a",
           "core": "c1",
-          "interpretation": "宿題をなくしたという筋書きを何度も聞いた言い訳として退けている",
+          "interpretation": "繰り返し口にするせりふ",
           "gloss": "決まり文句",
           "status": "verified"
         },
@@ -296,7 +297,7 @@
           "key": "mw/1/noun/5a/1",
           "fingerprint": "acbac25c91c84aa8f9eaa5d65f9f4383ded0769b34227b0d5450db3290425171",
           "core": "c1",
-          "interpretation": "冗談として許される範囲を区切る境界を越えた",
+          "interpretation": "許せる範囲を区切る境界",
           "gloss": "一線",
           "status": "verified"
         },
@@ -304,7 +305,7 @@
           "key": "mw/1/noun/6a(1)/1",
           "fingerprint": "496ab8e648b044706383b9e1b7ff3137c2ea0ec10cc1609234df05fc6326340b",
           "core": "c1",
-          "interpretation": "何代にもわたる医師を血縁で一本につないでさかのぼる",
+          "interpretation": "親から子へ職業がつながる",
           "gloss": "家系",
           "status": "verified"
         },
@@ -312,7 +313,7 @@
           "key": "mw/1/noun/6a(2)/1",
           "fingerprint": "dc440e6217ef8e7ad59370ae65a903c365ad3532f5954febf7560837bf909414",
           "core": "c1",
-          "interpretation": "牛の祖先から子へのつながりを二つの別々の系統に分ける",
+          "interpretation": "祖先から続く血のつながり",
           "gloss": "血統",
           "status": "verified"
         },
@@ -320,7 +321,7 @@
           "key": "mw/1/noun/6a(3)/1",
           "fingerprint": "81a7668f60bb2f32f61de61d40dbd9c1e2b999bb0ae96802749d1ab1161a0804",
           "core": "c1",
-          "interpretation": "電信からスマートフォンまでの発明を発展の筋道でつなぐ",
+          "interpretation": "発展の道筋を一本につなぐ",
           "gloss": "系譜",
           "status": "verified"
         },
@@ -328,7 +329,7 @@
           "key": "mw/1/noun/6b/1",
           "fingerprint": "3b77298da7cae4413c5b40c85967ebdb144ff74b92d2801d2d8bf694836305a1",
           "core": "c1",
-          "interpretation": "敵の兵が連なって守る境界を伝令がすり抜けた",
+          "interpretation": "兵が連なって作る防御の境界",
           "gloss": "戦線",
           "status": "verified"
         },
@@ -336,7 +337,7 @@
           "key": "mw/1/noun/6c/1",
           "fingerprint": "856738d020f4f8f3a64045180a1a65d304f18c13af3c74530da960da91f41529",
           "core": "c1",
-          "interpretation": "兵士たちが同じ丘に向かって横に並んだ",
+          "interpretation": "兵が横に一本の筋を作る",
           "gloss": "横一列",
           "status": "verified"
         },
@@ -344,7 +345,7 @@
           "key": "mw/1/noun/6d/1",
           "fingerprint": "8ab7b728038f57d4fdb29a37cc14516ccd61add0288ccacedae57fa7631ac7f9",
           "core": "c1",
-          "interpretation": "旗艦の後に船が続き進行方向に一本の列を作る",
+          "interpretation": "先頭に続き縦に連なる",
           "gloss": "一列で",
           "status": "verified"
         },
@@ -352,7 +353,7 @@
           "key": "mw/1/noun/6g/1",
           "fingerprint": "5945cbefa2758d1932b4e205d5f8312d72af8cd1d591d7ae1a7e454e5168e3c6",
           "core": "c1",
-          "interpretation": "ポプラが畑の縁に沿って一列に生えている",
+          "interpretation": "木が境に沿って一列に続く",
           "gloss": "並木",
           "status": "verified"
         },
@@ -360,7 +361,7 @@
           "key": "mw/1/noun/6g.also/1",
           "fingerprint": "f1a09d46ecceb03a92873e0d7b7621e75b9379b3cbc0f56128afcb59515993da",
           "core": "c1",
-          "interpretation": "パン店の前に待つ人が次々と後ろにつながった",
+          "interpretation": "順番を待つ人が連なる",
           "gloss": "行列",
           "status": "verified"
         },
@@ -368,7 +369,7 @@
           "key": "mw/1/noun/6h(1)/1",
           "fingerprint": "b8b895db855bb88df8530fbd0f9e7673d8c6aad4788f75d30f0ad7d6520786d3",
           "core": "c1",
-          "interpretation": "島々を結んで繰り返し運航する道筋を指す",
+          "interpretation": "船が決まった経路で島を結ぶ",
           "gloss": "定期航路",
           "status": "verified"
         },
@@ -376,7 +377,7 @@
           "key": "mw/1/noun/6h(2)/1",
           "fingerprint": "c0b830cea4f419ab51e5938d58dcc894c18e42714bc6a5dfeb3a2b784ea07629",
           "core": "c1",
-          "interpretation": "十二の駅をつないで地下鉄が走る経路だ",
+          "interpretation": "いくつもの駅を一筋に結ぶ",
           "gloss": "路線",
           "status": "verified"
         },
@@ -384,7 +385,7 @@
           "key": "mw/1/noun/6h(2).also/1",
           "fingerprint": "c66fbcef2a0ef2f4d5a0f34ccc33944566b200828e324221f5e48d2262c65be7",
           "core": "c1",
-          "interpretation": "クルーズの航路から、その便を運営し欠航を決める会社へ焦点が移る",
+          "interpretation": "航路から運航する会社を指す",
           "gloss": "船会社",
           "status": "verified"
         },
@@ -392,7 +393,7 @@
           "key": "mw/1/noun/6i/1",
           "fingerprint": "195576b50c85568fffbddb70cdd5658c95a3448b7e36d2115c513756eb0b2585",
           "core": "c1",
-          "interpretation": "低い音を時間順につないだ筋がチェロの旋律を下支えする",
+          "interpretation": "低い音を順につないだ流れ",
           "gloss": "低音の流れ",
           "status": "verified"
         },
@@ -400,7 +401,7 @@
           "key": "mw/1/noun/6j(1)/1",
           "fingerprint": "30ee8a02f75c8191dbba0e6730559ee7850eb2bfcea0b18d41f3e014f1912762",
           "core": "c1",
-          "interpretation": "部品が一連の工程を順に通る仕組みがベルトの故障で止まった",
+          "interpretation": "作業の各段階を一列につなぐ",
           "gloss": "組立ライン",
           "status": "verified"
         },
@@ -408,7 +409,7 @@
           "key": "mw/1/noun/6k(1)/1",
           "fingerprint": "51f23d5223e3bfce96d7ab93477ab8c556b65fe058a337aa77c06c4841491591",
           "core": "c1",
-          "interpretation": "攻撃側で横に並びパスを出す選手を守る一団だ",
+          "interpretation": "横に並び味方を守る選手たち",
           "gloss": "攻撃側の前衛陣",
           "status": "verified"
         },
@@ -416,7 +417,7 @@
           "key": "mw/1/noun/6k(2)/1",
           "fingerprint": "4f871eb9afd309205c2625f77fa7766377ed0b794addc62cbb1c68f073da9988",
           "core": "c1",
-          "interpretation": "守る選手が連なって作る壁を走者が突破した",
+          "interpretation": "相手を阻む選手の並び",
           "gloss": "守備ライン",
           "status": "verified"
         },
@@ -424,7 +425,7 @@
           "key": "mw/1/noun/6l/1",
           "fingerprint": "131f5920dd1579e13f7ccab7e4a63181009b72c75c24e08b8d9bf81e0149cb20",
           "core": "c1",
-          "interpretation": "アイスホッケーで一緒に氷上に出る一組の選手",
+          "interpretation": "一緒に出る前衛を一組にする",
           "gloss": "選手の組",
           "status": "verified"
         },
@@ -432,7 +433,7 @@
           "key": "mw/1/noun/7a(1)/1",
           "fingerprint": "33882f1d16e1dd821c362db8de2ab7aa7a91ab57ec598bb8623cee371f0cbee8",
           "core": "c1",
-          "interpretation": "同じ緯度の地点をつないだ線を十度ごとに地図に描く",
+          "interpretation": "同じ緯度の地点を結ぶ",
           "gloss": "緯線",
           "status": "verified"
         },
@@ -440,7 +441,7 @@
           "key": "mw/1/noun/7a(2)/1",
           "fingerprint": "a85ba6c193482f6923af0efc84ccd6645b6dc054274cc7168b63b7e61af501b1",
           "core": "c1",
-          "interpretation": "大文字の the Line が地球を南北に分ける特定の線を指す",
+          "interpretation": "地球を南北に二分する線",
           "gloss": "赤道",
           "status": "verified"
         },
@@ -448,7 +449,7 @@
           "key": "mw/1/noun/7b/1",
           "fingerprint": "b246cfa7d9c9bcc795396aead9d9c6c0f97481d9ad547f912cce7fab16bade38",
           "core": "c1",
-          "interpretation": "同じ高さを結ぶ線どうしが近いほど短い距離で高さが変わる",
+          "interpretation": "同じ高さの地点を結ぶ",
           "gloss": "等高線",
           "status": "verified"
         },
@@ -456,7 +457,7 @@
           "key": "mw/1/noun/7c/1",
           "fingerprint": "d434aa333f9eca2a23f9ff516378b9fbc8cd718d4d44f49707ec16936feb681c",
           "core": "c1",
-          "interpretation": "音の高さを示す五本の横線の中央に音符が載る",
+          "interpretation": "音の高さを定める横の筋",
           "gloss": "五線の一本",
           "status": "verified"
         },
@@ -464,7 +465,7 @@
           "key": "mw/1/noun/7d/1",
           "fingerprint": "a46fdcf60699591e2b4b7a56790035113e855494689520d0785d0f196ca4cab4",
           "core": "c1",
-          "interpretation": "筆などで引いたわずかな筋で顔の特徴を表した",
+          "interpretation": "筆の通った跡で形を示す",
           "gloss": "描線",
           "status": "verified"
         },
@@ -472,7 +473,7 @@
           "key": "mw/1/noun/7f(1)/1",
           "fingerprint": "23aa3271ec42efd8837b0bc2a597305ff53d5338f07b5ebb93d21ca7f8b48a97",
           "core": "c1",
-          "interpretation": "サーブの際に足の位置を判定するコート上の線だ",
+          "interpretation": "コートの内外を区切る印",
           "gloss": "境界線",
           "status": "verified"
         },
@@ -480,7 +481,7 @@
           "key": "mw/1/noun/7f(2)/1",
           "fingerprint": "cd6bdc5c83b03541ec5a5778356045762a760d83987484ae6a9370ceb18419b6",
           "core": "c1",
-          "interpretation": "競技場を横切る距離の目印のうち二十ヤードの位置",
+          "interpretation": "距離を示すため横に引く線",
           "gloss": "ヤード線",
           "status": "verified"
         },
@@ -488,7 +489,7 @@
           "key": "mw/1/noun/7f(3)/1",
           "fingerprint": "87090c71896ad74e04740cca9c052b65a838002ff8eb8492541919f9096a49cf",
           "core": "c1",
-          "interpretation": "次のプレーが始まる際に両チームを隔てる基準線",
+          "interpretation": "両チームが向かい合う境界",
           "gloss": "スクリメージライン",
           "status": "verified"
         },
@@ -496,7 +497,7 @@
           "key": "mw/1/noun/8/1",
           "fingerprint": "86637fbddbb4bd4425fe326b6827b937f96b16bbd4d977a878bbbf4892252ad8",
           "core": "c1",
-          "interpretation": "二点を曲がらずに結ぶ幾何学上の線だ",
+          "interpretation": "曲がらずに二点を結ぶ筋",
           "gloss": "直線",
           "status": "verified"
         },
@@ -504,7 +505,7 @@
           "key": "mw/1/noun/9a/1",
           "fingerprint": "a212708b0770e932248820385b4a02b8da298f3859f2a1990892d3cad243e2ad",
           "core": "c1",
-          "interpretation": "山々と空の境を目でたどるとぎざぎざの筋になる",
+          "interpretation": "峰をつなぐ空との境目",
           "gloss": "稜線",
           "status": "verified"
         },
@@ -512,7 +513,7 @@
           "key": "mw/1/noun/9b/1",
           "fingerprint": "4070022174875a52b9c1c9b91f178e3d87deead135c67b65208284c40f8c035a",
           "core": "c1",
-          "interpretation": "細部を省き大筋だけ伝える",
+          "interpretation": "細部を省いて主要な筋を残す",
           "gloss": "大筋",
           "status": "verified"
         },
@@ -520,7 +521,7 @@
           "key": "mw/1/noun/11/1",
           "fingerprint": "b41697d5e4063e150b95577376b8237cdda793ddf263cb881c6a977b93e4b3b0",
           "core": "c1",
-          "interpretation": "特徴を持つ登山靴を一つの商品群としてそろえる",
+          "interpretation": "共通の特徴でつながる商品群",
           "gloss": "シリーズ",
           "status": "verified"
         },
@@ -528,7 +529,7 @@
           "key": "mw/1/noun/12a/1",
           "fingerprint": "b4dc1b9afa208f69e4498e4372a52c9faf8d9029b35ea2e4ba906479044729c0",
           "core": "c1",
-          "interpretation": "よい整備士にたどり着く手掛かりをつながりと捉える",
+          "interpretation": "相手にたどり着く手掛かり",
           "gloss": "心当たり",
           "status": "verified"
         },
@@ -536,7 +537,7 @@
           "key": "mw/1/noun/12b/1",
           "fingerprint": "733d4803d59c0c6a16aa6d51f2286fd6f8ac4fd388f89e95fc39ef19b03ee113",
           "core": "c1",
-          "interpretation": "betting line はここでは新聞に載っていた賭けの数値を指す",
+          "interpretation": "勝敗の見込みを表す数値",
           "gloss": "オッズ",
           "status": "verified"
         },
@@ -544,7 +545,7 @@
           "key": "mw/1/noun/14/1",
           "fingerprint": "f6fd636b3176f23589907976a2de1ec2de54c21a081dbd24732721ac905208a1",
           "core": "c1",
-          "interpretation": "打球が高く弧を描かず鋭くほぼ一直線に飛んだ",
+          "interpretation": "一直線に飛ぶ鋭い打球",
           "gloss": "ライナー",
           "status": "verified"
         },
@@ -552,7 +553,7 @@
           "key": "mw/1/noun/15/1",
           "fingerprint": "0771cf041516818e0866c8c9dbaa71692f064521bf132fc3bed2e0adf6c1301d",
           "core": "c1",
-          "interpretation": "調理から盛り付けまでの作業台が並ぶ場所で料理人が働いた",
+          "interpretation": "調理の工程に沿って並ぶ作業場",
           "gloss": "調理場の持ち場",
           "status": "verified"
         },
@@ -560,7 +561,7 @@
           "key": "mw/2/vt/1/1",
           "fingerprint": "011d41883caf25b8486797c5313c917212b3737d2b24ef4955f23e5112374fd6",
           "core": "c1",
-          "interpretation": "字を一列ずつそろえるため紙にあらかじめ筋を引いた",
+          "interpretation": "文字をそろえる目印を引く",
           "gloss": "罫線を引く",
           "status": "verified"
         },
@@ -568,7 +569,7 @@
           "key": "mw/2/vt/2/1",
           "fingerprint": "d891b2abd438c52e3b37c954b24474d2e761b7344e09a25c145a7ab80e69f11f",
           "core": "c1",
-          "interpretation": "色の前に線を使って船の外形を画面に入れた",
+          "interpretation": "輪郭を線で浮かび上がらせる",
           "gloss": "線で描き込む",
           "status": "verified"
         },
@@ -576,7 +577,7 @@
           "key": "mw/2/vt/3/1",
           "fingerprint": "312364a7cfaf6383d077710fa6f65e9b7aaa3ac1ee614647d474b031c90b23b6",
           "core": "c1",
-          "interpretation": "通り道の形をなぞるように列を作った",
+          "interpretation": "道筋に沿って人の列を作る",
           "gloss": "沿って並ぶ",
           "status": "verified"
         },
@@ -584,7 +585,7 @@
           "key": "mw/2/vt/4/1",
           "fingerprint": "18218407ff27943389fd51b64a41a026f24ecf79ac002c9323788035662bf0d9",
           "core": "c1",
-          "interpretation": "up で椅子の位置をそろえ、壁を列の基準にする",
+          "interpretation": "位置を一本の筋にそろえる",
           "gloss": "一列に並べる",
           "status": "verified"
         },
@@ -592,7 +593,7 @@
           "key": "mw/2/vt/5/1",
           "fingerprint": "1a0db453682853f944a9f9d2a6847357244bacc186ba880fbefec86264c3b6c9",
           "core": "c1",
-          "interpretation": "球を右方向へ低くまっすぐ飛ばした",
+          "interpretation": "一直線に飛ぶ打球を放つ",
           "gloss": "ライナーで打つ",
           "status": "verified"
         },
@@ -600,7 +601,7 @@
           "key": "mw/2/vi/1/1",
           "fingerprint": "b074c798707492dacf1df4c481ccefac5b089680fc5a7a57f4769578224a8229",
           "core": "c1",
-          "interpretation": "打球の飛び方を lined、遊撃手に捕られた結果を out が示す",
+          "interpretation": "直線的な打球を捕られる",
           "gloss": "ライナーでアウトになる",
           "status": "verified"
         },
@@ -608,7 +609,7 @@
           "key": "mw/2/vi/2/1",
           "fingerprint": "89ac1a3b1a5f1d152fced9fd5dcdf0f2e67b5851d2b977282f116527c151df5f",
           "core": "c1",
-          "interpretation": "折った後に二つの穴の中心が同じ軸上に来る",
+          "interpretation": "同じ軸の上に位置がそろう",
           "gloss": "ぴったり重なる",
           "status": "verified"
         },
@@ -616,7 +617,7 @@
           "key": "mw/3/vt/1/1",
           "fingerprint": "49d379b0ab2d667a53f331b558694ea18d7d81032380fb724c6d81e015327f37",
           "core": "c2",
-          "interpretation": "withは型の内面に沿わせる材料",
+          "interpretation": "容器の内面に紙を重ねる",
           "gloss": "敷く",
           "status": "verified"
         },
@@ -624,7 +625,7 @@
           "key": "mw/3/vt/2/1",
           "fingerprint": "46dd9352f5a46d900f064f077c4c957c1419ae7a7ed2a42234dc8d8b01c9d9fe",
           "core": "c2",
-          "interpretation": "胃の内側を覆うようにおなかを満たし、歩く準備になった",
+          "interpretation": "胃の内側を食べ物で覆う",
           "gloss": "腹ごしらえをする",
           "status": "verified"
         },
@@ -632,7 +633,7 @@
           "key": "mw/3/vt/3/1",
           "fingerprint": "2279af7db3e1f3bb074539361376c5b1fd7bd48199c77d00ba9acc8d5722ecda",
           "core": "c2",
-          "interpretation": "ウールが足に触れる側を一面に覆っている",
+          "interpretation": "内側を別の素材で包む",
           "gloss": "裏地になっている",
           "status": "verified"
         },
@@ -640,7 +641,7 @@
           "key": "extra/read between the lines",
           "fingerprint": "b864f224e4738ee52602c90d00abab274f71fe94b723bd44e5d3ee62ca9f5484",
           "core": "c1",
-          "interpretation": "文字の並ぶ行そのものに書かれていない本心を言葉の端から推し量る",
+          "interpretation": "書かれた行の隙間に真意を探る",
           "gloss": "行間を読む",
           "status": "verified"
         },
@@ -648,7 +649,7 @@
           "key": "extra/on the line",
           "fingerprint": "d7af285a00bd1f754b7dcb9f1b745f89150097984dc427d9dd37e674199e4d53",
           "core": "c1",
-          "interpretation": "評判が保てるか失われるかの境目にあるという慣用表現",
+          "interpretation": "失うかどうかの境目に立つ",
           "gloss": "危うい立場にある",
           "status": "verified"
         },
@@ -656,7 +657,7 @@
           "key": "extra/in line for",
           "fingerprint": "34337ffa2319cbe078fae9fc4ad31930b8823adf958e582dfcce32cbe4919d5d",
           "core": "c1",
-          "interpretation": "昇進を待つ人を順に並べたとき次に番が来る位置にいる",
+          "interpretation": "順番待ちの列で次に控える",
           "gloss": "次の候補",
           "status": "verified"
         },
@@ -664,7 +665,7 @@
           "key": "extra/draw the line at",
           "fingerprint": "576c78f9a8ef0cc0f45832f7f7efabd30ee634fbd04e467b0cb63dd8df579e5e",
           "core": "c1",
-          "interpretation": "勉強を手伝える範囲の境界を、宿題の代行の手前に引く",
+          "interpretation": "引き受ける範囲に境界を引く",
           "gloss": "～まではしない",
           "status": "verified"
         },
@@ -672,7 +673,7 @@
           "key": "extra/along the lines of",
           "fingerprint": "254c5b36660c109f0defc382d5532898e5a619ca97069317debe4a20f791b8f9",
           "core": "c1",
-          "interpretation": "写真エッセイの特徴に沿った大まかな構想を示す",
+          "interpretation": "同じ道筋に沿ったものを考える",
           "gloss": "～のような方向の",
           "status": "verified"
         },
@@ -680,7 +681,7 @@
           "key": "extra/line up",
           "fingerprint": "b1eb2c33ec9aaa16b8db069989ae6de951b2d5f14ac60d33530f00e99b009dbd",
           "core": "c1",
-          "interpretation": "登壇者の顔ぶれをそろえ、予定に組み込める状態にした",
+          "interpretation": "必要な人を前もってそろえる",
           "gloss": "手配する",
           "status": "verified"
         },
@@ -688,7 +689,7 @@
           "key": "extra/wait in line",
           "fingerprint": "afaff9adc58aea35d00f37554c7094f409037e83f25485fd01bcf1562039efbb",
           "core": "c1",
-          "interpretation": "展示を待つ人の列の一員として順番を待った",
+          "interpretation": "待つ人の列の一部になる",
           "gloss": "列に並んで",
           "status": "verified"
         },
@@ -696,7 +697,7 @@
           "key": "extra/line of sight",
           "fingerprint": "c1fcfec0de51ae7922870cddba3abefc2d09088c463a92354f63cf3f94f22f6b",
           "core": "c1",
-          "interpretation": "目から見たいものへ伸びる直線を柱が遮った",
+          "interpretation": "目と対象を結ぶ一本の筋",
           "gloss": "視線",
           "status": "verified"
         }
