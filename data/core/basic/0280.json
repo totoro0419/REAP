@@ -1,0 +1,872 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:280",
+      "headword": "real",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/real",
+        "https://www.merriam-webster.com/dictionary/real"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "現実にある",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 rēs",
+                "meaning": "物事"
+              },
+              {
+                "form": "-ālis",
+                "meaning": "〜に関する"
+              }
+            ],
+            "meaning": "現実の物事に関する"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "王に由来する通貨名",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 rex",
+                "meaning": "王"
+              },
+              {
+                "form": "-ālis",
+                "meaning": "〜に関する"
+              }
+            ],
+            "meaning": "王の貨幣"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c3",
+          "image": "実数の範囲",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 reālis",
+                "meaning": "現実の"
+              }
+            ],
+            "meaning": "現実の"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "fd6bf30b7392f2e71e4db91d140a2442e150e4d58cc276af54366c83e7fc4f38",
+          "core": "c1",
+          "interpretation": "想像の中だけにとどまらない",
+          "gloss": "実在する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "8bc4f72e384c23665bf88d4dfd9d5c2876966843bdf64cbf12c129c75186001b",
+          "core": "c1",
+          "interpretation": "材質が模造品ではない",
+          "gloss": "本物の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b.also/1",
+          "fingerprint": "a8070125856044be2cd14bfb6e18a85983beaa91d0ef2aef76551d50dfbeddbd",
+          "core": "c1",
+          "interpretation": "理想の条件を本当に備えた",
+          "gloss": "真の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1c(1)/1",
+          "fingerprint": "0e4a665d4959fc35409fb30a169f68ae47e135ba5926326d731ce5ed8891c9e6",
+          "core": "c1",
+          "interpretation": "実際に起こった出来事",
+          "gloss": "実際の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1c(2)/1",
+          "fingerprint": "fc5be27ee4995729332d7240e404e5bdfe3eb423a822bd5962f4c61cc4bc1d1e",
+          "core": "c1",
+          "interpretation": "考えの外で物事が起こる場",
+          "gloss": "現実の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1c(3)/1",
+          "fingerprint": "05dd68f8b489d7e88e772ecb471de294323a7a59302a9b2d22b7a81967b7a943",
+          "core": "c1",
+          "interpretation": "現実にありそうな感じを与える",
+          "gloss": "真に迫った",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1c(4)/1",
+          "fingerprint": "152cd60e3cd6c249bfb79693f9487e6da0a834f1c380c9ed156ea689b0c3fbfb",
+          "core": "c1",
+          "interpretation": "理想化せず実際の性質を持つ",
+          "gloss": "実在の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1d/1",
+          "fingerprint": "75cc0039ca3498cbec3d3d97779d68272e2b43e430e012703b0e02902d50071b",
+          "core": "c1",
+          "interpretation": "評価がぴったり当てはまると強める",
+          "gloss": "まさに",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1e/1",
+          "fingerprint": "1b1e4758216ea889da3ff7e3490b0448c4bcf165cbcd77914f26e18b2b4815b0",
+          "core": "c1",
+          "interpretation": "表面の奥にある中心的な",
+          "gloss": "本当の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1f/1",
+          "fingerprint": "adbfa3e7d29edd4627e291e0e64d5fbe840135a13f93e88e7663d217b3fd2fca",
+          "core": "c1",
+          "interpretation": "物価変動を除いた購買力で見る",
+          "gloss": "実質の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1g(1)/1",
+          "fingerprint": "d061d41d4158c7909097efe28b0ed40a341160a4ab5c3e3e48afb7260ebc5dab",
+          "core": "c3",
+          "interpretation": "実数の範囲にある解",
+          "gloss": "実根",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1g(2)/1",
+          "fingerprint": "05a124c5b700fceb53ee2a911e624234c42b1bd6656fab7b73c2e441158b6c93",
+          "core": "c3",
+          "interpretation": "実数を基礎とする解析",
+          "gloss": "実解析",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1g(3)/1",
+          "fingerprint": "1f217131555e0221c3dc7c4700cfa18e19de110fe03427bb049caebc482b1330",
+          "core": "c3",
+          "interpretation": "実数の範囲で選ぶ値",
+          "gloss": "実数の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "880397dddab5727da15c59fcde185de60ec7dbdb405d809a4f0b989977d3a1d0",
+          "core": "c1",
+          "interpretation": "土地や建物に関わる財産",
+          "gloss": "不動産の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/—/1",
+          "fingerprint": "642bdf24d444831a7c9385cf6175b7d9965692df998bcedcefe25b206337fa36",
+          "core": "c1",
+          "interpretation": "程度を強める口語の副詞",
+          "gloss": "とても",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/—/1",
+          "fingerprint": "828fbe9c85fc49a9fc63cddf52e96631365b065384d972ab4e40cdea66e9a12c",
+          "core": "c1",
+          "interpretation": "想像と対になる実在の側",
+          "gloss": "現実",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/—.especially/1",
+          "fingerprint": "bb11c89f78afb2a29c2fda2ce18023a727f0b74abcf0fd689b632b9dfbf4d147",
+          "core": "c3",
+          "interpretation": "実数全体をひとまとめにする",
+          "gloss": "実数全体",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/1/1",
+          "fingerprint": "0f05391375dc269736928db7bf879c8f8ae8941503c221e8b7759c27fe323820",
+          "core": "c2",
+          "interpretation": "ブラジルで金額を数える単位",
+          "gloss": "レアル",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/2/1",
+          "fingerprint": "6f24e83ab24055061e30335a64431df7482ec847e307e98b152e18d96ac9b99e",
+          "core": "c2",
+          "interpretation": "ポルトガルの旧貨幣単位",
+          "gloss": "レアル",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/noun/—/1",
+          "fingerprint": "4644b905854d397362d7a9fa56981767fcd066012d7452a05500077b1e89f95d",
+          "core": "c2",
+          "interpretation": "スペインの旧銀貨の単位",
+          "gloss": "レアル",
+          "status": "verified"
+        },
+        {
+          "key": "extra/for real",
+          "fingerprint": "ebe469d31a6f492e25e7068138ab1102ce85eefeeadd6dbc3a4cecd0ceb4a806",
+          "core": "c1",
+          "interpretation": "実際の事態に対するもの",
+          "gloss": "本番の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/get real",
+          "fingerprint": "c99d611ffd27cce1175de0e3ae523bbfb9c211e45daf1f0b3365a2dba4c85b01",
+          "core": "c1",
+          "interpretation": "無理な想定を捨てるよう促す",
+          "gloss": "現実を見て",
+          "status": "verified"
+        },
+        {
+          "key": "extra/real estate",
+          "fingerprint": "ac3f0605ec85a54c05981107d115b9849b7fe4679cf5a9149160c065bf812ec9",
+          "core": "c1",
+          "interpretation": "土地や建物を扱う事業",
+          "gloss": "不動産業",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in real time",
+          "fingerprint": "3a82a94598442c9857d337f61910753e45b566767c1a00be43f5338237ea6153",
+          "core": "c1",
+          "interpretation": "実際の動きと同時に情報が届く",
+          "gloss": "リアルタイムで",
+          "status": "verified"
+        },
+        {
+          "key": "extra/the real thing",
+          "fingerprint": "d3f767be148ba846fefa5f35a87637b8b7f8443d1264c44b91b975d77538d48f",
+          "core": "c1",
+          "interpretation": "模造のもとになった物",
+          "gloss": "本物",
+          "status": "verified"
+        },
+        {
+          "key": "extra/keep it real",
+          "fingerprint": "c2c1c53bf8537378cca4625c774e94817dbec7062dba9da0e8277678cef80d12",
+          "core": "c1",
+          "interpretation": "気持ちを飾らずそのまま示す",
+          "gloss": "ありのままでいる",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:281",
+      "headword": "answer",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/answer",
+        "https://www.merriam-webster.com/dictionary/answer"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "働きかけに応じる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 and-",
+                "meaning": "向かって"
+              },
+              {
+                "form": "swaru",
+                "meaning": "断言"
+              }
+            ],
+            "meaning": "相手に言葉を返す"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "求めに合う",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 and-",
+                "meaning": "向かって"
+              },
+              {
+                "form": "swaru",
+                "meaning": "断言"
+              }
+            ],
+            "meaning": "相手に言葉を返す"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c3",
+          "image": "説明する責任を負う",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 and-",
+                "meaning": "向かって"
+              },
+              {
+                "form": "swaru",
+                "meaning": "断言"
+              }
+            ],
+            "meaning": "相手に言葉を返す"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "bc8334990ad3206865a3c718be31bb95bb92e5cc55f50dfa7a79c2b6722ae0f1",
+          "core": "c1",
+          "interpretation": "届いた文面に言葉を返す",
+          "gloss": "返信",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "d1cc6ba6ff612995798e02d50901adfb97c5b6fa6a27201073a6aaf9aecf87ea",
+          "core": "c1",
+          "interpretation": "問いに対して正しい結果を出す",
+          "gloss": "正解",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "9e2e10a2f271eb5515c7d9562c25b39a9a41d157b6ada5a75d77d4ca4ad64cd2",
+          "core": "c1",
+          "interpretation": "訴えに対する主張を書いて出す",
+          "gloss": "答弁書",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2.also/1",
+          "fingerprint": "b8586ee2548c196022ef7cd9540009be574b4c40ffda6961e98982611968a307",
+          "core": "c1",
+          "interpretation": "相手の主張を崩す応答",
+          "gloss": "反証",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "4406e05f13be92ba98c97d1d8caa2b0ce02c77eafaf00f27cb0451658521213f",
+          "core": "c1",
+          "interpretation": "言葉の代わりに動作を返す",
+          "gloss": "返事",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "70d1a062b99b2cd781ea0c13b4356a2193e8742def20e3ec3c641bdc15c5bd5e",
+          "core": "c2",
+          "interpretation": "問題に応じて解決をもたらすもの",
+          "gloss": "解決策",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5/1",
+          "fingerprint": "a5e7f9418484cb1ebfc1fe6879baa61ba2fc7ccb648593146bfe160bd86ad3c1",
+          "core": "c2",
+          "interpretation": "別の土地で同じ役割を果たすもの",
+          "gloss": "〜に当たるもの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1/1",
+          "fingerprint": "382756dc56f027f84c5db1a43bbf3b32465916a2ec9188219e212c2339dcc056",
+          "core": "c1",
+          "interpretation": "合図に反応を返す",
+          "gloss": "応答する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/2a/1",
+          "fingerprint": "9943cec6eae49dad9a61153fe0db094f04b7e7db14eaf06efcbe753c518274d2",
+          "core": "c3",
+          "interpretation": "集団の行動について責任を持つ",
+          "gloss": "責任を負う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/2b/1",
+          "fingerprint": "3f4bbdd5992d030fb8242aa6dc229c7b14868d2017299b5e44e38f8bdc870d36",
+          "core": "c3",
+          "interpretation": "行いについて弁明を求められる",
+          "gloss": "責任を取る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/3/1",
+          "fingerprint": "89ab242ac81744d3cf5aa56984ce28c5106776789bc41dd631bff0c68efef56f",
+          "core": "c2",
+          "interpretation": "記された特徴と合う",
+          "gloss": "一致する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/4/1",
+          "fingerprint": "82fc9c432edb65b04ad69572f279017fd6612cbc8d5ffadd868a6b74854ad3a9",
+          "core": "c1",
+          "interpretation": "相手の攻撃に得点で応じる",
+          "gloss": "反撃する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/5/1",
+          "fingerprint": "a1d9c9a2e80a5972df73b70d474982c7b1769a3a1a6a5fe00da3debe7cfd93a2",
+          "core": "c2",
+          "interpretation": "代わりの物で用が足りる",
+          "gloss": "代用になる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1a/1",
+          "fingerprint": "9dc2cbf2d58c4a459887666c0349554cf2820e2bff15112a9d2a5e1c2c5942a8",
+          "core": "c1",
+          "interpretation": "問いに対して言葉を返す",
+          "gloss": "答える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1b/1",
+          "fingerprint": "e735ea868c80cbd2761a1b391cbd4285569b8c48d97f258c89d69971e822e2dc",
+          "core": "c1",
+          "interpretation": "返事の中身を続けて示す",
+          "gloss": "〜と答える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "5568e49ffdf6820cf3b8d105fb44e355248f2e83d287d67c64704c3d94f2b931",
+          "core": "c1",
+          "interpretation": "批判に行動で応じる",
+          "gloss": "応える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3a/1",
+          "fingerprint": "7d4e6cbdeb300ed04d8270e7c89bd13807d08f46f9cef59db463785cc732772b",
+          "core": "c2",
+          "interpretation": "説明通りの特徴を備える",
+          "gloss": "合致する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3b/1",
+          "fingerprint": "e2c48e22267d02adbb56851f44b5113e97d7d1f26832f16c41a3af93fc6a176f",
+          "core": "c2",
+          "interpretation": "目的を満たす働きをする",
+          "gloss": "用が足りる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/4/1",
+          "fingerprint": "475ef9def475a12d14cbd5bbad003cc8a53c3be71fc9dd757fd4f331248b4aaa",
+          "core": "c1",
+          "interpretation": "呼びかけを受けて行動する",
+          "gloss": "応じる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/5/1",
+          "fingerprint": "15381709df303d7fc0acaea263f24950da60b38b2285a5a3a67afe6866625ad4",
+          "core": "c1",
+          "interpretation": "問いに説明を与える",
+          "gloss": "解明する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/5.especially/1",
+          "fingerprint": "116f896408ce9ef6cda08f9c13bb0eb1af3d1699f014cf6e2317511807021283",
+          "core": "c1",
+          "interpretation": "問いを解いて答えを出す",
+          "gloss": "解く",
+          "status": "verified"
+        },
+        {
+          "key": "extra/answer the door",
+          "fingerprint": "ad904d403cc35c26755ba2e74d4223284d15df8942e4ccfae242f387d2b52a3f",
+          "core": "c1",
+          "interpretation": "来訪の合図に対応する",
+          "gloss": "玄関に出る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/answer the phone",
+          "fingerprint": "7326432dbea061c23d1da5f1d4f49e79cd9dc7e2faee4d57bc0b69870668b3b1",
+          "core": "c1",
+          "interpretation": "呼び出し音に応じる",
+          "gloss": "電話に出る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/answer to someone",
+          "fingerprint": "6a89a832f4596735583350ca46884cbcdef9aae833846ef51e69a64f72cfb66b",
+          "core": "c3",
+          "interpretation": "上位の組織に説明を求められる",
+          "gloss": "直属である",
+          "status": "verified"
+        },
+        {
+          "key": "extra/answer back",
+          "fingerprint": "3f483e7018c226bea6a924a2531fb210e4b91fae0c2a2b75d9a03e026359f5cf",
+          "core": "c1",
+          "interpretation": "目上の人に反発して言葉を返す",
+          "gloss": "口答えする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have a lot to answer for",
+          "fingerprint": "5abff477febebfc9cbf0924687c462ad4dcbdc96d25c26b5fd9f50508b9f58a4",
+          "core": "c3",
+          "interpretation": "結果について重い責任が残る",
+          "gloss": "責任が重い",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in answer to",
+          "fingerprint": "028f8e82788f28f5a3849387c9c5d5b0821243b4da9fae8653515669eec50f00",
+          "core": "c1",
+          "interpretation": "問いを受けて返事につなぐ",
+          "gloss": "お答えすると",
+          "status": "verified"
+        },
+        {
+          "key": "extra/take no for an answer",
+          "fingerprint": "19fae1c8954cf8343f533916c3ee778a4593e9a2f2ad8c49cd28c3c52f2d95de",
+          "core": "c1",
+          "interpretation": "断りを最終回答として認める",
+          "gloss": "断りを受け入れる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/answer to a name",
+          "fingerprint": "ff3d71766a865a6ee8bfe7b3da14907cf9281c0d4446949ed632c86d4436dafd",
+          "core": "c1",
+          "interpretation": "名前を呼ばれて反応する",
+          "gloss": "〜の名に反応する",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:282",
+      "headword": "sit",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/sit",
+        "https://www.merriam-webster.com/dictionary/sit"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "腰を据える",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 sittan",
+                "meaning": "腰を下ろす・とどまる"
+              }
+            ],
+            "meaning": "腰を下ろす・とどまる"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "その位置に収まる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 sittan",
+                "meaning": "腰を下ろす・とどまる"
+              }
+            ],
+            "meaning": "腰を下ろす・とどまる"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vi/1a/1",
+          "fingerprint": "7f2c1cfa061b2f9ed8303097abae73f432dfe582df1a19ccd7887a7f0f440398",
+          "core": "c1",
+          "interpretation": "体重を腰に預ける",
+          "gloss": "座る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1b/1",
+          "fingerprint": "36fb2d8b3ac5d766dd9312d335032a04bcf737cb189901f897bac97fe1d8a563",
+          "core": "c2",
+          "interpretation": "足で体を支えて一か所にいる",
+          "gloss": "とまる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "cf66493ad68c6f3c2a41ffd6ec0aac56b1ce4b9cd83de4c05b81f860397da703",
+          "core": "c1",
+          "interpretation": "委員として席を占める",
+          "gloss": "委員を務める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3/1",
+          "fingerprint": "27fdd7671fd220b6b6b23367787c148ec985dddd6156ac61b262bafea2e4dd2d",
+          "core": "c1",
+          "interpretation": "議員が席について審議する",
+          "gloss": "開会する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/4/1",
+          "fingerprint": "04b869fb4fa88fc6186feaa9904fedf73381d80f438fb4d8e5ace1851596d819",
+          "core": "c1",
+          "interpretation": "卵の上に身を置いて温める",
+          "gloss": "卵を抱く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/5a/1",
+          "fingerprint": "dddc8d791fc7724092d9afc23edede33f4b9005e9be324903e8bdd2d811f9834",
+          "core": "c1",
+          "interpretation": "描かれるために姿勢を保つ",
+          "gloss": "肖像画のモデルになる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/5b/1",
+          "fingerprint": "bc2de0b41c35dd044b3b00e14bc390ae4ae465e32fa4d96e3288106d72015a7b",
+          "core": "c1",
+          "interpretation": "描く人の前でポーズを保つ",
+          "gloss": "モデルを務める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/7a/1",
+          "fingerprint": "0d544507076500ad9bcb2884f1761f8bd20640fbe810b45e315fdaf92e25c949",
+          "core": "c2",
+          "interpretation": "体の形に沿って収まる",
+          "gloss": "ぴったり合う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/7b/1",
+          "fingerprint": "d1bbb5cbf47a2f2b48f22579e09fefb126f562f3a8631f3168f1e148333462cc",
+          "core": "c2",
+          "interpretation": "食べ物が胃に重く残る",
+          "gloss": "胃にもたれる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/8/1",
+          "fingerprint": "a1b4534c0058e0abbf09469204dc204c9771d01f2873f9fe9cbb32feca03f2c8",
+          "core": "c2",
+          "interpretation": "物が動かずそこにある",
+          "gloss": "置いてある",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/9a/1",
+          "fingerprint": "a3fe3cbcd18d1646f87dd0ef74b7d7cb54d03706b5a64d71a32bd3825a8e61d1",
+          "core": "c2",
+          "interpretation": "土地の中で位置を占める",
+          "gloss": "位置する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/9b/1",
+          "fingerprint": "a9227e3f9f28b7972f154be1ebe1c80326d0e7a71126d4843e05d84b952f07d8",
+          "core": "c2",
+          "interpretation": "風向きが変わらず続く",
+          "gloss": "東風のままだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/10/1",
+          "fingerprint": "1b03ea984ddbbaf1f24d46ff56f58052b8c9b291678d4ec5c7cd7427867babbc",
+          "core": "c2",
+          "interpretation": "使われないまま置かれる",
+          "gloss": "放置される",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/11/1",
+          "fingerprint": "382ef2db2dcb808eba761a64534f3413e2e24506350b7ff9494336f8f07708a2",
+          "core": "c1",
+          "interpretation": "試験の席につく",
+          "gloss": "受験する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/12/1",
+          "fingerprint": "013439c07cd94a5aa6972b86decee7e2a0fc6c60124b2a40f0ba8663f693d696",
+          "core": "c1",
+          "interpretation": "その場にいて子供を見守る",
+          "gloss": "子守をする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/13/1",
+          "fingerprint": "fb8e7a3ed1163361d024dff74772ab16fbf394a1652b78bfa0f9173c4af2badd",
+          "core": "c2",
+          "interpretation": "心にうまく収まらない",
+          "gloss": "しっくりこない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "0809598bbf56c5a12f6a7028fc3b9c750c13a719d964ad33aaddbb30beae9eb7",
+          "core": "c1",
+          "interpretation": "相手の腰を下ろさせる",
+          "gloss": "座らせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "ee9e3ca379eba775df89ce0c3d84edbc1626c00a44c49a84272b9b995016b1bf",
+          "core": "c1",
+          "interpretation": "卵を体の下で温める",
+          "gloss": "抱卵する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "0ee457436ecc73ea4ca20d72549f86ac35e14e5e1b0ad393fd0a57b806656e0c",
+          "core": "c1",
+          "interpretation": "馬上で安定した姿勢を取る",
+          "gloss": "馬に乗る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4/1",
+          "fingerprint": "cb7261f2d8f3f2626ac9db2220de622aa60618f3f5b63c536adca6830edd5074",
+          "core": "c1",
+          "interpretation": "座るための場所を提供する",
+          "gloss": "〜人座れる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "376a7b816a24207d2af9d4e59f934be84b454d2090fd0cb67c2e1fb8df81951b",
+          "core": "c2",
+          "interpretation": "服が体に収まる具合",
+          "gloss": "フィット感",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "d4e57a6e37a9fb975c3a200a1a8e049651f04b0176d55d8655a7f7e9b66fea4c",
+          "core": "c1",
+          "interpretation": "腰を下ろして休む時間",
+          "gloss": "ひと休み",
+          "status": "verified"
+        },
+        {
+          "key": "extra/sit down with",
+          "fingerprint": "28d6991633c8a4de1a8a55832ca5ee93706f009f956cd644e6e17fcd2cc9f844",
+          "core": "c1",
+          "interpretation": "腰を据えて相手と向き合う",
+          "gloss": "席を共にする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/sit up",
+          "fingerprint": "a34b14d9a01ffe5e241b3936139a955f345d4e59bc6aa107da3008f343f354b4",
+          "core": "c1",
+          "interpretation": "寝た姿勢から上体を起こす",
+          "gloss": "起き上がる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/sit still",
+          "fingerprint": "85f36912ca37beb67ea25d83c67aeb0825bcc0fd643b6d68aba4926242844f45",
+          "core": "c1",
+          "interpretation": "座ったまま動かない",
+          "gloss": "じっと座る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/sit through",
+          "fingerprint": "904faeb2414c2a48918a77d3644755b24bc9799b0696831118be13cb260d5bce",
+          "core": "c1",
+          "interpretation": "終わるまで席を離れない",
+          "gloss": "最後まで聴く",
+          "status": "verified"
+        },
+        {
+          "key": "extra/sit in on",
+          "fingerprint": "c7085734f13bdb963505400d020eb195257dd542ae231af08592dec64d5947d6",
+          "core": "c1",
+          "interpretation": "参加者の席で見聞きする",
+          "gloss": "聴講する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/sit out",
+          "fingerprint": "a3c01e0a5f8bbf966a194eea8b9eeca5355f116425ce2a89192ddc5ee33b39a2",
+          "core": "c1",
+          "interpretation": "席に残って競技に加わらない",
+          "gloss": "欠場する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/sit back",
+          "fingerprint": "b13c73c46f7e4bf10edadcfdbd74ffe2dff100f27e2bfae0d5727d050ad34764",
+          "core": "c1",
+          "interpretation": "何もせず成り行きに任せる",
+          "gloss": "傍観する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/sit tight",
+          "fingerprint": "b9e5c1c61409174deaf3e0c6b89d6cd3e6ba97abd053d6426c5335ae4aadf7aa",
+          "core": "c1",
+          "interpretation": "今の位置で動かずにいる",
+          "gloss": "そのまま待つ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/sit on（放置）",
+          "fingerprint": "57497b0aeaef7986fb7dd80c1f8d9b8c3acb077d7c961b450bc3e91f7d1da256",
+          "core": "c2",
+          "interpretation": "書類を抱えたまま処理しない",
+          "gloss": "棚上げする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/sit an exam（英）",
+          "fingerprint": "41b8e19b84bb14968643e53a078089677650e9ea658e4915a603dc24f059dfea",
+          "core": "c1",
+          "interpretation": "試験を目的語に取って臨む",
+          "gloss": "受ける",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

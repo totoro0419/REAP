@@ -1,0 +1,408 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:1466",
+      "headword": "prestige",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/prestige",
+        "https://www.merriam-webster.com/dictionary/prestige"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "周囲を一目置かせる名声",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 praestigium",
+                "meaning": "幻惑・錯覚"
+              }
+            ],
+            "meaning": "目をくらませるもの"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "172c0a9a9d1bbcf6c19907ed9c96c8e5dc07703e130ac51c933a12788f67d98a",
+          "core": "c1",
+          "interpretation": "受賞で世界から一目置かれる",
+          "gloss": "国際的な名声",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "877ea590455618b77136e3199cda1a8c27da860fe25bc9f6439b667605b010b4",
+          "core": "c1",
+          "interpretation": "名声で人を動かす力",
+          "gloss": "威信",
+          "status": "verified"
+        },
+        {
+          "key": "extra/a matter of national prestige",
+          "fingerprint": "b56e3f0ade6ecacb24eac2ea71f19f6188a8258239c531dc50364112fbe6bb8a",
+          "core": "c1",
+          "interpretation": "国が他国から受ける評価",
+          "gloss": "国の威信",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1467",
+      "headword": "privilege",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/privilege",
+        "https://www.merriam-webster.com/dictionary/privilege"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "特定の人だけに認められる利点",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 privus",
+                "meaning": "個人の"
+              },
+              {
+                "form": "lex（語幹 leg-）",
+                "meaning": "法律"
+              }
+            ],
+            "meaning": "特定の個人に適用される法"
+          },
+          "bridge": "個人にだけ適用する法から特別な権利へ。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "2b0ea17dc5595c62947c0c862ab4e13a2c4fbc58393656d43590aa0c7728f66a",
+          "core": "c1",
+          "interpretation": "会員だからこそできること",
+          "gloss": "特典",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1/2",
+          "fingerprint": "e1feff118444f2473bdeaaf83bd9b3ef28f1b2a477708132869257e7a46337d5",
+          "core": "c1",
+          "interpretation": "外交官の地位に伴う特別扱い",
+          "gloss": "外交特権",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "ce7c5f9334ba9101716f3769d3fa8ef89eec64669fab5b0f6589b40da44e2019",
+          "core": "c1",
+          "interpretation": "一部の人だけに開かれた道",
+          "gloss": "特権",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "affd2fb05fd88b0dadaf2607afe94196b4da184d78e644133e98553bca895ff6",
+          "core": "c1",
+          "interpretation": "生まれながらに得た有利な条件",
+          "gloss": "恵まれた境遇",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "763a4877f52e8538a1375077d6f1d0ab0b04c32903684a4bb0060d6a73a7ea9e",
+          "core": "c1",
+          "interpretation": "自分に巡ってきた特別な機会",
+          "gloss": "光栄な機会",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1/1",
+          "fingerprint": "1b9b6f1688a0017e29a6e3c32b310ff67ee3efdbf76f4dfab9c6db4b87299521",
+          "core": "c1",
+          "interpretation": "一部の人だけに利益を与える",
+          "gloss": "特権を与える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "1acdf07e8f841e983b14f001f1637246f443430fdde62d50767b72d3468a0bb1",
+          "core": "c1",
+          "interpretation": "一方に特別な重みを与える",
+          "gloss": "優先する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/it is a privilege to do",
+          "fingerprint": "de3c64a30373de1924ef826ba3347685b2a753ae95c2148d54ef92a873dc430f",
+          "core": "c1",
+          "interpretation": "共に働けることを栄誉と感じる",
+          "gloss": "光栄だ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/attorney-client privilege",
+          "fingerprint": "a9fb7098a4286f23efd6dd71d4e11d7f54d4c64f3a00c2aecbb17123cc3349a2",
+          "core": "c1",
+          "interpretation": "特定のやり取りを開示せずに済む権利",
+          "gloss": "弁護士・依頼者間の秘匿特権",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1468",
+      "headword": "feat",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/feat",
+        "https://www.merriam-webster.com/dictionary/feat"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "難しいことを成し遂げた一件",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 factum",
+                "meaning": "なされたこと"
+              }
+            ],
+            "meaning": "行為・成果"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "a498ad6c9d10ab9fd0a46cbfb57d437b956e19e73b5be1b017bc314690715946",
+          "core": "c1",
+          "interpretation": "勇気があってこそできた救助",
+          "gloss": "勇敢な行為",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "d0e12a3668f01ab7fa2cfe04b050fddf91cabd1de21e87dc38155c9dc6ae9782",
+          "core": "c1",
+          "interpretation": "難工事をやり遂げた成果",
+          "gloss": "技術上の偉業",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "9fb2927691f8039b8b68c44fa377555350f5d652b6d368a8ec7b7532af9748a2",
+          "core": "c1",
+          "interpretation": "古い用法で日々になしたこと",
+          "gloss": "行い",
+          "status": "verified"
+        },
+        {
+          "key": "extra/no mean feat",
+          "fingerprint": "912a4a5585207622043bd4f34dbf928812e03e305f1773a6d5acd6009b68ce3f",
+          "core": "c1",
+          "interpretation": "小さな成果ではないと強める",
+          "gloss": "並大抵のことではない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/pull off a feat",
+          "fingerprint": "eca969cf4dcf7b7678087d4d1fec80b0ae3199e5b7e96e1d8c2d3697869209b2",
+          "core": "c1",
+          "interpretation": "再現が難しいほど見事な成果",
+          "gloss": "離れ業",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1469",
+      "headword": "dignity",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/dignity",
+        "https://www.merriam-webster.com/dictionary/dignity"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "敬意を受けるに値する重み",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 dignus",
+                "meaning": "ふさわしい・値する"
+              },
+              {
+                "form": "-itas",
+                "meaning": "性質"
+              }
+            ],
+            "meaning": "価値があること"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "39d613f608b0179558491b5c3e532901d64e4cfb563d90f9a420f66f2428ab8b",
+          "core": "c1",
+          "interpretation": "敗れても振る舞いに重みがある",
+          "gloss": "品位",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "b548184fdaff38569fee80c32e0569708e9789950405658628726fe67939607f",
+          "core": "c1",
+          "interpretation": "人として尊重されるべき価値",
+          "gloss": "尊厳",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "ab296850563b2435bf1f0c20e0a78630e38086ce26a160fa8217aaac3a7a7bf4",
+          "core": "c1",
+          "interpretation": "敬意を集める高い地位",
+          "gloss": "高位",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/1",
+          "fingerprint": "348a7237052d5c15aee77bc72245b9fe0c61de367385272eb78c966ed3049749",
+          "core": "c1",
+          "interpretation": "世襲で受け継がれる高い身分",
+          "gloss": "爵位",
+          "status": "verified"
+        },
+        {
+          "key": "extra/beneath one's dignity",
+          "fingerprint": "0945a302b2ce32f1cf72438e69960812136cf46aa3341ffab13c0d78fa975f2c",
+          "core": "c1",
+          "interpretation": "自分の格より下だと考える",
+          "gloss": "沽券にかかわる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/lose one's dignity",
+          "fingerprint": "65ed8c6c7bbab06e415b3d76c3059f013c62d6a022ee37d4535e448c819b7952",
+          "core": "c1",
+          "interpretation": "自分の価値を見失わない",
+          "gloss": "誇り",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1470",
+      "headword": "virtue",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/virtue",
+        "https://www.merriam-webster.com/dictionary/virtue"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "内に備わる優れた力",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 vir",
+                "meaning": "男性"
+              },
+              {
+                "form": "-tus",
+                "meaning": "性質"
+              }
+            ],
+            "meaning": "古代に男性的とされた勇気や力"
+          },
+          "bridge": "ラテン語でも勇気や道徳的強さ。今は性別を問わず物にも使う。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "02850b04e1eebeb7f393a094602f0950e2b5e33ac6b1bbd0932fb9e6684e7495",
+          "core": "c1",
+          "interpretation": "人の内にある道徳的なよさ",
+          "gloss": "徳",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "139dcd43fb53bfdb2d58b3269dc78210927f2be0ab5989afd6896802a398cef6",
+          "core": "c1",
+          "interpretation": "優れた人柄を作る一つの性質",
+          "gloss": "美徳",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "faf7f9723a25149b08d3e30b1984e50ff5c14b6ff309ce8063e69121bf0c344b",
+          "core": "c1",
+          "interpretation": "行動から得られるよい点",
+          "gloss": "利点",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "a67273d7f07696e51b40801d62fd0b6bd627c30f31f9d79b20082d0590129d5e",
+          "core": "c1",
+          "interpretation": "設計そのものに備わるよさ",
+          "gloss": "長所",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5/1",
+          "fingerprint": "66f4eaec76373364f6ffdfde345f1a1317a5681f2fe7b62aea8f20f1fcda2e9a",
+          "core": "c1",
+          "interpretation": "戦いで発揮される優れた力",
+          "gloss": "武勇",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6/1",
+          "fingerprint": "25d0c0439f00b05ec366e04a0641a5c0f080da3d450925a43f7a49a2069acbbf",
+          "core": "c1",
+          "interpretation": "水に備わるとされた治す力",
+          "gloss": "効能",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/7/1",
+          "fingerprint": "34e230de4ce54d1cbb440457148f18d6992d6b72f9a0887f5367f2ce8af75d6a",
+          "core": "c1",
+          "interpretation": "性的な節度を徳と見る考え",
+          "gloss": "貞操",
+          "status": "verified"
+        },
+        {
+          "key": "extra/by virtue of",
+          "fingerprint": "c671a42608d5d954d47df0ab486b1249cdb3a11f24b06fc44661d9cebd07fc54",
+          "core": "c1",
+          "interpretation": "前の勝利が資格を生む力になる",
+          "gloss": "〜のおかげで",
+          "status": "verified"
+        },
+        {
+          "key": "extra/make a virtue of necessity",
+          "fingerprint": "ad790c472e1f13bb114046468d33d1d5eade785918d1cc83583d0ab0d102c75e",
+          "core": "c1",
+          "interpretation": "制約を生かして強みに変える",
+          "gloss": "必要に迫られたことを逆に強みにする",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

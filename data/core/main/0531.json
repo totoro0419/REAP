@@ -1,0 +1,506 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:531",
+      "headword": "occupation",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/occupation",
+        "https://www.merriam-webster.com/dictionary/occupation",
+        "https://www.etymonline.com/word/occupy"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "場所や時間を占める",
+          "origin": {
+            "parts": [
+              {
+                "form": "oc-",
+                "meaning": "覆うように"
+              },
+              {
+                "form": "cup（capere）",
+                "meaning": "つかむ"
+              },
+              {
+                "form": "-ation",
+                "meaning": "動作・状態"
+              }
+            ],
+            "meaning": "手に入れて占めること"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "39f6ea9ea9072805361f10049da79a00232f980f166f4f8c017f4385fb5c15c9",
+          "core": "c1",
+          "interpretation": "日々の時間を占める仕事",
+          "gloss": "職業",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "af983a191bce6ed7fb448fb3b1899e0811d1040458e274d705ad51b1cf06ceb1",
+          "core": "c1",
+          "interpretation": "好んで時間を費やす活動",
+          "gloss": "楽しみ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "1c01c032a4cd0d99d6c3b645dc3321632c22ea5480dab2cb62f2ef20f719f544",
+          "core": "c1",
+          "interpretation": "ある場所を住まいに使うこと",
+          "gloss": "居住",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "34c0a428605e2a9f7df2eb773233ccebc3e48b216eeb6f8a014c19bfebb02b03",
+          "core": "c1",
+          "interpretation": "役職を占めている期間",
+          "gloss": "在任",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "19c6ba786ab392a2c2949a1100c5e3fef98b868c8e45b8b4d45af59e35975c94",
+          "core": "c1",
+          "interpretation": "場所に居座り他人の使用を阻む",
+          "gloss": "占拠",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/1",
+          "fingerprint": "69ba7d7ff7fcb9dbd1c655bac64a335ebc9bd4cb24d08cb2a6113d4b765032df",
+          "core": "c1",
+          "interpretation": "武力で土地を押さえ続けること",
+          "gloss": "軍事占領",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3c/1",
+          "fingerprint": "dbf32bf4a403aa3960ec46140dde04cfdd063a2771aa436083d1f25ea3bb2943",
+          "core": "c1",
+          "interpretation": "土地を押さえる軍隊そのもの",
+          "gloss": "占領軍",
+          "status": "verified"
+        },
+        {
+          "key": "extra/by occupation",
+          "fingerprint": "80c2c8068c225a7375c7f918e372f448de04e5d5ce2925dcd7e8326d9f0ed7d6",
+          "core": "c1",
+          "interpretation": "生計を立てる主な仕事",
+          "gloss": "職業",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:532",
+      "headword": "career",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/career",
+        "https://www.merriam-webster.com/dictionary/career"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "一本の道を進む",
+          "origin": {
+            "parts": [
+              {
+                "form": "フランス語 carrière",
+                "meaning": "道・競走路"
+              }
+            ],
+            "meaning": "走って進む道筋"
+          },
+          "bridge": "走路を仕事でたどる道のりに重ねる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "e7855e05d41a90f74e413b301f2775368cedc39e1f991bcc66fa256326a8bde3",
+          "core": "c1",
+          "interpretation": "長く進んでいく仕事の道",
+          "gloss": "職業の道",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "61cdb562780c77b96da35b397106d748a5fc9d30009f9df9b63bff8683a3b908",
+          "core": "c1",
+          "interpretation": "選手として歩んだ全期間",
+          "gloss": "選手生活",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "3ada2f02fc8a8ccb82a59de9cc3f346aeea8c2ac0b8a06985cbc85c7457973d9",
+          "core": "c1",
+          "interpretation": "力の限り道を駆ける勢いで",
+          "gloss": "全速力で",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/1",
+          "fingerprint": "8536b5550cfb23337bf9a6ba55a28a7b227d3e09c2b17efc60f2223ce726d19b",
+          "core": "c1",
+          "interpretation": "空を進む天体の道筋",
+          "gloss": "軌道",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "32172a65a2f2f3109b8ed493e2f7ca56466c4f634b6c70fba8f72cf026196d78",
+          "core": "c1",
+          "interpretation": "馬を走らせて敵へ向かう動き",
+          "gloss": "突進",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/—/1",
+          "fingerprint": "9d6914b2d68a2648cb58a721db83987a30424722de08b7af7bf583617226a88c",
+          "core": "c1",
+          "interpretation": "勢いづいて一気に駆け進む",
+          "gloss": "猛スピードで走った",
+          "status": "verified"
+        },
+        {
+          "key": "extra/make a career out of",
+          "fingerprint": "dede0c91e882117058c926330d604e9ef3fb3f178404c77c2f6fb431a2322eb7",
+          "core": "c1",
+          "interpretation": "活動を一生の仕事に育てる",
+          "gloss": "生業にした",
+          "status": "verified"
+        },
+        {
+          "key": "extra/career change",
+          "fingerprint": "b8402cfc508686887dd278f62d9c29643806ef6917b2fd9d3da947d3ba71cb1b",
+          "core": "c1",
+          "interpretation": "仕事で進んできた道を変える",
+          "gloss": "転職",
+          "status": "verified"
+        },
+        {
+          "key": "extra/career diplomat",
+          "fingerprint": "68ef28034c2d7060407cffa5f1274cf7ff5c434b9c4f7c708af5f5b7711a82bd",
+          "core": "c1",
+          "interpretation": "その職を専門に歩んできた",
+          "gloss": "職業外交官の",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:533",
+      "headword": "profession",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/profession",
+        "https://www.merriam-webster.com/dictionary/profession",
+        "https://www.etymonline.com/word/profess"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "自分の立場を公に表す",
+          "origin": {
+            "parts": [
+              {
+                "form": "pro-",
+                "meaning": "前へ"
+              },
+              {
+                "form": "fess（fateri）",
+                "meaning": "認めて述べる"
+              },
+              {
+                "form": "-ion",
+                "meaning": "行為"
+              }
+            ],
+            "meaning": "公に言い表すこと"
+          },
+          "bridge": "信仰なら誓い、仕事なら専門を名乗る。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "39a3518f7df992ffdebd25f37480077f447287dcefab9bc1f93ff697211dca14",
+          "core": "c1",
+          "interpretation": "自分の職として名乗る仕事",
+          "gloss": "本職",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "b6b980cec49ca2d43c3f5fd11b7c543a20ba7f8e765f8701c3b19379c3368533",
+          "core": "c1",
+          "interpretation": "同じ専門を掲げる人々",
+          "gloss": "医療従事者全体",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c/1",
+          "fingerprint": "9428edb813c1dbdc2d04cc8c5a2202603e6dd12cb1079932ddb003dfe9dee27c",
+          "core": "c1",
+          "interpretation": "専門性を認められて就く仕事",
+          "gloss": "専門職",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "fb9ada11cb4e4adce03857f291929df9562e74e6af8b27f655035f18e6fc59ab",
+          "core": "c1",
+          "interpretation": "信念を皆の前で言葉にすること",
+          "gloss": "公言",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "d463aa5a04d25ebab165b20e37882fedb9dcba9fb81aa27220f2bb975daa70ac",
+          "core": "c1",
+          "interpretation": "信仰に生きると人前で誓うこと",
+          "gloss": "終生誓願",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "549eca6f1addc07421719d445b6037ca896c11813a487d149847258371b32ad4",
+          "core": "c1",
+          "interpretation": "自分が信じると表明する宗教",
+          "gloss": "信仰",
+          "status": "verified"
+        },
+        {
+          "key": "extra/enter the profession",
+          "fingerprint": "82ada6f48fc8c0837d422025c6111d2a0993a25679331bf990f585c301e80864",
+          "core": "c1",
+          "interpretation": "教えることを専門にする職業",
+          "gloss": "教職",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:534",
+      "headword": "unemployment",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/unemployment",
+        "https://www.merriam-webster.com/dictionary/unemployment"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "働く職がない状態",
+          "origin": {
+            "parts": [
+              {
+                "form": "un-",
+                "meaning": "〜でない"
+              },
+              {
+                "form": "employ",
+                "meaning": "雇う"
+              },
+              {
+                "form": "-ment",
+                "meaning": "状態"
+              }
+            ],
+            "meaning": "雇用されていないこと"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "b7987b749811547b70a77b6b101704b9266b469e09f265a00ccaa62e71c1f90e",
+          "core": "c1",
+          "interpretation": "仕事に就けずにいる間",
+          "gloss": "失業期間",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1.also/1",
+          "fingerprint": "5b3a9cf9a7de40d9ba957a6e91221142d1c3d90e27e38a5c58552fdb1daf8132",
+          "core": "c1",
+          "interpretation": "働く意思があって職のない人の割合",
+          "gloss": "失業率",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "6e3f115c72c9257cf1ee543ae46b76b84766d6539919e2c54d8385ae65867a76",
+          "core": "c1",
+          "interpretation": "仕事を失った間の生活を支える金",
+          "gloss": "失業給付",
+          "status": "verified"
+        },
+        {
+          "key": "extra/youth unemployment",
+          "fingerprint": "29f82888a039c42bd8a8ebbdbd224b91cf334d3031344cc4712de9a72b25ac76",
+          "core": "c1",
+          "interpretation": "若者が仕事に就けずにいること",
+          "gloss": "若年層の失業",
+          "status": "verified"
+        },
+        {
+          "key": "extra/the unemployment rate",
+          "fingerprint": "0f4d3f8f8bcb50fa948fa98752087a7289ccc1eb073d2de5af287c3432999b11",
+          "core": "c1",
+          "interpretation": "労働力人口のうち職のない人の割合",
+          "gloss": "失業率",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:535",
+      "headword": "document",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/document",
+        "https://www.merriam-webster.com/dictionary/document"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "事実を示す記録",
+          "origin": {
+            "parts": [
+              {
+                "form": "docere",
+                "meaning": "示す・教える"
+              },
+              {
+                "form": "-ment",
+                "meaning": "手段・結果"
+              }
+            ],
+            "meaning": "人に事実を知らせるもの"
+          },
+          "bridge": "証拠となる記録や、それを残す行為。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "ce0beae41592f69cb069fa68699664908c3ac8bda7c3e9f68f392674ccf6ed12",
+          "core": "c1",
+          "interpretation": "権利を証明する書き付け",
+          "gloss": "証書",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c/1",
+          "fingerprint": "fc8405caa2132a30084525796e208a54d0e5dd7209eb4e1d228798bd2a337797",
+          "core": "c1",
+          "interpretation": "出来事を裏付ける記録",
+          "gloss": "証拠記録",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "b75adae6b348449770267798a9f617a4d69cce1a7ed192626f32bab2038695b9",
+          "core": "c1",
+          "interpretation": "内容を書いて人に示すもの",
+          "gloss": "文書",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "ef5e6680cde5257aab519f9f213978bcb4117502974fb76ffe6067894b3c0c68",
+          "core": "c1",
+          "interpretation": "過去を知る手掛かりとなる記録",
+          "gloss": "史料",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2c/1",
+          "fingerprint": "2fff76f84520b160ced76cee22c38d58bff660a5599b0a0eca025c9c8c013155",
+          "core": "c1",
+          "interpretation": "暮らしの実際を残した映像",
+          "gloss": "記録",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "c32967eadaccffcba193a5f2740851feb78a3443fd2d355754f564e20706c1ed",
+          "core": "c1",
+          "interpretation": "文章を電子的にまとめたもの",
+          "gloss": "文書ファイル",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1/1",
+          "fingerprint": "8b3503d1fdca4c2ea9949b9fb4ec347e7430728d340aceba2025a8fcb463529e",
+          "core": "c1",
+          "interpretation": "後で確かめられる形に残す",
+          "gloss": "記録する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "d8c0dd9e5bc03a19ee90ee7453f22dcb32efb2f7272fde59abbb0ce5d4e54608",
+          "core": "c1",
+          "interpretation": "書類で身元を明らかにする",
+          "gloss": "身元を公的に記録した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3a/1",
+          "fingerprint": "3d9ff31612b4cb1ee67a2af4c9ea38490f98df4fb36e59a3f35e067a48021371",
+          "core": "c1",
+          "interpretation": "主張の根拠を資料で示す",
+          "gloss": "裏付ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3b(1)/1",
+          "fingerprint": "90342da818411cd5f8fb1683a67da00612ef9b0608ee88ae223ceb3e42b9bac4",
+          "core": "c1",
+          "interpretation": "実際の記録を作品に取り入れる",
+          "gloss": "資料を織り込んだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3b(2)/1",
+          "fingerprint": "e2edba66bba020c89ada23a3ccd99628b2cdf83730578c950d81ef9256ca82e8",
+          "core": "c1",
+          "interpretation": "現実の姿を映像に残して示す",
+          "gloss": "記録して伝える",
+          "status": "verified"
+        },
+        {
+          "key": "extra/well documented",
+          "fingerprint": "0d93f72c5e46252b6633be83e52384072cac01401aed6bbf306d3dbf3457f7ac",
+          "core": "c1",
+          "interpretation": "事実を裏付ける記録が豊富にある",
+          "gloss": "十分な記録がある",
+          "status": "verified"
+        },
+        {
+          "key": "extra/supporting documents",
+          "fingerprint": "0749fad643ae096681f526207cadb468ccb62eed5a63d7ee6f4d6a1c2bf486d4",
+          "core": "c1",
+          "interpretation": "申告内容を裏付ける記録",
+          "gloss": "証明書類",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

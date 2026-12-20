@@ -1,0 +1,857 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:37",
+      "headword": "can",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/can",
+        "https://www.merriam-webster.com/dictionary/can"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "実現できる余地がある",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 cunnan",
+                "meaning": "知る、できる"
+              }
+            ],
+            "meaning": "知っている、できる"
+          },
+          "bridge": "やり方を知っている能力から、事情や許可が行動を可能にする場合にも広がる。"
+        },
+        {
+          "id": "c2",
+          "image": "中身を収める器",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 canne",
+                "meaning": "器"
+              }
+            ],
+            "meaning": "カップ、容器"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c3",
+          "image": "くだけた呼び名",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 canne",
+                "meaning": "器"
+              }
+            ],
+            "meaning": "容器"
+          },
+          "bridge": "形や用途にちなんだ俗称や慣用句。個々の意味は文脈で区別する。"
+        },
+        {
+          "id": "c4",
+          "image": "国名の略記",
+          "origin": {
+            "parts": [
+              {
+                "form": "Can.",
+                "meaning": "CanadaやCanadianの略"
+              }
+            ],
+            "meaning": "カナダに関する略号"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/auxiliary verb/1a/1",
+          "fingerprint": "50d437b476f9c1b42575ba1c85bd3d7b848c9042fa93e04d2b8f134f4de1f8ca",
+          "core": "c1",
+          "interpretation": "体力の限界近くでやっと可能だ",
+          "gloss": "かろうじて～できる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary verb/1b/1",
+          "fingerprint": "603d5f8ce2c6a05112e3b7a542db47ca0f48813788317f572ef9de43d9dde870",
+          "core": "c1",
+          "interpretation": "身につけた技能で行動が可能だ",
+          "gloss": "～できる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary verb/1c/1",
+          "fingerprint": "320aea3b90edc3dfdbf0fb58904d02aa837fa26aee564bd9957249aaf716bcb5",
+          "core": "c1",
+          "interpretation": "条件次第でそうなる可能性がある",
+          "gloss": "～することがある",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary verb/1d/1",
+          "fingerprint": "e9ee526c715e5c85aca77e8f75d0a6fdcbbf3ad878b887057c77776a42007695",
+          "core": "c1",
+          "interpretation": "機器の性能が可能にする",
+          "gloss": "～できる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary verb/1e/1",
+          "fingerprint": "1f2bc50ddd4dffdfe74d260f6ee6a93f69d12ea608766b082f20bfaf36ede936",
+          "core": "c1",
+          "interpretation": "規則が行動を認めている",
+          "gloss": "～する資格がある",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary verb/1f/1",
+          "fingerprint": "8f50d21544aa120c77de7fb9e07987fa0892e5a19624e23d4289877f4af08b5b",
+          "core": "c1",
+          "interpretation": "気持ちがどうしても行動に向かない",
+          "gloss": "～する気になれない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary verb/1g/1",
+          "fingerprint": "37d0366265118a6281f410457373ff8fd7afbee5fe0c22c2e6bca31e1f986210",
+          "core": "c1",
+          "interpretation": "妨げが消えて実行可能になる",
+          "gloss": "～できる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary verb/1h/1",
+          "fingerprint": "38850f96785ac3e9e7703899a8c1012c676224a730219e135765e0a4f6f48531",
+          "core": "c1",
+          "interpretation": "常にその形で表す方法がある",
+          "gloss": "～と表せる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary verb/2/1",
+          "fingerprint": "d86b847e247b2f632cd763e1a28e57cfb88af72c7c04a4b314c18f224d37eab9",
+          "core": "c1",
+          "interpretation": "自分の許可で行動を可能にする",
+          "gloss": "～してよい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1a/1",
+          "fingerprint": "bf39cf98a6c1b5aadc3ff6820fcfa00d5281fb7f165bac6c13268c1a7bdbb4c8",
+          "core": "c2",
+          "interpretation": "食品を容器一つ分として数える",
+          "gloss": "缶詰一缶",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b/1",
+          "fingerprint": "1d7a076c2e1220435dfa29911450271c451d680dc1605a65d38e6df9e3a2ff84",
+          "core": "c2",
+          "interpretation": "水を入れ注ぎ口からまく器",
+          "gloss": "じょうろ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1c/1",
+          "fingerprint": "bfd3c0ee955d803e89f12479c81f899fbb8ec70850ebe80f55d1b8a2207f74e0",
+          "core": "c2",
+          "interpretation": "果物を密閉して保存する器",
+          "gloss": "保存瓶",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1d/1",
+          "fingerprint": "cdd43ed44d13c2a2ba918ff9b2875fda9864b47b79016330c8fc0320f751a1ff",
+          "core": "c2",
+          "interpretation": "液体を入れて運ぶ金属の器",
+          "gloss": "金属容器",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1d/2",
+          "fingerprint": "a2b5573ad77ed7901cf091ba299ca2cb57e37a5754ec63155f3860bd3f5b4320",
+          "core": "c2",
+          "interpretation": "飲み物を入れて口をつける器",
+          "gloss": "ブリキのコップ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1e/1",
+          "fingerprint": "18dd5670b9987fc04420c2a2ea6dc00b6330573438ac04ce9ca17f7c3123f2a3",
+          "core": "c2",
+          "interpretation": "缶状の筒に光源を収めた器具",
+          "gloss": "埋め込み照明",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "bd64920feaa51d518530389305166bca8ff866ec5bd5acf5e63a01533fe3340c",
+          "core": "c3",
+          "interpretation": "転んで地面に着いた体の部分",
+          "gloss": "尻",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3a/1",
+          "fingerprint": "63279241d682ed4f1c46444c41348526ae7db54a5f950107538051db5cbe9093",
+          "core": "c3",
+          "interpretation": "物が中に落ちる器の部分",
+          "gloss": "便器",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3b/1",
+          "fingerprint": "0b16e22c7671c47d9930b26e4aefddf7062f8d810063ece9c89887da52d536e9",
+          "core": "c3",
+          "interpretation": "用を足す場所のくだけた呼び名",
+          "gloss": "トイレ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4/1",
+          "fingerprint": "5a44e70a4e054f8be4841f667837d1c79766042b6400695e133ac0db9cec138a",
+          "core": "c3",
+          "interpretation": "人が刑期の間閉じ込められる所",
+          "gloss": "刑務所",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/6/1",
+          "fingerprint": "265fc9492bfe7658b0bcc7660e204d8b75a691cded85971a3e7291b15c7abfa7",
+          "core": "c3",
+          "interpretation": "両耳を覆う機器の俗称",
+          "gloss": "ヘッドホン",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/1a/1",
+          "fingerprint": "4ef50621de2622c3228f73fa780d3dd2d4b2f2df6331b12cade92cf21b319f49",
+          "core": "c2",
+          "interpretation": "密閉できる容器に入れて保存する",
+          "gloss": "瓶・缶詰にする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/1b/1",
+          "fingerprint": "d6e5f91b663ce96471c084c5a66c8dd66adb1b8f3bbeab296dafe32e7e8e455c",
+          "core": "c2",
+          "interpretation": "ボールを穴の中に収める",
+          "gloss": "パットを決める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/1c/1",
+          "fingerprint": "5084f84a9b4ddd0ec6f40f81b362f4b4bfdf635bf3f96084d235cbbd9b76d5cc",
+          "core": "c2",
+          "interpretation": "ボールをゴールに入れる",
+          "gloss": "シュートを決める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/2/1",
+          "fingerprint": "d47c74c34f8b9a54fdc001fa6af1ba98c1631fc940e8147d7c2f58668dda7996",
+          "core": "c3",
+          "interpretation": "人を職から外すくだけた表現",
+          "gloss": "解雇する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/3/1",
+          "fingerprint": "fb5b23e2133605549d26ba0ebf79c499f2cb42f1895ba4ddc04b8b262a9a0702",
+          "core": "c3",
+          "interpretation": "続いていることを打ち切らせる",
+          "gloss": "やめる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/abbreviation/—/1",
+          "fingerprint": "bb6438b103f1f7cb042285ad3cb3368cb689ce08a392fe5d8dd5fc2dcba5d17b",
+          "core": "c4",
+          "interpretation": "国名の最初の三文字を取る",
+          "gloss": "カナダ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/abbreviation/—/2",
+          "fingerprint": "3d4c35f48d1ca3354803981063afb7a7787391c0acb35c06126bb06f65ff671b",
+          "core": "c4",
+          "interpretation": "国に関する形容詞の冒頭を取る",
+          "gloss": "カナダの",
+          "status": "verified"
+        },
+        {
+          "key": "extra/Can I ...",
+          "fingerprint": "5132d9aee1cb2ec391b20de14a98dd1a8f6a2a11af12dba63c87f1bceae29dcd",
+          "core": "c1",
+          "interpretation": "行動を許してもらえるか尋ねる",
+          "gloss": "～してもいいですか",
+          "status": "verified"
+        },
+        {
+          "key": "extra/Can you ...",
+          "fingerprint": "e82a7c1ab06983c40a1cd927ff5191546d062d91d7417efb7b7505e34b6abe82",
+          "core": "c1",
+          "interpretation": "相手に可能かを尋ねて頼む",
+          "gloss": "～してくれますか",
+          "status": "verified"
+        },
+        {
+          "key": "extra/can see",
+          "fingerprint": "783f4280aaa1f7f1d15c913c10317366b538b9542501745b8d77f44772048d81",
+          "core": "c1",
+          "interpretation": "その場所から視界に入る",
+          "gloss": "見える",
+          "status": "verified"
+        },
+        {
+          "key": "extra/can't be",
+          "fingerprint": "3b578977ab4a5d14a4585a7084417f31ca07df4e71f6bd8eed3e2be04d2f85e8",
+          "core": "c1",
+          "interpretation": "既知の事実から可能性を打ち消す",
+          "gloss": "～のはずがない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/can't have done",
+          "fingerprint": "f987f7ae474ba14681588e0eb5841ec084c5f9f1b01026b9f51fbfdc73e6e369",
+          "core": "c1",
+          "interpretation": "過去に起きた可能性を認めない",
+          "gloss": "～したはずがない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/Can ... have done",
+          "fingerprint": "3e2e3881d1b70d4ebb51fd3ba443f7fb7c46c2fb9da08bd7219fa6bbc1f92953",
+          "core": "c1",
+          "interpretation": "過去の可能性をにわかに信じられずに問う",
+          "gloss": "まさか～したのか",
+          "status": "verified"
+        },
+        {
+          "key": "extra/cannot help doing",
+          "fingerprint": "fb808089c1de2317840a335671a07483a013f49d6de643e2519957dc3dadec3e",
+          "core": "c1",
+          "interpretation": "反応をこらえることができない",
+          "gloss": "～せずにいられない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/cannot ... too",
+          "fingerprint": "fb0ccab0387155c881dee4262bd5fdc28dc94f1cad4024dc71923551ea12888b",
+          "core": "c1",
+          "interpretation": "どんなにしても過剰にはならない",
+          "gloss": "いくら～してもしすぎない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as ... as one can",
+          "fingerprint": "cf9d53f720250fbb186b42aa45cb07c742f14d77e4959fc44f9dde1f0fca4961",
+          "core": "c1",
+          "interpretation": "実現可能な速さの限界まで達する",
+          "gloss": "できる限り",
+          "status": "verified"
+        },
+        {
+          "key": "extra/can hardly",
+          "fingerprint": "8f142a165ce9748d884014d4b91fd66ca8da2cca9336163fbcf80f79474168c1",
+          "core": "c1",
+          "interpretation": "聞き取れる可能性がほぼない",
+          "gloss": "ほとんど～できない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/can afford to",
+          "fingerprint": "3a8f4f76460c197fe672432ff192eb59680ea1d2a0a7173b6cdf6ec10628c8f0",
+          "core": "c1",
+          "interpretation": "行動に使える余裕が残っていない",
+          "gloss": "～する余裕がない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in the can",
+          "fingerprint": "0708e32655c6e9cd89619b29f220554e7fbaa9e8cdc24aa6da9f066f63266e62",
+          "core": "c2",
+          "interpretation": "撮り終えたフィルムを缶に収めた状態",
+          "gloss": "撮影済みだ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/a can of worms",
+          "fingerprint": "e0ba96ea41b671e5c8106f3b6a79900aae736cbcb9e7cbe3115fe902fe1ea57c",
+          "core": "c2",
+          "interpretation": "開けると面倒が次々に出てくるもの",
+          "gloss": "厄介な問題",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:38",
+      "headword": "which",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/which",
+        "https://www.merriam-webster.com/dictionary/which"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "候補の中で指し分ける",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 hwi-",
+                "meaning": "何の"
+              },
+              {
+                "form": "līc",
+                "meaning": "姿・形"
+              }
+            ],
+            "meaning": "どのようなもの"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1/1",
+          "fingerprint": "a4780cea78b8cb132be93023ef0a65eb10b2f4f4d767c1926ef0b167d4c2a784",
+          "core": "c1",
+          "interpretation": "候補になる名詞を続けて選択を問う",
+          "gloss": "どの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "a5f864bf416bd8da923edc5ba8c86e197928cfd1e14285df7b9862c0213c3793",
+          "core": "c1",
+          "interpretation": "選べるもののどれを取ってもよい",
+          "gloss": "どの～でも",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3/1",
+          "fingerprint": "e8124e3036f82e5366daa20cab7c7182a96db028e69115e7ca70e4ab6c9402ed",
+          "core": "c1",
+          "interpretation": "前の事情を受け起こりうる場合を指す",
+          "gloss": "その場合",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/pronoun/1/1",
+          "fingerprint": "38ece406db5c34e19c40d9f3a3d9c71740b4244e9c21611cab6c0ba1a05c320d",
+          "core": "c1",
+          "interpretation": "示された範囲から一つを選ぶ",
+          "gloss": "どれが",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/pronoun/2/1",
+          "fingerprint": "e8998c00df6dde7f924604ecb350ee2523b78f76f28581e6a4b1084244c8482a",
+          "core": "c1",
+          "interpretation": "選ぶ物を聞き手の好みに任せる",
+          "gloss": "好きな方",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/pronoun/3/1",
+          "fingerprint": "5a1fcd02e9ad28ea94d825505d9b87bf8abaeaa1e7ce210df58df0af0a536343",
+          "core": "c1",
+          "interpretation": "後ろの動作をする物に絞る",
+          "gloss": "～する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/pronoun/3/2",
+          "fingerprint": "02270ef90b03609e573570441299c1937a1dfb8bfc86ba010240fb932dc256d9",
+          "core": "c1",
+          "interpretation": "すでに特定した組織に説明を足す",
+          "gloss": "その組織は",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/pronoun/3/3",
+          "fingerprint": "01f208d044d569cc3cbf8c7ba878cdf1aa0415ead2c5c6247bce087604f1b50d",
+          "core": "c1",
+          "interpretation": "直前の出来事全体を一つに受ける",
+          "gloss": "そのことが",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/pronoun/3/4",
+          "fingerprint": "606abed3d53bc20f7275bed89d633133acdf00721476ee043da0388679c76fb6",
+          "core": "c1",
+          "interpretation": "人を外から見た姿として捉えて受ける",
+          "gloss": "～している",
+          "status": "verified",
+          "note": "人物を指すときは通常whoかthat。ここではfiguresという姿を表す名詞を受けている。"
+        },
+        {
+          "key": "mw/3/conjunction/—/1",
+          "fingerprint": "31977bced93639b72a89d7fdcb55a330505c122f2a0d3b981d8b0638264343cb",
+          "core": "c1",
+          "interpretation": "前の提案を受けて口語的に反応する",
+          "gloss": "それはちょっと",
+          "status": "verified"
+        },
+        {
+          "key": "extra/間接疑問",
+          "fingerprint": "0d0b0d03975f73a16f01994f1a490bffaa60ecb6c62afe5e04cf0b475a0f4445",
+          "core": "c1",
+          "interpretation": "どれだったかを文の中で問う",
+          "gloss": "どの",
+          "status": "verified"
+        },
+        {
+          "key": "extra/which to do",
+          "fingerprint": "b1fc5b5e713d5fb3489c61b0300770a63b8bd987a9fe722bb407348f58674ac1",
+          "core": "c1",
+          "interpretation": "選ぶ対象がまだ決まっていない",
+          "gloss": "どれを～するか",
+          "status": "verified"
+        },
+        {
+          "key": "extra/目的格",
+          "fingerprint": "487256b315f7e2197583aba6d8fd43828fefe708c29d8b89b4ab81ca0e442108",
+          "core": "c1",
+          "interpretation": "後ろの行為の対象を名詞に結ぶ",
+          "gloss": "～した",
+          "status": "verified"
+        },
+        {
+          "key": "extra/前置詞＋which",
+          "fingerprint": "429b63e7c01dd0a2bf8cbbb7480261925288b63f50d82bc823a4866c720f9170",
+          "core": "c1",
+          "interpretation": "前置詞と組み動作の場所を受ける",
+          "gloss": "そこで",
+          "status": "verified"
+        },
+        {
+          "key": "extra/数量＋of which",
+          "fingerprint": "858d7d046e563a7eec4243d86275984893799c83745ea59b26b9826783f28767",
+          "core": "c1",
+          "interpretation": "先に挙げた集団から数を取り出す",
+          "gloss": "そのうちの",
+          "status": "verified"
+        },
+        {
+          "key": "extra/the way in which",
+          "fingerprint": "efcd0029d32e68bbfaf39232c4dfed09e65dbd4c03e53b54ce227e02263905b8",
+          "core": "c1",
+          "interpretation": "行為がどんな仕方で行われるか示す",
+          "gloss": "～するやり方",
+          "status": "verified"
+        },
+        {
+          "key": "extra/after which",
+          "fingerprint": "307f1405ed43f321286926f59ebdb26dc63dff56be88a1634f52a1db65658f26",
+          "core": "c1",
+          "interpretation": "前の出来事を時間の基準にする",
+          "gloss": "その後で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/which is which",
+          "fingerprint": "eb1480a0d2480b55bf66890e5d6c75fadff696c3d14b88eee3ab97492aadd2a7",
+          "core": "c1",
+          "interpretation": "二人の対応関係を一つずつ確かめる",
+          "gloss": "どちらがどちらか",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:39",
+      "headword": "there",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/there",
+        "https://www.merriam-webster.com/dictionary/there"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "そこを指す",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 þær",
+                "meaning": "そこに"
+              }
+            ],
+            "meaning": "その場所に"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "存在を話に出す",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 þær",
+                "meaning": "そこに"
+              }
+            ],
+            "meaning": "そこに"
+          },
+          "bridge": "場所に注目を集めてから物を紹介する形が、場所を指さず存在を示す形にもなった。"
+        },
+        {
+          "id": "c3",
+          "image": "相手の注意を引く",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 þær",
+                "meaning": "そこに"
+              }
+            ],
+            "meaning": "そこに"
+          },
+          "bridge": "何かを指して注意を向けるところから生まれた呼びかけ。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adverb/1/1",
+          "fingerprint": "99a2460775ee0cee6ff2ea63ae780a275e318c73b55841cfefaad718bf51dffb",
+          "core": "c1",
+          "interpretation": "先にわかっている場所を指す",
+          "gloss": "そこに",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/1/2",
+          "fingerprint": "ce7e08e0ae0626c404fc3882125996755be9ee8f2a2bc33fdf1eeba8c5ec9e75",
+          "core": "c3",
+          "interpretation": "目を向けるべき場所を教える",
+          "gloss": "ほらそこ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2/1",
+          "fingerprint": "45ce29a1f10e77414e135afe06b1a49f2351595cf9f3fc573ae345dbb7ba2fc6",
+          "core": "c1",
+          "interpretation": "目的地を場所の名なしで受ける",
+          "gloss": "そこへ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/3/1",
+          "fingerprint": "701fbe52bfff386e743338b73bb1a4def41a111eebed20aee24550c54687f2b4",
+          "core": "c1",
+          "interpretation": "話の進んだ位置を示す",
+          "gloss": "そこで",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/4/1",
+          "fingerprint": "174f2f632eafc35c1361d309a74e841334fffd80088e5fb760a30fce7b47e142",
+          "core": "c1",
+          "interpretation": "同意する論点を指し示す",
+          "gloss": "その点では",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/5/1",
+          "fingerprint": "fbac8b9f085718818f09e1e104dc53e6d389b63a7d4ef94d74356ad0e615ec73",
+          "core": "c3",
+          "interpretation": "作業が済んだ所で結果に注意を向ける",
+          "gloss": "よし",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/5/2",
+          "fingerprint": "17ae28b6b0b35ec0aa4e9a25765a1bb452dd7a8e01f3b83e5672b5fc0f1b60df",
+          "core": "c3",
+          "interpretation": "うまくできた瞬間を捉えて励ます",
+          "gloss": "そうそう",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/5/3",
+          "fingerprint": "383aea39062cf9bfc1b0b7f2844dbfd07c432eb6dc9eb0a07df6d3771e89a649",
+          "core": "c3",
+          "interpretation": "繰り返し声をかけて落ち着かせる",
+          "gloss": "よしよし",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/5/4",
+          "fingerprint": "8badcc0c5512d4b70430d7ebe1983d6982b09a6f03164aa7e72c1ae8eb62f069",
+          "core": "c3",
+          "interpretation": "最後に自分の主張を押し通す",
+          "gloss": "どうだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/pronoun/1/1",
+          "fingerprint": "d132771368e66d5429c2850a311ffe7205baf72b4227d5bc91f4e5fad55f32a5",
+          "core": "c2",
+          "interpretation": "その場にあるものを新しく紹介する",
+          "gloss": "～がある",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/pronoun/2/1",
+          "fingerprint": "fc93daf503efe23c6f239849505cb7b841800934881592ba1f4156b9d7372e27",
+          "core": "c3",
+          "interpretation": "近くの人に親しく呼びかける",
+          "gloss": "やあ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/1/1",
+          "fingerprint": "be2b18d8f558da2bd9ccd2d101db9d2f4f240f5b592ee34bd75e881cb298baed",
+          "core": "c1",
+          "interpretation": "視線を向けた出発点を指す",
+          "gloss": "そこから",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/2/1",
+          "fingerprint": "ec592e02fc05ed6b5f48805d3ae5ae9bab9b0df9c4ff113d0d88235d015c3891",
+          "core": "c1",
+          "interpretation": "途中まで進んだ段階を引き継ぐ",
+          "gloss": "そこから先は",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/1/1",
+          "fingerprint": "acc5a9715083c72635ef63e6cc484dba6591c2686e80c675b12020b4a81603ef",
+          "core": "c1",
+          "interpretation": "名詞の後ろから位置を念押しする",
+          "gloss": "あそこにある",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/2/1",
+          "fingerprint": "15156f76f17e975d7dff4b443394c52f4f9353fc0d518486cc2e3333e6022b00",
+          "core": "c1",
+          "interpretation": "指示語に重ねて位置を強調する",
+          "gloss": "そこの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/3/1",
+          "fingerprint": "a40497d66a1f505c10ce4f28c2d3256d3d98ef533a16055ca0bf5180ea2057f0",
+          "core": "c1",
+          "interpretation": "必要なとき相手のそばで支える",
+          "gloss": "力になる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/4/1",
+          "fingerprint": "9288ca8149de902855e4c749e2c73871af88e6da37d38d0e5588a99364724d55",
+          "core": "c1",
+          "interpretation": "頭が十分に働く状態に届いていない",
+          "gloss": "まだぼんやりしている",
+          "status": "verified"
+        },
+        {
+          "key": "extra/there used to be",
+          "fingerprint": "5a70b750904a816531a3fb470dfb9600bf9715dcc2d56ef85fbb2f298b3b31c6",
+          "core": "c2",
+          "interpretation": "かつて存在していたものを示す",
+          "gloss": "以前は～があった",
+          "status": "verified"
+        },
+        {
+          "key": "extra/there seems to be",
+          "fingerprint": "1bb8e3c11a22efea5478c0dfdf6daf09613795b7a8b2c2da4cc9b53a6e239ceb",
+          "core": "c2",
+          "interpretation": "存在するらしいものを述べる",
+          "gloss": "～があるようだ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/there is likely to be",
+          "fingerprint": "3e5fedc1bdaba6beb27d20b18cad6c5d04c6a5f562fb581f9f70e40c59c09853",
+          "core": "c2",
+          "interpretation": "これから起こる可能性を示す",
+          "gloss": "～がありそうだ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/there has been",
+          "fingerprint": "22b3abd3f660e6aabbf7d30fd971ed2903b419f1fad57d8a87cf5acda9d1ba60",
+          "core": "c2",
+          "interpretation": "今までに生じた量に注目する",
+          "gloss": "～があった",
+          "status": "verified"
+        },
+        {
+          "key": "extra/there will be",
+          "fingerprint": "f8f57a6b6b6dc96cc3bb271ce5728b1ac75802f727a008a5dd600665c8b2fe93",
+          "core": "c2",
+          "interpretation": "これから必要な数がそろうかを問う",
+          "gloss": "～はあるか",
+          "status": "verified"
+        },
+        {
+          "key": "extra/there lived",
+          "fingerprint": "3e25b4a7d41ebd986e9b45c331e99609a1b33c322ea29afe012b0b12063111e9",
+          "core": "c2",
+          "interpretation": "物語に初登場する人を後ろに置く",
+          "gloss": "～が住んでいた",
+          "status": "verified"
+        },
+        {
+          "key": "extra/there being",
+          "fingerprint": "f0642d24a2b5944fdca6f0e8dead8db470f2036b761fe695ba05a7752384b313",
+          "core": "c2",
+          "interpretation": "何も残っていない状況を理由に添える",
+          "gloss": "～がないので",
+          "status": "verified"
+        },
+        {
+          "key": "extra/for there to be",
+          "fingerprint": "2ed47439523754e25c5442af5ce1717cba9c635866676fad52e4e6284cdaa17a",
+          "core": "c2",
+          "interpretation": "あることの成立を不定詞で表す",
+          "gloss": "～が成立するために",
+          "status": "verified"
+        },
+        {
+          "key": "extra/there is no doing",
+          "fingerprint": "4d2dc6aa1b24c6ba1214e22221f1a141c8facfc2a8bdb36cebdcad53e0da0020",
+          "core": "c2",
+          "interpretation": "判断する方法が存在しない",
+          "gloss": "～はわからない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/there is no point in doing",
+          "fingerprint": "14a39edaf3ad08e98fc59f188f4194bfa12b22b02ba0606412da8d954ffdc6a1",
+          "core": "c2",
+          "interpretation": "行為に意味を見いだせない",
+          "gloss": "～しても意味がない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/there goes",
+          "fingerprint": "9e24a56ad2225882a3b000662108be0b094459ce018280cd1e8e82f2f756e431",
+          "core": "c1",
+          "interpretation": "移動するものに視線を向ける",
+          "gloss": "ほら～が行く",
+          "status": "verified"
+        },
+        {
+          "key": "extra/there you are",
+          "fingerprint": "0a4e2beac2ed5170f90907c81de64604d1ede49c3aaad071f28846f66e85edb3",
+          "core": "c3",
+          "interpretation": "探していた相手を見つけて声をかける",
+          "gloss": "そこにいたのか",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

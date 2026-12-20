@@ -1,0 +1,739 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:1191",
+      "headword": "investigate",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/investigate",
+        "https://www.merriam-webster.com/dictionary/investigate"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "手掛かりをたどって調べる",
+          "origin": {
+            "parts": [
+              {
+                "form": "in-",
+                "meaning": "中へ"
+              },
+              {
+                "form": "ラテン語 vestigare",
+                "meaning": "足跡を追う"
+              }
+            ],
+            "meaning": "跡を追って探り入る"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/—/1",
+          "fingerprint": "6e9397925e4e07b5a108cff1d7ce200bcc9ae16ac1c169a07f6460bb475e47a0",
+          "core": "c1",
+          "interpretation": "条件と結果の関係を探る",
+          "gloss": "調べる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/—/1",
+          "fingerprint": "5fbd68b3cd349d414a9c17c9a6248220822c17809638e3075930cbc4a2d772cf",
+          "core": "c1",
+          "interpretation": "音を手掛かりに正体を探る",
+          "gloss": "確かめに行く",
+          "status": "verified"
+        },
+        {
+          "key": "extra/investigate whether",
+          "fingerprint": "97d7622093cecd85dd1671954e3f505c40b185592b1366ed86b96a48ca9bf8a8",
+          "core": "c1",
+          "interpretation": "違反の有無を事実から探る",
+          "gloss": "調査する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be investigated for",
+          "fingerprint": "2777ac9c68ae8b8af02fe8ae806a143ef55beab2761529feed4ad1e5ce2c7573",
+          "core": "c1",
+          "interpretation": "疑いを受け事実を調べられる",
+          "gloss": "捜査を受ける",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1192",
+      "headword": "detect",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/detect",
+        "https://www.merriam-webster.com/dictionary/detect"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "隠れていたものを見つける",
+          "origin": {
+            "parts": [
+              {
+                "form": "de-",
+                "meaning": "取り去る"
+              },
+              {
+                "form": "tect（tegere）",
+                "meaning": "覆う"
+              }
+            ],
+            "meaning": "覆いを取り去る"
+          },
+          "bridge": "表面からは分かりにくいものを検査や感覚で捉える。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "b31bf800544fa1a2934395d9c9a22a7f40a32443b497ebc3e7a3fb12b0f4ee8a",
+          "core": "c1",
+          "interpretation": "署名から偽物だと見抜く",
+          "gloss": "見破る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "0a8dc4ac9723d3e20ca6300c81463877c1bb12ed4eeceabc884aadc3f610e64d",
+          "core": "c1",
+          "interpretation": "目に見えない動きを捉える",
+          "gloss": "検知する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/—/1",
+          "fingerprint": "d1f27cb8d6c6ca17bb77e583cd591da7b717eab366b78fc1f3405bd926835cd1",
+          "core": "c1",
+          "interpretation": "手掛かりから隠れた事実を探る",
+          "gloss": "謎を解く仕事",
+          "status": "verified"
+        },
+        {
+          "key": "extra/detect a change in",
+          "fingerprint": "5837bcdee2ab077b660d79f82b7bd9685437193ddf65fcf344b1eedf2500fcc2",
+          "core": "c1",
+          "interpretation": "わずかな声の変化に気づく",
+          "gloss": "感じ取る",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1193",
+      "headword": "inquiry",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/inquiry",
+        "https://www.merriam-webster.com/dictionary/inquiry"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "問いを立てて答えを探す",
+          "origin": {
+            "parts": [
+              {
+                "form": "in-",
+                "meaning": "中へ"
+              },
+              {
+                "form": "quir（quaerere）",
+                "meaning": "尋ねる、求める"
+              },
+              {
+                "form": "-y",
+                "meaning": "行為"
+              }
+            ],
+            "meaning": "問いかけて調べること"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "6fa8fca67a886385b756af7401ec3daa7073c866b5d1b33a1afd3c5c0216773e",
+          "core": "c1",
+          "interpretation": "費用を知るための質問",
+          "gloss": "問い合わせ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "cd666b390893f7e15a9d40e21e2e34307732046c39c91f950dc31a61a88c5ee7",
+          "core": "c1",
+          "interpretation": "事故の真相を追う取り組み",
+          "gloss": "調査",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "995999f82e6d4528caa3109bdb4bec29612f643fd76fdda5e32a5f29aae314e7",
+          "core": "c1",
+          "interpretation": "科学の問いに答えを求めること",
+          "gloss": "探究",
+          "status": "verified"
+        },
+        {
+          "key": "extra/make inquiries",
+          "fingerprint": "4d52af35d1a2928359abd0fde3660e789550341e2756864ffc9f685d941218bd",
+          "core": "c1",
+          "interpretation": "人に尋ねて手掛かりを集める",
+          "gloss": "聞き込み",
+          "status": "verified"
+        },
+        {
+          "key": "extra/line of inquiry",
+          "fingerprint": "0642c4ecbdc1415253df9cde5cbd8fccd128327399ecaea5b0853c1d42c6475c",
+          "core": "c1",
+          "interpretation": "疑問を追って進む新たな道筋",
+          "gloss": "研究の方向",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1194",
+      "headword": "specialize",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/specialize",
+        "https://www.merriam-webster.com/dictionary/specialize"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "特定の分野や働きに絞る",
+          "origin": {
+            "parts": [
+              {
+                "form": "special",
+                "meaning": "特定の、特別な"
+              },
+              {
+                "form": "-ize",
+                "meaning": "〜にする、なる"
+              }
+            ],
+            "meaning": "特定のものに限る"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vi/1a/1",
+          "fingerprint": "7af502d9cbacec4c387d0828e757ca2a58ccc1216d0c7c724d6f316dff292d14",
+          "core": "c1",
+          "interpretation": "一つの修理分野に力を注ぐ",
+          "gloss": "専門にする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1b/1",
+          "fingerprint": "a6dce98e6563513d4f178233bc3a0e57bcc303b8389a2e474cabf07d8eb20f91",
+          "core": "c1",
+          "interpretation": "決まった癖を専門分野に見立てる",
+          "gloss": "〜がお得意だ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "82c8173204e37216b774b26a26cef8981259142ad10f6f41a966d8929be3e855",
+          "core": "c1",
+          "interpretation": "細胞ごとに役目が定まる",
+          "gloss": "分化する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/2",
+          "fingerprint": "f4dce43318de42db955e51151e723e5fae7bb14721180dc6005140a3d1a4ef78",
+          "core": "c1",
+          "interpretation": "餌場ごとに適した性質が育つ",
+          "gloss": "特殊化する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "61af408201a759a2b8c986994b69503f383c460278171a399ca19104acdbbda6",
+          "core": "c1",
+          "interpretation": "訓練で一つの作業に習熟させる",
+          "gloss": "特化させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4/1",
+          "fingerprint": "0ce9800ac5b4cc900be868c8b264132b480661933050153ce4f0a35659fe18d9",
+          "core": "c1",
+          "interpretation": "権利の範囲を一人ずつ定める",
+          "gloss": "個別に明記する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be specialized for",
+          "fingerprint": "05c749328f4d40d5879a23a589d5978cb6becbee3cd841409997b015574a6f04",
+          "core": "c1",
+          "interpretation": "蜜を吸うのに適した形になる",
+          "gloss": "特化している",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1195",
+      "headword": "semester",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/semester",
+        "https://www.merriam-webster.com/dictionary/semester"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "一年を二つに分けた一区切り",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 sex",
+                "meaning": "六"
+              },
+              {
+                "form": "mensis",
+                "meaning": "月"
+              }
+            ],
+            "meaning": "六か月間"
+          },
+          "bridge": "ドイツ語では半年の課程。授業期間は半年とは限らない。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "ccf9ad6a3ed011917f2563c919116f721392386fa8aa44aef7839de75975e9d1",
+          "core": "c1",
+          "interpretation": "学年を半分に区切った授業期間",
+          "gloss": "学期",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "ca130ca762c469e42a46c3cb619a06239127ab9fd79cb48b3ec12a4f4975f64a",
+          "core": "c1",
+          "interpretation": "暦の一年を等分した片方",
+          "gloss": "半年",
+          "status": "verified"
+        },
+        {
+          "key": "extra/a semester abroad",
+          "fingerprint": "c7dee11fade23ff7d69820c7fefd9d0060f4ba3bd72c2bf09976b9b3ea134a0e",
+          "core": "c1",
+          "interpretation": "留学に当てた学期一つ分",
+          "gloss": "一学期間",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1196",
+      "headword": "biology",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/biology",
+        "https://www.merriam-webster.com/dictionary/biology"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "生き物と生命の仕組み",
+          "origin": {
+            "parts": [
+              {
+                "form": "bio-",
+                "meaning": "生命"
+              },
+              {
+                "form": "-logy",
+                "meaning": "研究、学問"
+              }
+            ],
+            "meaning": "生命を研究する学問"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "e29e2be5e3c23709266e996639b327f53e9b334214539915ab6e86771f923175",
+          "core": "c1",
+          "interpretation": "生き物の仕組みを探る学問",
+          "gloss": "生物学",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "c169e51dbf89176606c0cdb42ac31bdec5bd9336ae886f8b22cccba30fed4ede",
+          "core": "c1",
+          "interpretation": "岩場に暮らす生物とその生態",
+          "gloss": "生物相や生態",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "299978a257b85359176d8e65d12ecc98f65318fccd86ccb02c33adb8b10e5362",
+          "core": "c1",
+          "interpretation": "眠りを支える体の働き",
+          "gloss": "生物学的な仕組み",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b.broadly/1",
+          "fingerprint": "9ee3b2685c7af7ec1d6d7de8e33d890f70c40afa7b12c7b00bfee1694929a480",
+          "core": "c1",
+          "interpretation": "サンゴ礁で営まれる生命のつながり",
+          "gloss": "生物の営み",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1197",
+      "headword": "ecology",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/ecology",
+        "https://www.merriam-webster.com/dictionary/ecology"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "生き物と環境が結ぶ関係",
+          "origin": {
+            "parts": [
+              {
+                "form": "eco（oikos）",
+                "meaning": "住みか"
+              },
+              {
+                "form": "-logy",
+                "meaning": "研究、学問"
+              }
+            ],
+            "meaning": "住みかと生き物の関係を調べる学問"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "cd66f8834ee9856d7f46c51c5f48dc90c60cd39cef9c696d0105265bf4863e8e",
+          "core": "c1",
+          "interpretation": "生物と周囲との関係を探る学問",
+          "gloss": "生態学",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "a901364ac620b1ddb00ca124dc5ee131e601b357d8f684078a97689c032387bc",
+          "core": "c1",
+          "interpretation": "川の環境と生き物のつながり",
+          "gloss": "生態系のあり方",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "319eb319675916414559f0d7f8b94c0aa38c770f86edbb88b9238da74f992ddf",
+          "core": "c1",
+          "interpretation": "人の暮らしと環境の関係を探る学問",
+          "gloss": "人間生態学",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "c9779d2fed70bf16225f58d9fac1c77c8039484bbeb57110e76338603675b473",
+          "core": "c1",
+          "interpretation": "政治を形作る諸勢力のつながり",
+          "gloss": "政治を取り巻く関係",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4.also/1",
+          "fingerprint": "d994c789d15c89e5c0e83b3157929f23673e2dfca3f43a1b33a49a875bf7a865",
+          "core": "c1",
+          "interpretation": "音楽界を支え合う生態系に見立てる",
+          "gloss": "生態系",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1198",
+      "headword": "philosophy",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/philosophy",
+        "https://www.merriam-webster.com/dictionary/philosophy"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "根本から考えて得る知恵や考え方",
+          "origin": {
+            "parts": [
+              {
+                "form": "philo-",
+                "meaning": "愛する"
+              },
+              {
+                "form": "ギリシャ語 sophia",
+                "meaning": "知恵"
+              }
+            ],
+            "meaning": "知恵を愛し求めること"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "e2cea749859555ec7c89c13a0d1bd7c882d6f37e96b0004ce21cb6ed6d317f38",
+          "core": "c1",
+          "interpretation": "知識とは何かを根本から問う学問",
+          "gloss": "哲学",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b(1)/1",
+          "fingerprint": "b10d1b63aa9155e136492ee2868c9112a3ccc01e04965ff5bebdb83f23fd925a",
+          "core": "c1",
+          "interpretation": "数学も含めて知を広く探る学部",
+          "gloss": "哲学部の学問領域",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c(1)/1",
+          "fingerprint": "f27a0598eb49b7e25694b0764287fc5d31ab98b2c3e646736d31e7fa7574a568",
+          "core": "c1",
+          "interpretation": "どう行動すべきか根本から考える",
+          "gloss": "実践哲学",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "3e19e22ec8bc9525179b18752d47726130e79cc014c2b68957ae877989935876",
+          "core": "c1",
+          "interpretation": "選手の起用を支える考え方",
+          "gloss": "指導方針",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "d62b0b667cfe9d7eda39a7ebc6639cd94bf08bc14b118eb26bccbade3aa03d22",
+          "core": "c1",
+          "interpretation": "教育のよりどころとなる考え",
+          "gloss": "教育理念",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "fbb948eaeedb2d37776ab387e7951aa3857813a9ed83eb1e536aa57162003410",
+          "core": "c1",
+          "interpretation": "生涯をかけて知恵を追うこと",
+          "gloss": "知を求める営み",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/1",
+          "fingerprint": "837f185571d732340bcd710742873eae104bbc76fa0c98d3dbfbffc747c97d1e",
+          "core": "c1",
+          "interpretation": "実験の前提にまで立ち返る考察",
+          "gloss": "哲学的な考察",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3c/1",
+          "fingerprint": "46b3482e933e1560043a66880c7cee46370dbe27cf07c33febbcf9a2efc9f9b0",
+          "core": "c1",
+          "interpretation": "信念の根拠を問い直す学問",
+          "gloss": "哲学",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "a57227d837340e40566fdb73c428f1e28222595a1521f26e29c4ec557cf1dba8",
+          "core": "c1",
+          "interpretation": "物事を大きく捉えて動じない姿勢",
+          "gloss": "達観した態度",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1199",
+      "headword": "geography",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/geography",
+        "https://www.merriam-webster.com/dictionary/geography"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "どこに何があるかを描く",
+          "origin": {
+            "parts": [
+              {
+                "form": "geo-",
+                "meaning": "大地"
+              },
+              {
+                "form": "-graphy",
+                "meaning": "記述"
+              }
+            ],
+            "meaning": "地表の様子を書き表すこと"
+          },
+          "bridge": "地図上の分布を力や感情の配置に重ねる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "f6b21559e91acd29026b8f8321cc192ad50dd0d127ae1a2fbfd5c2ffbc43a716",
+          "core": "c1",
+          "interpretation": "場所と人の営みの関係を学ぶ",
+          "gloss": "地理学",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "aa64c682d115c5e8a86474abb709392117bc8c9de14b3941e53ce31386733dc0",
+          "core": "c1",
+          "interpretation": "地表の起伏や広がり",
+          "gloss": "地形",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "78b03d1e1d466fbdf58264c1cbb98256a01c6f5c8fa5c042a21058fcedbf3dbd",
+          "core": "c1",
+          "interpretation": "地域の様子を書き記した本",
+          "gloss": "地理書",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4a/1",
+          "fingerprint": "e12b04dcfdde5224904eddeaba91e54adb9e3cc0057f6cb3900b7a5d2632f965",
+          "core": "c1",
+          "interpretation": "影響力がどの地域に及ぶか",
+          "gloss": "地理的分布",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4b/1",
+          "fingerprint": "00dd967d606dd9a57ddef46f7605ae2627d58a64c7ca51de89ec79df390045e3",
+          "core": "c1",
+          "interpretation": "家族の心の隔たりを地図に見立てる",
+          "gloss": "感情の分布",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1200",
+      "headword": "institution",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/institution",
+        "https://www.merriam-webster.com/dictionary/institution"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "社会に据えられ根づいたもの",
+          "origin": {
+            "parts": [
+              {
+                "form": "in-",
+                "meaning": "中に"
+              },
+              {
+                "form": "ラテン語 statuere",
+                "meaning": "立てる"
+              },
+              {
+                "form": "-ion",
+                "meaning": "行為や結果"
+              }
+            ],
+            "meaning": "仕組みを設けること"
+          },
+          "bridge": "設ける行為から定着した組織や慣習へ。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "3c10187154fb7a8546ed29888b7f3c0814988b0f9771dcf7a1af90544fa42d3a",
+          "core": "c1",
+          "interpretation": "教育を担うために設けた組織",
+          "gloss": "教育機関",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "fcc044b5be74d7ff88ea67148bb8c517ca0a0223cbddfa0a6c035273b8ddf02b",
+          "core": "c1",
+          "interpretation": "子どもの生活を支える場所",
+          "gloss": "養護施設",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c/1",
+          "fingerprint": "bdf5557902bea31c47b71184ead4682e91c4f27946046b91448d100ef1bc5a8f",
+          "core": "c1",
+          "interpretation": "社会に根づいた結婚の仕組み",
+          "gloss": "制度",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c.also/1",
+          "fingerprint": "13854f5116983523564ad34478a64419f85a2d5e4ba0068353fae4b2a6f2b03f",
+          "core": "c1",
+          "interpretation": "長年地域に欠かせない存在",
+          "gloss": "土地の名物的人物",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "8c229abc6df0d3800d7acf276ab311e7319cc20672bed10156c9b43175bfd2da",
+          "core": "c1",
+          "interpretation": "新たな仕組みを社会に設けること",
+          "gloss": "導入",
+          "status": "verified"
+        },
+        {
+          "key": "extra/financial institution",
+          "fingerprint": "b3b42dd75a6cb9d17ee9d766410a64f0f3c4273304d5a8c6cd22f456ca5b158f",
+          "core": "c1",
+          "interpretation": "お金の流れを担う組織",
+          "gloss": "金融機関",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

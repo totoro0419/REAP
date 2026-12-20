@@ -1,0 +1,627 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:200",
+      "headword": "love",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/love",
+        "https://www.merriam-webster.com/dictionary/love"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "大切に思い心を寄せる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 lufu",
+                "meaning": "愛情・親しみ"
+              }
+            ],
+            "meaning": "愛情・親しみ"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "心から好む",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 lufian",
+                "meaning": "愛する・喜ぶ"
+              }
+            ],
+            "meaning": "愛する・喜ぶ"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c3",
+          "image": "得点がない",
+          "origin": {
+            "parts": [
+              {
+                "form": "英語 for love",
+                "meaning": "楽しみのために"
+              }
+            ],
+            "meaning": "楽しみのために"
+          },
+          "bridge": "報酬なしの遊びと結び付ける説がある。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a(1)/1",
+          "fingerprint": "82e1b7d526c2d3660704b771ef08255c647897e26e63014036ea9838ff36c502",
+          "core": "c1",
+          "interpretation": "子を大切に思い行動に移す気持ち",
+          "gloss": "親の愛情",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1a(2)/1",
+          "fingerprint": "eb0eab4010e4e0baac59da41d82a471bce196de86647a2c7a8bc973c7af3200d",
+          "core": "c1",
+          "interpretation": "離れていても相手を慕う気持ち",
+          "gloss": "恋愛感情",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1a(3)/1",
+          "fingerprint": "e8508c100b8c751bbc9dc076bf45ce274c5e2f8c8747273336315d52cc62cdfb",
+          "core": "c1",
+          "interpretation": "友人同士で深く大切に思い合う心",
+          "gloss": "友愛",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "2b2396626f5843520e69dd17d78aa6c79df36f21cc4d908dcc5d25f6a71f8956",
+          "core": "c1",
+          "interpretation": "離れた人へ親しみを託す",
+          "gloss": "よろしくという気持ち",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "5b2fda576c94ee6512dc71f4b7e9cafa7e23f3f5757daafbc689f1f4b8840a30",
+          "core": "c2",
+          "interpretation": "ある活動に心が引かれ続けること",
+          "gloss": "〜が好きな気持ち",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "dd1599906e5be23ceccde68f4db54d9093e58592d12940ba56d3983b0ced30ee",
+          "core": "c2",
+          "interpretation": "最も情熱を注ぐ対象",
+          "gloss": "本当に好きなもの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b(1)/1",
+          "fingerprint": "c3433133cb164ea1b9b64f25ff471315f0fa4f195a3ec9533c5fd9ef3d4b58ab",
+          "core": "c1",
+          "interpretation": "愛情の向かう相手を指す",
+          "gloss": "恋人",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b(2)/1",
+          "fingerprint": "2fde525a2cbaf9eb1e6c3043d7300ddc66eb932c53e538116ad9a3b05af7654b",
+          "core": "c1",
+          "interpretation": "親しさを込めて相手に呼びかける",
+          "gloss": "親しみを込めた呼びかけ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4a(1)/1",
+          "fingerprint": "868459115b08fc9de578e9bc6d515311b726f30e84076b17f0f5d729dda9a425",
+          "core": "c1",
+          "interpretation": "神が人を慈しむ心",
+          "gloss": "神の愛",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4a(2)/1",
+          "fingerprint": "5686fe0baceb89766688827d71e580d9309436511d78e9e533dc97ee023faae3",
+          "core": "c1",
+          "interpretation": "他の人を思いやり助ける心",
+          "gloss": "隣人愛",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4b/1",
+          "fingerprint": "804372373c5df25cd0c6938dc560d0463ee01b23e581c2eabbb2db6da4d788e2",
+          "core": "c1",
+          "interpretation": "神を深く慕う心",
+          "gloss": "敬愛",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5/1",
+          "fingerprint": "3eb4411101625f3ed4e2ad7977bd36f436fdad138267cbd6eede171208f9bbb1",
+          "core": "c1",
+          "interpretation": "愛という感情を人の姿に託す",
+          "gloss": "愛の神",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6/1",
+          "fingerprint": "63ed4d27462b04368b2b1f2154db222b13e7ba07fa87731f9de6144b542e3b93",
+          "core": "c1",
+          "interpretation": "一定期間続いた恋愛関係",
+          "gloss": "恋",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/7/1",
+          "fingerprint": "8e29d5e7bd71e40aea5b95d3085d685fc340871df124f21946df591f18933e1c",
+          "core": "c1",
+          "interpretation": "恋人同士の親密な営みを婉曲にいう",
+          "gloss": "性交する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/8/1",
+          "fingerprint": "50e03677d564beb0e32f387eb96c25fc7ccda044ca8f1892cb8b94b811e879da",
+          "core": "c3",
+          "interpretation": "相手側に得点が一つもない",
+          "gloss": "零点",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1/1",
+          "fingerprint": "6255b67305d1709a4f5cf7a96f739ca529d3aac49e9e9e7908260c3854f62e3c",
+          "core": "c1",
+          "interpretation": "人柄に心を引かれ大切に思う",
+          "gloss": "大好きだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2a/1",
+          "fingerprint": "ddc692d2cdd742c97fc86347a7a66cb0fee6ced88694b7e32a9991ef7d4a0950",
+          "core": "c1",
+          "interpretation": "別れた後も恋愛感情を抱く",
+          "gloss": "愛している",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2b(1)/1",
+          "fingerprint": "91e46fc3c132a4da30b4566d745c78c9481713f857ea35d2686470509ee30d8d",
+          "core": "c1",
+          "interpretation": "動物に優しく愛情を注ぐ",
+          "gloss": "かわいがる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2b(2)/1",
+          "fingerprint": "0eebd395114028f8782bc8f61c714375dc3a844dface0b6364d44d020053bf3e",
+          "core": "c1",
+          "interpretation": "触れ合いを通じて愛情を伝え合う",
+          "gloss": "愛を交わす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2b(3)/1",
+          "fingerprint": "e7b1a4b6f8f6a7b7c58e64b65bc8e71954612add154101d533956b780300ba18",
+          "core": "c1",
+          "interpretation": "身体的な親密さを伴う関係を持つ",
+          "gloss": "性的関係を持つ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3a/1",
+          "fingerprint": "7701829484b206be955f892e838c5d16d0cb0724e88618e9f56fa3d9917d9cc2",
+          "core": "c2",
+          "interpretation": "作る過程そのものを楽しむ",
+          "gloss": "大好きだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3b/1",
+          "fingerprint": "1bcbdc4c9a05261fedb0bbb82e2834c02490dacb41b2d53ac8cb17c1db086021",
+          "core": "c2",
+          "interpretation": "ある振る舞いを好ましく感じる",
+          "gloss": "気に入っている",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/4/1",
+          "fingerprint": "476e35165530372657b0d69ae6b8babc296f5f8c894c367f68692478b4449e3b",
+          "core": "c2",
+          "interpretation": "好みを植物の生育条件に見立てる",
+          "gloss": "〜を好む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/—/1",
+          "fingerprint": "a154ff7d86fdc190dfec9f10be3a7052449533d8a2c5f5ce164cc33336eadd99",
+          "core": "c1",
+          "interpretation": "人に深い愛情を向けられるようになる",
+          "gloss": "人を愛する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/love to do",
+          "fingerprint": "deb12243ba0a516747dde8bc390cec4d7367d96945864da857e27399738f2ebe",
+          "core": "c2",
+          "interpretation": "繰り返しすることに喜びを感じる",
+          "gloss": "〜するのが大好きだ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/would love to",
+          "fingerprint": "ac2efed9c07449fca8b1b66174e6dc3505669dab69f30c9256b599f2822f3663",
+          "core": "c2",
+          "interpretation": "実現すればうれしいという強い希望",
+          "gloss": "ぜひ〜したい",
+          "status": "verified"
+        },
+        {
+          "key": "extra/would love someone to do",
+          "fingerprint": "9999112ba34cad0d09d04f0bd044d6e9e47a0667fa5d9162622864e7afee48d0",
+          "core": "c2",
+          "interpretation": "相手がそうしてくれればうれしい",
+          "gloss": "ぜひ〜してほしい",
+          "status": "verified"
+        },
+        {
+          "key": "extra/fall in love with",
+          "fingerprint": "623fc7846b1b1479086c250bc4b7ac58e36fe73b035a8a5bff42fbbc145f4c79",
+          "core": "c2",
+          "interpretation": "場所に恋するほど心を引かれる",
+          "gloss": "すっかり魅了される",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be in love with",
+          "fingerprint": "0401fc96d4fb68e4d19335af82e4b96506b2ffc88783cd79be7f83173e608941",
+          "core": "c1",
+          "interpretation": "恋愛感情が互いに続いている",
+          "gloss": "愛し合っている",
+          "status": "verified"
+        },
+        {
+          "key": "extra/love at first sight",
+          "fingerprint": "453542ccf5939dde60c9d40bdb8edfd1ddd633d26aa66bc6d25d9f6fdff12aba",
+          "core": "c1",
+          "interpretation": "初めて見た瞬間に心を奪われる",
+          "gloss": "一目ぼれ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/for the love of",
+          "fingerprint": "c7a210e6ea4ce3c0e268a27af9c1addb88dcd9a44bfb2c592af3ed9a047f63b9",
+          "core": "c2",
+          "interpretation": "競技そのものへの愛着が動機になる",
+          "gloss": "好きだから",
+          "status": "verified"
+        },
+        {
+          "key": "extra/a labor of love",
+          "fingerprint": "35e89c15896fea77468a3976c7cb4c1b28e35186d2c91100f5b92d225a5ac0f4",
+          "core": "c2",
+          "interpretation": "好きなことだから労力を惜しまない",
+          "gloss": "好きでやる仕事",
+          "status": "verified"
+        },
+        {
+          "key": "extra/no love lost",
+          "fingerprint": "04ff9085a61be541be1facecca578a4be93412704feab4aecdf90472ab30e6f3",
+          "core": "c1",
+          "interpretation": "互いに好意を抱かないという慣用句",
+          "gloss": "仲が悪い",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:201",
+      "headword": "job",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/job",
+        "https://www.merriam-webster.com/dictionary/job"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "ひとまとまりの仕事",
+          "origin": {
+            "parts": [
+              {
+                "form": "英語 jobbe of worke",
+                "meaning": "ひと仕事（それ以前は不詳）"
+              }
+            ],
+            "meaning": "ひと仕事（それ以前は不詳）"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "仕組まれた一件",
+          "origin": {
+            "parts": [
+              {
+                "form": "英語 job",
+                "meaning": "ひと仕事"
+              }
+            ],
+            "meaning": "ひと仕事"
+          },
+          "bridge": "不正な企ても一件の仕事として扱う。"
+        },
+        {
+          "id": "c3",
+          "image": "聖書のヨブ",
+          "origin": {
+            "parts": [
+              {
+                "form": "ヘブライ語 Iyyobh",
+                "meaning": "人名ヨブ（原義は諸説）"
+              }
+            ],
+            "meaning": "人名ヨブ（原義は諸説）"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "10afdd9186b5ee494abffa086a2f125697c5e39e726afbc5c57f2ac6981822c1",
+          "core": "c1",
+          "interpretation": "賃金を得るための勤め口",
+          "gloss": "仕事",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "0f97e82ca19ac378fb6943b71f18229c24e3c11a7075840e34440ad76ecf1a18",
+          "core": "c1",
+          "interpretation": "全体の中で受け持つ働き",
+          "gloss": "役割",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c(1)/1",
+          "fingerprint": "50c9befc8e2f911fdd1e50037e119693b77a94365d5151eef391e5b286516e0f",
+          "core": "c1",
+          "interpretation": "取りかかるべき一つの作業",
+          "gloss": "用事",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c(2)/1",
+          "fingerprint": "147ba053f5880e157c55dcb19ac789016b0aac423ef9b18c976212c2a3d677ee",
+          "core": "c1",
+          "interpretation": "終えるのに苦労する作業",
+          "gloss": "ひと苦労",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "4c6daa6ac8a1479ac27be975d9594b2922bc843d7ed8ab6eef39f635fb4091b0",
+          "core": "c1",
+          "interpretation": "完了までを一まとまりにした作業",
+          "gloss": "仕事",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a.especially/1",
+          "fingerprint": "7f8ea9dc7cee58baa79006b4dee3ea517e737de32753627fbd0e8cdfbdfba05e",
+          "core": "c1",
+          "interpretation": "料金を決めて請け負う作業",
+          "gloss": "塗装作業",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "85697d0cced07f449063f41eb664a49e5484df19656e64fe3cf75aa15d713b54",
+          "core": "c1",
+          "interpretation": "作業の対象を一件ずつ数える",
+          "gloss": "修理中の車",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2c/1",
+          "fingerprint": "eeafcd33b1ebe39fdea566633823afa265a87e92bb6316f7223e24b317d2f197",
+          "core": "c1",
+          "interpretation": "仕事を終えた結果の良し悪し",
+          "gloss": "出来栄え",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2d/1",
+          "fingerprint": "83de997eb00830d44ac53f5600dfab3ea90d199abb502f0cdf0a9103e50a9a7f",
+          "core": "c1",
+          "interpretation": "特徴を挙げて品物をくだけて呼ぶ",
+          "gloss": "やつ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "d033fbf5b08e6c22403dca3770893a7667adac44a45acd28e2daaa35848c2057",
+          "core": "c2",
+          "interpretation": "意図的に仕組んだ一件",
+          "gloss": "やらせ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/1",
+          "fingerprint": "2621f61ec15d73be8553b433d04671d0e0c274373d998e3a8b53e3c9cf92da65",
+          "core": "c2",
+          "interpretation": "内部の人間が手を貸した犯行",
+          "gloss": "内部犯行",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/2",
+          "fingerprint": "1ce8d65367f7e0838b7d4c06540612c5277906114149341b02aeb8e23d3488e2",
+          "core": "c2",
+          "interpretation": "犯罪を一件の仕事に見立てる",
+          "gloss": "銀行強盗",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3c/1",
+          "fingerprint": "d865176b132703af7b676e534b533c47d5d178608cd7162d50090ac69a18ced0",
+          "core": "c1",
+          "interpretation": "ひどく傷めた結果に注目する",
+          "gloss": "大きな損害を与える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "cef96f6e55106896c9d19916775ec96d07c66d43291c112676516f4d93c53332",
+          "core": "c1",
+          "interpretation": "結果が幸いだったと振り返る",
+          "gloss": "〜してよかった",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5/1",
+          "fingerprint": "333994738baf7db762ad16dc868ec07e916d364a5e221487a01659de4f55b217",
+          "core": "c1",
+          "interpretation": "鼻の形を変えるための手術",
+          "gloss": "鼻の整形手術",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1/1",
+          "fingerprint": "2576a015d8825c178687d03871963bb1d83aa54d814fb28252798b7f17fa1cb1",
+          "core": "c1",
+          "interpretation": "演奏を一件ずつ請け負う",
+          "gloss": "単発で働く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/2/1",
+          "fingerprint": "c13ae97e53b47053e565241c551fd38fb260948ad28fa058aa4d6ffeacf8dae5",
+          "core": "c2",
+          "interpretation": "職務を自分の利益のために使う",
+          "gloss": "不正に利得を得る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "a204d57db37a71a263279b590180fe7ae3c759bd3cb5c6f10b4aff4afce5782f",
+          "core": "c1",
+          "interpretation": "必要な期間だけ契約して使う",
+          "gloss": "賃借する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/4/1",
+          "fingerprint": "4312d63a4f11657f1fc7f6264912a93c492215f4e87ae4e6bd978fc9ef0cdf5b",
+          "core": "c1",
+          "interpretation": "仕事を切り分けて外部に任せる",
+          "gloss": "外注する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/5/1",
+          "fingerprint": "41a11b9ce16b6767cf27305290a6ac7a548564c78b1bf95dc28474238b86ec23",
+          "core": "c2",
+          "interpretation": "不公平な扱いで機会を奪う",
+          "gloss": "不当に奪う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/1/1",
+          "fingerprint": "75c1e162cac34cd3f069f0d3a99e161886e6e2fd6a74bae54f3c2bf5d5421067",
+          "core": "c1",
+          "interpretation": "勤め口を失わずに済む見通し",
+          "gloss": "雇用の安定",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/2/1",
+          "fingerprint": "00e66ab86ca7b6784c0dec4172a829840f7b31e31316b131e290e7c744b78baa",
+          "core": "c1",
+          "interpretation": "個々の注文に応じて製作する",
+          "gloss": "受注生産の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/3/1",
+          "fingerprint": "cb51959f4a3270cd0325250c366e34b6595e28778768a2be469f448fb4ba9ca7",
+          "core": "c1",
+          "interpretation": "必要な作業ごとに雇われる",
+          "gloss": "臨時雇いの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/1/1",
+          "fingerprint": "1d4c5100e2bf657d1ac72134de161c5f44331227696cad32440f21fc9e36241b",
+          "core": "c3",
+          "interpretation": "苦難に遭う聖書の人物の名",
+          "gloss": "ヨブ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/2/1",
+          "fingerprint": "0bc24e5607ad8585178a6bec08e4bc1c2e651158db8de1c2fe7767f4479e9b23",
+          "core": "c3",
+          "interpretation": "主人公の名を冠した聖書の一書",
+          "gloss": "ヨブ記",
+          "status": "verified"
+        },
+        {
+          "key": "extra/apply for a job",
+          "fingerprint": "215210a87fcc4441a55cd1804475de4109d5ba173c2c8d825f19204ffd0ae7a6",
+          "core": "c1",
+          "interpretation": "職種を指定して求める働き口",
+          "gloss": "職",
+          "status": "verified"
+        },
+        {
+          "key": "extra/on the job",
+          "fingerprint": "f58e3454a165abeeb0b3f82a2359198995fca196c9ade7c7001b1b54b0d38008",
+          "core": "c1",
+          "interpretation": "実際の仕事に携わりながら",
+          "gloss": "実務を通じて",
+          "status": "verified"
+        },
+        {
+          "key": "extra/do the job",
+          "fingerprint": "d7767dee15c98856b317019966125f28da54adb801e965762dec580ffd7b9441",
+          "core": "c1",
+          "interpretation": "必要な働きを十分に果たす",
+          "gloss": "用が足りる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/do a good job of doing",
+          "fingerprint": "b5a0d525f1ba308a6fadec9d5384c26c09f8bbe45baa4f83a5d31c8b9aea82d2",
+          "core": "c1",
+          "interpretation": "説明という役割をうまく果たす",
+          "gloss": "うまく示す",
+          "status": "verified"
+        },
+        {
+          "key": "extra/between jobs",
+          "fingerprint": "860c1ed98e3ab325bf1ee731a0eb41d0932995a1b5da6368f396d2ccd6dec62c",
+          "core": "c1",
+          "interpretation": "前の職を離れ次の職を探している",
+          "gloss": "求職中だ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/job interview",
+          "fingerprint": "d09f7de026a265d0204af6045af8bc4e42bebdfe98e30a2c9b078b71253ed5f5",
+          "core": "c1",
+          "interpretation": "職に就くために受ける面接",
+          "gloss": "採用面接",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

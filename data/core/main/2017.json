@@ -1,0 +1,614 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:2017",
+      "headword": "lag",
+      "status": "verified",
+      "sources": [
+        "https://slovar-vocab.com/english/merriam-webster-dictionary/lag-8812682.html",
+        "https://www.etymonline.com/word/lag",
+        "https://www.merriam-webster.com/dictionary/lag"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "後ろに残る",
+          "origin": {
+            "parts": [
+              {
+                "form": "英語 lag",
+                "meaning": "最後の人（さらに古い由来は不詳）"
+              }
+            ],
+            "meaning": "列の最後にいる"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "管を覆う",
+          "origin": {
+            "parts": [
+              {
+                "form": "英語 lag",
+                "meaning": "樽の側板"
+              }
+            ],
+            "meaning": "筒を囲う板"
+          },
+          "bridge": "管の外周を覆う断熱材にも使う。"
+        },
+        {
+          "id": "c3",
+          "image": "刑に服する",
+          "origin": {
+            "parts": [
+              {
+                "form": "英語 lag",
+                "meaning": "投獄する（語源不詳）"
+              }
+            ],
+            "meaning": "刑務所や流刑地へ送る"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "ad1b0e7bacc221490d21829c46008136bb1de031d3cd1ff7a32c7f010f29f4a6",
+          "core": "c1",
+          "interpretation": "進み具合が周囲に追いつかないこと",
+          "gloss": "普及の遅れ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "39a488bfb09b856c567ebb4f6811823f5d48ebb5b6d584df251ca6c561f3a009",
+          "core": "c1",
+          "interpretation": "処理が操作に追いつかないこと",
+          "gloss": "動作の遅れ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c/1",
+          "fingerprint": "9f767e4d9265ea261474a47a94f3426a96a14a8909f19cd4502843e893237718",
+          "core": "c1",
+          "interpretation": "反応がきっかけより後に来る幅",
+          "gloss": "時間差",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1a/1",
+          "fingerprint": "49243cd07ffc1f7f635e738b46aa539fb9b2efc63fcb4d909578a38ba2f839f7",
+          "core": "c1",
+          "interpretation": "集団の歩みに追いつかない",
+          "gloss": "遅れる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1a/1",
+          "fingerprint": "b4745c6273f47b680f16cc1a871986f49225fd44f865263a573d6cd404369183",
+          "core": "c1",
+          "interpretation": "基準の数字まで届かない",
+          "gloss": "下回る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1b/1",
+          "fingerprint": "edabdad7f8a55e97508962a0060c84b2a035fff22ce8fd17de2254c382527487",
+          "core": "c1",
+          "interpretation": "表示が実際の動きに追いつかない",
+          "gloss": "遅延する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/2/1",
+          "fingerprint": "b33e30015b75d02f834ae9f3ad677b0618aacba97d99ade98807ed94a5dbaa88",
+          "core": "c1",
+          "interpretation": "以前の勢いを保てなくなる",
+          "gloss": "勢いが衰える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/—/1",
+          "fingerprint": "ba38444431dc670c2e1e4e7a192cd599e2cf69afcc13f9fb22dd741c4515bd96",
+          "core": "c1",
+          "interpretation": "列のいちばん後ろにいる",
+          "gloss": "最後尾の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/vt/—/1",
+          "fingerprint": "c22db3c0fde75cffc87dc3090ab5881258242ef84f0d4d3523058036036847c1",
+          "core": "c2",
+          "interpretation": "管を覆って熱の移動を抑える",
+          "gloss": "断熱材を巻く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/7/noun/1a/1",
+          "fingerprint": "a409184a3b1a2be96884bff3d853b00ca7e9c6def516472eb8714fd820be3486",
+          "core": "c3",
+          "interpretation": "刑として遠方に送られた人",
+          "gloss": "流刑囚",
+          "status": "verified"
+        },
+        {
+          "key": "mw/7/noun/1b/1",
+          "fingerprint": "1fd94f8ea40f7159da308fd01d3249f0a87ec12ef23d40b1122bf713e5a82e65",
+          "core": "c3",
+          "interpretation": "長く刑務所にいる人",
+          "gloss": "古参の囚人",
+          "status": "verified"
+        },
+        {
+          "key": "mw/7/noun/1c/1",
+          "fingerprint": "9fad76fccf378e1257a16f5099c05fcd07ea6ca118fbae466e2cfad718f2deff",
+          "core": "c3",
+          "interpretation": "かつて刑に服した人",
+          "gloss": "元受刑者",
+          "status": "verified"
+        },
+        {
+          "key": "mw/7/noun/2/1",
+          "fingerprint": "50e065c50ad3f9ffc0c349f72fd87516172b07124f9612160bd35e28fef58669",
+          "core": "c3",
+          "interpretation": "刑に服する期間の俗称",
+          "gloss": "お勤め",
+          "status": "verified"
+        },
+        {
+          "key": "extra/lag behind in",
+          "fingerprint": "60072796068c60e63b2e21641b668fe3894f9fc3aab0f42df11a95f1561ebf41",
+          "core": "c1",
+          "interpretation": "他者と比べて進みが遅い",
+          "gloss": "後れを取る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/jet lag",
+          "fingerprint": "fa4ce58fe752ecfe1dc0d25b088dbc764a9af8c95812b389fabce4df092d3ef2",
+          "core": "c1",
+          "interpretation": "体内時計が現地時刻に追いつかない",
+          "gloss": "時差ぼけ",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:2018",
+      "headword": "cater",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/cater",
+        "https://www.merriam-webster.com/dictionary/cater"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "求めに応じて用意する",
+          "origin": {
+            "parts": [
+              {
+                "form": "中英語 catour",
+                "meaning": "食料の買い付け人"
+              }
+            ],
+            "meaning": "食事を調達する"
+          },
+          "bridge": "料理から、相手の必要を満たすサービス全般へ。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "3df167b66abfae02c1c707a1f29e0ebb4fe65d317db8d6bc3fd3a55ddb2e9843",
+          "core": "c1",
+          "interpretation": "催しに合わせて食事を整える",
+          "gloss": "料理を提供する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "98332a233f7f290774ef2cf03eb68205347c7f1b247fcbe620e26ade29e98e0c",
+          "core": "c1",
+          "interpretation": "利用者ごとに必要なものをそろえる",
+          "gloss": "ニーズに応える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/—/1",
+          "fingerprint": "97207fa7d0624db4a83f8ac4c87d953fd515ccb2281c08d0687fbe3b107b3703",
+          "core": "c1",
+          "interpretation": "会の食事を一手に引き受ける",
+          "gloss": "料理を賄う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/cater for needs",
+          "fingerprint": "4a54109e1925dba4db85a46b7f944a857948ba474a763d4c3ee3a3514413c2bd",
+          "core": "c1",
+          "interpretation": "事情に合わせて利用しやすくする",
+          "gloss": "配慮する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/cater to someone's every whim",
+          "fingerprint": "d40e0a6b70f87e1abccb7cf59ac4b1ce3aa449fa855276f2f7519d7bb4bda835",
+          "core": "c1",
+          "interpretation": "相手の好みを優先して合わせる",
+          "gloss": "言いなりになる",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:2019",
+      "headword": "flush",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/flush",
+        "https://www.merriam-webster.com/dictionary/flush"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "勢いよく現れる",
+          "origin": {
+            "parts": [
+              {
+                "form": "中英語 flusshen",
+                "meaning": "急に飛び出す"
+              }
+            ],
+            "meaning": "ぱっと動き出す"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "あふれるほど満ちる",
+          "origin": {
+            "parts": [
+              {
+                "form": "英語 flush",
+                "meaning": "勢いよく流れる"
+              }
+            ],
+            "meaning": "一気に流れ込む"
+          },
+          "bridge": "勢いよく流れ込み、いっぱいになった状態に注目する。"
+        },
+        {
+          "id": "c3",
+          "image": "面をぴたりとそろえる",
+          "origin": {
+            "parts": [
+              {
+                "form": "英語 flush",
+                "meaning": "同じ高さの"
+              }
+            ],
+            "meaning": "段差なく平らな（由来は不確か）"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vi/—/1",
+          "fingerprint": "d66f81d0c5f84391086f11c90ee997b24a065aaef395d76d8f04c5282f423ab9",
+          "core": "c1",
+          "interpretation": "隠れ場から一斉に空へ出る",
+          "gloss": "飛び立つ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "da7870003ad0c35a5a85f76aa721067492e47844093d8499a23253081f7700d3",
+          "core": "c1",
+          "interpretation": "潜む鳥を驚かせて飛ばす",
+          "gloss": "飛び立たせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "47a82c1636972e4e7675b4f0a6fddd95cb98ec7cab932bf2629269a5ad299416",
+          "core": "c1",
+          "interpretation": "隠れ場所から急に出させる",
+          "gloss": "追い出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/1/1",
+          "fingerprint": "ba66b55015c796a853bbdc9ba8c6ac305a95897cfee23155d136d4a7e98edc75",
+          "core": "c1",
+          "interpretation": "水が一気に走ること",
+          "gloss": "急な水流",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/1.also/1",
+          "fingerprint": "29098ca96cb4170bebfd5df6037bf954c5b1dfec80a5542a7d0fe43fe4f19172",
+          "core": "c1",
+          "interpretation": "水の勢いで管内を洗うこと",
+          "gloss": "通水洗浄",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/2a/1",
+          "fingerprint": "44452eb6b1d2a2d62605b9d2ac7ed572846cdfa45a0759aea8c648839ce877be",
+          "core": "c1",
+          "interpretation": "短時間に大量に舞い込むこと",
+          "gloss": "殺到",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/2a.especially/1",
+          "fingerprint": "a9866c770fdd33dd96d706914317a7c7be54641c4fb278dd1ddca0651f315ab7",
+          "core": "c1",
+          "interpretation": "新しい芽がそろって現れること",
+          "gloss": "一斉の芽吹き",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/2b/1",
+          "fingerprint": "56cb3326697c86e1169d3477d0acfa0af2f05d4ecd68af6e8cdab3dbd0c8b60b",
+          "core": "c1",
+          "interpretation": "怒りが急にこみ上げること",
+          "gloss": "一瞬の怒り",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/3a/1",
+          "fingerprint": "37ab6c7d193ae40ed2fcbf21528e10c67b29df3566ce69949270eed7d2678a52",
+          "core": "c1",
+          "interpretation": "血が集まり表面に現れた色",
+          "gloss": "赤み",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/3b/1",
+          "fingerprint": "6c96f61f76e03c35b638b7f1f30aae63e8fa82af7ddbd19e9761fa43322e9156",
+          "core": "c1",
+          "interpretation": "成功直後に湧き上がる活力",
+          "gloss": "勢い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/4/1",
+          "fingerprint": "892bbe5f922ae96d9b836c265384eb18221c093ab615e3ea12130cfdb59abb03",
+          "core": "c1",
+          "interpretation": "熱が急に体に広がること",
+          "gloss": "ほてり",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/vi/1/1",
+          "fingerprint": "c03fe209b7bf3919cb37831f14cf13c052816840d31de6162d12de1749d33bd1",
+          "core": "c1",
+          "interpretation": "血が顔にさっと集まる",
+          "gloss": "赤らむ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/vi/2a/1",
+          "fingerprint": "3169c4b86db90aa5393e4a5986663c734b75770609a27b1c5c85bb813dfc840c",
+          "core": "c1",
+          "interpretation": "光が一面にぱっと広がる",
+          "gloss": "輝く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/vi/2b/1",
+          "fingerprint": "aee4cf96a65ab6b2deaf1a3237c6b734369dd533bf947c573a8e5561108db945",
+          "core": "c1",
+          "interpretation": "感情が顔色に一気に出る",
+          "gloss": "顔を赤らめる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/vi/3/1",
+          "fingerprint": "ef57381f6caf5118bf261b04f60e21c47ed6157bda386037ef6f6f436f6ca3b4",
+          "core": "c1",
+          "interpretation": "新しい芽が一度に伸びる",
+          "gloss": "芽吹く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/vt/1a/1",
+          "fingerprint": "b9c14a32bec61abbd93cdea85bc168dc6f5701f1063e1614d11b3f5e5ade9943",
+          "core": "c1",
+          "interpretation": "水が勢いよく入り込む",
+          "gloss": "どっと流れ込む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/vt/1b/1",
+          "fingerprint": "136e05f9ff9e134f5989bce09efeb6f16030316fc79c0f5503328c02fa04e987",
+          "core": "c1",
+          "interpretation": "管の中へ水を勢いよく通す",
+          "gloss": "水を流す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/vt/1b.especially/1",
+          "fingerprint": "9a5898cf13055ed08cba5e96fde3524944ea565ca83446474a6be2d5b426428a",
+          "core": "c1",
+          "interpretation": "水の勢いで異物を外へ出す",
+          "gloss": "洗い流す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/vt/2/1",
+          "fingerprint": "29ece4726cbf23f7bdc04070d8d533b8b14b45f0184abc626c01dcd3a0768b07",
+          "core": "c2",
+          "interpretation": "喜びで気持ちが高ぶっている",
+          "gloss": "興奮した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/vt/3/1",
+          "fingerprint": "f1c95044584fefc192c24bca830c7d82ddec4f2f2cb0cb5b5fde70cebcb44c9f",
+          "core": "c1",
+          "interpretation": "熱で血が肌に集まるようにする",
+          "gloss": "赤くする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/adjective/1a/1",
+          "fingerprint": "979c4dfbf84053b52cd1c194e973324da73df550b324a51b0a7c7d3a4964fa04",
+          "core": "c1",
+          "interpretation": "表面まで血の色が浮いた",
+          "gloss": "血色のよい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/adjective/1b/1",
+          "fingerprint": "3b9b4e8d79a4eb4aa1eb274f88ba481f55c1c58bc73f818ac55f144d9e24a781",
+          "core": "c2",
+          "interpretation": "活力が内からあふれる",
+          "gloss": "元気いっぱいの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/adjective/2a/1",
+          "fingerprint": "e61cbb28c301560b509d319b7fca37441ba642f17590de837fa8a2139dfdaff3",
+          "core": "c2",
+          "interpretation": "水が岸の高さまで達する",
+          "gloss": "満々とした",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/adjective/2b/1",
+          "fingerprint": "dfe1efc4706d9bdc5478148c095fc235cefd1fd2ad91793e5efbdea0ddc1bf61",
+          "core": "c2",
+          "interpretation": "財布の中身が十分にある",
+          "gloss": "懐が豊かな",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/adjective/3/1",
+          "fingerprint": "56b71a9de2d8321433ec1c8589d6752411de49e5e438578e320422287ad8abcd",
+          "core": "c2",
+          "interpretation": "必要以上に資金がある",
+          "gloss": "潤沢な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/adjective/4a/1",
+          "fingerprint": "9023b80c59aae346fd42ba64126190763b419a60e7f503e2822d4017f1a99456",
+          "core": "c3",
+          "interpretation": "周りの面と高さがそろう",
+          "gloss": "段差のない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/adjective/4b(1)/1",
+          "fingerprint": "9927b6f93fd4e837e1a2397635080c3515093f74c53b0ece6840dabb30596bd1",
+          "core": "c3",
+          "interpretation": "端との間に余白を置かない",
+          "gloss": "左端にそろった",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/adjective/4b(2)/1",
+          "fingerprint": "253433e26550109439b28dcbbe86b98d7069bb52a4f69c2565dd1bfc5cd026b0",
+          "core": "c3",
+          "interpretation": "継ぎ目にずれを残さず",
+          "gloss": "ぴったり",
+          "status": "verified"
+        },
+        {
+          "key": "mw/6/adverb/1/1",
+          "fingerprint": "cb3dc154a4d2e76b4b2a1f17004ba31ca877e00b63276b9b407fd13f339714d3",
+          "core": "c3",
+          "interpretation": "文字の端を一直線にする",
+          "gloss": "左にそろえる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/6/adverb/2/1",
+          "fingerprint": "506992ee94e734a891785b84f0f159cc8d58aa9788f266e549876b8e55fd29d4",
+          "core": "c3",
+          "interpretation": "狙ったように真っすぐ当たる",
+          "gloss": "まともに",
+          "status": "verified"
+        },
+        {
+          "key": "mw/7/vt/—/1",
+          "fingerprint": "6b906b5b17b911244196666308b09016a93c7eec08d6298616b06e7abcee2bd8",
+          "core": "c3",
+          "interpretation": "端のずれをなくす",
+          "gloss": "そろえる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/flush the toilet",
+          "fingerprint": "94d1a45d04dfcaa885d0cabf02e8b8d4224c355b7966a1a2b0c3d72da7e9e371",
+          "core": "c1",
+          "interpretation": "水の勢いで中身を流す",
+          "gloss": "水を流す",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:2020",
+      "headword": "ascribe",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/ascribe",
+        "https://www.merriam-webster.com/dictionary/ascribe"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "何かに結びつける",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 a-（ad-）",
+                "meaning": "～に"
+              },
+              {
+                "form": "scribere",
+                "meaning": "書く"
+              }
+            ],
+            "meaning": "名を書き添える"
+          },
+          "bridge": "ある人や物に名札を付けるように、原因・作者・性質を結びつける。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/—/1",
+          "fingerprint": "d971cd4c6d4158e0292f606ef06733e0cddeb524273acc09ed5843bd152a6cbf",
+          "core": "c1",
+          "interpretation": "結果をある原因に結びつける",
+          "gloss": "～のせいとする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be ascribed to（作者）",
+          "fingerprint": "09e9ad043b5967c3fc5c92b15c77661d50da637207128ffb08b2b2f0a1cfc609",
+          "core": "c1",
+          "interpretation": "作品に作者の名を結びつける",
+          "gloss": "～の作とする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/ascribe qualities to",
+          "fingerprint": "e895be0a2b6b79296801cb512fd04883e5b9ddf18ad62049f5f4a11e9bae40ce",
+          "core": "c1",
+          "interpretation": "ある力をそのものの性質と考える",
+          "gloss": "～に備わると考える",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

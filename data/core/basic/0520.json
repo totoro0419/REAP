@@ -1,0 +1,687 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:520",
+      "headword": "discussion",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/discussion",
+        "https://www.merriam-webster.com/dictionary/discussion"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "論点を取り出して検討",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 dis-",
+                "meaning": "ばらばらに"
+              },
+              {
+                "form": "cuss",
+                "meaning": "揺さぶる"
+              },
+              {
+                "form": "-ion",
+                "meaning": "行為"
+              }
+            ],
+            "meaning": "揺さぶって分けること"
+          },
+          "bridge": "細かく分けて調べることから、意見を交わすことへ。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "8e061b35fb7cdf85e956647669c4943d3556275b8bceed13890bf9175d0c328e",
+          "core": "c1",
+          "interpretation": "選択肢を出し合って考える",
+          "gloss": "話し合い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "6ac4a03109cc9400bbf2c32988eb673eac8149768b13c251f3e4b4306e5ba145",
+          "core": "c1",
+          "interpretation": "一つの主題を掘り下げて述べる",
+          "gloss": "考察",
+          "status": "verified"
+        },
+        {
+          "key": "extra/under discussion",
+          "fingerprint": "3cdedfc955394810299c13f6f98d816bf8d780deab28ca109d63e73116f70da4",
+          "core": "c1",
+          "interpretation": "まだ意見を交わす段階にある",
+          "gloss": "協議中",
+          "status": "verified"
+        },
+        {
+          "key": "extra/open to discussion",
+          "fingerprint": "4414e835643a6b45bb3cfa8a8b6f956833970cd819a0f7b5f8b882c59a07284c",
+          "core": "c1",
+          "interpretation": "条件を話し合って変える余地がある",
+          "gloss": "交渉できる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/discussion with ... about ...",
+          "fingerprint": "80b16b64d5d8ecacc776705abc6598c6c4169f422b617d096b45d658748160b4",
+          "core": "c1",
+          "interpretation": "相手の意見を聞きながら考える",
+          "gloss": "相談",
+          "status": "verified"
+        },
+        {
+          "key": "extra/after much discussion",
+          "fingerprint": "2af7cf43a27514a52f6dff900b3f4ff699d61ef364e20e07704cf307e3bd909a",
+          "core": "c1",
+          "interpretation": "結論までに多くの意見を交わす",
+          "gloss": "議論",
+          "status": "verified"
+        },
+        {
+          "key": "extra/room for discussion",
+          "fingerprint": "77721930f8849563375242e6e88dd57fb58ac5552813a949768b9fdc4cbe1ba5",
+          "core": "c1",
+          "interpretation": "さらに意見を交わせる余地が残る",
+          "gloss": "話し合い",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:521",
+      "headword": "sorry",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/sorry",
+        "https://www.merriam-webster.com/dictionary/sorry"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "心が痛む",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 sārig",
+                "meaning": "悲しみに満ちた"
+              }
+            ],
+            "meaning": "悲しみに満ちた"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "49d544af4284ce9ddfccea24a5418fe8d4f350777043001dc2db99ff1c57fbd5",
+          "core": "c1",
+          "interpretation": "相手の不幸を聞いて胸が痛む",
+          "gloss": "お気の毒です",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "ea4de62a5489edcda2fd08b3e9947fab1d48951f4aeb04bde1d354e6642ea7c3",
+          "core": "c1",
+          "interpretation": "自分のしたことで相手に負い目を感じる",
+          "gloss": "申し訳ない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "2ae45fea0d202ae5c75d2357d36931fecd198d5a89b514961669855a070b66c7",
+          "core": "c1",
+          "interpretation": "聞く人の胸を痛ませるほど弱々しい",
+          "gloss": "哀れな",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3/1",
+          "fingerprint": "9493e2e4f9a2677799448988c67509e2be27e9eda1965ad804a044218b5e8c84",
+          "core": "c1",
+          "interpretation": "見て心が痛むほど荒れている",
+          "gloss": "ひどい",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be sorry for doing",
+          "fingerprint": "559f814152198e303c1701c7a34945c346b7314fbda050c5e78e0f78a10b586c",
+          "core": "c1",
+          "interpretation": "迷惑をかけた相手に心の痛みを伝える",
+          "gloss": "ごめんなさい",
+          "status": "verified"
+        },
+        {
+          "key": "extra/feel sorry for",
+          "fingerprint": "a8b388c3c8f919d1957a47b87e6e545fea241b1379ef3e928dc9055a30b72692",
+          "core": "c1",
+          "interpretation": "相手の境遇を思って心を痛める",
+          "gloss": "かわいそうに思う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/feel sorry for oneself",
+          "fingerprint": "56b82b2a2bdba6cb113a56af64fefa25910e0e3566b053afe97914035fcb5844",
+          "core": "c1",
+          "interpretation": "自分の不運を自分で哀れむ",
+          "gloss": "自己憐憫に浸る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/sorry to do（丁寧な切り出し）",
+          "fingerprint": "a26c8bc40e4101600b4344ab02191ac8d97320caa4876b816878d94f86c3b932",
+          "core": "c1",
+          "interpretation": "話に割って入ることをわびる",
+          "gloss": "お話し中すみません",
+          "status": "verified"
+        },
+        {
+          "key": "extra/sorry to say",
+          "fingerprint": "0a37655a570f8a9a7d5df00814340a402d894df2774bc5d720fc3d87b36b05e9",
+          "core": "c1",
+          "interpretation": "悪い知らせを言い出しにくく思う",
+          "gloss": "残念ながら",
+          "status": "verified"
+        },
+        {
+          "key": "extra/sorry about",
+          "fingerprint": "a3be9951a520ede18f9f6b5baddcb2e314e360dc2a368b5258596980ee5c52ac",
+          "core": "c1",
+          "interpretation": "迷惑の原因を挙げてわびる",
+          "gloss": "〜のことはごめん",
+          "status": "verified"
+        },
+        {
+          "key": "extra/Sorry?（聞き返し）",
+          "fingerprint": "8a4a2494b8b0665cd75dbd1c4d405c92290fe1bd59029e02dc15b1e8ad5a01ef",
+          "core": "c1",
+          "interpretation": "聞き返す失礼を和らげる",
+          "gloss": "すみません、もう一度",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be sorry to see someone go",
+          "fingerprint": "71164aaabfd075935cc35ba52b9bf2272fa3e6d892194d1f1ef173a1a76cf03e",
+          "core": "c1",
+          "interpretation": "別れを思って寂しさを感じる",
+          "gloss": "名残惜しい",
+          "status": "verified"
+        },
+        {
+          "key": "extra/better safe than sorry",
+          "fingerprint": "22a3135e42d24d308546ac85a3ad749c610a840bb9a914f41d4ee41daa09918d",
+          "core": "c1",
+          "interpretation": "事前に防げたと後で悔やむ",
+          "gloss": "後悔する",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:522",
+      "headword": "nearly",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/nearly",
+        "https://www.merriam-webster.com/dictionary/nearly"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "あと少しで届く",
+          "origin": {
+            "parts": [
+              {
+                "form": "near",
+                "meaning": "近い"
+              },
+              {
+                "form": "-ly",
+                "meaning": "〜に"
+              }
+            ],
+            "meaning": "近くに"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adverb/1/1",
+          "fingerprint": "24991b7f0a0fea14245cc58f2b6d748bff698b4ef7987e0b8a685c9ee713eb30",
+          "core": "c1",
+          "interpretation": "系統の隔たりが最も小さい",
+          "gloss": "最も近縁の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2a/1",
+          "fingerprint": "f5121bacc3361e4c7f675d094c664185eaca182aca7f08325178df46f9bfc79d",
+          "core": "c1",
+          "interpretation": "空の状態までわずかしか残らない",
+          "gloss": "ほぼ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2b/1",
+          "fingerprint": "850fc54661eb1ea1f03d48fed3c2dda329bc922357cd16be1e1cef22b914ee60",
+          "core": "c1",
+          "interpretation": "否定で必要数に近くもないと強める",
+          "gloss": "到底足りない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/nearly + 数量",
+          "fingerprint": "400081db64a3ea8f9cc93e4a561ad606969161c4539f523de1c9726e0c907ffb",
+          "core": "c1",
+          "interpretation": "数値の少し手前に迫る",
+          "gloss": "〜近く",
+          "status": "verified"
+        },
+        {
+          "key": "extra/nearly did",
+          "fingerprint": "9110b2099d4ddc3c83ce303bb4242709ed35c6fdc9df525da761b501d4b5ec84",
+          "core": "c1",
+          "interpretation": "危うく起こる手前で免れる",
+          "gloss": "もう少しで〜だった",
+          "status": "verified"
+        },
+        {
+          "key": "extra/not nearly as ... as",
+          "fingerprint": "9ed81d9248643a97fa09f10579e8f4f579c15798ddc9dcab258e69e630115b20",
+          "core": "c1",
+          "interpretation": "予想の程度に近づいてさえいない",
+          "gloss": "〜ほどでは全くない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/nearly all",
+          "fingerprint": "49ec3366b8bd71b5583f3a859dc5f28bb870a4e2150827ad32917d94b96b43d8",
+          "core": "c1",
+          "interpretation": "全体に届くまでわずかしか欠けない",
+          "gloss": "ほぼすべて",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:523",
+      "headword": "statement",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/statement",
+        "https://www.merriam-webster.com/dictionary/statement"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "内容を明確に示す",
+          "origin": {
+            "parts": [
+              {
+                "form": "state",
+                "meaning": "明言する"
+              },
+              {
+                "form": "-ment",
+                "meaning": "行為・結果"
+              }
+            ],
+            "meaning": "はっきり述べたこと"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "ac037a39b046efcb744e0c501f7c5b723c00950f744ea32f02a2ee71c110ae9f",
+          "core": "c1",
+          "interpretation": "公式の立場を公に示す文",
+          "gloss": "声明",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "1a24e1c279deb8edd7da3ff06e30f5a5e35486c65a9d4e1254b69db7156b3f83",
+          "core": "c1",
+          "interpretation": "見聞きした事実を正式に話した記録",
+          "gloss": "供述",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "950ab2da90d844dd02a074c6bc877af5efd64d8ec9f9fb12062f001e1058f3dd",
+          "core": "c1",
+          "interpretation": "理由を曖昧にせず言葉にする",
+          "gloss": "明示",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "985ffbb771ab3f0b159d53ff84df3898e8bf1d196d90f65a68bde592acac5aaf",
+          "core": "c1",
+          "interpretation": "真偽を判断できる形の主張",
+          "gloss": "命題",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "82780110fa6440dbd53a67636838e04ec92e2c57bf964bfe646399b5ff0c9ed2",
+          "core": "c1",
+          "interpretation": "楽曲の中心となる旋律を示す",
+          "gloss": "主題の提示",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5/1",
+          "fingerprint": "1c126f10d666061e96bbd73a50f7f9b19a875df47094182cead2b3d7ac1a763f",
+          "core": "c1",
+          "interpretation": "取引の中身を項目別に示す文書",
+          "gloss": "明細書",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6/1",
+          "fingerprint": "46407e6acb85ccf10d5966ce21fd696cb1044b02a697c3a19babd9f74d9d6136",
+          "core": "c1",
+          "interpretation": "行動だけで強く意思を伝える",
+          "gloss": "意思表示",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/7/1",
+          "fingerprint": "1106ac1241c57ca3e51dfaaa4728a8aae3ccdb5454ec81f30799134bcccbadd9",
+          "core": "c1",
+          "interpretation": "実行内容をコードの一単位で記す",
+          "gloss": "文",
+          "status": "verified"
+        },
+        {
+          "key": "extra/make a statement about",
+          "fingerprint": "8c0c2f7545a34dbb8a3e980a014fff19d5a0e89e321a167d1e070accf192c71f",
+          "core": "c1",
+          "interpretation": "公に見解を示すこと",
+          "gloss": "声明を出す",
+          "status": "verified"
+        },
+        {
+          "key": "extra/statement that",
+          "fingerprint": "e3d2482e8dc2696adc32a40424ee8b9ce93e26f6b11710da3ef53c6be4352fec",
+          "core": "c1",
+          "interpretation": "事実だと本人が言い切った内容",
+          "gloss": "陳述",
+          "status": "verified"
+        },
+        {
+          "key": "extra/personal statement",
+          "fingerprint": "d1d9041e4a2aeeb8792d10a4729ba9a7783bcb76b5fb5fd4413540d98dba6d5c",
+          "core": "c1",
+          "interpretation": "自分の考えや志望をまとめて示す文",
+          "gloss": "自己アピール文",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:524",
+      "headword": "introduce",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/introduce",
+        "https://www.merriam-webster.com/dictionary/introduce"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "新しい場に引き入れる",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 intro-",
+                "meaning": "内へ"
+              },
+              {
+                "form": "duce",
+                "meaning": "導く"
+              }
+            ],
+            "meaning": "中へ導く"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "e3afb0c998d1e812ed55636abfda434bee901402143d9be62e1d34996d74767b",
+          "core": "c1",
+          "interpretation": "初対面の人どうしを引き合わせる",
+          "gloss": "紹介する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "4d5d494b8f1090b800fffb610c883110f5f1aad65c756ceb56cea4a4acd2df92",
+          "core": "c1",
+          "interpretation": "経歴を添えて聞き手の前に迎える",
+          "gloss": "紹介する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1c/1",
+          "fingerprint": "f813236a6d70faacdc1bdba0a39db71e35c8373dcede6e42e9c3d6fee54d37d7",
+          "core": "c1",
+          "interpretation": "未知の人を広い観客層に知らせる",
+          "gloss": "世に出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1d/1",
+          "fingerprint": "aee593f7e3c39f88987f727da6e3a7bfa2fd30167dda4ef3884ad1425b8c0164",
+          "core": "c1",
+          "interpretation": "審議の場に新しい案を出す",
+          "gloss": "提出する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1e/1",
+          "fingerprint": "e1ee63afb5b69e1b935ab2a998fd72d720e881893b0c00fb0508065552173856",
+          "core": "c1",
+          "interpretation": "初めて社交の輪に迎え入れる",
+          "gloss": "社交界に出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "20f7b93e7f7ef909ca17e6f71adfdfab1192dcec98afd88d70ae4c7b98b8a3f7",
+          "core": "c1",
+          "interpretation": "もとはいない地域に生物を持ち込む",
+          "gloss": "移入する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3a/1",
+          "fingerprint": "6c0310a2d6ffda1fc35f979d4ec98e73102db0eab7a58c2669a84b201c2ebd33",
+          "core": "c1",
+          "interpretation": "それまでなかった要素を生じさせる",
+          "gloss": "持ち込む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3b/1",
+          "fingerprint": "82a4bb51addc93659ce547937ec159206f83746c0508581592040bd84b72b448",
+          "core": "c1",
+          "interpretation": "新しい仕組みを現場に取り入れる",
+          "gloss": "導入する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4/1",
+          "fingerprint": "b890bb989f23eac27175eac2ee310b4fd709369b27ac5213d73a5ab24f33610f",
+          "core": "c1",
+          "interpretation": "初めて触れる世界へ人を案内する",
+          "gloss": "出会わせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5/1",
+          "fingerprint": "1d22a9d229633c4135a3ceed5d6ae0bda6d58002b4b03665940f217d7d219cbc",
+          "core": "c1",
+          "interpretation": "物を外から内部へ送り込む",
+          "gloss": "挿入する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/introduce oneself",
+          "fingerprint": "c0c133b66d57f7a955b7036bfa39fa0104ef51829ebe7ad68b103f003345ee38",
+          "core": "c1",
+          "interpretation": "自分を初対面の人に知らせる",
+          "gloss": "自己紹介する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/introduce A as B",
+          "fingerprint": "43c58d428c6c39ccd657802069c5ea2f8128284d1f0f69b0cc78affe4b2e2ffd",
+          "core": "c1",
+          "interpretation": "新しい役割を添えて人を引き合わせる",
+          "gloss": "〜として紹介する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be introduced to each other",
+          "fingerprint": "e17acf2e1cf7f8e6647c5e2b1891287e26b3b2a60465f269adaf2d41f7c6b822",
+          "core": "c1",
+          "interpretation": "間に人が入って互いを知る",
+          "gloss": "引き合わされる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/introduce a product",
+          "fingerprint": "3d72fd9c587352c15c85ac60cd32d60100c2407df2eba496c4619a74912ef9cd",
+          "core": "c1",
+          "interpretation": "新製品を市場に送り出す",
+          "gloss": "発売する",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:525",
+      "headword": "mile",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/mile",
+        "https://www.merriam-webster.com/dictionary/mile"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "長い距離の単位",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 mīlle",
+                "meaning": "千"
+              },
+              {
+                "form": "passūs",
+                "meaning": "歩（左右一組）"
+              }
+            ],
+            "meaning": "千歩分の距離"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "9a5ddf4f00e525289f40590f3721910460ce100c4784cde551f612a082dd2fac",
+          "core": "c1",
+          "interpretation": "目的地までの距離を測る",
+          "gloss": "マイル",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "825185c415961d960ec3c6c54671f3bfe8c004464a5c71a8d006ae03abe6fa44",
+          "core": "c1",
+          "interpretation": "海上の距離を航海用の単位で測る",
+          "gloss": "海里",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "5ff930f72df069cf47c8baca5c15213a9ab8cade9fe726fcc5884510d53b48d6",
+          "core": "c1",
+          "interpretation": "距離の名でその競走を指す",
+          "gloss": "一マイル走",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "b989c6f569b6e57a2f2684bcfa3d471de467eea68123ae87a8b7e2d4be317e04",
+          "core": "c1",
+          "interpretation": "何マイルもの隔たりを強調する",
+          "gloss": "ずっと遠くに",
+          "status": "verified"
+        },
+        {
+          "key": "extra/miles + 比較級",
+          "fingerprint": "505358f4c4b23e3eb98e5bd54acaaf03fb3ce6ef7d1506d701bda059954e8038",
+          "core": "c1",
+          "interpretation": "距離に見立てて程度の差を強める",
+          "gloss": "はるかに",
+          "status": "verified"
+        },
+        {
+          "key": "extra/miles per hour",
+          "fingerprint": "6ad749ece7a2d93ef38a623bf571b96abe9036b8b360ab29e11e661c0772d2d5",
+          "core": "c1",
+          "interpretation": "一時間に進む距離で速さを測る",
+          "gloss": "時速〜マイル",
+          "status": "verified"
+        },
+        {
+          "key": "extra/数詞-mile + 名詞",
+          "fingerprint": "5f0c29d53403b71f316352a708fe719d7418b601fa0d2476d69f29e35f6c325a",
+          "core": "c1",
+          "interpretation": "歩く道のりの長さを前から添える",
+          "gloss": "〜マイルの",
+          "status": "verified"
+        },
+        {
+          "key": "extra/go the extra mile",
+          "fingerprint": "7005be68dc58a58d6bb41d60851ba47b22dd703d940e8c818fae0ff41b24b475",
+          "core": "c1",
+          "interpretation": "求められた距離よりさらに先まで進む",
+          "gloss": "ひと手間余計にかける",
+          "status": "verified"
+        },
+        {
+          "key": "extra/a mile a minute",
+          "fingerprint": "eb0a2a2ecd076e89876a3e88c841f3058bfc8044f3d09754b1e2918c7f1872d2",
+          "core": "c1",
+          "interpretation": "一分で長距離を進むほど言葉が速い",
+          "gloss": "まくし立てる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/stand out a mile",
+          "fingerprint": "c72ddd31bb376e833f2cf06d102a5ee69b2ff8ad550fad6447b1f308cda83e73",
+          "core": "c1",
+          "interpretation": "遠くからでも気づくほど際立つ",
+          "gloss": "ひどく目立つ",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

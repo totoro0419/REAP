@@ -1,0 +1,721 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:162",
+      "headword": "question",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/question",
+        "https://www.merriam-webster.com/dictionary/question"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "答えを求める",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 quaest（quaerere）",
+                "meaning": "探す、尋ねる"
+              },
+              {
+                "form": "-ion",
+                "meaning": "こと"
+              }
+            ],
+            "meaning": "尋ねること、探求"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a(1)/1",
+          "fingerprint": "55dad063c9ecef099dba1a1ff0f3cedd666d4e76dd5f02361a98f791af374321",
+          "core": "c1",
+          "interpretation": "受験者に答えを求める課題",
+          "gloss": "設問",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1a(2)/1",
+          "fingerprint": "f8180d29e7ed119c23c70fdcefbd13d1ba98c424362b9fa5fb7385fd29a08afd",
+          "core": "c1",
+          "interpretation": "答えを求める形の文",
+          "gloss": "疑問文",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "2c7d3c95d974eed35b8432f772f17aa3e9242aa4b54ee0c020822338a80bb145",
+          "core": "c1",
+          "interpretation": "まだ答えが決まっていない事柄",
+          "gloss": "未解決の問題",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b.broadly/1",
+          "fingerprint": "b6b0d3a3d3d6bf29cc8cea4643a82302090dc6d7046fb90161cf3510bb472524",
+          "core": "c1",
+          "interpretation": "答えを左右する一点に絞る",
+          "gloss": "～の問題",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c(1)/1",
+          "fingerprint": "3d684f2cad99b0e5cae052fd9dc47f433f635ebad5a63c272590fb4e2d9df5a1",
+          "core": "c1",
+          "interpretation": "結論を求めて会議に出された事柄",
+          "gloss": "議題",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c(2)/1",
+          "fingerprint": "f92e6657527f96b4bf861bd1e2597463b942af2474ffdcfc9b778a57a4ac4a5a",
+          "core": "c1",
+          "interpretation": "議論から賛否を問う段階への移行を促す",
+          "gloss": "採決",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1d/1",
+          "fingerprint": "f343c961571b285c8063a355b645299a11a89a16a0edf595d39dd8213ff8bddc",
+          "core": "c1",
+          "interpretation": "今答えるべき議論の中心",
+          "gloss": "論点",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "f027a2e4b09a691e2212d030702afed2e654b4b15662f5e241fe77e3d91fb053",
+          "core": "c1",
+          "interpretation": "その場で相手に答えを求める言葉",
+          "gloss": "質問",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "36001c75decf1eb4ef9f81f8b14d0cd22257f23d2d132bc21f3403ca23e1c52b",
+          "core": "c1",
+          "interpretation": "詳しい答えを繰り返し求めること",
+          "gloss": "尋問",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b.also/1",
+          "fingerprint": "06421dacfcd89baeafc8bdf0ad42e3151b2467ad77cf2d166581957207563953",
+          "core": "c1",
+          "interpretation": "事実の解明を目的に調べること",
+          "gloss": "調査",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2d(1)/1",
+          "fingerprint": "490423c4459038cd38110235e0c4c85db6176d186fc50fb9f4b126fa6ac1d422",
+          "core": "c1",
+          "interpretation": "根拠を問い返さずに受け入れる",
+          "gloss": "異議なく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2d(2)/1",
+          "fingerprint": "265b5d78974ca0b935fdec01086b13ef07588864f37d14825cc496a8117be471",
+          "core": "c1",
+          "interpretation": "なお真偽を確かめたい余地",
+          "gloss": "疑い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2d(3)/1",
+          "fingerprint": "81128fe08cf237ce32806e019109af3dbf000700894dc3c8edcb46870eac5f18",
+          "core": "c1",
+          "interpretation": "検討できる可能性すら残らない",
+          "gloss": "～する余地はない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1/1",
+          "fingerprint": "47a3155d6e3a8af812561275769be56c984a22295beb7aa958b26744c2fd8758",
+          "core": "c1",
+          "interpretation": "知りたい点を本人に尋ねる",
+          "gloss": "質問する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "1e09eda80846bc1e118fa699caa574bf98269e91557eb05054b6dcdc0d8a9258",
+          "core": "c1",
+          "interpretation": "事件の事情を詳しく聞き出す",
+          "gloss": "取り調べる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3a/1",
+          "fingerprint": "79786adecb8fe57f2455a676d1f132e422e255d9661ffe2920f0c9b214e0ab33",
+          "core": "c1",
+          "interpretation": "正しいのか説明を求める",
+          "gloss": "疑問を呈する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3b/1",
+          "fingerprint": "82f977798a28cc4751bbb179b56333877f75c4725221b74d82abe39df4af9855",
+          "core": "c1",
+          "interpretation": "前提も問いの対象に戻す",
+          "gloss": "疑ってみる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/—/1",
+          "fingerprint": "cac2d4b0b06b1ba670f50c5453382a6aff6c746d1fcfd0950d4cde48c6a92cbb",
+          "core": "c1",
+          "interpretation": "当たり前とせず答えを探し続ける",
+          "gloss": "問いを立てる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/question whether",
+          "fingerprint": "54d50c5590da5268f0decfef4b193322b4645d28c57784dab0a0864afdef0639",
+          "core": "c1",
+          "interpretation": "本当にそうか判断を保留する",
+          "gloss": "疑問に思う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in question",
+          "fingerprint": "ca818d283bd4eeb5df1629e9afe298b730a4e4cd194b4f6a80cc565075107cfe",
+          "core": "c1",
+          "interpretation": "今取り上げている話題に属する",
+          "gloss": "問題の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/out of the question",
+          "fingerprint": "264796ddbdcd71c7efb398666b274b60588e1ee114dc8c7685dc6af4fc98b070",
+          "core": "c1",
+          "interpretation": "検討する候補の外に置く",
+          "gloss": "論外だ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/call into question",
+          "fingerprint": "79bc9fd2574bd63a4277f16db1d3758ff0f6318b436d6b92b4094384e018d98f",
+          "core": "c1",
+          "interpretation": "確かだったことを問い直す対象にする",
+          "gloss": "疑問を投げかける",
+          "status": "verified"
+        },
+        {
+          "key": "extra/raise the question of",
+          "fingerprint": "c71e2e1f30d66afa6641e84f59985c6debb79fb591a1fece353e2305caa2e533",
+          "core": "c1",
+          "interpretation": "新たに答えを求める問題を生む",
+          "gloss": "問題を提起する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/answer to a question",
+          "fingerprint": "17b408b38a1d7950a19135c9805c1fa2c306f779b935ba444fb3494e9fb1d3e2",
+          "core": "c1",
+          "interpretation": "答えと対になる問いかけ",
+          "gloss": "質問",
+          "status": "verified"
+        },
+        {
+          "key": "extra/there is no question that",
+          "fingerprint": "2d838a34e25778e28a5952ba96502b428254baf48be8bfba3ade07a6be0a901e",
+          "core": "c1",
+          "interpretation": "疑う余地を残さず強く肯定する",
+          "gloss": "間違いない",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:163",
+      "headword": "during",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/during",
+        "https://www.merriam-webster.com/dictionary/during"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "続く時間の内側で",
+          "origin": {
+            "parts": [
+              {
+                "form": "中英語 duren",
+                "meaning": "続く"
+              },
+              {
+                "form": "-ing",
+                "meaning": "～している"
+              }
+            ],
+            "meaning": "続いている間に"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/preposition/1/1",
+          "fingerprint": "561e4de734000d408c3f6f5253f503dabdb63359374c30cb7d9eeb4b2011d375",
+          "core": "c1",
+          "interpretation": "期間内の一日一日を含める",
+          "gloss": "～の間ずっと",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/2/1",
+          "fingerprint": "bfc600c5dec7e92ab90dd4727d6d77466cff6a1e53b9d73c01fc928a19c7e998",
+          "core": "c1",
+          "interpretation": "期間内の特定しない一時点に",
+          "gloss": "～の間に",
+          "status": "verified"
+        },
+        {
+          "key": "extra/during the first ... of",
+          "fingerprint": "bede8534fc1a9d812f298111757e58e59ed424f81f365cbb4777e0c7010e1f25",
+          "core": "c1",
+          "interpretation": "区切った時間内に状態が続く",
+          "gloss": "～の間",
+          "status": "verified"
+        },
+        {
+          "key": "extra/during which",
+          "fingerprint": "1d5dbadf318375917dccea309f750c3499e50fe010fa71680fe78240241775ce",
+          "core": "c1",
+          "interpretation": "直前に挙げた時間を受けて中に出来事を置く",
+          "gloss": "その間に",
+          "status": "verified"
+        },
+        {
+          "key": "extra/during one's stay",
+          "fingerprint": "21c80b1a652405b2013bfaeb3f46ca5c5a54f9437b636f29cbc7e77ef81675b1",
+          "core": "c1",
+          "interpretation": "滞在の範囲に入る経験を尋ねる",
+          "gloss": "～中に",
+          "status": "verified"
+        },
+        {
+          "key": "extra/at some point during",
+          "fingerprint": "d6decd74d06278281bdb8425935a65c6cf1db644b4b20999405f07d80cdc79f1",
+          "core": "c1",
+          "interpretation": "出来事の続く中のどこか一点で",
+          "gloss": "～の途中で",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:164",
+      "headword": "always",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/always",
+        "https://www.merriam-webster.com/dictionary/always"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "いつを取っても",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 ealne",
+                "meaning": "全ての"
+              },
+              {
+                "form": "weg",
+                "meaning": "道"
+              },
+              {
+                "form": "-s",
+                "meaning": "副詞を作る語尾"
+              }
+            ],
+            "meaning": "道の端から端まで"
+          },
+          "bridge": "道をたどる全区間のように、時間や機会の全てを覆う。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adverb/1/1",
+          "fingerprint": "0ab735dcf2492e3b52fe694bb8f095015411a1919e47a86f215fb1aada970151",
+          "core": "c1",
+          "interpretation": "同じ場面のたびに欠かさない",
+          "gloss": "いつも",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2/1",
+          "fingerprint": "506397d6e4c97d05a605bbd74e5cd9f6524efe438e02e2c9504e9d777467b303",
+          "core": "c1",
+          "interpretation": "これから先も気持ちが変わらない",
+          "gloss": "いつまでも",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/3/1",
+          "fingerprint": "411406fe1c872616977d28012bc2e79c52a3e0c5d9cc9bd50bdc98e29a2ec53d",
+          "core": "c1",
+          "interpretation": "どんな場合にも残る選択肢を示す",
+          "gloss": "いざとなれば",
+          "status": "verified"
+        },
+        {
+          "key": "extra/not always",
+          "fingerprint": "e25b0b72828105ab5aea10cb1ade8e66388efb349088b10485173ca35f79d0af",
+          "core": "c1",
+          "interpretation": "全ての機会には当てはまらない",
+          "gloss": "必ずしも～ない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be always doing",
+          "fingerprint": "24c4e8f20b33958c44fc4cf182a0fb629c1b84bc6225b66afcb148a177a95945",
+          "core": "c1",
+          "interpretation": "目につくほどの繰り返しをとがめる",
+          "gloss": "しょっちゅう",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have always wanted to",
+          "fingerprint": "4569e0fa7d48b7f33b900f8bad41869dbed21dc05e98f4264d89dbcfc4b160e3",
+          "core": "c1",
+          "interpretation": "過去から今まで気持ちが途切れない",
+          "gloss": "ずっと",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as always",
+          "fingerprint": "55c2814355ef98a1a2acceafc1c8229aa532d0580a5fe7ae33718400f528c1eb",
+          "core": "c1",
+          "interpretation": "これまでと変わらないと添える",
+          "gloss": "いつもどおり",
+          "status": "verified"
+        },
+        {
+          "key": "extra/almost always",
+          "fingerprint": "2072906c4bb00ca28ef9fc57d1e5b099abb977313c54cc85914f9e82e19596ce",
+          "core": "c1",
+          "interpretation": "わずかな例外だけを残す",
+          "gloss": "ほぼ毎回",
+          "status": "verified"
+        },
+        {
+          "key": "extra/there is always",
+          "fingerprint": "ed6a40f650af3a9bf7d0d4c071c81d61b0e606e19faa3cdf9baf91fda7e5c0d8",
+          "core": "c1",
+          "interpretation": "今回を逃しても次の機会が残る",
+          "gloss": "まだ～がある",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:165",
+      "headword": "big",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/big",
+        "https://www.merriam-webster.com/dictionary/big"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "普通の幅を超える",
+          "origin": {
+            "parts": [
+              {
+                "form": "中英語 big",
+                "meaning": "強い（それ以前は不詳）"
+              }
+            ],
+            "meaning": "力強い、強大な"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "6a65766a8ec7e56e72bd97e80378e1fd58bda19efd1a6a6dcb1a6af8c4039e3c",
+          "core": "c1",
+          "interpretation": "使える空間を超えて場所を取る",
+          "gloss": "大きい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1a.also/1",
+          "fingerprint": "f1c32f3b0b6a1782e6e8572c800bcc7910c70a55484da0423d6b04670ee40656",
+          "core": "c1",
+          "interpretation": "集まった人数が多い",
+          "gloss": "大勢の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "4053a63717387532c332ee03646015e460db88124805bbcfdec060daf9b7a8c6",
+          "core": "c1",
+          "interpretation": "事業の規模や影響力が大きい",
+          "gloss": "大企業の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1c/1",
+          "fingerprint": "ad6a90235fb85ea92e3a0f6c322ca4bbeeb07a5975e98d80779551251e591bdf",
+          "core": "c1",
+          "interpretation": "同じ文字のうち大きい字形を選ぶ",
+          "gloss": "大文字の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a/1",
+          "fingerprint": "670104b8dc45dc3a12b1ebff10128ddd0a1de350d197e034f188d0f8548b7c92",
+          "core": "c1",
+          "interpretation": "好きな気持ちの度合いが強い",
+          "gloss": "大の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a/2",
+          "fingerprint": "8437949245949d1920f5ca77e45ac5fa55b9ec02fbfe98188b6e66b96ff980cf",
+          "core": "c1",
+          "interpretation": "日常でその活動が占める割合が大きい",
+          "gloss": "よく～する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2b/1",
+          "fingerprint": "7238d55071731b078e6b56f3abab44d77f650da3f82096074e260504c74b4ed1",
+          "core": "c1",
+          "interpretation": "大勢の声が強く響く",
+          "gloss": "大きな",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3a/1",
+          "fingerprint": "e9ad1c6886d18a08df48e6e7127d772b93978bba1b60d19f5fd534c7c4d455b0",
+          "core": "c1",
+          "interpretation": "判断への影響が大きい",
+          "gloss": "重要な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3b/1",
+          "fingerprint": "0bbe65873bb342ac54f9e79d135b5fbd339eccb414007911e5a79c2bbd9a9a99",
+          "core": "c1",
+          "interpretation": "人生で特別な重みを持つ",
+          "gloss": "大事な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3c/1",
+          "fingerprint": "8d336e55a228ea6921d02ef05cea48712a81913b597e80de4bb5c51c46ea21d0",
+          "core": "c1",
+          "interpretation": "相手を許す心の広さを評価する",
+          "gloss": "寛大な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3d/1",
+          "fingerprint": "33ff56e8c2aa81a9b90bf6e0b0ecc7dabd97ef7e5c4f186cfb8558e8d2063f75",
+          "core": "c1",
+          "interpretation": "自分の弱さも認められる器の広さがある",
+          "gloss": "度量の大きい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3e/1",
+          "fingerprint": "66602025a53e3a2694abc1ac60892c9e6777377dbd9472f9796ef05a9415887e",
+          "core": "c1",
+          "interpretation": "必要以上に大げさで難しい",
+          "gloss": "難解な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3e.also/1",
+          "fingerprint": "bfb34ba3ba2f89b5db6095dfcc44f1da066c18eeba42ce4c575a1c27e0b2b2cc",
+          "core": "c1",
+          "interpretation": "実績を超えて規模だけが立派な",
+          "gloss": "大げさな",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4/1",
+          "fingerprint": "ade215e992129950183ab1f5aadba0c956ee91f0ae5279024ba1efa5f1db25f5",
+          "core": "c1",
+          "interpretation": "自分より先に大きくなった",
+          "gloss": "年上の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4/2",
+          "fingerprint": "4fa7679b636ac22fa7de416128e27801be4b07d0169684382501bd557da062b3",
+          "core": "c1",
+          "interpretation": "自分でできるほど成長した",
+          "gloss": "一人前の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5/1",
+          "fingerprint": "dceb288e7ecb63b2b2ccdcd853b535856626bf72dbb20c2b63627cd570829d39",
+          "core": "c1",
+          "interpretation": "多くの人に知られ人気がある",
+          "gloss": "大人気の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/6a/1",
+          "fingerprint": "766ee2b3b213c3ce7121d3bcbbebd03558a1f4bd7f4fecbdbec9ee129b6ef804",
+          "core": "c1",
+          "interpretation": "波の高さや勢いが大きい",
+          "gloss": "大きな",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/7a/1",
+          "fingerprint": "576609c03fba7a64fe9c225b75b50a06fa1b248874603d375318595a37b62b15",
+          "core": "c1",
+          "interpretation": "妊娠でおなかが大きくなった",
+          "gloss": "おなかの大きい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/7a.especially/1",
+          "fingerprint": "516f8ff5aa70e053cba58c3021a2fe138ff88c68e98df22072e7a8c0aedc3547",
+          "core": "c1",
+          "interpretation": "出産を控えた体のふくらみを捉える",
+          "gloss": "妊娠後期の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/7b/1",
+          "fingerprint": "8d1994aa2c55e6755f9f4df09e1a9bf14c277715eabd91c687d661120028c752",
+          "core": "c1",
+          "interpretation": "感情で胸がいっぱいに膨らむ",
+          "gloss": "～で胸がいっぱいの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/7c/1",
+          "fingerprint": "f0ab9e3c4db2be6ed7d083fbd3e052b8535de563fe5c36b64e95556b5e5a40db",
+          "core": "c1",
+          "interpretation": "広い場所に届く声の力がある",
+          "gloss": "声量のある",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/1a/1",
+          "fingerprint": "0cb0ae560664286760c60f96a602edc8d668bea809a588facc10de98bd173752",
+          "core": "c1",
+          "interpretation": "勝敗の差が大きく",
+          "gloss": "大差で",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/1b/1",
+          "fingerprint": "17333f557cbd2d3814b24fe900aa65d51e6513d0592a366e23e1251c97fc00a0",
+          "core": "c1",
+          "interpretation": "思い描く目標の幅を広げて",
+          "gloss": "大きく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/2/1",
+          "fingerprint": "7c43c21a1e6ead31944c49001dbd0cb6155280f8e8e1b7277a70b60cf1239739",
+          "core": "c1",
+          "interpretation": "遠くまで届くほど声を強く",
+          "gloss": "大声で",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/2.also/1",
+          "fingerprint": "64f55a9d7b2d8db59d900641cfe1f8c3ceea6521f3448bd1f32d39810fb9bb6a",
+          "core": "c1",
+          "interpretation": "実力以上に話の規模を膨らませる",
+          "gloss": "大口をたたく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/3/1",
+          "fingerprint": "1444b37befc337244870959221aa4a2580d54f41e438645b278b14ba5ea44234",
+          "core": "c1",
+          "interpretation": "打球に大きな力を込めて",
+          "gloss": "強烈に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/1/1",
+          "fingerprint": "95e42c011691b40515260b4dba247a394dc8f502e50f2461db915adf557a0f1b",
+          "core": "c1",
+          "interpretation": "影響力が群を抜く人々",
+          "gloss": "大物",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/1.especially/1",
+          "fingerprint": "43829d424ba9c37550132675406a069d6ea47987b319500e4f20d7cccac5e922",
+          "core": "c1",
+          "interpretation": "競技の規模や水準が最上位の舞台",
+          "gloss": "大リーグ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/2/1",
+          "fingerprint": "bd2374ee11ffaf7eb87d2bf8ff922de3ac96e72ed4416547506be0edf53de984",
+          "core": "c1",
+          "interpretation": "体格の大きさを生かす選手たち",
+          "gloss": "大型選手",
+          "status": "verified"
+        },
+        {
+          "key": "extra/big on",
+          "fingerprint": "f6397f829a5528b9ad7b0facafe2274e6229f9e94a0d431971a57acb09278a84",
+          "core": "c1",
+          "interpretation": "そのことに大きな重みを置く",
+          "gloss": "重視する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/no big deal",
+          "fingerprint": "507d9ffc9d277ea35966a047409638d2fc05b457cea3b7659e94413e1177158b",
+          "core": "c1",
+          "interpretation": "問題の重みを小さく見る",
+          "gloss": "大したことではない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/make it big",
+          "fingerprint": "5e99e6948882cda1e3c0165c8e4a186a3324bf66fd1a467b9fcdd296b1e47928",
+          "core": "c1",
+          "interpretation": "その分野で広く認められる",
+          "gloss": "大成功する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/the big picture",
+          "fingerprint": "cd02eaa4efb67db8849d74f92a20a8cfc5684db0c588d4d601cac095f85e6a36",
+          "core": "c1",
+          "interpretation": "細部を越えた広い見取り図",
+          "gloss": "全体像",
+          "status": "verified"
+        },
+        {
+          "key": "extra/twice as big as",
+          "fingerprint": "f84b167f6225b76d6533837147b3265993f8f56016af3c4f848de74dbfc71805",
+          "core": "c1",
+          "interpretation": "二つの物の規模を比べる",
+          "gloss": "～の大きさの",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

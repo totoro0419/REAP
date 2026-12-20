@@ -1,0 +1,885 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:64",
+      "headword": "work",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/work",
+        "https://www.merriam-webster.com/dictionary/work"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "力を注いで働く",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 weorc",
+                "meaning": "行い、労働"
+              }
+            ],
+            "meaning": "仕事、行い"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "作用して変化を生む",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 wyrcan",
+                "meaning": "行う、作る"
+              }
+            ],
+            "meaning": "働く、動かす"
+          },
+          "bridge": "働き手を人から機械や自然の力にまで広げる。"
+        },
+        {
+          "id": "c3",
+          "image": "手を加えて形にする",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 weorc",
+                "meaning": "作業、成果物"
+              }
+            ],
+            "meaning": "作る、作られたもの"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vi/1a/1",
+          "fingerprint": "a863806620e32b5f9b13a9edbf3923da859a06c5f545cc3d2292525d0d28ab3b",
+          "core": "c1",
+          "interpretation": "会社に労力を提供する",
+          "gloss": "勤める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1b/1",
+          "fingerprint": "814f972fd7a62c418ceb1cc7f65e5178563f68cf8d30fa8df51ca95be3d15d5f",
+          "core": "c1",
+          "interpretation": "対象に時間と力を注ぐ",
+          "gloss": "作業する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1c/1",
+          "fingerprint": "074e2a2472db85d63324473fd130869f30f466af8bf49a53a0791c4d2fbc4e8e",
+          "core": "c1",
+          "interpretation": "目標に向けて力を惜しまない",
+          "gloss": "努力する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "659634a4e2f9b4aa9faa3252d18a7154b653e8a4f423489fa37acabe9cdb839d",
+          "core": "c2",
+          "interpretation": "機械が本来の動きをする",
+          "gloss": "作動する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3/1",
+          "fingerprint": "883b7d9d52fe9c04254ab82212c0935cf94939f91ccfcd639edfbfc50d29345f",
+          "core": "c2",
+          "interpretation": "方法が望ましい効果を出す",
+          "gloss": "うまくいく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/4/1",
+          "fingerprint": "ee165f05cf079a37208e018c2c9affd1a6e4ecde3a38d3e2018b915d2701471c",
+          "core": "c2",
+          "interpretation": "状況がある方向に力を及ぼす",
+          "gloss": "有利に働く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/5a/1",
+          "fingerprint": "4be4961fc7a32e1ebebdbdc3911809d381fb4f2d851259c123001d05fa59e50d",
+          "core": "c1",
+          "interpretation": "少しずつ力を使って道を開く",
+          "gloss": "かき分けて進む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/6a/1",
+          "fingerprint": "6e026258be32cfb02ea2ade7f03066d379f67344dbd9646703c25ca367f11a3d",
+          "core": "c2",
+          "interpretation": "力を受けて互いにずれ動く",
+          "gloss": "こすれ合う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/6b/1",
+          "fingerprint": "c857747df93b471413220c9b84ffb7a9c8456bc7307211226cc8da968cf486b7",
+          "core": "c2",
+          "interpretation": "動きの積み重ねで固定が外れる",
+          "gloss": "緩む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/6c/1",
+          "fingerprint": "855eef0053b3884447a9de90586c27997d2ffda1fb4d3cd31f315b5389fc8a54",
+          "core": "c2",
+          "interpretation": "筋肉が繰り返し動く",
+          "gloss": "絶えず動く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/6d/1",
+          "fingerprint": "e2ddc418e751309f20a19f444543b648cb8ca345e8489d3d92df8dc5b9a5b8bd",
+          "core": "c2",
+          "interpretation": "内部の働きで生地が変化する",
+          "gloss": "発酵する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/7/1",
+          "fingerprint": "cf43c399d20000afb8b699be863004550a7dac036f468deb1aa8162416efe301",
+          "core": "c3",
+          "interpretation": "手を加えると思うように形が変わる",
+          "gloss": "扱いやすい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "2ee8bb02249dcc3e838432d299335fa138ff860c605687ee023903da8be36d2c",
+          "core": "c3",
+          "interpretation": "収穫できるよう土地に手を入れる",
+          "gloss": "耕す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "06ed22029625eeb94438f887a5d449c395256ffaf68e4700c395244accfe8c46",
+          "core": "c2",
+          "interpretation": "驚くほど大きな効果を生む",
+          "gloss": "てきめんに効く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "e8e7388fdc0c3ceddffe9dacce7d06cf78158c4e63aa51938d67c2caa4c60141",
+          "core": "c3",
+          "interpretation": "計算を進めて答えを形にする",
+          "gloss": "算出する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4a/1",
+          "fingerprint": "363569ae8b05d13df40f5bd82b88efa008c3aade9575a9a00ad369469d567ec6",
+          "core": "c1",
+          "interpretation": "人に力を出し切るまで練習させる",
+          "gloss": "鍛える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4b/1",
+          "fingerprint": "439c4800052cbdca0e334ce3c165c4cbc1d4f07a820a07a6a65356d141495e78",
+          "core": "c2",
+          "interpretation": "魅力を相手に効果的に働かせる",
+          "gloss": "魅力を発揮する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4c/1",
+          "fingerprint": "668426990d3d2aef48b394e2463490596ca3e5965c495ecfc7febf2232f85bfa",
+          "core": "c2",
+          "interpretation": "力を伝えて機構を動かす",
+          "gloss": "操作する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5a/1",
+          "fingerprint": "d34d95a2b912d6a40aed88290b8d9d9f4dca19c1a8ce63c09cd9b5382d48a86f",
+          "core": "c1",
+          "interpretation": "決められた時間帯の労働を担う",
+          "gloss": "夜勤をする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5b/1",
+          "fingerprint": "5d1af22f38973b34138788eabc3d55e9d081f8ca4906fd610d5fccff968e285d",
+          "core": "c2",
+          "interpretation": "人々に直接働きかけて味方にする",
+          "gloss": "支持を取り付ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6/1",
+          "fingerprint": "787be7835470a223d1cf7c0a58e3b32b2c416c53b37c0f62165ad0a93c03c0e4",
+          "core": "c1",
+          "interpretation": "働くことで先へ進む費用を賄う",
+          "gloss": "働きながら卒業する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/7a/1",
+          "fingerprint": "52876be41b6a66394f678d2d26c727094db4162fbda0546ad5750395fac6738d",
+          "core": "c3",
+          "interpretation": "何度も力を加えて均一にする",
+          "gloss": "こねる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/7b/1",
+          "fingerprint": "ce794c8ab89fe3cc5ebf042bb86aa97326617e0894e14e53ab954b5963554b09",
+          "core": "c3",
+          "interpretation": "道具の力で材質や形を変える",
+          "gloss": "鍛える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/8a/1",
+          "fingerprint": "92a608cf17e99c226508c9e95a61c0acc31e745444f20c253e8076c7aa3b8cb0",
+          "core": "c3",
+          "interpretation": "材料を別の物に作り変える",
+          "gloss": "加工する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/8b/1",
+          "fingerprint": "82784bf0838584203a5ae7b3ea8180acc1caa10b8f29876cb1b71db6aa59a73c",
+          "core": "c3",
+          "interpretation": "針を動かして飾りを形にする",
+          "gloss": "飾り縫いする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/8b.especially/1",
+          "fingerprint": "fa464c7ab8010aef9c579067653acf0073b99a45599dad8acd05b86cad428ab2",
+          "core": "c3",
+          "interpretation": "糸で図柄を作り出す",
+          "gloss": "刺しゅうする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/9a/1",
+          "fingerprint": "efdde41ea3879647863bdb993dbfa8dedd8f7d8173d5672ca2e292329f9bb593",
+          "core": "c2",
+          "interpretation": "小刻みに力を加えて離す",
+          "gloss": "動かして外す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/9b/1",
+          "fingerprint": "3f9fb947b4774baf62d5191ab1dee49d21f73c9d3eabef762e7b50c2a21429de",
+          "core": "c3",
+          "interpretation": "条件を組み合わせて望む結果を作る",
+          "gloss": "調整する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/10a/1",
+          "fingerprint": "310717608c112b053522d547cda684d8dfe33ddbbef810efa3f1b75b0f756cbf",
+          "core": "c2",
+          "interpretation": "自分への働きかけで興奮が高まる",
+          "gloss": "自分を追い込む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/10b/1",
+          "fingerprint": "300a57f6d7a8c42703ff910df6f996b47268c66e1f5b5a6cf165fcec2d9506a9",
+          "core": "c2",
+          "interpretation": "相手に巧みに働きかけ要求を通す",
+          "gloss": "うまく言いくるめる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1a/1",
+          "fingerprint": "d23f37adb784dc74cb010d849a72b57de8c96b397bf5369eb076632f791ebcb7",
+          "core": "c1",
+          "interpretation": "収入を得るための働き口",
+          "gloss": "仕事",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b/1",
+          "fingerprint": "f839f0e4ba68f467e331c41831181ebbcb430263f7bb21cc43d5064d9ba03d12",
+          "core": "c1",
+          "interpretation": "担当者が力を注ぐべき務め",
+          "gloss": "業務",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1c/1",
+          "fingerprint": "373eab64396e32d1634b22078ed7fe36f2e309569ad5fee085a7eb8e2c83fdbf",
+          "core": "c1",
+          "interpretation": "習得に注ぐ時間と力",
+          "gloss": "努力",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "6442ece133f66fb966411bd9f214a35a127d74f4dbec24332c23a3f770a0a11f",
+          "core": "c1",
+          "interpretation": "仕事をする場所に焦点を移す",
+          "gloss": "職場",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3a/1",
+          "fingerprint": "a53eb9d5a076d3d9f7fc01d400dcd979ff85605d89bb2dc0f0bc4cfeb5b5842b",
+          "core": "c3",
+          "interpretation": "人が力を注いで生み出した結果",
+          "gloss": "成果",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3b/1",
+          "fingerprint": "2ab72f50830a4f08440cfbee5dce831e858fc6210e07d8920de2e6af16d9f4d5",
+          "core": "c3",
+          "interpretation": "創作活動で生み出した一つのもの",
+          "gloss": "作品",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4a/1",
+          "fingerprint": "2c1173a947d55861a18f1a0b9f852d7aa5e323cbd87e1e0b59cd577743424bdd",
+          "core": "c1",
+          "interpretation": "目的を持って行う専門的な活動",
+          "gloss": "捜査活動",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4b/1",
+          "fingerprint": "75c4defeded1cca4d68658870404dd0e23130f305cad20bf40155b131eab1159",
+          "core": "c3",
+          "interpretation": "材料に手を加えた工芸品",
+          "gloss": "銀細工",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/5a/1",
+          "fingerprint": "77c26954cb979d76bdd1e4fd63449ff42b0c847f2ba30153495de9a25b00aef2",
+          "core": "c3",
+          "interpretation": "土木工事で築き上げた物",
+          "gloss": "構造物",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/5b/1",
+          "fingerprint": "7320158915ea12295f6c3726b9a9f63399117a2dc4bce1835ce7ea7610d649c3",
+          "core": "c3",
+          "interpretation": "守りのために築いた建造物",
+          "gloss": "防御施設",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/6/1",
+          "fingerprint": "a6084bf9c47f7eaf0e13d574848e8975b44e79f8d7d37d703a1f736562d931bd",
+          "core": "c3",
+          "interpretation": "製造のための設備をまとめた場所",
+          "gloss": "工場",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/7/1",
+          "fingerprint": "16b0c8bf73c92a37894cf70f865be9fc40b767f8492308af9bbb60e6b668d599",
+          "core": "c2",
+          "interpretation": "機械を動かす内側の仕組み",
+          "gloss": "内部機構",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/8a/1",
+          "fingerprint": "eb0c17430e17fc4ce0e145557d73a038f6412cca49a3a6892bcb3c81cc242c7a",
+          "core": "c3",
+          "interpretation": "用意できる物をすべて組み合わせる",
+          "gloss": "全部のせ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/8b/1",
+          "fingerprint": "76455eb70afc5958b1af0dde88fbea540a297fbbfd5516aaa6d28b6fd056316a",
+          "core": "c2",
+          "interpretation": "手加減せず一切を相手に浴びせる",
+          "gloss": "徹底的に攻撃する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/9a/1",
+          "fingerprint": "011810b68d63b79bf22ad044dee5342d325261c0b1f76358369ad5cd28746434",
+          "core": "c2",
+          "interpretation": "力が物体を動かして移すエネルギー",
+          "gloss": "仕事",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/9b/1",
+          "fingerprint": "69d6d17fd0fe908d01e3fca405d292eeada828b320b5fda12ae58e5f89d7ae19",
+          "core": "c2",
+          "interpretation": "自然の力が物に及ぼす働き",
+          "gloss": "作用",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/9c/1",
+          "fingerprint": "8635b05281eca32830b3da7657bbc6de427bfa935707321a061aa3399fc13032",
+          "core": "c2",
+          "interpretation": "自然の働きで生まれた地形",
+          "gloss": "作用の結果",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/10a/1",
+          "fingerprint": "4731660a15bd26d2c9ed58f0d98562226dfca36764a638fb9de1f5f420d93ea8",
+          "core": "c2",
+          "interpretation": "期待された効果を発揮する",
+          "gloss": "働きをする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/10b/1",
+          "fingerprint": "2270ff135849b7cb34bb0a587d4e0f1057212a8edd5fcfb262d7a5a84e070f01",
+          "core": "c3",
+          "interpretation": "仕上がりに表れた作業の質",
+          "gloss": "仕事ぶり",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/11/1",
+          "fingerprint": "04a124da959faf12792d423cc1d0430fd1927967be9203a00c0f7e386062f600",
+          "core": "c1",
+          "interpretation": "善意を実際の行動に移すこと",
+          "gloss": "善行",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/12/1",
+          "fingerprint": "1ecbe4b8b14e3fdd3e6d132fc0cd50dd1576f905dc0758ed3dc04d5d07b54d88",
+          "core": "c3",
+          "interpretation": "今まさに手を加えている物",
+          "gloss": "加工材",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/1/1",
+          "fingerprint": "6ed1af171ef954a2c93465ad9b9e81c6671994f8e31f709af5cae74bd92d2f01",
+          "core": "c1",
+          "interpretation": "仕事をする際に使う",
+          "gloss": "作業用の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/2/1",
+          "fingerprint": "ea18526f35a103da0f10a0e634f34ef465e283432aa5c412672133f98876573f",
+          "core": "c1",
+          "interpretation": "作業を行う範囲を示す",
+          "gloss": "作業用の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/3/1",
+          "fingerprint": "ebdcb0c5c627bcb1d8d00eadbe8be3742bcb41d42a9f1221b13405cd8c422f02",
+          "core": "c1",
+          "interpretation": "同じ作業に取り組む人の集まり",
+          "gloss": "作業班",
+          "status": "verified"
+        },
+        {
+          "key": "extra/work on 改善",
+          "fingerprint": "738028038fe9098b7b1c68536d2e3b1ec166da7692a01dc5cece714520595bdf",
+          "core": "c1",
+          "interpretation": "改善したい点に力を注ぎ続ける",
+          "gloss": "取り組む",
+          "status": "verified"
+        },
+        {
+          "key": "extra/work as",
+          "fingerprint": "67fcbf2466cf04e62758e96171b8743a6c6773149973acefd120e46282efe3b5",
+          "core": "c1",
+          "interpretation": "役割を引き受けて働く",
+          "gloss": "～として働く",
+          "status": "verified"
+        },
+        {
+          "key": "extra/work out 計画",
+          "fingerprint": "375647fd3f1696affca4424370e4e150f357fcd41029d53478af5b50a7b1c47c",
+          "core": "c3",
+          "interpretation": "条件をすり合わせ案を作る",
+          "gloss": "練り上げる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/work out at",
+          "fingerprint": "1487c0e1a2d3a5e7fb66ff7d8617f6ae7328d673fde2d2f6b92bb2ce1783f137",
+          "core": "c2",
+          "interpretation": "計算をたどるとその額になる",
+          "gloss": "計算すると～になる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/work through",
+          "fingerprint": "71ac0ae21a54cfbf24d3c48384bf57d23e5a7ea24d036c207ea2063997a6b3a3",
+          "core": "c1",
+          "interpretation": "順に一つずつ最後まで取り組む",
+          "gloss": "順に解く",
+          "status": "verified"
+        },
+        {
+          "key": "extra/work up the courage",
+          "fingerprint": "16f39484d76fa9428f52b824312d9eceb046ae33aa4fbad5013803b67566a02c",
+          "core": "c2",
+          "interpretation": "気持ちに働きかけて力を高める",
+          "gloss": "奮い起こす",
+          "status": "verified"
+        },
+        {
+          "key": "extra/work for 都合",
+          "fingerprint": "e1d160ccdebbcb2a5e5e39f27b463303a3b366d9a3d3c5e77e030454421cd4d9",
+          "core": "c2",
+          "interpretation": "予定が相手の都合に合う",
+          "gloss": "都合がよい",
+          "status": "verified"
+        },
+        {
+          "key": "extra/at work",
+          "fingerprint": "a9cda1edd968df5daa125c8c2efea58ba6fe43a4d944f73084d806ae4f1df874",
+          "core": "c2",
+          "interpretation": "複数の力が実際に働いている",
+          "gloss": "作用している",
+          "status": "verified"
+        },
+        {
+          "key": "extra/out of work",
+          "fingerprint": "a37d9f93d0f3fa297d4ccff74c1743ea3865263e7543e2c14d48916f946dedb2",
+          "core": "c1",
+          "interpretation": "雇用の場を離れている",
+          "gloss": "失業中だ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in the works",
+          "fingerprint": "1a2df9c19b207490c18b63063cfe3c4ba58ebb516262a81a2d5d002b406d83dd",
+          "core": "c3",
+          "interpretation": "完成に向けて手が加えられている",
+          "gloss": "制作中だ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/get to work",
+          "fingerprint": "365747118b6420a908546a1290e4e12c1e0006ca2c4d9903d2c8fcc9a85b5964",
+          "core": "c1",
+          "interpretation": "実際に力を注ぎ始める",
+          "gloss": "作業にかかる",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:65",
+      "headword": "use",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/use",
+        "https://www.merriam-webster.com/dictionary/use"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "目的に役立てる",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 usus",
+                "meaning": "用いること"
+              }
+            ],
+            "meaning": "使用、活用"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "繰り返して定着する",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 usus",
+                "meaning": "習慣、慣れ"
+              }
+            ],
+            "meaning": "習慣、慣行"
+          },
+          "bridge": "繰り返し使うことで普段の行動や慣れが生まれる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "ac0f69ca47d47417a459b456fa340a77010c9610e492d32ad97453094147278d",
+          "core": "c1",
+          "interpretation": "道具を目的のために借りて動かす",
+          "gloss": "使う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1/2",
+          "fingerprint": "39686f9c8b0e1d373c2bab24cb8c557de84abd02c06635b6cd7b86d60acdda1e",
+          "core": "c1",
+          "interpretation": "場所に特定の役割を持たせる",
+          "gloss": "～に使う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "8fdb92baf83413139f5b75d68ce6baa204769a55cb08d66aeacfcbcf7a8d74d3",
+          "core": "c1",
+          "interpretation": "働かせるために資源を費やす",
+          "gloss": "消費する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "813cb18355bd5cc11baa2bf1d7a0e54d18492dc336cbc531a734d4e0b1449deb",
+          "core": "c1",
+          "interpretation": "今あれば役立つと控えめに求める",
+          "gloss": "～があると助かる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4/1",
+          "fingerprint": "2c9c8d0c991792f9f962bd694c771b06c149f248e018b054969619ceae5a7f25",
+          "core": "c1",
+          "interpretation": "薬物を体内に取り入れる",
+          "gloss": "使用する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5/1",
+          "fingerprint": "e9d0bee5dfdbe6a63f56e79a36e53c4c127e3a947fdda60ad2b41bef1e37351a",
+          "core": "c1",
+          "interpretation": "表現上の効果を引き出す",
+          "gloss": "生かす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5.also/1",
+          "fingerprint": "a7a7ce55cf1378f5a7314a4f2749d2a7af73f81c3937f0ec3375d7041196a15e",
+          "core": "c1",
+          "interpretation": "自分の目的のために人を道具にする",
+          "gloss": "利用する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6/1",
+          "fingerprint": "a88941f5b7c5ed0c360723650e1651e2f51327aaff66b293656a20aade8a6237",
+          "core": "c1",
+          "interpretation": "人にどのように接したかを示す",
+          "gloss": "扱う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "356779c2e3108631b99818791e92ab022b96c8917fc56ac2bde31d419e25494e",
+          "core": "c2",
+          "interpretation": "かつて続いていた状態を振り返る",
+          "gloss": "以前は～があった",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "84ddf6a99f08a4018ae72fac4096235f714c779e1feae53cf5aa358635d06a8a",
+          "core": "c1",
+          "interpretation": "文脈から薬物が対象だとわかる",
+          "gloss": "薬物を使う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3/1",
+          "fingerprint": "41966fe813e0359f61b23a17e3b82e2875ad3d104b166f8d91280cfa8a59e77c",
+          "core": "c1",
+          "interpretation": "他人の都合だけで使われる",
+          "gloss": "利用される",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1a/1",
+          "fingerprint": "9a39eb17808b40c52981035a809ee3b62b33310542a32161c852b18192a344cb",
+          "core": "c1",
+          "interpretation": "機器を目的に沿って動かすこと",
+          "gloss": "使用",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b/1",
+          "fingerprint": "4bb7eed0f974e3b4eec6c4b7fe76d7ec4e9c258b0d3fd2d09eac9cc5e0a19a29",
+          "core": "c1",
+          "interpretation": "役立てられている状態",
+          "gloss": "使用中",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1c/1",
+          "fingerprint": "7649acfc2687639d3b928eaf675d65e3b4a7482d2fbd2bfaca7f856bcc8e4266",
+          "core": "c1",
+          "interpretation": "道具をどう働かせるかという方法",
+          "gloss": "使い方",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2a/1",
+          "fingerprint": "d0d7af56428b42295e007c6e41b0ac011e17923aa698095d27eb0b4893723799",
+          "core": "c1",
+          "interpretation": "使う権利まで料金に含まれる",
+          "gloss": "利用",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2b/1",
+          "fingerprint": "e0f1a171ba09b21171e0b6050b27e2dad3ae0508ceeeb25275e0582c1c8ebcb5",
+          "core": "c1",
+          "interpretation": "体の一部を動かせる力",
+          "gloss": "機能",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3a/1",
+          "fingerprint": "fe56cec4ca6ee7faadff3e2bc913f53728697bfaa837af932ab5dba6c5ac82d4",
+          "core": "c1",
+          "interpretation": "物を役立てられる目的",
+          "gloss": "用途",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3b/1",
+          "fingerprint": "33d614cc18332cf846a5f1ba54cff6e2bc5b69d0f819adebad4735c76214cd97",
+          "core": "c1",
+          "interpretation": "人の目的に役立つ性質",
+          "gloss": "役に立つ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3c/1",
+          "fingerprint": "9f44d2cfb1fe36a20924aee1978cb6aa44ec5c16785aa36edc54c2ca85416909",
+          "core": "c1",
+          "interpretation": "役立つ点を問い効果を疑う",
+          "gloss": "何の役に立つのか",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3d/1",
+          "fingerprint": "90de95d86ed276cf5600918ea8b2d874f8ded2805da4f01561bdde7be70db4b5",
+          "core": "c1",
+          "interpretation": "目的に合って出番がある",
+          "gloss": "使い道がある",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4/1",
+          "fingerprint": "bfdd38795f1f7c4a64a3c1032e35d733f86aedc36e53648e93d227ddf8cff56a",
+          "core": "c1",
+          "interpretation": "人の価値を認めず関わりたくない",
+          "gloss": "～が嫌いだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/6a(1)/1",
+          "fingerprint": "265d07342d1e23b4493b75779e726c5970c8dcbcec1c83a5198b154c75f8bce9",
+          "core": "c2",
+          "interpretation": "言葉が繰り返し使われること",
+          "gloss": "使用",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/6a(2)/1",
+          "fingerprint": "5beff0e831f228eeed9c3270c7b798af01c1c203b9f40ca77b09e78101317769",
+          "core": "c2",
+          "interpretation": "地域で定着した行い",
+          "gloss": "慣習",
+          "status": "verified"
+        },
+        {
+          "key": "extra/used to do 習慣",
+          "fingerprint": "a4e7ffd79de3add8a0bf846025b808b7a192318526551f0ffa1af0482c65bb6a",
+          "core": "c2",
+          "interpretation": "過去に繰り返したことを振り返る",
+          "gloss": "昔はよく～した",
+          "status": "verified"
+        },
+        {
+          "key": "extra/didn't use to",
+          "fingerprint": "f3bba09d0337cf60bc84200cd17978a2cd3a5e6ecc7eff286005345fc5ca9c42",
+          "core": "c2",
+          "interpretation": "かつての状態が今と違う",
+          "gloss": "以前は～でなかった",
+          "status": "verified"
+        },
+        {
+          "key": "extra/did ... use to",
+          "fingerprint": "725877c54607172f3adca65be115f8583f07ea1fc9a0c2288081cfc7093fb15d",
+          "core": "c2",
+          "interpretation": "以前に続いていた状況を問う",
+          "gloss": "以前は～していたか",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be used to doing",
+          "fingerprint": "293e6d22fe7618d3290c08b97126595075521738f941c64d54508af3fe8ba89d",
+          "core": "c2",
+          "interpretation": "繰り返すうち普通のことになっている",
+          "gloss": "慣れている",
+          "status": "verified"
+        },
+        {
+          "key": "extra/get used to 名詞",
+          "fingerprint": "9ae61f24d33f699b78a094f7d1018b3f44e10b71d650507e956ea683bb4d8224",
+          "core": "c2",
+          "interpretation": "なじみのないものが日常に変わる",
+          "gloss": "慣れる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be used to do",
+          "fingerprint": "4b02995edaf39d746923f6aa65530c13d446ae8e18f609a6c62578fb37fa5fa3",
+          "core": "c1",
+          "interpretation": "機器が役立つ目的を示す",
+          "gloss": "～するために使われる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/use up",
+          "fingerprint": "a2278c5729aedfe9928431972dbba1f9d8c9939ee2f990f7084945693a25384b",
+          "core": "c1",
+          "interpretation": "残りがなくなるまで使う",
+          "gloss": "使い切る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/put ... to good use",
+          "fingerprint": "8545bd4d820a12f8f4fde3eb7acddacfbe67d34dfdc006d573e79ce1486119ea",
+          "core": "c1",
+          "interpretation": "能力から実際の利益を引き出す",
+          "gloss": "有効に活用する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/come into use",
+          "fingerprint": "efc54dba26d509c0e37a6074d63570456f034ccad0b3e0d76ba4ccf4cf4e3052",
+          "core": "c2",
+          "interpretation": "人々の間で用いられ始める",
+          "gloss": "使われ始める",
+          "status": "verified"
+        },
+        {
+          "key": "extra/go out of use",
+          "fingerprint": "a92663c7f93f39801bc96cde7843cc8f3936c43e090bb06558064c6808bba182",
+          "core": "c2",
+          "interpretation": "慣習として定着した使い方が廃れる",
+          "gloss": "使われなくなる",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

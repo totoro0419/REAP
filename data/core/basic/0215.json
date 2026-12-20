@@ -1,0 +1,646 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:215",
+      "headword": "hope",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/hope",
+        "https://www.merriam-webster.com/dictionary/hope"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "よい結果を願う",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 hopian",
+                "meaning": "望む・信頼する"
+              }
+            ],
+            "meaning": "望む・信頼する"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "70a4976af80a119902881c48c660d651efb11d300d43533a061ae9d6f9617864",
+          "core": "c1",
+          "interpretation": "結果に望みをつなぐ",
+          "gloss": "期待する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "54b11838d3989eb0606616083f49a49c032e1df9d6869dffb25601465154a057",
+          "core": "c1",
+          "interpretation": "望む出来事を思い描く",
+          "gloss": "〜だといい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "212c219396872e9508f0396cc937aaf3b809e2971ff86b74d707345af787b28e",
+          "core": "c1",
+          "interpretation": "相手への期待に依頼を込める",
+          "gloss": "〜と願っています",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1a/1",
+          "fingerprint": "05a5d8b839f3bea29e380c3cbae6f1c6f06499b1fe33904ee0585566e2de3ddc",
+          "core": "c1",
+          "interpretation": "よい結末を信じられる気持ち",
+          "gloss": "希望",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1a.also/1",
+          "fingerprint": "62e24276f320909ff9ff88d84265b2071f8a21af9bd51720d2dd4b5e41a2a57f",
+          "core": "c1",
+          "interpretation": "実現の可能性が残っている",
+          "gloss": "見込み",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b/1",
+          "fingerprint": "9876f43f11bce8726ae0baf9aac2fc4826b30aba85927f1203c4376bfddbf243",
+          "core": "c1",
+          "interpretation": "願いをかなえる唯一の手段",
+          "gloss": "頼み",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1c/1",
+          "fingerprint": "893560bf8ead285b51dbe2577a71db6422a418cfb1a43233e5f79ab4d96fa124",
+          "core": "c1",
+          "interpretation": "最も実現したいこと",
+          "gloss": "念願",
+          "status": "verified"
+        },
+        {
+          "key": "extra/hope to do",
+          "fingerprint": "3128b55684b44a9643c89ca5c101dd1659d297299a6f2a83376fc52db5c29443",
+          "core": "c1",
+          "interpretation": "自分が達成したいことを示す",
+          "gloss": "〜したい",
+          "status": "verified"
+        },
+        {
+          "key": "extra/hope for",
+          "fingerprint": "c7741859667ab4f4583299998280bd06b7bca2db64f2e3bf5f0750854ab48feb",
+          "core": "c1",
+          "interpretation": "来てほしいものをforで示す",
+          "gloss": "待ち望む",
+          "status": "verified"
+        },
+        {
+          "key": "extra/hope so",
+          "fingerprint": "607d3f5d5f911c1b00839978a2581c9e001fa076e721232626a6ac8fb496cd7f",
+          "core": "c1",
+          "interpretation": "直前の内容の実現を願う",
+          "gloss": "そうだといい",
+          "status": "verified"
+        },
+        {
+          "key": "extra/hope not",
+          "fingerprint": "1b73245d091fb9c73a17b5128e7fe9929974d155f6653f90e92cb75cee932df6",
+          "core": "c1",
+          "interpretation": "起こってほしくないと願う",
+          "gloss": "そうでないといい",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in the hope of doing",
+          "fingerprint": "3235f0a28e3904ecefaf956ca2f862b48b04a0de77fa6413d73e01bffd955800",
+          "core": "c1",
+          "interpretation": "望む結果を目指して行動する",
+          "gloss": "〜を期待して",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in the hope that",
+          "fingerprint": "bd93f01a1e2fe45e955686c22777dc29eeb8085196a93a88eb437224c087aec7",
+          "core": "c1",
+          "interpretation": "誰かの行動に望みを託す",
+          "gloss": "〜を願って",
+          "status": "verified"
+        },
+        {
+          "key": "extra/had hoped to",
+          "fingerprint": "b457d81872d0208849e559e3a5865cf12e29b8a16ba326fd1a7769d1c0498baa",
+          "core": "c1",
+          "interpretation": "かなわなかった以前の願い",
+          "gloss": "〜したかった",
+          "status": "verified"
+        },
+        {
+          "key": "extra/was hoping you could",
+          "fingerprint": "813dea03f0fdf656117518761dd6e09ea3f90f05584e0b7a9ae230505deaecbb",
+          "core": "c1",
+          "interpretation": "願望の形で依頼を和らげる",
+          "gloss": "〜していただければ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/give up hope of",
+          "fingerprint": "613146a189fda7f381c8a79c97644c81cc7f5aaff580c38f12a416fea5fde673",
+          "core": "c1",
+          "interpretation": "可能性を最後まで捨てない",
+          "gloss": "望みを捨てない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/hope against hope",
+          "fingerprint": "40728016f9b9e6a8e20bf2e3f9dd063497a9b4f2aee5811f7de6ff83d6a1ad48",
+          "core": "c1",
+          "interpretation": "見込みが薄くてもなお願う",
+          "gloss": "一縷の望みを抱く",
+          "status": "verified"
+        },
+        {
+          "key": "extra/get one's hopes up",
+          "fingerprint": "10f495efae3ef05119d27a52885544e4cd3ba000d95fa725d0f0c4dce6465163",
+          "core": "c1",
+          "interpretation": "よい結果を強く見込む",
+          "gloss": "期待を膨らませる",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:216",
+      "headword": "idea",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/idea",
+        "https://www.merriam-webster.com/dictionary/idea"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "頭に描く像",
+          "origin": {
+            "parts": [
+              {
+                "form": "ギリシャ語 idea",
+                "meaning": "姿・形"
+              }
+            ],
+            "meaning": "姿・形"
+          },
+          "bridge": "目に映る形から心で捉える形へ。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "464ba3519a88c1700f525f5178260eb5e0bb78438b90e375c8dee69681111a56",
+          "core": "c1",
+          "interpretation": "物事をどう捉えるか",
+          "gloss": "考え",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "7b9375adc04963ce0138ea5e8f2c4764e349b78501964b5b12da58fedf73a73c",
+          "core": "c1",
+          "interpretation": "情報から全体の様子をつかむ",
+          "gloss": "見当",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "b30fcc332fae46081a80d26b56e19fcc61013f75b2629301d597e55601041f73",
+          "core": "c1",
+          "interpretation": "思い描いた達成点",
+          "gloss": "狙い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4a/1",
+          "fingerprint": "c8fdff3ea45991d90a122ed1b521650f67bb940c018ffa5e41e5f18313a56285",
+          "core": "c1",
+          "interpretation": "実現の方法を思い付く",
+          "gloss": "案",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4b/1",
+          "fingerprint": "9f40e0e7e5f64242c1804a5a3a24484daf22021cc114cc68d6cbba519ebf73db",
+          "core": "c1",
+          "interpretation": "自分の考える典型的な姿",
+          "gloss": "私の思う〜",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5a/1",
+          "fingerprint": "f64e5acf284712cfa05e9a0634e77296b78012ce3c0c3fb990f892a95bcbcf61",
+          "core": "c1",
+          "interpretation": "具体物のもとになる完全な形",
+          "gloss": "イデア",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5b/1",
+          "fingerprint": "c5c1f3a48639806bdf39f1803a19a3ffdd047ff7ac098cb65f7b7bbaa3b0c721",
+          "core": "c1",
+          "interpretation": "感覚を含め心に浮かぶ内容",
+          "gloss": "観念",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6a/1",
+          "fingerprint": "7cdf2cfb33850daca86a0f263e0d04036ce78e7f5f97837b6312d15f4758f902",
+          "core": "c1",
+          "interpretation": "ぼんやりした予感が浮かぶ",
+          "gloss": "気がする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have no idea",
+          "fingerprint": "8181ae098952a002a46319ffdc689d922f55ad7f6bc8147e434e118a6a9440c6",
+          "core": "c1",
+          "interpretation": "手掛かりが全く浮かばない",
+          "gloss": "見当もつかない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/the idea of doing",
+          "fingerprint": "73e57620c6edc90521f2e5dde43443a814cc79bca480fef086147be1a18663de",
+          "core": "c1",
+          "interpretation": "ある暮らしを想像すること",
+          "gloss": "〜という考え",
+          "status": "verified"
+        },
+        {
+          "key": "extra/the idea that",
+          "fingerprint": "f99c0f40e35a848df2f32bd8dcf9754a794eb475f9954b5efe888c67febb6193",
+          "core": "c1",
+          "interpretation": "仕組みの基本となる考え",
+          "gloss": "理念",
+          "status": "verified"
+        },
+        {
+          "key": "extra/come up with an idea",
+          "fingerprint": "2bdfdba315f3a5160c89ddfec232f1e2391ae9da43695c30c1a1b4b87a670a48",
+          "core": "c1",
+          "interpretation": "催しの発端となる発想",
+          "gloss": "アイデア",
+          "status": "verified"
+        },
+        {
+          "key": "extra/it is a good idea to",
+          "fingerprint": "adb7fbbd2858054e9c8b1ede1860f405e4e1ff06a66778afdd6c57e349e96324",
+          "core": "c1",
+          "interpretation": "行動を賢明な選択と評価する",
+          "gloss": "〜するとよい",
+          "status": "verified"
+        },
+        {
+          "key": "extra/get the idea",
+          "fingerprint": "e132e6aa1da3853f55d85d5126168d97620e318fd1e507e5cd1fd65953374d11",
+          "core": "c1",
+          "interpretation": "細部を省いて要点をつかむ",
+          "gloss": "趣旨が分かる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/any idea",
+          "fingerprint": "7f8b4c0c148879a7a1e4f010a50404d55a127f5813d03afe3032c0f8e52af9b3",
+          "core": "c1",
+          "interpretation": "予測の手掛かりがあるか尋ねる",
+          "gloss": "見当",
+          "status": "verified"
+        },
+        {
+          "key": "extra/give someone the wrong idea",
+          "fingerprint": "4599cc6a17fef2ba54ca3f854a580302e8e45b935c0c8b9ac5e5372e0899b40f",
+          "core": "c1",
+          "interpretation": "事実とずれた印象を与える",
+          "gloss": "誤解",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:217",
+      "headword": "less",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/less",
+        "https://www.merriam-webster.com/dictionary/less",
+        "https://www.etymonline.com/word/-less"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "基準より少ない",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 lǣssa",
+                "meaning": "より少ない"
+              }
+            ],
+            "meaning": "より少ない"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "何かを欠く",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 -lēas",
+                "meaning": "〜を欠いた"
+              }
+            ],
+            "meaning": "〜を欠いた"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1/1",
+          "fingerprint": "5ade9abf53991f0d80edb85ae30e211132eedd69439d1603dc5cb60c96d7458e",
+          "core": "c1",
+          "interpretation": "必要な量が元より少ない",
+          "gloss": "より少ない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "53ec49cada1805cbcdd894f8b089f305fcaaff104b55ff7df599a0a07a580a7e",
+          "core": "c1",
+          "interpretation": "格が劣る人ではないと強調",
+          "gloss": "ほかならぬ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3a/1",
+          "fingerprint": "92ea334aae089e5e20f38a9d205fe003bf9afda561dfcd1e25a38a80e567c47d",
+          "core": "c1",
+          "interpretation": "強さが前より下回る",
+          "gloss": "より弱い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3b/1",
+          "fingerprint": "90f51508fb4244785a0bae940464db12d360e3c4b43f1393d7955c60a13803c8",
+          "core": "c1",
+          "interpretation": "消費する量が少なくなる",
+          "gloss": "より少量の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/—/1",
+          "fingerprint": "79116d3ccd09d6e29de3123467367b36c2103af9b89dccb7be02daf02084a3c8",
+          "core": "c1",
+          "interpretation": "頻度が以前より下がる",
+          "gloss": "頻繁には〜ない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/1/1",
+          "fingerprint": "b22e27cdc93536e25615c7899a0a706a3a78ff1125dbcb7b56e9a07056cbacc6",
+          "core": "c1",
+          "interpretation": "比較相手より食べる量が少ない",
+          "gloss": "より少ない量",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/2/1",
+          "fingerprint": "58b574116c38e1a8d0d1c16d8fda7e11d40f3530ef584baf367ea41ec980552d",
+          "core": "c1",
+          "interpretation": "理由の重さがそこまで届かない",
+          "gloss": "もっと軽いこと",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/preposition/—/1",
+          "fingerprint": "07963d652807ad9c3b63c44f2d82833d143b53246807e7d6d48c3726700ec67b",
+          "core": "c1",
+          "interpretation": "金額から一部を取り去る",
+          "gloss": "〜を差し引いて",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/adjective suffix/1/1",
+          "fingerprint": "a84e37c148b48043009637f1a8b1f0bf6b388e7d717928ce71bf6f96d137f379",
+          "core": "c2",
+          "interpretation": "眠りを欠いた夜",
+          "gloss": "眠れない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/adjective suffix/2/1",
+          "fingerprint": "21bc13c80ca92042f28312acd09f7b848fd61c7485d0bdaff65a11220d41cbab",
+          "core": "c2",
+          "interpretation": "時がたっても消滅しない",
+          "gloss": "不滅の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/less ... than",
+          "fingerprint": "6a93ec877a0c866e3e8298c4b24f940738b549e0ea4b626e45bc4687f4d41d2e",
+          "core": "c1",
+          "interpretation": "傾きの程度が小さい",
+          "gloss": "それほど急でない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/less and less",
+          "fingerprint": "2354b1b802455f5faf26a0b8af2e4dfe3a57515d1b8447de5a4f03bee6f7454a",
+          "core": "c1",
+          "interpretation": "減少が繰り返し進む",
+          "gloss": "ますます少ない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/the less ... the more",
+          "fingerprint": "f9231562798fd0818aaad66bad56a9f729e5bf86faa3e378b3f2551721f44a7f",
+          "core": "c1",
+          "interpretation": "減る度合いと他の変化が連動する",
+          "gloss": "少ないほど",
+          "status": "verified"
+        },
+        {
+          "key": "extra/no less ... than",
+          "fingerprint": "f09a01be3547d00e32d73e8baa01aa0fb57a56f712116554064bc6cbed4dd255",
+          "core": "c1",
+          "interpretation": "劣ることを否定して同等とする",
+          "gloss": "同じくらい",
+          "status": "verified"
+        },
+        {
+          "key": "extra/no less than",
+          "fingerprint": "a50027453ec0cf62fc0036a8cbf738bffa0ac084c9e8d2179c4a5cd91b66304e",
+          "core": "c1",
+          "interpretation": "数量の多さに驚きを込める",
+          "gloss": "〜もの",
+          "status": "verified"
+        },
+        {
+          "key": "extra/not less than",
+          "fingerprint": "aceb5364a964966e8a3fe0eb6b40f52bae2f69b38cb3cc81bcec0d82ded00611",
+          "core": "c1",
+          "interpretation": "下回ってはいけない線を引く",
+          "gloss": "少なくとも",
+          "status": "verified"
+        },
+        {
+          "key": "extra/much less",
+          "fingerprint": "861266d66e5d5a3f14dfaa62fd3092224ef40ff27d72747b9cb79288a05fd6dc",
+          "core": "c1",
+          "interpretation": "難しい方はさらに可能性が低い",
+          "gloss": "まして〜ない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/more or less",
+          "fingerprint": "60ea36d5c2695e4edbaa1363cf588063ada1faa5c07eba9c551aad7769e1b5af",
+          "core": "c1",
+          "interpretation": "多少の増減を許す",
+          "gloss": "ほぼ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/less than + time",
+          "fingerprint": "d2fecd9c8ab2a080db4a8275975fdf7abf28ae485b3bbbe98bb317fc672fcfa1",
+          "core": "c1",
+          "interpretation": "時間が基準に達する前に",
+          "gloss": "〜未満で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/couldn't care less",
+          "fingerprint": "13306071a9dbc41c54d0f4d6a560d7b7a9f53c13d1f52824a12b655d912fa66d",
+          "core": "c1",
+          "interpretation": "これ以上関心を減らせない",
+          "gloss": "どうでもいい",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:218",
+      "headword": "car",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/car",
+        "https://www.merriam-webster.com/dictionary/car"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "人を運ぶ車両",
+          "origin": {
+            "parts": [
+              {
+                "form": "古北仏語 carre",
+                "meaning": "車輪のある乗り物"
+              }
+            ],
+            "meaning": "車輪のある乗り物"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "人が乗り込む箱",
+          "origin": {
+            "parts": [
+              {
+                "form": "古北仏語 carre",
+                "meaning": "車輪のある乗り物"
+              }
+            ],
+            "meaning": "車輪のある乗り物"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "c018cf0c576123f7e05a13667a083e52a701485fe20c473f174a89a29896a1d1",
+          "core": "c1",
+          "interpretation": "列車を構成する一両",
+          "gloss": "車両",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c/1",
+          "fingerprint": "ba72a08821010c69933b7491edc32dae6027d9d6ab4617ff98868d2b71bed245",
+          "core": "c1",
+          "interpretation": "道路を走る乗用の車",
+          "gloss": "自動車",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "6b656d89a05ddf115a6de7ff3a197b775210c8f14ca94ce3af8c604988e126c4",
+          "core": "c2",
+          "interpretation": "人を乗せて上下する部分",
+          "gloss": "かご",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "ea47b3ddbdd294e264dd326883bb332fcba15a6ee35a9654daf4f319c3607be4",
+          "core": "c2",
+          "interpretation": "気球の下で客を運ぶ部分",
+          "gloss": "客室",
+          "status": "verified"
+        },
+        {
+          "key": "extra/by car",
+          "fingerprint": "03860819714a72d9d91cbcb3e257c122fe7eedc4cebc45739bcade5bfb15fc93",
+          "core": "c1",
+          "interpretation": "移動の手段として使う",
+          "gloss": "車で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in someone's car",
+          "fingerprint": "8f94f4c1895257490c100758446411878bf1c049d41e99148432c14bcdc3b177",
+          "core": "c1",
+          "interpretation": "特定の車に乗って移動する",
+          "gloss": "〜の車で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/get in and out of a car",
+          "fingerprint": "423f02cd32bd4cdf145b44378f5d5cfe8c85bcdd71d3274d1fbd8a56963ab8d9",
+          "core": "c1",
+          "interpretation": "車内から外へ出る",
+          "gloss": "車",
+          "status": "verified"
+        },
+        {
+          "key": "extra/park a car",
+          "fingerprint": "b509cac00780ac0f361e24915220d0ab1d947aeff5d6e288d8df3e114f4280f3",
+          "core": "c1",
+          "interpretation": "車を止めて置いておく",
+          "gloss": "車",
+          "status": "verified"
+        },
+        {
+          "key": "extra/used car",
+          "fingerprint": "912a03523857ffd2971844b36ef8ce7ae5bd84b85da22db0f6febc0401171599",
+          "core": "c1",
+          "interpretation": "以前の所有者が使っていた車",
+          "gloss": "中古車",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

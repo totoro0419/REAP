@@ -1,0 +1,637 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:2151",
+      "headword": "latitude",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/latitude",
+        "https://www.merriam-webster.com/dictionary/latitude"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "南北の位置を示す幅",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 latus",
+                "meaning": "広い"
+              },
+              {
+                "form": "-tudo",
+                "meaning": "性質"
+              }
+            ],
+            "meaning": "広がり、幅"
+          },
+          "bridge": "地球上では赤道から南北への隔たりを角度で示す。"
+        },
+        {
+          "id": "c2",
+          "image": "許される幅",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 latitudo",
+                "meaning": "幅"
+              }
+            ],
+            "meaning": "広がり"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "877d999ae0272a8fc312b4e9755e4bfbb04b7bb317e9a636d9ff35e97771aecc",
+          "core": "c1",
+          "interpretation": "赤道から南北に何度離れたか",
+          "gloss": "緯度",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "11b4f00618cdc0600f35a65d5ba97294056f9b289e028e24ba78b3d711f065a8",
+          "core": "c1",
+          "interpretation": "南北の位置が近い地域の帯",
+          "gloss": "緯度帯",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "f5350e0a76b760f88a84c5b9ed2f8771e5c97e1a6952759f8febc70166609e48",
+          "core": "c2",
+          "interpretation": "自分で判断を変えられる範囲",
+          "gloss": "裁量",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "c4988dc3895d97eaff4e57c530d2584bed2b3fd4214e1ddc11767f763464aba3",
+          "core": "c2",
+          "interpretation": "いくつもの読み方が成り立つ余地",
+          "gloss": "解釈の幅",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/1",
+          "fingerprint": "29038c17524ec43a4daae84b4d4ec74bf2d3a6e63914a7de671628732a2c6da7",
+          "core": "c2",
+          "interpretation": "適正に写る光量の許容範囲",
+          "gloss": "露光許容度",
+          "status": "verified"
+        },
+        {
+          "key": "extra/latitude and longitude",
+          "fingerprint": "a576a3b7fe628ae2a162298984964306f6bdd52fbbcdbdc6bb394d232d77dcb9",
+          "core": "c1",
+          "interpretation": "経度と対で南北の位置を定める値",
+          "gloss": "緯度",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:2152",
+      "headword": "odor",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/odor",
+        "https://www.merriam-webster.com/dictionary/odor"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "漂って感じるもの",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 odor",
+                "meaning": "におい"
+              }
+            ],
+            "meaning": "鼻に感じるもの"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "d6f69da154c27a40e015118983fb635b4f3803e7d71b8bf8d529655a143a06aa",
+          "core": "c1",
+          "interpretation": "花から漂う心地よいにおい",
+          "gloss": "香り",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "7d31b8c1f1ba0c24e151936dd8a753aaca2d43b1c2c4fc1f8c87fe79ec20cafa",
+          "core": "c1",
+          "interpretation": "鼻で感じる普段と異なるにおい",
+          "gloss": "異臭",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "e3c76f3bb1bc24ca06e487e0f9e98eabbcef00095a0bf6951846d35f2003e6c7",
+          "core": "c1",
+          "interpretation": "表に出ない不正を感じさせる気配",
+          "gloss": "疑い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "9453cb87c5256b5ac8d8de10d7f6566c7e91a75e0e3c22d4718f78b6d23c6688",
+          "core": "c1",
+          "interpretation": "周りに残った悪い印象",
+          "gloss": "評判が悪いこと",
+          "status": "verified"
+        },
+        {
+          "key": "extra/a foul odor",
+          "fingerprint": "2f9ebf8ba56f32de1169085fcf20d0dc6885c0ad8fdca9e8b8b5c48d7a089126",
+          "core": "c1",
+          "interpretation": "不快さを伴って漂うにおい",
+          "gloss": "悪臭",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:2153",
+      "headword": "meadow",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/meadow",
+        "https://www.merriam-webster.com/dictionary/meadow"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "草の広がる平地",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 mǣdwe",
+                "meaning": "草の生えた低地"
+              }
+            ],
+            "meaning": "草地"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/—/1",
+          "fingerprint": "6ee5d8a02b03630d1bd3d604f5efbd03037b925dc91bd20d62bf2ed55df43847",
+          "core": "c1",
+          "interpretation": "花や草が一面に育つ開けた土地",
+          "gloss": "草原",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/—.especially/1",
+          "fingerprint": "8d001ab4b628dd64df229252cb1885c31e9bc33a3c69b456bab2548654615a9c",
+          "core": "c1",
+          "interpretation": "川の近くの湿った低い草地",
+          "gloss": "牧草地",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:2154",
+      "headword": "calamity",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/calamity",
+        "https://www.merriam-webster.com/dictionary/calamity"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "大きな災い",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 calamitas",
+                "meaning": "災難、損害"
+              }
+            ],
+            "meaning": "深刻な不幸"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "123b8e5b1935e2f9b103491911984ef11110ff488b328e3a78ab4068f06bbead",
+          "core": "c1",
+          "interpretation": "地域全体に深い被害を与える出来事",
+          "gloss": "大災害",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "45ca95cb35046cbc622dfcb1e42954d69c9fca19a18a240857e208d319710605",
+          "core": "c1",
+          "interpretation": "人々が共に困難に直面する事態",
+          "gloss": "災難",
+          "status": "verified"
+        },
+        {
+          "key": "extra/avert calamity",
+          "fingerprint": "6399d4f74d32ba122a87ac58161530e5312a47d46ee605378454b797a3a6800c",
+          "core": "c1",
+          "interpretation": "事業の存続を脅かす経済的打撃",
+          "gloss": "財政破綻",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:2155",
+      "headword": "precipitation",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/precipitation",
+        "https://www.merriam-webster.com/dictionary/precipitation"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "一気に落ちる",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 prae-",
+                "meaning": "前へ"
+              },
+              {
+                "form": "caput",
+                "meaning": "頭"
+              },
+              {
+                "form": "-ation",
+                "meaning": "作用"
+              }
+            ],
+            "meaning": "頭から落ちること"
+          },
+          "bridge": "落ちる勢いから、先を急ぐ行動や急な変化にも広がる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "cdc343eca04de74b08c56f1cef592eb2de96e5dfc89d4d001210faa61735f69e",
+          "core": "c1",
+          "interpretation": "先を見ずに勢いで進めること",
+          "gloss": "性急さ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "290cdebe2351cdddf1c72333814353c0eae80630f7730f661016b6cc49e57e58",
+          "core": "c1",
+          "interpretation": "出来事が急に起こるよう促すこと",
+          "gloss": "誘発",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2.especially/1",
+          "fingerprint": "77973fd83901da81965ae9794fb950a420d69fbed61788ef7573069b1d0a8abb",
+          "core": "c1",
+          "interpretation": "溶けていた成分が固体として分かれること",
+          "gloss": "沈殿",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "b359d03b1dd06f3c35548cfe8cb55f9b04c3d8d365649fdf473595d841a97bf2",
+          "core": "c1",
+          "interpretation": "大気から落ちる雨や雪",
+          "gloss": "降水",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a.also/1",
+          "fingerprint": "0bacdaa652b2236a71164ea27ba3adf3d7340a8556c646ef147f15d74d2163a9",
+          "core": "c1",
+          "interpretation": "一定期間に降った水の総量",
+          "gloss": "降水量",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/1",
+          "fingerprint": "3fd1822b4be63459716b3365c0f946f1167d0a40106d0adc96f1f0c9a9e98ea9",
+          "core": "c1",
+          "interpretation": "液体から分かれて下にたまった物",
+          "gloss": "沈殿物",
+          "status": "verified"
+        },
+        {
+          "key": "extra/chance of precipitation",
+          "fingerprint": "0652656b2527ad48fad7d364e30eba4141334b27e0aab8f4b4bb12b54c346b79",
+          "core": "c1",
+          "interpretation": "空から雨や雪が降る可能性",
+          "gloss": "降水確率",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:2156",
+      "headword": "meteor",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/meteor",
+        "https://www.merriam-webster.com/dictionary/meteor"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "空を走る光",
+          "origin": {
+            "parts": [
+              {
+                "form": "ギリシャ語 meteōros",
+                "meaning": "空高くにある"
+              }
+            ],
+            "meaning": "上空の現象"
+          },
+          "bridge": "ここでは大気に飛び込んだ粒子が生む光に注目する。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "0e5ce0375ce1bde2ebafc78103516d732b08d1ef5b229747186b2e77bfd00a60",
+          "core": "c1",
+          "interpretation": "空を光らせながら燃える小さな物体",
+          "gloss": "流星のもとの粒子",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "72e5a06044de996f3e480eebdbc811a440d9405cc5b26893f03826e926278143",
+          "core": "c1",
+          "interpretation": "上空を一瞬走る光の筋",
+          "gloss": "流れ星",
+          "status": "verified"
+        },
+        {
+          "key": "extra/meteor shower",
+          "fingerprint": "210daaa9d0609e2c7deb25d3c29421bb54e58446a4d84ee1a965ddfe3028e419",
+          "core": "c1",
+          "interpretation": "同じ時期に数多く現れる流星",
+          "gloss": "流星群",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:2157",
+      "headword": "asteroid",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/asteroid",
+        "https://www.merriam-webster.com/dictionary/asteroid"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "星に似たもの",
+          "origin": {
+            "parts": [
+              {
+                "form": "ギリシャ語 astēr",
+                "meaning": "星"
+              },
+              {
+                "form": "-oid",
+                "meaning": "似た形"
+              }
+            ],
+            "meaning": "星のような姿"
+          },
+          "bridge": "望遠鏡で星のような点に見えた小天体の名にもなった。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "b121ba4d07323338c8955c9a76a7495d139048fc010e19d3746cc79999482aa8",
+          "core": "c1",
+          "interpretation": "太陽を回る小さな岩石質の天体",
+          "gloss": "小惑星",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1/1",
+          "fingerprint": "2e200f5412685ee85dc3c44fdafa3fd1796afb2f9563c5a64691992bcf51a826",
+          "core": "c1",
+          "interpretation": "中心から腕が伸びて星に似た",
+          "gloss": "星形の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/asteroid belt",
+          "fingerprint": "b68a02f2687ba8f83f9ab538a55146be7e1532b08fabbef79e2937e68ea20c18",
+          "core": "c1",
+          "interpretation": "小惑星が多く集まる軌道の帯",
+          "gloss": "小惑星帯",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:2158",
+      "headword": "eclipse",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/eclipse",
+        "https://www.merriam-webster.com/dictionary/eclipse"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "光を隠す",
+          "origin": {
+            "parts": [
+              {
+                "form": "ギリシャ語 ek-",
+                "meaning": "外へ"
+              },
+              {
+                "form": "leipein",
+                "meaning": "残す、去る"
+              }
+            ],
+            "meaning": "姿を消すこと"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "0959b03d04fbe61b54b0bc3827ad204d3e7c855da7e7a92ef01c320e3eb2c9a5",
+          "core": "c1",
+          "interpretation": "月が太陽の光を遮る現象",
+          "gloss": "日食",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "280e0774f9f254b9fbda25751e39a44e7e17ad1adeddd4bae404c1a9a4253d6c",
+          "core": "c1",
+          "interpretation": "地球の影で月が暗くなる現象",
+          "gloss": "月食",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "d67ebd08fa8dc2979fa699e16fdc88f3b664b91f8bdcfb1330f07f2f443c3857",
+          "core": "c1",
+          "interpretation": "新しいものの陰で人気を失うこと",
+          "gloss": "衰退",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2.also/1",
+          "fingerprint": "ec7ba983a584373fa5cfcce6eb61db82411c7342bb1ac2216bb4c9786077095a",
+          "core": "c1",
+          "interpretation": "長く人の注目が当たらない状態",
+          "gloss": "不遇",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/a/1",
+          "fingerprint": "1bdf29869568506ef550fe88fe59de1f75128d828047a0cecfc2977058eb6f36",
+          "core": "c1",
+          "interpretation": "間に入って光を遮る",
+          "gloss": "覆い隠す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/b/1",
+          "fingerprint": "63e312c695f4095bb562d359630156b9750070c6dc3cc12a7f2031f3421fb518",
+          "core": "c1",
+          "interpretation": "別の話題に注目を奪わせる",
+          "gloss": "かすませる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/c/1",
+          "fingerprint": "1e39299b721c00aeadd7fe09eba418779a068cbf2e3457155e4f78ff014c076b",
+          "core": "c1",
+          "interpretation": "以前の実績がかすむほど超える",
+          "gloss": "上回る",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:2159",
+      "headword": "glacier",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/glacier",
+        "https://www.merriam-webster.com/dictionary/glacier"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "ゆっくり流れる氷",
+          "origin": {
+            "parts": [
+              {
+                "form": "フランス語 glace",
+                "meaning": "氷"
+              },
+              {
+                "form": "-ier",
+                "meaning": "関連するもの"
+              }
+            ],
+            "meaning": "山地などの大きな氷の塊"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/—/1",
+          "fingerprint": "da8cd5da73326d0d3e3f13a21aa85bc5724bc9f5ebe0ebfb87a7e649f814a4f6",
+          "core": "c1",
+          "interpretation": "自らの重みで陸上を動く氷の塊",
+          "gloss": "氷河",
+          "status": "verified"
+        },
+        {
+          "key": "extra/a retreating glacier",
+          "fingerprint": "eb68c241e33d0a088b4d6bde3dfbdf2db63183899e2f296baf8a965ce8c3d8d9",
+          "core": "c1",
+          "interpretation": "先端が後ろへ下がりつつある氷の流れ",
+          "gloss": "後退する氷河",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:2160",
+      "headword": "peninsula",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/peninsula",
+        "https://www.merriam-webster.com/dictionary/peninsula"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "ほとんど島の陸地",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 paene",
+                "meaning": "ほとんど"
+              },
+              {
+                "form": "insula",
+                "meaning": "島"
+              }
+            ],
+            "meaning": "ほぼ島"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/—/1",
+          "fingerprint": "6c73e3a50882dadd88833316d0af4317511357c3cf64c8d471cf83fe611208ff",
+          "core": "c1",
+          "interpretation": "本土とのつながりだけを残す陸地",
+          "gloss": "半島",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/—.also/1",
+          "fingerprint": "7c28d956f18ef51e49f248ffe46dd494975b2aae409730ad7ac7a021acc65ca7",
+          "core": "c1",
+          "interpretation": "水に囲まれて突き出す陸地",
+          "gloss": "半島",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

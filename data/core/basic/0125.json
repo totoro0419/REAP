@@ -1,0 +1,812 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:125",
+      "headword": "something",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/something",
+        "https://www.merriam-webster.com/dictionary/something"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "何かがある",
+          "origin": {
+            "parts": [
+              {
+                "form": "some",
+                "meaning": "ある"
+              },
+              {
+                "form": "thing",
+                "meaning": "もの"
+              }
+            ],
+            "meaning": "特定しないあるもの"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/pronoun/1a/1",
+          "fingerprint": "49b8303692a6047228b42e64b430dcfae3949084b0679e0f06f0e85c2704befa",
+          "core": "c1",
+          "interpretation": "正体を知らず存在だけを捉える",
+          "gloss": "何か",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/pronoun/1b/1",
+          "fingerprint": "e8f93ee1a1fa460c12bdcd91d6e86d08739b23cd28384ae426470b69355485a1",
+          "core": "c1",
+          "interpretation": "十の位だけを決め、一の位をぼかす",
+          "gloss": "～代の人",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/pronoun/2/1",
+          "fingerprint": "50243185571fc26b9c68a0ad80a24302645946c5d0ed886ae34b66040c57c013",
+          "core": "c1",
+          "interpretation": "名をつけずとも価値が認められる",
+          "gloss": "大したもの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/pronoun/3/1",
+          "fingerprint": "734ce298fb48c482f5a3923b21a48007e94ee3818f08910f68eb8b17d2a8a7e8",
+          "core": "c1",
+          "interpretation": "断定を避けつつその性質を認める",
+          "gloss": "ちょっとした",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/1/1",
+          "fingerprint": "c494d5c99130a3f7ec94b4f68b2b0b93ff7dc370ca970155f2e5bd4b3e0ecf6f",
+          "core": "c1",
+          "interpretation": "どこか似た点がある",
+          "gloss": "いくらか",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/2/1",
+          "fingerprint": "22c17e53055b76f8cf85054ce1476319b23d6581280e73a488540139ecf2f683",
+          "core": "c1",
+          "interpretation": "程度をぼかす形で強く言う",
+          "gloss": "ひどく",
+          "status": "verified"
+        },
+        {
+          "key": "extra/something + adjective",
+          "fingerprint": "2bc8e6804aa5edc14e669516b9845b47d5cf30487d8ff6cb43d4c7040d0958f0",
+          "core": "c1",
+          "interpretation": "違うという条件だけで選ぶ",
+          "gloss": "何か別のもの",
+          "status": "verified"
+        },
+        {
+          "key": "extra/something to do",
+          "fingerprint": "fee5da850df14d8bc393c38f16074f7398af1c684609f36c7f4a22a5d4955c0f",
+          "core": "c1",
+          "interpretation": "使い道だけを指定して探す",
+          "gloss": "何か書く道具",
+          "status": "verified"
+        },
+        {
+          "key": "extra/something else",
+          "fingerprint": "93173c66957c3b1172cb8acae930e065a71cc9bff9ce65bbeb0199ec12511715",
+          "core": "c1",
+          "interpretation": "すでに挙がった以外のものを探る",
+          "gloss": "ほかに何か",
+          "status": "verified"
+        },
+        {
+          "key": "extra/something is wrong with",
+          "fingerprint": "10a54ed084e47b5d3fada16f81a31461b66bf0304d69438e2ab777d246e08f65",
+          "core": "c1",
+          "interpretation": "不具合の箇所までは絞らない",
+          "gloss": "どこか",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have something to do with",
+          "fingerprint": "5b8c2b2f31bb907b84d840d4a872b2ca78181dbe50453bee3852d4c9f57dad4d",
+          "core": "c1",
+          "interpretation": "関係の中身を限らず結びつきを認める",
+          "gloss": "何らかの関係",
+          "status": "verified"
+        },
+        {
+          "key": "extra/or something",
+          "fingerprint": "eca7fcaab26275100e70ba99e7fad6ef6385aa5c5b39af2d77c15ee0386410d2",
+          "core": "c1",
+          "interpretation": "例に挙げたもの以外にも幅を残す",
+          "gloss": "か何か",
+          "status": "verified"
+        },
+        {
+          "key": "extra/something like + number",
+          "fingerprint": "1c372e0904ba5cc99f29f9bb34bd71ce8c79e89a1609a4e16e3eecfde7927347",
+          "core": "c1",
+          "interpretation": "近い数を挙げて正確な値をぼかす",
+          "gloss": "およそ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/there is something about",
+          "fingerprint": "d87ec3106b65f212314d6d3ddcff35b7ec6bddafc796c3670596972c268f7c24",
+          "core": "c1",
+          "interpretation": "具体的には言えない特徴を感じ取る",
+          "gloss": "どこか",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:126",
+      "headword": "put",
+      "status": "verified",
+      "sources": [
+        "https://www.ahdictionary.com/word/search.html?q=put",
+        "https://www.merriam-webster.com/dictionary/put"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "ある所や状態に置く",
+          "origin": {
+            "parts": [
+              {
+                "form": "中英語 putten",
+                "meaning": "押す、置く"
+              }
+            ],
+            "meaning": "押しやる、置く"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "押し出す",
+          "origin": {
+            "parts": [
+              {
+                "form": "中英語 putten",
+                "meaning": "押す、置く"
+              }
+            ],
+            "meaning": "押しやる"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "6ceffba55cc7acdaf3908f20361dbf3aa77056aefe14a46b120487faa79dde00",
+          "core": "c1",
+          "interpretation": "容器の内側を置き場所にする",
+          "gloss": "入れる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "2d1bf31fd654b67306d26a2d46d220a2f966bb9ccdf176c238f9b9c3b8672ec6",
+          "core": "c1",
+          "interpretation": "体の一部を外側へ移す",
+          "gloss": "出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1c(1)/1",
+          "fingerprint": "4683cc2d38b466519b31ab9ff13a86f1785b227c662d1265ef630fcecd1f659f",
+          "core": "c2",
+          "interpretation": "押し進めて反対側まで通す",
+          "gloss": "打ち通す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1c(2)/1",
+          "fingerprint": "993a31566f9453a91d27b9371fca019656cdbb7b00590ef04edaf9c7d6cfed68",
+          "core": "c2",
+          "interpretation": "手元から力いっぱい押し出す",
+          "gloss": "砲丸を投げる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1d/1",
+          "fingerprint": "4a77c894e78bab7b84276854e3b5ee3d50f064f68c82fb42b6c36e471a1488ad",
+          "core": "c1",
+          "interpretation": "人を特定の気分に導く",
+          "gloss": "～な気分にする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1e/1",
+          "fingerprint": "a33023556b718466117d991c726423ea13c6744e784dc52a1e136cdcff4fea2f",
+          "core": "c1",
+          "interpretation": "食事の決まりに従う状態にする",
+          "gloss": "特別食にする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "e173cec7a94afa5175370f32f123d1638706ec7e8c166301075ceb7849031329",
+          "core": "c1",
+          "interpretation": "throughで負担のある経験を通らせる",
+          "gloss": "～を経験させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "add702bdf25ce0cb2e1cd4d016d2c24ec5bb51c422453c9a1744563ffee63aad",
+          "core": "c1",
+          "interpretation": "数が超えられない線を引く",
+          "gloss": "上限を設ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3a/1",
+          "fingerprint": "2f2dfa4479b6158e81e813ed7a0f511b80136d8971b8d13c42fd3c2e892d2d61",
+          "core": "c1",
+          "interpretation": "判断する相手の前に案を置く",
+          "gloss": "提出する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3b/1",
+          "fingerprint": "f19153810fd581cb1c0831150ad3486005952a9f2dce83f84649ef0c1706c0d5",
+          "core": "c1",
+          "interpretation": "議案を決定の手続きに移す",
+          "gloss": "採決にかける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4a(1)/1",
+          "fingerprint": "04db5b72204beae84b93cd923841ea3ae64f7c26a299f48c2d9fe2f54048eadb",
+          "core": "c1",
+          "interpretation": "数字を図という形に収める",
+          "gloss": "図にまとめる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4a(2)/1",
+          "fingerprint": "154da82d1ce0bbb5c007f86e6754569ce3eee13022dd4e527ac7046344cc8fb3",
+          "core": "c1",
+          "interpretation": "内容を別の言葉の形に移す",
+          "gloss": "言い換える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4a(3)/1",
+          "fingerprint": "767e6c9504a6c6ecdc30709f30e698c78d61fe0b8abf1fe8e5cf56610758f8f4",
+          "core": "c1",
+          "interpretation": "言葉を旋律の上に載せる",
+          "gloss": "曲をつける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4b/1",
+          "fingerprint": "84d45be484332f3a2717a3afd1ec8a893b82dda36e6075e5de6ca81d8c14fece",
+          "core": "c1",
+          "interpretation": "考えを言葉の形にする",
+          "gloss": "言い表す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5a/1",
+          "fingerprint": "0eff3bd575776f8d214efc4c445185b4ee7baae9426899eb56c3b066bf18aa7f",
+          "core": "c1",
+          "interpretation": "持てる力を一つの対象に注ぐ",
+          "gloss": "全力を注ぐ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5b/1",
+          "fingerprint": "68f6941a5e4cc27d4bb8d4d0e8c5081ff4a505843135346afd257cf9db7383d4",
+          "core": "c1",
+          "interpretation": "意識を課題に向けて据える",
+          "gloss": "本気で取り組む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5c/1",
+          "fingerprint": "7e43acc2bfe00c4842d41c63aa4c8e74c828286f83e4957faa010415c081f0a6",
+          "core": "c1",
+          "interpretation": "人を責任ある立場に置く",
+          "gloss": "担当させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5d/1",
+          "fingerprint": "23489a658a64d703e57f42ee72914ba8b2a11d6ac82b1cd3fcd90583ece7970e",
+          "core": "c1",
+          "interpretation": "一連の動きを順に経験させる",
+          "gloss": "動作をさせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5e/1",
+          "fingerprint": "150616d7e9be48f02c6cbb5cbff935fd44159d4f274651e4e189d505df113fd7",
+          "core": "c1",
+          "interpretation": "集団を一気に混乱状態に移す",
+          "gloss": "パニックに陥れる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6a/1",
+          "fingerprint": "d249a854467666679589d853a86d3380d8cdcc1496cadd4028355eb3637e8f9a",
+          "core": "c1",
+          "interpretation": "信頼の置き所をそこに定める",
+          "gloss": "信頼を寄せる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6b/1",
+          "fingerprint": "f4912b8603aa0558676f6105122c510d20ba8729ac3bcf39a83505445db28665",
+          "core": "c1",
+          "interpretation": "資金の行き先を事業に定める",
+          "gloss": "投じる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/7a/1",
+          "fingerprint": "b1f7fc3360409577ab5c8fb56e300dd649f188f4127328b497459b3274bbecef",
+          "core": "c1",
+          "interpretation": "数量を尺度上の一点に置く",
+          "gloss": "見積もる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/7b/1",
+          "fingerprint": "c59cf5541cd2bd6fff01f699274032a7506e7b7057f491a1aa65e67a5050618c",
+          "core": "c1",
+          "interpretation": "評価の尺度で高い位置を与える",
+          "gloss": "重んじる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/7c/1",
+          "fingerprint": "141c390812ac933a38bf67e603a69ab7938effb29a2140ebfe8db46da2e65d3c",
+          "core": "c1",
+          "interpretation": "責任を一人の上に載せる",
+          "gloss": "せいにする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/8/1",
+          "fingerprint": "923b11d604fe4110bee9a88dd74aab253020181cdc568063b85993c4f414fb98",
+          "core": "c1",
+          "interpretation": "勝敗にお金を託す",
+          "gloss": "賭ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "489082116209c4e92abc33f4ffdbfe251280a1d34d0922ee9f2b7a9219427374",
+          "core": "c2",
+          "interpretation": "今いる場所から前へ進み出る",
+          "gloss": "出発する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1.especially/1",
+          "fingerprint": "e4ff80792b44e3cbc61b96038c5c287e1c8310a951fe12f05a5ee15b08ff4591",
+          "core": "c2",
+          "interpretation": "出発点を離れ目的地へ進む",
+          "gloss": "急いで向かう",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "ee99c91dc48bea01f1ccae56159700a44e2353ff46a5ef49ace032f47642505f",
+          "core": "c2",
+          "interpretation": "岸を離れて海へ繰り出す",
+          "gloss": "出航する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "91b32516467cdb89f3fc36fcae591b79a534c06561a4a12ac125e25595bbe158",
+          "core": "c2",
+          "interpretation": "押し出す動きで行う投げ方",
+          "gloss": "押し出し投げ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/2",
+          "fingerprint": "8a8976623665b58ca9c110f9ecb76b776ddf9a828f43429fb22450885deaecdb",
+          "core": "c2",
+          "interpretation": "砲丸を押し出す一回の動作",
+          "gloss": "一投",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/—/1",
+          "fingerprint": "5a12b2cd138e2a74dd148985fff193d061295e5c6cb20fd36724cd8a6a8b0a03",
+          "core": "c1",
+          "interpretation": "置かれた場所から動かずにいる",
+          "gloss": "その場にいる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/put on clothing",
+          "fingerprint": "8e95721ef44d1f49a8da69ae40fd15d2a9aab266527db675aa2b94b4a60cda8e",
+          "core": "c1",
+          "interpretation": "衣類を身についた状態にする",
+          "gloss": "着る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/put on a show",
+          "fingerprint": "ceb48cd388c61c80c14a8895e8bb4f813f2b1162b2b434ee68566700974af774",
+          "core": "c1",
+          "interpretation": "観客の前で出し物を始める",
+          "gloss": "上演する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/put on music",
+          "fingerprint": "65c61498d602c359bdeb56a5f54b24224576ce65dafb55199fbb62953d4e31a2",
+          "core": "c1",
+          "interpretation": "音楽を流れる状態にする",
+          "gloss": "かける",
+          "status": "verified"
+        },
+        {
+          "key": "extra/put off doing",
+          "fingerprint": "8f74be45f2801f3286c93fc8549ea91a1cacdfad0c7eee13d7bc58f1ac6197ec",
+          "core": "c1",
+          "interpretation": "実行の時を今から遠ざける",
+          "gloss": "先延ばしにする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/put someone off",
+          "fingerprint": "ece6b884d1db0def1644f60229d93bcb856720cf3e1d562965ff2b376474f4c2",
+          "core": "c1",
+          "interpretation": "対象から気持ちを遠ざける",
+          "gloss": "気をそぐ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/put away",
+          "fingerprint": "1fda64fd514c9c7c053d0382b632957da498766aa452ab657e8ff197924966ce",
+          "core": "c1",
+          "interpretation": "使う場から収納場所へ移す",
+          "gloss": "片付ける",
+          "status": "verified"
+        },
+        {
+          "key": "extra/put aside",
+          "fingerprint": "39718cfa874eea4e25f3fcbc51af144c6b7b5471949c0b801269031450f731ef",
+          "core": "c1",
+          "interpretation": "今使う分と分けて脇に置く",
+          "gloss": "取っておく",
+          "status": "verified"
+        },
+        {
+          "key": "extra/put aside differences",
+          "fingerprint": "e1366b78770c544d9ebadac87df1a1e07ec0c9a692b9e21832f7c89bd184d066",
+          "core": "c1",
+          "interpretation": "争点を当面の議論から外す",
+          "gloss": "棚上げする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/put down",
+          "fingerprint": "bf204b2dba13983f96330e89e8aced40d54b6666ca15fa871687a3ca2f54cbd2",
+          "core": "c1",
+          "interpretation": "読んでいる本を手から下ろす",
+          "gloss": "読むのをやめる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/put someone down",
+          "fingerprint": "3c9aa54a176191dca8aa976fbfbd65595e91f083f0716c74c531ad015705d71e",
+          "core": "c1",
+          "interpretation": "言葉で相手を低い位置に置く",
+          "gloss": "けなす",
+          "status": "verified"
+        },
+        {
+          "key": "extra/put down to",
+          "fingerprint": "7529030ee4e5e13491e38ad13a91ca173e018875603ffee7cc5c405c929ea08e",
+          "core": "c1",
+          "interpretation": "ある原因に結びつけて判断する",
+          "gloss": "～のせいと考える",
+          "status": "verified"
+        },
+        {
+          "key": "extra/put up",
+          "fingerprint": "39f35936eea72a4ec36d116efb842e4b4eae158be0d5541762b4360a83ebe8ea",
+          "core": "c1",
+          "interpretation": "平らなものを立った状態にする",
+          "gloss": "張る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/put someone up",
+          "fingerprint": "f38107561052833ec943791662f52743f94b49002461e34114df1a2747d45ed8",
+          "core": "c1",
+          "interpretation": "人に泊まる場所を用意する",
+          "gloss": "泊める",
+          "status": "verified"
+        },
+        {
+          "key": "extra/put up with",
+          "fingerprint": "8771e0a55fdd57427d0761fdb929c22a477c4228a51cbc7cd9be1cbd88de30ab",
+          "core": "c1",
+          "interpretation": "不快なものを受け入れてやり過ごす",
+          "gloss": "我慢する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/put out",
+          "fingerprint": "4e141de65a83230437d6b33a8312146a740f46f78ad92b10179decc4045f3e85",
+          "core": "c1",
+          "interpretation": "火が燃えていない状態にする",
+          "gloss": "消す",
+          "status": "verified"
+        },
+        {
+          "key": "extra/put out a statement",
+          "fingerprint": "4180aa14d5d60307a04c19d16cecf220b38d0d221aa595ca7a172a41b09a8b56",
+          "core": "c1",
+          "interpretation": "内部で決めた内容を外に出す",
+          "gloss": "発表する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be put out",
+          "fingerprint": "0f7ef4939522f168ea2f4b5617cccc4a9ec35c4fb38d2157d54aae3b06fe036b",
+          "core": "c1",
+          "interpretation": "思いどおりにいかず不快になる",
+          "gloss": "気を悪くする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/put back",
+          "fingerprint": "7b26533ffc21489ed5f8004d4468a9f8d3710d23d8639b10c02d6742d442118c",
+          "core": "c1",
+          "interpretation": "前にあった位置に置き直す",
+          "gloss": "戻す",
+          "status": "verified"
+        },
+        {
+          "key": "extra/put together",
+          "fingerprint": "04141fb15b4c61db157580c92914c5b82b2b061d375e655eea4c65141562d326",
+          "core": "c1",
+          "interpretation": "別々の項目を一つに集める",
+          "gloss": "まとめる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/put forward",
+          "fingerprint": "848451ccabd8fc39f1d74e61be313e68aa310ef16f075cd6822c8edbb0301909",
+          "core": "c1",
+          "interpretation": "検討してもらう案を前に出す",
+          "gloss": "提案する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/put forth",
+          "fingerprint": "4bd5db63f7e91cfa119c8c473206e3cde71259beab24895b0161480c1ec3ae7c",
+          "core": "c2",
+          "interpretation": "内側から芽を外に伸ばす",
+          "gloss": "葉を出す",
+          "status": "verified"
+        },
+        {
+          "key": "extra/put in",
+          "fingerprint": "c51c19eb4d9a4c64f719ec693ad2020460ee44e77a81cc709a3587c22bdf3c33",
+          "core": "c1",
+          "interpretation": "正式な手続きに要望を載せる",
+          "gloss": "申請する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/put in time",
+          "fingerprint": "490057be5b8b1139a28c5982494393e576629559ac278d1d1630d69e298ec352",
+          "core": "c1",
+          "interpretation": "活動に時間を注ぎ込む",
+          "gloss": "時間を費やす",
+          "status": "verified"
+        },
+        {
+          "key": "extra/put through to",
+          "fingerprint": "02ef0243d97052dcdf337da61a5de6631b7e4d93519e77ec6379bbbb09733398",
+          "core": "c1",
+          "interpretation": "通話を相手まで通す",
+          "gloss": "電話をつなぐ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/put across",
+          "fingerprint": "ee944cc784c083dd8173b818b38e03a43800b79eff2f7351cd3bf3f4089bb6ac",
+          "core": "c1",
+          "interpretation": "考えを相手の側まで届かせる",
+          "gloss": "伝える",
+          "status": "verified"
+        },
+        {
+          "key": "extra/put into practice",
+          "fingerprint": "a25d23c53eb8e0ae84f144b8b35cd3c67bfd533b1e9c9eb7a5c6209df4aed61c",
+          "core": "c1",
+          "interpretation": "知識を行動に移す",
+          "gloss": "実践する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/put an end to",
+          "fingerprint": "457550573957acfc832ba29089927ba0e9de4d881b1fdf901e586791a6a300c1",
+          "core": "c1",
+          "interpretation": "続く状態に終点を設ける",
+          "gloss": "終止符を打つ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/put pressure on",
+          "fingerprint": "e9f9c1f9181a5f3bf7e06b5836ed59896d925a368abcbbec5dda75672ba31fe2",
+          "core": "c1",
+          "interpretation": "相手に決断を促す力をかける",
+          "gloss": "圧力をかける",
+          "status": "verified"
+        },
+        {
+          "key": "extra/put it mildly",
+          "fingerprint": "a3e9bf230315ae4293309a616e683de335fa7d1d5942e8128add8025a12c041c",
+          "core": "c1",
+          "interpretation": "言葉の強さを抑えて表現する",
+          "gloss": "控えめに言う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/put one's finger on",
+          "fingerprint": "7b86ef5601102bb85b212230161e90f831ff088f59405ac848d4fbed3edcc542",
+          "core": "c1",
+          "interpretation": "指で示せるほど正確に捉える",
+          "gloss": "特定する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/put oneself in someone's shoes",
+          "fingerprint": "303be38eb816997fdc660770d24813f6872dd21a4c35ece2dc73595f0422092a",
+          "core": "c1",
+          "interpretation": "自分を相手と同じ立場に置く",
+          "gloss": "身になって考える",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:127",
+      "headword": "another",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/another",
+        "https://www.merriam-webster.com/dictionary/another"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "別の一つ",
+          "origin": {
+            "parts": [
+              {
+                "form": "an",
+                "meaning": "一つの"
+              },
+              {
+                "form": "other",
+                "meaning": "ほかの"
+              }
+            ],
+            "meaning": "ほかの一つ"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1/1",
+          "fingerprint": "7be833ae08197309f7de686535efdf0cf936f5b030df8d2e9adc24878bb4aca3",
+          "core": "c1",
+          "interpretation": "今のものを外し別の候補を選ぶ",
+          "gloss": "別の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "700148921792891d696442f18c909e4483c4c2eb2a48b21914ae60dabc0a74f6",
+          "core": "c1",
+          "interpretation": "今日以外の日に移す",
+          "gloss": "また別の日",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3/1",
+          "fingerprint": "e298561ba3708a93149f14979a2bc34915804830cf62c69491ff91cd98c650b4",
+          "core": "c1",
+          "interpretation": "今ある数に一つ足す",
+          "gloss": "もう一つの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/pronoun/1/1",
+          "fingerprint": "8fe91237843282c11af2efb673cee1507a884bcf1852c82edfc34c1c86f4b903",
+          "core": "c1",
+          "interpretation": "最初のものに続く一つを指す",
+          "gloss": "もう一つ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/pronoun/2/1",
+          "fingerprint": "bff78060624c9419cc52ed6d27362d37390a5c6ab2ca8411b23b4cb2341f8f83",
+          "core": "c1",
+          "interpretation": "先の事柄と区別して切り離す",
+          "gloss": "別問題",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/pronoun/3/1",
+          "fingerprint": "861e24446b1c8fccd348e9128de5acce28e7c0d0c8b19e9eb6f306d9e33cb912",
+          "core": "c1",
+          "interpretation": "いつか一度はと時点に幅を持たせる",
+          "gloss": "いつかは",
+          "status": "verified"
+        },
+        {
+          "key": "extra/another + number + plural",
+          "fingerprint": "84fda055544060a207860e2e8e2908b7272fb381a6b0066aae776789f68fea04",
+          "core": "c1",
+          "interpretation": "日数のまとまりを追加する",
+          "gloss": "さらに",
+          "status": "verified"
+        },
+        {
+          "key": "extra/one another",
+          "fingerprint": "b19cfb50798e34a8702c1497802c0c653fa7e9e6ee4986db75a210c368dea596",
+          "core": "c1",
+          "interpretation": "一人から別の人へと双方に向かう",
+          "gloss": "お互い",
+          "status": "verified"
+        },
+        {
+          "key": "extra/one after another",
+          "fingerprint": "75099e8ec0f6727baf6a54e08f5743c535e2342086701ac6e24dd638b5379cce",
+          "core": "c1",
+          "interpretation": "一つの後に別の一つが続く",
+          "gloss": "次々に",
+          "status": "verified"
+        },
+        {
+          "key": "extra/one ... another ... the other",
+          "fingerprint": "d1c2ec5f7a03ac89497a125e202b66623ccb845d0737b7e07b29b679c26459bc",
+          "core": "c1",
+          "interpretation": "残りの中からさらに一つ選ぶ",
+          "gloss": "別の一つ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/yet another",
+          "fingerprint": "da39a13735f14d6a755c8369179dc01c138f60ebdd97d0604958cebd4921d910",
+          "core": "c1",
+          "interpretation": "同じことがさらに重なると強調する",
+          "gloss": "またしても",
+          "status": "verified"
+        },
+        {
+          "key": "extra/one ... or another",
+          "fingerprint": "05ea72dc0adca64f77af49dc62c147cda8290f6f9de685c169c0bb50cafb470b",
+          "core": "c1",
+          "interpretation": "どの理由かを一つに絞らない",
+          "gloss": "何らかの理由で",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

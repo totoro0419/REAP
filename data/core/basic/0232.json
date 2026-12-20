@@ -1,0 +1,436 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:232",
+      "headword": "although",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/although",
+        "https://www.merriam-webster.com/dictionary/although"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "予想と異なる結果を結ぶ",
+          "origin": {
+            "parts": [
+              {
+                "form": "all",
+                "meaning": "強調"
+              },
+              {
+                "form": "though",
+                "meaning": "〜ではあるが"
+              }
+            ],
+            "meaning": "〜ではあるけれど"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/conjunction/—/1",
+          "fingerprint": "bf73364c43ff4eefb319ada447dd596cab68a6da00a2b17a480c027197f79ca1",
+          "core": "c1",
+          "interpretation": "満員なら聞きにくいとの予想を覆す",
+          "gloss": "〜なのに",
+          "status": "verified"
+        },
+        {
+          "key": "extra/although after main clause",
+          "fingerprint": "41bfbf9112e70280aa154ee60c7a83549fe3e72947410fb86c6cde27d3369d5e",
+          "core": "c1",
+          "interpretation": "好評価に不満な点を付け加える",
+          "gloss": "〜だけれども",
+          "status": "verified"
+        },
+        {
+          "key": "extra/although + adjective",
+          "fingerprint": "b32adaa211a63bfbf84bfc37aed62dedab77895eafc4b42fc584c157da3b7d53",
+          "core": "c1",
+          "interpretation": "緊張と落ち着いた態度を対比する",
+          "gloss": "〜ながらも",
+          "status": "verified"
+        },
+        {
+          "key": "extra/although + past participle",
+          "fingerprint": "b62ab9cd5682e2028aa07c26631c447300cd20675ef7373c100c304d2b5817b9",
+          "core": "c1",
+          "interpretation": "古さに反して今も役立つ",
+          "gloss": "〜にもかかわらず",
+          "status": "verified"
+        },
+        {
+          "key": "extra/although + present participle",
+          "fingerprint": "c611c82635014d2dd633b82476d9544664e82dfd7ce042e770cddff590d4c656",
+          "core": "c1",
+          "interpretation": "多忙でも時間を確保した",
+          "gloss": "〜しながらも",
+          "status": "verified"
+        },
+        {
+          "key": "extra/although + noun phrase",
+          "fingerprint": "6aebaabcffcaca7c4d1de00ab92754888c24ed5e8fd3bb595a7e23403dea5544",
+          "core": "c1",
+          "interpretation": "経験の浅さに反する上達を示す",
+          "gloss": "〜とはいえ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/although ... still",
+          "fingerprint": "dfed25a0309523e49227c56e801db7eff9923136bb779adff8fb8ebbec26a245",
+          "core": "c1",
+          "interpretation": "結末を知っても感情は動く",
+          "gloss": "〜なのに",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:233",
+      "headword": "sure",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/sure",
+        "https://www.merriam-webster.com/dictionary/sure"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "迷いや不安がない",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 sēcūrus",
+                "meaning": "心配がない"
+              }
+            ],
+            "meaning": "心配がない"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "揺るぎなく確か",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 sēcūrus",
+                "meaning": "心配がない"
+              }
+            ],
+            "meaning": "心配がない"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "72fbc6721ec07361d007968fee9d4e20378929ee687fd20349cc5e5ac48b8d5e",
+          "core": "c1",
+          "interpretation": "行動に間違いがないかを問う",
+          "gloss": "確信している",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "d3cb5c55e26c2daeab0e0d2e2c511cb5e7f11a10e85da04ce9955d5d814c0565",
+          "core": "c1",
+          "interpretation": "迷いなく筆を運ぶ",
+          "gloss": "確かな",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "33314427db5daeb9445b43cd0a2d1d2078b84272e1612d27f1f13431013ac3f6",
+          "core": "c2",
+          "interpretation": "疑いを差し挟めない",
+          "gloss": "確実な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3a/1",
+          "fingerprint": "04cda1b8c6fda44bdd825345f571b0f5ace0c9a11ee96a461d4b8ca7737838b8",
+          "core": "c2",
+          "interpretation": "結果が起こることを確実視する",
+          "gloss": "きっと〜する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3b/1",
+          "fingerprint": "eac840cb891a364a70b34ea0efa302c3592caa2d4bd91839eaf2243b17f99f18",
+          "core": "c2",
+          "interpretation": "悪い結果が避けられない",
+          "gloss": "確実な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4/1",
+          "fingerprint": "4f2d5d9a61600a2120c6a1f6a84d5b64cdad4dcb56980735a3328b62cf335cb5",
+          "core": "c1",
+          "interpretation": "実行に抜かりがないよう念を押す",
+          "gloss": "必ず〜する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5/1",
+          "fingerprint": "6f308de052adc3c0a020bc2b3c23204add52ea9c4e82769c58c5259a83eff9dc",
+          "core": "c2",
+          "interpretation": "足を置いてもぐらつかない",
+          "gloss": "安定した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/6/1",
+          "fingerprint": "d7b528a9bc68de25423496a47599a08553d5545d9a775560e9e87d9964fb7e44",
+          "core": "c2",
+          "interpretation": "迷った時にも頼れる",
+          "gloss": "確かな",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/—/1",
+          "fingerprint": "53ecadd64e1bf11f5b2a5acb3b0e328b287851d9812b357ce2d20404f7b0c5e6",
+          "core": "c1",
+          "interpretation": "話し手の実感を強く押し出す",
+          "gloss": "本当に",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be sure of",
+          "fingerprint": "1095f05973d77b058dd118f8c2c6a2aa5a16a9e2aff1af9db40093ba45a62dea",
+          "core": "c1",
+          "interpretation": "特定の点に疑いがない",
+          "gloss": "〜に自信がある",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be sure about",
+          "fingerprint": "8e094160d9c60c4de22ffa843cf2fb91d013e275caa2c3f05614ca5f9f7a8fc0",
+          "core": "c1",
+          "interpretation": "一部分に疑問が残る",
+          "gloss": "確信が持てない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/not sure whether",
+          "fingerprint": "5724c22af37f4e9ad5ede9ae4581b6bec2affc582e60dd9240e167bbab6c0b2c",
+          "core": "c1",
+          "interpretation": "二つの可能性の間で迷う",
+          "gloss": "〜かどうか分からない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/make sure that",
+          "fingerprint": "3cf7e83860894546f7fd94b6dd8315198925b1a2a46ae62519db1d436a78aa75",
+          "core": "c1",
+          "interpretation": "調べて不確かさをなくす",
+          "gloss": "確認する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/make sure of",
+          "fingerprint": "c284edcec59395c3d985363af3fe0510237c90e5479649551c5555f4ded38ff1",
+          "core": "c2",
+          "interpretation": "事前の行動で結果を確実にする",
+          "gloss": "確保する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/for sure",
+          "fingerprint": "2ad181988e9662f7de2beda765305610fe60e03866bfcb5fae6fc5677af3519e",
+          "core": "c1",
+          "interpretation": "疑いが残らないところまで知る",
+          "gloss": "確かに",
+          "status": "verified"
+        },
+        {
+          "key": "extra/sure enough",
+          "fingerprint": "ecb934614e739fa1b2f4c4af8f0640c5d3a9189a00f5a599141b8d5c6495776d",
+          "core": "c2",
+          "interpretation": "見込みと事実が一致する",
+          "gloss": "案の定",
+          "status": "verified"
+        },
+        {
+          "key": "extra/to be sure",
+          "fingerprint": "cc9d8dc81b59b650bf8816b358301403d4cd357aa396712d0c6aac8f5cc8ddfc",
+          "core": "c1",
+          "interpretation": "一点は確かだと認めて譲る",
+          "gloss": "なるほど",
+          "status": "verified"
+        },
+        {
+          "key": "extra/sure as a reply",
+          "fingerprint": "68448bdfc6bafb77b2187eee0a302d8928fbe1f971d781b801cae56eccd79b2a",
+          "core": "c1",
+          "interpretation": "ためらいなく許可を与える",
+          "gloss": "もちろん",
+          "status": "verified"
+        },
+        {
+          "key": "extra/sure of oneself",
+          "fingerprint": "f7585aabb7df5fc8d21d332e6f1b63f97069cc122d0981ac7bd2a9849e0a4126",
+          "core": "c1",
+          "interpretation": "自分の力への信頼が増す",
+          "gloss": "より自信がある",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:234",
+      "headword": "least",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/least",
+        "https://www.merriam-webster.com/dictionary/least"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "尺度の一番下",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 lǣs",
+                "meaning": "より少なく"
+              },
+              {
+                "form": "-est",
+                "meaning": "最上級"
+              }
+            ],
+            "meaning": "最も少ない"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1/1",
+          "fingerprint": "4d87c83b86f82b9f01603d429017ac69cf5459d5b3b4564af3bdf6839291862d",
+          "core": "c1",
+          "interpretation": "重要度が最も低い",
+          "gloss": "最下位の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a/1",
+          "fingerprint": "6b4016c569405a3a3f11a2af67efcccab81c2c35b2c965c4483e32099383a61c",
+          "core": "c1",
+          "interpretation": "歩く量が最小になる",
+          "gloss": "最も少ない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2b/1",
+          "fingerprint": "15bb904210281a9dacfab1560cc300e04a323e984ae195cde0fd2ab3ac416155",
+          "core": "c1",
+          "interpretation": "小ささに着目した種の名",
+          "gloss": "イイズナ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2c/1",
+          "fingerprint": "8d883d61d3ff54568fd77ff3caa29ff4c843d850d5afc2d9139bfb968c6d6446",
+          "core": "c1",
+          "interpretation": "最小限の兆しさえ否定する",
+          "gloss": "ほんのわずかな",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/—/1",
+          "fingerprint": "d20811e85b0d1332f4d9c68373c6d545c63d03dca878aae1b4eddc62c491115f",
+          "core": "c1",
+          "interpretation": "できることの下限を示す",
+          "gloss": "最低限のこと",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/—/1",
+          "fingerprint": "bdf6a3df51604aaa81184f099eb7333626b0f221acfc1ac018c8c33ff6bce85c",
+          "core": "c1",
+          "interpretation": "好きな度合いが一番低い",
+          "gloss": "最も気に入らない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/the least + adjective",
+          "fingerprint": "e4658ff7bca9db0448175efccc2f59db61743b9d9928e8e8dd499c51d989da64",
+          "core": "c1",
+          "interpretation": "値段が一番低い",
+          "gloss": "最も安い",
+          "status": "verified"
+        },
+        {
+          "key": "extra/at least as minimum",
+          "fingerprint": "4f7bab3601226959c85ab14262bf10703b3ee9e113f4d2ecb2eae6c07df00c16",
+          "core": "c1",
+          "interpretation": "時間の下限を決める",
+          "gloss": "少なくとも",
+          "status": "verified"
+        },
+        {
+          "key": "extra/at least as consolation",
+          "fingerprint": "e825776906bb9a6f05d7581d8ea248c3632140e898ed7187b22b41068e1099a9",
+          "core": "c1",
+          "interpretation": "悪い中でも確保できた利点",
+          "gloss": "せめて",
+          "status": "verified"
+        },
+        {
+          "key": "extra/not in the least",
+          "fingerprint": "b328728d2af574be25c1157363425280e52656d1703424d44b137bdef1939c43",
+          "core": "c1",
+          "interpretation": "微小な驚きまで打ち消す",
+          "gloss": "少しも〜ない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/least of all",
+          "fingerprint": "f0514e93f69ef85209c0a5a24b2b12952a96b1f394ddb6a79dd891a68f448047",
+          "core": "c1",
+          "interpretation": "誰よりも予想していなかった人",
+          "gloss": "中でも特に〜ない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/to say the least",
+          "fingerprint": "d438b9c647f7cc1df42fcc0625f55b1b0d2e0b294e50d7d785490ed749513088",
+          "core": "c1",
+          "interpretation": "控えめな表現でもここまで言える",
+          "gloss": "控えめに言っても",
+          "status": "verified"
+        },
+        {
+          "key": "extra/last but not least",
+          "fingerprint": "738046938493a013aea57d1910c3106708e5a6f65ad23a82340e90a675f29bca",
+          "core": "c1",
+          "interpretation": "順序が最後でも重要度は低くない",
+          "gloss": "最後だが同じく重要な",
+          "status": "verified"
+        },
+        {
+          "key": "extra/not least because",
+          "fingerprint": "743a31326e7c2b0108e9e567d12e1b9e516abdeefc61647db012d4f3e7027c40",
+          "core": "c1",
+          "interpretation": "小さくない理由を強調する",
+          "gloss": "とりわけ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/when least expected",
+          "fingerprint": "3571f0edd52c26cc123c1550fe77efd9d54c1b6db2c389a052111928b2562481",
+          "core": "c1",
+          "interpretation": "予想する度合いが最小の時",
+          "gloss": "全く思いがけず",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

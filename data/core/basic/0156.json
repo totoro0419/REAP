@@ -1,0 +1,615 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:156",
+      "headword": "let",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/-let",
+        "https://www.etymonline.com/word/let",
+        "https://www.merriam-webster.com/dictionary/let"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "妨げずに通す",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 lætan",
+                "meaning": "許す、手放す"
+              }
+            ],
+            "meaning": "許す、任せる"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "人に使わせる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 lætan",
+                "meaning": "貸し出す"
+              }
+            ],
+            "meaning": "賃料を取って貸す"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c3",
+          "image": "行く手を阻む",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 lettan",
+                "meaning": "邪魔をする"
+              }
+            ],
+            "meaning": "妨げる"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c4",
+          "image": "小さな仲間を作る",
+          "origin": {
+            "parts": [
+              {
+                "form": "古仏語 -elet",
+                "meaning": "小さいもの"
+              }
+            ],
+            "meaning": "小さいものを表す接尾辞"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "9a728ff152bcadd3bd60cb9c0dffb13c0898ab59afa4bc2a291ac59315e7eb92",
+          "core": "c1",
+          "interpretation": "自分が知ることのできる状態にしてもらう",
+          "gloss": "知らせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "6dc44bb04691847521b90ee3c68ed483cf3384ca6aabded793862bd923c50c27",
+          "core": "c1",
+          "interpretation": "選択を本人に任せる",
+          "gloss": "選ばせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "dc1259e65b4bd98540a1952e3947dfca290ea1a8ffb1e2c0f3144d066c1074ce",
+          "core": "c1",
+          "interpretation": "共に行動することを呼びかける",
+          "gloss": "～しましょう",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2c/1",
+          "fingerprint": "3291ddb996caccb98e6156456ab14ab5f0f4459a50439f9f7fc06397dd8b81c2",
+          "core": "c1",
+          "interpretation": "試してみろと挑戦を受けて立つ",
+          "gloss": "～してみるがいい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "15ae1fb141514d80270877d22657d7759b56d479acf55d280e6eaee2d57dbf44",
+          "core": "c1",
+          "interpretation": "内にある声を外に放つ",
+          "gloss": "声を上げる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4/1",
+          "fingerprint": "739e61f2cc3a613975f790a405f403ecf42eefb01c3d05df40ec7b4a6040820c",
+          "core": "c1",
+          "interpretation": "通行を妨げていた制限を解く",
+          "gloss": "通す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5a/1",
+          "fingerprint": "490a5176051ae5765e0acdb15e9a7474a392814b24e4669890829c05570fd914",
+          "core": "c2",
+          "interpretation": "対価を受けて住む権利を渡す",
+          "gloss": "賃貸する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5b/1",
+          "fingerprint": "265e6e7cb0bbbe6969f5cf2c1c3daf14f394c7a05f04951ccddc208178042618",
+          "core": "c2",
+          "interpretation": "仕事を引き受ける権利を与える",
+          "gloss": "発注する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6/1",
+          "fingerprint": "b591660100c7f229cc92096a9c4b635832a3c643375508ea73046f3173f93028",
+          "core": "c1",
+          "interpretation": "折り返しをほどき下まで伸ばす",
+          "gloss": "裾を出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "76c82b21cd2cecfe97911d98930c03dba75f05ed58d60926cfa1ab8e788f5ac9",
+          "core": "c2",
+          "interpretation": "貸し出しが成立する",
+          "gloss": "借り手がつく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "9215d639b5fb80f17334818315545c4b4c8358691460c0accf01e3b0b213a6a2",
+          "core": "c2",
+          "interpretation": "仕事の引き受け手が決まる",
+          "gloss": "落札される",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "316de78c50f90dfad42ef1330c67e9ca075c5198dc56a976d15fdaa0f11403f9",
+          "core": "c3",
+          "interpretation": "進むのを止めるもの",
+          "gloss": "妨げ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "bf90f553be459caeaf3cd9787c63d9c6fa503b7d0676aa66a45a2c17acc510eb",
+          "core": "c3",
+          "interpretation": "競技の続行が妨げられやり直すこと",
+          "gloss": "レット",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun suffix/1/1",
+          "fingerprint": "96af5ba68eea0afbd4177ab2c00120ffe807b4906e12a7ec493465841afc6bbe",
+          "core": "c4",
+          "interpretation": "流れの規模を小さくする",
+          "gloss": "小川",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun suffix/2/1",
+          "fingerprint": "6d4bee93974439cf863048a6d50583161f61259eb39bc59d47c9e324565092a8",
+          "core": "c4",
+          "interpretation": "足首につける小さな装身具",
+          "gloss": "足飾り",
+          "status": "verified"
+        },
+        {
+          "key": "extra/let's ... shall we",
+          "fingerprint": "9569e29f11bc0d425e03cc8c4742b41cb7dbf67b273294cdd9a5aa32ef281297",
+          "core": "c1",
+          "interpretation": "自分を含む行動を提案する",
+          "gloss": "～しよう",
+          "status": "verified"
+        },
+        {
+          "key": "extra/let's not",
+          "fingerprint": "be20f668addf05354d79ceae91fa7d4e8b7e4de1f0e340aaec9a92252508e3af",
+          "core": "c1",
+          "interpretation": "しない方を一緒に選ぶよう提案する",
+          "gloss": "～しないでおこう",
+          "status": "verified"
+        },
+        {
+          "key": "extra/let me do",
+          "fingerprint": "bbe84e1822941dd4e67a3d66a62b5743e8930ba27536fe933577f98c64c64a0d",
+          "core": "c1",
+          "interpretation": "自分に任せてと申し出る",
+          "gloss": "～しましょう",
+          "status": "verified"
+        },
+        {
+          "key": "extra/let + object + be done",
+          "fingerprint": "0d3758866b09d7e00934ed497c7d005ac144408bfe70a49bb37cd610fb52e7b4",
+          "core": "c1",
+          "interpretation": "受け身の出来事が起きるのを許す",
+          "gloss": "～されるままにする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/let ... slip",
+          "fingerprint": "b1daba2d347671c0dfae7c1adca349c9dab8d6b1b6d3f455dc442d4618c3fb08",
+          "core": "c1",
+          "interpretation": "防げたはずのことをそのまま起こさせる",
+          "gloss": "みすみす逃す",
+          "status": "verified"
+        },
+        {
+          "key": "extra/let alone",
+          "fingerprint": "39cb18fd5e46700d94010e1997a4c6e79e3b63943f0277f987d480b6d88d621b",
+          "core": "c1",
+          "interpretation": "後の話は脇に置いても手前さえ無理だ",
+          "gloss": "まして～は無理だ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/let down",
+          "fingerprint": "83db11d71e9d3c1e57d6de0b890c2a6e06f39cff174533762705dd1566d5b4a6",
+          "core": "c1",
+          "interpretation": "期待に応えず相手を失望させる",
+          "gloss": "がっかりさせる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/let go of",
+          "fingerprint": "39fe0d9ee1485b471972b2865f36e2bf3e26ce7cfd565958075955715ee02047",
+          "core": "c1",
+          "interpretation": "つかんでいた力を解く",
+          "gloss": "手を放す",
+          "status": "verified"
+        },
+        {
+          "key": "extra/let someone go",
+          "fingerprint": "1aa9835cb90beeab88dd94e0ba83b8f92756e9e8b7f8dcaf8739b4da4e889c7c",
+          "core": "c1",
+          "interpretation": "職場に引き留めず雇用を解く",
+          "gloss": "解雇する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/let up",
+          "fingerprint": "a7e3c3b81cd7bc73d09ae4e5e691361709cee0a21008f0f3d94aefa07cbddae8",
+          "core": "c1",
+          "interpretation": "押さえつけるような勢いが緩む",
+          "gloss": "弱まる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/let in on",
+          "fingerprint": "2e6ef3423d229507e734f90c544108360ec182593b3b88a9ec9003ce8b9304a1",
+          "core": "c1",
+          "interpretation": "内輪の情報に触れる側に入れる",
+          "gloss": "秘密を明かす",
+          "status": "verified"
+        },
+        {
+          "key": "extra/let off",
+          "fingerprint": "1f4a5b49958f67c32cc6533a5ccc9ac2e86b4039bf7ba8a97177ec40cbc7fce4",
+          "core": "c1",
+          "interpretation": "軽い処置でそれ以上の罰を免じる",
+          "gloss": "～だけで許す",
+          "status": "verified"
+        },
+        {
+          "key": "extra/let on",
+          "fingerprint": "627a59fce45492f78bd2f096a0fac93880923ce6d5f7cee676171d54303dccbf",
+          "core": "c1",
+          "interpretation": "内に秘めた情報を相手に悟らせる",
+          "gloss": "そぶりを見せる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/let ... be",
+          "fingerprint": "081ae9017ff5573eca751695b3bf21f8d2c6ce4f7cc610c70280e67e933aeda5",
+          "core": "c1",
+          "interpretation": "議論の前提として値を置く",
+          "gloss": "～とする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/to let",
+          "fingerprint": "6b57ba07e2d1ab6ded02e4f086e2947f861a69b435694cf6361fe05f92d5a0c1",
+          "core": "c2",
+          "interpretation": "使う人を募っている",
+          "gloss": "借り手募集中の",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:157",
+      "headword": "again",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/again",
+        "https://www.merriam-webster.com/dictionary/again"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "前の所へ戻る",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 ongean",
+                "meaning": "向かって、反対に"
+              }
+            ],
+            "meaning": "向かい合って、戻って"
+          },
+          "bridge": "前の状態に戻ることから、同じことを繰り返す感覚へ。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adverb/1a/1",
+          "fingerprint": "35215b991862adec86da055f0e45313dbc3faaf10f214fc84aaf7f403b785137",
+          "core": "c1",
+          "interpretation": "一度した動作を繰り返す",
+          "gloss": "もう一度",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/1b/1",
+          "fingerprint": "419b616135ad7fc3c09fc78c996ad12c0e2ea27878f4f78e6cf85b13b6a92901",
+          "core": "c1",
+          "interpretation": "反対の動きを経て元の状態に戻る",
+          "gloss": "再び",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2a/1",
+          "fingerprint": "ff78c4878aedc8cc7f40001c1ece88d1757d4f87865cebd97344fc1a17284ff5",
+          "core": "c1",
+          "interpretation": "先に述べた要点に戻る",
+          "gloss": "繰り返しますが",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2b/1",
+          "fingerprint": "569b3abefb8d601fe138798a7bba97a7cf489da3a826539aa41178dfcd1a3dc9",
+          "core": "c1",
+          "interpretation": "戻って別の可能性を考え直す",
+          "gloss": "とはいえ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/3/1",
+          "fingerprint": "24d4e091bb75a8e6b31b916c3ff06b02e90e21b27515469c2823777c6987d901",
+          "core": "c1",
+          "interpretation": "一度得た情報に戻って確かめる",
+          "gloss": "～でしたっけ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/4/1",
+          "fingerprint": "e4602ecdb71e30e5509e26fc47e022874334647994e849c12edca747aacd74c6",
+          "core": "c1",
+          "interpretation": "もう一つ論点を重ねる",
+          "gloss": "さらに",
+          "status": "verified"
+        },
+        {
+          "key": "extra/again and again",
+          "fingerprint": "55dedcb15f3ca8c2344699caa9ff9fea2560809666ac5bc9e993fa2d011e0f76",
+          "core": "c1",
+          "interpretation": "同じことを繰り返しに重ねる",
+          "gloss": "何度も",
+          "status": "verified"
+        },
+        {
+          "key": "extra/all over again",
+          "fingerprint": "715117fba9ce9b90e4cb573f9e920901d658e925ddd1c21670e4079e218a7184",
+          "core": "c1",
+          "interpretation": "最初の段階に戻って全部やり直す",
+          "gloss": "最初からもう一度",
+          "status": "verified"
+        },
+        {
+          "key": "extra/now and again",
+          "fingerprint": "28facc5009c832806badf80981bea9e3d8456ad631b0aad832fe34d0c93be972",
+          "core": "c1",
+          "interpretation": "間を置いて同じ機会が戻る",
+          "gloss": "時々",
+          "status": "verified"
+        },
+        {
+          "key": "extra/yet again",
+          "fingerprint": "cd69bd5293e139ade95e829c6f565daf1d7ab767f9fb323f29d741866edd328f",
+          "core": "c1",
+          "interpretation": "また起きたという気持ちを強める",
+          "gloss": "またしても",
+          "status": "verified"
+        },
+        {
+          "key": "extra/come again",
+          "fingerprint": "36cdd80ff0f6cf2cbbae7e5d84f09170778d2ec942d96e420f60ad5947065e93",
+          "core": "c1",
+          "interpretation": "直前の言葉を繰り返してもらう",
+          "gloss": "もう一度お願いします",
+          "status": "verified"
+        },
+        {
+          "key": "extra/never again + inversion",
+          "fingerprint": "b900b09c8ba5349dea5d29d6150348074f3eba737601a53b82aa1577d9a70a09",
+          "core": "c1",
+          "interpretation": "同じことの繰り返しを強く否定する",
+          "gloss": "二度と～ない",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:158",
+      "headword": "kind",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/kind",
+        "https://www.merriam-webster.com/dictionary/kind"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "共通の性質でまとめる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 gecynd",
+                "meaning": "生まれつきの性質、種族"
+              }
+            ],
+            "meaning": "性質、血筋、種類"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "人を思いやる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 gecynde",
+                "meaning": "自然な、生来の"
+              }
+            ],
+            "meaning": "生まれつきの、自然な"
+          },
+          "bridge": "身内に自然に向けるような温かさが手がかり。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "70be1a19696bff77df33b756a1f8c1ea4253ca2ad04330e641e9244cbb16242e",
+          "core": "c1",
+          "interpretation": "特徴を共有するものを一括する",
+          "gloss": "種類",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "168fa9f9ca09a43b15d29a11b17056b053302aaee64ea58864cb740a6c720949",
+          "core": "c1",
+          "interpretation": "何に分類されるかを尋ねる",
+          "gloss": "どんな種類の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c/1",
+          "fingerprint": "ca06719eebbc23e6a08a1c3bb37c03fa2358e02fbac9a42ed9ae888f561f1ee8",
+          "core": "c1",
+          "interpretation": "厳密には違うが同じ仲間と見なす",
+          "gloss": "一種の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "b3f412c7e21f0fda80a2d94f7aa8ba09a8220619297c1279227596c113bb0751",
+          "core": "c1",
+          "interpretation": "程度と区別して本質を比べる",
+          "gloss": "性質",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "e58a74a2811c766c1092616dfd05af107e320cac68a61ae063f5382939ca4047",
+          "core": "c1",
+          "interpretation": "金銭に換えず物そのもので渡す",
+          "gloss": "現物で",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/1",
+          "fingerprint": "e32b0ee60ad10cc8dc9f8c6982e2e89263fdae250df82ab8af529417ef99830d",
+          "core": "c1",
+          "interpretation": "受けたものと同じ性質の行動で返す",
+          "gloss": "同じように",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1a/1",
+          "fingerprint": "5f18fc87199f0da68cd09c67996815f90ff66aa73ad2050e0aa8c5afa50ac0c8",
+          "core": "c2",
+          "interpretation": "人のために進んで手を貸す",
+          "gloss": "親切な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1b/1",
+          "fingerprint": "3d15661ca1039337c7b8463f48cd23815518bbad84f4ed5d701eca704d1aebd7",
+          "core": "c2",
+          "interpretation": "自分にも思いやりを向ける",
+          "gloss": "自分に優しくする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1c/1",
+          "fingerprint": "3eeef69a235bca7c614822dc124a47f1e58af1b2776c039f5313973b9775fb19",
+          "core": "c2",
+          "interpretation": "相手の気持ちを支える",
+          "gloss": "温かい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/2/1",
+          "fingerprint": "b53451ddb425e200385fdd5e43f25b77201ba920141590905b7aceff73531dc1",
+          "core": "c2",
+          "interpretation": "肌をいたわるような刺激の少なさ",
+          "gloss": "心地よい",
+          "status": "verified"
+        },
+        {
+          "key": "extra/it is kind of someone to do",
+          "fingerprint": "d2ce99ef50b4207e4d53a045037679bc84dac89c0f387f33032731b3fac6919e",
+          "core": "c2",
+          "interpretation": "行為に表れた心遣いに感謝する",
+          "gloss": "親切にも～してくれる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be kind enough to",
+          "fingerprint": "20aea47416a86161681e90b81ab527981c15746745a54be3feb063a7c377bc21",
+          "core": "c2",
+          "interpretation": "相手の好意に託して丁寧に頼む",
+          "gloss": "～していただけますか",
+          "status": "verified"
+        },
+        {
+          "key": "extra/kind of as adverb",
+          "fingerprint": "80bc34791481f5b7cbf735a1e09d30d1c51d7279acf002fc8a5b8ac09117a68f",
+          "core": "c1",
+          "interpretation": "ぴったりその状態とは言い切らない",
+          "gloss": "ちょっと",
+          "status": "verified"
+        },
+        {
+          "key": "extra/one of a kind",
+          "fingerprint": "60e2607a194011451ee7c37b3f196ac38bea4e918f4d3bf694e276129cea18c7",
+          "core": "c1",
+          "interpretation": "同じ種類にほかの例がない",
+          "gloss": "唯一無二の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/of any kind",
+          "fingerprint": "f25b4234becc85525416d89e98317953e3f5f27086537012214c2feebec730e5",
+          "core": "c1",
+          "interpretation": "種類を問わず全て含める",
+          "gloss": "どんな～も",
+          "status": "verified"
+        },
+        {
+          "key": "extra/nothing of the kind",
+          "fingerprint": "40f3a9bb2d9a4e7958d45fa879f6675d8b6b217b918cc97f06263551c488195a",
+          "core": "c1",
+          "interpretation": "話題の行為と同類のことを否定する",
+          "gloss": "そんなこと",
+          "status": "verified"
+        },
+        {
+          "key": "extra/these kinds of",
+          "fingerprint": "5b86d28bdaa8c814230957948379f56f07d18d02b882314f4e4c572df9c468a4",
+          "core": "c1",
+          "interpretation": "共通する特徴で問いをまとめる",
+          "gloss": "こういう類いの",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

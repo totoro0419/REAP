@@ -1,0 +1,926 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:336",
+      "headword": "shop",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/shop",
+        "https://www.merriam-webster.com/dictionary/shop"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "商いや仕事をする場",
+          "origin": {
+            "parts": [
+              {
+                "form": "中英語 shoppe",
+                "meaning": "商売や作業の小屋（それ以前は不確か）"
+              }
+            ],
+            "meaning": "商売や作業の小屋（それ以前は不確か）"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "相手や品を探す",
+          "origin": {
+            "parts": [
+              {
+                "form": "中英語 shoppe",
+                "meaning": "商売や作業の小屋（それ以前は不確か）"
+              }
+            ],
+            "meaning": "商売や作業の小屋（それ以前は不確か）"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c3",
+          "image": "警察に知らせる",
+          "origin": {
+            "parts": [
+              {
+                "form": "中英語 shoppe",
+                "meaning": "商売や作業の小屋（それ以前は不確か）"
+              }
+            ],
+            "meaning": "商売や作業の小屋（それ以前は不確か）"
+          },
+          "bridge": "英国の口語で、店の意味からの経緯は不確か。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "59b7c26d0f7dec21f5206884014c8e1f027df7ff27d8ace731a91870abfa7d8a",
+          "core": "c1",
+          "interpretation": "手を動かして物を作る場",
+          "gloss": "工房",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "f1ee5b9b2e5161e8602eb4f9f5ca310d141708f32049e9649f054596a6045fe4",
+          "core": "c1",
+          "interpretation": "客に品物を売る場所",
+          "gloss": "店",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "704ec2701fa198e26647041d11d65ee4ffc74a162fcb68526d33dda92e150050",
+          "core": "c1",
+          "interpretation": "持ち帰る記念品を売る店",
+          "gloss": "土産物店",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "da849102166e9f81dd5b7818d30524b784340c63d1075c4042bde4191378dd3f",
+          "core": "c1",
+          "interpretation": "壊れた物を直す作業場",
+          "gloss": "修理店",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4a/1",
+          "fingerprint": "e0af4d20594ad2b0d1a5e059533a688883b8a21c45b64f1df363fc582a4edd0d",
+          "core": "c1",
+          "interpretation": "道具を使って実習する場所",
+          "gloss": "工作室",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4b/1",
+          "fingerprint": "c9f57ab63b57a4e4bcb1328390f740ff4d09a229975a8625a573a945edeeb3d4",
+          "core": "c1",
+          "interpretation": "作業場で学ぶ教科を指す",
+          "gloss": "工作の授業",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5a/1",
+          "fingerprint": "0364b41db92c83e9ddd110f77e4def9d1f6c2de169110686994992a9ebad00f3",
+          "core": "c1",
+          "interpretation": "特定の仕事をする小さな会社",
+          "gloss": "事務所",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5b/1",
+          "fingerprint": "acb316cc817cb4b39e9afe689b41b1e4572621019cd19bc1dc3ebdb0eafdea1d",
+          "core": "c1",
+          "interpretation": "職場の話を私生活に持ち込む",
+          "gloss": "仕事の話をする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1a/1",
+          "fingerprint": "fd497f80c39aafa58ddc3f2dbe1dcc9c8de91fb877c9474401af703e62b07237",
+          "core": "c2",
+          "interpretation": "買うつもりで商品を見て回る",
+          "gloss": "買い物をする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1b/1",
+          "fingerprint": "a1d3946c64390961c3abbe34610187c57d47dec89e86ad85812bd6ba328a9bbe",
+          "core": "c2",
+          "interpretation": "複数の条件を見て選ぶ",
+          "gloss": "比較して回る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/2/1",
+          "fingerprint": "39a31db2d6cb757efab297c118349ee7e5e31fb149a57031df205940a72281a0",
+          "core": "c2",
+          "interpretation": "人材を候補から見比べて探す",
+          "gloss": "広く探す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1/1",
+          "fingerprint": "1c85ea9208c47541d08b43274dbe78a7d14fe591d4747c521a858189611e45ea",
+          "core": "c3",
+          "interpretation": "仲間のことを当局に明かす",
+          "gloss": "密告する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "7e972bccdeb5b46d5fe4be70ecb6e1a37f156635c35530ed2a097ac91eab0c33",
+          "core": "c2",
+          "interpretation": "場所を巡って買う品を選ぶ",
+          "gloss": "市場を見て回る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3/1",
+          "fingerprint": "66f8b06359b92e89ba29a82674bf8f2ef723c372626c00c4f300c92333294647",
+          "core": "c2",
+          "interpretation": "案を受け入れる相手を探し回る",
+          "gloss": "売り込む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3.especially/1",
+          "fingerprint": "9c4a770a0b694b610f83a93ae021c505dff9d0e4b3e840a4e989e32df41c1d9d",
+          "core": "c2",
+          "interpretation": "引き取りを希望する相手を探す",
+          "gloss": "移籍先を探す",
+          "status": "verified"
+        },
+        {
+          "key": "extra/go shopping",
+          "fingerprint": "9a9691b4498a6230b0ac5840f0cab6669eefdbd18576d370ccea859d7afd8f1d",
+          "core": "c2",
+          "interpretation": "品物を選んで買いに行く",
+          "gloss": "買い物に行く",
+          "status": "verified"
+        },
+        {
+          "key": "extra/set up shop",
+          "fingerprint": "073f8cb35c5a0bdf98feeedd6a54a272df15188ec257290b4d4bf7b7f92512cf",
+          "core": "c1",
+          "interpretation": "商売の場を新しく構える",
+          "gloss": "開業する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/shut up shop",
+          "fingerprint": "04e35b45ba1920c5f5930c7843e7ce7100c98f85ca9dd14e01c94d4163fd9b74",
+          "core": "c1",
+          "interpretation": "商売の場をたたむ",
+          "gloss": "店を閉める",
+          "status": "verified"
+        },
+        {
+          "key": "extra/do the shopping",
+          "fingerprint": "cc764168dee9ba6e05a7ea736562cc8fe6fd49deca912cd0c84a4cd2c4d7a883",
+          "core": "c2",
+          "interpretation": "暮らしに必要な品を買いそろえる",
+          "gloss": "買い出し",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:337",
+      "headword": "someone",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/someone",
+        "https://www.merriam-webster.com/dictionary/someone"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "誰か一人を指す",
+          "origin": {
+            "parts": [
+              {
+                "form": "some",
+                "meaning": "特定しない"
+              },
+              {
+                "form": "one",
+                "meaning": "一人"
+              }
+            ],
+            "meaning": "ある一人"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/pronoun/—/1",
+          "fingerprint": "6c63a8bd234a7566b63829c278e414aa130193b559b008ecbc056441fb3dcb90",
+          "core": "c1",
+          "interpretation": "行為者はいるが名前は分からない",
+          "gloss": "誰か",
+          "status": "verified"
+        },
+        {
+          "key": "extra/someone + 形容詞",
+          "fingerprint": "984866fb97a6248020ab85c2c81659249417fdc83cb38eef024b360f95efeee9",
+          "core": "c1",
+          "interpretation": "人柄で候補を絞る",
+          "gloss": "誰か信頼できる人",
+          "status": "verified"
+        },
+        {
+          "key": "extra/someone else",
+          "fingerprint": "58bb0d401ee76c37ed0d5cd4f258e97be3a6c9695848fa00bda08ffcd1bb158f",
+          "core": "c1",
+          "interpretation": "今の人を候補から外す",
+          "gloss": "ほかの誰か",
+          "status": "verified"
+        },
+        {
+          "key": "extra/someone else's",
+          "fingerprint": "b0b4e0e716649ad3e2fb230e6ecdbda34694a0decc4e32df9fc30cdadcb3a907",
+          "core": "c1",
+          "interpretation": "自分以外の誰かに属する",
+          "gloss": "ほかの人の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/someone to do",
+          "fingerprint": "bf9c7a27ba1b75614393c9bc157f894c2b848a16aef43e8e087f278c43deb7f7",
+          "core": "c1",
+          "interpretation": "役目を引き受ける人を求める",
+          "gloss": "〜してくれる人",
+          "status": "verified"
+        },
+        {
+          "key": "extra/someone to talk to",
+          "fingerprint": "9617f4e12307e8b2bab08f0021830e65834ed475a9a92e1fdfb7de3ff8cba095",
+          "core": "c1",
+          "interpretation": "話す相手になる人を求める",
+          "gloss": "話し相手",
+          "status": "verified"
+        },
+        {
+          "key": "extra/someone ... they",
+          "fingerprint": "0450487d8b74eb5c9b51a3d0701ed89adb7a38ce9e557192fb2eda53b5bc5406",
+          "core": "c1",
+          "interpretation": "誰であっても条件に当てはめる",
+          "gloss": "誰か",
+          "status": "verified"
+        },
+        {
+          "key": "extra/疑問文で心当たりを想定",
+          "fingerprint": "2858a8e77bbec830330b95e2ded25f3c7ff7f0e2cb0b2a910ebf925a6118865b",
+          "core": "c1",
+          "interpretation": "人がいたと考えて確かめる",
+          "gloss": "誰か",
+          "status": "verified"
+        },
+        {
+          "key": "extra/someone who",
+          "fingerprint": "eae9811459b9945d7d7dcb5748a472462b669f23e45430f9b476e4e095a2a637",
+          "core": "c1",
+          "interpretation": "条件を満たす人なら特定しない",
+          "gloss": "〜する人",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:338",
+      "headword": "above",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/above",
+        "https://www.merriam-webster.com/dictionary/above"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "基準より上にある",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 abufan",
+                "meaning": "上の方に"
+              }
+            ],
+            "meaning": "上の方に"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adverb/1a/1",
+          "fingerprint": "4d13cdf0dcb750841ffb275ff8f3eb5a0bd4bae71e2304635c672303af198638",
+          "core": "c1",
+          "interpretation": "頭上の空間を指す",
+          "gloss": "上空に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/1b/1",
+          "fingerprint": "dae00eacb8d2c9d55153bf8561d88d0583cd7e5a525af814a963e2666939fa76",
+          "core": "c1",
+          "interpretation": "高い所を天に見立てる",
+          "gloss": "天から",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2a/1",
+          "fingerprint": "f8b7522c8955ee8a4da70bb311ad299c5c5ab45de6a67389dddeb3b6fcc8820c",
+          "core": "c1",
+          "interpretation": "視点を対象より高く置く",
+          "gloss": "上から",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2b/1",
+          "fingerprint": "a5d57cd5f025235544d3ff97fe203609e1772ca7a748610872bbbf5d3f1863af",
+          "core": "c1",
+          "interpretation": "書面の上を先に述べた内容と見る",
+          "gloss": "前述の通り",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2c/1",
+          "fingerprint": "6e4f6704d6d9f63342ba690c3ae212f740f99961c2a79900b073f1f36450d20b",
+          "core": "c1",
+          "interpretation": "基準の階より高い所",
+          "gloss": "上の階",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2d/1",
+          "fingerprint": "3284b24b7aced343666e3ea8b5a135b90bea8fcf01d47fdfcae31b30513db4e9",
+          "core": "c1",
+          "interpretation": "零度より高い側を指す",
+          "gloss": "零度より上",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/3/1",
+          "fingerprint": "d6626b618c8c8cbd014e77fa22a9ffdba2ae2e83b013672c192904b2c6781801",
+          "core": "c1",
+          "interpretation": "指定した段階とその上を含む",
+          "gloss": "以上",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/preposition/1a/1",
+          "fingerprint": "84ba50eee4ea5bc814bad49af968e3365142b124bacb2c1a7152cf1ae0456b5a",
+          "core": "c1",
+          "interpretation": "物の位置を高さで比べる",
+          "gloss": "〜の上方に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/preposition/1b/1",
+          "fingerprint": "df3a458f1adc4bf713a77fdecb52e10d29a9fbd13d6e8ae4aaa9eb2a1b56176a",
+          "core": "c1",
+          "interpretation": "川の高い方へさかのぼった所",
+          "gloss": "〜の上流に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/preposition/2a/1",
+          "fingerprint": "88fca92f15c53d4f764604bd00725a113d03cc0a03cec50d23910c17ae32ae3a",
+          "core": "c1",
+          "interpretation": "階級を高さで比べる",
+          "gloss": "上位に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/preposition/2b/1",
+          "fingerprint": "9032a7a749979fa7a9274af605ba9655dc358ac83bf867be249b22f1021e7fc0",
+          "core": "c1",
+          "interpretation": "法の制約を超えた立場にある",
+          "gloss": "法を超越する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/preposition/2c/1",
+          "fingerprint": "f1fa2d347e2feb87186fd2407d078ef6b3d858e305c381d13a29a9408dbea061",
+          "core": "c1",
+          "interpretation": "優先順位の上に置く",
+          "gloss": "優先する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/preposition/2d/1",
+          "fingerprint": "f56a152d85a3216596e4dd37059cba8613b3136775b26203f9e96050f202b7c6",
+          "core": "c1",
+          "interpretation": "卑しい行為をしないほど高潔とは限らない",
+          "gloss": "〜も辞さない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/preposition/3/1",
+          "fingerprint": "fcff46993807c3cf71f2bbff663b1bafcbc97b3a69ca4b749400e0ecfbebb28e",
+          "core": "c1",
+          "interpretation": "数値が境目を上回る",
+          "gloss": "〜を超えて",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/preposition/4/1",
+          "fingerprint": "235a001af3ffd40700dc1a5026b6f61381dc80cead5945802c64b39100e6a3c7",
+          "core": "c1",
+          "interpretation": "背景音より声が際立つ",
+          "gloss": "〜に負けず",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/1a/1",
+          "fingerprint": "34d17d1ee2f5d5ed97a287d12bfb5331ccc63d805928af9a658af95cceb3a413",
+          "core": "c1",
+          "interpretation": "先に並べた項目をまとめて指す",
+          "gloss": "上記のもの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/1b/1",
+          "fingerprint": "e51918a5b1879f3f50c818245ec6dd192b3074443aa5ddde3ce2cf1ee0bb5f77",
+          "core": "c1",
+          "interpretation": "上に列挙した人々を指す",
+          "gloss": "上記の人",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/2a/1",
+          "fingerprint": "bfcbc3a8aa2ba4a086fabc29095ab7b3b289088187d8ae8a5cd863e9f1daa176",
+          "core": "c1",
+          "interpretation": "組織の高い地位から届く",
+          "gloss": "上層部から",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/2b/1",
+          "fingerprint": "d7701bc0304dda567013e1a2173737f19e8781ee3ed2da90c442f4ef28d5ad1b",
+          "core": "c1",
+          "interpretation": "天を恵みの出所とみる",
+          "gloss": "天から",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/—/1",
+          "fingerprint": "5ee9298150a03f6740f07885ccb6d5c38195ecb9296a446d6da5cc8401e0dfe6",
+          "core": "c1",
+          "interpretation": "紙面の前にある数字を指定する",
+          "gloss": "上記の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/above all",
+          "fingerprint": "248197321216a505366fbcd1fdb077100207cc2d01af805cc475340f8a8b66b1",
+          "core": "c1",
+          "interpretation": "全候補の一番上に置く",
+          "gloss": "何よりも",
+          "status": "verified"
+        },
+        {
+          "key": "extra/over and above",
+          "fingerprint": "4aabf0298c6841354104f178a12957b751b0c08947801f2c2eba1992de37181e",
+          "core": "c1",
+          "interpretation": "基準額を超えて追加される",
+          "gloss": "〜とは別に",
+          "status": "verified"
+        },
+        {
+          "key": "extra/above average",
+          "fingerprint": "ff59ada48909061ada3f2e98fc1cd6266fd2448a7fc94cd5e489e320cc1a2699",
+          "core": "c1",
+          "interpretation": "平均を十分な幅で超える",
+          "gloss": "大幅に上回る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/rise above",
+          "fingerprint": "6b41102dbc4eb9cedd88b0e86fa6c29967b1e8f409c948b00b384c9f053f2395",
+          "core": "c1",
+          "interpretation": "目先の侮辱に左右されない",
+          "gloss": "超然とする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/above and beyond",
+          "fingerprint": "6c329a8567d2d085ad0f436069cacbf31d35fe69e983bd25836a493122e51cda",
+          "core": "c1",
+          "interpretation": "求められた水準をさらに超える",
+          "gloss": "期待以上に応える",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:339",
+      "headword": "design",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/design",
+        "https://www.merriam-webster.com/dictionary/design"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "目的に合わせ形を決める",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 de-",
+                "meaning": "外へ"
+              },
+              {
+                "form": "signāre",
+                "meaning": "印をつける"
+              }
+            ],
+            "meaning": "印をつけて形を定める"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "先の狙いを定める",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 de-",
+                "meaning": "外へ"
+              },
+              {
+                "form": "signāre",
+                "meaning": "印をつける"
+              }
+            ],
+            "meaning": "印をつけて形を定める"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "7fcb904e361e4a3c538d1b566f537fc7a88a2239b2010bd2317459b99fdac710",
+          "core": "c1",
+          "interpretation": "望む行動を促す仕組みを作る",
+          "gloss": "設計する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "ab95d6514156c597155d89c26ce707b6081b5bda2caf01263775d022b17b31e0",
+          "core": "c1",
+          "interpretation": "作る前に全体像を思い描く",
+          "gloss": "構想する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "d071b52435385fb06036fd5b3a2387db75874b71827ac50abd24cb7a7dfbc2ee",
+          "core": "c2",
+          "interpretation": "将来そうあることを意図する",
+          "gloss": "意図する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2c/1",
+          "fingerprint": "b3e821a105362549e8111221e0b264067326bdabb24ad93094671de8e3130c6a",
+          "core": "c1",
+          "interpretation": "使いやすい寸法に形を定める",
+          "gloss": "設計される",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4a/1",
+          "fingerprint": "9a57e83103b393ca2c220c97996af6f29f22f0313c06b29a0d988e7cf15902dd",
+          "core": "c1",
+          "interpretation": "絵に描いて外見を決める",
+          "gloss": "デザインする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4b/1",
+          "fingerprint": "649bbd0a238c7d6b3c1eb8daa2fe883d241908e119cc1fc225dee66352028e4a",
+          "core": "c1",
+          "interpretation": "建物の形と構造を計画する",
+          "gloss": "設計する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "a98369e1c948374f00de46ff30d42a8e031521294c8c805130d0978673ad39c5",
+          "core": "c1",
+          "interpretation": "先の使われ方まで考えて作る",
+          "gloss": "設計する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "45e0cc6fdc9c48cb69160e082fb6b5ee5d246cf7b8e8db09a769308e122df122",
+          "core": "c1",
+          "interpretation": "服の形を考える仕事をする",
+          "gloss": "デザインを手がける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1a/1",
+          "fingerprint": "e1281b0b1a4dc17c25adbf007737f79dd6b1356c77ca186f633a57568f085fce",
+          "core": "c2",
+          "interpretation": "先に実現したいことを描く",
+          "gloss": "将来の計画",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b/1",
+          "fingerprint": "01672901198b571eb941e29d95c4ac2c562b5f8522ce0fd25b8c2e64e2d2bd43",
+          "core": "c2",
+          "interpretation": "偶然とは違い初めから狙う",
+          "gloss": "意図的に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "870537ac0765e207775642571df89ba277d97f71c0edfa9e120c3bcc60592361",
+          "core": "c2",
+          "interpretation": "行動の前に抱いた狙い",
+          "gloss": "当初の意図",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3a/1",
+          "fingerprint": "e01fef47037c166b8d5b571bc6e512da3ea9192f9798de0e8e3dd4593a2a8f8d",
+          "core": "c2",
+          "interpretation": "人に隠して企てる狙い",
+          "gloss": "陰謀",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3b/1",
+          "fingerprint": "ce8a6fddac997ca13036c649ace3ac218b29873a599213986f4691aeaf00c8ea",
+          "core": "c2",
+          "interpretation": "自分のものにしようと狙う",
+          "gloss": "野心を抱く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4a/1",
+          "fingerprint": "03c825c249b8c495a2af8eab363cb5345b6af9c4eddadb5c66f0e78de690706e",
+          "core": "c1",
+          "interpretation": "配置や構成を決める作業",
+          "gloss": "設計",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4b/1",
+          "fingerprint": "a26edcd12b6b3b7b1b997ff72205196aaf8353fe4822c80460061608381054f6",
+          "core": "c1",
+          "interpretation": "使い勝手を決めるキーの配置",
+          "gloss": "設計",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4c/1",
+          "fingerprint": "e87b01f9a2c0ac7665892bc8b8ca30e51daa5157413a99e70da4786bfae8689e",
+          "core": "c1",
+          "interpretation": "形を具体化して比べられる案",
+          "gloss": "設計案",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/5a/1",
+          "fingerprint": "130b73bc6536b7a5fd785edcd02c6cf68f2823d7a48170d4373a2fea6570b93e",
+          "core": "c1",
+          "interpretation": "部分をまとめる全体の構想",
+          "gloss": "構成",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/5b/1",
+          "fingerprint": "57460ecc966eed802f51c26542d7291f112a29be54108f279a373534e7029535",
+          "core": "c1",
+          "interpretation": "比較を可能にする調査の組み方",
+          "gloss": "研究設計",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/5b.also/1",
+          "fingerprint": "da13b89872f8047571e88099242587d72d1bbb64f0a98f248c614b50d57929d5",
+          "core": "c1",
+          "interpretation": "実施前に条件や手順を決めること",
+          "gloss": "実験計画",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/6/1",
+          "fingerprint": "71ba089062459e282036c1a4436e76d4a6526939bcd91e958cac544cbe88bd5b",
+          "core": "c1",
+          "interpretation": "線や図形を配置した形",
+          "gloss": "模様",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/7/1",
+          "fingerprint": "cb11f63c3a8170d028673a29bbad5f5804e6a6f43d17621365131a4ea8888d1a",
+          "core": "c1",
+          "interpretation": "視覚的に伝える形を考える分野",
+          "gloss": "デザイン",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be designed for",
+          "fingerprint": "7a41fadc7d5928daea9b66e6e4a5d02d8e6b4e6c0bd1236347579aa77b49329f",
+          "core": "c1",
+          "interpretation": "使う人を想定して内容を整える",
+          "gloss": "〜向けに作る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/design ... around",
+          "fingerprint": "f38c83cb19230cccfcca50491fb1367c8023c1315c3167adb28a5ee01ba6376c",
+          "core": "c1",
+          "interpretation": "条件を軸に全体を組み立てる",
+          "gloss": "組む",
+          "status": "verified"
+        },
+        {
+          "key": "extra/design flaw",
+          "fingerprint": "8af677d4f992d9eb32142aeb18c03a4bbcbd582f5b0fdec93708f4ceb6b99965",
+          "core": "c1",
+          "interpretation": "作り始める前の構想にある欠点",
+          "gloss": "設計上の欠陥",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:340",
+      "headword": "event",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/event",
+        "https://www.merriam-webster.com/dictionary/event"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "現実に起こること",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 e-",
+                "meaning": "外へ"
+              },
+              {
+                "form": "venīre",
+                "meaning": "来る"
+              }
+            ],
+            "meaning": "結果として現れる"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "b6c36fe426814ed24a24e4eedcc6d19a210874b2b1497bbed208e2d23b4c9266",
+          "core": "c1",
+          "interpretation": "一つずつ起きて結果につながること",
+          "gloss": "出来事",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "80d82b7981e58d6e590fd9a9eb65cb2f971ec827bba55a3555a477fd050b9d53",
+          "core": "c1",
+          "interpretation": "日常から際立って起こること",
+          "gloss": "一大事",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c/1",
+          "fingerprint": "cc74cb0a675bb512c703a7a6d5b42cd00b0ac7f640bc0670487585662766e2da",
+          "core": "c1",
+          "interpretation": "計画して人を集める機会",
+          "gloss": "催し",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1d/1",
+          "fingerprint": "7a1b5c5b1442afc37d2b6719c85828e2502bd3d0fffcf15a527684bef7353747",
+          "core": "c1",
+          "interpretation": "治療中に生じた個別の変化",
+          "gloss": "医学的事象",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "34859e232fdd35dc974266b5565b3050007bc9428da43c51664ecfaf862b02ac",
+          "core": "c1",
+          "interpretation": "大会を構成する個々の競技",
+          "gloss": "種目",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "4c54d076ce5564f2dde181f5505ce27ecf9172fab4480a63ee325cd5ac251376",
+          "core": "c1",
+          "interpretation": "ある事態の発生を仮定する",
+          "gloss": "もし〜なら",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "d7c82079d33dbe38eefd6636c2267f5c1bf8133ba68b917c7f4de968b2fe4638",
+          "core": "c1",
+          "interpretation": "時間と場所で定まる一点の出来事",
+          "gloss": "事象",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5/1",
+          "fingerprint": "e4feee959ca35e8eeab737f13e807bf73b1516e6f692a06ed1e71495d5847da0",
+          "core": "c1",
+          "interpretation": "条件に合う結果を集めたもの",
+          "gloss": "事象",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in the event of",
+          "fingerprint": "2c3382afeba45b49704bf869e4feaa9869e94d1465be208a1a2f8542403f74fb",
+          "core": "c1",
+          "interpretation": "名詞で表したことが起きたら",
+          "gloss": "〜の場合",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in any event",
+          "fingerprint": "7c07efed9f080a81b232f4e25043ec119478aa54327bef25a0b08e0c18a67380",
+          "core": "c1",
+          "interpretation": "どの事態が起きても同じ",
+          "gloss": "いずれにせよ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in the event（英）",
+          "fingerprint": "b64c25cc5b030009483753b10bd1b3af2c30a8b292b8b1c91604f2c83c4b857f",
+          "core": "c1",
+          "interpretation": "予想と実際の成り行きを比べる",
+          "gloss": "ふたを開けてみると",
+          "status": "verified"
+        },
+        {
+          "key": "extra/current events",
+          "fingerprint": "57b4091561dc0e1a22ef219609201da86061b257b5980d78300550c7280d1324",
+          "core": "c1",
+          "interpretation": "今社会で起きている出来事",
+          "gloss": "時事問題",
+          "status": "verified"
+        },
+        {
+          "key": "extra/sequence of events",
+          "fingerprint": "54adf8dc88f61d6815dd8a706846aa4d091f34f17f2baf827fa999b1543547a1",
+          "core": "c1",
+          "interpretation": "出来事が起こった順番",
+          "gloss": "事の経緯",
+          "status": "verified"
+        },
+        {
+          "key": "extra/turn of events",
+          "fingerprint": "4c62ac5c506556bdb195f060f3c82cf0137db6f014387f8a9dd75517f57f0937",
+          "core": "c1",
+          "interpretation": "事態が別の方向へ動くこと",
+          "gloss": "展開",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

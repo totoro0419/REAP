@@ -1,0 +1,428 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:886",
+      "headword": "wake",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/wake",
+        "https://www.merriam-webster.com/dictionary/wake"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "眠らずに意識が働く",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 wacian",
+                "meaning": "起きている"
+              }
+            ],
+            "meaning": "眠りを離れて起きている"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "夜を起きて過ごす集い",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 -wacu／古ノルド語 vaka",
+                "meaning": "夜の見張り／夜の祈り、祭りの前夜"
+              }
+            ],
+            "meaning": "夜を徹して見守り祈ること"
+          },
+          "bridge": "死者に付き添う通夜や、祝日前夜の集いから祭りへ。"
+        },
+        {
+          "id": "c3",
+          "image": "通り過ぎた後に残る跡",
+          "origin": {
+            "parts": [
+              {
+                "form": "古ノルド語 vök などに由来する可能性",
+                "meaning": "氷に開いた穴"
+              }
+            ],
+            "meaning": "船が通った跡"
+          },
+          "bridge": "船が氷を割った跡に由来するとも。航跡から余波へ。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vi/1a/1",
+          "fingerprint": "380e5d18273555bc8419dd78b5ba5fae3a1053c9d052ea641bbe72bc54e112a0",
+          "core": "c1",
+          "interpretation": "眠らず意識を保つ",
+          "gloss": "起きている",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "84f316f38dee53f1c939f4344fa7538f5e48e0008390fc89e1116bdea481d4ae",
+          "core": "c1",
+          "interpretation": "toの後は目覚めに聞く音",
+          "gloss": "目を覚ます",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "22c288a62ba2484cf778d8dcb2e37599878e14c0fea6b734c1e70f51fe3efa3f",
+          "core": "c2",
+          "interpretation": "故人に付き添って夜を明かす",
+          "gloss": "通夜で見守る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "6ec86c9f867fe542937d3c02b7225851508ab4fda7aecf7ee59716a9deb5ceb7",
+          "core": "c1",
+          "interpretation": "眠っている人を意識に引き戻す",
+          "gloss": "起こす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "9c9836a28db3e3badec8e1579ef1b377b151f588a0dd7400ca1bd4a8ea433301",
+          "core": "c1",
+          "interpretation": "眠っていた感情を動かす",
+          "gloss": "呼び覚ます",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2c/1",
+          "fingerprint": "1ee363ee863ae08e90f7ef1d2a4bb3e796e27807d2081503aa2f7b7c16a967f0",
+          "core": "c1",
+          "interpretation": "意識の外にあった事実に目を向けさせる",
+          "gloss": "気づかせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "b225a06c485b268c7032e4e6c6fced77380d760837045be909c8229a17d46026",
+          "core": "c1",
+          "interpretation": "眠りと対になる意識のある状態",
+          "gloss": "目覚め",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2a(1)/1",
+          "fingerprint": "52bfbdc0795eeea41d60f783a55031a274a0b90287180ee4fd62f9abad8e47fc",
+          "core": "c2",
+          "interpretation": "教区の人々が集う祝いの行事",
+          "gloss": "教区の祭り",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2b/1",
+          "fingerprint": "fb13eb6c7c0379c67e2791d3efebfa9718528db04ca3903ca5b5910534d8070e",
+          "core": "c2",
+          "interpretation": "村の集いが娯楽の場に広がる",
+          "gloss": "村祭り",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3/1",
+          "fingerprint": "7919c3dc6109a8807ddebd3147d1515f213592584dcf6a90ea0029d0e6e35d77",
+          "core": "c2",
+          "interpretation": "故人をしのんで集まる夜",
+          "gloss": "通夜",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/1/1",
+          "fingerprint": "4fba6fd153b5d6336b0c6dbf31d561d6de99c9c342baef0944e2c5822dfebc76",
+          "core": "c3",
+          "interpretation": "船が通った後に残る波",
+          "gloss": "航跡波",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/1.broadly/1",
+          "fingerprint": "30bd435791918a64966468950a7ad1ebe45e6822f9fd92160311596ab40c0306",
+          "core": "c3",
+          "interpretation": "通り過ぎた後に物が残る",
+          "gloss": "通った跡に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/2/1",
+          "fingerprint": "3c0ac4590b0b37b4a772f6b7bd33576c22689c9ad56d8e3c7c161c0eafe85b09",
+          "core": "c3",
+          "interpretation": "洪水の去った後に影響が続く",
+          "gloss": "〜を受けて",
+          "status": "verified"
+        },
+        {
+          "key": "extra/wake up to",
+          "fingerprint": "644eceb74f7dc196c491d27b303d9caac7f0b2e86f83a7e7e97a87f8aabccd64",
+          "core": "c1",
+          "interpretation": "toの先の事実に目が開く",
+          "gloss": "ようやく自覚する",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:887",
+      "headword": "vending machine",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/vend",
+        "https://www.merriam-webster.com/dictionary/vending%20machine"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "商品を売る機械",
+          "origin": {
+            "parts": [
+              {
+                "form": "vend",
+                "meaning": "売る"
+              },
+              {
+                "form": "-ing",
+                "meaning": "〜するための"
+              },
+              {
+                "form": "machine",
+                "meaning": "機械"
+              }
+            ],
+            "meaning": "販売を行う装置"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/—/1",
+          "fingerprint": "ea747f76b03a5cbe7ceb84028cc9c7712fcba71417f3800b50947d6a643b77cb",
+          "core": "c1",
+          "interpretation": "代金を受け機械が品を出す",
+          "gloss": "自動販売機",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:888",
+      "headword": "grocery",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/grocery",
+        "https://www.merriam-webster.com/dictionary/grocery"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "食料品店で扱う日々の品",
+          "origin": {
+            "parts": [
+              {
+                "form": "古フランス語 grossier",
+                "meaning": "卸売商"
+              }
+            ],
+            "meaning": "商人の扱う商品（grosserie）"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "4e832d0f716bd0a1d99bec5502a8146e50a46557924fc09f4094b3f38b975b4d",
+          "core": "c1",
+          "interpretation": "毎日の暮らしに買いそろえる物",
+          "gloss": "買ってきた食料品など",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "73694f8e2fed9cba783a99a5775c22fc595fe87591070b0bd40fbe1bf0730ce8",
+          "core": "c1",
+          "interpretation": "日々の食料をそろえる店",
+          "gloss": "食料品店",
+          "status": "verified"
+        },
+        {
+          "key": "extra/go grocery shopping",
+          "fingerprint": "513b629b5f818853ea57d65369f03c8bf4c67a70e0cc1592a41030800655883d",
+          "core": "c1",
+          "interpretation": "暮らしに必要な品を買いに出る",
+          "gloss": "食料品の買い出し",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:889",
+      "headword": "appointment",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/appointment",
+        "https://www.merriam-webster.com/dictionary/appointment"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "しかるべき所に定めておく",
+          "origin": {
+            "parts": [
+              {
+                "form": "appoint",
+                "meaning": "取り決める、配置する"
+              },
+              {
+                "form": "-ment",
+                "meaning": "行為、結果"
+              }
+            ],
+            "meaning": "相談して決めたこと、配置したもの"
+          },
+          "bridge": "時刻や人を定める。複数形では部屋に整えた備品も。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "108f768705038634d3a0c6c25c24ed8d22a4b4db55c98f466d2cc87b14fdca6f",
+          "core": "c1",
+          "interpretation": "相手と会う時刻を決めておく",
+          "gloss": "予約",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "cb0ecdacbae28f93b449e6fa3ecbd85a6aaa788cd86892aadcce65f0586f5e8c",
+          "core": "c1",
+          "interpretation": "使う場所にそろえた備品",
+          "gloss": "備え付けの設備",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "594c858a92a40631dba76ca7c457028f5cca76554d4caaad3b6458c401c1226e",
+          "core": "c1",
+          "interpretation": "期限を定めて任される役目",
+          "gloss": "任期付きの職",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4a/1",
+          "fingerprint": "2f704d1fe95c274aa8e03cfb5b4def1d7db0742e6cd371a226440dc3125d363b",
+          "core": "c1",
+          "interpretation": "特定の役目に人を据える",
+          "gloss": "任命",
+          "status": "verified"
+        },
+        {
+          "key": "extra/by appointment only",
+          "fingerprint": "24a94d7e8cb195a4d5c27e8b21246cc95af5ffb1e83021281055485f957995f1",
+          "core": "c1",
+          "interpretation": "先に日時を決めた人だけが入れる",
+          "gloss": "予約制で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/make an appointment to",
+          "fingerprint": "75a809fd1ac8c35ea81c7fe22cb15951cbdac4aedc264b100bf6d0884527b601",
+          "core": "c1",
+          "interpretation": "会う時間を前もって押さえる",
+          "gloss": "面会の約束",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:890",
+      "headword": "consult",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/consult",
+        "https://www.merriam-webster.com/dictionary/consult"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "判断のために意見や情報を求める",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 consulere",
+                "meaning": "相談し、検討する"
+              }
+            ],
+            "meaning": "助言を求めて考え合わせる"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "f8da415ed55a4858ea065b3b5476ce9d280a46911a1c18141f46abf4963d8e0f",
+          "core": "c1",
+          "interpretation": "自分の損得を判断材料にする",
+          "gloss": "考慮する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "05c7944d1d71687f46932eaabd41fcac143bbe38a43874f9b0f3c25c39bffaff",
+          "core": "c1",
+          "interpretation": "専門家に意見を求める",
+          "gloss": "相談する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "46f70fc0707f7846a4078318938fa72ba90796877c12782001b4b0a9a6120711",
+          "core": "c1",
+          "interpretation": "表から判断に必要な情報を得る",
+          "gloss": "参照する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "b57de7ca03a8a50df59a4add77f4708d2febc421678a613026e35fa49b2f3c65",
+          "core": "c1",
+          "interpretation": "withの相手と考えをすり合わせる",
+          "gloss": "相談する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "fac0c7709a7818e782e6a8f04dd1e1ffdb7dca8996d03d5ef977cb746407244a",
+          "core": "c1",
+          "interpretation": "判断の前に互いの意見を聞く",
+          "gloss": "協議する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3/1",
+          "fingerprint": "f4b5c0fff95f87a4950d5d6c7c19020ada1a064135ea37e08bc6694d501f66d8",
+          "core": "c1",
+          "interpretation": "求めに応じ専門知識を貸す",
+          "gloss": "助言をする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/—/1",
+          "fingerprint": "70685df1a81703b3db4c22bbdc4b855c175ecb322093e39eb2c3efcee4a52907",
+          "core": "c1",
+          "interpretation": "判断を専門医にも仰ぐこと",
+          "gloss": "専門医への相談",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,844 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:1",
+      "headword": "the",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/theo-",
+        "https://www.etymonline.com/word/the",
+        "https://www.merriam-webster.com/dictionary/the"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "どれかがわかる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 þe",
+                "meaning": "その"
+              }
+            ],
+            "meaning": "その、あの"
+          },
+          "bridge": "話し手と聞き手が同じ対象を思い描けるときに使う。"
+        },
+        {
+          "id": "c2",
+          "image": "その分だけ",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 þȳ",
+                "meaning": "それによって"
+              }
+            ],
+            "meaning": "それによって"
+          },
+          "bridge": "比べたときの差や、二つの変化の対応に目を向ける。"
+        },
+        {
+          "id": "c3",
+          "image": "単位ごとに",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 þe",
+                "meaning": "その"
+              }
+            ],
+            "meaning": "その"
+          },
+          "bridge": "価格の基準となる一単位を指定する古い用法。"
+        },
+        {
+          "id": "c4",
+          "image": "神",
+          "origin": {
+            "parts": [
+              {
+                "form": "ギリシャ語 theos",
+                "meaning": "神"
+              }
+            ],
+            "meaning": "神"
+          },
+          "bridge": "theism の the- は冠詞とは別の語。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/definite article/1a/1",
+          "fingerprint": "4e9deb083ba7fcf0868c16bd89b4117eee204d295f48cf79a8bd47af574ab105",
+          "core": "c1",
+          "interpretation": "一度話に出た物を再び指す",
+          "gloss": "その",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/definite article/1b/1",
+          "fingerprint": "610ee5acf738a31e18836472bdedbe715d708717c877a8275f6c0ee43fcb9332",
+          "core": "c1",
+          "interpretation": "誰もが同じ一つを思い浮かべる",
+          "gloss": "（無訳）",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/definite article/1c/1",
+          "fingerprint": "dee7ee1bc2f1869a7cc43213315f94ed03fab897a3b347ee793d218085105a2a",
+          "core": "c1",
+          "interpretation": "方角を共通の目印にする",
+          "gloss": "（無訳）",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/definite article/1d/1",
+          "fingerprint": "3ee2d5d334f5f546a950f3f1fbba714a8b710c140f55e5e8e323d03ecc2872da",
+          "core": "c1",
+          "interpretation": "今を基準にどの週末かが決まる",
+          "gloss": "今度の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/definite article/1e(1)/1",
+          "fingerprint": "35df3a669b52362baad2ad6ec7717c0c9b34eea9ddceb2e3da2795841e8d0ba3",
+          "core": "c1",
+          "interpretation": "誰の体かは人を先に示せばわかる",
+          "gloss": "その人の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/definite article/1e(2)/1",
+          "fingerprint": "103883a945efca1120db9f19f7b47c48d7fc8c374bc158ed8379d946143f2dcd",
+          "core": "c1",
+          "interpretation": "話し相手の家庭から顔ぶれがわかる",
+          "gloss": "お宅の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/definite article/1f/1",
+          "fingerprint": "28b8ca825ef69e0f13845dcf04d4d2324106b4e362287cb4ab3ab2bd847651eb",
+          "core": "c1",
+          "interpretation": "活動の世界全体をひとまとまりにする",
+          "gloss": "～の世界",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/definite article/1g/1",
+          "fingerprint": "3f51fcd3b273034263dff9718a51b791df48b42881a6ce618b993669bd506113",
+          "core": "c1",
+          "interpretation": "量を測る共通の単位を指定する",
+          "gloss": "～単位で",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/definite article/1h/1",
+          "fingerprint": "5503255c568da953871b794099c3a1ddea21c8b15dc3ad032b45fb186cbae97b",
+          "core": "c1",
+          "interpretation": "川の名と一緒に特定の川を指す",
+          "gloss": "（無訳）",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/definite article/1i/1",
+          "fingerprint": "b162f1e0e787a400a1805c615a22cdb896cab5355b6bab1cfdb958f6f35fcffc",
+          "core": "c1",
+          "interpretation": "時代で区切り一つの姿に絞る",
+          "gloss": "～の頃の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/definite article/1j/1",
+          "fingerprint": "5e10c66a257349baf2ae13a89c5df715a681d8a8d479b0bf1a4fa5d5fca0dee8",
+          "core": "c1",
+          "interpretation": "一つの姓で家族全員をまとめる",
+          "gloss": "～一家",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/definite article/1k/1",
+          "fingerprint": "d509351990fade7b10c1e4567db5ce023e6029fd1a9c35dda5cec6b9f6755b68",
+          "core": "c1",
+          "interpretation": "十年分を一つの時代として扱う",
+          "gloss": "～年代",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/definite article/1l/1",
+          "fingerprint": "b37beaf6668b6c89dc2500cc19245d64217f722a9950d6f5e0664c275b2a75af",
+          "core": "c1",
+          "interpretation": "その場で使っている物とわかる",
+          "gloss": "その",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/definite article/1m/1",
+          "fingerprint": "45adabaabe452bb574bac54ad5965ed71148f0fcb8833f6d97c305b8b7b0738f",
+          "core": "c1",
+          "interpretation": "ここしかないと一つを際立たせる",
+          "gloss": "まさにその",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/definite article/2a(1)/1",
+          "fingerprint": "9327edcc376b17c66972632431d98cfd70f7666949f8f29045575d264189f7a2",
+          "core": "c1",
+          "interpretation": "正解と違う方だと指し示す",
+          "gloss": "誤った方の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/definite article/2a(2)/1",
+          "fingerprint": "ed66bd194876670fc1bf954bd5d8dc5b19a51a2886777f260c0ec62a96f8d7f9",
+          "core": "c1",
+          "interpretation": "順番を数えて一つに決める",
+          "gloss": "～番目の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/definite article/2b(1)/1",
+          "fingerprint": "1ea72fb9beec6c74f52de83cf04bbc585aee651a1d6cdb18e47c02cab0d662d4",
+          "core": "c1",
+          "interpretation": "後の説明で誰かがわかる",
+          "gloss": "その～",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/definite article/2b(2)/1",
+          "fingerprint": "86d4d7116d47737bcdfddfa7abeaf1f681f8e1a1885db0f6afe5e0c0c8e8986f",
+          "core": "c1",
+          "interpretation": "異名を添えてどの人物かを示す",
+          "gloss": "～と呼ばれる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/definite article/3a/1",
+          "fingerprint": "588e804da5ac087b613a0acbb21df3cab987d7b9cc7cdd8bcb76ef7c27117194",
+          "core": "c1",
+          "interpretation": "一種を代表させて種全体を指す",
+          "gloss": "（種全体を指す）",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/definite article/3b/1",
+          "fingerprint": "712591aa69580a2c2301105773a1545191fb6985a92bbe5b4eceb9a822d96c74",
+          "core": "c1",
+          "interpretation": "性質を持つもの全体をまとめる",
+          "gloss": "～なもの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/definite article/4/1",
+          "fingerprint": "2436faca9d42365ef150281c95143a35dcf396828359a7e59401ceb2e1f5a952",
+          "core": "c1",
+          "interpretation": "同じ特徴を持つ人々をひとくくりにする",
+          "gloss": "～な人々",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/1/1",
+          "fingerprint": "0859271202c370f73d50edaf9d7d307033056427edbeb73ef0c942cf9b4271fe",
+          "core": "c2",
+          "interpretation": "理由が加わった分だけ程度が増す",
+          "gloss": "それだけいっそう",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/2a/1",
+          "fingerprint": "4e171c0c24c77ec402634a4ce363500a9364eb67ebdd0d32111c8854de49192c",
+          "core": "c2",
+          "interpretation": "一方の増加にもう一方も伴う",
+          "gloss": "～すればするほど",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/2b/1",
+          "fingerprint": "5b0b755e927d58eb2fe88fd8f01992334b87d00e4a250868b86c6168601f919a",
+          "core": "c2",
+          "interpretation": "一方が増す分だけ他方が減る",
+          "gloss": "～するほどかえって",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/3/1",
+          "fingerprint": "29f6494cf012e0c598ee63fbef4028eb49d8acef584d0937443a64b5119705c7",
+          "core": "c2",
+          "interpretation": "比べる範囲で程度が最大になる",
+          "gloss": "いちばん",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/preposition/—/1",
+          "fingerprint": "37f679192c2c3b0ca01c72c7aba92c99f9244ebd47ea83e86ee195e804cf6615",
+          "core": "c3",
+          "interpretation": "示した数を一組として値をつける",
+          "gloss": "～当たり",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/combining form/—/1",
+          "fingerprint": "0fa60ec443c401dfd243d323ff25d9f618b6d512c7fe1c3fdbb5434de0353e46",
+          "core": "c4",
+          "interpretation": "神の存在を認める立場の中心概念",
+          "gloss": "神",
+          "status": "verified"
+        },
+        {
+          "key": "extra/the + 楽器",
+          "fingerprint": "65b62c9ed0b5a24cb3bfd216b9c1e3143fb888332f0672e9713f225bdcc48387",
+          "core": "c1",
+          "interpretation": "個々の楽器を超えて種類を指す",
+          "gloss": "（無訳）",
+          "status": "verified"
+        },
+        {
+          "key": "extra/the + 人名（著名な本人）",
+          "fingerprint": "fd552274912cca306ccf7eafbec2026a47dc6651b701eebe5a20aaff4981e808",
+          "core": "c1",
+          "interpretation": "皆が知る著名人だと念を押す",
+          "gloss": "あの有名な",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in one's twenties",
+          "fingerprint": "98e1ed9b2424748e37c9294a59e54f3cc9962bc35e9fa96fae638aaec64eb555",
+          "core": "c1",
+          "interpretation": "年代はthe、本人の年齢層は所有格で特定する",
+          "gloss": "（所有格を使う）",
+          "status": "verified",
+          "note": "この例にtheはない。the twentiesは暦の年代、her twentiesは本人の20代を指す。"
+        },
+        {
+          "key": "extra/the same ... as",
+          "fingerprint": "96f85a7a97e17c0d42913cd0af5dddba9249063effa7fe22bab727c41bbd6e27",
+          "core": "c1",
+          "interpretation": "比べる相手と共通の一つを指す",
+          "gloss": "同じ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/the only ... to do",
+          "fingerprint": "64aef2c3f243d121e6f43bfe838c11102446c7c08c783d79cf7c983d7847b4f8",
+          "core": "c1",
+          "interpretation": "ほかの候補がなく一人に絞れる",
+          "gloss": "唯一の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/the very + 名詞",
+          "fingerprint": "fa1116a575709854308cad70b9ff2a779b0734cdfd8c75b72ee41195b8c8b90e",
+          "core": "c1",
+          "interpretation": "思い描いたものとぴたり重なる",
+          "gloss": "まさにその",
+          "status": "verified"
+        },
+        {
+          "key": "extra/the + 比較級 + of the two",
+          "fingerprint": "56ee85a087677a14403fdf39d947afe8fbaee5ff063cfad096eaf66578cdee23",
+          "core": "c1",
+          "interpretation": "二つのうち比較で一つに決まる",
+          "gloss": "より～な方",
+          "status": "verified"
+        },
+        {
+          "key": "extra/the last person to do",
+          "fingerprint": "b495dfbd8a31531d4f698536e07ad93ca85bbfa382587e90d6ecc823edc3fc88",
+          "core": "c1",
+          "interpretation": "可能性の順で最後に来る人",
+          "gloss": "まず～しない人",
+          "status": "verified"
+        },
+        {
+          "key": "extra/none the wiser",
+          "fingerprint": "41e3513bd2deb3ac0268c11a9ccac5f4355e2e9338b6cbb3976ac4e1974ed812",
+          "core": "c2",
+          "interpretation": "努力に見合う変化が少しもない",
+          "gloss": "依然として～ない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/the fact that",
+          "fingerprint": "b99e8bc7f4df00cf5101fc1821c65dce4aeafeddd2f0da717e87ab61007be010",
+          "core": "c1",
+          "interpretation": "後に続く内容で事実を特定する",
+          "gloss": "～という事実",
+          "status": "verified"
+        },
+        {
+          "key": "extra/the way + 節",
+          "fingerprint": "3c7072d27d568689af13a29ca2c4bc4d2bb8c781ac2af7bd5eb928badbb16c0b",
+          "core": "c1",
+          "interpretation": "どんなやり方かを後で示す",
+          "gloss": "～する仕方",
+          "status": "verified"
+        },
+        {
+          "key": "extra/the + 国名の複数形",
+          "fingerprint": "eae9a1c64037b9e4e0d8cf45bf999b575ee51f66d112cc1e182addb7248ecd31",
+          "core": "c1",
+          "interpretation": "国名の一部として一国を指す",
+          "gloss": "（無訳）",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:2",
+      "headword": "be",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/be-",
+        "https://www.etymonline.com/word/be",
+        "https://www.merriam-webster.com/dictionary/be"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "何であるかを結ぶ",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 bēon",
+                "meaning": "ある、なる"
+              }
+            ],
+            "meaning": "ある、存在する"
+          },
+          "bridge": "主語に正体・性質・居場所などを結びつける。現在形や過去形には別語源の形もある。"
+        },
+        {
+          "id": "c2",
+          "image": "動作の局面を示す",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 bēon",
+                "meaning": "ある、なる"
+              }
+            ],
+            "meaning": "ある、なる"
+          },
+          "bridge": "後ろの形と組んで進行・受け身・これからの行動などを示す。"
+        },
+        {
+          "id": "c3",
+          "image": "元素記号",
+          "origin": {
+            "parts": [
+              {
+                "form": "beryllium",
+                "meaning": "ベリリウム"
+              }
+            ],
+            "meaning": "ベリリウムの記号"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c4",
+          "image": "頭文字の略称",
+          "origin": {
+            "parts": [
+              {
+                "form": "B",
+                "meaning": "最初の語の頭文字"
+              },
+              {
+                "form": "E",
+                "meaning": "次の語の頭文字"
+              }
+            ],
+            "meaning": "BとEで始まる語の組み合わせ"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c5",
+          "image": "対象全体に及ぶ",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 be-",
+                "meaning": "周りに"
+              }
+            ],
+            "meaning": "周りに、全面に"
+          },
+          "bridge": "全体を覆う働きから、相手に作用を及ぼす動詞も作る。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vi/1a/1",
+          "fingerprint": "3d85a1b0308c33215ee4f22ecc9596f433e6fac39338cda9afb3dffdc769e304",
+          "core": "c1",
+          "interpretation": "図の記号と実物を対応させる",
+          "gloss": "～を表す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1b/1",
+          "fingerprint": "dae82320691e6453001cad8ff3db678b708641ad83a5a15246ab7a4702863a01",
+          "core": "c1",
+          "interpretation": "二つの呼び方を同じ人に結ぶ",
+          "gloss": "～だ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1c/1",
+          "fingerprint": "4e68f42a9f16fe0c3af0068ebd8d80863622266b001886c548004e05ba20a81b",
+          "core": "c1",
+          "interpretation": "部分を合わせて全体と等しい",
+          "gloss": "～を成す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1d/1",
+          "fingerprint": "349705af5be4a9aa05e23e54333c56cc85393989b4484304262939bfbda040c1",
+          "core": "c1",
+          "interpretation": "主語がどんな状態かを示す",
+          "gloss": "～である",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1e/1",
+          "fingerprint": "a82d209e2020edfb86d07518e999c71670b2db464f526b28603de9651ce92d9b",
+          "core": "c1",
+          "interpretation": "主語を職業の仲間に入れる",
+          "gloss": "～である",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2a/1",
+          "fingerprint": "a668039a21915c6ca2ff844804cc3369f2d62789894e8fe9eaef4c7030a653a0",
+          "core": "c1",
+          "interpretation": "ある時代が存在したと示す",
+          "gloss": "～があった",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2b/1",
+          "fingerprint": "d2a7182679080a4676b03cf53572d71d08c9de6b15ebec46a45aae701e68bd8e",
+          "core": "c1",
+          "interpretation": "物をその所在と結びつける",
+          "gloss": "～にある",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2c/1",
+          "fingerprint": "61b39be04312da02eb829b29155cf3a8bbda17327b22a7aaefddfd0034fa8ab3",
+          "core": "c1",
+          "interpretation": "今ある状態を変えずにおく",
+          "gloss": "そのままにする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2d/1",
+          "fingerprint": "d62b120f0131c43fd363135e83dfb68dc9b5d059d02b67b9f455ed139719fbda",
+          "core": "c1",
+          "interpretation": "出来事を時点と結びつける",
+          "gloss": "開かれる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2e/1",
+          "fingerprint": "8554d531d31569af707812d10fc3a93a5362555fbcf551fd0eb9a42479515e52",
+          "core": "c1",
+          "interpretation": "ある場所にいた経験を振り返る",
+          "gloss": "行ったことがある",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary verb/1/1",
+          "fingerprint": "81a2b85d6b2d8c9ed117f27a60f8e21abab431dd95abb54cd3b32d4281d10909",
+          "core": "c2",
+          "interpretation": "主語を作用を受ける側に置く",
+          "gloss": "～された",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary verb/2/1",
+          "fingerprint": "68f5fbd2cf6afbd1455e0f02061b5d6ad14732adad2d3d7795be4b5cd78d6f5b",
+          "core": "c2",
+          "interpretation": "動作の途中にいる",
+          "gloss": "～している",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary verb/4/1",
+          "fingerprint": "f22f8d6136defb5742a31456867533447a096f0dcbbe874ce3a9184d430d9839",
+          "core": "c2",
+          "interpretation": "これから行うことが決まっている",
+          "gloss": "～する予定だ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/auxiliary verb/5/1",
+          "fingerprint": "7487dd907411488a7d096afddaec1126e062d8ab484748d7af2c36a24847b8d6",
+          "core": "c2",
+          "interpretation": "一部の英語変種で反復する習慣を示す",
+          "gloss": "常々～する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/symbol/—/1",
+          "fingerprint": "decf91877ce36d279f6c52bfd0d50754873f09b140014bbc0f7b9a5ff366135d",
+          "core": "c3",
+          "interpretation": "元素名の冒頭二文字で示す",
+          "gloss": "ベリリウム",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/abbreviation/2/1",
+          "fingerprint": "5df40b94cfa0f978cec296acb36f4d6e3e84343685ca4611afab156397cbcfef",
+          "core": "c4",
+          "interpretation": "BachelorとEngineeringの頭文字",
+          "gloss": "工学士",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/abbreviation/5/1",
+          "fingerprint": "8a059c27ee5099fef05c515747ebad4603c33f1c2b591764b06bf092ac8332eb",
+          "core": "c4",
+          "interpretation": "BritishとEnglishの頭文字",
+          "gloss": "イギリス英語",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/prefix/1/1",
+          "fingerprint": "090aec77fea4fb157ecfd58fe39c48f117e45db9b2c81630a3effb44e7e3a99b",
+          "core": "c5",
+          "interpretation": "飛び散るものが表面を覆う",
+          "gloss": "～に飛び散る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/prefix/2/1",
+          "fingerprint": "e2582b50a3356776d880710be00cd9ba35a8d1ac1708b9b67311cd3aa7fa475e",
+          "core": "c5",
+          "interpretation": "混乱が頭全体に及ぶ",
+          "gloss": "すっかり～させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/prefix/3/1",
+          "fingerprint": "2d4c03963baf104d6debf2aa36468233bbdc91ec264a709d38e9ba06d66f707a",
+          "core": "c5",
+          "interpretation": "飾りを全身にまとわせる",
+          "gloss": "～で飾った",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/prefix/4/1",
+          "fingerprint": "6d6d1c4d4c459f44cc3604af55d2c75c3a80ccff0701785b164c78cd787e4d98",
+          "core": "c5",
+          "interpretation": "両側に脚を広げるように越える",
+          "gloss": "～をまたぐ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/prefix/5/1",
+          "fingerprint": "e8d0b4e51c0769d528a1b174ad9afd66dea86be52636c77b2dca41081cf7b88d",
+          "core": "c5",
+          "interpretation": "相手に友として接する",
+          "gloss": "友になる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/prefix/7/1",
+          "fingerprint": "9ad2e71cc6e41c5380ab939b2389de7a495e8bf06830d66e33f19924459513db",
+          "core": "c5",
+          "interpretation": "絶えず相手に苦しみを与える",
+          "gloss": "悩ませる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be to do（指示・義務）",
+          "fingerprint": "b2043cf84e4f48abe3912838905916b772bc9f4c3c251c4443c818c7924fa412",
+          "core": "c2",
+          "interpretation": "決められた行動を相手に課す",
+          "gloss": "～しなさい",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be to do（のちの出来事）",
+          "fingerprint": "c9f6514b55522eef80ab996cf6d843e30d36922259fe226ba19c4b789319c609",
+          "core": "c2",
+          "interpretation": "後から見て実際にたどった成り行き",
+          "gloss": "～することになる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/if ... be to do（目的達成の条件）",
+          "fingerprint": "e3960a63fa7990f188232a76944dc16e6af6097cad94afa5d581fd2ad0c7aa8b",
+          "core": "c2",
+          "interpretation": "実現を目指すことを条件に置く",
+          "gloss": "～するつもりなら",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be nowhere to be found",
+          "fingerprint": "da5d239dd751c580c7b2f07205a6d65e9946ae6e2555712089e8ba3121c75462",
+          "core": "c2",
+          "interpretation": "見つけられる場所が一つもない",
+          "gloss": "どこにも見つからない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be being + 形容詞",
+          "fingerprint": "cbbcb60d2afeaca9b0d0ecc47101b9d5a8b3dd17a3cfa7a6d214078de882bc15",
+          "core": "c2",
+          "interpretation": "一時的な振る舞いに焦点を当てる",
+          "gloss": "今は～している",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be being done",
+          "fingerprint": "a8b9e363eebac0be6eb36c7f81b10473f413fa9e787c6e9229b5db77d064f03e",
+          "core": "c2",
+          "interpretation": "作用を受けている途中にある",
+          "gloss": "～されている",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be going to",
+          "fingerprint": "8e7ee34eaac435bda2f0ebe6cda21febfdc94e96d5179d471b1adb75a93b2667",
+          "core": "c2",
+          "interpretation": "今の兆候から先の展開を見通す",
+          "gloss": "～しそうだ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be about to do when",
+          "fingerprint": "51a76d1e73f58ed364440a544053a1922404d8fd263786f9f04f11d231985c87",
+          "core": "c2",
+          "interpretation": "行動の直前まで来ている",
+          "gloss": "～するところだ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be supposed to",
+          "fingerprint": "25b2624811ec03522fb3cbfb01c6c43ed26d8446066fed17c94b62b20bca202c",
+          "core": "c2",
+          "interpretation": "周囲から期待される行動がある",
+          "gloss": "～することになっている",
+          "status": "verified"
+        },
+        {
+          "key": "extra/if I were",
+          "fingerprint": "02d8c03d218753acc1be3edee87e6145b2d1054ca95d0fb950e0ccb424c13abd",
+          "core": "c1",
+          "interpretation": "現実とは違う立場に身を置く",
+          "gloss": "もし～なら",
+          "status": "verified"
+        },
+        {
+          "key": "extra/were ... to do（倒置）",
+          "fingerprint": "10aff2bad6ae02c7fd5c0bb551d7bdf6171058a9f8b893ff46645f18823cbae6",
+          "core": "c2",
+          "interpretation": "起きたと仮定する未来を遠くに置く",
+          "gloss": "仮に～すれば",
+          "status": "verified"
+        },
+        {
+          "key": "extra/要求のthat節の原形",
+          "fingerprint": "9673565db5928ae94621fded808caeca00b171f0f6976df20990addb66bd2cd4",
+          "core": "c2",
+          "interpretation": "事実の報告をせず要求の中身を示す",
+          "gloss": "～されるように",
+          "status": "verified"
+        },
+        {
+          "key": "extra/there seems to be",
+          "fingerprint": "d6668ebfc53b2b354e238f74efaf03dbbf7e6b0b4ef5eefb65b0c8337ed479ef",
+          "core": "c1",
+          "interpretation": "何かが存在するらしいと述べる",
+          "gloss": "～がある",
+          "status": "verified"
+        },
+        {
+          "key": "extra/it is ... that（強調）",
+          "fingerprint": "3eed33261d7f9485f7be6ea3b3841d8b84bb734f92da1a410c0e895cbf2ed404",
+          "core": "c1",
+          "interpretation": "出来事の担い手を一人に絞る",
+          "gloss": "～したのは…だ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be of + 抽象名詞",
+          "fingerprint": "b52aa0cc825bfe311b8c4b561052488ec03b279749a8688bc9a23d8adf1b994d",
+          "core": "c1",
+          "interpretation": "役に立つ性質を主語に結びつける",
+          "gloss": "役に立つ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be up to",
+          "fingerprint": "3f096518c33a14570ec7827498371ccf19f80ed62d093f7168cff050d2a6cae8",
+          "core": "c1",
+          "interpretation": "決める責任の所在を示す",
+          "gloss": "～次第だ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be over",
+          "fingerprint": "67ca4a83ab4672f8c3b062d998e5bdc03b69ae18a268827541f09b3f95072b29",
+          "core": "c1",
+          "interpretation": "終わりを過ぎた状態にある",
+          "gloss": "終わっている",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be back",
+          "fingerprint": "d23555ced38b65a38397c36c0e1bc7003370343529aa6f1fb67e75d9dafad6bc",
+          "core": "c1",
+          "interpretation": "元の場所に再びいる状態を見込む",
+          "gloss": "戻る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be on",
+          "fingerprint": "45eb0831e79c2ba767981a936f7bd35d91118cb91ff9b71a2e1711d6eb671f5f",
+          "core": "c1",
+          "interpretation": "予定がまだ有効な状態にある",
+          "gloss": "予定どおりある",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be off",
+          "fingerprint": "e450f2857ba03f2a251118471fa623ce19d5e84fc017f5a1f76b0a0b5c96194d",
+          "core": "c1",
+          "interpretation": "その場から離れる段階にある",
+          "gloss": "出発する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be into",
+          "fingerprint": "c022bbeaf32897f3d8d950a54a3300879eea9d957f0f297e01b038b0f709fe44",
+          "core": "c1",
+          "interpretation": "興味の対象に深く入り込んでいる",
+          "gloss": "～に夢中だ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be through with",
+          "fingerprint": "8accf2f58586974ad3768631f165c1225b549c57ec3c591e36dbd73bfe97d982",
+          "core": "c1",
+          "interpretation": "必要な作業を最後まで通り抜けた",
+          "gloss": "～を終えている",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be it ... or ...",
+          "fingerprint": "71be5699c0afe104a10ed5d75c13c4ddaa50dc70a79f0547d1f01988d677f39c",
+          "core": "c1",
+          "interpretation": "どの選択肢を仮定しても話は同じ",
+          "gloss": "～であれ",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

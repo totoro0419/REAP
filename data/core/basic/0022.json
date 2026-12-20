@@ -1,0 +1,883 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:22",
+      "headword": "as",
+      "status": "verified",
+      "sources": [
+        "https://ahdictionary.com/word/search.html?id=A5472500",
+        "https://www.etymonline.com/word/as",
+        "https://www.merriam-webster.com/dictionary/as"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "同じ線に重ねる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 eall",
+                "meaning": "すっかり"
+              },
+              {
+                "form": "swā",
+                "meaning": "そのように"
+              }
+            ],
+            "meaning": "まったくそのように"
+          },
+          "bridge": "程度・様子・役割を別のものに重ねて捉える。"
+        },
+        {
+          "id": "c2",
+          "image": "背景を添える",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 eallswā",
+                "meaning": "ちょうどそのように"
+              }
+            ],
+            "meaning": "そのように"
+          },
+          "bridge": "同時に進むことを背景に置くと、理由や対照としても読める。"
+        },
+        {
+          "id": "c3",
+          "image": "ローマの貨幣",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 as",
+                "meaning": "貨幣単位"
+              }
+            ],
+            "meaning": "古代ローマの銅貨"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c4",
+          "image": "文字aを数える",
+          "origin": {
+            "parts": [
+              {
+                "form": "a",
+                "meaning": "文字a"
+              },
+              {
+                "form": "-s",
+                "meaning": "複数"
+              }
+            ],
+            "meaning": "字母の複数形"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c5",
+          "image": "名称の略記",
+          "origin": {
+            "parts": [
+              {
+                "form": "As／AS",
+                "meaning": "語頭の文字や頭文字"
+              }
+            ],
+            "meaning": "元素・地名・学位名の記号"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adverb/1/1",
+          "fingerprint": "bb0a04f4a370664146ae6659c5c3f388b5fc47348671d9f94008bd3da1b77682",
+          "core": "c1",
+          "interpretation": "基準の厚さを一倍として比べる",
+          "gloss": "～の倍の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2/1",
+          "fingerprint": "ba27a5093d0856cb7a92885284897fcdaa33cb94d4734fc0bc444773c0c2893b",
+          "core": "c1",
+          "interpretation": "同類の具体例を並べる",
+          "gloss": "～など",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/3/1",
+          "fingerprint": "95aaf6b2c62ba51f1b1323513e99c0ed788b0b21e47309c146ab14f76963a116",
+          "core": "c1",
+          "interpretation": "ある視点から見える姿を重ねる",
+          "gloss": "～から見た",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/conjunction/1/1",
+          "fingerprint": "2aacdd7f2094282133541792c7f49d02ecfcef297f2c14094ce764b0b9478a86",
+          "core": "c1",
+          "interpretation": "実際とは違う様子に重ねる",
+          "gloss": "まるで～のように",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/conjunction/2/1",
+          "fingerprint": "1653aff521a4433e5e405618275685171fa1aa93298ee57d3adfb001a68aef32",
+          "core": "c1",
+          "interpretation": "予想した長さと実際が一致する",
+          "gloss": "～と同じくらい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/conjunction/3/1",
+          "fingerprint": "a022c424dee4a67bd5ecdae811d587aa3f969610ba1dba3a78400fdde8138000",
+          "core": "c1",
+          "interpretation": "見本と同じ手順をたどる",
+          "gloss": "～のとおりに",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/conjunction/4/1",
+          "fingerprint": "da2d0ddcc016a24edf62f297862f078e766826c1ef68922b3e1488c42c7b9f42",
+          "core": "c1",
+          "interpretation": "同じ種類の中で位置づける",
+          "gloss": "～としては",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/conjunction/5/1",
+          "fingerprint": "f1b28cdbc29f128f6fdfa5b81b18ec585866b4ec2c6ae9c5a49cf30a4fae305c",
+          "core": "c2",
+          "interpretation": "二つの出来事が同じ瞬間に重なる",
+          "gloss": "ちょうど～した時",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/conjunction/6/1",
+          "fingerprint": "51c48c6a3213cf6987a0c604be27b42a3f1e06b961f5e38df08287c9a67132bb",
+          "core": "c2",
+          "interpretation": "性質を先に認め予想と逆の話を続ける",
+          "gloss": "～だけれども",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/conjunction/7/1",
+          "fingerprint": "26b627523d5db9f6dd561134e3fca1da4220d7ec7ef8acaf0be4c4c8da37b99e",
+          "core": "c2",
+          "interpretation": "判断の背景となった事情を添える",
+          "gloss": "～なので",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/conjunction/8/1",
+          "fingerprint": "4c38d3026debc54b9d59af9280126edad8dae5cd388e5e8f040fb6a5d5734732",
+          "core": "c1",
+          "interpretation": "程度の大きさをその結果で示す",
+          "gloss": "～するほど",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/pronoun/1/1",
+          "fingerprint": "f6c5e83bf22fb3f0631d6d96d65410074d7a9b63237e595375bb4f14848e761c",
+          "core": "c1",
+          "interpretation": "示した条件に合う種類だけを取る",
+          "gloss": "～できるような",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/pronoun/2/1",
+          "fingerprint": "9477ded38e0b5b705a8264147bcd6358f675d1e9a191dd59b33c67006607e606",
+          "core": "c1",
+          "interpretation": "文全体をよくあることと重ねる",
+          "gloss": "よくあるように",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/preposition/1a/1",
+          "fingerprint": "5c994078ca6fd2fb0b7e84e5b2278f687e8746422788bd97ee130594422d3085",
+          "core": "c1",
+          "interpretation": "別々の人が一つの動きをする",
+          "gloss": "一体となって",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/preposition/1b/1",
+          "fingerprint": "dda5eff698c0afbadf1bf36082cc43b8d48c7b5efafd68ee5d0c58c752e60e19",
+          "core": "c1",
+          "interpretation": "感じ方が別のものと同じになる",
+          "gloss": "～のように",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/preposition/2/1",
+          "fingerprint": "30567ddc4d4365ba8437be03ff30e0c2531a7c2a5ddc5c5f685e18bf1138b418",
+          "core": "c1",
+          "interpretation": "人をある役割に重ねる",
+          "gloss": "～として",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/noun/1a/1",
+          "fingerprint": "9b1e78a1ae6db9c4bc6d764fe75b614a17178f4cac597d43be27690fca149a1e",
+          "core": "c3",
+          "interpretation": "古代の硬貨を一枚と数える",
+          "gloss": "アス銅貨",
+          "status": "verified"
+        },
+        {
+          "key": "mw/6/plural of a/—/1",
+          "fingerprint": "c96814fd80c1a0a51cbffed1b5c38053d37e8b9e67a4893cf3aec9436c3ed033",
+          "core": "c4",
+          "interpretation": "単語に含まれる同じ字を数える",
+          "gloss": "aの文字",
+          "status": "verified"
+        },
+        {
+          "key": "mw/8/symbol/—/1",
+          "fingerprint": "9feeb8a03791889e08bbcdceeac57c21a6bd0c5759d445fcae8c2000e824a0dd",
+          "core": "c5",
+          "interpretation": "元素名arsenicを二文字で表す",
+          "gloss": "ヒ素",
+          "status": "verified"
+        },
+        {
+          "key": "mw/9/abbreviation/3/1",
+          "fingerprint": "eb0a2b839e1edef4cc032234b07a1f26353b5ea87fa3d690f8234693387565e7",
+          "core": "c5",
+          "interpretation": "AmericanとSamoaの頭文字",
+          "gloss": "米領サモア",
+          "status": "verified"
+        },
+        {
+          "key": "mw/9/abbreviation/6/1",
+          "fingerprint": "dd2e30d24e047b041702dc356282b3e4342945819ceb4c6f1f9f217f3f9b76b7",
+          "core": "c5",
+          "interpretation": "AssociateとScienceの頭文字",
+          "gloss": "理学系の準学士",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as ... as possible",
+          "fingerprint": "82749bf3915af1f0d1cdf3dbb314169fb2805c6e944fb3e7ac3c5702033c707a",
+          "core": "c1",
+          "interpretation": "可能な限度と早さをそろえる",
+          "gloss": "できるだけ早く",
+          "status": "verified"
+        },
+        {
+          "key": "extra/not as ... as",
+          "fingerprint": "63e3a4caf7d552b2b074f7fcf7f274762be59888d323721a6afe732eaae516b9",
+          "core": "c1",
+          "interpretation": "比べる基準の難しさに届かない",
+          "gloss": "～ほど…でない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as many as",
+          "fingerprint": "1473ca8c70f0caeaf3eec4255213c307acc485f2f108245e857dae22c25edc24",
+          "core": "c1",
+          "interpretation": "意外に多い数まで達したと強調する",
+          "gloss": "～もの",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as ... so ...",
+          "fingerprint": "69658bd60b4f38c63b48a46032de3117697a79cd0290b62d522b0fb0cdad4be2",
+          "core": "c2",
+          "interpretation": "二つの変化が並行して進む",
+          "gloss": "～につれて",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as if",
+          "fingerprint": "c9ce7febc3c05ad2ee3e5888d339e1f50d5dd9da241e677c64723455fcd615c7",
+          "core": "c1",
+          "interpretation": "仮にそうなら見せるはずの様子と重ねる",
+          "gloss": "まるで～のように",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as soon as",
+          "fingerprint": "94a12c0981a0c57f38de5f5be45bbc9d496d227f741cd8624934cc1c87cf42dc",
+          "core": "c1",
+          "interpretation": "一方の開始をもう一方の直後に合わせる",
+          "gloss": "～するとすぐ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as long as 条件",
+          "fingerprint": "255e7b54a6ad2d01fe7a2f6485fc055b3527dd38cfae2c4973ba7779b749b57b",
+          "core": "c1",
+          "interpretation": "許される範囲を条件で区切る",
+          "gloss": "～する限り",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as long as 期間",
+          "fingerprint": "293a7b573e02808838291752ea598d5f9de7dc630e7063eb97f5795093871ff9",
+          "core": "c1",
+          "interpretation": "同じ期間いっぱい続く",
+          "gloss": "～する間ずっと",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as far as",
+          "fingerprint": "baa0054412fa459bff76bc55d475b7635e8f311bc725198a83537955a6caadfb",
+          "core": "c1",
+          "interpretation": "知識の及ぶ範囲に限って述べる",
+          "gloss": "～の知る限り",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as well as",
+          "fingerprint": "26f462488859e99ee49d6c954aaf7b12927db7a11aace3130c1f94d65acf6304",
+          "core": "c1",
+          "interpretation": "もう一方と同様に取り入れる",
+          "gloss": "～に加えて",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as well",
+          "fingerprint": "d8448a3428dc830929001c9614a81d174c0d54c61205666cc6a0d2d6d6f02eba",
+          "core": "c1",
+          "interpretation": "前に挙げたものに並べて加える",
+          "gloss": "～もまた",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as much as 譲歩",
+          "fingerprint": "01ae220df1fc29ac9d7fba47696805d05eb9eb7470a00baa5aed02611770f41a",
+          "core": "c2",
+          "interpretation": "強い願いは認めても事情は別だ",
+          "gloss": "いくら～でも",
+          "status": "verified"
+        },
+        {
+          "key": "extra/名詞＋as 譲歩",
+          "fingerprint": "9d8cc752cc2ef703e91fcb4128a3336a659a6b079fdeef1fdf629bb89ab6f13a",
+          "core": "c2",
+          "interpretation": "立場を先に出して予想を裏切る",
+          "gloss": "～ながら",
+          "status": "verified"
+        },
+        {
+          "key": "extra/動詞＋as 譲歩",
+          "fingerprint": "fa54e50929523efbfcbe8f384e75f51674c087c6e61974bfca2f2d6dc97d9cfe",
+          "core": "c2",
+          "interpretation": "どれだけ努力しても結果が変わらない",
+          "gloss": "いくら～しても",
+          "status": "verified"
+        },
+        {
+          "key": "extra/the same ... as",
+          "fingerprint": "03b4095123db1cddf065914b5f8135ced8a658e892eae5e68d40f983adb18bb3",
+          "core": "c1",
+          "interpretation": "同じものを比べる相手に結ぶ",
+          "gloss": "～と同じ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/regard A as B",
+          "fingerprint": "14a61eadc43dc2ca00ea9d45e187285cb2d4a41ae3d475b584b4a978571a08b4",
+          "core": "c1",
+          "interpretation": "一つの物を別のものと見なす",
+          "gloss": "～と見なして",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as a child",
+          "fingerprint": "0bf5866489d8869f2492d22e975b6abc645451c9ce445e0c593b156cf6fb753d",
+          "core": "c1",
+          "interpretation": "当時の自分の立場を示す",
+          "gloss": "～だった頃",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as for",
+          "fingerprint": "52ff1b785d61e8ac976e2e08e0c24b3f797122faf5e7949b68064bc634d7ac83",
+          "core": "c1",
+          "interpretation": "取り上げる話題を切り替える",
+          "gloss": "～については",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as to",
+          "fingerprint": "f83685f6a21343f025d547f950b2ded055b74f81280d71264c17370ccfd7644d",
+          "core": "c1",
+          "interpretation": "疑問の向かう内容を示す",
+          "gloss": "～に関して",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as of",
+          "fingerprint": "893541953aa58c983e53505f19cb3bf3967c73131f54d8dde84ed5ec6687041a",
+          "core": "c1",
+          "interpretation": "どの時点を基準にするか示す",
+          "gloss": "～付で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as it were",
+          "fingerprint": "04b3120b9da60d4c4159a72d80d4446d10d5f1cac3fe2e473fce9c5a604d75f1",
+          "core": "c1",
+          "interpretation": "仮にそう呼ぶならと比喩を添える",
+          "gloss": "いわば",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as it is",
+          "fingerprint": "2d46969952b89b2c2d1a3b1ec30704ed9edb3482744e53b2b7584a1c55e66bad",
+          "core": "c1",
+          "interpretation": "今の状態のままで評価する",
+          "gloss": "現状でも",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as is",
+          "fingerprint": "bd8e65a5633fbda17caf698a9d5879609387d8f012f3e29507f1a19bcd402022",
+          "core": "c1",
+          "interpretation": "手を加えず現状と同じ形で渡す",
+          "gloss": "現状のまま",
+          "status": "verified"
+        },
+        {
+          "key": "extra/such as",
+          "fingerprint": "bee6d085206d1d13d26aec45b4f9018199b90e8578ed25f7ce47e4d0a2454edb",
+          "core": "c1",
+          "interpretation": "種類を具体例に重ねて示す",
+          "gloss": "～のような",
+          "status": "verified"
+        },
+        {
+          "key": "extra/so as not to",
+          "fingerprint": "c6f9a0a5962d252dadb1e4307ad474cc4436e881808531ce81fbc4d3909edd26",
+          "core": "c1",
+          "interpretation": "望まない結果が起きないようにする",
+          "gloss": "～しないように",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as though",
+          "fingerprint": "3921c2f492a32de6203bba765ec3a91fc3c147f3034f28f1d55c025a1950debf",
+          "core": "c1",
+          "interpretation": "仮定した状況に話し方を重ねる",
+          "gloss": "まるで～のように",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:23",
+      "headword": "at",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/at",
+        "https://www.merriam-webster.com/dictionary/at"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "一点に合わせる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 æt",
+                "meaning": "～で、～に"
+              }
+            ],
+            "meaning": "～に、～のそばで"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "相手を名指しする",
+          "origin": {
+            "parts": [
+              {
+                "form": "@",
+                "meaning": "アットマーク"
+              }
+            ],
+            "meaning": "宛先を示す記号"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c3",
+          "image": "名称の略記",
+          "origin": {
+            "parts": [
+              {
+                "form": "At／AT",
+                "meaning": "語頭の文字や頭文字"
+              }
+            ],
+            "meaning": "元素・道・機構の記号"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/preposition/1/1",
+          "fingerprint": "0d6241b2fdbdf704a3ec9315658123ccd81e6241419a74df4be38f57ef99f593",
+          "core": "c1",
+          "interpretation": "待ち合わせ場所を一点として示す",
+          "gloss": "～で",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/2/1",
+          "fingerprint": "0627f1184ed6a2590ee6b952b89d58336b909373cbf504c8c29b23be954eeedd",
+          "core": "c1",
+          "interpretation": "動作を相手めがけて行う",
+          "gloss": "～に向かって",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/3/1",
+          "fingerprint": "4e6cc1fd56ee589fcc0449cb3f2549325245e1892bbe078838317f3f71f9ea13",
+          "core": "c1",
+          "interpretation": "能力を測る焦点を示す",
+          "gloss": "～が得意で",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/4/1",
+          "fingerprint": "ea86baea874cc666836988c878511ee6c500bd7c31d8e2af2c980b0c7cc99c87",
+          "core": "c1",
+          "interpretation": "ある状態に落ち着いている",
+          "gloss": "～の状態で",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/5/1",
+          "fingerprint": "6be9af9de5de902a4e6160678b1846c7611d03d1d6513d9a37591202716b8f83",
+          "core": "c1",
+          "interpretation": "行動のきっかけに応じる",
+          "gloss": "～に応じて",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/5/2",
+          "fingerprint": "fd82dd9dd02c4750911866209357d658220a04057ac837d60a91e3f737565bf1",
+          "core": "c1",
+          "interpretation": "反応が起きたきっかけを示す",
+          "gloss": "～を見て",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/5/3",
+          "fingerprint": "b6a817a993a9719e698bdd069d8dcb757157057cc79b81fe94e700ac0768fa8e",
+          "core": "c1",
+          "interpretation": "作業を進める調子を定める",
+          "gloss": "～のペースで",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/6a/1",
+          "fingerprint": "d42fcfde99e85c8611c6abc6226a941f16026a025ca5a1c69c95b60cb08d091b",
+          "core": "c1",
+          "interpretation": "速度を数値上の一点で示す",
+          "gloss": "～の速さで",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/6a/2",
+          "fingerprint": "c9196c12a2dd6cc9f4a9968a57b1485e83c129d78f4aa2eee6edb180639a7a79",
+          "core": "c1",
+          "interpretation": "温度の目盛りを一点に定める",
+          "gloss": "～度で",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/6a/3",
+          "fingerprint": "52da4b61936ebdb6ee00ba5b1d648e42f3f24919f38288e15c79547b300c6b40",
+          "core": "c1",
+          "interpretation": "順位のどこにいるか示す",
+          "gloss": "～の位置で",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/6b/1",
+          "fingerprint": "c0cb4678b79cc50da4c0e6beac0caaeabb52ceca0b329901c451fc3567f4d739",
+          "core": "c1",
+          "interpretation": "人生のある年齢を時点にする",
+          "gloss": "～歳で",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/6b/2",
+          "fingerprint": "8cc8362ef01a86738400413ecafc84ffaabc208f936c3866f2c14da1def85e36",
+          "core": "c1",
+          "interpretation": "時計上の一点を指定する",
+          "gloss": "～時に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/—/1",
+          "fingerprint": "59fdbd43a3554054aad2940614904d62990120f5ad4f2ec8a9f220afe007fbef",
+          "core": "c2",
+          "interpretation": "ネット上で名指しで異論をぶつける",
+          "gloss": "直接反論する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/symbol/—/1",
+          "fingerprint": "9513d9db4895661151709073e36fa6e0713af307dad303f3349959d7a1ee3ac6",
+          "core": "c3",
+          "interpretation": "astatineを二文字で示す",
+          "gloss": "アスタチン",
+          "status": "verified"
+        },
+        {
+          "key": "mw/6/abbreviation/3/1",
+          "fingerprint": "2ae4a0a3e52b71049bbe03c9056afb4393eaa1da823dee89f057d280f9312f00",
+          "core": "c3",
+          "interpretation": "AppalachianとTrailの頭文字",
+          "gloss": "アパラチア山道",
+          "status": "verified"
+        },
+        {
+          "key": "mw/6/abbreviation/6/1",
+          "fingerprint": "89646be5972f1dfdd8f5539457f56b52091c2ee353c3301e6de9baf1f40e1856",
+          "core": "c3",
+          "interpretation": "automaticとtransmissionの頭文字",
+          "gloss": "自動変速機",
+          "status": "verified"
+        },
+        {
+          "key": "extra/at first",
+          "fingerprint": "c867206642cb8470ffdd66927360aa81bfc0e5fcac65d05a595912417e74635d",
+          "core": "c1",
+          "interpretation": "物事が始まった時点に立つ",
+          "gloss": "初めは",
+          "status": "verified"
+        },
+        {
+          "key": "extra/at last",
+          "fingerprint": "384a57d6f1616861c438fb6e43036d7aa963d92f0525ee987681512e4145ea88",
+          "core": "c1",
+          "interpretation": "待った末に最後の段階に達する",
+          "gloss": "ついに",
+          "status": "verified"
+        },
+        {
+          "key": "extra/at least",
+          "fingerprint": "05d3b766c382516c89725699ed0982c183c946ae93d4381a38f9172315b41f41",
+          "core": "c1",
+          "interpretation": "最低限必要な値に線を引く",
+          "gloss": "少なくとも",
+          "status": "verified"
+        },
+        {
+          "key": "extra/at most",
+          "fingerprint": "c6e5a5457f47b28918fab8095ee6fe9bb18e6e2c25256840a206a4fea3ba618c",
+          "core": "c1",
+          "interpretation": "最も大きい値に上限を置く",
+          "gloss": "多くても",
+          "status": "verified"
+        },
+        {
+          "key": "extra/at once 即座に",
+          "fingerprint": "d517cbe9253ce8acd0d696f4db3740581e19370529138e88d86d4c2efcd2bb6a",
+          "core": "c1",
+          "interpretation": "今この時点に行動を合わせる",
+          "gloss": "すぐに",
+          "status": "verified"
+        },
+        {
+          "key": "extra/at once 同時に",
+          "fingerprint": "1268145dc4d099600d98b6e10e4dad3d76b46c9f550cca534ea73ade91ba80df",
+          "core": "c1",
+          "interpretation": "複数のことを一時点に重ねる",
+          "gloss": "同時に",
+          "status": "verified"
+        },
+        {
+          "key": "extra/at times",
+          "fingerprint": "652df07ea72b076999c7cd987c2faceb3e46c26f6e0eb1505a59be0c83a489d8",
+          "core": "c1",
+          "interpretation": "時の流れの中の何点かで起きる",
+          "gloss": "時々",
+          "status": "verified"
+        },
+        {
+          "key": "extra/at a time",
+          "fingerprint": "d0008c28e00f0f8c75b59ff66e32839a1aea428bac0638c34802603367ea02b4",
+          "core": "c1",
+          "interpretation": "一回ごとの人数を区切る",
+          "gloss": "一度に",
+          "status": "verified"
+        },
+        {
+          "key": "extra/at the moment",
+          "fingerprint": "1c98640b44bfb9e63760d839b87ee84e6280694bc56e54a0b579efd169826f64",
+          "core": "c1",
+          "interpretation": "今という一点に限る",
+          "gloss": "今のところ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/at the end of",
+          "fingerprint": "34e29a5f5a74f343061889caae040b175071cd77d2619bc9913f47de446f215d",
+          "core": "c1",
+          "interpretation": "全体の最後の位置を示す",
+          "gloss": "～の終わりに",
+          "status": "verified"
+        },
+        {
+          "key": "extra/at risk of",
+          "fingerprint": "b2e0935ebcecf8ae99dabaf35414ee15fc7452da93d5ef36cc9a31df532bba9a",
+          "core": "c1",
+          "interpretation": "危険が現実になりうる立場にいる",
+          "gloss": "危険にさらされて",
+          "status": "verified"
+        },
+        {
+          "key": "extra/at the expense of",
+          "fingerprint": "814319206c61d87873b7a54f27362fecdc2b3df8e7ada090f57a44e707b8eacb",
+          "core": "c1",
+          "interpretation": "ある犠牲を代価として払う",
+          "gloss": "～を犠牲にして",
+          "status": "verified"
+        },
+        {
+          "key": "extra/at a loss",
+          "fingerprint": "8c1f0a1cab553f33f42c6a283322d9f85f82f03bea9efbf01993f0aeb3a8c9c5",
+          "core": "c1",
+          "interpretation": "方法が見つからない状態にある",
+          "gloss": "途方に暮れて",
+          "status": "verified"
+        },
+        {
+          "key": "extra/at home",
+          "fingerprint": "13fc9191a8e95a46fddf7e31d4da3095cbed82ece2f8d601c28d90fb1b543809",
+          "core": "c1",
+          "interpretation": "自宅にいるような安心感を持つ",
+          "gloss": "くつろいで",
+          "status": "verified"
+        },
+        {
+          "key": "extra/at all 疑問",
+          "fingerprint": "9310b1d58fdfde141950a1e28f49db757b480e656b3362162c2c453c0313b3cb",
+          "core": "c1",
+          "interpretation": "わずかな可能性まで問いに含める",
+          "gloss": "少しでも",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be aimed at doing",
+          "fingerprint": "a4f31b9339a5dbe59771f2fee51063f5e20093fc252f91cbab87175620c65686",
+          "core": "c1",
+          "interpretation": "行動の狙いを一点に定める",
+          "gloss": "～を目指して",
+          "status": "verified"
+        },
+        {
+          "key": "extra/arrive at",
+          "fingerprint": "ddccb72174f34104f74dd755d345780f92ef3538bcd8871cbc93571b173230f5",
+          "core": "c1",
+          "interpretation": "思考が一つの答えに行き着く",
+          "gloss": "～に達する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/shout at",
+          "fingerprint": "c0d437a5dcf388974ca29b9ec42abd2a1e5feec26faaf6a2b0a48a79f06853da",
+          "core": "c1",
+          "interpretation": "強い声を相手にぶつける",
+          "gloss": "～に怒鳴る",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:24",
+      "headword": "she",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/she",
+        "https://www.merriam-webster.com/dictionary/she"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "話題の女性を指す",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 sēo",
+                "meaning": "女性形の指示語（有力な説）"
+              }
+            ],
+            "meaning": "その女性、彼女"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/pronoun/1/1",
+          "fingerprint": "c0baa6e0b29048397f4238e16386829d0ea1a24bdc0416305888db6c0e72fbfb",
+          "core": "c1",
+          "interpretation": "先に出た女性を受け直す",
+          "gloss": "彼女は",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/pronoun/2/1",
+          "fingerprint": "8d091f571889435bf9bb28373507f5ec4654bd5630980b08c49c5862402e2a3c",
+          "core": "c1",
+          "interpretation": "船を人に見立てる伝統的な言い方",
+          "gloss": "その船は",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/pronoun/3/1",
+          "fingerprint": "07f33b3908b6093400a52fbd814e3eebc77dd277f4cf9b9becd42862ec187ce1",
+          "core": "c1",
+          "interpretation": "一般例として女性一人を想定する",
+          "gloss": "その人は",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/—/1",
+          "fingerprint": "fba880285aa9231ebe5b4d505cbcea1561cec350adeac59bd80ab0da2f16e49b",
+          "core": "c1",
+          "interpretation": "性別を代名詞で言い分ける",
+          "gloss": "雌",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/pronoun/—/1",
+          "fingerprint": "abaa13bc6fe7a0b0e01d1fa47e1afdea25e6f159eb5b0fbb51fcf2a96f16a64a",
+          "core": "c1",
+          "interpretation": "sheとheを重ねる古い略記",
+          "gloss": "彼または彼女",
+          "status": "verified"
+        },
+        {
+          "key": "extra/倒置のない代名詞主語",
+          "fingerprint": "8c560ec174cbcdf1470955a54166ae82e656026efaa9fed98705a94178f2a839",
+          "core": "c1",
+          "interpretation": "近づく女性に注意を向ける",
+          "gloss": "彼女が",
+          "status": "verified"
+        },
+        {
+          "key": "extra/付加疑問",
+          "fingerprint": "bba81423f2696ad121999dca76da380b850f24dea567a6ba74e95d23f170d04c",
+          "core": "c1",
+          "interpretation": "話題に出た女性を受け確認する",
+          "gloss": "彼女は",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

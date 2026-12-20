@@ -1,0 +1,938 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:576",
+      "headword": "baby",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/baby",
+        "https://www.merriam-webster.com/dictionary/baby"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "幼く世話を要する存在",
+          "origin": {
+            "parts": [
+              {
+                "form": "babe",
+                "meaning": "赤ん坊"
+              },
+              {
+                "form": "-y",
+                "meaning": "小ささや親しみ"
+              }
+            ],
+            "meaning": "小さな赤ん坊"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "親しみを込めた呼び方",
+          "origin": {
+            "parts": [
+              {
+                "form": "babe",
+                "meaning": "赤ん坊"
+              },
+              {
+                "form": "-y",
+                "meaning": "小ささや親しみ"
+              }
+            ],
+            "meaning": "小さな赤ん坊"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a(1)/1",
+          "fingerprint": "467b291d6188a1eb082f9a8f9f66a847f13bacce4b1b0902f59224a69280332e",
+          "core": "c1",
+          "interpretation": "生まれて間もない幼い子",
+          "gloss": "赤ちゃん",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1a(2)/1",
+          "fingerprint": "a8f91d5930d615f3935894c4e56bfadfa0aabbe926468cc30fdba36112b0241a",
+          "core": "c1",
+          "interpretation": "母親が世話をする動物の子",
+          "gloss": "子ども",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "4c21bf70e8805a3c3a90db65acc2c8f50b3c8585719a8230b3f49a595f1778f8",
+          "core": "c1",
+          "interpretation": "仲間の中で一番年下の人",
+          "gloss": "最年少",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "6c0fcb14efe968ec301d7e2c52d205a625d5de7146fe883c9d75d88e7a0588ee",
+          "core": "c1",
+          "interpretation": "幼い子のように弱音を吐く人",
+          "gloss": "泣き虫",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "85b9d78de2f5a983b2c4acfb66d11d606b00002e2db0980eb58ed10514198676",
+          "core": "c1",
+          "interpretation": "自分で生み育てるように世話する計画",
+          "gloss": "自分の大事な企画",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "1cfaf5670ab4e806facb2fdedfd4e54aca31aa84ab43d8e47d8fe1b1e88a07e2",
+          "core": "c2",
+          "interpretation": "歌の中で魅力的な人を指す俗称",
+          "gloss": "かわいい女性",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/1",
+          "fingerprint": "bb746d598825d0ae981e94fd8e17110d27d6cb1e3cd9725a729fe1054ea29d6e",
+          "core": "c2",
+          "interpretation": "なれなれしく人に呼びかける",
+          "gloss": "ねえ、いい男",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3c/1",
+          "fingerprint": "b5a23b2e8aa0cb36e42bb58aa0d4bc17aee6bc8c618bd2f1d9cf23e50d20849f",
+          "core": "c2",
+          "interpretation": "親しい相手を愛情を込めて呼ぶ",
+          "gloss": "愛しい人",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "6f78ed5c1f437aefbbf19cf731d029d9492ebfabc783bcdcbc4ce6e401860f4d",
+          "core": "c2",
+          "interpretation": "大切な物を人のように呼ぶ",
+          "gloss": "こいつ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1/1",
+          "fingerprint": "8a051df4548561d3c0b9c0431ddf33474a3a4ba51e05b1824956c82d978e3d65",
+          "core": "c1",
+          "interpretation": "乳児が使うために作った",
+          "gloss": "赤ちゃん用の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/2/1",
+          "fingerprint": "bf0e15b69b9b10e41a39b12753c30614cfc14bce76bc61852608068788581622",
+          "core": "c1",
+          "interpretation": "育ちきる前の小さな",
+          "gloss": "小ぶりの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/1/1",
+          "fingerprint": "daa630a726629e4610da6a341101f29f60dc3b3fba4bc19249276afef8583be6",
+          "core": "c1",
+          "interpretation": "幼い子のように何でも世話する",
+          "gloss": "子ども扱いする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/2/1",
+          "fingerprint": "17bc856ca0f37179d98d44bd6c4bd5412bb473ddb91867dc2da010eb3f7fe635",
+          "core": "c1",
+          "interpretation": "壊れないよういたわって扱う",
+          "gloss": "だましだまし使う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have a baby",
+          "fingerprint": "111dc941c6a5adeaf0e2471b64ec9189e694a6ba11a97bccc968daf4257799f4",
+          "core": "c1",
+          "interpretation": "子を産んで親になる",
+          "gloss": "出産する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/take baby steps",
+          "fingerprint": "c2063e26f4186f9142f7a9911518554052a8e9e6d18f651c53408b0e82c27481",
+          "core": "c1",
+          "interpretation": "幼児の歩みのように小さく進む",
+          "gloss": "小さな一歩",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:577",
+      "headword": "successful",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/successful",
+        "https://www.merriam-webster.com/dictionary/successful"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "狙った成果が出る",
+          "origin": {
+            "parts": [
+              {
+                "form": "success",
+                "meaning": "成功"
+              },
+              {
+                "form": "-ful",
+                "meaning": "満ちた"
+              }
+            ],
+            "meaning": "よい結果を伴う"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1/1",
+          "fingerprint": "fd660169a0672c38d97c31c373787924314a7043db36bf36e3bf64b03241f982",
+          "core": "c1",
+          "interpretation": "計画した目的まで届く",
+          "gloss": "成功した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "8224f2cd6d71ca97d9ec36d0de28030cd3f8ff549c186a552b7f264e04c8e49b",
+          "core": "c1",
+          "interpretation": "仕事で成果を重ね評価を得る",
+          "gloss": "成功した",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be successful in doing",
+          "fingerprint": "1eff09f0b71afe633024da81d1580cd2f893f64df9e907b6a3878fc242ac26b7",
+          "core": "c1",
+          "interpretation": "具体的な試みが実を結ぶ",
+          "gloss": "〜に成功する",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:578",
+      "headword": "sing",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/sing",
+        "https://www.merriam-webster.com/dictionary/sing"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "節をつけて響かせる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 singan",
+                "meaning": "歌う・歌で語る"
+              }
+            ],
+            "meaning": "歌う・歌で語る"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vi/1a/1",
+          "fingerprint": "2da3b1b2b154dce696d8c5fe62b7e8888dab85cf61f8a03d98ae55350c93801e",
+          "core": "c1",
+          "interpretation": "声で旋律を正しくたどる",
+          "gloss": "歌う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1b/1",
+          "fingerprint": "dcb42c666cf6a82fe9049b069ca7e5ca1c2aac080f78fb642fc40dc6ef843e36",
+          "core": "c1",
+          "interpretation": "言葉を旋律に乗せて発する",
+          "gloss": "歌う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1c/1",
+          "fingerprint": "61ca0641e4bdd711ef59e168e9210c1968ebba03d197f71a22c2e309b2a6057e",
+          "core": "c1",
+          "interpretation": "歌声を仕事として届ける",
+          "gloss": "歌手をする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "652b99d3af32f7149f3bd8cbb312c63b9c81545a2e0e26c4da533bfbbe73fb1b",
+          "core": "c1",
+          "interpretation": "風の音が旋律のように響く",
+          "gloss": "鳴る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3a/1",
+          "fingerprint": "7b063f0423f5da34ca0e46046ab362886420f395cc00c6315457af0085240dc5",
+          "core": "c1",
+          "interpretation": "題材を詩の言葉で語る",
+          "gloss": "歌う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3b/1",
+          "fingerprint": "6e8456b6cf975ca755d9ec4805f75fc04b92cacf7771176cf632bea116cefe4b",
+          "core": "c1",
+          "interpretation": "韻律に思いを託して表現する",
+          "gloss": "詩を詠む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3c/1",
+          "fingerprint": "1dd6518924c8061d96caac64103ec2bdb55ce2d10fc6c3eada0a42cfb4bf7f2b",
+          "core": "c1",
+          "interpretation": "文章が音楽のように生き生き響く",
+          "gloss": "躍動感がある",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/4/1",
+          "fingerprint": "86fcef3fa7083615b57a58dfe702569ce0327a39b6ee63965f3ab7b2ce1d2d99",
+          "core": "c1",
+          "interpretation": "鳥が節のある声を響かせる",
+          "gloss": "さえずる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/5/1",
+          "fingerprint": "06244b32ea23cfa88d93d7f5ad700c2925ff7e0da85824391ee0cdc05e7977df",
+          "core": "c1",
+          "interpretation": "高い音が耳の中で響き続ける",
+          "gloss": "耳鳴りがする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/6/1",
+          "fingerprint": "9abc354b47e9faa37f0a01b0a7d1d6ee6a4abee3b043d3a2273640b962495178",
+          "core": "c1",
+          "interpretation": "遠くへ声を響かせて呼ぶ",
+          "gloss": "大声で呼ぶ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/7/1",
+          "fingerprint": "aed435d03089233c619938b31cbb6e48f569dc3905417e51110ac95dfc9fc214",
+          "core": "c1",
+          "interpretation": "隠していたことを声に出す俗語",
+          "gloss": "白状する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "ad5000f39363880be74d8b942a65cf9ef8d5642630f4709e87f1aeadff3a5bc3",
+          "core": "c1",
+          "interpretation": "返事を旋律に乗せる",
+          "gloss": "歌って答える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1.especially/1",
+          "fingerprint": "98e5338d3a3805605761e6f84f4c8c5e7b89458f9099b2941548d296af4ffa88",
+          "core": "c1",
+          "interpretation": "曲を声で演じる",
+          "gloss": "歌う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "022f35d1a00047163b01f8ce5a0e123065d74557655934810400d78e34a1b8c0",
+          "core": "c1",
+          "interpretation": "功績を詩によって伝える",
+          "gloss": "詠う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "8189ddf2e2b3c620e79afdd1fe4d99fe88605281d615880073fbbfc2fa999e41",
+          "core": "c1",
+          "interpretation": "祈りの言葉に節をつける",
+          "gloss": "唱える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4/1",
+          "fingerprint": "01d1c792ef4f2981d1cbf27cfeaa9e2ece7363c1da85dd1d0e0a37959ce918bb",
+          "core": "c1",
+          "interpretation": "歌声で眠りに導く",
+          "gloss": "歌って寝かせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/—/1",
+          "fingerprint": "dc2d839e211e6e59a600d8c4e70f59732a7aeca32c48ae4e41aca6e2d1146cf1",
+          "core": "c1",
+          "interpretation": "皆で声を合わせて歌う催し",
+          "gloss": "歌の集い",
+          "status": "verified"
+        },
+        {
+          "key": "extra/sing along with",
+          "fingerprint": "1217745d31f46b5ffed1af06212f5545d4e5d2f937a34240ed57b4742ad14790",
+          "core": "c1",
+          "interpretation": "流れる曲に自分の声を重ねる",
+          "gloss": "一緒に歌う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/sing someone's praises",
+          "fingerprint": "08d13e073913926465bcaed58a95c5d3bacba16c878c123a52188d2ef6780dd6",
+          "core": "c1",
+          "interpretation": "たたえる声を広く響かせる",
+          "gloss": "しきりに褒める",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:579",
+      "headword": "competition",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/competition",
+        "https://www.merriam-webster.com/dictionary/competition"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "同じ目標を競う",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 com-",
+                "meaning": "共に"
+              },
+              {
+                "form": "pet",
+                "meaning": "求める"
+              },
+              {
+                "form": "-ition",
+                "meaning": "行為"
+              }
+            ],
+            "meaning": "同じものを求めること"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "178c9e7500de0ea5f62492c6860bc76c3dfbb1d801c63816474907cbb1ce57ff",
+          "core": "c1",
+          "interpretation": "同じ客を得ようと互いに争う",
+          "gloss": "競争",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "a5c5bb6fb187e8ffa7b1477d04e0e26c965421b7c330375deea1cbf0f0912062",
+          "core": "c1",
+          "interpretation": "限られた資源を取り合う",
+          "gloss": "奪い合い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "8bf94222d6dec859ed28bcae8a35d92a1e10982d046969594a0a2c3599ff7f50",
+          "core": "c1",
+          "interpretation": "技量を比べ順位を決める場",
+          "gloss": "コンクール",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2.also/1",
+          "fingerprint": "539b78468c1f2ebc3087238a5f75b2018906b02e52e09796327c35c4096bd458",
+          "core": "c1",
+          "interpretation": "同じ市場で競う相手の総称",
+          "gloss": "競合他社",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in competition with",
+          "fingerprint": "146414f0071f98da3b8ad48b8f18e36ef9f84e0c72e7e7de5f13c200499c3698",
+          "core": "c1",
+          "interpretation": "一つの資金源をめぐり張り合う",
+          "gloss": "競合する",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:580",
+      "headword": "reference",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/reference",
+        "https://www.merriam-webster.com/dictionary/reference"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "関係する先を指す",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 re-",
+                "meaning": "戻して"
+              },
+              {
+                "form": "fer",
+                "meaning": "運ぶ"
+              },
+              {
+                "form": "-ence",
+                "meaning": "行為・もの"
+              }
+            ],
+            "meaning": "関係する先に戻すこと"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "2f15efea3030c32e3ea9abddd1167427dffc3140d6cb284f7dc47e86062d4987",
+          "core": "c1",
+          "interpretation": "話の中で特定の件に触れる",
+          "gloss": "言及",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "5dcabd3bfb7cffb9382bcdc6cfa4eab02753b7dc2380c9b022f131342e72da47",
+          "core": "c1",
+          "interpretation": "文書が何に関わるかを示す",
+          "gloss": "〜に関して",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "0c0abd140f074ad6be050cf34fcec96c1d34830e678f4ec1da7e0d98678ceb91",
+          "core": "c1",
+          "interpretation": "話題として一度も取り上げない",
+          "gloss": "言及しない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/1",
+          "fingerprint": "0d288fbcbcd45a0ec6f997e119b2b208e2883b08341c72b1670276a6f894afc6",
+          "core": "c1",
+          "interpretation": "元の記述があるページを指し示す",
+          "gloss": "参照ページ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3c/1",
+          "fingerprint": "477d874782a3effbec26f0ec250a7d485bebe45082d1ac6929d3e9d96946d952",
+          "core": "c1",
+          "interpretation": "必要な情報に戻って確かめる",
+          "gloss": "参照",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4a/1",
+          "fingerprint": "5aa5e3e63634e1954fd10389476dcf65beeda7b6714935fff154d777ed83bae4",
+          "core": "c1",
+          "interpretation": "人柄や能力を確かめるため頼る相手",
+          "gloss": "照会先",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4b/1",
+          "fingerprint": "2bb01e5b88db0cbf550cfcf80047d9f77c70e5bb5e2abfeec798395ebd9d1cde",
+          "core": "c1",
+          "interpretation": "本人の評価を伝えるための文書",
+          "gloss": "推薦状",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4c(1)/1",
+          "fingerprint": "564b059a440e4e014a869517033fc0e8d636ca4253a572bd3f6f5637476544b7",
+          "core": "c1",
+          "interpretation": "根拠を確かめに戻れる資料の一覧",
+          "gloss": "参考文献",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4c(2)/1",
+          "fingerprint": "00a2369cded0e48f93f7b7285347a298e9c811f56e4bb04ef8ebad899f3faefb",
+          "core": "c1",
+          "interpretation": "疑問が生じた時に調べる資料",
+          "gloss": "参考資料",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4d/1",
+          "fingerprint": "d173ce24bc04ee46d86bf96307fa6e2cf0e388548217ef64740add8d0a13f699",
+          "core": "c1",
+          "interpretation": "語が指し示す先",
+          "gloss": "指示対象",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/—/1",
+          "fingerprint": "f8f5032da0d475cadd1591657a25c23de5c125ca4c190f18421331f7badbf72b",
+          "core": "c1",
+          "interpretation": "必要な箇所を引いて調べるための",
+          "gloss": "参考図書の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/—.especially/1",
+          "fingerprint": "3083739b59380a39bb1493d4a8989786363e9fd35d3a9c1c2fe9f6de67dddf88",
+          "core": "c1",
+          "interpretation": "測るときに立ち戻る基準の位置",
+          "gloss": "基準点",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/1a/1",
+          "fingerprint": "82196b44eb09bc6f06b6c446b5e7494594253886963bf6fa936820252bf23841",
+          "core": "c1",
+          "interpretation": "根拠となる資料の所在を示す",
+          "gloss": "出典を明記する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/1b/1",
+          "fingerprint": "bbd4a5a83aa06e10545bad47fabe88837c7960b87821eae0142c3ec5c82bb985",
+          "core": "c1",
+          "interpretation": "考えの裏付けとして資料を挙げる",
+          "gloss": "引用する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/2/1",
+          "fingerprint": "23f006a8eefd5e85b4e0414b55c1504d9af3d032a079937f52277148c0deb03b",
+          "core": "c1",
+          "interpretation": "必要な情報を引けるよう分類して示す",
+          "gloss": "整理して示す",
+          "status": "verified"
+        },
+        {
+          "key": "extra/for future reference",
+          "fingerprint": "1e165c2896de8c94810d49c9f7db3a50cb8cddea229d87c581ba221d5e63a5fb",
+          "core": "c1",
+          "interpretation": "後で確かめる手がかりにする",
+          "gloss": "後日の参照",
+          "status": "verified"
+        },
+        {
+          "key": "extra/frame of reference",
+          "fingerprint": "b386d7624686240d88e53f2feea79643f40316e4e8d07b771b280c78ee6daa11",
+          "core": "c1",
+          "interpretation": "比べるとき共通して頼る考え方の枠",
+          "gloss": "判断の枠組み",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:581",
+      "headword": "argument",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/argument",
+        "https://www.merriam-webster.com/dictionary/argument"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "筋道を立てて説く",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 arguere",
+                "meaning": "明らかにする"
+              },
+              {
+                "form": "-ment",
+                "meaning": "手段・結果"
+              }
+            ],
+            "meaning": "明らかにする根拠"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "話の中心となる題材",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 arguere",
+                "meaning": "明らかにする"
+              },
+              {
+                "form": "-ment",
+                "meaning": "手段・結果"
+              }
+            ],
+            "meaning": "明らかにする根拠"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c3",
+          "image": "働きに必要な項",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 arguere",
+                "meaning": "明らかにする"
+              },
+              {
+                "form": "-ment",
+                "meaning": "手段・結果"
+              }
+            ],
+            "meaning": "明らかにする根拠"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c4",
+          "image": "複素数の向き",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 arguere",
+                "meaning": "明らかにする"
+              },
+              {
+                "form": "-ment",
+                "meaning": "手段・結果"
+              }
+            ],
+            "meaning": "明らかにする根拠"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "e8ea6007f34475b50e275659b15d6077e32c001748865a35f03bbe76d132c75c",
+          "core": "c1",
+          "interpretation": "根拠を順につないで結論に至る",
+          "gloss": "論証",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "a1670a5fd7e767a8511fc74c47e82cc6895480bd5ce00f354f8ca6b9b03076d1",
+          "core": "c1",
+          "interpretation": "前提から結論まで組み立てた考え",
+          "gloss": "主張",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c/1",
+          "fingerprint": "e5c39847befa4905edc690c44618039e5d1af65638c88b6ee3ce2335fb4a3b74",
+          "core": "c1",
+          "interpretation": "異なる言い分をぶつけ合う",
+          "gloss": "口論",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "d76a46498b23d673f7601f836b39e72abd161478edb0aed6f4b93fd5b1ba8aa4",
+          "core": "c1",
+          "interpretation": "ある選択を支持する根拠",
+          "gloss": "理由",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "726fb1ff83feeb9645be8bdb6ec6dabb95f882c282af9d25f031dd140b8810cc",
+          "core": "c1",
+          "interpretation": "読み手を根拠で納得させる文章形式",
+          "gloss": "論説",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "a39cb71d1d1f03e17314f2dcbc2b743b2e8e0a4e09026f29686fb5dce2b65361",
+          "core": "c2",
+          "interpretation": "作品が何を語るかを短くまとめる",
+          "gloss": "あらすじ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "8509ab59d7f31f87137c29136ee0fe9b863333f1c8a3ae96eba3f27717e0961f",
+          "core": "c2",
+          "interpretation": "作品で取り上げる中心の事柄",
+          "gloss": "題材",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5a/1",
+          "fingerprint": "b3bacaeef3b60371aef157267e6aa7f59217aa96e758f7aee6052dc7d7eade2f",
+          "core": "c3",
+          "interpretation": "関数に渡して値を決める入力",
+          "gloss": "引数",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5b/1",
+          "fingerprint": "ebaf56f570ea459c5e3ce28693260aa35f3ccbb74b0d9234864573c317699bbb",
+          "core": "c3",
+          "interpretation": "動詞が意味上求める人や物の役割",
+          "gloss": "項",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5c/1",
+          "fingerprint": "1eb894c71e39d9511008b6425e9d055d0aeb2a6447a0275ae39c35706f915586",
+          "core": "c4",
+          "interpretation": "正の実軸から測る角度",
+          "gloss": "偏角",
+          "status": "verified"
+        },
+        {
+          "key": "extra/for the sake of argument",
+          "fingerprint": "cdd07abcd6e334abc43e21ba5eb33e3915ce7cc38710c8d65ec713e11f6bc8c3",
+          "core": "c1",
+          "interpretation": "議論を進めるためだけに仮定する",
+          "gloss": "議論のために",
+          "status": "verified"
+        },
+        {
+          "key": "extra/argument against",
+          "fingerprint": "c70fb2c0b97d00f607a4099140ad797f047e9bef6932c1d90c6fcadd60ba3907",
+          "core": "c1",
+          "interpretation": "反対の立場を支える一番の根拠",
+          "gloss": "反対理由",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:582",
+      "headword": "adult",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/adult",
+        "https://www.merriam-webster.com/dictionary/adult"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "成長して一人前",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 ad-",
+                "meaning": "〜へ"
+              },
+              {
+                "form": "alēscere",
+                "meaning": "成長する"
+              }
+            ],
+            "meaning": "成長しきった"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1/1",
+          "fingerprint": "47bd8036c2d358f1c3594172e28eab537b3ddb4843201b56d7dcf10231a096ea",
+          "core": "c1",
+          "interpretation": "動物が育ちきった段階の",
+          "gloss": "成体の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "6ff050509e53555e8b04447bd8d0514ab509b5f2c00c4df9c61fd2589786d165",
+          "core": "c1",
+          "interpretation": "子どもの段階を過ぎて学ぶ",
+          "gloss": "成人の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3/1",
+          "fingerprint": "0f34b8f9208e4e6a38e08720836562780bd553bab15f820c99f56e1500752c32",
+          "core": "c1",
+          "interpretation": "大人を対象にしている",
+          "gloss": "成人向けの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/—/1",
+          "fingerprint": "75c31c5c2d77b63d57ceb4c19ef406c89844a543bae1ff73ef5a381aa540f1b0",
+          "core": "c1",
+          "interpretation": "成長を終えた鳥を幼鳥と分ける",
+          "gloss": "成鳥",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/—.especially/1",
+          "fingerprint": "2f9aefe5871efd4f33a8b4403104803a44107112e125d5cc6384b9b6ccce86cb",
+          "core": "c1",
+          "interpretation": "法律上の一人前として扱う人",
+          "gloss": "成人",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vi/1/1",
+          "fingerprint": "654f2f5c4dcdcfc3656679fbecb1dd404579f3fab335780d8e835e5fbd8e0ab3",
+          "core": "c1",
+          "interpretation": "自立した生活に伴う用事をこなす",
+          "gloss": "大人の務めを果たす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vi/2/1",
+          "fingerprint": "081ba38fb8c93f4ef0fbf5210324aebc056425f05069913bd847e0796a0dc120",
+          "core": "c1",
+          "interpretation": "一人前らしい振る舞いが身につく",
+          "gloss": "大人になる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as an adult",
+          "fingerprint": "43f3f048e73f133687afe60218f4251cd41ece1727b9e7e1002a23408f1f9624",
+          "core": "c1",
+          "interpretation": "成長した後の立場から見直す",
+          "gloss": "大人になってから",
+          "status": "verified"
+        },
+        {
+          "key": "extra/adult supervision",
+          "fingerprint": "734d711fdc18cd6b2423de195dff898d3af2707b185f4bd39dedd036de94aceb",
+          "core": "c1",
+          "interpretation": "子どもに責任を持てる人の",
+          "gloss": "大人の",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

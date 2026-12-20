@@ -1,0 +1,958 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:417",
+      "headword": "pick",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/pick",
+        "https://www.merriam-webster.com/dictionary/pick"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "つついて取り出す",
+          "origin": {
+            "parts": [
+              {
+                "form": "中英語 picken",
+                "meaning": "つつく"
+              }
+            ],
+            "meaning": "つつく"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "勢いを上げる",
+          "origin": {
+            "parts": [
+              {
+                "form": "中英語 picken",
+                "meaning": "つつく"
+              }
+            ],
+            "meaning": "つつく"
+          },
+          "bridge": "pick up では動きの勢いに焦点が移る。"
+        },
+        {
+          "id": "c3",
+          "image": "競技で動きを遮る",
+          "origin": {
+            "parts": [
+              {
+                "form": "中英語 picken",
+                "meaning": "つつく"
+              }
+            ],
+            "meaning": "つつく"
+          },
+          "bridge": "競技では相手の進路やパスを遮るプレーを指す。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "fbcf717df8ca7500af39d562975c783b989b750b29381e68ec04d7c587ff6eaf",
+          "core": "c1",
+          "interpretation": "道具の先で突いて崩す",
+          "gloss": "掘り起こす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "f8dce1e0c721db4514c10d0704add949e615acfde49e893506b186ab4e6b83d0",
+          "core": "c1",
+          "interpretation": "細かい物だけつまみ出す",
+          "gloss": "取り除く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "fc52b2af3eae8d5ddb3b491535eb1ac5e40d9d2d31ac13dab1143a8268b91078",
+          "core": "c1",
+          "interpretation": "つついて残った肉を取り切る",
+          "gloss": "つついてきれいにする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3a/1",
+          "fingerprint": "d081d5a16ea793f124f99232dba0aa22b85b2dc04333611194c4441bda694c75",
+          "core": "c1",
+          "interpretation": "実を一つずつ枝から取る",
+          "gloss": "摘む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3b/1",
+          "fingerprint": "557658aaed1021de6fc58d3a31301b2bb7bb9b2edcee4a9792998fec0165fdfa",
+          "core": "c1",
+          "interpretation": "候補から一つを取り出す",
+          "gloss": "選ぶ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3c/1",
+          "fingerprint": "b5bb78e7ea92257ee47acdeb97c75a036c85a9192b7f6618e2b4496acb5dfcee",
+          "core": "c1",
+          "interpretation": "足を置ける所を一歩ずつ選ぶ",
+          "gloss": "慎重に進む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4a/1",
+          "fingerprint": "0cad9fda24b89965ea1c201cc92635bc2e02345e30cf52422847a90d12474791",
+          "core": "c1",
+          "interpretation": "人の持ち物をそっと抜き取る",
+          "gloss": "すり取る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4b/1",
+          "fingerprint": "cb5b32a0f4bccef63bab076c6f2e326189f958d9e9fc076ce65e2c3460f7191a",
+          "core": "c1",
+          "interpretation": "知恵を少し分けてもらう",
+          "gloss": "知恵を借りる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5/1",
+          "fingerprint": "7de0cd51bf2fe8d47099a760c27df22b3a69e54b11db3f9ff2d3a3eb56c891f4",
+          "core": "c1",
+          "interpretation": "わざわざ争いのきっかけを作る",
+          "gloss": "けんかを売る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6a/1",
+          "fingerprint": "19d432998cdea39795b40982bcc85dbd22a2c95a32a04387352afe4c4a50ed25",
+          "core": "c1",
+          "interpretation": "隙間を先の細い物でつつく",
+          "gloss": "ほじる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6b/1",
+          "fingerprint": "807471b6fa735767d9288126917306dac53ddbdbb340d808e0121262cf661573",
+          "core": "c1",
+          "interpretation": "弦を一本ずつ指先ではじく",
+          "gloss": "つま弾く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6c/1",
+          "fingerprint": "1c44958c1cdd4a45b2f7de9660aef8341b06c378545c16a2b30bc5ade1eb05b8",
+          "core": "c1",
+          "interpretation": "細い先で絡みを少しずつ分ける",
+          "gloss": "ほぐす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/7/1",
+          "fingerprint": "934a979d9315f78d8e03664baf4e64a300250b7b7885682d2489d97bf091e335",
+          "core": "c1",
+          "interpretation": "細い道具で中の仕組みを動かす",
+          "gloss": "錠をこじ開ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "fb411bbf49c8568c289b98f36c55b3b90aecca2a3aeca532826e417c1e4b99d2",
+          "core": "c1",
+          "interpretation": "同じ所を繰り返し突いて削る",
+          "gloss": "こつこつ掘る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "093722b10e32b83c92fdfeb0834f0bbcf97e17f51394f11cb5bf023ef9e60b60",
+          "core": "c1",
+          "interpretation": "実を摘んで集める作業に入る",
+          "gloss": "収穫する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3/1",
+          "fingerprint": "e2bb95806748d5f89f9deab5adcb7f6ef32a2117d2923fa4581789c05d300b84",
+          "core": "c1",
+          "interpretation": "他人の物をこっそり抜き取る",
+          "gloss": "すりを働く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/4/1",
+          "fingerprint": "53509c2d2446bbd53c1038563e620dd7ee37eaa59f92abe0b30755243ba56682",
+          "core": "c1",
+          "interpretation": "少量ずつつまむだけで終わる",
+          "gloss": "つつく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "9b167c4b81d6c74c8254f14791be4d71149d8cb53195b88504d0451d97badc03",
+          "core": "c1",
+          "interpretation": "道具の先が一度当たること",
+          "gloss": "一突き",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2a/1",
+          "fingerprint": "eeb9afee1864abb1ef598fa44b7ea43dc30a6a57d0488f4d123524b73094e796",
+          "core": "c1",
+          "interpretation": "先に好きなものを選べる権利",
+          "gloss": "優先選択権",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2b/1",
+          "fingerprint": "2023c40b571dd80c4925a40cc6b531a942e5dfd248025426f5db14e57afb0c41",
+          "core": "c1",
+          "interpretation": "全体から選び抜いた最良のもの",
+          "gloss": "一番のもの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2c/1",
+          "fingerprint": "3f1f10ef964c895ee8c64f8a8975f4babc9061765696af1f00f39a2e41863a3e",
+          "core": "c1",
+          "interpretation": "自分が候補から選んだ人",
+          "gloss": "推薦する人",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3/1",
+          "fingerprint": "ddb4d863a20ad0f50aef667d1d07e072e7b5bf057a429ba2887442a88c9948e3",
+          "core": "c1",
+          "interpretation": "一度に摘み取った分",
+          "gloss": "収穫分",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4/1",
+          "fingerprint": "978ab863324c590f6e5b9a65fc1d3e6e2660cd3632678b6c802f7b69812c2251",
+          "core": "c3",
+          "interpretation": "相手の動きを遮って味方を空ける",
+          "gloss": "スクリーン",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/5/1",
+          "fingerprint": "6e2e730687f99f14ac8bf5411f63141bcad7c78664dafd7783f55856ea6e14b8",
+          "core": "c3",
+          "interpretation": "相手へのパスを途中で奪う",
+          "gloss": "インターセプト",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/1/1",
+          "fingerprint": "4098eafcbf46587252c96fbee06a82b5b4aba97af904fc6f4b046adf9f41ab74",
+          "core": "c1",
+          "interpretation": "先を打ち込んで掘る道具",
+          "gloss": "つるはし",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/2a/1",
+          "fingerprint": "81728792506d5190ec8ea17ab5ba5ff45eaa945ea57415158718eecaca1d22d3",
+          "core": "c1",
+          "interpretation": "細い先で刺して留める物",
+          "gloss": "串",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/2b/1",
+          "fingerprint": "3980e700ecb44a03798ce0a24ec36ca4fbfa6977340a9578302e4c22188f2ebf",
+          "core": "c1",
+          "interpretation": "錠の中を探る細い道具",
+          "gloss": "解錠用の針金",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/2c/1",
+          "fingerprint": "9e86a5356e62820879edae886e9b95d9fb0b2624c840741311c3ca8bc3057ccf",
+          "core": "c1",
+          "interpretation": "弦をはじくための小片",
+          "gloss": "ピック",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/4/1",
+          "fingerprint": "4751533aa916d927598b211e87dda1ed644a957bb5d3e8dbd69d140d70ed7d54",
+          "core": "c1",
+          "interpretation": "根元から髪を持ち上げる粗いくし",
+          "gloss": "アフロコーム",
+          "status": "verified"
+        },
+        {
+          "key": "extra/pick up（持ち上げる）",
+          "fingerprint": "e3775cb3d9fbdbcfbbbdf4459e083204cd84c67cb5129b07c612a7747298b6d8",
+          "core": "c1",
+          "interpretation": "下の物をつまんで持ち上げる",
+          "gloss": "拾う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/pick someone up",
+          "fingerprint": "9a91cfe2bec47ebe3b6b5c86a67a7283cea9405425b431a0a965ad7b572f66b4",
+          "core": "c1",
+          "interpretation": "人を途中で車に乗せる",
+          "gloss": "迎えに行く",
+          "status": "verified"
+        },
+        {
+          "key": "extra/pick up（習得）",
+          "fingerprint": "34b0c68e04d6a4d06ad1eaca65f75a15351748851672ddf8efe99aa2739ad14d",
+          "core": "c1",
+          "interpretation": "生活の中で少しずつ知識を拾う",
+          "gloss": "自然に覚える",
+          "status": "verified"
+        },
+        {
+          "key": "extra/pick up（感知）",
+          "fingerprint": "ece42e522f23f83a2e3d2ebadf88548d8c96b154f2526c2bc23795961761c624",
+          "core": "c1",
+          "interpretation": "弱い音まで捉えて取り込む",
+          "gloss": "拾う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/pick up（回復）",
+          "fingerprint": "b5c0f16c21ec677a2da60d04208ab6fef87c644b2f923e06046ac602c4a21fd1",
+          "core": "c2",
+          "interpretation": "低調だった動きに勢いが戻る",
+          "gloss": "上向く",
+          "status": "verified"
+        },
+        {
+          "key": "extra/pick up（買う）",
+          "fingerprint": "7ada518f8bab6077b0364213a59cb8467f7301ab15b47a203ba13b777fe561d7",
+          "core": "c1",
+          "interpretation": "ついでに必要な物を手に入れる",
+          "gloss": "買ってくる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/pick up where ... left off",
+          "fingerprint": "3d0d70c26d0149626258b9ca831131c2ffa450601f2fed81da19cb7e8877c354",
+          "core": "c1",
+          "interpretation": "途切れた所から話や作業を拾い直す",
+          "gloss": "再開する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/pick up on",
+          "fingerprint": "6b1446003220f70398e308853ddd17ea044c56292a48aa0f26161151d7b88592",
+          "core": "c1",
+          "interpretation": "微かな兆しを捉えて察する",
+          "gloss": "気づく",
+          "status": "verified"
+        },
+        {
+          "key": "extra/pick out（見分ける）",
+          "fingerprint": "116aff12fa1032e718310cfae0e4068a0811e8e6f8b2c3bdec659d13dfbdcad1",
+          "core": "c1",
+          "interpretation": "混じった音から一つを聞き分ける",
+          "gloss": "聞き分ける",
+          "status": "verified"
+        },
+        {
+          "key": "extra/pick out（選ぶ）",
+          "fingerprint": "2aac1651e5b056401b41eb5f368246f8e05696f652ce907dc2f94793466444bd",
+          "core": "c1",
+          "interpretation": "多くの中から合うものを選び出す",
+          "gloss": "選ぶ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/pick on",
+          "fingerprint": "7f3656cc0150b7dcb8a9ede22d0764472b050eccdfe0f9ac7bde1fcc1517f421",
+          "core": "c1",
+          "interpretation": "一人を標的に選んで攻撃する",
+          "gloss": "いじめる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/pick and choose",
+          "fingerprint": "717c3bd7d4f0ef9a882bf8b31d9047d3f9cc10e4b1087623105fd5925a714c6b",
+          "core": "c1",
+          "interpretation": "条件のよい相手だけを選び取る",
+          "gloss": "えり好みする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/pick apart",
+          "fingerprint": "002496f95b6adcf2938b85559169c4ac169bf43d3fd849cb2c8a031529ce1cb4",
+          "core": "c1",
+          "interpretation": "細かく分けて一つずつ欠点を探す",
+          "gloss": "細かく批判する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/pick up the pace",
+          "fingerprint": "2b9861a02a1c7a8faaf2aae9344152971acc5fdba34d5aee30dcdbfe31fb7ce5",
+          "core": "c2",
+          "interpretation": "進む速さを一段上げる",
+          "gloss": "ペースを上げる",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:418",
+      "headword": "personal",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/personal",
+        "https://www.merriam-webster.com/dictionary/personal"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "一人の人に結びつく",
+          "origin": {
+            "parts": [
+              {
+                "form": "person",
+                "meaning": "人"
+              },
+              {
+                "form": "-al",
+                "meaning": "〜に関する"
+              }
+            ],
+            "meaning": "個人に関する"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1/1",
+          "fingerprint": "1756a3bf0aa56abc46a813b41186f7466983ed6ba6ee064966f2b9566ec90993",
+          "core": "c1",
+          "interpretation": "公の立場を離れた事情",
+          "gloss": "私的な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a/1",
+          "fingerprint": "c0fa4d8fc800a38f54b1bd96c9c5d72f872ef4cfb1d2cbd5ea70ee17c51c44b7",
+          "core": "c1",
+          "interpretation": "代理を立てず本人が行う",
+          "gloss": "本人自らの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a.also/1",
+          "fingerprint": "a1d674b7c96e2b8cb9316416685b807aed8532925eb42167e3af26bd43cdc0f4",
+          "core": "c1",
+          "interpretation": "組織と切り離した自分の考え",
+          "gloss": "個人の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2b/1",
+          "fingerprint": "0ab7600e05471ec8716b63ec003af619fa03048be0148aa8e8da75fb905d45f4",
+          "core": "c1",
+          "interpretation": "一人ずつに向き合う",
+          "gloss": "個別の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3/1",
+          "fingerprint": "94bcd096fc372ceab470af1f48aca3f845a3cdf6179d3e57c0251d3fffab4a98",
+          "core": "c1",
+          "interpretation": "自分の体を清潔に保つこと",
+          "gloss": "身体の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4/1",
+          "fingerprint": "19ed1025ba89caaf4a12aa29de11736e0ca9eae65ec3479536a747dd64d3e258",
+          "core": "c1",
+          "interpretation": "議論が人そのものに向かう",
+          "gloss": "個人への",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5b/1",
+          "fingerprint": "64d9c1623a0727377d38cdc4e59662502418ee268db3e3383552ba269259e5bb",
+          "core": "c1",
+          "interpretation": "意思を持ち人と向き合える",
+          "gloss": "人格を持つ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/6/1",
+          "fingerprint": "26233691aa7c5391051c20bc2759e5e56c601514041a4d6c99d2432fdf7466f3",
+          "core": "c1",
+          "interpretation": "土地などの不動産と区別する財産",
+          "gloss": "動産の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/7/1",
+          "fingerprint": "e460b3bf982f1c7b53aee7619ba9e8d79f8ade636107eef7a3289a4c71469d78",
+          "core": "c1",
+          "interpretation": "話し手などの人称に応じて使う",
+          "gloss": "人称の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/8/1",
+          "fingerprint": "fd19051ffcd3fdbeedb1ba54b6fdd6907e9637caf10a02fdd453b03fc86d86d3",
+          "core": "c1",
+          "interpretation": "使う範囲を一個人に限る",
+          "gloss": "個人用の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "70fb16161870b6f871948bcf069c0456b4500932b6d22ff7e11ac04391c991ba",
+          "core": "c1",
+          "interpretation": "個人の近況を伝える短い記事",
+          "gloss": "消息記事",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "d3f3c8c6dce11e3c471f927308b6be99c9d3c0d318af0823b8ec1f6536fa85f1",
+          "core": "c1",
+          "interpretation": "個人から相手への呼びかけを載せる欄",
+          "gloss": "個人広告",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3/1",
+          "fingerprint": "847290962c7569121892da9e0ca97b05f365b35a9f1b70560235b70aff26c0ec",
+          "core": "c1",
+          "interpretation": "選手個人に記録される接触反則",
+          "gloss": "個人ファウル",
+          "status": "verified"
+        },
+        {
+          "key": "extra/get personal",
+          "fingerprint": "11db27d053f934c94a760d39593549fe92274b42d3105991a7611d5c86813668",
+          "core": "c1",
+          "interpretation": "話題を離れて相手の人格を攻める",
+          "gloss": "個人攻撃をする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/nothing personal",
+          "fingerprint": "b4baed098423174f69dff40e50a09389132797ddd1e27dee8cc1afa08352ddc1",
+          "core": "c1",
+          "interpretation": "その人だけに向けた扱いではない",
+          "gloss": "個人的な恨みはない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/personal best",
+          "fingerprint": "ebe0431fbe5cd94c7aa433a756299f388cb776e5c26e0f726146355a47d4ad47",
+          "core": "c1",
+          "interpretation": "自分の過去の記録だけと比べる",
+          "gloss": "自己ベスト",
+          "status": "verified"
+        },
+        {
+          "key": "extra/personal information",
+          "fingerprint": "902b7c13a40e59a2341ce99f94ff07549b30c479d54416d760164bdf2796d05a",
+          "core": "c1",
+          "interpretation": "特定の人に結びつく情報",
+          "gloss": "個人情報",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:419",
+      "headword": "animal",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/animal",
+        "https://www.merriam-webster.com/dictionary/animal"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "生きて動くもの",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 anima",
+                "meaning": "息・命"
+              },
+              {
+                "form": "-alis",
+                "meaning": "〜を持つ"
+              }
+            ],
+            "meaning": "息をする生き物"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "その種の存在",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 anima",
+                "meaning": "息・命"
+              },
+              {
+                "form": "-alis",
+                "meaning": "〜を持つ"
+              }
+            ],
+            "meaning": "息をする生き物"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "2291102e4f313f169a8c9faf3495ed792586e1ddcefda9af77f569dcb71bac35",
+          "core": "c1",
+          "interpretation": "植物などと区別する生物の一群",
+          "gloss": "動物",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "9a8b21eb56dcb4caf3f1077a3d530491d3d54ea81256ad073c9a2c8a07ce3940",
+          "core": "c1",
+          "interpretation": "人間と区別して他の生き物を指す",
+          "gloss": "動物",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "8f7dfe86b737996ed193d1a1959ca6841837be3f738d8e07bc4c7314eed1e7a6",
+          "core": "c1",
+          "interpretation": "鳥や魚と分けて毛のあるものを指す",
+          "gloss": "獣",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b.broadly/1",
+          "fingerprint": "b077b73b9881620b644ca289e0bb490c363404d1009c95135e8600f8b58c1987",
+          "core": "c1",
+          "interpretation": "虫と区別して背骨のある動物をまとめる",
+          "gloss": "動物",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "590064ad2534acc25df99fc60fbd13ec360bd836323412c481e1e385b511544a",
+          "core": "c1",
+          "interpretation": "理性を欠いた振る舞いを獣に重ねる",
+          "gloss": "野獣",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3.also/1",
+          "fingerprint": "ee58c3896a86cb10847816d49bdac889844cc7b59ab67eab82eef61b349a103e",
+          "core": "c1",
+          "interpretation": "人に潜む野生の衝動",
+          "gloss": "獣性",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "885d6c1b31869328d88dbca0ba3e1a43e1177cae2a852edbc8b7809d6ba9b75a",
+          "core": "c2",
+          "interpretation": "特定の活動を生きがいとする人",
+          "gloss": "生粋の政治好き",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5/1",
+          "fingerprint": "035a0bb393d33cb6ef184642cd993f7e609ae6039c1facbfc2f383f4141d5086",
+          "core": "c2",
+          "interpretation": "生き物の種類の違いを物事に重ねる",
+          "gloss": "別物",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5.also/1",
+          "fingerprint": "535dfd50b9b809b516d648a132642278d9ed5f63ae9a91e12ca86bf44df6aa26",
+          "core": "c2",
+          "interpretation": "想像上の生き物にたとえた存在",
+          "gloss": "存在",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1/1",
+          "fingerprint": "2dd72d49f5309d4f120259a99cff3098f8a6d496332b3a00826005225a19b38b",
+          "core": "c1",
+          "interpretation": "動物を原料として得た",
+          "gloss": "動物由来の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/2a/1",
+          "fingerprint": "04374b2785c3b99e86f355b70e328d911cd1bba10f7563415422ff7302d15179",
+          "core": "c1",
+          "interpretation": "考える前に体が反応する",
+          "gloss": "本能的な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/2b/1",
+          "fingerprint": "46eb26b60a527af9ffa39a29a3b992576cf337a57000d57d837ad37eb0f7a1d2",
+          "core": "c1",
+          "interpretation": "理性に対して肉体から生じる",
+          "gloss": "動物的な",
+          "status": "verified"
+        },
+        {
+          "key": "extra/no such animal",
+          "fingerprint": "898cda843053c8bd0a56054b9d8c04ce7501ab40bbfbc894e250d8118e97222d",
+          "core": "c2",
+          "interpretation": "その種のものの存在自体を否定する",
+          "gloss": "そんなもの",
+          "status": "verified"
+        },
+        {
+          "key": "extra/social animal",
+          "fingerprint": "8c9728bf63d6d0bedd1aa3d91d78fd0d2b7e6008ee4770c0e8c848c6308a4d92",
+          "core": "c1",
+          "interpretation": "人を生物の一種として捉える",
+          "gloss": "動物",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:420",
+      "headword": "arrive",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/arrive",
+        "https://www.merriam-webster.com/dictionary/arrive"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "目指す所に着く",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 ad",
+                "meaning": "〜へ"
+              },
+              {
+                "form": "ripa",
+                "meaning": "岸"
+              }
+            ],
+            "meaning": "岸に着く"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vi/1a/1",
+          "fingerprint": "4d8da753f86997e1bdfd54bc10bb1af29ee70cdd646a7111dec6a3ae41433cd1",
+          "core": "c1",
+          "interpretation": "移動の終点を一点として捉える",
+          "gloss": "到着する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1b/1",
+          "fingerprint": "e71ad1ce41584ec32c3ce5bffe1356d635bc401f783e3c488dadde7d5ba84a04",
+          "core": "c1",
+          "interpretation": "必要な人や手段が現場に届く",
+          "gloss": "駆けつける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "11d93e6404cbb9e74d84107342ad90771dc29d02b8a1e305c3a1a258a740468b",
+          "core": "c1",
+          "interpretation": "季節が今ここまでやって来る",
+          "gloss": "訪れる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3/1",
+          "fingerprint": "84b50aa4d78bd367b47bdfc7511a94701e72225a5b38776841d41387939bd0f5",
+          "core": "c1",
+          "interpretation": "目指した社会的地位にたどり着く",
+          "gloss": "成功する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/—/1",
+          "fingerprint": "95abab7281e3a1a23c6479ead49cc6ddc65bad81ec4d7e6dcfc0c25c92fd6dfd",
+          "core": "c1",
+          "interpretation": "成功して急に地位を得た人",
+          "gloss": "成り上がり",
+          "status": "verified"
+        },
+        {
+          "key": "extra/arrive in",
+          "fingerprint": "365a3342549b862357b9e42be0bb07a5b2322acb55e831f42279ebc423cd7ea4",
+          "core": "c1",
+          "interpretation": "広い地域の中に入って旅を終える",
+          "gloss": "〜に着く",
+          "status": "verified"
+        },
+        {
+          "key": "extra/arrive home",
+          "fingerprint": "4a75b696e0111f1f4f7b9abc3c1ba979c95cd532458be878abd1964ff3c61827",
+          "core": "c1",
+          "interpretation": "帰るべき所にたどり着く",
+          "gloss": "帰宅する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/arrive at a conclusion",
+          "fingerprint": "eaf56e16203de0de91ec22fcbaebcdfbd09433da8e943f3dd3e3269cd68ab05a",
+          "core": "c1",
+          "interpretation": "考えを進めて答えに行き着く",
+          "gloss": "結論に達する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/arrive at an agreement",
+          "fingerprint": "8e8e0f257553f417958776e61625e76e83f4fedc3edb56d1324dd6b352b6408b",
+          "core": "c1",
+          "interpretation": "話し合いの末に両者が同じ所に着く",
+          "gloss": "合意に達する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/arrive to find",
+          "fingerprint": "9c11ab74c72d6bdeab50a12f451a7152741ad8677722b402a0d375b253aaccc0",
+          "core": "c1",
+          "interpretation": "着いた時点で初めて状況を知る",
+          "gloss": "着いてみると",
+          "status": "verified"
+        },
+        {
+          "key": "extra/arrive safely",
+          "fingerprint": "93c15c340a5878ef2ed49d710a67dd228919de126439c73c3625e29ee1928377",
+          "core": "c1",
+          "interpretation": "目的地まで何事もなく行き着く",
+          "gloss": "無事に着く",
+          "status": "verified"
+        },
+        {
+          "key": "extra/arrive by",
+          "fingerprint": "40a18d12c59fee1f47fc6528c9f14a55b0ef366c6a9430b004c07f9f6faecd65",
+          "core": "c1",
+          "interpretation": "送られた物が受け手の所に着く",
+          "gloss": "届く",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:421",
+      "headword": "century",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/century",
+        "https://www.merriam-webster.com/dictionary/century"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "百をひとまとまりに",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 centuria",
+                "meaning": "百の集まり"
+              }
+            ],
+            "meaning": "百の集まり"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "b9da5d8d606522aa4d681cd0c12172e53087e1df45c540a4110c5f6567f6b8bc",
+          "core": "c1",
+          "interpretation": "百年分を時間の長さとして測る",
+          "gloss": "百年",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1/2",
+          "fingerprint": "cf005913e77ac546e22b3d0efbf085812ca861c46c099faf17e3a5bb23c254e3",
+          "core": "c1",
+          "interpretation": "暦を百年ずつに区切る",
+          "gloss": "世紀",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "98c85a8b4e85eba1fcff186f10fda15cf0ae6c95b8213f227d7032e5188a43bf",
+          "core": "c1",
+          "interpretation": "一人の打者が百点に達する",
+          "gloss": "百得点",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "bee892b1ee4ec6ae78523597d424e606e256a067dbe6387c42f1e346d76bb553",
+          "core": "c1",
+          "interpretation": "百人を基本とした軍の単位",
+          "gloss": "百人隊",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/1",
+          "fingerprint": "567e3085dfbee14088e225d4ff6a3deab4eac64bb21f7aab696fca138f5f099c",
+          "core": "c1",
+          "interpretation": "市民を投票の単位に分けた組",
+          "gloss": "ケントゥリア",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "467bf47023c7e45eb73e97608d0ebfa6d40be5888c4d179d24ddf587a3653cfc",
+          "core": "c1",
+          "interpretation": "距離が百の短距離種目",
+          "gloss": "百メートル走",
+          "status": "verified"
+        },
+        {
+          "key": "extra/at the turn of the century",
+          "fingerprint": "4271f60e809d00533acce3e4d8104db31357f09440732c9b74fd317020feb29c",
+          "core": "c1",
+          "interpretation": "百年単位の区切りが移る頃",
+          "gloss": "世紀の変わり目",
+          "status": "verified"
+        },
+        {
+          "key": "extra/for centuries",
+          "fingerprint": "fdf5004b7aeaa7ac23418b354625e08bb9a3bd83345995c8fb681da00de1f1c0",
+          "core": "c1",
+          "interpretation": "百年の区切りを何度も越える",
+          "gloss": "何世紀も",
+          "status": "verified"
+        },
+        {
+          "key": "extra/century-old",
+          "fingerprint": "0fcd29a931651020f15d6eaac5b650a22ad09ae56776faa73c72086dbc8c3774",
+          "core": "c1",
+          "interpretation": "経過年数を百年単位で捉える",
+          "gloss": "築百年の",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

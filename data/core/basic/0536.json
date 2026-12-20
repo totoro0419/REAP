@@ -1,0 +1,832 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:536",
+      "headword": "pull",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/pull",
+        "https://www.merriam-webster.com/dictionary/pull"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "引く力をかける",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 pullian",
+                "meaning": "引き抜く"
+              }
+            ],
+            "meaning": "引き抜く"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "行動や結果を引き出す",
+          "origin": {
+            "parts": [
+              {
+                "form": "pull",
+                "meaning": "引く"
+              }
+            ],
+            "meaning": "引き出す"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "0b9f89e7ded3053cf110b73498695c5a17245f334e5a3edbd8cdd1b3257c9cab",
+          "core": "c1",
+          "interpretation": "つかんだ物を手前に動かす",
+          "gloss": "引く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "47349f80c62b7c85d3d27b783261a5391d3682e3baa0ec2fec14d381ee61220b",
+          "core": "c1",
+          "interpretation": "両端を引いて長さを出す",
+          "gloss": "引き伸ばす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1c/1",
+          "fingerprint": "316f2f1dbbc3df3df9d6515f9b35282a165f93e9c1cb3a69279f598968f28f1a",
+          "core": "c1",
+          "interpretation": "筋肉を伸ばしすぎて傷める",
+          "gloss": "筋を痛める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1e/1",
+          "fingerprint": "6dfc481799fda610317c580e41df88919e34d2692e4686149d552e1271ab8176",
+          "core": "c1",
+          "interpretation": "水の抵抗を受けながら手前へ引く",
+          "gloss": "こぐ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "fb13ba120aad1510aaabb94d2f89b216a6ef17c9821a6d8e22941ab99000926e",
+          "core": "c1",
+          "interpretation": "根元から一本を引き離す",
+          "gloss": "抜く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "71a10e3b18525d5a6c4f0982005c086ed4921e943d2c3735842a447e3ee73258",
+          "core": "c1",
+          "interpretation": "地中の根ごと引き上げる",
+          "gloss": "引き抜く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2c/1",
+          "fingerprint": "cde98e12d7a00123308199691cc1c03fcfe482adb831c49da6d46c4d71d2a59d",
+          "core": "c1",
+          "interpretation": "埋まった歯を引き出す",
+          "gloss": "抜く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "737eef7e28913c8ac3c07c7801d8918a2e78b539faf230e635b8608f055b5bfc",
+          "core": "c1",
+          "interpretation": "腕を引き込む側へ球を打つ",
+          "gloss": "引っ張る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4/1",
+          "fingerprint": "592ff33c4d5de5931c2aff63a68f350bbfa013d3c60881cc8b100e73dc4d5f3c",
+          "core": "c1",
+          "interpretation": "反対方向へ引いて分ける",
+          "gloss": "引き裂く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6a/1",
+          "fingerprint": "c27dea57fc756e9f92c5017d9e7b242ad57b43a602076133d28fb62663202737",
+          "core": "c1",
+          "interpretation": "放送の列から番組を引き上げる",
+          "gloss": "打ち切る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6b/1",
+          "fingerprint": "324cab8300a9494cca2a0761169e1550665045fea10485d6c82dc3df91789980",
+          "core": "c1",
+          "interpretation": "与えていた許可を引き戻す",
+          "gloss": "取り消す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/7/1",
+          "fingerprint": "65d14256bdea40b85b920bb37eea16e3aebffb48d7c6f72b8fd817b33559735a",
+          "core": "c1",
+          "interpretation": "隠し持っていた物を引き出す",
+          "gloss": "取り出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/8a/1",
+          "fingerprint": "c9414568e28f095aa1067387c8129d33df96b7e3d07729f545bcc1ad8ad3b2f3",
+          "core": "c2",
+          "interpretation": "割り当てられた勤務を引き受ける",
+          "gloss": "勤務に就く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/8b/1",
+          "fingerprint": "2d5d4e9a7ce527a1271a31ed3df74e54c83ad8c8edf9d35ad44f3d1a2383881d",
+          "core": "c2",
+          "interpretation": "人を驚かせる仕掛けを実行する",
+          "gloss": "いたずらを仕掛ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/9a/1",
+          "fingerprint": "bc3cce0735ebd3ee758b36fe49cf93b498ab23660c12b6ca501d76b5968d2f82",
+          "core": "c1",
+          "interpretation": "顔の筋肉を動かし表情を作る",
+          "gloss": "顔をする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/9b/1",
+          "fingerprint": "989eeebed0a20ab20f7da65f8f4645d50c6874afb76f519252dfc0a3fbdeff73",
+          "core": "c2",
+          "interpretation": "有名な人物と同じ行動をしてみせる",
+          "gloss": "〜のまねをする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/10a/1",
+          "fingerprint": "b50aa74264a6098c8b727782fcec8139699c66219d7dcea5859a65077e2415b5",
+          "core": "c1",
+          "interpretation": "人の関心を引いて中へ呼び込む",
+          "gloss": "集客する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/10b/1",
+          "fingerprint": "39659d64694bccbf49fdbb88a1d33100ea216fb3a43e17c620bd5beb68e2d4df",
+          "core": "c2",
+          "interpretation": "努力して成績を手に入れる",
+          "gloss": "取る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/11/1",
+          "fingerprint": "a864394977a42e3a1f09db3131c38bfaf0b53ec897fef6f14c55623e9d292549",
+          "core": "c2",
+          "interpretation": "地位を持ち出して要求を通す",
+          "gloss": "地位を振りかざす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1a/1",
+          "fingerprint": "5872145f8fece8c80d36e53f99d680f2a38dae7bba7d6931bf2ab4d4439d48a2",
+          "core": "c1",
+          "interpretation": "押す側と逆から力をかける",
+          "gloss": "引く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1b/1",
+          "fingerprint": "063753d778f6c8b2cb4c8dd6195edcb7828be2702cc6488fd23b5b3b7a952041",
+          "core": "c1",
+          "interpretation": "車両が動き駅の外へ出る",
+          "gloss": "発車する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1c(1)/1",
+          "fingerprint": "98a95a89df5333070d0edda88521ffb47d196c7e623c133d3ea4a624fcca6264",
+          "core": "c1",
+          "interpretation": "飲み物を口に長く吸い込む",
+          "gloss": "ぐっと飲む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1c(2)/1",
+          "fingerprint": "76893a2433e09ec2b10c5f659ea7150af215d9a6eea397aa09afbade0214fedd",
+          "core": "c1",
+          "interpretation": "煙を口元に引き込む",
+          "gloss": "吸う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1d/1",
+          "fingerprint": "9a4876c1679bd90ec330597da0867a5a07f24cada68789870b69eda4d6908e42",
+          "core": "c1",
+          "interpretation": "抑えられる力に逆らって引く",
+          "gloss": "強く引っ張る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "af6c41e5b8932191edbc744c6020d81d6df2c3745957791603143a6e8f153fdf",
+          "core": "c1",
+          "interpretation": "武器を手元に引き抜く",
+          "gloss": "銃を抜く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3/1",
+          "fingerprint": "1ccb11924674c2933a6d0d76d9c374729593ff88209415f4357739ee216887e8",
+          "core": "c1",
+          "interpretation": "引くと外側に動く",
+          "gloss": "引き出せる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/4/1",
+          "fingerprint": "b3c77a0c1f556bdb43f328f2434a626c09fb38537d73101aee45f2acde44055e",
+          "core": "c1",
+          "interpretation": "勝つ側へ力を貸す気持ちを示す",
+          "gloss": "応援する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1a/1",
+          "fingerprint": "6f395c06e040c9b1ae7307d3f48efb30e3fd78e948a2447a97ff3df5de698086",
+          "core": "c1",
+          "interpretation": "一度ぐっと手前へ引く動き",
+          "gloss": "ひと引き",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b(1)/1",
+          "fingerprint": "873cdd5c19facbe0df8b92a34f39cd7d9ae79faa837bad5c961d61cd20c32ef8",
+          "core": "c1",
+          "interpretation": "口の中に長く引き込む一回分",
+          "gloss": "ひと飲み",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b(2)/1",
+          "fingerprint": "54c52ead6c7bd9f66f60c936f3737f6fa9427a3e95e2d16ad261a8a7c4fd0fc0",
+          "core": "c1",
+          "interpretation": "煙を一度吸い込む動き",
+          "gloss": "一服",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1c/1",
+          "fingerprint": "1a2bb1d99746899ba1a5b4d0abf020c9ca4ad073f43c19cf703100ee3932bb5c",
+          "core": "c1",
+          "interpretation": "体を引き上げるように力の要る道",
+          "gloss": "きつい登り",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1d/1",
+          "fingerprint": "e683d20ac93bfd0e3d6212140341112c78a452aa6ab4631e32b02c9da1a32af0",
+          "core": "c1",
+          "interpretation": "物を手前へ動かす力の大きさ",
+          "gloss": "引く力",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1e/1",
+          "fingerprint": "874dbf6fec8defa9275dae067a1dcbd0642806c8ca2abad899e111f9c39000d4",
+          "core": "c1",
+          "interpretation": "重い物を引く力を競う催し",
+          "gloss": "牽引競技",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2a/1",
+          "fingerprint": "71706ce0145b1cd09b6f5ee4dd8ae212633b88ffb70309db978e5f1aa0f8088f",
+          "core": "c2",
+          "interpretation": "自分に有利な結果を引き寄せる強み",
+          "gloss": "優位",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2b/1",
+          "fingerprint": "716439b02b649838a55847047d0949726503f4ead85052d607ce133dcc60ae8a",
+          "core": "c1",
+          "interpretation": "人の判断を動かせる力",
+          "gloss": "影響力",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4/1",
+          "fingerprint": "135fe683adde1dbf6bc8340a1dfc73279235cea37b1c682fdb9f12c94c5f08df",
+          "core": "c1",
+          "interpretation": "指をかけて引くための部品",
+          "gloss": "取っ手",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/5/1",
+          "fingerprint": "682c4af4e3bd723601a5fccbfca2a6823cdefe5544fc9349953ccf09844a4818",
+          "core": "c1",
+          "interpretation": "心を引き戻そうとする力",
+          "gloss": "引力",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/6/1",
+          "fingerprint": "75c77977eed9d07bff8e38815b387d631565caf5755958f3f15d0db46cbf99e4",
+          "core": "c1",
+          "interpretation": "筋肉が引き伸ばされて受けた傷",
+          "gloss": "肉離れ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/pull off",
+          "fingerprint": "61e6b73a64ccf04e6269510cfce31013f1776185d7f4277896bef1c0653039bf",
+          "core": "c2",
+          "interpretation": "難しい結果をうまく手にする",
+          "gloss": "成し遂げる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/pull over",
+          "fingerprint": "e12bb64f5770e51198d54c73912759b518042a4783ce36c7e224c79e860ea891",
+          "core": "c1",
+          "interpretation": "車を道の端へ寄せる",
+          "gloss": "路肩に寄せる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/pull up",
+          "fingerprint": "709d0de7ca03b125c7ec916bf1cd8ac2f1f6fa23504ef42171f0bf6fcc99cc84",
+          "core": "c1",
+          "interpretation": "進んできた車が位置を定めて止まる",
+          "gloss": "止まる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/pull out of",
+          "fingerprint": "da31c4ab24bd610ebb0ceff322e6cd4647e49909c9f9c33ad856a48f125a3fd2",
+          "core": "c1",
+          "interpretation": "関わっていた所から身を引く",
+          "gloss": "撤退する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/pull through",
+          "fingerprint": "5c5f0b5c856a4d518f7f36d4cab1ca02ee2caa3550d4c0080a790c78fd86b01c",
+          "core": "c1",
+          "interpretation": "危険な時期を抜けて生き延びる",
+          "gloss": "持ち直す",
+          "status": "verified"
+        },
+        {
+          "key": "extra/pull away",
+          "fingerprint": "fb662cf2ee23130a6c8cc5928113f211882bcdce8d2e1e9fa21b26ff567c3d13",
+          "core": "c1",
+          "interpretation": "止まっていた所から動いて離れる",
+          "gloss": "発車する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/pull down",
+          "fingerprint": "69facbb51c568098f96d84f5b7eceea57600178012bd1feae1e844ab0e007afe",
+          "core": "c1",
+          "interpretation": "下へ引いて建物を壊す",
+          "gloss": "取り壊す",
+          "status": "verified"
+        },
+        {
+          "key": "extra/pull together",
+          "fingerprint": "0ccd351698b0ee208f0f0fdf21c23b9826d523c8f433e73cf4f1295a13f8a21f",
+          "core": "c1",
+          "interpretation": "同じ方向に力を合わせる",
+          "gloss": "協力する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/pull oneself together",
+          "fingerprint": "4c18915056dd6eb264dc9b384a74a883b24cf7405d73a0073009b01c03a099ea",
+          "core": "c1",
+          "interpretation": "散った気持ちを自分で引き戻す",
+          "gloss": "気を取り直す",
+          "status": "verified"
+        },
+        {
+          "key": "extra/pull one's leg",
+          "fingerprint": "b8679743a0c8ad7bec2ee4028b3154e562ad0a814c741659df6a2f12d768e0d1",
+          "core": "c1",
+          "interpretation": "本気にさせて楽しむ冗談の言い方",
+          "gloss": "からかう",
+          "status": "verified"
+        },
+        {
+          "key": "extra/pull one's weight",
+          "fingerprint": "8fa417107e403b79ba3ca954441d4efb6e9e63bc4eef3ce70d94a39eea84aba1",
+          "core": "c1",
+          "interpretation": "自分の分の重みを引き受ける",
+          "gloss": "役割を果たす",
+          "status": "verified"
+        },
+        {
+          "key": "extra/pull strings",
+          "fingerprint": "be1616739d9a47ec7168efe05b58dceeba64fed9a3113a10bac0811bc7198192",
+          "core": "c1",
+          "interpretation": "裏で糸を引くように人脈を使う",
+          "gloss": "つてを使う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/pull the plug on",
+          "fingerprint": "81e464b4d35e62c13aad3f5971a2688a29c53e059dfa4ff3c8ef3f5966582829",
+          "core": "c1",
+          "interpretation": "電源を抜くように継続を断つ",
+          "gloss": "打ち切る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/pull in（到着）",
+          "fingerprint": "9e2cbacbe5ca1f3ef594b067733189a500160466ffa2dde59d10e826d71190e5",
+          "core": "c1",
+          "interpretation": "車両が駅の中まで進んで来る",
+          "gloss": "到着する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/pull on",
+          "fingerprint": "35fc6f41409c48735dfe4b2e634a926f15e9b5d667403e1296824c5ee225d7d6",
+          "core": "c1",
+          "interpretation": "服を引っ張って体に通す",
+          "gloss": "引っかぶる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/pull no punches",
+          "fingerprint": "b6081cd0732c3fd39f5b9c7b9b676f42b86b94c8ae18aa4bec47f206944ed0f7",
+          "core": "c1",
+          "interpretation": "打つ力を緩めず批判をぶつける",
+          "gloss": "容赦しない",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:537",
+      "headword": "red",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/red",
+        "https://www.merriam-webster.com/dictionary/red"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "血のような赤",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 rēad",
+                "meaning": "赤い"
+              }
+            ],
+            "meaning": "赤い"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "赤を目印にする",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 rēad",
+                "meaning": "赤い"
+              }
+            ],
+            "meaning": "赤い"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "9c4cb9b684f61dd2beb79d5a955b8045ef3f9028010f9981b3bd84339f09e9c4",
+          "core": "c1",
+          "interpretation": "鮮やかな暖色が目を引く",
+          "gloss": "赤い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "8f219984ab686b9d4837b2c740e6ef0fd10c7f3db1212717a32aa31448b4499c",
+          "core": "c2",
+          "interpretation": "色でチームを見分ける",
+          "gloss": "赤組の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a(1)/1",
+          "fingerprint": "18ac682b164247d81fcf91d8b4cfd201cf92fc87ec547fa671abb854a1e493bd",
+          "core": "c1",
+          "interpretation": "感情で顔に血の色が差す",
+          "gloss": "赤くなる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a(2)/1",
+          "fingerprint": "254813c92412ea94e2e3f421f55b5f9baf120f1cdbbc8ce4ed02be435e173e1b",
+          "core": "c1",
+          "interpretation": "頬に血色が強く出る",
+          "gloss": "真っ赤な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a(3)/1",
+          "fingerprint": "7c92d7d2ae7ac8fac3601ea365e01728fe7490e48653f6ec1f1c766bca52b186",
+          "core": "c1",
+          "interpretation": "炎症で肌に血の色がにじむ",
+          "gloss": "赤い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a(4)/1",
+          "fingerprint": "d31d6eefdfbe379793e8c28fa2aa9efb9ca5fc44d96a14c9c4c1c51ae87a92e2",
+          "core": "c2",
+          "interpretation": "先住民を肌の色で一括する差別的表現",
+          "gloss": "赤い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2b/1",
+          "fingerprint": "68e6c242c86e4e3b6619fae567fe2daf2794c68ff6898e3f6efd025dc03c7787",
+          "core": "c1",
+          "interpretation": "血管が目立って白目が赤くなる",
+          "gloss": "充血した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2c/1",
+          "fingerprint": "19b4fe598bca75c4f7911e45e71b587dbfdbaf9887d818ad2bf992884d7b736e",
+          "core": "c1",
+          "interpretation": "茶に赤みが混じった毛色",
+          "gloss": "赤褐色の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2d/1",
+          "fingerprint": "cb5f180243b047ff317cbe5fb5101268423067a5eea12b97a86077939987273c",
+          "core": "c1",
+          "interpretation": "光に赤い色が差す",
+          "gloss": "赤い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3/1",
+          "fingerprint": "e5d57326840d42bbab8264e0aded71baae63cadc8c9741795a6d9dd2e38d5a69",
+          "core": "c1",
+          "interpretation": "高温で金属自体が赤く光る",
+          "gloss": "赤熱した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4a/1",
+          "fingerprint": "e21ac2ab1111804fa5a5ba4b16037ce6fbbc5cf2462ff3ded8452ac39fb53539",
+          "core": "c2",
+          "interpretation": "革命派を旗の色で呼ぶ",
+          "gloss": "革命派の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4b/1",
+          "fingerprint": "ccf3d47648229eb8a23d1b1b1aab99e2a8951958bcdc44fdadac0d09ae9a9bf0",
+          "core": "c2",
+          "interpretation": "共産主義運動を象徴色で指す",
+          "gloss": "共産主義の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4c/1",
+          "fingerprint": "eba695bdff5238e0e2516685b3deaa6c578e7880da2816bd4c9bcde86769c52c",
+          "core": "c2",
+          "interpretation": "革命の色を軍の名に冠する",
+          "gloss": "赤軍の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5/1",
+          "fingerprint": "1ea2b114df903ccbec3657a3281705421ed3811af408a2e493037a8d931e480f",
+          "core": "c2",
+          "interpretation": "米国の選挙地図で共和党を示す色",
+          "gloss": "共和党優勢の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "0b7b9ad16ee083b8ef5c06e2e852b8a9714ede024e8977155b7a5f18a1fdcd49",
+          "core": "c1",
+          "interpretation": "背景と区別される色そのもの",
+          "gloss": "赤",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "d08bc8f02cf83f9d84a9615444024da397876b747483bbccc72c008ab8c7987f",
+          "core": "c2",
+          "interpretation": "服装を色でひとまとめにする",
+          "gloss": "赤い服",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3a/1",
+          "fingerprint": "de79cc39a9c23312cd23d8ee04722ae4a583de82d8e496f1d87808f0b92ab635",
+          "core": "c2",
+          "interpretation": "色でワインの種類を区別する",
+          "gloss": "赤ワイン",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3b/1",
+          "fingerprint": "9a5986b2609ae108c63966347c48e4caccab10f30607f95f4964766517127ca6",
+          "core": "c2",
+          "interpretation": "赤みのある毛で種類を呼ぶ",
+          "gloss": "アカリス",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4a/1",
+          "fingerprint": "f7a7de64a15810d094f90cfb4dbccef929351341ed4d721d3cd0a2048a767120",
+          "core": "c1",
+          "interpretation": "色を生む絵の具を指す",
+          "gloss": "赤い絵の具",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4b/1",
+          "fingerprint": "36b529b468693525eaa4b57b5b78b8baf523b08617efb25a1e77b0adab016197",
+          "core": "c1",
+          "interpretation": "葉に赤い色みが現れる",
+          "gloss": "深紅",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/5a/1",
+          "fingerprint": "721de6a6f1141618babca16f6816f7bcddf68517daa3b5fcb689b7a09de8f2d3",
+          "core": "c2",
+          "interpretation": "革命勢力を色でひとまとめにする",
+          "gloss": "赤色革命派",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/5b/1",
+          "fingerprint": "1443e1528d358756e6ab6b2264cdb73e1ae6ae9221bfa6f5004ad25dabe771d7",
+          "core": "c2",
+          "interpretation": "政治的な呼び名を非難に用いる",
+          "gloss": "共産主義者",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/6/1",
+          "fingerprint": "32baa224a314feb5f3196c1e553e743b90b0e066da0ce062aac8ae9804ff23f7",
+          "core": "c2",
+          "interpretation": "帳簿に損失を赤で記したことから",
+          "gloss": "赤字で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/see red",
+          "fingerprint": "ad7aa484e4e3a658a9f9d0bc1ae20f1e53520719c25e6504dce791d9d18ec02b",
+          "core": "c1",
+          "interpretation": "目の前が赤くなるほど怒る",
+          "gloss": "かっとなる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/a red flag",
+          "fingerprint": "ef4de963c3924111b9129f27b1a586ea4a4ecc74559f6c529646371944d25432",
+          "core": "c2",
+          "interpretation": "危険を知らせる旗のような兆し",
+          "gloss": "警戒すべき兆候",
+          "status": "verified"
+        },
+        {
+          "key": "extra/red tape",
+          "fingerprint": "59659d85dfe17a18ef0c26ee072dde5902f3751cde39014a2f5bc3ce414eb2e5",
+          "core": "c2",
+          "interpretation": "公文書を束ねる赤いひもから煩雑な手続きへ",
+          "gloss": "お役所仕事",
+          "status": "verified"
+        },
+        {
+          "key": "extra/catch someone red-handed",
+          "fingerprint": "40f9121a91d0a4d6ba94fb8c3a729d721912fcf33bca4b0036afbb6da65b34cc",
+          "core": "c2",
+          "interpretation": "手に証拠が残るほど行為の直後を捉える",
+          "gloss": "現行犯で",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:538",
+      "headword": "husband",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/husband",
+        "https://www.merriam-webster.com/dictionary/husband"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "男性の配偶者",
+          "origin": {
+            "parts": [
+              {
+                "form": "古ノルド語 hūs",
+                "meaning": "家"
+              },
+              {
+                "form": "bōndi",
+                "meaning": "家の主"
+              }
+            ],
+            "meaning": "一家の主人"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "家財をやりくりする",
+          "origin": {
+            "parts": [
+              {
+                "form": "古ノルド語 hūs",
+                "meaning": "家"
+              },
+              {
+                "form": "bōndi",
+                "meaning": "家の主"
+              }
+            ],
+            "meaning": "一家の主人"
+          },
+          "bridge": "家を切り盛りする人から、物を大切に使う働きへ。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "12dea4e7c80a60db21a03d5d0c888a18e35b7d0c1fee5fae705b52104cc4cb99",
+          "core": "c1",
+          "interpretation": "婚姻関係にある男性を指す",
+          "gloss": "夫",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "72434232ec8cfd4d6a78f80843f0b602be5f2611a5682471d84d6d7bff8d02f8",
+          "core": "c2",
+          "interpretation": "土地の管理を任された人",
+          "gloss": "管理人",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "6cb20ecc12c3340a8e37d244f823e2468cc5407fb177f4cd58537853badfaf13",
+          "core": "c2",
+          "interpretation": "手元の資源を大事に使う人",
+          "gloss": "やりくり上手",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1a/1",
+          "fingerprint": "468cca2294a457cff313a8740e840a7eb034821335a321d66ecbc071a57387a0",
+          "core": "c2",
+          "interpretation": "不足しないよう使う量を抑える",
+          "gloss": "節約する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1b/1",
+          "fingerprint": "8937041786c63e873557645c4597d983afc582d1279fef453f91afbc4844afdf",
+          "core": "c2",
+          "interpretation": "必要になる時まで力を残す",
+          "gloss": "温存する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/husband of ... years",
+          "fingerprint": "e073d7ad52a33622e4ec92c5254a28ffd44d75389ec208dccd057ba1046fd6ce",
+          "core": "c1",
+          "interpretation": "長く結婚生活を共にする男性",
+          "gloss": "夫",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,509 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:9",
+      "headword": "it",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/it",
+        "https://www.merriam-webster.com/dictionary/it"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "話題を一つに受ける",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 hit",
+                "meaning": "三人称単数の中性代名詞"
+              }
+            ],
+            "meaning": "それ"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "文の位置を埋める",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 hit",
+                "meaning": "それ"
+              }
+            ],
+            "meaning": "それ"
+          },
+          "bridge": "特定の物を指さず、状況を述べたり、長い内容を後に回したりする。"
+        },
+        {
+          "id": "c3",
+          "image": "注目の的",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 hit",
+                "meaning": "それ"
+              }
+            ],
+            "meaning": "それ"
+          },
+          "bridge": "その場で皆が意識している一つを指す。"
+        },
+        {
+          "id": "c4",
+          "image": "綴りを縮めた印",
+          "origin": {
+            "parts": [
+              {
+                "form": "It.／IT",
+                "meaning": "名称の略記"
+              }
+            ],
+            "meaning": "語の冒頭や頭文字による略記"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/pronoun/1/1",
+          "fingerprint": "6d9bfd42ceac422ef523798b37220aa04d217feaad71bc26e60ee71e5af62cbc",
+          "core": "c1",
+          "interpretation": "直前に出た一つの物を受ける",
+          "gloss": "それを",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/pronoun/2/1",
+          "fingerprint": "e7949f81510b06c8885d4cbd0ad308c5c5fbb4d2fa6288ab29a08c32e5fe0a2c",
+          "core": "c2",
+          "interpretation": "特定の動作主を立てずに天候を述べる",
+          "gloss": "雪が降った",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/pronoun/3a/1",
+          "fingerprint": "4a41d3bf3e7b70d339d1a2c4fe092d3851c60c795164dcb2b23de8ec21b5f35e",
+          "core": "c2",
+          "interpretation": "評価する動作を後ろに回す",
+          "gloss": "～するのは",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/pronoun/3b/1",
+          "fingerprint": "509f90a6860a866ef45592033f720a7a6125e44552808e73b2ca6f366bc8b39d",
+          "core": "c1",
+          "interpretation": "移動する道のりをひとまとめに受ける",
+          "gloss": "その道を",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/pronoun/4/1",
+          "fingerprint": "caf1df61b0ff86f3576ed085d546e38bdef80d89a50ee822373d7845ab103508",
+          "core": "c1",
+          "interpretation": "進んでいる状況全体を受ける",
+          "gloss": "具合は",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/pronoun/5/1",
+          "fingerprint": "cd3b55473bda38645971e626ce5376f656a1582fea74c99d02f295ca6e8b583b",
+          "core": "c3",
+          "interpretation": "今この瞬間こそが大事な時だ",
+          "gloss": "いよいよだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "7001f8c88ae2a40d9d8c26414203af57fed4cbf111a2b848f7e2a3e3b8411a3d",
+          "core": "c3",
+          "interpretation": "皆が意識する追い手の役",
+          "gloss": "鬼",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "7048e425759ca54faa6d6fadeb98817c3237b425c98001f99a751dc3bcd45997",
+          "core": "c3",
+          "interpretation": "今いちばん注目を集める",
+          "gloss": "流行の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/abbreviation/—/1",
+          "fingerprint": "d2a85f63a965e8aca721f9a1fd72ca1aa377cae6ed9d938f516fc64c964f3c53",
+          "core": "c4",
+          "interpretation": "Italianの冒頭を取る",
+          "gloss": "イタリア語",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/abbreviation/—/1",
+          "fingerprint": "7043e9297f4c1e0a82ff820d51a7792916057c2d912c1b716cacf9730fee8e32",
+          "core": "c4",
+          "interpretation": "InformationとTechnologyの頭文字",
+          "gloss": "情報技術",
+          "status": "verified"
+        },
+        {
+          "key": "extra/it（時刻）",
+          "fingerprint": "9ac1a534ab7e8fe92d98c55a741babbb770b19069b10b28c475b0df740bcb483",
+          "core": "c2",
+          "interpretation": "特定の物を指さず今の時刻を述べる",
+          "gloss": "今は",
+          "status": "verified"
+        },
+        {
+          "key": "extra/it（距離）",
+          "fingerprint": "9d08ced10eb06ec3b647b93a767c39f0adbc122a3eb3d9f3d6993617c87d1549",
+          "core": "c2",
+          "interpretation": "二地点の隔たりを尋ねる",
+          "gloss": "距離は",
+          "status": "verified"
+        },
+        {
+          "key": "extra/it（人の確認）",
+          "fingerprint": "43cc84269ea4cc674dd0618049f93a551694154adefb0f8b7d5b5fb0bd44576b",
+          "core": "c1",
+          "interpretation": "姿の見えない相手の正体を問う",
+          "gloss": "そこにいる人",
+          "status": "verified"
+        },
+        {
+          "key": "extra/it（前の内容を受ける）",
+          "fingerprint": "d57d23a41517ddfe448581327b542f7bee3ae1a87c5e9af09b2a5200a843dbb1",
+          "core": "c1",
+          "interpretation": "直前に述べた内容全体を受ける",
+          "gloss": "そのことを",
+          "status": "verified"
+        },
+        {
+          "key": "extra/it takes A 時間 to do",
+          "fingerprint": "d0c547fec0a67a34baec1ded5429d212f5b1f125a8b022333398952c1d32ba69",
+          "core": "c2",
+          "interpretation": "時間のかかる作業を後に回す",
+          "gloss": "～するのに",
+          "status": "verified"
+        },
+        {
+          "key": "extra/it is ... for A to do",
+          "fingerprint": "008b60434170171adb3e94289bab5cdd83910b52af041498a300f0617d8f5ed8",
+          "core": "c2",
+          "interpretation": "誰が何をするのかを後で示す",
+          "gloss": "～が…するのは",
+          "status": "verified"
+        },
+        {
+          "key": "extra/it is ... of A to do",
+          "fingerprint": "6a3949cc22eed606fa491759991a5e695a35a0ec91fbb230bc390e221eee4ecf",
+          "core": "c2",
+          "interpretation": "行為から人柄を評価する文を先に置く",
+          "gloss": "～するとは",
+          "status": "verified"
+        },
+        {
+          "key": "extra/it is ... that",
+          "fingerprint": "1607991f4bcf4fb32b009804a2b7aa5382da9db67e97bd07067f44e3ea4c2f44",
+          "core": "c2",
+          "interpretation": "評価の対象になる事実を後ろに置く",
+          "gloss": "～なのは",
+          "status": "verified"
+        },
+        {
+          "key": "extra/it seems that",
+          "fingerprint": "9349094f55d3e53c296f9610d6d82e9161904ccfd2455986c5699fa344ffa17c",
+          "core": "c2",
+          "interpretation": "見込みを先に述べて内容を続ける",
+          "gloss": "～のようだ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/it turns out that",
+          "fingerprint": "2e3e2800a8afd6630a38ddec42f208d45d28b0639da5f65e6c47c90ec4ae1101",
+          "core": "c2",
+          "interpretation": "後から判明した内容を続ける",
+          "gloss": "～とわかった",
+          "status": "verified"
+        },
+        {
+          "key": "extra/it is said that",
+          "fingerprint": "e0c94855189e2c0ba1ad8649eead18d3e39c3c469a2566210992996cf3e3f233",
+          "core": "c2",
+          "interpretation": "誰が言ったかを示さず内容を伝える",
+          "gloss": "～と言われる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/find it ... to do",
+          "fingerprint": "70083dbb7efd91f4960f14ad10ec8bc708b9bc051a683011ffde30a75c0291fb",
+          "core": "c2",
+          "interpretation": "難しいと感じる対象を後から述べる",
+          "gloss": "～することを",
+          "status": "verified"
+        },
+        {
+          "key": "extra/make it ... for A to do",
+          "fingerprint": "11829cc2771d4184610443679160a9f5a1c4f59de9bd2129c2f3111cf6f704de",
+          "core": "c2",
+          "interpretation": "容易になる動作を後ろに置く",
+          "gloss": "～しやすくする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/take it for granted that",
+          "fingerprint": "0d23b05a982d5e5dbf3f9b8bfa7e415ed437c581a7eb778a4b9027bcc72c548e",
+          "core": "c2",
+          "interpretation": "当然視した中身を後から明かす",
+          "gloss": "～ということを",
+          "status": "verified"
+        },
+        {
+          "key": "extra/it is ... that（強調構文）",
+          "fingerprint": "16663b567b600b3e88e7044be8fff52eaf2edb430e2f7cb09e093d38a40c2942",
+          "core": "c2",
+          "interpretation": "焦点を先に置いて残りを後で説明する",
+          "gloss": "～したのは…だ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/it was not until ... that",
+          "fingerprint": "982170583af6567bf0b718061ce3aa354977a7a55d3753e186b20922828a190b",
+          "core": "c2",
+          "interpretation": "それまで起きなかったことの時点を強調する",
+          "gloss": "～して初めて",
+          "status": "verified"
+        },
+        {
+          "key": "extra/it has been ... since",
+          "fingerprint": "b04c68e5504f47729aee09d678734e8a1e2f7dfa785b26814e0a51767f7f06f3",
+          "core": "c2",
+          "interpretation": "ある出来事からの経過時間を述べる",
+          "gloss": "～以来…になる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/it won't be long before",
+          "fingerprint": "9316aed77a01c3d47213f90c2b6fa608799b0b2e0cc758abd16f3686bcd7d8f9",
+          "core": "c2",
+          "interpretation": "次の出来事までの短さを示す",
+          "gloss": "まもなく～する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/it is no use doing",
+          "fingerprint": "4d51e1ad4fcc117307e871b6c8e47def78e563a69a28e0af2ca33bf24755edf6",
+          "core": "c2",
+          "interpretation": "無駄だと判断する行為を後ろに置く",
+          "gloss": "～しても無駄だ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/it doesn't matter whether",
+          "fingerprint": "3feb531ac79a5db1b0f94132e24ebee7444015cb3bca4f0672a3babae396b58b",
+          "core": "c2",
+          "interpretation": "重要でない選択肢を後から示す",
+          "gloss": "～かどうかは",
+          "status": "verified"
+        },
+        {
+          "key": "extra/it is time + 過去形",
+          "fingerprint": "d397619b0e851e463c2ef9181a84281be7c494208399c9d57ba1996884a3fd19",
+          "core": "c2",
+          "interpretation": "今こそするべき行動を後に続ける",
+          "gloss": "もう～する時間だ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/see to it that",
+          "fingerprint": "e20c9a118e26ab17e61e7507824bdf1e17995329646bde392829d788de8f4ad3",
+          "core": "c1",
+          "interpretation": "後に続く内容を責任を持って実現する",
+          "gloss": "必ず～する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/I would appreciate it if",
+          "fingerprint": "da908c03abcc2767eafeeab2c285db14d6eead93d97612cecd7a7f28e58f160a",
+          "core": "c1",
+          "interpretation": "感謝したい行為を条件の形で続ける",
+          "gloss": "～していただけると",
+          "status": "verified"
+        },
+        {
+          "key": "extra/make it（間に合う）",
+          "fingerprint": "58f87a77616ce8183dc886ef6ddb127dc670635ad314f74f6a5348fa0405df55",
+          "core": "c1",
+          "interpretation": "目指す地点に期限までにたどり着く",
+          "gloss": "間に合う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/make it（出席できる）",
+          "fingerprint": "bc6ba255fdbf65e5ffadb611ee30480bf9080f6071a2ddd9d510b119e240704d",
+          "core": "c1",
+          "interpretation": "予定の場に足を運ぶことがかなう",
+          "gloss": "出席できる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/get it",
+          "fingerprint": "28384b8e98ba23997be5397ac1b6cf23a2a7caae84922ba99f30a554a86b98fc",
+          "core": "c1",
+          "interpretation": "伝えたい内容を頭でつかむ",
+          "gloss": "わかる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/that's it",
+          "fingerprint": "536d41157cf452e62921a789e5c1336c46bc1c4fc886f5d5576c90129be5f054",
+          "core": "c3",
+          "interpretation": "ここで扱う内容が尽きる",
+          "gloss": "これで終わり",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as it is",
+          "fingerprint": "7c11361e7de72984d1799695c9429f018cf1fa25f93e9fd92f7afbdb4178507a",
+          "core": "c1",
+          "interpretation": "今ある状態をそのまま受ける",
+          "gloss": "今のままで",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as it were",
+          "fingerprint": "cba87971730e0c385461a9e8ceb4785685005759d9d47244f2ec49cbd80ed432",
+          "core": "c1",
+          "interpretation": "仮にそう呼ぶならと比喩を添える",
+          "gloss": "いわば",
+          "status": "verified"
+        },
+        {
+          "key": "extra/it depends on",
+          "fingerprint": "499a84d8d2e6c3a0b2cd57883ecac64732234ad3e226e402f14ec7aedcfe3501",
+          "core": "c1",
+          "interpretation": "前の文で問題にした判断を引き継ぐ",
+          "gloss": "それは",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:10",
+      "headword": "you",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/you",
+        "https://www.merriam-webster.com/dictionary/you"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "話しかける相手",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 ēow",
+                "meaning": "二人称複数の目的格"
+              }
+            ],
+            "meaning": "あなたがたに、あなたがたを"
+          },
+          "bridge": "一人にも複数にも、主語にも目的語にも使うようになった。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/pronoun/1/1",
+          "fingerprint": "443c6e8602a8dd9f70df313f5eb57f663fcbf3a238fc5b5dd96fb3a737d7c423",
+          "core": "c1",
+          "interpretation": "目の前の一人に話しかける",
+          "gloss": "あなたは",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/pronoun/2/1",
+          "fingerprint": "7bb144a5cef8ace81c696a92bc1c6f151713dcafc28571c04529c92daddd8b45",
+          "core": "c1",
+          "interpretation": "聞き手に重ねて人一般を指す",
+          "gloss": "誰でも",
+          "status": "verified"
+        },
+        {
+          "key": "extra/you（複数の聞き手）",
+          "fingerprint": "a134773d26bbc7f7f4ecde7e806d91ae994d198a0c6dcc1b64833d49be16c259",
+          "core": "c1",
+          "interpretation": "呼びかけた複数の人をまとめる",
+          "gloss": "あなたたち",
+          "status": "verified"
+        },
+        {
+          "key": "extra/you（間接目的語）",
+          "fingerprint": "53961a74b1b4624892a7cac4dd6d30e13fcae9b1a504992c93cd719ec626d3ea",
+          "core": "c1",
+          "interpretation": "聞き手が受け取り手になる",
+          "gloss": "あなたに",
+          "status": "verified"
+        },
+        {
+          "key": "extra/you（直接目的語）",
+          "fingerprint": "4eb7ae95ef1d595a1064d207dbb6d79841e00cbd0a6c77bcf0c59f6091d9f5aa",
+          "core": "c1",
+          "interpretation": "話し相手を動作の対象にする",
+          "gloss": "あなたを",
+          "status": "verified"
+        },
+        {
+          "key": "extra/you（前置詞の目的語）",
+          "fingerprint": "894dae1cc49aba11cb357744227d6e1cf3a4bb411e1bc54756e2d671078961d9",
+          "core": "c1",
+          "interpretation": "相手のために用意しておく",
+          "gloss": "あなたのために",
+          "status": "verified"
+        },
+        {
+          "key": "extra/you who",
+          "fingerprint": "83011fe96791c7beb4f60be102c3d5dae5ec0f9b0de98ad52d9947ed6581b4cc",
+          "core": "c1",
+          "interpretation": "話し相手の集団から一部を選ぶ",
+          "gloss": "皆さんのうち",
+          "status": "verified"
+        },
+        {
+          "key": "extra/命令文の主語",
+          "fingerprint": "5a7b0a6f7423a54576252f4615bd8fe3fe7976cbd61d5518140e6d22f2934ed7",
+          "core": "c1",
+          "interpretation": "誰が行動するかを対比して示す",
+          "gloss": "君は",
+          "status": "verified"
+        },
+        {
+          "key": "extra/you know",
+          "fingerprint": "8dde037f1bd5952038564f084ddf80b7bbbc214735d8eb602955befa53a1bff5",
+          "core": "c1",
+          "interpretation": "聞き手と認識を共有しようとする",
+          "gloss": "ほら、～だよね",
+          "status": "verified"
+        },
+        {
+          "key": "extra/mind you",
+          "fingerprint": "c9c11e946d2d4e48d3c0806f1fd7cb01c3e652f9e8bbe90f8beae9edc503408b",
+          "core": "c1",
+          "interpretation": "聞き手の注意を補足へ向ける",
+          "gloss": "もっとも",
+          "status": "verified"
+        },
+        {
+          "key": "extra/if I were you",
+          "fingerprint": "0e0f26ec74360088c8adbdf59546232d51f754caa5cbf0006b00bee2d1a007e7",
+          "core": "c1",
+          "interpretation": "相手の立場を自分に置き換える",
+          "gloss": "君の立場なら",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

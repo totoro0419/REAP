@@ -1,0 +1,610 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:1845",
+      "headword": "tender",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/tender",
+        "https://www.merriam-webster.com/dictionary/tender"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "柔らかく繊細な",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 tener",
+                "meaning": "柔らかい、幼い"
+              }
+            ],
+            "meaning": "柔らかく傷つきやすい"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "正式に差し出す",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 tendere",
+                "meaning": "伸ばす"
+              }
+            ],
+            "meaning": "手を伸ばして差し出す"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c3",
+          "image": "そばで支えるもの",
+          "origin": {
+            "parts": [
+              {
+                "form": "tend",
+                "meaning": "世話をする"
+              },
+              {
+                "form": "-er",
+                "meaning": "するもの"
+              }
+            ],
+            "meaning": "世話をするもの"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1/1",
+          "fingerprint": "7d239f287171ca6ec7d5f60c697a210e7b9fd303fe4c2e45e9862f1c5da0f991",
+          "core": "c1",
+          "interpretation": "いたわりが触れ方に出る",
+          "gloss": "優しい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a/1",
+          "fingerprint": "f2dde4b06ec6b08787a2d61fc93018b965135eb8a8fd49613729e7574a2a0940",
+          "core": "c1",
+          "interpretation": "弱さに寄り添い気を配る",
+          "gloss": "手厚い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2b/1",
+          "fingerprint": "68f537c930f22505ffd8a668626c051b793f1d03e4cf3c018d351011b1c9ccca",
+          "core": "c1",
+          "interpretation": "感情が小さな刺激にも反応する",
+          "gloss": "感受性の強い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3a/1",
+          "fingerprint": "f2b60d90f4d82037ef74e7dfb982f26c203d913a3d035633acaf152fb5398776",
+          "core": "c1",
+          "interpretation": "少しの力で繊維がほぐれる",
+          "gloss": "柔らかい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3b/1",
+          "fingerprint": "9ede53a8a9d336766a4163bbc2c02ed5abdfe9c1c2836439344c7a856983571d",
+          "core": "c1",
+          "interpretation": "まだ硬くなっておらず裂けやすい",
+          "gloss": "柔らかな",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4a/1",
+          "fingerprint": "096a679829993957bbda142ac40a7af35afdbc1a3fe249481433f3709d9fac66",
+          "core": "c1",
+          "interpretation": "軽い刺激にも痛みを感じる",
+          "gloss": "触れると痛い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4b/1",
+          "fingerprint": "b8aee3b2a3d106750be8fc9288cc7af72cfa5150c2021485c0d830f032f925b9",
+          "core": "c1",
+          "interpretation": "心がわずかな言葉にも傷つく",
+          "gloss": "傷つきやすい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4c/1",
+          "fingerprint": "9dac8e5f3aee3b662b9ba72a57b6376eb7c3bacd237f2574c6914da7db2b6ddf",
+          "core": "c1",
+          "interpretation": "心に触れるので慎重さを要する",
+          "gloss": "デリケートな",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4d/1",
+          "fingerprint": "1888e963cf763c0c655cc737fd00a6e5ee3e1e0060e79222d6ffb5b084f95509",
+          "core": "c1",
+          "interpretation": "少しの力で船体が傾く",
+          "gloss": "安定の悪い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5a/1",
+          "fingerprint": "60727d7c42b08fafb4b765e499d06317729c96c3c7904304686c15a4fa14e0dd",
+          "core": "c1",
+          "interpretation": "体が負荷に耐えにくい",
+          "gloss": "虚弱な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5b/1",
+          "fingerprint": "f9c8cc376aca47b3fea5f898a3983fc8d7c21d57030c73e83826d65c3fb3ab16",
+          "core": "c1",
+          "interpretation": "心身がまだ育ち切らない",
+          "gloss": "幼い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5c/1",
+          "fingerprint": "81682b0323a30507f54f47e019164f40ab3369d79a163a2ac431ecbbe847a41c",
+          "core": "c1",
+          "interpretation": "寒さに耐える力が弱い",
+          "gloss": "寒さに弱い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/6a/1",
+          "fingerprint": "a9c7f474bd23b5b8b2c3113b882080d3cacb61e9258684f53e0d61037e32e442",
+          "core": "c1",
+          "interpretation": "皮肉にもいたわりがにじむ",
+          "gloss": "思いやりのある",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/6b/1",
+          "fingerprint": "b51f5bdb503f966c9fe2dbac5a3181d153bcb6fdf72378fa13e1d01279304727",
+          "core": "c1",
+          "interpretation": "強く目を刺激しない",
+          "gloss": "柔らかな",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1/1",
+          "fingerprint": "23badea45796d86c32e9eabeeaa95830926be50b792d6d1c51c5bcecef552582",
+          "core": "c2",
+          "interpretation": "正式な意思を文書で差し出す",
+          "gloss": "提出する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "6d02c81d5c5adbb3588e463963fdf669d21fa4a5c2e0c98217aefe4815278cdd",
+          "core": "c2",
+          "interpretation": "履行のため金額を差し出す",
+          "gloss": "支払いを申し出る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/—/1",
+          "fingerprint": "6bc6a3ab4eccdcda9706399f5f231c8a779190a05b764d6d51791a67f9506eb0",
+          "core": "c2",
+          "interpretation": "契約条件を競って提示する",
+          "gloss": "入札する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/1/1",
+          "fingerprint": "e1aa3eb43b719c19a135d449e76c05acc844b1b347d511987ffb66cde5055cf5",
+          "core": "c2",
+          "interpretation": "受け取れる形で代金を差し出すこと",
+          "gloss": "支払いの申し出",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/2a/1",
+          "fingerprint": "c54533dc82145d55c1d34d7cb2825a592142d83b1473711440dce7003939037c",
+          "core": "c2",
+          "interpretation": "引き受ける価格などを書いた提案",
+          "gloss": "入札書",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/2b/1",
+          "fingerprint": "596503dd2865c8ed999bd18a38d144d00ede4f5ff0a751e8d81f79b5b19f6e27",
+          "core": "c2",
+          "interpretation": "株を買う条件を公開して示す",
+          "gloss": "公開買い付けの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/3/1",
+          "fingerprint": "3783aa96e5cfafb6b125d627a046cdde93ffc3d48c5b9542ab965dd968534fd7",
+          "core": "c2",
+          "interpretation": "代金として差し出せるもの",
+          "gloss": "支払い手段",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/3/2",
+          "fingerprint": "702aaedd56d0313f64632737f14f0c44fd58037960ba61e22bc0f48f253b4ad2",
+          "core": "c2",
+          "interpretation": "法的に支払いに使えるお金",
+          "gloss": "法定通貨",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/—/1",
+          "fingerprint": "8dbcdf8585c9187f35658fd5b168abcdf37ce06fb1500075b030d4df8f14266f",
+          "core": "c1",
+          "interpretation": "柔らかい鶏肉を細く切った料理",
+          "gloss": "鶏肉の細切りフライ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/—.also/1",
+          "fingerprint": "8cb7ae3b7f7b39fd4937e40f92a0c7f00f005dd960e3fe6056054373ae81af6f",
+          "core": "c1",
+          "interpretation": "胸肉の内側の柔らかい部位",
+          "gloss": "ささみ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/noun/a(1)/1",
+          "fingerprint": "399f052d9a0f77d3dea8fb79e7a4567025b8939ea45a890d4975ffd6ebd4d6dc",
+          "core": "c3",
+          "interpretation": "本船に必要な物資を届ける船",
+          "gloss": "補給船",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/noun/a(2)/1",
+          "fingerprint": "ad629e441745a501ed86648e5a77975158f16c5d04f9c064c4daf6c9c1467db7",
+          "core": "c3",
+          "interpretation": "大型船と陸の移動を助ける小舟",
+          "gloss": "連絡船",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/noun/b/1",
+          "fingerprint": "023af4d39724ec1e417a1ec8ca7a067d5c0ea4d39adc64768a43a1f6638d31cb",
+          "core": "c3",
+          "interpretation": "機関車に燃料と水を供給する車両",
+          "gloss": "炭水車",
+          "status": "verified"
+        },
+        {
+          "key": "mw/6/vt/1/1",
+          "fingerprint": "ab389870e6bbec565be261b0ab4ab4c4753e32871180222e2aca6c2a3f59ff4b",
+          "core": "c1",
+          "interpretation": "加熱で繊維の硬さを取る",
+          "gloss": "柔らかくする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/6/vi/—/1",
+          "fingerprint": "28705ccbf82fee21b95acade9a15e5d612a4e1cabeb041aa7428ac915402d8b3",
+          "core": "c1",
+          "interpretation": "煮えるにつれて硬さが取れる",
+          "gloss": "柔らかくなる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/put out to tender",
+          "fingerprint": "7879023d4455e27f0b9578169f9697c1baa263d68a878fd3b948bbbbf38481b1",
+          "core": "c2",
+          "interpretation": "契約条件の提示を広く求める",
+          "gloss": "入札にかける",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1846",
+      "headword": "upright",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/upright",
+        "https://www.merriam-webster.com/dictionary/upright"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "まっすぐ立つ",
+          "origin": {
+            "parts": [
+              {
+                "form": "up",
+                "meaning": "上に"
+              },
+              {
+                "form": "right",
+                "meaning": "まっすぐ"
+              }
+            ],
+            "meaning": "上へまっすぐ"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "4dbf7a1d470009ca175f9b5cf024ee4b59b01a520cb65e746bde4198b8e8f141",
+          "core": "c1",
+          "interpretation": "地面から傾かずに伸びる",
+          "gloss": "直立した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "89ea5caaab092a3ba504b46ddcd9021857effdd19683c3bef7b0f3fa49cbee89",
+          "core": "c1",
+          "interpretation": "背中を曲げずに立つ",
+          "gloss": "背筋の伸びた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1c/1",
+          "fingerprint": "e398f46dc02bf95e09c5748e141f14ab29469cfd332b29f40692b1a0dc114d00",
+          "core": "c1",
+          "interpretation": "弦を縦に張って幅を抑えた",
+          "gloss": "縦型の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "4c3b493473e8daaaa6c011a7e6b511fbf339172fe9d5c046cfb20c3295dae6c9",
+          "core": "c1",
+          "interpretation": "私欲で正しい筋を曲げない",
+          "gloss": "清廉な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/—/1",
+          "fingerprint": "cfec5b7fe2ca1497fe1fdcbb2be0041b4d6643070c34578818f4749f67cc03c1",
+          "core": "c1",
+          "interpretation": "横から上へ体を立てて",
+          "gloss": "上体を起こして",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/1/1",
+          "fingerprint": "b15490fc4f9485194de6997619c29ae19f99a2edce7d156fbb0ee95f4841d440",
+          "core": "c1",
+          "interpretation": "まっすぐ上を指す基準の方向",
+          "gloss": "鉛直",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/2/1",
+          "fingerprint": "0e00c5e6d88ff55f3a5ab7e003a504c8f985d47d7b1fa09935d22dbaa9c22ef6",
+          "core": "c1",
+          "interpretation": "物を立てて支える縦材",
+          "gloss": "支柱",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/2.especially/1",
+          "fingerprint": "e3bf676b495cd0d882e3282d6ab431a57d4bd923a46724ea0cce414ffb5d2345",
+          "core": "c1",
+          "interpretation": "得点の枠を示す縦の柱",
+          "gloss": "ゴールポスト",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/3/1",
+          "fingerprint": "84da8ed03ff9cf6c1ea1fe1481acf2b29225c97f1c76f7929b239a90973569b9",
+          "core": "c1",
+          "interpretation": "弦を垂直に張ったピアノ",
+          "gloss": "アップライトピアノ",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1847",
+      "headword": "ease",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/ease",
+        "https://www.merriam-webster.com/dictionary/ease"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "負担が抜けて楽になる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古仏語 aise",
+                "meaning": "快適さ"
+              }
+            ],
+            "meaning": "ゆとり、安らぎ"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "564f6c4b0aceb89d94ee21031706d1fde862589dc3edead024692423fc367df2",
+          "core": "c1",
+          "interpretation": "無理な姿勢を取らずに済むこと",
+          "gloss": "楽な座り心地",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "50f7093a065a76d55535fb57750e5500d49e23dbb080837516a36b1f78a08a6c",
+          "core": "c1",
+          "interpretation": "気がかりが消えた心の軽さ",
+          "gloss": "安心",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c/1",
+          "fingerprint": "c4bef3b30b1b6ac7a10aee1de7a609d3abdef723236a974a543512c98a413497",
+          "core": "c1",
+          "interpretation": "苦労から解放された暮らし",
+          "gloss": "安楽",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1d/1",
+          "fingerprint": "2b41d7224f55d8b439b797737161cafde8d33ee14f47f220aec49264891a54b9",
+          "core": "c1",
+          "interpretation": "緊張せず自然に振る舞えること",
+          "gloss": "気楽さ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1e/1",
+          "fingerprint": "c2c4f995e885ac2becb086663a1ebb242a475389ec57f0331d39608f828ceac9",
+          "core": "c1",
+          "interpretation": "体を締めつけない余分な幅",
+          "gloss": "ゆとり",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "94d3d597125806099a3503268d6fa0cae83ff111fab7d03af596e3729537e971",
+          "core": "c1",
+          "interpretation": "痛みの負担が軽くなること",
+          "gloss": "痛みの緩和",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "971ab83c8c609bbd3e62c19a1f2f217bbbb9f4ec306f716919c967e9d83ef91f",
+          "core": "c1",
+          "interpretation": "力をさほど使わずにできること",
+          "gloss": "容易さ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "b35beb9f131b5557767407a80f00d8368f42508cb874d73b7f057a55a859475d",
+          "core": "c1",
+          "interpretation": "押し合う力がゆるむこと",
+          "gloss": "圧力の低下",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1/1",
+          "fingerprint": "c43d6f64e7f99ed3cd1b3ea455bad0552a7511ea350d5682f07706c3521d0fa6",
+          "core": "c1",
+          "interpretation": "相手が負う重みを引き取る",
+          "gloss": "荷物を持ってあげる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "14822342ad5fc81d3d6440b3d2aadb593cd1939a133e9b8e4d5643021cf8f74b",
+          "core": "c1",
+          "interpretation": "苦しさの度合いを下げる",
+          "gloss": "和らげる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3a/1",
+          "fingerprint": "778141f2d1279c3e93609e355d49639db00dc654870d2884d76c923553fba958",
+          "core": "c1",
+          "interpretation": "握る力を少し抜く",
+          "gloss": "緩める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3b/1",
+          "fingerprint": "5879031c3ef052bca1f6000f80395628c3bdda8c5478f07b115a0a387d3688c4",
+          "core": "c1",
+          "interpretation": "負担をかけないよう静かに移す",
+          "gloss": "そっと寝かせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3c/1",
+          "fingerprint": "1f9ec556a3b4a27a48ef2c10b94f9c9a1122f4f5e7bb12b1c22f2b1f8da66859",
+          "core": "c1",
+          "interpretation": "行動を縛る力を弱くする",
+          "gloss": "緩和する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/4/1",
+          "fingerprint": "3ada5bda0e636e1e1c00fe6646750b114b357aa7286f5730c429687da21f7435",
+          "core": "c1",
+          "interpretation": "移動の妨げを減らす",
+          "gloss": "容易にする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1/1",
+          "fingerprint": "0a1f001551e2138aa123209e3c64b01770e8c8dbafef7170c153d4c8aabe98df",
+          "core": "c1",
+          "interpretation": "体のつらさを軽くする",
+          "gloss": "楽にする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/2/1",
+          "fingerprint": "2a49d471016b46aacb6497e47c0484ba2329a142e16eb081c25fdad57be602ea",
+          "core": "c1",
+          "interpretation": "無理に力をかけずに動く",
+          "gloss": "そろそろ進む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/3a/1",
+          "fingerprint": "ade8a47545f844ff55292200a4664af613993e12d875ebf5b6a6f068d35d3588",
+          "core": "c1",
+          "interpretation": "勢いが次第に落ちる",
+          "gloss": "弱まる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/3b/1",
+          "fingerprint": "967a6b5f64c0663227b72cc359132e96605e3fa33aaaea76b1cf1f452356083b",
+          "core": "c1",
+          "interpretation": "押し続ける力を抜く",
+          "gloss": "力を緩める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/3c/1",
+          "fingerprint": "8e0462fef5617f0e9e46ec1a796d73b4566f8ada3b17cd01d550de003a734cff",
+          "core": "c1",
+          "interpretation": "人にかける圧力を減らす",
+          "gloss": "手加減する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/put someone at ease",
+          "fingerprint": "dcdcb0d1dc65dba02eca10956969bbedfc218dd3472a66c723b785d644bd2004",
+          "core": "c1",
+          "interpretation": "緊張を解いて楽にさせる",
+          "gloss": "安心させる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/feel at ease",
+          "fingerprint": "8575cf4237fcc43ca0e4175373f94d604b8801196bda29d608b5b4ce41fec4b1",
+          "core": "c1",
+          "interpretation": "気を張らずにいられる",
+          "gloss": "落ち着く",
+          "status": "verified"
+        },
+        {
+          "key": "extra/ease into",
+          "fingerprint": "0962598a3c0ac5ae2d0785fdadfa98e35d23f76fedd516b0258bf32c9ec26b2a",
+          "core": "c1",
+          "interpretation": "負担の少ない段階から入る",
+          "gloss": "徐々に慣れる",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,732 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:366",
+      "headword": "themselves",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/themselves",
+        "https://www.merriam-webster.com/dictionary/themselves"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "当人に戻す",
+          "origin": {
+            "parts": [
+              {
+                "form": "them",
+                "meaning": "彼らを"
+              },
+              {
+                "form": "selves",
+                "meaning": "自身の複数形"
+              }
+            ],
+            "meaning": "彼ら自身"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/plural pronoun/1a/1",
+          "fingerprint": "fc41ffe57baf0497682d615e1887d0c4f872458020d38c07b1be6ba5cb658d03",
+          "core": "c1",
+          "interpretation": "動作の相手が本人たちに戻る",
+          "gloss": "自分たちを",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/plural pronoun/1b/1",
+          "fingerprint": "997cb0dd0e79d731c613f0b2e4ee42f754c2d3642d5795bc63634e701f395f94",
+          "core": "c1",
+          "interpretation": "一人一人が自分の内面を外に出す",
+          "gloss": "自分を",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/plural pronoun/2/1",
+          "fingerprint": "000159c79ce1e8e175b7e1a231c4a6afec6b70d6fb5d615e000692d3fe5484a4",
+          "core": "c1",
+          "interpretation": "本来の自分と調子が違う",
+          "gloss": "いつもの様子",
+          "status": "verified"
+        },
+        {
+          "key": "extra/主語の強調",
+          "fingerprint": "ae245eaeb3b40d8729b7d98e5e38696b3a1b9f1dc7f3946493ce825a461ad45e",
+          "core": "c1",
+          "interpretation": "他の誰でもない当人に焦点を置く",
+          "gloss": "本人たちが",
+          "status": "verified"
+        },
+        {
+          "key": "extra/文末での強調",
+          "fingerprint": "11fd02ed75269f8554e2719896c1e04a51c2f00fa608246bc4c3cc6184761be7",
+          "core": "c1",
+          "interpretation": "外部の手を借りず当人が担う",
+          "gloss": "自分たちで",
+          "status": "verified"
+        },
+        {
+          "key": "extra/独立構文",
+          "fingerprint": "bd8d64b8331ae7483d8e31eda9db61bbf5ce3a749e91c33d1a604e24c66d0811",
+          "core": "c1",
+          "interpretation": "当人にも同じ経験がある",
+          "gloss": "自身も",
+          "status": "verified"
+        },
+        {
+          "key": "extra/by themselves（ほかに人がいない）",
+          "fingerprint": "f9ed4ff8c2c0930a5cc48e1c2c1b1cdd9d7e845e7a6b1820f21fadaf42a48cdf",
+          "core": "c1",
+          "interpretation": "そばにいるのは当人たちだけ",
+          "gloss": "自分たちだけで",
+          "status": "verified"
+        },
+        {
+          "key": "extra/by themselves（自力）",
+          "fingerprint": "aafe53a80d6895e42610e31cc678d8f02db8d816f8c949deeeb25cb4359586d9",
+          "core": "c1",
+          "interpretation": "手助けを一切借りずにやる",
+          "gloss": "全く自力で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/among themselves",
+          "fingerprint": "a796af7396f9191152c6767ccca20eb92fbe20034ade1260142db7c5f9906ab5",
+          "core": "c1",
+          "interpretation": "話す相手も仲間の内に限る",
+          "gloss": "仲間内で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/keep ... to themselves",
+          "fingerprint": "a3693325d040a06e8259d0d6dd02c91dec5eadebd3030bdc47945eb73a09b907",
+          "core": "c1",
+          "interpretation": "情報を自分たちの内にとどめる",
+          "gloss": "自分たちの胸に",
+          "status": "verified"
+        },
+        {
+          "key": "extra/find themselves doing",
+          "fingerprint": "1d0bba5cb95f3a1f4a654048e57154647410e881ec7e4c92f94b59ad0a6358e2",
+          "core": "c1",
+          "interpretation": "気づくと自分たちがその状態にいる",
+          "gloss": "いつの間にか〜する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in themselves",
+          "fingerprint": "57801613b0e02abad69a01d9cf1e2cdd57ac14d8bced008f7848e2dd19793222",
+          "core": "c1",
+          "interpretation": "外部の事情を除きそれ自体を見る",
+          "gloss": "それだけでは",
+          "status": "verified"
+        },
+        {
+          "key": "extra/for themselves",
+          "fingerprint": "c23877c24e145d9487b35c221a646880fa776336c93734e74c45672039ffd6cf",
+          "core": "c1",
+          "interpretation": "判断を他人に委ねず本人が下す",
+          "gloss": "自分で",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:367",
+      "headword": "white",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/white",
+        "https://www.merriam-webster.com/dictionary/white"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "白く明るい",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 hwīt",
+                "meaning": "明るく輝く"
+              }
+            ],
+            "meaning": "明るく輝く"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "白を目印にする",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 hwīt",
+                "meaning": "明るく輝く"
+              }
+            ],
+            "meaning": "明るく輝く"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "cdbe61661dd861c37311b0fbaed5b13a2ad89ebc8b7c2b634e5c029e23066273",
+          "core": "c1",
+          "interpretation": "雪のように明るく色みがない",
+          "gloss": "白い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1a/2",
+          "fingerprint": "60962ffb44358f33fe0e9fecc890845c5ff4667b645bd0f401cfa6d51c6cccd5",
+          "core": "c1",
+          "interpretation": "他の色が混じらない白さ",
+          "gloss": "純白の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "5081ba9084b7d6cee6efe0d4bded88169878101313fa73a465efc8f783fc976a",
+          "core": "c1",
+          "interpretation": "血の気が引いて肌の赤みが消える",
+          "gloss": "真っ青な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1c/1",
+          "fingerprint": "5197020e8e08c3a01fd75ad9237d7de0ea11ef3f98b15b21bf10c827ec7860cf",
+          "core": "c1",
+          "interpretation": "色みがほぼなく透き通る",
+          "gloss": "無色の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1d/1",
+          "fingerprint": "3a39ad52ea283c667c6fb1dc1593e692d188c57a56fedecb90760649456ce36c",
+          "core": "c1",
+          "interpretation": "光を返す金属の明るい色",
+          "gloss": "銀白色の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1d.also/1",
+          "fingerprint": "080ffc864877fb1d24f6d3053fceb9b796bf048866b180fef779779bb702a7ca",
+          "core": "c2",
+          "interpretation": "白い輝きで銀を指す",
+          "gloss": "銀の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a/1",
+          "fingerprint": "d1c4ee51c6ab89a5ed137ddb39ce6c4a5f04aa4a9d2abfc1855f480e8cc4074c",
+          "core": "c2",
+          "interpretation": "肌の色に由来する社会的な区分",
+          "gloss": "白人の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2b/1",
+          "fingerprint": "f1323acff7c76826edcd533678ab0a365bc62f100d75be91b5fe5ee395806b45",
+          "core": "c2",
+          "interpretation": "白人社会に根ざした文化",
+          "gloss": "白人の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3a(1)/1",
+          "fingerprint": "c6e34c68032b582e625b640f14194c4c7c0af8a4ba0365c2600c8e35204cf0b2",
+          "core": "c1",
+          "interpretation": "汚れのない白に心の清さを重ねる",
+          "gloss": "純真な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3a(2)/1",
+          "fingerprint": "b4e4d98ad2fc9223143ca0186dbcdbcf1b6777a9cdca832a0e78348d59f2b863",
+          "core": "c2",
+          "interpretation": "白い花嫁衣装が特徴の挙式",
+          "gloss": "白いドレスの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3b/1",
+          "fingerprint": "b2d833e0fadc0dca24aae9dcd6d09832b97b9169bf0f60e1daca4384d222c407",
+          "core": "c1",
+          "interpretation": "印刷せず紙の白さを残す",
+          "gloss": "余白の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3c/1",
+          "fingerprint": "70d9bbb505919799ed1febf5f01a4c040969247f127bf708f2af2a8801ef8340",
+          "core": "c1",
+          "interpretation": "悪意の薄さを白に重ねる",
+          "gloss": "罪のない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4a/1",
+          "fingerprint": "80d37331df37dcb75a9996876e1dfc0c5065d5bc821f1e091ce605e47204ff9f",
+          "core": "c2",
+          "interpretation": "白い服で所属を見分ける",
+          "gloss": "白組の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4b/1",
+          "fingerprint": "06480045bca0228939e1627174ddcdcb89e65c2cea14b73579e84e0617979685",
+          "core": "c1",
+          "interpretation": "雪が地面を白く覆う",
+          "gloss": "雪の積もる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5a/1",
+          "fingerprint": "c00c6f6cbdc9d786d6bf0d9e0f5113b6f016c042377d69f3d95f839d1b4811dc",
+          "core": "c1",
+          "interpretation": "熱が高まり白く光る",
+          "gloss": "白熱した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5b/1",
+          "fingerprint": "6f13f36c91a0ad69408b30d85fb5e4eff48125efb55427e52cddffc703e3e7a2",
+          "core": "c1",
+          "interpretation": "白熱するほど感情が激しくなる",
+          "gloss": "激烈な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/6a/1",
+          "fingerprint": "056a2be329bfbeb21366728788bbdf4258d764e1df42ff2a95f8c62b5202db13",
+          "core": "c2",
+          "interpretation": "革命派の赤に対する陣営の色",
+          "gloss": "白軍の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/6b/1",
+          "fingerprint": "a442a32aaafc1809e8d24a0440f832f0c50508e91350eb62462eb803990ce6dd",
+          "core": "c2",
+          "interpretation": "反革命勢力の色を弾圧に冠する",
+          "gloss": "白色の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/8/1",
+          "fingerprint": "70921848711d9456e8ccba2e67de10379b9b5623e169935c1190af1dbc097964",
+          "core": "c1",
+          "interpretation": "多くの色の光が重なって見える色",
+          "gloss": "白色の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "aeaf3abd669e7e182c5d99e996a089008aa04e0abfd20f9cd5fb396eae38ffd2",
+          "core": "c1",
+          "interpretation": "光をよく反射する無彩色",
+          "gloss": "白",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2a/1",
+          "fingerprint": "0ebd22a23fb37b39b59e0aaef9f1a5d0de60daa8d2f4011358fa329384efa2b8",
+          "core": "c2",
+          "interpretation": "白物だけをまとめて呼ぶ",
+          "gloss": "白い洗濯物",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2b/1",
+          "fingerprint": "1882560a3bf2cfef0f3cde3ebf6261af79a79c04d31dae701da653733e885945",
+          "core": "c2",
+          "interpretation": "赤と対にした淡色のワイン",
+          "gloss": "白ワイン",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2c/1",
+          "fingerprint": "3fcdc874ff8104d46232ed9f7f017fef322ccf246e421c96df55efae0fa76ff1",
+          "core": "c2",
+          "interpretation": "毛の白さで馬を区別する",
+          "gloss": "白馬",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2d(2)/1",
+          "fingerprint": "7d17a6f28c7419e3d7317c9dbdfacfd22df6fe07ff5cc46dac43cb43bbab6046",
+          "core": "c2",
+          "interpretation": "羽の白さで呼ぶチョウ",
+          "gloss": "シロチョウ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2e/1",
+          "fingerprint": "2b7d94f66adda6580094e0383f0c7e2b7b08d493bb6ed0cec1300ba24243d9fa",
+          "core": "c2",
+          "interpretation": "口元にのぞく白いもの",
+          "gloss": "白い歯",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3/1",
+          "fingerprint": "a571b162b6fed334fed0f9907b516878a1227aff8c5af6e1b3b5060d556b2832",
+          "core": "c2",
+          "interpretation": "肌の色に由来する集団名",
+          "gloss": "白人",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4a(1)/1",
+          "fingerprint": "0a9f28c372fca70a3bc6d7fff235010ce03a7aa32b1298d38212367d25b6ead4",
+          "core": "c1",
+          "interpretation": "加熱すると白く固まる部分",
+          "gloss": "卵白",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4a(2)/1",
+          "fingerprint": "52f1d9fa98c875dbb41f010a5b82ab2d7ea6f310ce3b69fec436b7c79fbdc03e",
+          "core": "c1",
+          "interpretation": "黒目を囲む白い部分",
+          "gloss": "白目",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4a(3)/1",
+          "fingerprint": "c42c9b53368e5186b78e77c9d17261ff0e339498d89ba5785b940e01c4f8e33c",
+          "core": "c2",
+          "interpretation": "色で分けた一方の駒",
+          "gloss": "白駒",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4a(3).also/1",
+          "fingerprint": "acfe8f7969efd61572ab68bcc0c0a7d47e6a5f51bceef6eb7fafd433fe4caab6",
+          "core": "c2",
+          "interpretation": "白い駒を動かす側",
+          "gloss": "白番",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4a(4)/1",
+          "fingerprint": "c16409c4c80dbbfc6d25733c71c8b88ddcfd13fff20c475322ac26b9ff2eb41e",
+          "core": "c1",
+          "interpretation": "黒い文字の間に残る紙の地",
+          "gloss": "余白",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/6/1",
+          "fingerprint": "36bf57fa58be478854034a619817d04401171771ded5a11238ad08a96644447d",
+          "core": "c2",
+          "interpretation": "赤軍と対立した側の呼び名",
+          "gloss": "白軍",
+          "status": "verified"
+        },
+        {
+          "key": "extra/white noise",
+          "fingerprint": "02b0416bdfe5c0371e85b229a1bbb7dc1c7359209ee20fa4a671c98ff5869177",
+          "core": "c1",
+          "interpretation": "多くの周波数の音を白色光に重ねる",
+          "gloss": "白色の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/white-collar",
+          "fingerprint": "0c23e380b0695fd39ba6c357dc65de005a981c6ced2128f1d9262abd1279a085",
+          "core": "c2",
+          "interpretation": "白いシャツの襟で職種を指す",
+          "gloss": "事務職の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/white elephant",
+          "fingerprint": "e407fc3a1d33a644b31ea53001a7fd53bb35c6e1bc134d3b90d89acf88107cf0",
+          "core": "c2",
+          "interpretation": "白象のように維持費がかさむ",
+          "gloss": "無用の長物",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in white",
+          "fingerprint": "ce63c63ce48aeca2f51a1309c348b5aeffe5ddd2eaedb793b2c4dd32c7367019",
+          "core": "c2",
+          "interpretation": "身につけた服を色でまとめる",
+          "gloss": "白い服",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:368",
+      "headword": "date",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/date",
+        "https://www.merriam-webster.com/dictionary/date"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "ナツメヤシの実",
+          "origin": {
+            "parts": [
+              {
+                "form": "ギリシャ語 daktylos",
+                "meaning": "ナツメヤシの実"
+              }
+            ],
+            "meaning": "ナツメヤシの実"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "時を特定する",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 data",
+                "meaning": "与えられた"
+              }
+            ],
+            "meaning": "与えられた"
+          },
+          "bridge": "文書に「交付した」と日を添えたことから。"
+        },
+        {
+          "id": "c3",
+          "image": "会う日を決める",
+          "origin": {
+            "parts": [
+              {
+                "form": "date",
+                "meaning": "日付"
+              }
+            ],
+            "meaning": "会うと決めた日"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "425bab8d70096f2a8f5466bf486e2d8fde792e5a1e443c4016695b1b544af75d",
+          "core": "c1",
+          "interpretation": "甘みの強いヤシの果実",
+          "gloss": "デーツ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "826bd90fd231b4c93b4ba792d8fe36b7dc8760030b4013bc0f3017c87af772e1",
+          "core": "c1",
+          "interpretation": "実の名でそれをつける木も呼ぶ",
+          "gloss": "ナツメヤシ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1a/1",
+          "fingerprint": "1384954b9e2a466301a524870a74d675ceac837c8f8a2dbaa8ad03209353a287",
+          "core": "c2",
+          "interpretation": "予定を暦の一点に置く",
+          "gloss": "日取り",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b/1",
+          "fingerprint": "ca366a881b935776e912b46eee312f7aaaaaa647166bbe41b9da454d46abbfc9",
+          "core": "c2",
+          "interpretation": "書いた日を示す記載",
+          "gloss": "日付",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "250701f6fd209d245ae4d7c170bd0eff22b4340ef27806379e606f6e15ab9168",
+          "core": "c2",
+          "interpretation": "始まりと終わりのある時間",
+          "gloss": "期間",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3/1",
+          "fingerprint": "5ccbc6e8b474597768e0f17403fed02d5a7cd25693f9472579b4f2479d592a6c",
+          "core": "c2",
+          "interpretation": "物ができた時を歴史の中に置く",
+          "gloss": "年代",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4a/1",
+          "fingerprint": "0be04513fdb1a517a8fb158947a92751baca5fc3bf8b7f53fa2d4d7669cd2701",
+          "core": "c3",
+          "interpretation": "時間を決めて人と会う約束",
+          "gloss": "会う約束",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4a.especially/1",
+          "fingerprint": "8d8c1df6270aac7348f0fa5558b05e8665a01d564e30842b994fa2b38180db4a",
+          "core": "c3",
+          "interpretation": "恋愛の相手と二人で会う機会",
+          "gloss": "デート",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4b/1",
+          "fingerprint": "95b850fb65cbf4fd99eca23b91ce04a89a3a7c30b27ccc9b2ec0e00edd573d10",
+          "core": "c3",
+          "interpretation": "一緒に出かける約束をした人",
+          "gloss": "同伴者",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/5/1",
+          "fingerprint": "ea23ae4e25a457acf21c03b16375287b5d4754e7a75a1d5b09e364b6868c1e04",
+          "core": "c3",
+          "interpretation": "出演を約束した一回分の日程",
+          "gloss": "公演日",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/1/1",
+          "fingerprint": "67524a8a348915723f0f86ec2c7932dd341264abd639f611158270084b47f6ab",
+          "core": "c2",
+          "interpretation": "資料から作られた時期を絞る",
+          "gloss": "年代を推定する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/2/1",
+          "fingerprint": "ea83755e3881383c95c78a3fa455323346d1dc307ff99b13340411d4491e985b",
+          "core": "c2",
+          "interpretation": "書面に時を記して特定する",
+          "gloss": "日付を入れる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/3a/1",
+          "fingerprint": "af70a1a51369de31934c2ae436ebd072c114fa6d2326e183a347b0644cde8cca",
+          "core": "c2",
+          "interpretation": "特徴が時代を見分ける手がかりになる",
+          "gloss": "年代を示す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/3b/1",
+          "fingerprint": "813b590e4490aae3fb67782947fc7c0fb2175a5fb7587a6380a1121fc3dcac39",
+          "core": "c2",
+          "interpretation": "知識から生きてきた時代がわかる",
+          "gloss": "年がばれる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/4/1",
+          "fingerprint": "15d7957b03e29695c4efbb0b64fd412ad0846091024f6dd124ccfee5d6d4f2cb",
+          "core": "c3",
+          "interpretation": "恋人として会う関係を続ける",
+          "gloss": "交際する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vi/1/1",
+          "fingerprint": "f0245bbc2f87ef27f16aeb05d92823ae71b50a437a6c758ac4a68a506ed8a702",
+          "core": "c2",
+          "interpretation": "出来事を年代順に位置づける",
+          "gloss": "年代を定める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vi/2/1",
+          "fingerprint": "6dd8855774c0c15b9443386c706e2fbf56cc0638b9a70a0b5f905db02be39ead",
+          "core": "c2",
+          "interpretation": "起点を過去に向かってたどる",
+          "gloss": "さかのぼる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vi/3/1",
+          "fingerprint": "87447f6c606150b4c8adf798675b37d28126851be8b8d6cf339b00abb9ec3026",
+          "core": "c2",
+          "interpretation": "時代の特徴が古さとして目立つ",
+          "gloss": "古びる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vi/4/1",
+          "fingerprint": "49b1553e7f2e62ff7bb6165fda3162685ce4b94c6bf2706dd0bfe328cbc69f14",
+          "core": "c3",
+          "interpretation": "恋愛相手として会い始める",
+          "gloss": "付き合う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/date from",
+          "fingerprint": "756769677e369c692c98a2b2594fa42e30043b3d82afe85b7d5fd7bf2748efa2",
+          "core": "c2",
+          "interpretation": "成立した年に起点を置く",
+          "gloss": "〜に始まる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/to date",
+          "fingerprint": "9f6dcc0255f0ae1a93c0f82fb7872fd0a7fd1fd1a128c3d687bddf4c16d26f9a",
+          "core": "c2",
+          "interpretation": "今を集計の終点とする",
+          "gloss": "これまでに",
+          "status": "verified"
+        },
+        {
+          "key": "extra/up to date",
+          "fingerprint": "b7cfdbf42db68e1c7094939d8a5535455488834b2d0cf8480884ba90bc0ff9e1",
+          "core": "c2",
+          "interpretation": "情報を今の時点まで追いつかせる",
+          "gloss": "最新の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/out of date",
+          "fingerprint": "8c589c360da79148bf5df3593a1c1bc9b936cf581d6cc5cab8926a88f1a948e5",
+          "core": "c2",
+          "interpretation": "今の時点から取り残される",
+          "gloss": "古くなった",
+          "status": "verified"
+        },
+        {
+          "key": "extra/date of birth",
+          "fingerprint": "83666c00185cf8f5f5a2142f84705558426708bb4c1e8bffac951fe17f58dfe3",
+          "core": "c2",
+          "interpretation": "生まれた日を暦で特定する",
+          "gloss": "生年月日",
+          "status": "verified"
+        },
+        {
+          "key": "extra/at a later date",
+          "fingerprint": "17531c99c92a12793dfd155a2474e0edbf73ce2be63213b74922ced0620e88c6",
+          "core": "c2",
+          "interpretation": "時を今より先に置く",
+          "gloss": "後日",
+          "status": "verified"
+        },
+        {
+          "key": "extra/due date",
+          "fingerprint": "4424d174257b509c5e46ed277472bf0f3da9a7af81502e29223576e6d905c07d",
+          "core": "c2",
+          "interpretation": "履行すべき日を定めて区切る",
+          "gloss": "締め切り",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

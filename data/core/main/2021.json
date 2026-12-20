@@ -1,0 +1,364 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:2021",
+      "headword": "endorse",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/endorse",
+        "https://www.merriam-webster.com/dictionary/endorse"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "裏に記して認める",
+          "origin": {
+            "parts": [
+              {
+                "form": "古仏語 en-",
+                "meaning": "～に"
+              },
+              {
+                "form": "dos",
+                "meaning": "背、裏"
+              }
+            ],
+            "meaning": "書類の裏に書く"
+          },
+          "bridge": "署名で承認を示すことから、表立って支持する行為へ。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "03c9e5649f43499e1f33c14839b38417d1058329f6812731031a12f721c97951",
+          "core": "c1",
+          "interpretation": "文書の裏に情報を残す",
+          "gloss": "裏に記す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1a.especially/1",
+          "fingerprint": "746c54f935930d2a038e58b24a80fe88c5f9452d1f61cb119cc9747015adda67",
+          "core": "c1",
+          "interpretation": "裏面の署名で取引を認める",
+          "gloss": "裏書きする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "7d726601a3cfa50a4d94197a9f31a84cf7ae136d6744277a193e3f990694e78b",
+          "core": "c1",
+          "interpretation": "組織として賛成を明らかにする",
+          "gloss": "承認する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a.especially/1",
+          "fingerprint": "f928af953ea2ae0fc5b907415640d5191defd46678c12650b0a164bb86616297",
+          "core": "c1",
+          "interpretation": "候補への賛同を公にする",
+          "gloss": "支持を表明する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "447fb33989a65e14a0041bd55321e148109519a9e761ef6128769be7747196a2",
+          "core": "c1",
+          "interpretation": "自分の名で商品の良さを保証する",
+          "gloss": "宣伝に出る",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:2022",
+      "headword": "disclose",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/disclose",
+        "https://www.merriam-webster.com/dictionary/disclose"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "閉じたものを開く",
+          "origin": {
+            "parts": [
+              {
+                "form": "古仏語 des-",
+                "meaning": "逆の動作"
+              },
+              {
+                "form": "clore",
+                "meaning": "閉じる"
+              }
+            ],
+            "meaning": "覆いを外す"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "45c72c66e02789e2c9e964b8fb589f899e555c952f9c9e3e3606567a64d21005",
+          "core": "c1",
+          "interpretation": "伏せていた身元を外に出す",
+          "gloss": "公表する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "7e99076f7f584363cf64d342d699f64f048f8623a3e9a69627b46a89e6f0d026",
+          "core": "c1",
+          "interpretation": "覆っていたものが退いて姿が出る",
+          "gloss": "露わにする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/disclose something to someone",
+          "fingerprint": "5fb7fc1ff93e6398e4ffd8a17d85a6a4a28abbeae22db44500fc2ebfaa1c7f55",
+          "core": "c1",
+          "interpretation": "内部の情報を第三者に開く",
+          "gloss": "開示する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/disclose that",
+          "fingerprint": "3c78caceb9e5a6d25a349eaedb5e25c3b484057044c4213e62ec1336e40b3b2d",
+          "core": "c1",
+          "interpretation": "知られていない事情を打ち明ける",
+          "gloss": "明らかにする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/disclose whether",
+          "fingerprint": "f1108cbc674fd6bb67ab294b13c70c82e5f05844a188d99b7320bd27fa630c34",
+          "core": "c1",
+          "interpretation": "伏せていた事実の有無を伝える",
+          "gloss": "明かす",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:2023",
+      "headword": "improvise",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/improvise",
+        "https://www.merriam-webster.com/dictionary/improvise"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "その場で生み出す",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 im-",
+                "meaning": "否定"
+              },
+              {
+                "form": "pro-",
+                "meaning": "前もって"
+              },
+              {
+                "form": "vis（videre）",
+                "meaning": "見る"
+              }
+            ],
+            "meaning": "前もって見通していない"
+          },
+          "bridge": "用意のないまま、その場で組み立てる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "7d0813425bec5a9cdb6ab6cf36a61fd96ab26e83b7808da21b697c67f284db15",
+          "core": "c1",
+          "interpretation": "聞いた音からすぐ旋律を作る",
+          "gloss": "即興で奏でる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "9f9fe8423cd14b5e2a05f4ea8499e6af94eddce595b5ddb1f4da2ef32f11ac45",
+          "core": "c1",
+          "interpretation": "予定外の事態に代案を作る",
+          "gloss": "とっさに考え出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "49981c66fd0c57420389f975c83d9796029b76504e7744810bd282eb1e6c8d52",
+          "core": "c1",
+          "interpretation": "手元の物を目的の形に仕立てる",
+          "gloss": "間に合わせで作る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/—/1",
+          "fingerprint": "a0ae80d3915f41bd981c950ddd2f34ee0e054e222a64b7a45402811421d0aa3c",
+          "core": "c1",
+          "interpretation": "決まった台詞なしに演じる",
+          "gloss": "即興で演じる",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:2024",
+      "headword": "transplant",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/transplant",
+        "https://www.merriam-webster.com/dictionary/transplant"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "別の場に根づかせる",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 trans-",
+                "meaning": "越えて"
+              },
+              {
+                "form": "plantare",
+                "meaning": "植える"
+              }
+            ],
+            "meaning": "他の場所へ植え替える"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "60486eed1ccad9e53e8e6efadcb6217c6916d9c854bd3e7d993c3d3678ba21ff",
+          "core": "c1",
+          "interpretation": "根を新しい土に移す",
+          "gloss": "植え替える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "6143bc5f6bd8a5f728b7994093934a2ff2765d1a4fd682de0abbdd8383a2d311",
+          "core": "c1",
+          "interpretation": "物語を別の時代や土地に移す",
+          "gloss": "舞台を移す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "7493d26bba85244e8489621dd1ebca7969afd99ce93f9d017019c1dee88d1dd8",
+          "core": "c1",
+          "interpretation": "臓器を別の体で働くよう移す",
+          "gloss": "移植する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/—/1",
+          "fingerprint": "cb3ce223bb0ae4777a72a1c6efacc09797f116104e55cedc5ce32857b1ce2eb6",
+          "core": "c1",
+          "interpretation": "別の土に移されて根づく",
+          "gloss": "移植に耐える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1a/1",
+          "fingerprint": "c77a967b2c5e2ffe9def65c552f0f4018dd3f4200759df71119506a59166e9b6",
+          "core": "c1",
+          "interpretation": "別の土地に生活の根を移した人",
+          "gloss": "移住者",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "adb1434c335a500f6cd38acc77e86ade115fe444de6e21ae930484f6cfb62a06",
+          "core": "c1",
+          "interpretation": "臓器を別の体へ移す手術",
+          "gloss": "移植手術",
+          "status": "verified"
+        },
+        {
+          "key": "extra/transplant（移植されたもの）",
+          "fingerprint": "25ed2d92e40a6eb76c7ebd6e7bd275644430b4a23b68abe0d6474c551689bb91",
+          "core": "c1",
+          "interpretation": "体内に新たに移されたもの",
+          "gloss": "移植臓器",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:2025",
+      "headword": "encompass",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/encompass",
+        "https://www.merriam-webster.com/dictionary/encompass"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "ぐるりと囲う",
+          "origin": {
+            "parts": [
+              {
+                "form": "en-",
+                "meaning": "中に"
+              },
+              {
+                "form": "compass",
+                "meaning": "周囲、範囲"
+              }
+            ],
+            "meaning": "周りを取り囲む"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "51122fcf0fadca3d073e062846653eefbd94cfec5deb4757292f4c819361aa2a",
+          "core": "c1",
+          "interpretation": "扱う範囲の内側に収める",
+          "gloss": "網羅する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "fded3ae7a0cc2cf6d43f020348ebde5cec22772b6ca8fcf3a58faa4843849f66",
+          "core": "c1",
+          "interpretation": "周囲からすっぽり包む",
+          "gloss": "包み込む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "d1f34bcfeddc9dc92eb072c0bac3509fb5b0040830f1c4a5140620d50b4dcfba",
+          "core": "c1",
+          "interpretation": "外周を切れ目なくふさぐ",
+          "gloss": "取り囲む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "ed96f9ebf23287d70ab4ca274fb45787e8203c66912f40d5a5c9669b43cb373c",
+          "core": "c1",
+          "interpretation": "目的を遂げるために策を巡らす",
+          "gloss": "もくろむ",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,693 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:831",
+      "headword": "account",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/account",
+        "https://www.merriam-webster.com/dictionary/account"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "一つずつ数え上げて筋道を示す",
+          "origin": {
+            "parts": [
+              {
+                "form": "古フランス語 a",
+                "meaning": "〜へ"
+              },
+              {
+                "form": "cont",
+                "meaning": "計算、勘定"
+              }
+            ],
+            "meaning": "金銭の出入りを数えて明細を示す"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "7be05714201d6c4642e3395c28cc808d5258235be586ac74f3b7404c4ea24980",
+          "core": "c1",
+          "interpretation": "相手別に取引を書き留める",
+          "gloss": "勘定記録",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "37e2f325a7a787f66b2076edeb603ab04a5cab44bdcd79761a5386924c2bf453",
+          "core": "c1",
+          "interpretation": "一年分の収支をまとめる",
+          "gloss": "決算書",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "182c36af2cc73d0544b24c89a5aa1b26c577d18a20b7f591b1963efe6e8cd1d7",
+          "core": "c1",
+          "interpretation": "行動の筋道を相手に明かす",
+          "gloss": "説明",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "dc7754f8d37b574200d791ebeb47de0adc526bcf061a12b8aea84889a2b9bdc9",
+          "core": "c1",
+          "interpretation": "現象の起こる筋道を示す",
+          "gloss": "説明",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2c/1",
+          "fingerprint": "5e893be6b1724b0374d70012e98b4ad3893871a779a8dd1dbf8b1efe0bafb0d4",
+          "core": "c1",
+          "interpretation": "その事情を判断の根拠にする",
+          "gloss": "その理由で",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a(1)/1",
+          "fingerprint": "d239d52a16d617f153ad34ed2ba50d2eb7c16234e9db127fa3e2ca5031cb3b05",
+          "core": "c1",
+          "interpretation": "預け入れと引き出しを記す枠",
+          "gloss": "預金口座",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a(1).also/1",
+          "fingerprint": "877412cef749b7db7aaa05709c1381934dba981a8d090cf7e41171689f9def52",
+          "core": "c1",
+          "interpretation": "取引をまとめて扱う顧客",
+          "gloss": "取引先",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a(2)/1",
+          "fingerprint": "7e76405f1643a050b08c890a54459b24dbcbc85c77d25e1789d6b3c800d962aa",
+          "core": "c1",
+          "interpretation": "口座に積み上がった額",
+          "gloss": "預金残高",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/1",
+          "fingerprint": "13af8648e6df562da989fe8c9d830a18a83768f0298364591cf8b230ef827554",
+          "core": "c1",
+          "interpretation": "個人別に利用を記録する枠",
+          "gloss": "アカウント",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4a/1",
+          "fingerprint": "e2244e892f8eeb04185e7dfc808cf3a0f1ce603800427afdd1bef53d0c52d8a1",
+          "core": "c1",
+          "interpretation": "考えに入れるほどの重み",
+          "gloss": "重要性",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4b/1",
+          "fingerprint": "bf0e8c4724044a150b0040d98a1fd272c3fe7063063967864376563d9c4d3027",
+          "core": "c1",
+          "interpretation": "仲間が見積もった人の価値",
+          "gloss": "評価",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5/1",
+          "fingerprint": "7b163f51087c6cbbd83a751f381a5cc9609ebae9a82fa0684e38bcfd96ca5db3",
+          "core": "c1",
+          "interpretation": "持ち味を役立つ形に変える",
+          "gloss": "うまく生かす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6a/1",
+          "fingerprint": "527a789ecac08dcb441315fd2c680e07cb01d9896b72cec79520d82a70b96788",
+          "core": "c1",
+          "interpretation": "判断の材料に数え入れる",
+          "gloss": "考慮に入れる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6b/1",
+          "fingerprint": "a1f4a74dc5e11b80feeb0fcf4cb48ec14972974db22c2531c5e1856a0f2e1fa9",
+          "core": "c1",
+          "interpretation": "支出を一つ残らず書き留める",
+          "gloss": "記録",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/7/1",
+          "fingerprint": "fdbc9a04e70bff5b9ae19484cf67822521c8d057cccc7f687d47be04e734e8ad",
+          "core": "c1",
+          "interpretation": "目撃者が語る出来事の経緯",
+          "gloss": "証言",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/7.also/1",
+          "fingerprint": "e493a827931490bb0ff50d431fe9edb74d77ac9dbf0163e34792b7177ce2c911",
+          "core": "c1",
+          "interpretation": "曲の筋を自分の音で語る",
+          "gloss": "演奏",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1/1",
+          "fingerprint": "c73451998cfbd9a8a81bef0e3c650ee55fe8184c0b97a02a157594f344bdaee6",
+          "core": "c1",
+          "interpretation": "forの後の現象に筋を通す",
+          "gloss": "理由を説明する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/2a/1",
+          "fingerprint": "b3ecfc5f67710b8bf4a0f06c7d143e1fd7889d37d6defdfdd5af7499792efdf7",
+          "core": "c1",
+          "interpretation": "総額のうちに数えられる分",
+          "gloss": "占める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/2b/1",
+          "fingerprint": "e818855e857934f81e93bf6fafc36fe0da30e62cade1b93660c2c1073f0e8807",
+          "core": "c1",
+          "interpretation": "損失の原因として数えられる",
+          "gloss": "失わせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1/1",
+          "fingerprint": "7124b7260351d496b521fd73f861856ec0e7e5d85db2b8f07418c5f2f14c16b3",
+          "core": "c1",
+          "interpretation": "経験を特別な機会に数える",
+          "gloss": "〜と考える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "3710b9b8e725dca1950d8ca28284ff8293e5a6cc1d57d01443262424b64948f2",
+          "core": "c1",
+          "interpretation": "原因を一つずつ調べ上げる",
+          "gloss": "分析する",
+          "status": "verified",
+          "review": "Merriam-Webster の他動詞2に分析の語義あり。原文は draft のまま。一般的な account for the revolt は反乱が起きた理由を説明する構文で、分析の対象を直接置くこの用法と区別する。"
+        },
+        {
+          "key": "extra/on account of",
+          "fingerprint": "6e62adad0caa34d4d21bc0cc8a248916c206a313a44261d8eba565d8e79c7098",
+          "core": "c1",
+          "interpretation": "of以下を判断の根拠とする",
+          "gloss": "〜のために",
+          "status": "verified"
+        },
+        {
+          "key": "extra/on no account",
+          "fingerprint": "e14e0fabba1740fbc0ea54efe44cd6b593508dbcf0253522f93f9ee7aaa252f2",
+          "core": "c1",
+          "interpretation": "例外を許す理由を一切認めない",
+          "gloss": "どんな理由でも〜ない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/by all accounts",
+          "fingerprint": "5bf10a055850b25b57a795e461a88caf6f7635b789e31477866b33d98304aa96",
+          "core": "c1",
+          "interpretation": "どの人の話を合わせても同じ",
+          "gloss": "誰の話でも",
+          "status": "verified"
+        },
+        {
+          "key": "extra/on one's own account",
+          "fingerprint": "2f717c1ad769934fa16eb3bfbb567d0039126c8de1a376d47100a43e36faf2c7",
+          "core": "c1",
+          "interpretation": "自分で収支と責任を引き受ける",
+          "gloss": "独立して",
+          "status": "verified"
+        },
+        {
+          "key": "extra/hold someone to account",
+          "fingerprint": "a46ffc735baf9520d6972e0a1df6fc14757d25ce95f22b4883f401abe250fab2",
+          "core": "c1",
+          "interpretation": "行動の説明を本人に求める",
+          "gloss": "責任を問う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be accounted for",
+          "fingerprint": "fd4dad6489863492701482f2e7d422fb98aac1cdc1938dfb9be0745d38224c46",
+          "core": "c1",
+          "interpretation": "一人ずつ数えて所在を確かめる",
+          "gloss": "全員の所在が確認される",
+          "status": "verified"
+        },
+        {
+          "key": "extra/give a good account of oneself",
+          "fingerprint": "9a21f1c91fcdae1e5ef191036571a92ce4a061db4325b8e410423026e5871b8e",
+          "core": "c1",
+          "interpretation": "働きぶりで実力を示す",
+          "gloss": "立派に戦う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/on account",
+          "fingerprint": "320635bbc6d67de94762143132fc1eb1f6879256ffff8fdc0b73891a7c1f002e",
+          "core": "c1",
+          "interpretation": "支払いの一部に先に計上する",
+          "gloss": "内金として",
+          "status": "verified"
+        },
+        {
+          "key": "extra/account for（原因を説明する）",
+          "fingerprint": "6e63fffd91a3a26b2ae4cb8cc956f39984bfabd75774d3fbcce7296251192fc6",
+          "core": "c1",
+          "interpretation": "差が生じた筋道を示す",
+          "gloss": "説明する",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:832",
+      "headword": "calculate",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/calculate",
+        "https://www.merriam-webster.com/dictionary/calculate"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "材料を組み合わせて答えを出す",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 calculus",
+                "meaning": "数えるための小石"
+              },
+              {
+                "form": "-ate",
+                "meaning": "〜する"
+              }
+            ],
+            "meaning": "小石を使うように数を計算する"
+          },
+          "bridge": "数値で計算するように手掛かりから先を読む。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "1897cda92fb52bfe415cc1b6b7844de3a5078a9ccb82052069def86545104021",
+          "core": "c1",
+          "interpretation": "縦と横から面積を求める",
+          "gloss": "計算する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "ca10364442d8b4a6d5cbf3baac67e15c91d36138cbefed51024f7a0e56246dc0",
+          "core": "c1",
+          "interpretation": "日没までの時間から見通しを立てる",
+          "gloss": "見積もる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1c/1",
+          "fingerprint": "80787c9bc5796527f56888f6b00c32121be975e01400f8687640069ab065d811",
+          "core": "c1",
+          "interpretation": "表情から心の内を読み取る",
+          "gloss": "推し量る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "7e134cd2f55361818d76435abc26eb83dcb523b070cfaf0cb561d53572787425",
+          "core": "c1",
+          "interpretation": "狙った反応を引き出すよう仕組む",
+          "gloss": "意図的に設けられた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3a/1",
+          "fingerprint": "3723ce830d1aecbee10c158408f76509e79a6e82155697be0cae493a9fe081a7",
+          "core": "c1",
+          "interpretation": "状況から先の展開を予想する",
+          "gloss": "〜と思う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3b/1",
+          "fingerprint": "7d284192f5eb63d63052fae34572d39684d587e3c801221469d10c87a753fbc5",
+          "core": "c1",
+          "interpretation": "先の行動をこうすると決めておく",
+          "gloss": "〜するつもりだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1a/1",
+          "fingerprint": "235fe7328f06f992dac39d41ad65235ec19158819de657f968350e03ba0a53a8",
+          "core": "c1",
+          "interpretation": "数字を使って答えを出す",
+          "gloss": "計算する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1b/1",
+          "fingerprint": "33a7013d23f126b5af71b754bd5cb9d6d91d96b3c0520544f32db24236e09391",
+          "core": "c1",
+          "interpretation": "指し手を重ねた先を見通す",
+          "gloss": "先を読む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "7be0bc35bdc9b95905795748466b7effaf3cfb70d0099fe2915db4a364f9e5d7",
+          "core": "c1",
+          "interpretation": "onの後を計算の前提とする",
+          "gloss": "当てにする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/calculate how much",
+          "fingerprint": "011e46b393cf53906f5a4f6774a901dd91016a0edee664f1aa8a641113bf854f",
+          "core": "c1",
+          "interpretation": "条件から必要な量を割り出す",
+          "gloss": "算出する",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:833",
+      "headword": "measure",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/measure",
+        "https://www.merriam-webster.com/dictionary/measure"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "基準に照らして量や程度を定める",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 mensura",
+                "meaning": "測定、測る道具"
+              }
+            ],
+            "meaning": "基準と比べて量を決めること"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "目的に向けて取る手立て",
+          "origin": {
+            "parts": [
+              {
+                "form": "英語 measure",
+                "meaning": "定めた分量、処置"
+              }
+            ],
+            "meaning": "目的を果たすための行動や立法措置"
+          },
+          "bridge": "take measuresでは対処のための行動。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a(1)/1",
+          "fingerprint": "21150cadeb6cc6bcb2c30297686c4612789da81cb14b48c00deea4f18824ad9c",
+          "core": "c1",
+          "interpretation": "働きに見合うだけの称賛",
+          "gloss": "十分な量",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1a(2)/1",
+          "fingerprint": "03e848f09862a65853c479a2c0163808777f5f7a490c617ed5133fbed191c950",
+          "core": "c1",
+          "interpretation": "安心がある程度得られる",
+          "gloss": "いくらかの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1a(2).also/1",
+          "fingerprint": "fcc03bc6a54d7d0c7c5b0560bb6c7680c2c2df48db8f24235295e964c108f04b",
+          "core": "c1",
+          "interpretation": "度を越さない適量の感覚",
+          "gloss": "節度",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1a(3)/1",
+          "fingerprint": "e6def63023d9b769ecff0fd9bacdd9b48617e10b70103fafc70269856c6b4f3d",
+          "core": "c1",
+          "interpretation": "物差しの届く限度を超える",
+          "gloss": "計り知れないほど",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "5dc3ace35f797bc7b08c68628ee6d5504fdc93572afc406c635a63a559f406d5",
+          "core": "c1",
+          "interpretation": "体に合わせて測った大きさ",
+          "gloss": "寸法",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c/1",
+          "fingerprint": "d7ddb9a09fc69466da624b1a4f5df7221df35232e253b32c9fe46c73589dda9f",
+          "core": "c1",
+          "interpretation": "観察して集団の力量を測る",
+          "gloss": "実力をつかむ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1d(1)/1",
+          "fingerprint": "38eddac8b2da97e6178a8d10492e16a39ef6b216c047c97c43ab63661a3b78bb",
+          "core": "c1",
+          "interpretation": "同じ容器で量った一単位",
+          "gloss": "一杯分",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1d(2)/1",
+          "fingerprint": "f5f15db1f74f839bf1f432641245fd53a8c1d6f1709263f29efbb1bea6d92121",
+          "core": "c1",
+          "interpretation": "自分で決められる度合い",
+          "gloss": "程度",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "810c165cb3bba6056c0d1a43f542f8029e5334666ef9c3f867bf9bc1967b9400",
+          "core": "c1",
+          "interpretation": "帯に長さの基準を刻んだ道具",
+          "gloss": "巻き尺",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b(1)/1",
+          "fingerprint": "6e61e7b3d94544f4baf0a1c53a03df06bfb6780c976c339f2cf5dc76668399e2",
+          "core": "c1",
+          "interpretation": "体積を数える基準の量",
+          "gloss": "計量単位",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b(2)/1",
+          "fingerprint": "272370cf57fb2171c086979cf8a40a8a7580598b148b64c0a5d83973bbf5a073",
+          "core": "c1",
+          "interpretation": "長さや重さを測る単位の体系",
+          "gloss": "度量衡",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "939dd5788d6077a6a89423cf03654cd8657330847d0e3185244d871066ed997a",
+          "core": "c1",
+          "interpretation": "距離を基準と照らし直す",
+          "gloss": "測定",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4a(1)/1",
+          "fingerprint": "f069ac5c014f376dd000fa331972f303521f0984542b631e5b024272f7fd3420",
+          "core": "c1",
+          "interpretation": "一定の拍子を刻む調べ",
+          "gloss": "曲",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4a(2)/1",
+          "fingerprint": "4691499a703bc7f44eb3758581815f8b6fb920d2087bd63c807ab9fece267edd",
+          "core": "c1",
+          "interpretation": "拍子に合わせた身のこなし",
+          "gloss": "踊り",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4b(1)/1",
+          "fingerprint": "0afe955afd9a37bed9adc49ceb7b0caa5a6c1351db584c64da21684a0e70d202",
+          "core": "c1",
+          "interpretation": "詩の音を区切る規則的な拍",
+          "gloss": "韻律",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4b(2)/1",
+          "fingerprint": "83c41dd907977c9b3f2b3d3adf14149b2752f89f4836fefc78bb686270d75435",
+          "core": "c1",
+          "interpretation": "音楽の刻みに動きを合わせる",
+          "gloss": "拍子を合わせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4c(1)/1",
+          "fingerprint": "721c13e56ffceb67b219ca1be46ed2878c510b93f30f11bc782c60f941cbd9a4",
+          "core": "c1",
+          "interpretation": "楽曲を拍で区切った一まとまり",
+          "gloss": "小節",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5/1",
+          "fingerprint": "a0b02770be8131fc141fd42494ebfc53e71f5cf0fbbccd7d0ef3e27c1745cfdf",
+          "core": "c1",
+          "interpretation": "両方を余りなく割れる数",
+          "gloss": "公約数",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6/1",
+          "fingerprint": "c8cf57b8b6d3123a35b72f1102f607791fc7e9878b558fa797f25971a88a35d3",
+          "core": "c1",
+          "interpretation": "成長を測る一つの物差し",
+          "gloss": "尺度",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/7/1",
+          "fingerprint": "608d91c0cda646f520a00e14e75951b40758a7a0ade9c67249d818419afb1500",
+          "core": "c2",
+          "interpretation": "防止に向けて具体的に動く",
+          "gloss": "対策",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1a/1",
+          "fingerprint": "ac13f5a301a68d31dc6668101c0fb3cf0527398dde3bd4fb565281208f3a3e0d",
+          "core": "c1",
+          "interpretation": "言葉の重みを量って選ぶ",
+          "gloss": "吟味する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1b/1",
+          "fingerprint": "ce79ab2fae82c841a8aac62f38473909b70ac509dc851ab65dbd8eb23641d9dd",
+          "core": "c1",
+          "interpretation": "収入を基準に支出を決める",
+          "gloss": "見合うように調整する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "12868062230023a737f606db044a2b1cc4a512beaf4f1049a09a6d5fe388a17f",
+          "core": "c1",
+          "interpretation": "outで同量ずつ取り分ける",
+          "gloss": "量り分ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3/1",
+          "fingerprint": "cfc13d7c0664ccf3189965ce845c4af7b45a7468d080383b6c001826750bbe25",
+          "core": "c1",
+          "interpretation": "offで測った分を区切る",
+          "gloss": "測って区切る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/4/1",
+          "fingerprint": "fae5b10e55bbac6233ed7b7a48fd979c7d764a0c64ad686f17e0c152b9b4f72d",
+          "core": "c1",
+          "interpretation": "窓の幅や高さを数字にする",
+          "gloss": "寸法を測る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/5/1",
+          "fingerprint": "3da788926b939b472b2fb044a054d1b53313b539a86f1f0ba64ec49ec1e62b80",
+          "core": "c1",
+          "interpretation": "byが成功を測る物差し",
+          "gloss": "評価する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/7/1",
+          "fingerprint": "6f8c1a472d94911224a9f7e8efb65cac1e2e2b1aa4681526cde98990132accd0",
+          "core": "c1",
+          "interpretation": "水分の量を数値に直す",
+          "gloss": "測定する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1/1",
+          "fingerprint": "5b04cd688c6049ac42208233520b39c062ccc6ed71be0bf959b424ff78d7e786",
+          "core": "c1",
+          "interpretation": "切る長さを確かめる",
+          "gloss": "測る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/2/1",
+          "fingerprint": "642a6f6706c8f306eca28564c48fbc11cc5d02a18e578a25b7afbd2ba8b76fe5",
+          "core": "c1",
+          "interpretation": "測った長さがその値になる",
+          "gloss": "長さが〜ある",
+          "status": "verified"
+        },
+        {
+          "key": "extra/measure up to",
+          "fingerprint": "48d0b28eebe0ac1608df77456c3288c1788ec7248f79e92cc28381f901b32ceb",
+          "core": "c1",
+          "interpretation": "期待という基準に届く",
+          "gloss": "期待に応える",
+          "status": "verified"
+        },
+        {
+          "key": "extra/for good measure",
+          "fingerprint": "316b3cb4342609fb4a7e713fbb15b83eff4331075b45d58199b2a4d73d6d16a8",
+          "core": "c1",
+          "interpretation": "分量に余裕を持たせて足す",
+          "gloss": "おまけに",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in equal measure",
+          "fingerprint": "1037c8c3c14114751b1b509d3d6b26d0c2378d48369eeab130b35be72db29771",
+          "core": "c1",
+          "interpretation": "二つの感情が同じ強さで並ぶ",
+          "gloss": "同じくらい",
+          "status": "verified"
+        },
+        {
+          "key": "extra/pass a measure",
+          "fingerprint": "9b1d2eb5c2b5e8bcfbe3cdfd8d3d9cb2a628f8d0db481d02cf54c96a6b798c01",
+          "core": "c2",
+          "interpretation": "議会で決める具体的な手立て",
+          "gloss": "法案",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}
