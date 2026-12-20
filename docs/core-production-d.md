@@ -1,5 +1,5 @@
 # Basic D 制作記録
 
-No.172〜237（66語・1772例）を制作。各語の語源資料はsourcesに記載。No.197 second の出向義への詳しい経緯は未確認。node scripts/check-core.mjs basic 172 237 で構造検証済み。
+No.172〜248（77語・1968例）を制作。各語の語源資料はsourcesに記載。No.197 second の出向義への詳しい経緯は未確認。node scripts/check-core.mjs basic 172 248 で構造検証済み。
 
-次はNo.238。残り479語・8875例。
+次はNo.249。残り468語・8679例。
