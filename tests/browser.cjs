@@ -10,7 +10,7 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict');
  await wait('#r1');await photo('list');
  await click('[data-n="1"]');await wait('.meaning');await photo('agree');await click('.history summary');await wait('.history div');
  await click('#translate');assert(!await p.locator('.ja').first().isVisible());await click('#translate');
- await click('#jumpIndex');await click('[data-link=ex5]');assert(await p.locator('article').evaluate(e=>e.scrollTop)>0);
+ await click('#jumpIndex');assert.equal(await p.locator('.meta,.sources,#sheet small,article a').count(),0);await click('[data-link=ex5]');assert(await p.locator('article').evaluate(e=>e.scrollTop)>0);
  await click('#next');await wait('.meaning');assert.equal(await p.textContent('h1'),'oppose');
  await click('#back');await p.fill('#search','0004');await click('[data-n="4"]');await wait('.meaning');await photo('tip');
  await click('#jump');await p.fill('form input','41');await click('form button');await wait('.draft');

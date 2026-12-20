@@ -4,7 +4,7 @@ body,h1,h2,h3,p{margin:0}
 body{height:100dvh;overflow:hidden;display:flex}
 button,input{font:inherit;color:inherit;border:0;background:none;min-width:0}
 button,summary{cursor:pointer;-webkit-tap-highlight-color:transparent}
-button,.logo,.title,header,#books,#find,.row,.sub,.sentence,nav div,#bar,.meta,form{display:flex;align-items:center}
+button,.logo,.title,header,#books,#find,.row,.sub,.sentence,nav div,#bar,form{display:flex;align-items:center}
 button{justify-content:center;gap:6px;padding:0 6px;min-height:44px;font-size:14px;font-weight:600;color:var(--green);border-radius:10px;touch-action:manipulation}
 button:disabled{opacity:.4;cursor:default}
 :focus-visible{outline:2px solid var(--green);outline-offset:-2px}
@@ -57,8 +57,6 @@ h3{font-size:18px}
 h3 small{color:var(--green);font-size:14px;margin-left:4px}
 #translate{font-size:13px}
 .example{border-bottom:1px solid var(--line);padding:21px 0 23px}
-.meta{gap:10px;font-size:12px;font-weight:600;color:var(--dim);line-height:1.6}
-.meta span{font-size:13px;font-weight:700;color:var(--green);border-right:1px solid #bdd7c9;padding-right:10px}
 .meaning,.ja,.note{font-size:15px;line-height:1.75}
 .meaning{margin:10px 0 0}
 .meaning strong,mark{color:var(--green);font-weight:700;background:none}
@@ -67,8 +65,6 @@ h3 small{color:var(--green);font-size:14px;margin-left:4px}
 .ja{color:#4f625b}
 .hide .ja{display:none}
 .note,.draft{color:#855107;font-size:14px;margin-top:6px}
-.sources{padding:22px 0;color:var(--dim);font-size:13px}
-.sources a{display:block;color:var(--green);margin-top:12px}
 nav{position:relative;border-top:1px solid var(--line);padding:9px max(var(--gut),calc((100% - 720px)/2)) calc(4px + env(safe-area-inset-bottom));flex:none}
 nav button{background:var(--pale);width:29%}
 #next,form button{background:var(--green);color:white}
@@ -83,7 +79,6 @@ dialog::backdrop{background:#0e29245e}
 dialog header{height:58px}
 #sheet{max-height:60dvh}
 #sheet>button{padding:11px 4px;border-top:1px solid var(--line);width:100%;flex-direction:column;align-items:start;text-align:left;border-radius:0;line-height:1.5;overflow-wrap:anywhere}
-#sheet small{color:var(--dim)}
 form{gap:12px}
 form input{border:1px solid var(--line);border-radius:10px;padding:12px;flex:1}
 form button{padding:0 20px}
@@ -114,3 +109,5 @@ form button{padding:0 20px}
 .core .history summary svg{width:16px;margin:0}
 .core .history div{padding:4px 0 10px}
 .multi>details[open]{padding-bottom:10px}
+.context{color:var(--green);font-weight:600;font-size:14px}
+.example>.meaning:first-child,.draft .meaning{margin-top:0}

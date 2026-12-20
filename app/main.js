@@ -71,8 +71,6 @@ function back(){
  if(wide.matches){search.focus();return}
  route(book,null,'replaceState');
 }
-const pos={noun:'名詞',vi:'自動詞',vt:'他動詞',adjective:'形容詞',adverb:'副詞',preposition:'前置詞',pronoun:'代名詞',conjunction:'接続詞','auxiliary verb':'助動詞',verb:'動詞',abbreviation:'略語',interjection:'間投詞','definite article':'定冠詞','indefinite article':'不定冠詞',prefix:'接頭辞',suffix:'接尾辞'};
-function label(e){return e.usage?'補完 · '+e.usage:(pos[e.examplePos||e.pos]||e.examplePos||e.pos)+'　'+e.entry+'–'+e.sense+(e.definitionIndex?' ('+e.definitionIndex+')':'')}
 function marked(text,head,e){
  const h=head.toLowerCase(),forms=new Set([h,h+'s',h+'ed',h+'ing',h+'es',h+'d']);
  if(h.endsWith('e'))forms.add(h.slice(0,-1)+'ing');
@@ -94,8 +92,9 @@ function coreHTML(c,i){
 }
 function example(e,i){
  const c=current.cores.find(c=>c.id===e.core);
- const note=[e.usageNote,e.note,e.review,e.reason].filter(Boolean).map(t=>'<p class="note">'+esc(t)+'</p>').join('');
- const content='<div class="meta"><span>'+String(i+1).padStart(2,'0')+'</span>'+esc(label(e))+(c&&current.cores.length>1?' · '+esc(c.image):'')+'</div>'+
+ const note=[e.usageNote].filter(Boolean).map(t=>'<p class="note">'+esc(t)+'</p>').join('');
+ const hint=[current.cores.length>1&&c?.image,e.usage].filter(Boolean).join(' · ');
+ const content=(hint?'<div class="context">'+esc(hint)+'</div>':'')+
  (e.gloss?'<div class="meaning">'+esc(e.interpretation)+' <strong>→ '+esc(e.gloss)+'</strong></div>':'')+
  '<div class="sentence"><div lang="en">'+marked(e.en,e.derivedForm||current.headword,e)+'</div>'+sound(e.en)+'</div><div class="ja">'+esc(e.ja)+'</div>'+note;
  return '<section id="ex'+i+'" class="example">'+(e.exampleStatus==='draft'?'<details class="draft"><summary>確認中の例文を表示</summary>'+content+'</details>':content)+'</section>';
@@ -121,8 +120,7 @@ async function show(w,id){
   current=data;storage.set('last-'+book,number);resume();
   $('#body').innerHTML=(current.cores.length>1?'<section class="core multi"><div class="kicker">コアイメージ · タップで語源を表示</div>'+current.cores.map(coreHTML).join('')+'</section>':current.cores.map(coreHTML).join(''))+
    '<div class="sub"><h3>'+(data.cores.length?'意味と例文':'例文')+' <small>'+data.examples.length+'</small></h3><button id="translate"></button></div>'+
-   data.examples.map(example).join('')+
-   '<details class="sources"><summary>出典・参考資料</summary>'+data.sources.map(url=>'<a rel="noopener" target="_blank" href="'+esc(url)+'">'+esc(decodeURI(url))+'</a>').join('')+'<a href="./assets/reap-20261216/data/source/SOURCES.md">Basic 単語リストの出典</a></details>';
+   data.examples.map(example).join('');
   toggleText();$('#jumpIndex').disabled=false;
  }catch(err){
   if(epoch===id)$('#body').innerHTML='教材を読み込めませんでした。<button id="retry">再読み込み</button>';
@@ -133,7 +131,7 @@ function sheet(jump){
  if(!jump&&!current)return;
  $('dialog strong').textContent=jump?'番号で移動':current.headword+' の索引';
  $('#sheet').innerHTML=jump?'<form><input aria-label="番号" type="number" inputmode="numeric" min="1" max="'+words().length+'" required placeholder="1〜'+words().length+'"><button>移動</button></form>':
- '<button data-link="top">先頭に戻る</button>'+current.examples.map((e,i)=>'<button data-link="ex'+i+'"><small>'+(i+1)+'　'+esc(label(e))+'</small>'+esc(e.exampleStatus==='draft'?'確認中':e.gloss||e.en)+'</button>').join('');
+ '<button data-link="top">先頭に戻る</button>'+current.examples.map((e,i)=>'<button data-link="ex'+i+'">'+esc(e.exampleStatus==='draft'?'確認中':e.gloss||e.en)+'</button>').join('');
  dialog.showModal();$('#sheet').scrollTop=0;
  if(jump){$('form input').focus();$('form').onsubmit=e=>{e.preventDefault();openWord(+$('form input').value)}}
 }
