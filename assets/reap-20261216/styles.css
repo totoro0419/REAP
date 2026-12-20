@@ -63,7 +63,7 @@ h3 small{color:var(--green);font-size:14px;margin-left:4px}
 .sentence{align-items:start;justify-content:space-between;font:20px/1.5 Georgia,"Times New Roman",serif;margin:9px 0 5px;color:#15241f}
 .sentence .sound{margin:-6px -8px -5px 6px}
 .ja{color:#4f625b}
-.hide .ja{display:none}
+
 .note,.draft{color:#855107;font-size:14px;margin-top:6px}
 nav{position:relative;border-top:1px solid var(--line);padding:9px max(var(--gut),calc((100% - 720px)/2)) calc(4px + env(safe-area-inset-bottom));flex:none}
 nav button{background:var(--pale);width:29%}
@@ -88,7 +88,7 @@ form button{padding:0 20px}
  #bar{height:70px;padding:0 max(var(--gut),calc((100% - 720px)/2))}
  .title{padding:30px 0 24px}
  .core{padding:23px 26px}
- .core details,.meaning,.ja{font-size:16px}
+ .core details,.meaning{font-size:16px}
  .sentence{font-size:23px}
  nav button{max-width:164px}
 }
@@ -111,3 +111,10 @@ form button{padding:0 20px}
 .multi>details[open]{padding-bottom:10px}
 .context{color:var(--green);font-weight:600;font-size:14px}
 .example>.meaning:first-child,.draft .meaning{margin-top:0}
+
+.core .origin{font-size:14px;line-height:1.65;color:#345646}
+.core h2{margin:9px 0 0}
+.example .sentence{margin-top:0}
+.translation summary{display:inline-flex;align-items:center;gap:3px;cursor:pointer;min-height:32px;list-style:none;font-size:12px;color:#586961}
+.translation summary svg{width:14px;height:14px}
+.translation .ja{font-size:12px;font-weight:400;line-height:1.7;color:#586961}

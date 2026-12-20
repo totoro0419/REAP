@@ -1,4 +1,4 @@
-import {catalog,lesson} from './catalog.js?v=a642a2ada6de';
+import {catalog,lesson} from './catalog.js?v=ca356b492726';
 const $=s=>document.querySelector(s);
 const list=$('#list'),article=$('article'),search=$('#search'),range=$('#range'),dialog=$('dialog');
 const wide=matchMedia('(min-width: 860px)');
@@ -16,7 +16,7 @@ const name=b=>b==='basic'?'Basic':'Standard';
 const sound=t=>'<button class="sound" data-say="'+esc(t)+'" aria-label="読み上げ '+esc(t)+'">'+icon('sound')+'</button>';
 const storage={get(k){try{return localStorage.getItem('reap-'+k)}catch{}},set(k,v){try{localStorage.setItem('reap-'+k,v)}catch{}}};
 const books={main:[],basic:[]},views={main:{q:'',y:0},basic:{q:'',y:0}};
-let book,number,index,current,filtered=[],epoch=0,translations=storage.get('ja')!=='off',timer;
+let book,number,index,current,filtered=[],epoch=0,translations=storage.get('ja')==='on',timer;
 const words=()=>books[book];
 const last=()=>Number(storage.get('last-'+book))||1;
 function toast(t){clearTimeout(timer);$('#toast').textContent=t;$('#toast').hidden=false;timer=setTimeout(()=>$('#toast').hidden=true,2100)}
@@ -83,25 +83,23 @@ function marked(text,head,e){
 }
 function coreHTML(c,i){
  const parts=c.origin.parts.map(p=>'<b>'+esc(p.form)+'</b>（'+esc(p.meaning)+'）').join(' ＋ ');
- const multi=current.cores.length>1;
- const summary=multi?'<span>'+(i+1)+'</span>'+esc(c.image):(c.bridge?'語源とつながり':'語源');
  const origin='<div>'+parts+'<br>→ '+esc(c.origin.meaning)+'</div>';
  const detail=c.origin.detail?'<details class="history"><summary>語源の補足'+icon('down')+'</summary><div>'+esc(c.origin.detail)+'</div></details>':'';
- const content='<details'+(multi?'':' open')+'><summary>'+summary+icon('down')+'</summary>'+origin+(c.bridge?'<p>'+esc(c.bridge)+'</p>':'')+detail+'</details>';
- return multi?content:'<section class="core"><div class="kicker">コアイメージ</div><h2>'+esc(c.image)+'</h2>'+content+'</section>';
+ return '<section class="core"><div class="origin">'+origin+(c.bridge?'<p>'+esc(c.bridge)+'</p>':'')+'</div>'+detail+'<h2>'+esc(c.image)+'</h2></section>';
 }
 function example(e,i){
  const c=current.cores.find(c=>c.id===e.core);
  const note=[e.usageNote].filter(Boolean).map(t=>'<p class="note">'+esc(t)+'</p>').join('');
  const hint=[current.cores.length>1&&c?.image,e.usage].filter(Boolean).join(' · ');
- const content=(hint?'<div class="context">'+esc(hint)+'</div>':'')+
+ const content='<div class="sentence"><div lang="en">'+marked(e.en,e.derivedForm||current.headword,e)+'</div>'+sound(e.en)+'</div>'+
+ (hint?'<div class="context">'+esc(hint)+'</div>':'')+
  (e.gloss?'<div class="meaning">'+esc(e.interpretation)+' <strong>→ '+esc(e.gloss)+'</strong></div>':'')+
- '<div class="sentence"><div lang="en">'+marked(e.en,e.derivedForm||current.headword,e)+'</div>'+sound(e.en)+'</div><div class="ja">'+esc(e.ja)+'</div>'+note;
+ note+'<details class="translation"><summary>和訳'+icon('down')+'</summary><div class="ja">'+esc(e.ja)+'</div></details>';
  return '<section id="ex'+i+'" class="example">'+content+'</section>';
 }
 function toggleText(){
- article.classList.toggle('hide',!translations);
- $('#translate').textContent=translations?'和訳を隠す':'和訳を表示';
+ article.querySelectorAll('.translation').forEach(el=>el.open=translations);
+ $('#translate').textContent=translations?'全訳を閉じる':'全訳を開く';
 }
 async function show(w,id){
  current=null;article.scrollTop=0;
@@ -118,7 +116,7 @@ async function show(w,id){
   const data=await lesson(index,w);
   if(epoch!==id)return;
   current=data;storage.set('last-'+book,number);resume();
-  $('#body').innerHTML=(current.cores.length>1?'<section class="core multi"><div class="kicker">コアイメージ · タップで語源を表示</div>'+current.cores.map(coreHTML).join('')+'</section>':current.cores.map(coreHTML).join(''))+
+  $('#body').innerHTML=current.cores.map(coreHTML).join('')+
    '<div class="sub"><h3>'+(data.cores.length?'意味と例文':'例文')+' <small>'+data.examples.length+'</small></h3><button id="translate"></button></div>'+
    data.examples.map(example).join('');
   toggleText();$('#jumpIndex').disabled=false;
@@ -180,7 +178,7 @@ $('#next').insertAdjacentHTML('beforeend',icon('right'));
 async function init(){
  try{
   const [all,pack]=await catalog();
-  if(pack.build!=='a642a2ada6de')throw Error('version');
+  if(pack.build!=='ca356b492726')throw Error('version');
   index=pack.index;
   for(const w of all)books[w.book].push(w);
   parse();window.onpopstate=parse;wide.onchange=parse;
