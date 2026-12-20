@@ -7,7 +7,9 @@
       "status": "verified",
       "sources": [
         "https://www.etymonline.com/word/second",
-        "https://www.merriam-webster.com/dictionary/second"
+        "https://www.merriam-webster.com/dictionary/second",
+        "https://www.oxfordlearnersdictionaries.com/us/definition/english/second2",
+        "https://www.collinsdictionary.com/us/dictionary/english/second"
       ],
       "cores": [
         {
@@ -66,13 +68,17 @@
           "origin": {
             "parts": [
               {
-                "form": "フランス語 seconder",
-                "meaning": "援助する"
+                "form": "フランス語 en",
+                "meaning": "〜の位置に"
+              },
+              {
+                "form": "second",
+                "meaning": "第二の"
               }
             ],
-            "meaning": "人を助ける"
+            "meaning": "士官の第二の地位に"
           },
-          "bridge": "出向の用法が成立した具体的な経緯は未確認。"
+          "bridge": "軍人を通常の任務から別の任務に回す用法が、会社などにも広がった。"
         }
       ],
       "examples": [
@@ -336,7 +342,7 @@
           "key": "mw/5/vt/3/1",
           "fingerprint": "5efeb6748de7b06ae9946a09ac4f548f043c1da69bb97742fd8532a21631e9e6",
           "core": "c4",
-          "interpretation": "本来の所属から一時別の部署に移す",
+          "interpretation": "元の所属を残して別の任務に回す",
           "gloss": "出向させる",
           "status": "verified"
         },
