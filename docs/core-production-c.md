@@ -1,5 +1,7 @@
 # C 制作進捗
 
-Standard 1601〜1650（50語・515例）制作済み。node scripts/check-core.mjs main 1601 1650 通過。
+Standard 1601〜1652（52語・567例）制作済み。node scripts/check-core.mjs main 1601 1652 通過。
 
-次はStandard 1651。残りは同番号〜2300、Basic 1〜171。全範囲検証は未実施。
+1601〜1650の解釈・語源表記を再点検。場面への限定が強い訳語や意味のつながりを部分修正。
+
+次はStandard 1653。残りは同番号〜2300、Basic 1〜171。全範囲検証は未実施。

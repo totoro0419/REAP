@@ -1,0 +1,497 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:1651",
+      "headword": "discharge",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/discharge",
+        "https://www.merriam-webster.com/dictionary/discharge"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "抱えたものを外に出す",
+          "origin": {
+            "parts": [
+              {
+                "form": "古仏語 des-",
+                "meaning": "逆の動作"
+              },
+              {
+                "form": "chargier",
+                "meaning": "荷を積む"
+              }
+            ],
+            "meaning": "積み荷を降ろす"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "負っていたものを解く",
+          "origin": {
+            "parts": [
+              {
+                "form": "古仏語 des-",
+                "meaning": "逆の動作"
+              },
+              {
+                "form": "chargier",
+                "meaning": "荷を積む"
+              }
+            ],
+            "meaning": "荷を降ろす"
+          },
+          "bridge": "人が負う役目や義務も荷物に見立てる。果たしても免じられても負担はなくなる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "41dc5858035b9543438940a86ff5b984f8c0e46915ed3951d784205435ecbef9",
+          "core": "c1",
+          "interpretation": "船を積み荷のない状態にする",
+          "gloss": "船の荷を降ろす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "90892408513c1ddce308d8abe624e390ebf65773a4a28a60922477cc5803cc2a",
+          "core": "c2",
+          "interpretation": "契約で負う責任から自由にする",
+          "gloss": "義務を免除する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1c/1",
+          "fingerprint": "04f3b90fcf439119a32fad873f002ed8a855a229b14b1cd903a47325cfedbf55",
+          "core": "c1",
+          "interpretation": "蓄えていた電気を取り出す",
+          "gloss": "放電させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "0541a0964ae831a3877b3322686ec98437fd901cffeff2a8549edf2e92837faf",
+          "core": "c1",
+          "interpretation": "運んできた荷を船外に移す",
+          "gloss": "荷揚げする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "7e6c056cd47dc06c7c712987cb64646b9187ec7721f1ce9dd13b6f43489374d2",
+          "core": "c1",
+          "interpretation": "武器に込めた弾を放つ",
+          "gloss": "発射する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2c/1",
+          "fingerprint": "c1ba2c2f95a39222fb4d081b7260342ba738082d429ec4ad6f162b5d3fa804d8",
+          "core": "c2",
+          "interpretation": "病院の管理から患者を解放する",
+          "gloss": "退院させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2d/1",
+          "fingerprint": "cc3bd17649cb8dc32edcd1cbefe96183b9f5aa3920f2a19a2cb03f680e4a0678",
+          "core": "c1",
+          "interpretation": "内部の不要物を外へ流す",
+          "gloss": "排出する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3a(1)/1",
+          "fingerprint": "7872aa1eb1d7f53c7fe2382f72b32fd5cfcb6820a2f1d011cf7597a2806ad28f",
+          "core": "c2",
+          "interpretation": "雇用関係を解いて職を離れさせる",
+          "gloss": "解雇する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3a(2)/1",
+          "fingerprint": "6b1f2db225f7db35d1291c1191678577cf54f171fda45c547ed7ba2015bcf287",
+          "core": "c2",
+          "interpretation": "任せていた役目を終わらせる",
+          "gloss": "任を解く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3b/1",
+          "fingerprint": "8bb81c8798d0b2099501c48cfa54d6cc855d98cdbbb5c30d3ce3058db1b305cc",
+          "core": "c2",
+          "interpretation": "支払って返済の義務をなくす",
+          "gloss": "完済する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3c/1",
+          "fingerprint": "0268d21348f84a541f0ba0cbbaaae9b907197f4e3e9499c854c27210b385d8a7",
+          "core": "c2",
+          "interpretation": "命令が課していた制限を外す",
+          "gloss": "解除する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6/1",
+          "fingerprint": "b0be7b18663831d3c24f0e3d3c7184eda965a0bef2e9d9d7f38304af36c8522f",
+          "core": "c2",
+          "interpretation": "返すべき本の記録を消す",
+          "gloss": "返却処理する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1a/1",
+          "fingerprint": "8c190f6d65b3c60e157eb32610ef0acbfb5decbf9d2684ddc68749c3cb96ca13",
+          "core": "c1",
+          "interpretation": "船内の荷を外へ運び出す",
+          "gloss": "荷降ろしする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1b/1",
+          "fingerprint": "51e4db3904041781c2e8578a9b4bf843d54aa76d52cb8b64ed5ad1618203e40a",
+          "core": "c1",
+          "interpretation": "蓄えた電気が外へ逃げる",
+          "gloss": "放電する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2a/1",
+          "fingerprint": "41e151b4dacff37360c02c009b78bf987b0516b8c172384d09d36e7300c35c16",
+          "core": "c1",
+          "interpretation": "中に込めた弾が飛び出す",
+          "gloss": "弾が出る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2b/1",
+          "fingerprint": "bf993d8d817a8ac159a8dc9c4f987ab5aec06e57590ff6d3b3e1325749235fe9",
+          "core": "c1",
+          "interpretation": "染み込んでいた色が外に出る",
+          "gloss": "色がにじむ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2c/1",
+          "fingerprint": "392bcbe1853274acc1a17cbd1ea768f08cb0e957296391351652877feb1e21a5",
+          "core": "c1",
+          "interpretation": "管の出口から水が流れ出る",
+          "gloss": "排水する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2c/2",
+          "fingerprint": "fe14740632669650a8d8d26cf5e8f2b60d997d1ec214ce3622aa8a416854600e",
+          "core": "c1",
+          "interpretation": "川の水が別の水域へ流れ込む",
+          "gloss": "注ぐ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1a/1",
+          "fingerprint": "055c7d1d0fe92ab048d3a5dfac5af15c7b8885fa1af4ee6c85cb805e00025b54",
+          "core": "c1",
+          "interpretation": "内にためた気持ちの出口",
+          "gloss": "はけ口",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b/1",
+          "fingerprint": "5bcc51352d0ce508bed4f9c97092f624e9c43f26d44657809e6fe78a980ba59c",
+          "core": "c2",
+          "interpretation": "責任をもう負わずに済む証し",
+          "gloss": "免責の証明",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b.especially/1",
+          "fingerprint": "9b248d286c7babcaf0f52f467e9b34e602f7cd2d3b4a4fee7800e35f3dd16318",
+          "core": "c2",
+          "interpretation": "軍務を解かれたことを示す書類",
+          "gloss": "除隊証明書",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "cd62e0b50dcdc625b3510600e0ca0e124437f3028d3ea126504948862ce1a12f",
+          "core": "c2",
+          "interpretation": "病院での療養を終えて出ること",
+          "gloss": "退院",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3/1",
+          "fingerprint": "8af161abfdd5dba55f8aa3b11ba4b72b1ff58e554c2eb464e31db44bc28c2a83",
+          "core": "c1",
+          "interpretation": "船から陸に荷を移すこと",
+          "gloss": "荷揚げ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4/1",
+          "fingerprint": "79512b9e194202f614c2d9e62c005cc399bdc7bb84d8870b89d9dc74e7fb0fa8",
+          "core": "c2",
+          "interpretation": "身柄の拘束が解かれること",
+          "gloss": "釈放",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/5/1",
+          "fingerprint": "aef7cddf4e1ecbc9a8ca42d236f0cb3391d4a21685654d762ae4c39fbc576bac",
+          "core": "c1",
+          "interpretation": "銃から弾が放たれること",
+          "gloss": "発射",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/6a/1",
+          "fingerprint": "22d70235e578cec551aba2f71eebb6e110b433cf711f24b577a0d7523bc2b905",
+          "core": "c1",
+          "interpretation": "たまった水を外の水域へ流すこと",
+          "gloss": "放流",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/6a.also/1",
+          "fingerprint": "6644a83952734bd3cdf712a4de6cac8c4cf7c275a114bcd49cb9645db601552e",
+          "core": "c1",
+          "interpretation": "ある地点を単位時間に通過する水の量",
+          "gloss": "流量",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/6b/1",
+          "fingerprint": "d86ed13d1de048fe53deb802bbb033e41920f7129758685cfc9c35b4a3ac72a7",
+          "core": "c1",
+          "interpretation": "体内から表面へ出てくる液体",
+          "gloss": "分泌液",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/7/1",
+          "fingerprint": "7259bea77c6b0d74555ea3036756e2fc6bae1f788b6145b689cac7036327b2f9",
+          "core": "c2",
+          "interpretation": "借金を返す法的責任がなくなること",
+          "gloss": "債務免除",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/8a/1",
+          "fingerprint": "13e1eb8d27d4e74ea78eadbdb8d3d51bf8efc28738361acefa19f826f4ad25ce",
+          "core": "c2",
+          "interpretation": "雇う側から職を解くこと",
+          "gloss": "解雇",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/8b/1",
+          "fingerprint": "33f6c50340eb1d7dc5c339d184af1dd3d493e635cb847d7fbff7d67b65faa1e7",
+          "core": "c2",
+          "interpretation": "軍人としての任務を解かれること",
+          "gloss": "除隊",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/9a/1",
+          "fingerprint": "c896c0acb7743c47eba522f0d8a46596f8fe436b15d13c7e48fa7e1fbd0ebddf",
+          "core": "c1",
+          "interpretation": "電気が一気に空気中を流れること",
+          "gloss": "放電",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/9b/1",
+          "fingerprint": "395946a733f7ed085d193376d89b7a5a6b43222b5d8638810517899f2301eede",
+          "core": "c1",
+          "interpretation": "蓄えたエネルギーを電流として取り出す過程",
+          "gloss": "放電",
+          "status": "verified"
+        },
+        {
+          "key": "extra/discharge one's duties",
+          "fingerprint": "12046615b80728fe04c4fe79a2963b9c4ad6d0c99d76891bace777cbc74ca6bc",
+          "core": "c2",
+          "interpretation": "責任を全うして負い目を残さない",
+          "gloss": "職務を果たす",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1652",
+      "headword": "drain",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/drain",
+        "https://www.merriam-webster.com/dictionary/drain"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "中身が抜けていく",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 dreahnian",
+                "meaning": "少しずつ流し出す"
+              }
+            ],
+            "meaning": "液体を徐々に抜く"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "d142da4138403ee3baf1955811bbedc6c2b9b64c5a70d05fe11f9a1406d0d304",
+          "core": "c1",
+          "interpretation": "容器から液体だけを流し出す",
+          "gloss": "湯を切る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "b99f54012812b95595eed107624e9a15e43a857b200145ba8a929daff4b4f4d8",
+          "core": "c1",
+          "interpretation": "気持ちの勢いが徐々に失われる",
+          "gloss": "興奮を冷ます",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1c/1",
+          "fingerprint": "d14efeb97208cd542ef07d4b8823babf79d75181d79b0cb3e180c2481b090a10",
+          "core": "c1",
+          "interpretation": "心のエネルギーを使い切らせる",
+          "gloss": "疲れ果てさせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "9f12a2ede5d16034d3df1ede83aa68a10158b118be64cce18379e2a1869b727a",
+          "core": "c1",
+          "interpretation": "土地から余分な水を取り除く",
+          "gloss": "水を抜く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "ecaa63846b190e73c72a8cff9ff113a5442058c935a75651b57794e0270184dd",
+          "core": "c1",
+          "interpretation": "水が抜ける通り道になる",
+          "gloss": "排水する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2c/1",
+          "fingerprint": "688605e0b000d2c1918aead21836ec05f5f7f0e50f034e6ac0901db0ad453064",
+          "core": "c1",
+          "interpretation": "蓄えが出ていき残らなくなる",
+          "gloss": "使い果たす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2d/1",
+          "fingerprint": "99ea9e37bec4cfbb870258e359c218a2954045cae2b96e5a378a6d543ac7f95c",
+          "core": "c1",
+          "interpretation": "中身を残さずのどに流し込む",
+          "gloss": "飲み干す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "4d418cb9e4b4411e72e07b09c219986b987d4d3318ed9caa2d2cb95f89df22ca",
+          "core": "c1",
+          "interpretation": "ボールをリングにすっと通す",
+          "gloss": "シュートを決める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "6cc9f805acf7111c03d3866ccdcbfa85091128894241fc08564d59497b08fa43",
+          "core": "c1",
+          "interpretation": "余分な水が下へ抜ける",
+          "gloss": "水気が切れる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "3303d25525a1dea20f1471f823a8c61976b24d3cfc06263c245e158f789eae74",
+          "core": "c1",
+          "interpretation": "水が土に残らず通り抜ける",
+          "gloss": "水がはける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3a/1",
+          "fingerprint": "13d8f378ea757f1bf09b104d06b9b16593ffa5c00fbeaea52a5d9866b570a431",
+          "core": "c1",
+          "interpretation": "出口を通って水位が下がる",
+          "gloss": "水が抜ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3b/1",
+          "fingerprint": "a7a90b4d45e4273ae8ad8927584ffccf62f8fc3b9ae2a131eeff6e9a30668d88",
+          "core": "c1",
+          "interpretation": "顔から赤みが消えていく",
+          "gloss": "血の気が引く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "20fa510082ff440424f0d50f274d882a25c5b170af2b9f31076c796254664c13",
+          "core": "c1",
+          "interpretation": "水が流れ出ていく出口",
+          "gloss": "排水口",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "7920fe1a125b36433a57430d88dfe7a57bb1365f3ec782bd41ba77a0b85544fa",
+          "core": "c1",
+          "interpretation": "資源を絶えず減らす原因",
+          "gloss": "負担",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3a/1",
+          "fingerprint": "218292cec02864ad1d82625455b5158760d4b5c31220d56dc32cc9e5da7fb8e8",
+          "core": "c1",
+          "interpretation": "容器にたまった水を出すこと",
+          "gloss": "排水",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3b/1",
+          "fingerprint": "6598d490563166144a30b454724df8f295e89b51a0e1ade7f6b25ee595b59ddd",
+          "core": "c1",
+          "interpretation": "人材が少しずつ外へ去ること",
+          "gloss": "流出",
+          "status": "verified"
+        },
+        {
+          "key": "extra/down the drain",
+          "fingerprint": "9ed29e688e7f34d25e135729a49bbb8e2ac31f67073a90ef55eeec9f245b1659",
+          "core": "c1",
+          "interpretation": "排水のように流れ去り何も残らない",
+          "gloss": "水の泡になる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/brain drain",
+          "fingerprint": "262e806f946555fa79baf13eafe865c9882aaef435f10c1c6793583b864a075b",
+          "core": "c1",
+          "interpretation": "専門知識を持つ人々が外へ移ること",
+          "gloss": "頭脳流出",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}
