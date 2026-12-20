@@ -13,7 +13,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "手に入れる",
+          "image": "手が届くところまで至る",
           "origin": {
             "parts": [
               {
@@ -23,35 +23,7 @@
             ],
             "meaning": "得る、手にする"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "ある所や状態に至る",
-          "origin": {
-            "parts": [
-              {
-                "form": "古ノルド語 geta",
-                "meaning": "得る、達する"
-              }
-            ],
-            "meaning": "達する"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "相手を捉える",
-          "origin": {
-            "parts": [
-              {
-                "form": "古ノルド語 geta",
-                "meaning": "得る"
-              }
-            ],
-            "meaning": "手にする"
-          },
-          "bridge": "手で捕まえることから、力や感情が相手に及ぶことへ。"
+          "bridge": "物に手が届けば手に入り、人に働きかけが届けば相手を動かす。場所や状態も到達点になる。"
         },
         {
           "id": "c4",
@@ -73,7 +45,7 @@
           "key": "mw/1/vt/1a/1",
           "fingerprint": "09fdd7982a44de7d2afbf287634b029627180ad46a45e514e0d0142e9508c841",
           "core": "c1",
-          "interpretation": "相手のために品物を手に入れる",
+          "interpretation": "人に渡す品を自分の手元へ",
           "gloss": "手に入れる",
           "status": "verified"
         },
@@ -105,7 +77,7 @@
           "key": "mw/1/vt/3a/1",
           "fingerprint": "496b60e02040021c9e7c8df0ff6130841a7da5ecc68e6020472dcdd54cc12959",
           "core": "c1",
-          "interpretation": "食べる物を調達する",
+          "interpretation": "食べ物を買って手元に確保する",
           "gloss": "食べ物を買う",
           "status": "verified"
         },
@@ -128,7 +100,7 @@
         {
           "key": "mw/1/vt/5a/1",
           "fingerprint": "6be246a839b32554c146afad1a289ca0ac4dd3e64cbc07af02a63798c7380007",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "人を目的地まで到達させる",
           "gloss": "送り届ける",
           "status": "verified"
@@ -136,7 +108,7 @@
         {
           "key": "mw/1/vt/5b/1",
           "fingerprint": "a0a1912990e104c6f1ffa408752015f1e4565f068d6dd1ef9b5d2278051881d9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "物を入口の向こうまで動かす",
           "gloss": "通す",
           "status": "verified"
@@ -144,7 +116,7 @@
         {
           "key": "mw/1/vt/5c/1",
           "fingerprint": "0e70286a7fabb8c4df47ad9d53930d122cdc018875329327fff5b047abe0b22a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "物を緩んだ状態に変える",
           "gloss": "緩める",
           "status": "verified"
@@ -152,7 +124,7 @@
         {
           "key": "mw/1/vt/5d/1",
           "fingerprint": "3116534c6207405a9ccdc7a36465895dce108c3edba0657ddb2efa011a3ddfd8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "食事を出せる状態に整える",
           "gloss": "食事を用意する",
           "status": "verified"
@@ -176,7 +148,7 @@
         {
           "key": "mw/1/vt/6c/1",
           "fingerprint": "f51941c72cb785e6a90f6fed8757cc95b5fcd2afde90ed86370cf43042f321a3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "体の一部が損傷を受けた状態になる",
           "gloss": "ひどいあざができる",
           "status": "verified"
@@ -200,7 +172,7 @@
         {
           "key": "mw/1/vt/8a/1",
           "fingerprint": "6ea9115e6cd4d170315b6ea38d38ee1457cab008e2f24dd9785f9fc8a0253c52",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "体の一部を押さえて逃がさない",
           "gloss": "つかむ",
           "status": "verified"
@@ -208,15 +180,15 @@
         {
           "key": "mw/1/vt/8b/1",
           "fingerprint": "cb5453d5ed07df94620a67e6848207990c379b06e35e7e52e941750fd95f1f33",
-          "core": "c3",
-          "interpretation": "逃れにくい力が人を打ち負かす",
+          "core": "c1",
+          "interpretation": "力が相手に及んで屈服させる",
           "gloss": "参らせる",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/8c/1",
           "fingerprint": "55920769cb3e2fce351b40556966360aa2757b799e7228afdac8d47517a03670",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "心をつかんで強く揺さぶる",
           "gloss": "胸を打つ",
           "status": "verified"
@@ -224,31 +196,31 @@
         {
           "key": "mw/1/vt/8d/1",
           "fingerprint": "5f6585738a0a1888f68d70a1672d6f118eed5955d50878d5d2e3d2e292503ade",
-          "core": "c3",
-          "interpretation": "気持ちを逆なでして離れない",
+          "core": "c1",
+          "interpretation": "相手の神経に触れていら立たせる",
           "gloss": "腹を立たせる",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/8e/1",
           "fingerprint": "e04e2c0eeb6820080ac4fed75f6cc5f14fabea27f64335a5744415b0d5154f4c",
-          "core": "c3",
-          "interpretation": "答えに窮するところを突かれる",
+          "core": "c1",
+          "interpretation": "痛い所を突かれて答えに詰まる",
           "gloss": "それはわからない",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/8f/1",
           "fingerprint": "521423f5a3910da35bac8e20984c5ec9bb2ba0723fa2a030dac821006b7df8a6",
-          "core": "c3",
-          "interpretation": "受けたことを相手に返す",
+          "core": "c1",
+          "interpretation": "今度は自分が相手を捉えてやり返す",
           "gloss": "仕返しする",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/8f/2",
           "fingerprint": "37c40071368d83899f95b1f30061172ca9ab9265920ffb4c63918bd550bdc869",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "逃れられない力で命まで奪う",
           "gloss": "命を奪う",
           "status": "verified"
@@ -256,7 +228,7 @@
         {
           "key": "mw/1/vt/8g/1",
           "fingerprint": "297dcb30b76d51672c52a1bd47bb0841f98cf0d8512969b4f3e970aae2b30194",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "飛んできた物が体を捉える",
           "gloss": "当たる",
           "status": "verified"
@@ -264,7 +236,7 @@
         {
           "key": "mw/1/vt/9/1",
           "fingerprint": "200fd6f06a14c1dcd90184d0475656e2ad797d78c9e97920091d907e46b9d2ae",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "働きかけて人を行動へ導く",
           "gloss": "同意させる",
           "status": "verified"
@@ -280,8 +252,8 @@
         {
           "key": "mw/1/vt/10b/1",
           "fingerprint": "6adba7273c7e9076cd4976ce2a2b69136a2cd17892f9efcaed35403aa065c043",
-          "core": "c2",
-          "interpretation": "今する必要に迫られている",
+          "core": "c1",
+          "interpretation": "今やるべきことを抱えている",
           "gloss": "～しなければならない",
           "status": "verified"
         },
@@ -320,7 +292,7 @@
         {
           "key": "mw/1/vt/12/1",
           "fingerprint": "3b31238d54392e94a464fef08f7f79b7cd6e00998cdf5be593b54962f83d0b49",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "電話で相手をつかまえる",
           "gloss": "連絡がつく",
           "status": "verified"
@@ -328,7 +300,7 @@
         {
           "key": "mw/1/vt/13/1",
           "fingerprint": "2616a78d990c41a89ec0fa07cf0d5abf512a87c342e518350b21c5077571bdc1",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "走者を捕まえて進塁を阻む",
           "gloss": "アウトにする",
           "status": "verified"
@@ -344,7 +316,7 @@
         {
           "key": "mw/1/vi/1a/1",
           "fingerprint": "e5cf7c7ffefd416b104896aeb508bfba67d9bb9d20044164c22e7a3568d9964d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "toの示す行き先まで進む",
           "gloss": "到着する",
           "status": "verified"
@@ -352,7 +324,7 @@
         {
           "key": "mw/1/vi/1b/1",
           "fingerprint": "e02a23f2f0514e27c2eb07463ba35270f003ad8d0cecd66debc0ad969a2fb6a4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "意識が眠りに入る",
           "gloss": "眠りにつく",
           "status": "verified"
@@ -360,7 +332,7 @@
         {
           "key": "mw/1/vi/1c/1",
           "fingerprint": "f9d7a58e4b3c76fb72538562636b85f888de422fc9c78f289e90dd8436a1680a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "仕事がどの段階まで達したかを問う",
           "gloss": "進む",
           "status": "verified"
@@ -384,7 +356,7 @@
         {
           "key": "mw/1/vi/3b/1",
           "fingerprint": "407f66a00b70dcb105eb4f83b94339e03acc8e25e63ca557ee114537bcd3684c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "会話が続く状態に入る",
           "gloss": "話し始める",
           "status": "verified"
@@ -392,15 +364,15 @@
         {
           "key": "mw/1/vi/4a/1",
           "fingerprint": "cc2e9087677bdbb537762cf3f75a4f9046ae824284c3f5b8af330e81b59a3541",
-          "core": "c2",
-          "interpretation": "周囲の明るさが変化する",
+          "core": "c1",
+          "interpretation": "周囲が暗い状態へ移る",
           "gloss": "暗くなる",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/4b/1",
           "fingerprint": "3e3979e0b4ca33e1e1e950d1dbb4f2675c96b1dfc25cc710c70198e262fd8abb",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "関わりたくない状況の中へ入る",
           "gloss": "言い争いになる",
           "status": "verified"
@@ -408,15 +380,15 @@
         {
           "key": "mw/1/vi/5/1",
           "fingerprint": "bd21e7c2db6dfbed8c33b05477d3bac0069f5ed4c27e7cd8f9425ebc1f105e44",
-          "core": "c2",
-          "interpretation": "その場をすぐ離れるよう迫る",
+          "core": "c1",
+          "interpretation": "今いる場所の外へ移れと迫る",
           "gloss": "出ていけ",
           "status": "verified"
         },
         {
           "key": "mw/1/auxiliary verb/—/1",
           "fingerprint": "e78cc81648ff269ab963e6ce7d3fc0918418b7e725d7cb3cee81ffd85a2ba847",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "望まない出来事を身に受ける",
           "gloss": "盗まれる",
           "status": "verified"
@@ -424,7 +396,7 @@
         {
           "key": "mw/2/noun/2/1",
           "fingerprint": "040779eca3b51f51560c145e4e564022ed3a4eec55635fbb73212757f2023b46",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "届きにくい球を捉えて返す",
           "gloss": "好レシーブ",
           "status": "verified"
@@ -456,7 +428,7 @@
         {
           "key": "extra/get A doing",
           "fingerprint": "871ce605b4e1411c36563167a6c0bc34da884f1ec6ebfcd79baca0d4c243cc2d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "問いがきっかけで考え始める",
           "gloss": "考えさせる",
           "status": "verified"
@@ -464,7 +436,7 @@
         {
           "key": "extra/get A done 依頼",
           "fingerprint": "c40830355ff80287e9fe7c04a3710e2d0a3d5a92ea272b95c87fecf789871ee0",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "人の手を借りて修理済みにする",
           "gloss": "直してもらう",
           "status": "verified"
@@ -472,7 +444,7 @@
         {
           "key": "extra/get A done 完了",
           "fingerprint": "c157027cf27cf6a2b65ccf571e0bbff051a52b81678a72768bd73d9c09a09290",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "作業を完了した状態に持っていく",
           "gloss": "済ませる",
           "status": "verified"
@@ -480,7 +452,7 @@
         {
           "key": "extra/get used to doing",
           "fingerprint": "98d3a723324e83065902571aa126daf4fc17a02210b0816a7b34e0ec321e72ef",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "新しい習慣が違和感なくなっていく",
           "gloss": "慣れてくる",
           "status": "verified"
@@ -488,7 +460,7 @@
         {
           "key": "extra/get to like",
           "fingerprint": "6570d5babaa77af44eec39e53093434e07b60a4f992d3236ba2f8775b1a3f941",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "時間を経て好意を持つに至る",
           "gloss": "好きになる",
           "status": "verified"
@@ -496,7 +468,7 @@
         {
           "key": "extra/get up",
           "fingerprint": "098442475f87529d71139e4f6b4002ae253733c4aab06feb627fdcc82d086b4d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "横になった姿勢から起き上がる",
           "gloss": "起床する",
           "status": "verified"
@@ -504,7 +476,7 @@
         {
           "key": "extra/get on",
           "fingerprint": "1dcc20a8e29a59d97e911650e79648d70bba47216b6c2858c165ebc680a0e66f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "乗り物の上に身を移す",
           "gloss": "乗る",
           "status": "verified"
@@ -512,7 +484,7 @@
         {
           "key": "extra/get off",
           "fingerprint": "ff797fd588738951456e4716f5bfd8a694b313b603568ec0c1115ff01140f492",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "乗っていた所から離れる",
           "gloss": "降りる",
           "status": "verified"
@@ -520,7 +492,7 @@
         {
           "key": "extra/get in",
           "fingerprint": "f1329097a0b069de9927db4dd17e7be463d5399f5cb074affeee1244e89b6684",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "目的地の中まで入ってくる",
           "gloss": "到着する",
           "status": "verified"
@@ -528,7 +500,7 @@
         {
           "key": "extra/get out of doing",
           "fingerprint": "a0d0e437cd2164ceedef55328f1cdfefbd504084ca9a025558c2d7b25576feb8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "課されたことから外へ抜け出す",
           "gloss": "免れる",
           "status": "verified"
@@ -536,15 +508,15 @@
         {
           "key": "extra/get along with",
           "fingerprint": "1eb18738ec855477037d43ff70b17f9e3712bb1c5dccd2dc2a2a3928a02c79e7",
-          "core": "c2",
-          "interpretation": "相手と一緒にうまくやっていく",
+          "core": "c1",
+          "interpretation": "相手と歩調を合わせて先へ進む",
           "gloss": "仲良くする",
           "status": "verified"
         },
         {
           "key": "extra/get across",
           "fingerprint": "fef60a95ffe5def3e1f04c102e347ccce27b9797ebb3a518e69578a4dc831527",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "考えを隔たりの向こうまで届ける",
           "gloss": "伝える",
           "status": "verified"
@@ -552,7 +524,7 @@
         {
           "key": "extra/get around",
           "fingerprint": "d162788ab22b5a6bd515b466f781eef994cc54a63dcbd66b9758b600860b0419",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "各地を巡って移動する",
           "gloss": "動き回る",
           "status": "verified"
@@ -560,15 +532,15 @@
         {
           "key": "extra/get around to doing",
           "fingerprint": "620eeb3a7daf6c40389dab74df037b8b5b8b5d187fac8f9e7bc4f5a7c10f4db4",
-          "core": "c2",
-          "interpretation": "他のことを経てやっと順番が来る",
+          "core": "c1",
+          "interpretation": "他の用事を経てようやくそこへ",
           "gloss": "ようやく取りかかる",
           "status": "verified"
         },
         {
           "key": "extra/get away",
           "fingerprint": "a4fa8354452a430e888717a8a194633683a0b89334a0fee3cd21ebbf0dbdc050",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "日常の場を離れて過ごす",
           "gloss": "出かける",
           "status": "verified"
@@ -576,7 +548,7 @@
         {
           "key": "extra/get away with",
           "fingerprint": "8cc85f671b3ddec2f9e11dc7ecb57727bac67af34d5032905dc11281c689c847",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "悪事を抱えたまま罰を逃れる",
           "gloss": "とがめられずに済む",
           "status": "verified"
@@ -584,7 +556,7 @@
         {
           "key": "extra/get back to",
           "fingerprint": "59655d36fcdd650ec36fa4c2dec946cb680d4d5772e6c939574e7d3da5d02b70",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "確認した後で相手に話を戻す",
           "gloss": "折り返し連絡する",
           "status": "verified"
@@ -592,7 +564,7 @@
         {
           "key": "extra/get behind",
           "fingerprint": "4c93144d34d5cc7b34e71d79981501e128f5e2926add49fce05a81a7cddad189",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "進むべき位置より後ろになる",
           "gloss": "遅れる",
           "status": "verified"
@@ -600,7 +572,7 @@
         {
           "key": "extra/get down",
           "fingerprint": "d3eea0d781942e9220953848133678a64d3f994238ca2dab25fde15273d98d57",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "気分を低いところへ引き下げる",
           "gloss": "落ち込ませる",
           "status": "verified"
@@ -608,15 +580,15 @@
         {
           "key": "extra/get down to doing",
           "fingerprint": "d029c135ad7dbbd681164404cdd4e94264793e5edb10b40597973bec78ea54b4",
-          "core": "c2",
-          "interpretation": "余計なことをやめ本題に取りかかる",
+          "core": "c1",
+          "interpretation": "他のことを片づけ本題に至る",
           "gloss": "本腰を入れる",
           "status": "verified"
         },
         {
           "key": "extra/get over",
           "fingerprint": "516cac58deb3901c5e6c243eb41da01f3ae7582e8b688ca84fd8f213d56a50dd",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "病気という山を越えて先へ進む",
           "gloss": "回復する",
           "status": "verified"
@@ -624,7 +596,7 @@
         {
           "key": "extra/get through 終える",
           "fingerprint": "d87faad271c078b2334a850ade3cbc2168a0296f4b063eadf4f97661da5601b2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "課題の終わりまで通り抜ける",
           "gloss": "やり終える",
           "status": "verified"
@@ -632,7 +604,7 @@
         {
           "key": "extra/get through to 電話",
           "fingerprint": "b6eaf57c8cc42d8472a15a5e182f2e707a97c080c95fb7b78e1396be771af654",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "回線を通って相手に届く",
           "gloss": "電話がつながる",
           "status": "verified"
@@ -640,7 +612,7 @@
         {
           "key": "extra/get through to 伝わる",
           "fingerprint": "2cef8d9e2b2fd244720cef762542302f7e91e295f324e038cd2a82dda0d33a8d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "言いたいことが相手の理解に届く",
           "gloss": "わかってもらう",
           "status": "verified"
@@ -648,7 +620,7 @@
         {
           "key": "extra/get rid of",
           "fingerprint": "9e3c0e45f2b49afec4a7d0483d993386a29f03e7f5561113493f2674824fd68f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "邪魔なものから解放された状態にする",
           "gloss": "取り除く",
           "status": "verified"
@@ -656,7 +628,7 @@
         {
           "key": "extra/get together",
           "fingerprint": "7a98bf623193ea46f908872c3e3ad5e9ee8fd7032c17db78e52a8dee2aa13d68",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "離れていた人が同じ所に集う",
           "gloss": "集まる",
           "status": "verified"
@@ -664,7 +636,7 @@
         {
           "key": "extra/get at",
           "fingerprint": "51e8909ebc8b9a3c90f28390442093937b2d7f0208cfd08cb675a53ebcc2c3a4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "発言がどの点を目指すのか問う",
           "gloss": "言おうとする",
           "status": "verified"
@@ -672,7 +644,7 @@
         {
           "key": "extra/get ahead",
           "fingerprint": "4d6953b127a5158256a6df79036c39cdc9ff97993ce7109dcd1aa7375b2c20b6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "今の位置より先へ進む",
           "gloss": "出世する",
           "status": "verified"
@@ -688,7 +660,7 @@
         {
           "key": "extra/get in touch with",
           "fingerprint": "4e05f10b6f4608facf55f37cb2c87050a91867bf7600ba124a0c2a5111a8ed42",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手とつながった状態に入る",
           "gloss": "連絡を取る",
           "status": "verified"
@@ -696,7 +668,7 @@
         {
           "key": "extra/get it right",
           "fingerprint": "d3be69927dd043a67444f7f69ecb9945cc7d29378f238d86b997b4d82b545b2d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "試した結果を正しい形にする",
           "gloss": "正解する",
           "status": "verified"
@@ -704,7 +676,7 @@
         {
           "key": "extra/get going",
           "fingerprint": "81ec611776b0d46c4305099c563071720661552fe9bd02f696ece3d69ec54be3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "止まっていた状態から動き始める",
           "gloss": "出発する",
           "status": "verified"
@@ -712,7 +684,7 @@
         {
           "key": "extra/get home",
           "status": "verified",
-          "core": "c2",
+          "core": "c1",
           "gloss": "着く",
           "interpretation": "移動して自宅にたどり着く",
           "fingerprint": "d3900a1c75a7101dc7d40f121a8e87103b442ed347c604a5b311dfa7e759cd1f"
@@ -720,7 +692,7 @@
         {
           "key": "extra/get on with A",
           "status": "verified",
-          "core": "c2",
+          "core": "c1",
           "gloss": "取りかかる",
           "interpretation": "作業を進める段階に入る",
           "fingerprint": "27bb8a296dcd0aebf354e0495a317e300c965713169a5b147643be10e4015e08"

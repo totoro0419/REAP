@@ -13,51 +13,13 @@
       "cores": [
         {
           "id": "c1",
-          "image": "位置や状態を定める",
+          "image": "定まったところに収まる",
           "origin": {
             "parts": [
               {
                 "form": "古英語 settan",
-                "meaning": "座らせる、置く"
-              }
-            ],
-            "meaning": "座らせる、据える"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "動き出す状態にする",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 settan",
-                "meaning": "据える"
-              }
-            ],
-            "meaning": "ある状態に置く"
-          },
-          "bridge": "配置が整うと、次に起きる動きが始まる。"
-        },
-        {
-          "id": "c3",
-          "image": "形や向きが定まる",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 settan",
-                "meaning": "据える"
-              }
-            ],
-            "meaning": "一定の位置に置く"
-          },
-          "bridge": "変わっていた形や態度が落ち着き、そのまま残る。"
-        },
-        {
-          "id": "c4",
-          "image": "そろって一組になる",
-          "origin": {
-            "parts": [
+                "meaning": "座らせる、置く、据える"
+              },
               {
                 "form": "古仏語 sette",
                 "meaning": "一続きのもの"
@@ -67,23 +29,9 @@
                 "meaning": "置かれた"
               }
             ],
-            "meaning": "一連のもの"
-          },
-          "bridge": "名詞では「一続き」と「並べられたもの」の系統が重なる。"
-        },
-        {
-          "id": "c5",
-          "image": "地平線に沈む",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 settan",
-                "meaning": "座らせる"
-              }
-            ],
             "meaning": "座らせる、据える"
           },
-          "bridge": "日が低い所に落ち着く姿を思い描く。"
+          "bridge": "物を所定の位置に据えるように、動き出せる状態に置く。名詞の「一組」には「一続き」の由来も重なり、必要なものがそろった姿で捉えられる。"
         }
       ],
       "examples": [
@@ -146,7 +94,7 @@
         {
           "key": "mw/1/vt/4d/1",
           "fingerprint": "66ed39d7fa8fe412642962530736cee74f334da13289ab051730f67f5e56d4bc",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "発酵が進む条件に生地を置く",
           "gloss": "発酵させる",
           "status": "verified"
@@ -170,8 +118,8 @@
         {
           "key": "mw/1/vt/6b/1",
           "fingerprint": "f238170d457f4acc3b83a01cffa35b5e500c0ced285d63ad4304f152fb8abe0f",
-          "core": "c2",
-          "interpretation": "木が燃え出すきっかけを作る",
+          "core": "c1",
+          "interpretation": "木を燃え上がる状態に置く",
           "gloss": "火をつける",
           "status": "verified"
         },
@@ -202,8 +150,8 @@
         {
           "key": "mw/1/vt/9a/1",
           "fingerprint": "7f88cea0d152587ee165e9cb5079f1886c9700b819656c4bb7a6d383b04ee5fa",
-          "core": "c3",
-          "interpretation": "年月の跡が顔に深く残る",
+          "core": "c1",
+          "interpretation": "年月とともに顔に溝が定着する",
           "gloss": "しわを刻む",
           "status": "verified"
         },
@@ -243,7 +191,7 @@
           "key": "mw/1/vt/11b/1",
           "fingerprint": "3a5a879d8238ddb32bde4300427c34b9a5a4cbb219e0f672a2019fc91bf524f4",
           "core": "c1",
-          "interpretation": "後に続く人の前に模範を示す",
+          "interpretation": "人が従うべき例を前に置く",
           "gloss": "手本を示す",
           "status": "verified"
         },
@@ -322,7 +270,7 @@
         {
           "key": "mw/1/vt/15/1",
           "fingerprint": "4cc55abb21c178ad610584a31188ee21a6840b34df20225c9e38fc8c505108bb",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "布に折り目を残して形を保たせる",
           "gloss": "固定する",
           "status": "verified"
@@ -330,7 +278,7 @@
         {
           "key": "mw/1/vt/16/1",
           "fingerprint": "175d4d3c1ca5d0b35d239b39148604cb37a52b888c9c5ccdf3efa2c9e0a26c96",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "巻いた髪の形を定着させる",
           "gloss": "髪を整える",
           "status": "verified"
@@ -387,7 +335,7 @@
           "key": "mw/1/vt/18d/1",
           "fingerprint": "e317160399e383619cc8e1f081381e0cefc8db2594481c1d7a7312d0e5ff833e",
           "core": "c1",
-          "interpretation": "積み重ねたものをゼロにする",
+          "interpretation": "積み上げた価値をゼロと置く",
           "gloss": "無に帰す",
           "status": "verified"
         },
@@ -410,8 +358,8 @@
         {
           "key": "mw/1/vt/20a/1",
           "fingerprint": "340b6a991a589ec3948d056f45be388ea1932267d68d1e3b2b0d4f4d5e071122",
-          "core": "c2",
-          "interpretation": "人を作業に取りかからせる",
+          "core": "c1",
+          "interpretation": "人を作業に向かう態勢に置く",
           "gloss": "～をさせる",
           "status": "verified"
         },
@@ -434,8 +382,8 @@
         {
           "key": "mw/1/vt/21b/1",
           "fingerprint": "e3b29f43dd70768e53dfe8b8127aaedd4d44fe8b324dba0deb8366e1eead2ac4",
-          "core": "c2",
-          "interpretation": "それまで静止していた物を動かす",
+          "core": "c1",
+          "interpretation": "静止から揺れ続ける状態へ移す",
           "gloss": "揺らし始める",
           "status": "verified"
         },
@@ -450,7 +398,7 @@
         {
           "key": "mw/1/vt/23a/1",
           "fingerprint": "714bd481c5b33e7fdaaf96d56263f2e50b2f2b8da463b0ba343cd81bd2130c7f",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "あごに力を入れて動かさない",
           "gloss": "引き締める",
           "status": "verified"
@@ -458,7 +406,7 @@
         {
           "key": "mw/1/vt/23b/1",
           "fingerprint": "74ea041ffca51539fff778d7cdb4eb9c45359b284e319c8e3c9808817956ed34",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "反対の側に心を固めさせる",
           "gloss": "反対を強めさせる",
           "status": "verified"
@@ -466,7 +414,7 @@
         {
           "key": "mw/1/vt/24/1",
           "fingerprint": "6d6a3a7e026fbbc7958eb0432e7c2a6c5fd91e524698518f78dbf53122f61511",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "液体に形を保たせる",
           "gloss": "固める",
           "status": "verified"
@@ -474,7 +422,7 @@
         {
           "key": "mw/1/vt/25/1",
           "fingerprint": "affa020701bc708adaf8984479b37b84a011492af87b198dc4fc7761a2f84ef9",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "花の後に実が形をとる",
           "gloss": "実をつける",
           "status": "verified"
@@ -514,23 +462,23 @@
         {
           "key": "mw/1/vi/5/1",
           "fingerprint": "d058a411edeb8cb47d656b61aab69a4717fafa299baedc252b3c25650242a7ca",
-          "core": "c3",
-          "interpretation": "成長する小さな実ができる",
+          "core": "c1",
+          "interpretation": "花の後に小さな実が形をとる",
           "gloss": "実がつく",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/6a/1",
           "fingerprint": "8b9bc0835d2058929bfe20c0ae384ffaf702330156fcb171642bc9a717c1112d",
-          "core": "c5",
-          "interpretation": "地平線の下へ姿を消す",
+          "core": "c1",
+          "interpretation": "太陽が地平線の下に落ち着く",
           "gloss": "沈む",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/6b/1",
           "fingerprint": "68e3d57be07a92db8010b2040ce36b1ea968b1bc94fcced6d1c1c88064cc702f",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "日の終わりのように時代が暮れる",
           "gloss": "終わる",
           "status": "verified"
@@ -538,7 +486,7 @@
         {
           "key": "mw/1/vi/7/1",
           "fingerprint": "21b351b52a0ef0cd3cfe6fd5a59501d2948f4365ebb83488f9ddc07463bf8574",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "仕事に向けて体を動かし始める",
           "gloss": "取りかかる",
           "status": "verified"
@@ -546,7 +494,7 @@
         {
           "key": "mw/1/vi/8/1",
           "fingerprint": "dd113d1c240741903071d4a635f58c02736b49929fbb40e9adf72a91b5aa355a",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "水の進む向きが決まっている",
           "gloss": "～へ流れる",
           "status": "verified"
@@ -554,7 +502,7 @@
         {
           "key": "mw/1/vi/11a/1",
           "fingerprint": "9a6a656210085a400f98e84713a34dc0b4764de56bb7c38647e2fb1509b01592",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "柔らかい表面が動かなくなる",
           "gloss": "固まる",
           "status": "verified"
@@ -562,7 +510,7 @@
         {
           "key": "mw/1/vi/11b/1",
           "fingerprint": "44b76fbb82e6ed4d26dc67e74e271716d236ecdf90db9ea77c1f8effa92857e5",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "色が繊維にとどまって落ちなくなる",
           "gloss": "定着する",
           "status": "verified"
@@ -570,7 +518,7 @@
         {
           "key": "mw/1/vi/11c/1",
           "fingerprint": "04e1e118f233a608840c6494b0ba3e5577693bc521e0753e6f805307ff53f9e5",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "骨が一定の位置でつながる",
           "gloss": "くっつく",
           "status": "verified"
@@ -578,15 +526,15 @@
         {
           "key": "mw/2/noun/1a/1",
           "fingerprint": "3090b37d48674afe6c6348b76e928e4a7bc4c2bbf490d2e7eeeb15ecdb03938d",
-          "core": "c5",
-          "interpretation": "太陽が見えなくなる時の動き",
+          "core": "c1",
+          "interpretation": "一日の太陽が地平線の下に収まる時",
           "gloss": "日没",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/1b/1",
           "fingerprint": "2c579cc1fa9e6b6a889b73ab7fb8af8bd3a8708e694488b904058015bf19db00",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "固まった後に保つ硬さ",
           "gloss": "固まり具合",
           "status": "verified"
@@ -594,7 +542,7 @@
         {
           "key": "mw/2/noun/2/1",
           "fingerprint": "f88c8a97b14118a43a9c55a69fe9d9fefdb6db7e17dfdeb6b7a0b4a5a80160f4",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "色違いの品をまとめたもの",
           "gloss": "一そろい",
           "status": "verified"
@@ -602,7 +550,7 @@
         {
           "key": "mw/2/noun/3a/1",
           "fingerprint": "9ce77fc7280527a962a23a5e87b284c2740026a51ba0547fcfb3b5cc1a059e97",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "考え方が自然と向かう傾向",
           "gloss": "思考の傾向",
           "status": "verified"
@@ -610,7 +558,7 @@
         {
           "key": "mw/2/noun/4/1",
           "fingerprint": "421c56beb8d22df70f86ec09c859e9881e1838ed1e1c02bf02f6619b8e7db7f4",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "潮が進む決まった向き",
           "gloss": "流向",
           "status": "verified"
@@ -618,7 +566,7 @@
         {
           "key": "mw/2/noun/5/1",
           "fingerprint": "aa3048abc4905011abacde7d9469595d74ea52cd491d46f09577d7dc26fb2dda",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "気持ちが表れる顔の構え",
           "gloss": "あごの引き締め方",
           "status": "verified"
@@ -634,7 +582,7 @@
         {
           "key": "mw/2/noun/9/1",
           "fingerprint": "a1a0163dec72be922f3fc32e4b3c3d69c8567f3c089131c0c8d1290213124951",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "髪を整えて形を落ち着かせること",
           "gloss": "整髪",
           "status": "verified"
@@ -666,7 +614,7 @@
         {
           "key": "mw/2/noun/15/1",
           "fingerprint": "f6dd5b1bc64ca4190b0f6873b37462c4bb04f9c3a502eebbdc1bdf2392b331a4",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "いくつかのゲームで区切る試合の単位",
           "gloss": "セット",
           "status": "verified"
@@ -674,7 +622,7 @@
         {
           "key": "mw/2/noun/16/1",
           "fingerprint": "0f5b16f427a00389f8f1095ebd53bcfeac8a31b5534269c895eb51219d93cab4",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "関連する作品が全てそろう一組",
           "gloss": "全集",
           "status": "verified"
@@ -682,7 +630,7 @@
         {
           "key": "mw/2/noun/17/1",
           "fingerprint": "ccf352e801b1b610bce51d49830955bce386c31bf63d1663579efacdb3dc21e4",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "一度の産卵期にまとめて産む卵",
           "gloss": "一腹の卵",
           "status": "verified"
@@ -690,7 +638,7 @@
         {
           "key": "mw/2/noun/19/1",
           "fingerprint": "48966bfbd8a122d408c5893e4caaa504623e21453db10bf5781ce7f40fe1ceb3",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "休憩までひと続きの演奏",
           "gloss": "一ステージ",
           "status": "verified"
@@ -698,7 +646,7 @@
         {
           "key": "mw/2/noun/19.also/1",
           "fingerprint": "4f82cec4e174642010c50cc5d997a674126602bee0e188f1a3fd2d346b1c2115",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "まとめて演奏する曲の顔ぶれ",
           "gloss": "演奏曲目",
           "status": "verified"
@@ -706,15 +654,15 @@
         {
           "key": "mw/2/noun/20/1",
           "fingerprint": "1d1a1527f9921ceaf47d35bfc78802a7dcff0d92021f35d896aeb7c9753cb5cd",
-          "core": "c4",
-          "interpretation": "共通の関心で結ばれた人々",
+          "core": "c1",
+          "interpretation": "共通の関心で一団をなす人々",
           "gloss": "仲間",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/21/1",
           "fingerprint": "41229d21a4fd247c89cf570e78a768341a11ec8fc2cd20560b50e7b84e1dffd6",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "要素をひとまとまりに扱う数学上の単位",
           "gloss": "集合",
           "status": "verified"
@@ -722,7 +670,7 @@
         {
           "key": "mw/2/noun/22/1",
           "fingerprint": "51cb08cda00a6f5aaf1bc4d240c6fdf1adc8a69daad3f977a39ca0f6236609a6",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "必要な部品を組み込んだ一台",
           "gloss": "テレビ受像機",
           "status": "verified"
@@ -730,7 +678,7 @@
         {
           "key": "mw/2/noun/24/1",
           "fingerprint": "cfb38df178e0c971a8586266bba975b59dd9ab9954ae1cb659c566ff5b9a70de",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "決めた回数をまとめた運動の単位",
           "gloss": "セット",
           "status": "verified"
@@ -738,7 +686,7 @@
         {
           "key": "mw/3/adjective/1/1",
           "fingerprint": "56fc1a526f0ab23038364a89bda67c225a2c2d868a55592bfccb599726acd0bd",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "一つの目標に意志が固まっている",
           "gloss": "～を決意している",
           "status": "verified"
@@ -746,7 +694,7 @@
         {
           "key": "mw/3/adjective/2/1",
           "fingerprint": "5d4bb248a12e1a002e31e89a7996a14f5441566a5273b17e713558839ac852bd",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "あらかじめ心に決めた",
           "gloss": "明確な",
           "status": "verified"
@@ -754,7 +702,7 @@
         {
           "key": "mw/3/adjective/3/1",
           "fingerprint": "02d4104623dfadaa66b6d92e948ef4f3a714bc497d0aa2f0b8a39af332243832",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "時刻が前もって決まった",
           "gloss": "所定の",
           "status": "verified"
@@ -762,7 +710,7 @@
         {
           "key": "mw/3/adjective/4/1",
           "fingerprint": "c91166342078081d8460436f057b4d1fb0614273125cc72be478b06d830d3111",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "習慣が固まって変えられない",
           "gloss": "やり方に固執した",
           "status": "verified"
@@ -770,7 +718,7 @@
         {
           "key": "mw/3/adjective/5a/1",
           "fingerprint": "de0716e9738ec3851f8ddf1394503fe7e30df34982b538ebd1515f56dae2a0b0",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "感情を動かさず顔が固まった",
           "gloss": "こわばった",
           "status": "verified"
@@ -786,7 +734,7 @@
         {
           "key": "mw/3/adjective/6/1",
           "fingerprint": "e01e0650b8b771b8ebc8458638e9864eff8a6f04cf74fbcc1dedded76df0276d",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "好悪が前から動かない",
           "gloss": "根強い",
           "status": "verified"
@@ -834,24 +782,24 @@
         {
           "key": "extra/set off for",
           "fingerprint": "7f9434b7d665522ee72deb2648e52494a8c419754bd140dc3412cebe71b5cd8d",
-          "core": "c2",
-          "interpretation": "その場を離れて動き始める",
+          "core": "c1",
+          "interpretation": "旅に身を向けてその場を離れる",
           "gloss": "出発する",
           "status": "verified"
         },
         {
           "key": "extra/set off an alarm",
           "fingerprint": "88c4d21988d20eefee8cfb6304973a398dc83197381a10b04b3704df6d4b485f",
-          "core": "c2",
-          "interpretation": "きっかけを与え機器を動かす",
+          "core": "c1",
+          "interpretation": "合図で機器を作動状態にする",
           "gloss": "作動させる",
           "status": "verified"
         },
         {
           "key": "extra/set off a reaction",
           "fingerprint": "36c78b358a0c58051a38cac4c516177de0ade892322cc8c19b245605dfae55ad",
-          "core": "c2",
-          "interpretation": "最初の出来事が次々に反応を生む",
+          "core": "c1",
+          "interpretation": "次々に反応が起きる状態を作る",
           "gloss": "引き起こす",
           "status": "verified"
         },
@@ -866,7 +814,7 @@
         {
           "key": "extra/set out to do",
           "fingerprint": "9270764ead7b265cb506d7c0af41808d3a0fef51f95d42c95b1389dbe3c427fb",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "目標を決めて行動を始める",
           "gloss": "～しようと乗り出す",
           "status": "verified"
@@ -882,8 +830,8 @@
         {
           "key": "extra/set about doing",
           "fingerprint": "5a1af0245c9b715029f3a3155efc808daf0e540f31b634f7f5130284e7acfc36",
-          "core": "c2",
-          "interpretation": "目の前の仕事に手をつける",
+          "core": "c1",
+          "interpretation": "仕事に向き直って動き出す",
           "gloss": "取りかかる",
           "status": "verified"
         },
@@ -915,15 +863,15 @@
           "key": "extra/set someone back an amount",
           "fingerprint": "e259a71548ae5c3678a6479133c1b0bb37779d8403fdad4786745223749c318a",
           "core": "c1",
-          "interpretation": "支出で手持ちの額を減らす",
+          "interpretation": "出費の分だけ蓄えが後戻りする",
           "gloss": "費用がかかる",
           "status": "verified"
         },
         {
           "key": "extra/set in",
           "fingerprint": "27c70126d2f521525d445fdfc33d09aaaca8c96b38fb62e189321fe2cfff2e26",
-          "core": "c3",
-          "interpretation": "ある時期が来てその状態が続き始める",
+          "core": "c1",
+          "interpretation": "その状態が始まって居座る",
           "gloss": "本格的に始まる",
           "status": "verified"
         },
@@ -962,7 +910,7 @@
         {
           "key": "extra/set one's heart on",
           "fingerprint": "d6d1c712528f1b5e2db617676042372e750fcbbeb136af86f16bffec6c4564e8",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "気持ちが一つの望みに固まる",
           "gloss": "心に決める",
           "status": "verified"
@@ -970,7 +918,7 @@
         {
           "key": "extra/set the stage for",
           "fingerprint": "ba9f0a2716c30a9290b54a18ede1707bf298d42d9dd8907d73f050d8a318c55b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "次の展開が起きる条件を整える",
           "gloss": "舞台を整える",
           "status": "verified"
@@ -978,7 +926,7 @@
         {
           "key": "extra/set fire to",
           "fingerprint": "6c1b6d36aedb623b8c2db3dcc1ab773e8ffb092327d5e5c4f167a6146321a2c6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "対象を燃え始める状態にする",
           "gloss": "火をつける",
           "status": "verified"
@@ -1010,8 +958,8 @@
         {
           "key": "extra/set in motion",
           "fingerprint": "0e1f64c70f33ebd4eb88eea6d9785436145d5be2efdce49eeeb122e9f6779e2a",
-          "core": "c2",
-          "interpretation": "止まっていた手続きを動かし始める",
+          "core": "c1",
+          "interpretation": "手続きを先へ進む状態にする",
           "gloss": "始動させる",
           "status": "verified"
         }

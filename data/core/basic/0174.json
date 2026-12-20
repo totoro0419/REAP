@@ -12,59 +12,25 @@
       "cores": [
         {
           "id": "c1",
-          "image": "向きを変える",
+          "image": "くるりと向きを変える",
           "origin": {
             "parts": [
               {
                 "form": "古英語 turnian",
                 "meaning": "軸の周りを回る"
-              }
-            ],
-            "meaning": "軸の周りを回る"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "別の状態に移る",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "古仏語 torner",
                 "meaning": "変える・回す"
-              }
-            ],
-            "meaning": "変える・回す"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "順に回ってくる",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 turnian",
-                "meaning": "軸の周りを回る"
-              }
-            ],
-            "meaning": "軸の周りを回る"
-          },
-          "bridge": "役割や商品が一巡して次に替わる。"
-        },
-        {
-          "id": "c4",
-          "image": "回して形を作る",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "ラテン語 tornare",
                 "meaning": "ろくろで成形する"
               }
             ],
-            "meaning": "ろくろで成形する"
+            "meaning": "軸の周りを回る"
           },
-          "bridge": "言葉にも、工夫して形を整える感覚が残る。"
+          "bridge": "回ると別の面が現れる。状態が切り替わるのも、次の人に番が回るのもこの動き。ろくろで形を整える姿は、言葉を練る感覚にも重なる。"
         }
       ],
       "examples": [
@@ -88,7 +54,7 @@
           "key": "mw/1/vt/1b(2)/1",
           "fingerprint": "610999e15b921495982ee9d180366bf435b9c8cc2d72abb7b197a4868d907a63",
           "core": "c1",
-          "interpretation": "調節をdownの方向へ動かす",
+          "interpretation": "つまみを弱い方へ回す",
           "gloss": "弱める",
           "status": "verified"
         },
@@ -167,7 +133,7 @@
         {
           "key": "mw/1/vt/3b/1",
           "fingerprint": "a28f35d3e1369559af2237a4bf32d8d8895ba30fa36e484ba5f970e41fca7774",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "上下が逆になるほど生活を変える",
           "gloss": "一変させる",
           "status": "verified"
@@ -175,7 +141,7 @@
         {
           "key": "mw/1/vt/3c/1",
           "fingerprint": "942eeff71d0bd05d64c24ddc444a52093878e5f44a81a76fe3112c29e16b6b64",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "心を正常な状態から逸脱させる",
           "gloss": "正気を失わせる",
           "status": "verified"
@@ -215,7 +181,7 @@
         {
           "key": "mw/1/vt/4d/1",
           "fingerprint": "65e44a6e259d06660faeee47d7ee5a1e794e20ba8a98e581a2af51d9811ce66b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "勝負の流れを自分の側に傾ける",
           "gloss": "好転させる",
           "status": "verified"
@@ -248,7 +214,7 @@
           "key": "mw/1/vt/5c/1",
           "fingerprint": "df5dbc2da94e2f5903242b2767ef1a24d52d8dfcb8c04aa5cc4cde412586d1d8",
           "core": "c1",
-          "interpretation": "能力の使い道を目的に合わせる",
+          "interpretation": "能力を目的の方へ振り向ける",
           "gloss": "〜に生かす",
           "status": "verified"
         },
@@ -280,7 +246,7 @@
           "key": "mw/1/vt/5e(2)/1",
           "fingerprint": "e7cc40129d89ce39f97c4e866e8636d4666105effb9ffc0d23b068d1c8ea2fcf",
           "core": "c1",
-          "interpretation": "囲いの外へ動物を出す",
+          "interpretation": "囲いの外へ向けて放つ",
           "gloss": "放す",
           "status": "verified"
         },
@@ -303,7 +269,7 @@
         {
           "key": "mw/1/vt/6a(1)/1",
           "fingerprint": "d1439968e72f1a2323168ad56a24ce176bad6f14ee78a7e825a93c6e870b1f39",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "熱で酸味が出る状態に変える",
           "gloss": "酸っぱくする",
           "status": "verified"
@@ -311,15 +277,15 @@
         {
           "key": "mw/1/vt/6a(2)/1",
           "fingerprint": "964353edef881e31c5980547bf77c5c39b4a15a628b03a7c2ab685311bae06a9",
-          "core": "c2",
-          "interpretation": "葉の色を別の色に変える",
+          "core": "c1",
+          "interpretation": "緑だった葉を赤に転じさせる",
           "gloss": "赤くする",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/6b(1)/1",
           "fingerprint": "5ab1e098065f775269e27458cd987ca3e2759f928938ded59eb423747ae44568",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "土地の使い道を作り替える",
           "gloss": "〜に変える",
           "status": "verified"
@@ -327,7 +293,7 @@
         {
           "key": "mw/1/vt/6b(2)/1",
           "fingerprint": "48f5fa0f470f186a9d63968849bb16c648deb2cddbdbc9c1e312992a42dc8de3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "内容を保って言語を替える",
           "gloss": "翻訳する",
           "status": "verified"
@@ -335,7 +301,7 @@
         {
           "key": "mw/1/vt/6c/1",
           "fingerprint": "fc9a7f7a7f26c931d220114e2e433efdff2cde16495442a0db24fa7a85147931",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "衝撃で顔から血の気を引かせる",
           "gloss": "青ざめさせる",
           "status": "verified"
@@ -343,7 +309,7 @@
         {
           "key": "mw/1/vt/6d/1",
           "fingerprint": "a5faa572774bb6e93cd77e9d4ef5ce1699e8ede63a006721a0753c880ed8fe90",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "同じ金額を別の形に替える",
           "gloss": "両替する",
           "status": "verified"
@@ -351,7 +317,7 @@
         {
           "key": "mw/1/vt/6e/1",
           "fingerprint": "26554096c8ef6e2a61e06e851ac8fd7841f2aabb9e95ecaddb64f2c470dc3596",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "忠誠を誓う相手を替えさせる",
           "gloss": "寝返らせる",
           "status": "verified"
@@ -359,7 +325,7 @@
         {
           "key": "mw/1/vt/7a/1",
           "fingerprint": "5b7967985fb75b3638706530ee95c3ba776cc5b749dcf1cebeaf891405738374",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "材を回しながら削って形を作る",
           "gloss": "ろくろで挽く",
           "status": "verified"
@@ -367,7 +333,7 @@
         {
           "key": "mw/1/vt/7b/1",
           "fingerprint": "f4f471d4e687619c17d9d047ab83392d1dcec435480efa7e81678b9a011d8e2d",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "編む向きを変えて丸みを作る",
           "gloss": "かかとを編み出す",
           "status": "verified"
@@ -375,8 +341,8 @@
         {
           "key": "mw/1/vt/7c/1",
           "fingerprint": "5b4b13a44f59a2038ae8685dc279d00060420e06530962ee2a50b3726c17ab23",
-          "core": "c4",
-          "interpretation": "言葉に巧みな形を与える",
+          "core": "c1",
+          "interpretation": "ろくろで形を整えるように言葉を練る",
           "gloss": "巧みに言い表す",
           "status": "verified"
         },
@@ -391,15 +357,15 @@
         {
           "key": "mw/1/vt/9a/1",
           "fingerprint": "080ed0eade8535959b932272d83a500a4c31c032fc0c793cc40aef9363cef1af",
-          "core": "c2",
-          "interpretation": "商売の結果として利益を出す",
+          "core": "c1",
+          "interpretation": "商売で資金を回して利益を出す",
           "gloss": "利益を上げる",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/9b/1",
           "fingerprint": "c28d1b42050fb6e0ba48f2af8387f2b11baff700654355a131b7650916963c36",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "仕入れから販売までを繰り返す",
           "gloss": "回転させる",
           "status": "verified"
@@ -407,7 +373,7 @@
         {
           "key": "mw/1/vt/9b/2",
           "fingerprint": "afbce800ea5ca046368745b9c38f44468471e1cc4b774d82d8c4509b7025c32a",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "在庫を売って次の商品に替える",
           "gloss": "売りさばく",
           "status": "verified"
@@ -423,15 +389,15 @@
         {
           "key": "mw/1/vt/9d/1",
           "fingerprint": "db39250a060d4c6c3bda8798b0632f8fab578126a4a15f524156794fab9ef05a",
-          "core": "c2",
-          "interpretation": "連係して二つのアウトを完成させる",
+          "core": "c1",
+          "interpretation": "球を回して一度に二つのアウトを取る",
           "gloss": "併殺を取る",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/10/1",
           "fingerprint": "533bd8226484a7ee2490236efc5b9fc6d975da67132901d5c3d94425c38f4459",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "金銭と引き換えに性的サービスを行う",
           "gloss": "売春する",
           "status": "verified"
@@ -583,7 +549,7 @@
         {
           "key": "mw/1/vi/5a/1",
           "fingerprint": "3596c37f03c464a4cbc440bc576370f27d6fdd4ca834f32f8d71a0bd7cbf9e0b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "天候が別の状態に移る",
           "gloss": "変わる",
           "status": "verified"
@@ -591,7 +557,7 @@
         {
           "key": "mw/1/vi/5a(1)/1",
           "fingerprint": "79fb856bb567c75d2c4a404ac22ef9769381a95d40ab613273e239a2101566ae",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "葉が緑から秋の色に移る",
           "gloss": "色づく",
           "status": "verified"
@@ -599,7 +565,7 @@
         {
           "key": "mw/1/vi/5a(2)/1",
           "fingerprint": "b7d94ff7ac91758406627a5d649dac4f4b514891b447a4c353c3ade8a5f3ac13",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "食べられない状態に変わる",
           "gloss": "傷む",
           "status": "verified"
@@ -607,7 +573,7 @@
         {
           "key": "mw/1/vi/5a(3)/1",
           "fingerprint": "35627b42cb464aba694211110ec7e4305397b7baec4eee7f093ef443c1b53c11",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "気持ちの向きがそのつど変わる",
           "gloss": "変わる",
           "status": "verified"
@@ -615,7 +581,7 @@
         {
           "key": "mw/1/vi/5a(4)/1",
           "fingerprint": "8008673c4b2a030205d16fdf213c3859c33ca4d7cae5fd9677f79c68f2cdd934",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "心の状態が正常さを失う",
           "gloss": "正気を失う",
           "status": "verified"
@@ -623,7 +589,7 @@
         {
           "key": "mw/1/vi/5b(1)/1",
           "fingerprint": "580d18b7ff7bde7ef5da42ab971eb305e65c868fea2296fcdfcd68dcd1ee430b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "降るものの形が変わる",
           "gloss": "〜に変わる",
           "status": "verified"
@@ -631,7 +597,7 @@
         {
           "key": "mw/1/vi/5b(2)/1",
           "fingerprint": "fd5782d6fb35ad696dc4e53452120867416230cb8e04c3aca3d2a70cb8572a81",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "誕生日に次の年齢に移る",
           "gloss": "〜歳になる",
           "status": "verified"
@@ -639,7 +605,7 @@
         {
           "key": "mw/1/vi/5b(3)/1",
           "fingerprint": "2b2e7ab165b272f83991a20fe67041f93b71ed95b371b7f305da221d09025cbc",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "職業上の立場が変わる",
           "gloss": "〜に転身する",
           "status": "verified"
@@ -647,7 +613,7 @@
         {
           "key": "mw/1/vi/5b(4)/1",
           "fingerprint": "8ccb32ed3b5a9b85e90cb4f56e50fab65281a7e42c94e806f1f44ba58d5e4ea3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "短い時間が長い時間へと膨らむ",
           "gloss": "〜になる",
           "status": "verified"
@@ -663,7 +629,7 @@
         {
           "key": "mw/1/vi/8/1",
           "fingerprint": "3bb8c8e5bcb8398f059866e2965460788abf78747fe53786c722189c678e828e",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "売れて次の商品に入れ替わる",
           "gloss": "回転が速い",
           "status": "verified"
@@ -736,14 +702,14 @@
           "key": "mw/2/noun/3/1",
           "fingerprint": "f6c21b3185f5c4d33ab3efb393603b3908451b41660ec28e8b795a39c5907c6a",
           "core": "c1",
-          "interpretation": "相手の助けになる行いを一つする",
+          "interpretation": "相手にとってプラスになる一働き",
           "gloss": "親切",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/4a/1",
           "fingerprint": "adab13b3d8bdeb96b0b4e10a899184d7f1e8a6a0431e9578cf93e131758e839d",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "選ぶ役が自分に回ってくる番",
           "gloss": "順番",
           "status": "verified"
@@ -751,15 +717,15 @@
         {
           "key": "mw/2/noun/4b/1",
           "fingerprint": "c126d2ffef69c9058f870ed973e9d91f481ebd641b01316ab0e3d0e9a680a336",
-          "core": "c3",
-          "interpretation": "操作を代わってもらう機会",
+          "core": "c1",
+          "interpretation": "交代で自分に回る操作の機会",
           "gloss": "交代の番",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/4c/1",
           "fingerprint": "b959d3a63dca9892b9a5046f386bcb7571fd10d305073ba8b3ef451571694dbe",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "交代で受け持つひと区切り",
           "gloss": "勤務の番",
           "status": "verified"
@@ -767,7 +733,7 @@
         {
           "key": "mw/2/noun/4d/1",
           "fingerprint": "3fa2c8c1fe9a49515c4d0fe5b9ac89c3cd59d3e37e4c416a5a0793d4dabd145c",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "舞台で自分の番に披露する芸",
           "gloss": "出し物",
           "status": "verified"
@@ -775,7 +741,7 @@
         {
           "key": "mw/2/noun/4d.also/1",
           "fingerprint": "42f7dcc69bb59c3c7a49e0deccbb62b38da9779e3d1f9bb026127c5b32b000b7",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "番組に招かれて受け持つ出番",
           "gloss": "客演",
           "status": "verified"
@@ -783,7 +749,7 @@
         {
           "key": "mw/2/noun/5a/1",
           "fingerprint": "7b8823cd80900f1a94050abd6de92a60b5553cc8820b592f47b32ef8ccc38472",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "天候が急に切り替わること",
           "gloss": "急変",
           "status": "verified"
@@ -791,7 +757,7 @@
         {
           "key": "mw/2/noun/5b/1",
           "fingerprint": "3cafb890fb8e520912a13fe27b991b9b409a6388a49c3128ef78c65b9a4fecfb",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "話し合いが新しい方向へ進むこと",
           "gloss": "展開",
           "status": "verified"
@@ -799,7 +765,7 @@
         {
           "key": "mw/2/noun/5c/1",
           "fingerprint": "5d525dcff8d85f43143bb1a40d55236ffc5199ca8b940209bb6db5d42bd9030d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "世紀が次に切り替わる頃",
           "gloss": "世紀の変わり目",
           "status": "verified"
@@ -807,8 +773,8 @@
         {
           "key": "mw/2/noun/6a/1",
           "fingerprint": "e140bb1faa115b06b6dac1922266d7f7b1bddc8a3c11e9150dc80b84f2fa5086",
-          "core": "c4",
-          "interpretation": "言葉に独特の形を与える仕方",
+          "core": "c1",
+          "interpretation": "言葉を練って形を整える仕方",
           "gloss": "言い回し",
           "status": "verified"
         },
@@ -840,7 +806,7 @@
           "key": "mw/2/noun/9/1",
           "fingerprint": "d6a0b64eaa1b511c494a60c7a422d6712ab020bbe3970edc5d0f0afaf68f8bf7",
           "core": "c1",
-          "interpretation": "その場で必要な役割を果たす",
+          "interpretation": "自分に回った用を済ますのに足りる",
           "gloss": "用を足す",
           "status": "verified"
         },
@@ -863,7 +829,7 @@
         {
           "key": "mw/2/noun/12/1",
           "fingerprint": "338a5fae4f7621dd5aafd7bfb43c7091fffc7a73f1f48f8c160a5d899c4fecd8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "話の雰囲気を別の方向に導く",
           "gloss": "趣",
           "status": "verified"
@@ -871,15 +837,15 @@
         {
           "key": "mw/2/noun/13a/1",
           "fingerprint": "74a9e32391c4a9f23ccd3fab35c5ba3e13e3a3503c8130676212b791452104f3",
-          "core": "c2",
-          "interpretation": "体調が急に悪くなること",
+          "core": "c1",
+          "interpretation": "体調が急に悪い方へ転じる",
           "gloss": "一時的な不調",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/13b/1",
           "fingerprint": "90635243e87014459fd337345e3087f8820eacebc28d8f6cfe54831c9cc6044c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "不意の出来事で気持ちが揺れる",
           "gloss": "驚き",
           "status": "verified"
@@ -887,7 +853,7 @@
         {
           "key": "mw/2/noun/14b/1",
           "fingerprint": "3cf1d6487c3e7008e4d1bbcec5b9f01e4b9326f12d4cf6cdd7d6b4f052954ce5",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "商品が売れて入れ替わる一巡",
           "gloss": "在庫回転",
           "status": "verified"
@@ -895,16 +861,16 @@
         {
           "key": "extra/turn out to be",
           "fingerprint": "5dca0231f10004df2376a8bc9a398ea2028672ce6e640ed049e6c0c6c945ebda",
-          "core": "c2",
-          "interpretation": "調べた結果正体が明らかになる",
+          "core": "c1",
+          "interpretation": "成り行きの先に実態が見える",
           "gloss": "〜と判明する",
           "status": "verified"
         },
         {
           "key": "extra/it turns out that",
           "fingerprint": "bbb7c4b667decad94fbadd9fa5a97c1eeaad687d7c01230ba4ca7e0d887c1e91",
-          "core": "c2",
-          "interpretation": "あとから事実が明るみに出る",
+          "core": "c1",
+          "interpretation": "事態が展開して真相が表に出る",
           "gloss": "〜と分かる",
           "status": "verified"
         },
@@ -912,23 +878,23 @@
           "key": "extra/turn out for",
           "fingerprint": "81872e47ed7c6c16c33769330921979a2336c535fad267af4ebc31b71d485a44",
           "core": "c1",
-          "interpretation": "催しに人々が出向いてくる",
+          "interpretation": "会場へ足を向けて姿を見せる",
           "gloss": "集まる",
           "status": "verified"
         },
         {
           "key": "extra/turn out products",
           "fingerprint": "6da19a66a3d90bdd3f445c132d48d760e965adad20aaa28ab201d2c1352e4f62",
-          "core": "c2",
-          "interpretation": "工程を経て製品を次々に出す",
+          "core": "c1",
+          "interpretation": "工程を回して製品を送り出す",
           "gloss": "生産する",
           "status": "verified"
         },
         {
           "key": "extra/turn up unexpectedly",
           "fingerprint": "792a0ffb8255760c7654167044097477e79e96406c0e2ea76d3f761da562230b",
-          "core": "c2",
-          "interpretation": "見えなかった物が姿を現す",
+          "core": "c1",
+          "interpretation": "隠れていた物が表に出てくる",
           "gloss": "見つかる",
           "status": "verified"
         },
@@ -936,7 +902,7 @@
           "key": "extra/turn down an offer",
           "fingerprint": "a8ae2b980dd1c0f315c9a625ad75897e001caa5e074eb623ad964aa5ee6f5130",
           "core": "c1",
-          "interpretation": "差し出された話を受け入れない",
+          "interpretation": "持ちかけられた話を退ける",
           "gloss": "断る",
           "status": "verified"
         },
@@ -944,15 +910,15 @@
           "key": "extra/turn in an assignment",
           "fingerprint": "d791d08738204a981f139e03810206d2afeacd068059621ea87efc970b6f43df",
           "core": "c1",
-          "interpretation": "提出先に書類を引き渡す",
+          "interpretation": "書類を所定の相手に回す",
           "gloss": "提出する",
           "status": "verified"
         },
         {
           "key": "extra/turn in for the night",
           "fingerprint": "9931fcf2296ff54c6bea8d459ebd2e60991d7211d49df9dda02447c133af4906",
-          "core": "c2",
-          "interpretation": "一日の活動を終えて床に入る",
+          "core": "c1",
+          "interpretation": "活動を切り上げて寝床へ向かう",
           "gloss": "寝る",
           "status": "verified"
         },
@@ -975,7 +941,7 @@
         {
           "key": "extra/turn around a situation",
           "fingerprint": "fdebd79570f89e3a4941013579837e640d90966e0a5c0ec553a5b4ef6f1a445b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "低迷していた流れを逆転させる",
           "gloss": "立て直す",
           "status": "verified"
@@ -999,7 +965,7 @@
         {
           "key": "extra/turn on and off",
           "fingerprint": "c614385e41ab7c65c8cac2d263dfcf77408583e6708697b1b15453c1f68217d2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "作動と停止を切り替える",
           "gloss": "つく・消える",
           "status": "verified"
@@ -1016,7 +982,7 @@
           "key": "extra/turn a blind eye to",
           "fingerprint": "185b119638b67ce54a5c4d77c1eba4f7a3743e58cc7f4a229c2fd4914de5fcb5",
           "core": "c1",
-          "interpretation": "見えていることを意図的に無視する",
+          "interpretation": "見えない方の目を向けるふりをする",
           "gloss": "見て見ぬふりをする",
           "status": "verified"
         },
@@ -1031,7 +997,7 @@
         {
           "key": "extra/turn the tables on",
           "fingerprint": "b90e0866e2e2f2f7fb4334701f6515902802044abed4209b211de01af6995ce8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "有利な側と不利な側を入れ替える",
           "gloss": "形勢を逆転する",
           "status": "verified"
@@ -1039,7 +1005,7 @@
         {
           "key": "extra/take turns doing",
           "fingerprint": "8b7a61d5540ab786727243c6c840600b3ba02b7738ab6be22ad4c64a0d162f6e",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "読む役を順に回す",
           "gloss": "交代で行う",
           "status": "verified"
@@ -1047,7 +1013,7 @@
         {
           "key": "extra/take turns to do",
           "fingerprint": "648194fef5a18ac981bd212e32c9a396787f44e8b3043a0a78c3ba76099525b5",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "世話の番を互いに回す",
           "gloss": "交代で行う",
           "status": "verified"
@@ -1055,15 +1021,15 @@
         {
           "key": "extra/in turn as consequence",
           "fingerprint": "e90a619a1d8b74ff9a9aa1f54a1a1dd7941d5a751e5be4f25bc2c795c5ec837a",
-          "core": "c3",
-          "interpretation": "前の結果が次の原因になる",
+          "core": "c1",
+          "interpretation": "今度は結果が原因の側に回る",
           "gloss": "それがまた",
           "status": "verified"
         },
         {
           "key": "extra/in turn in sequence",
           "fingerprint": "f45d393dc1e5d0fb5e3129d58e1bfab1aec407bdd6361829bd1381794cd45d04",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "一人ずつ順番が回ってくる",
           "gloss": "順に",
           "status": "verified"
@@ -1071,7 +1037,7 @@
         {
           "key": "extra/by turns",
           "fingerprint": "0d7bdb06fde24d51b93f29196432af67205877889df33cd6d899224ca4965a94",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "異なる性質が入れ替わって現れる",
           "gloss": "交互に",
           "status": "verified"
@@ -1079,7 +1045,7 @@
         {
           "key": "extra/out of turn",
           "fingerprint": "7dfad49efa3057ec47a9bbc7acf6f8db7b9751c58f720ca4e99b8fca850a0cb2",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "発言すべき順や立場を外れる",
           "gloss": "差し出がましく話す",
           "status": "verified"
@@ -1088,14 +1054,14 @@
           "key": "extra/at every turn",
           "fingerprint": "74cdc3556d1b1fbf86df26196ee349ae4b0a321d53c0ebe5d8f93264ad145d2b",
           "core": "c1",
-          "interpretation": "進む先々で同じことが起きる",
+          "interpretation": "角を曲がるたびのように行く先々で",
           "gloss": "事あるごとに",
           "status": "verified"
         },
         {
           "key": "extra/take a turn for the worse",
           "fingerprint": "a786dc140232aed3d6b109eeb792097431df22b663871312eb4a9c0c7c3f52bc",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "状態が悪い方向へ動き出す",
           "gloss": "悪化する",
           "status": "verified"
@@ -1111,15 +1077,15 @@
         {
           "key": "extra/turn the corner figuratively",
           "fingerprint": "cc923aed7d2796c31e8afa0e3fe62a886fd13c412403b53af8bdbde12ecc5581",
-          "core": "c2",
-          "interpretation": "難所を過ぎて先行きが好転する",
+          "core": "c1",
+          "interpretation": "角を曲がり先の見通しが開ける",
           "gloss": "峠を越える",
           "status": "verified"
         },
         {
           "key": "extra/turn A on",
           "status": "verified",
-          "core": "c2",
+          "core": "c1",
           "gloss": "つける",
           "interpretation": "機器を動く状態に切り替える",
           "fingerprint": "edefbba2a9221774486ee3b50c064ba498d40cfc7a377b6715c23a65b49b0d0f"
@@ -1127,7 +1093,7 @@
         {
           "key": "extra/turn A off",
           "status": "verified",
-          "core": "c2",
+          "core": "c1",
           "gloss": "電源を切る",
           "interpretation": "機器を止まった状態に切り替える",
           "fingerprint": "687da35228d0a4c932295ae895e9cd71015cd78823fec7b5e3b6bd4aa9b1ddd9"

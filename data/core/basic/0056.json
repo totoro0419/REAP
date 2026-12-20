@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "つかんで自分のものにする",
+          "image": "対象を自分の側に取る",
           "origin": {
             "parts": [
               {
@@ -22,77 +22,7 @@
             ],
             "meaning": "つかむ、捕らえる"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "自分の側に受け入れる",
-          "origin": {
-            "parts": [
-              {
-                "form": "古ノルド語 taka",
-                "meaning": "取る"
-              }
-            ],
-            "meaning": "取る"
-          },
-          "bridge": "取り込む対象は物に限らず、役割・考え・影響にも広がる。"
-        },
-        {
-          "id": "c3",
-          "image": "取って別の所へ移す",
-          "origin": {
-            "parts": [
-              {
-                "form": "古ノルド語 taka",
-                "meaning": "取る"
-              }
-            ],
-            "meaning": "手に取る"
-          },
-          "bridge": "元の場所から離す側と、行き先に届ける側に注目できる。"
-        },
-        {
-          "id": "c4",
-          "image": "選んで行動に移す",
-          "origin": {
-            "parts": [
-              {
-                "form": "古ノルド語 taka",
-                "meaning": "取る"
-              }
-            ],
-            "meaning": "手に取る"
-          },
-          "bridge": "手段や進路を選ぶことから、名詞で示す行為の実行にも使う。"
-        },
-        {
-          "id": "c5",
-          "image": "必要な分を占める",
-          "origin": {
-            "parts": [
-              {
-                "form": "古ノルド語 taka",
-                "meaning": "取る"
-              }
-            ],
-            "meaning": "取る"
-          },
-          "bridge": "何かをするために取られる時間、空間、労力に注目する。"
-        },
-        {
-          "id": "c6",
-          "image": "しっかりつく",
-          "origin": {
-            "parts": [
-              {
-                "form": "古ノルド語 taka",
-                "meaning": "つかむ"
-              }
-            ],
-            "meaning": "つかむ"
-          },
-          "bridge": "物が引っかかるように、効果や印象が残る。"
+          "bridge": "物を手に取れば移せる。役目なら引き受け、行動なら選んで実行する。必要な時間も、その行動が取る分と見る。"
         }
       ],
       "examples": [
@@ -116,7 +46,7 @@
           "key": "mw/1/vt/1c(1)/1",
           "fingerprint": "79ed65697c0a4949ed6385ccf95e30281c88544c85474536d801224af384f9d0",
           "core": "c1",
-          "interpretation": "相手の駒を盤上から除く",
+          "interpretation": "相手の駒を捕らえて盤から外す",
           "gloss": "駒を取る",
           "status": "verified"
         },
@@ -147,8 +77,8 @@
         {
           "key": "mw/1/vt/3a/1",
           "fingerprint": "8cbfe33602fd8e1c1885a962d34162cc705ba6a32e3e0a041f0f791415c65c41",
-          "core": "c2",
-          "interpretation": "急な体調の変化に襲われる",
+          "core": "c1",
+          "interpretation": "急に不調に身をつかまれる",
           "gloss": "具合が悪くなる",
           "status": "verified"
         },
@@ -171,7 +101,7 @@
         {
           "key": "mw/1/vt/4a/1",
           "fingerprint": "42569b8f29e1f1215df54cb74e0551ed56a95356ad5b7a5496bfad3ba9756662",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "外の空気を胸に取り込む",
           "gloss": "息を吸う",
           "status": "verified"
@@ -179,7 +109,7 @@
         {
           "key": "mw/1/vt/4b/1",
           "fingerprint": "879cf98462277dfc86809c48a9579c870c069bfa2107865e32607458743ef132",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "体いっぱいに日差しを受ける",
           "gloss": "日光を浴びる",
           "status": "verified"
@@ -187,7 +117,7 @@
         {
           "key": "mw/1/vt/4c/1",
           "fingerprint": "35bbe22615dcb257e7171cd28869ade34cd34ec1e8d38d1aa33a953ff6815ff2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "食べ物を体内に取り込む",
           "gloss": "食事をとる",
           "status": "verified"
@@ -195,7 +125,7 @@
         {
           "key": "mw/1/vt/5a/1",
           "fingerprint": "2a07bce0110d2131360ca5bc07df4ad2a34ecefc001e5fb8ee4152bfcca56f69",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "教える相手として引き受ける",
           "gloss": "生徒を受け入れる",
           "status": "verified"
@@ -204,14 +134,14 @@
           "key": "mw/1/vt/5b/1",
           "fingerprint": "1f3cc36decab88e044ff5906396c9fb0ffd52cfd77370865afd5797f7ee17e14",
           "core": "c1",
-          "interpretation": "相手と関係を持つことをぼかす古い言い方",
+          "interpretation": "相手を自分のものと見る古い表現",
           "gloss": "性的関係を持つ",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/6a/1",
           "fingerprint": "19677e602c81a46fd33fadce056b17cf6ac399d75994847d57c0eaaddac5a44d",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "置かれていた物を手にして去る",
           "gloss": "持っていく",
           "status": "verified"
@@ -227,15 +157,15 @@
         {
           "key": "mw/1/vt/7a/1",
           "fingerprint": "8b260d22258cd89dbaf7e28013cf5f5fcfde87afd76d6d0523896559545572b2",
-          "core": "c2",
-          "interpretation": "物事が新しい方向を帯びる",
+          "core": "c1",
+          "interpretation": "成り行きが新たな方向を取る",
           "gloss": "展開を見せる",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/7b(1)/1",
           "fingerprint": "56b61e0c2b85c523d1dfb218b69ec1b8df42dfd0ba1d6c3c4f21fef65850a8b1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "公の役目を引き受け始める",
           "gloss": "就任する",
           "status": "verified"
@@ -251,15 +181,15 @@
         {
           "key": "mw/1/vt/7c(1)/1",
           "fingerprint": "cfe69878d307493778d332ed9061d3e33ecbbe986472ea21b62a61fcae535846",
-          "core": "c4",
-          "interpretation": "約束を正式な言葉にする",
+          "core": "c1",
+          "interpretation": "誓いの言葉で義務を引き受ける",
           "gloss": "宣誓する",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/7c(2)/1",
           "fingerprint": "f4389ac1bf3dc0a222af0f699faf0f70eba6b0aafd24a66d7da9a66b93e5a298",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "選択肢から方針を決める",
           "gloss": "決定を下す",
           "status": "verified"
@@ -267,7 +197,7 @@
         {
           "key": "mw/1/vt/7d/1",
           "fingerprint": "bb645524d8ee8a2b563e4771873f1da98f0fb233c8017083f02ab42656a82aca",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "面倒なことを進んで引き受ける",
           "gloss": "わざわざ～する",
           "status": "verified"
@@ -275,7 +205,7 @@
         {
           "key": "mw/1/vt/7e(1)/1",
           "fingerprint": "380844b58e8fd8e31971cfcd3b56772582f86d3ea470fa9262282dfa103609c2",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "自分たちの立場を明確に選ぶ",
           "gloss": "姿勢をとる",
           "status": "verified"
@@ -283,7 +213,7 @@
         {
           "key": "mw/1/vt/7e(2)/1",
           "fingerprint": "8a232fe31b453914442fa6abee781c5a2c2a56b5d7ecb6cd4ec09bf0ffa38909",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "対立する一方の立場を選ぶ",
           "gloss": "味方する",
           "status": "verified"
@@ -299,7 +229,7 @@
         {
           "key": "mw/1/vt/7g/1",
           "fingerprint": "dc1ac4842efb444cb83aa1d5f593de8e89f0b85e62ac2d48277edb8a0e2f1eec",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "結果に対する責めを引き受ける",
           "gloss": "責任を負う",
           "status": "verified"
@@ -307,8 +237,8 @@
         {
           "key": "mw/1/vt/7h/1",
           "fingerprint": "10f1917c5b7bdb97cab1d1665707f40287b82002903434546991bb7b0b310e70",
-          "core": "c2",
-          "interpretation": "文の中で後ろに目的語を伴う",
+          "core": "c1",
+          "interpretation": "動詞が目的語を文に取り込む",
           "gloss": "目的語をとる",
           "status": "verified"
         },
@@ -339,7 +269,7 @@
         {
           "key": "mw/1/vt/10a/1",
           "fingerprint": "fd099a270b910b358cd7923923525515b7e035d6baa5660195f25c35d8dc95ec",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "道具を手にして対象に使う",
           "gloss": "赤を入れる",
           "status": "verified"
@@ -347,7 +277,7 @@
         {
           "key": "mw/1/vt/10b/1",
           "fingerprint": "8a1c2bc3e270255325285e917227ad7237e3ddb50d6afef221aa2146e129727c",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "移動の手段として選ぶ",
           "gloss": "利用する",
           "status": "verified"
@@ -355,7 +285,7 @@
         {
           "key": "mw/1/vt/10c/1",
           "fingerprint": "78e67588e8509fd0ea7d2f361cdbc427396a5d6ffed99d02cace1c76c89891c5",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "安全な場所を選んで身を隠す",
           "gloss": "避難する",
           "status": "verified"
@@ -363,7 +293,7 @@
         {
           "key": "mw/1/vt/10d/1",
           "fingerprint": "9f7289f99f1a7e180683663fbd5465f55a91e7dbb568cbf724556bbdf9101198",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "分かれ道で進路を選ぶ",
           "gloss": "曲がる",
           "status": "verified"
@@ -371,7 +301,7 @@
         {
           "key": "mw/1/vt/10e(1)/1",
           "fingerprint": "0d9f248e56f8ada8eed92ac86435aacabf981a4d2d51b48429b05e937dcf80fa",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "空いた場所を選んで腰を下ろす",
           "gloss": "着席する",
           "status": "verified"
@@ -379,16 +309,16 @@
         {
           "key": "mw/1/vt/10e(2)/1",
           "fingerprint": "796161750c10cf77fffe016bd3a53baa9465b0663529555848aae61b540e3732",
-          "core": "c5",
-          "interpretation": "置いた物が空間を使う",
+          "core": "c1",
+          "interpretation": "物がその分の場所を取る",
           "gloss": "占める",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/10e(3)/1",
           "fingerprint": "c4eb31ed448890e6dc99cba4b85f90712aec0c2a5c519c7080369b9df0991b40",
-          "core": "c5",
-          "interpretation": "行動に欠かせない力を求める",
+          "core": "c1",
+          "interpretation": "実行に必要な力を人から求める",
           "gloss": "必要とする",
           "status": "verified"
         },
@@ -411,7 +341,7 @@
         {
           "key": "mw/1/vt/11b(2)/1",
           "fingerprint": "4a16a6e58df858272a3cf9cf8f6528b49eb42b4f5e0e1a254ff8c21f1f5d39eb",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "人のために伝言を受けておく",
           "gloss": "伝言を承る",
           "status": "verified"
@@ -435,7 +365,7 @@
         {
           "key": "mw/1/vt/12/1",
           "fingerprint": "ddb13288c216889eea2f1ab1856828868ba2a1839e4e56696f54506a8edc8716",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "着信を自分が引き受ける",
           "gloss": "電話に出る",
           "status": "verified"
@@ -443,7 +373,7 @@
         {
           "key": "mw/1/vt/12a(1)/1",
           "fingerprint": "e51e14c0f63872c073d9f1f051472c21048c3e8d6b50838fbe96b59de692bb9e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "不利な条件でも同意して受け入れる",
           "gloss": "減給を受け入れる",
           "status": "verified"
@@ -451,7 +381,7 @@
         {
           "key": "mw/1/vt/12a(2)/1",
           "fingerprint": "8e1bad10e4f27f256bdbde98b746bbd72f82a93b6ecd79a65d42e998731865bb",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "負荷を受けても壊れずにいる",
           "gloss": "耐える",
           "status": "verified"
@@ -459,7 +389,7 @@
         {
           "key": "mw/1/vt/12a(3)/1",
           "fingerprint": "f3927bcaf82958c862a98d7020a4915ee5bf301bdb2f0d5b9735198d550a5ce7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "外の力をまともに受け止める",
           "gloss": "直撃を受ける",
           "status": "verified"
@@ -467,7 +397,7 @@
         {
           "key": "mw/1/vt/12b(1)/1",
           "fingerprint": "c598a7cd40dcae0315d814f8cb53dd9c4722bd1d87640230d94fe28249443445",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "人の言葉を事実として受け入れる",
           "gloss": "うのみにする",
           "status": "verified"
@@ -475,7 +405,7 @@
         {
           "key": "mw/1/vt/12b(2)/1",
           "fingerprint": "584f3aa004124c55a53f2393505f8777336d46fdd00e77894d0de841e1a17207",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "助言を自分の行動に取り入れる",
           "gloss": "忠告に従う",
           "status": "verified"
@@ -483,15 +413,15 @@
         {
           "key": "mw/1/vt/12b(3)/1",
           "fingerprint": "71e6d3022b208e812bd8cb7b81fa7629552d7b1c120381d26e8b0509cffcf75c",
-          "core": "c2",
-          "interpretation": "知らせを聞いた時の反応を問う",
+          "core": "c1",
+          "interpretation": "知らせをどう心に受け入れたか",
           "gloss": "受け止める",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/12c/1",
           "fingerprint": "2fb5586bab79da4d407146debaa5e86d591718062ccb41b10fbcc09d777cca73",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "くつろぐ時間を自分に与える",
           "gloss": "休む",
           "status": "verified"
@@ -499,7 +429,7 @@
         {
           "key": "mw/1/vt/12d/1",
           "fingerprint": "312330bfbdb7c2041b72061d5dd9eddd5609c7b694a9b101c4a8fa6e8ccb18a3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "提示された決済方法を認める",
           "gloss": "支払いを受け付ける",
           "status": "verified"
@@ -507,7 +437,7 @@
         {
           "key": "mw/1/vt/12e/1",
           "fingerprint": "f532aea0e92fdded9f7271a683f194224beb23a14a9b640cf7ab26cabfa66238",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "新たに診る人を抱える",
           "gloss": "受け入れる",
           "status": "verified"
@@ -515,7 +445,7 @@
         {
           "key": "mw/1/vt/12f/1",
           "fingerprint": "f6002985ebe1a13fa4b60b906f808563b677fb5d30df7d467ff8eb99e6953c3b",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "打たずに球を通す方を選ぶ",
           "gloss": "見送る",
           "status": "verified"
@@ -523,7 +453,7 @@
         {
           "key": "mw/1/vt/13a(1)/1",
           "fingerprint": "a26d275e8fb7ffa0cb1e7ca1a5b5026fd9513ecfe2231164a9fff9e71314251c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "船の内側に水が入り込む",
           "gloss": "浸水する",
           "status": "verified"
@@ -531,7 +461,7 @@
         {
           "key": "mw/1/vt/13a(2)/1",
           "fingerprint": "d3a2b30e0a6f9f5dc133a5e3109f9f379df9c89bce531a74ddafecbc9d819d03",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "中に人を収める余裕がある",
           "gloss": "乗せられる",
           "status": "verified"
@@ -539,7 +469,7 @@
         {
           "key": "mw/1/vt/13b/1",
           "fingerprint": "ea56ba531a2fea6222920a6e030da2a7aad19a8a631e8ed81a5ba14985273e6f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "不調を身に受ける",
           "gloss": "風邪をひく",
           "status": "verified"
@@ -547,15 +477,15 @@
         {
           "key": "mw/1/vt/13b.also/1",
           "fingerprint": "7a7373463f78de42dfa2856850ebe363c10589eac25bb54a3d509bee8b8d1284",
-          "core": "c2",
-          "interpretation": "恐怖に急に襲われる",
+          "core": "c1",
+          "interpretation": "恐怖が急に心をつかむ",
           "gloss": "おびえる",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/13c/1",
           "fingerprint": "eb2406b1f6e166f771db1927e64b5e2a474e69c1d8264f6685641ccdf5bc6f42",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "色素が繊維の中に入る",
           "gloss": "染まる",
           "status": "verified"
@@ -563,7 +493,7 @@
         {
           "key": "mw/1/vt/13c.also/1",
           "fingerprint": "2fbca17651ad54a615fe809ef02a76956ddb123305355cdec45824d74f7d8fca",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "磨いた効果が表面に出る",
           "gloss": "つやが出る",
           "status": "verified"
@@ -571,7 +501,7 @@
         {
           "key": "mw/1/vt/14a/1",
           "fingerprint": "7facabb77494dabcdaf71eafe29bb55a993094d70f29d964ad78f65ed95f9cd3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "行動を特定の意味で受け取る",
           "gloss": "～と解釈する",
           "status": "verified"
@@ -579,7 +509,7 @@
         {
           "key": "mw/1/vt/14b/1",
           "fingerprint": "5f9cd2cda84a774508c7ba6f03bc5176303c612be17e887ba5c150ca0f3feb20",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "事情から一つの前提を受け入れる",
           "gloss": "～と理解している",
           "status": "verified"
@@ -587,7 +517,7 @@
         {
           "key": "mw/1/vt/14c/1",
           "fingerprint": "292efb6bc5dda0320beafb0c1d3170a0f1c460945b91ac97d4fa0e6049f67cc5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "計算の前提として採用する",
           "gloss": "～と仮定する",
           "status": "verified"
@@ -595,15 +525,15 @@
         {
           "key": "mw/1/vt/14d/1",
           "fingerprint": "1dafb596a6d6626f3939adfbbfb70225fcdd257d5af3bf75adf019bc338b3aff",
-          "core": "c2",
-          "interpretation": "仕事を誇りのよりどころにする",
+          "core": "c1",
+          "interpretation": "自分の仕事から誇りを得る",
           "gloss": "誇りに思う",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/15a/1",
           "fingerprint": "56b5d78e0544e452dab46b927e314e653d723510e70b071936c20e7f2343db9e",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "手元の物を行き先に運ぶ",
           "gloss": "持っていく",
           "status": "verified"
@@ -611,15 +541,15 @@
         {
           "key": "mw/1/vt/15b/1",
           "fingerprint": "856261a10ccf6de06a6b118788bdf3f2d2347f8f2b55859de25cbe3ee3c7a02f",
-          "core": "c3",
-          "interpretation": "結果が人を次の段階に導く",
+          "core": "c1",
+          "interpretation": "結果が人を次の段階へ連れていく",
           "gloss": "決勝に導く",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/15c/1",
           "fingerprint": "f587098b0d6e090e17b3b80bd329c7fb6e386a11e0ed11b11a635b4a707cc7d9",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "人を誘って外に連れ出す",
           "gloss": "食事に連れていく",
           "status": "verified"
@@ -627,7 +557,7 @@
         {
           "key": "mw/1/vt/15d/1",
           "fingerprint": "9b9653dd9d9d9b22df07f7598e9c125b0586c7cd69d3edfb46b7ed04bb1ce2fc",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "人を服薬中の状態から外す",
           "gloss": "使用をやめさせる",
           "status": "verified"
@@ -635,7 +565,7 @@
         {
           "key": "mw/1/vt/16a/1",
           "fingerprint": "d8ea1d552e05e67fe9d6e7374206cd875632f58a9bea9086036dac9ba466d351",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "中から物を外へ移す",
           "gloss": "取り出す",
           "status": "verified"
@@ -643,7 +573,7 @@
         {
           "key": "mw/1/vt/16b(1)/1",
           "fingerprint": "8a34d8e6826b52f55512b4109006c39ddcd7b38004f4acedd8bcfc04853b205b",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "生きる機会を奪い去る",
           "gloss": "命を奪う",
           "status": "verified"
@@ -651,7 +581,7 @@
         {
           "key": "mw/1/vt/16b(2)/1",
           "fingerprint": "e3c3b4e373f55371ae0f5f41e75b63c3844b755d304b241887f1b0cc3a5feea2",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "死が大切な人を家族から引き離す",
           "gloss": "亡くなる",
           "status": "verified"
@@ -659,7 +589,7 @@
         {
           "key": "mw/1/vt/16c/1",
           "fingerprint": "8a64be876a0baf49f10731204bb9c113580b9e8145da59fb0cc31a0521a56f86",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "全体からある数だけ取り除く",
           "gloss": "引く",
           "status": "verified"
@@ -667,23 +597,23 @@
         {
           "key": "mw/1/vt/16d/1",
           "fingerprint": "ada75f897956df7c1793dcdc294e3bf040ad2bfb2786005edba587a469aa90bb",
-          "core": "c3",
-          "interpretation": "長年の負担が少しずつ傷を残す",
+          "core": "c1",
+          "interpretation": "負担が少しずつ力を奪う",
           "gloss": "傷みをもたらす",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/17a/1",
           "fingerprint": "2029d860c5b04b22b48c5399438dff5389fab966adea5153ba2837195b6356eb",
-          "core": "c4",
-          "interpretation": "歩くことにひと区切りを与える",
+          "core": "c1",
+          "interpretation": "ひと歩きを自分の行動に選ぶ",
           "gloss": "散歩する",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/17b/1",
           "fingerprint": "bcc73cbcfab5a8f28b417ef0641094e89178e1922b11762e36108f60e7f42562",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "予定の中に会議を受け入れる",
           "gloss": "会議に出る",
           "status": "verified"
@@ -691,7 +621,7 @@
         {
           "key": "mw/1/vt/18a/1",
           "fingerprint": "c651bf76540a65f79fa5602ba13457b0ae4478e7c15b77e1c808d51b40ac0fab",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "順に一つずつ扱う",
           "gloss": "取り上げる",
           "status": "verified"
@@ -699,7 +629,7 @@
         {
           "key": "mw/1/vt/18b/1",
           "fingerprint": "e2bc07e6dba711cd9b100f0b6fd458dcddfef0f9773bca144362bd165ed3bdda",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "複数の情報をひとまとめに考える",
           "gloss": "総合すると",
           "status": "verified"
@@ -707,7 +637,7 @@
         {
           "key": "mw/1/vt/18b.especially/1",
           "fingerprint": "354b0f34d02981fcda9b1ea8455f5b01d9a4f50b9956071cdf656e77c20ebfeb",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "説明に使う実例を選び出す",
           "gloss": "例に取る",
           "status": "verified"
@@ -715,7 +645,7 @@
         {
           "key": "mw/1/vt/18c(1)/1",
           "fingerprint": "e4a4f12497edec322041bc93ca81d39775391b5f28850cdd7e14fde36a980704",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "学ぶために講座を選ぶ",
           "gloss": "受講する",
           "status": "verified"
@@ -739,7 +669,7 @@
         {
           "key": "mw/1/vt/20/1",
           "fingerprint": "9c244ab750133e06435086bcbc715799134577b083a73d48bf82cb4455fbb372",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "移動する幅を選んで進む",
           "gloss": "～段ずつ上る",
           "status": "verified"
@@ -755,7 +685,7 @@
         {
           "key": "mw/1/vi/2/1",
           "fingerprint": "4864425a7a062b731f9b7a4e036992c1c1ed110418aaaafac775e355761c6993",
-          "core": "c6",
+          "core": "c1",
           "interpretation": "先端が物をしっかり捉える",
           "gloss": "引っかかる",
           "status": "verified"
@@ -763,7 +693,7 @@
         {
           "key": "mw/1/vi/3/1",
           "fingerprint": "eb9b48d72cd6476e4c5da60278ee68a17d164c92fdfe3e6bb23dfc0d66c6c864",
-          "core": "c6",
+          "core": "c1",
           "interpretation": "根が伸びて土に定着する",
           "gloss": "根付く",
           "status": "verified"
@@ -771,15 +701,15 @@
         {
           "key": "mw/1/vi/4a/1",
           "fingerprint": "0d875d99f1f072fb2388d8c880572faab218e4f94ca6fde24cc099ce224e41bf",
-          "core": "c3",
-          "interpretation": "人々が一斉に通りへ出る",
+          "core": "c1",
+          "interpretation": "行動の場に通りを選ぶ",
           "gloss": "街頭に繰り出す",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/5a/1",
           "fingerprint": "7d1f20aa54217eab7053de971ced5d63003441fba3230a57f2cc4ee396d698d6",
-          "core": "c6",
+          "core": "c1",
           "interpretation": "教えたことが記憶に根付く",
           "gloss": "身につく",
           "status": "verified"
@@ -787,7 +717,7 @@
         {
           "key": "mw/1/vi/5b/1",
           "fingerprint": "ea628705f18e7de0d81bca03a287b83529d257257e8f5ec5bb4410c30fb5a837",
-          "core": "c6",
+          "core": "c1",
           "interpretation": "表面に薄い膜が定着する",
           "gloss": "塗料がのる",
           "status": "verified"
@@ -795,7 +725,7 @@
         {
           "key": "mw/1/vi/6/1",
           "fingerprint": "a9632846eaba76235020f05b81493af01a18867ecb425845d998a30190f0dc33",
-          "core": "c6",
+          "core": "c1",
           "interpretation": "受け手の心をすぐにつかむ",
           "gloss": "好評を得る",
           "status": "verified"
@@ -803,7 +733,7 @@
         {
           "key": "mw/1/vi/7/1",
           "fingerprint": "f1b9309332d8c17983e1a55771b6067620479571c7de0ccc30aa7c5f6f1726ce",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "持ち味の一部を削り取る",
           "gloss": "損なう",
           "status": "verified"
@@ -811,15 +741,15 @@
         {
           "key": "mw/1/vi/8/1",
           "fingerprint": "8ae40291406172756a3b0fff4417fe840512e7ce1ffb8738ff9a715095446e85",
-          "core": "c2",
-          "interpretation": "健康から不調へ急に変わる",
+          "core": "c1",
+          "interpretation": "急に体が不調をきたす",
           "gloss": "体調を崩す",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/1/1",
           "fingerprint": "b17887ad4ab8f6ab7b1a185ab321a5d4393ea168cf72a0ac8f9099cf6f13d3b6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "自分なりの受け止め方",
           "gloss": "見解",
           "status": "verified"
@@ -827,7 +757,7 @@
         {
           "key": "mw/2/noun/1.also/1",
           "fingerprint": "c2a101c31f1fdb63d6d274e266da2777925b1dbd2c08743c7ba9d124d4a1b18f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "自分の解釈で作り直したもの",
           "gloss": "自分流のアレンジ",
           "status": "verified"
@@ -907,7 +837,7 @@
         {
           "key": "mw/2/noun/3e/1",
           "fingerprint": "3db65fbf1371ea11372c3d9647cf8dc91c377c67e5a295524e808354ae0ddd71",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一度に担当するため受け取る部分",
           "gloss": "作業一回分の原稿",
           "status": "verified"
@@ -915,7 +845,7 @@
         {
           "key": "mw/2/noun/4b/1",
           "fingerprint": "49f03be2546aafd5968fe8175ae39de00ae85f13fc0d2413ad8d730217aa8c1d",
-          "core": "c6",
+          "core": "c1",
           "interpretation": "つないだ枝が根元の木に定着すること",
           "gloss": "活着",
           "status": "verified"
@@ -923,15 +853,15 @@
         {
           "key": "mw/2/noun/5/1",
           "fingerprint": "240146cd7d22fc2aa6ef1a199723d6e7f62e9bdebfe97d8d916000db16196e2b",
-          "core": "c2",
-          "interpretation": "一度見て驚きもう一度確かめる反応",
+          "core": "c1",
+          "interpretation": "一度捉えたものを驚いて見直す",
           "gloss": "二度見",
           "status": "verified"
         },
         {
           "key": "extra/it takes A 時間 to do",
           "fingerprint": "7e66a022dcc6352ed60013de2ac26516e0e103dc6d6d802cffdfe23c084aead1",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "到達するのに一時間を使う",
           "gloss": "時間がかかる",
           "status": "verified"
@@ -939,7 +869,7 @@
         {
           "key": "extra/take A 時間",
           "fingerprint": "82e224b1babdff48f13efdf6930ba4b48c9904628a6e3dc3bb7a41cd160019d6",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "作業で自由な時間が埋まる",
           "gloss": "時間を取る",
           "status": "verified"
@@ -947,7 +877,7 @@
         {
           "key": "extra/take care of",
           "fingerprint": "5a4a99d9f86ec7a195e7c783f802f3f9f4e417032ac15aa20fe5f976ed35e98a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手を見守る役目を担う",
           "gloss": "世話をする",
           "status": "verified"
@@ -955,7 +885,7 @@
         {
           "key": "extra/take care not to",
           "fingerprint": "649878ba77673d6271c3289a5096d60defa32fb567c3b18a61e65e4efdedd69e",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "失敗しないよう注意を向ける",
           "gloss": "気をつける",
           "status": "verified"
@@ -979,7 +909,7 @@
         {
           "key": "extra/take A for B",
           "fingerprint": "4e1fc13b26dd099680aa219f6ac95faa2fa322856e2f9d91d7f36cfe9879358c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "人を別の身分だと受け取る",
           "gloss": "～だと思い込む",
           "status": "verified"
@@ -987,7 +917,7 @@
         {
           "key": "extra/take it for granted that",
           "fingerprint": "dc667604c3d2ae20160403e702ac90f930893163a64ef111bb91ff7587ae529f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "疑いのない前提として受け入れる",
           "gloss": "当然と思う",
           "status": "verified"
@@ -995,7 +925,7 @@
         {
           "key": "extra/take ... into account",
           "fingerprint": "d72b036cf95ee6bac37be828ac3e593892fc15801da406c47a86ba1353f0202b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "判断材料の中に含める",
           "gloss": "考慮に入れる",
           "status": "verified"
@@ -1003,15 +933,15 @@
         {
           "key": "extra/take place",
           "fingerprint": "a54d9c96552bf7307cd57db54020e209078f2634c112d786af5b1b990df5c7a4",
-          "core": "c4",
-          "interpretation": "予定された行事が現実になる",
+          "core": "c1",
+          "interpretation": "出来事が現実に場を占める",
           "gloss": "開催される",
           "status": "verified"
         },
         {
           "key": "extra/take part in",
           "fingerprint": "66587144813a64f29d703739e9e27ff22687a25020917ccdd0d152e9af9f57cf",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "全体の中で一つの役割を担う",
           "gloss": "参加する",
           "status": "verified"
@@ -1019,7 +949,7 @@
         {
           "key": "extra/take turns doing",
           "fingerprint": "c9a652d74a01b3034f13f1b83e73c760d7b333251692495fe64ca2b7182c17ab",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "自分の番を順に引き受ける",
           "gloss": "交代でする",
           "status": "verified"
@@ -1027,7 +957,7 @@
         {
           "key": "extra/take one's time",
           "fingerprint": "671af95424e94f6b009153ef3742fb6c6474de6c4f98a77b6e5d9a797bc93cc2",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "必要なだけ自分の時間を使う",
           "gloss": "ゆっくりする",
           "status": "verified"
@@ -1035,7 +965,7 @@
         {
           "key": "extra/take action",
           "fingerprint": "a34578bdc787ca27137128e50741a60c5dca269edd52550bd453c4c669d8108e",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "考えを実際の動きに移す",
           "gloss": "行動を起こす",
           "status": "verified"
@@ -1051,7 +981,7 @@
         {
           "key": "extra/take charge of",
           "fingerprint": "92493cef459f09f10ffbbec11f3440aee895c111b55d79c478e08192aeba23f5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "全体をまとめる責任を担う",
           "gloss": "担当する",
           "status": "verified"
@@ -1059,15 +989,15 @@
         {
           "key": "extra/take off 離陸",
           "fingerprint": "8f3eec9e041c8c9a1dedf1a4ff723432a564503002e3e0efb6ee265d1b4c1ce6",
-          "core": "c3",
-          "interpretation": "地面を離れて空へ移る",
+          "core": "c1",
+          "interpretation": "地面を離れて飛行に移る",
           "gloss": "離陸する",
           "status": "verified"
         },
         {
           "key": "extra/take off 脱ぐ",
           "fingerprint": "965157aa858c35a5b7497435267bb63bbda59af3d824f018e06270b79173fed1",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "身につけた物を体から離す",
           "gloss": "脱ぐ",
           "status": "verified"
@@ -1075,15 +1005,15 @@
         {
           "key": "extra/take off 急成長",
           "fingerprint": "0a0690382aee7c9f897ff9035145e4fd465b9e3cbc4ca9027f09e587b60e868d",
-          "core": "c3",
-          "interpretation": "勢いがついて一気に伸びる",
+          "core": "c1",
+          "interpretation": "離陸するように勢いを得る",
           "gloss": "軌道に乗る",
           "status": "verified"
         },
         {
           "key": "extra/take off 休暇",
           "fingerprint": "04ad0ed699a6686486acc7ed9f57b50f49087576a4a1fadd5b91c587dba23333",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "勤務から一日を外して自分に充てる",
           "gloss": "休みを取る",
           "status": "verified"
@@ -1091,7 +1021,7 @@
         {
           "key": "extra/take on 引き受ける",
           "fingerprint": "3fbd9804a9f2b9fedf2214d5720f3bd350a69c2dab24f4d0717e50b81c618b13",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "仕事をさらに自分で抱える",
           "gloss": "引き受ける",
           "status": "verified"
@@ -1099,7 +1029,7 @@
         {
           "key": "extra/take on 帯びる",
           "fingerprint": "b4608c8832f30f4fb4704a63b13e6a647487e6c1ef3b8eaf00351139ecbae158",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "新しい性質が加わる",
           "gloss": "帯びる",
           "status": "verified"
@@ -1115,7 +1045,7 @@
         {
           "key": "extra/take in 理解",
           "fingerprint": "b191e23c2f98c041026e546379eb224cbf5da1a50ef7385104dbf1d85962cb55",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "情報を頭の中へ取り込む",
           "gloss": "理解する",
           "status": "verified"
@@ -1123,7 +1053,7 @@
         {
           "key": "extra/take in だます",
           "fingerprint": "de77cceeb38aa6f694058bdfca84868fe98f9c83b04b5c83d3dccaa970072908",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "作り話をそのまま受け入れてしまう",
           "gloss": "だまされる",
           "status": "verified"
@@ -1131,7 +1061,7 @@
         {
           "key": "extra/take in 受け入れる",
           "fingerprint": "64be0705a2d1480d91af7940a99f85046297fed41ea49fcbc41a6360eda53cda",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "住む場所のない相手を家に迎える",
           "gloss": "保護する",
           "status": "verified"
@@ -1139,7 +1069,7 @@
         {
           "key": "extra/take up 提起",
           "fingerprint": "d0a902ca9d033a2a6e66c2338313dcdbbe232af98a99368bf1cc51c63e56aa1b",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "話し合う問題として相手に持ちかける",
           "gloss": "相談する",
           "status": "verified"
@@ -1155,7 +1085,7 @@
         {
           "key": "extra/take apart",
           "fingerprint": "e93242e8305d6fee4c8c39ad6675d8e842cf609ddc305afa4f838e1d1db4d6dc",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "部品を互いに離していく",
           "gloss": "分解する",
           "status": "verified"
@@ -1163,7 +1093,7 @@
         {
           "key": "extra/take back 撤回",
           "fingerprint": "89dea2721d409c49c090814741b6a1c8c573de1a243fac6fa2edf5ac3b263eb6",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "一度出した言葉を自分の側に戻す",
           "gloss": "撤回する",
           "status": "verified"
@@ -1179,7 +1109,7 @@
         {
           "key": "extra/take out",
           "fingerprint": "982ed1ccd03d84f5ce23d2df8de1036fd33bb7fcbad10353cbda527166ca5b29",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "貸し出しを受けて外へ持ち出す",
           "gloss": "借り出す",
           "status": "verified"
@@ -1187,15 +1117,15 @@
         {
           "key": "extra/take A out on B",
           "fingerprint": "00475355cfb628ca5d6de9b6d0f890220242a7bce934c9d401ec64286a0e1292",
-          "core": "c3",
-          "interpretation": "行き場のない怒りを人にぶつける",
+          "core": "c1",
+          "interpretation": "内に抱えた怒りを相手へ移す",
           "gloss": "八つ当たりする",
           "status": "verified"
         },
         {
           "key": "extra/take to doing",
           "fingerprint": "95b4e212152bfdfd97afadafe032e887ee0adaf68efebffa792f39959c64aa9f",
-          "core": "c6",
+          "core": "c1",
           "interpretation": "新しい行動が習慣として根付く",
           "gloss": "～するようになる",
           "status": "verified"
@@ -1203,8 +1133,8 @@
         {
           "key": "extra/take to 人",
           "fingerprint": "9cb7e09da6cb7f9c577eb87a095e7463a26e6d0a54a00ff8a953a2ddc4395f8d",
-          "core": "c6",
-          "interpretation": "初めから相手に好意を抱く",
+          "core": "c1",
+          "interpretation": "相手をすぐに心に受け入れる",
           "gloss": "すぐになつく",
           "status": "verified"
         },
@@ -1219,7 +1149,7 @@
         {
           "key": "extra/take it easy",
           "fingerprint": "ad179dac8b0a290945d56a22fe0cbd52f7adedd789499d84b98a0abef0686b1f",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "無理をしない過ごし方を選ぶ",
           "gloss": "のんびりする",
           "status": "verified"
@@ -1227,7 +1157,7 @@
         {
           "key": "extra/take shape",
           "fingerprint": "344afc757981a4f33c9989c1064633c56b77d997c835dac744c2e8368ab8fed4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "漠然とした案が具体的な姿を帯びる",
           "gloss": "形になり始める",
           "status": "verified"
@@ -1235,7 +1165,7 @@
         {
           "key": "extra/take seriously",
           "fingerprint": "3145fec72ba968d2b13d9ad4cca4db57657a4f63dd1c591603ded70a645407c2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "軽く流さず重いものとして受け止める",
           "gloss": "真剣に受け止める",
           "status": "verified"
@@ -1243,7 +1173,7 @@
         {
           "key": "extra/take A for granted",
           "status": "verified",
-          "core": "c2",
+          "core": "c1",
           "gloss": "当然と思う",
           "interpretation": "疑うことなく当然のものと受け入れる",
           "fingerprint": "963b7e1a0425473d0c0281add4a21d222e34874a832b86641bc806da60d41a65"

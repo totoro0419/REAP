@@ -23,52 +23,7 @@
             "meaning": "一歩進んで通る",
             "detail": "歩を進めて通り過ぎる（古仏語 passer）"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "基準を通る・通す",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 passus",
-                "meaning": "一歩"
-              }
-            ],
-            "meaning": "一歩進んで通る",
-            "detail": "一歩進んで通る（古仏語 passer）"
-          },
-          "bridge": "基準を通過点と見る"
-        },
-        {
-          "id": "c3",
-          "image": "次の相手へ送り渡す",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 passus",
-                "meaning": "一歩"
-              }
-            ],
-            "meaning": "一歩進んで通る",
-            "detail": "一歩進んで通る（古仏語 passer）"
-          },
-          "bridge": "手元を通って次の人へ"
-        },
-        {
-          "id": "c4",
-          "image": "通り抜ける道",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 passus",
-                "meaning": "一歩"
-              }
-            ],
-            "meaning": "人の通る道",
-            "detail": "足を運ぶ道・通路（古仏語 pas）"
-          },
-          "bridge": ""
+          "bridge": "試験なら基準が通過点。物を渡すときは手元を通って次の人へ移る。"
         }
       ],
       "examples": [
@@ -139,23 +94,23 @@
         {
           "key": "mw/1/vi/6a/1",
           "fingerprint": "2e57549cdffe23cd8fe27cdf5c1cb0a2daab462d0dabb3b21e5d5d6ebd7ef057",
-          "core": "c2",
-          "interpretation": "証拠を吟味して結論を出す",
+          "core": "c1",
+          "interpretation": "証拠の検討を経て結論に至る",
           "gloss": "判断を下す",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/6b(1)/1",
           "fingerprint": "f261016fd51e6697da632bac23a170d9ea6bd0bf928648dbd962c9482725899b",
-          "core": "c2",
-          "interpretation": "法に照らして有効かを決める",
+          "core": "c1",
+          "interpretation": "法の基準を通るかを判断する",
           "gloss": "判断する",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/6b(2)/1",
           "fingerprint": "ab37b722b380c6c2ef7a930506e658111b9bdc8cd335261f6d56e671f33401db",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "審理を経て結論が出る",
           "gloss": "判決が下る",
           "status": "verified"
@@ -163,7 +118,7 @@
         {
           "key": "mw/1/vi/7/1",
           "fingerprint": "a1825af8a37b89077d6d92946d306da9b1af962a40f01d1c2f1697512e0490a9",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "持ち主の手から次の人に移る",
           "gloss": "譲り渡される",
           "status": "verified"
@@ -179,7 +134,7 @@
         {
           "key": "mw/1/vi/8b/1",
           "fingerprint": "b080904051781544b17cd57bdaca4e5a6c4d93a53e505a6d6727e915c3810a08",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "視線が二人の間を行き交う",
           "gloss": "交わされる",
           "status": "verified"
@@ -187,15 +142,15 @@
         {
           "key": "mw/1/vi/9a/1",
           "fingerprint": "bec978860ebf9d2a6538deb52ec198ffd2f862ade4c4aa2060542c6c8bc0abe9",
-          "core": "c2",
-          "interpretation": "採択に必要な票数に達する",
+          "core": "c1",
+          "interpretation": "必要な票を得て採決を通る",
           "gloss": "可決される",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/9b/1",
           "fingerprint": "b40dd696bd2864d5228e4d09b2a3cb8b456b19cc872c680d3f271ce491bf6265",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "点検で求められる条件を満たす",
           "gloss": "検査に通る",
           "status": "verified"
@@ -203,15 +158,15 @@
         {
           "key": "mw/1/vi/10a/1",
           "fingerprint": "be9ea3013547a70483defbf224aa88307b36ad8f83f2cc0763487301d96cd06b",
-          "core": "c2",
-          "interpretation": "支払いの手段として認められる",
+          "core": "c1",
+          "interpretation": "人から人へお金として渡る",
           "gloss": "通用する",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/10b/1",
           "fingerprint": "2babf7de79d1810ede3f2b4ed0194ab21f04e18ce84f9ba820309e78068eacb1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "世間がその名に値すると認める",
           "gloss": "芸術として通る",
           "status": "verified"
@@ -219,7 +174,7 @@
         {
           "key": "mw/1/vi/10c/1",
           "fingerprint": "840d41edd2c065aa652c1e752f860b75d7e0a0ffa73626405555a69319ea6954",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "見た目だけならそうと通る",
           "gloss": "兄弟と間違われてもおかしくない",
           "status": "verified"
@@ -227,7 +182,7 @@
         {
           "key": "mw/1/vi/11b/1",
           "fingerprint": "6b14723c406b34ff3dcf8dbe34fa9ecf02be536161d4db1d0627f0ffe5c453f4",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "仲間の手に球を送る",
           "gloss": "パスする",
           "status": "verified"
@@ -236,7 +191,7 @@
           "key": "mw/1/vi/12b/1",
           "fingerprint": "ec2056bcc74d6570438173fa2f7e56f5a4dcb203e94722530ce502a382692401",
           "core": "c1",
-          "interpretation": "順番が来ても取らずに見送る",
+          "interpretation": "自分の番を次の人に回す",
           "gloss": "遠慮する",
           "status": "verified"
         },
@@ -299,15 +254,15 @@
         {
           "key": "mw/1/vt/3c/1",
           "fingerprint": "f7d64dabac44a9a9faf2f68126178a9c5f21c9dc2f50feb6cad8158515ec1dcf",
-          "core": "c2",
-          "interpretation": "試験が求める水準に達する",
+          "core": "c1",
+          "interpretation": "試験の合格ラインを越える",
           "gloss": "合格する",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/4a/1",
           "fingerprint": "22456f801368be0d56e676b3d6342cd496842798b193f022523cd7bdfa27e170",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "審議を経て承認を得る",
           "gloss": "通過する",
           "status": "verified"
@@ -315,15 +270,15 @@
         {
           "key": "mw/1/vt/4b/1",
           "fingerprint": "687598f3c5958252a794bc9b097c04decd9e1025c332867c0c0d038ddf45ec18",
-          "core": "c2",
-          "interpretation": "採決で案の成立を認める",
+          "core": "c1",
+          "interpretation": "採決で案を先に進める",
           "gloss": "可決する",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/4c/1",
           "fingerprint": "5c0fc0e62526f076a1081789f51f8067fbd1ed4d5e3d2313728841c22ae8bfa5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "基準に達したと認める",
           "gloss": "合格させる",
           "status": "verified"
@@ -347,7 +302,7 @@
         {
           "key": "mw/1/vt/6a/1",
           "fingerprint": "d8b291c4408927bb03c5656b5de30db01d3658f4dcf0093ea53f7e848fbc8a16",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "自分の言葉を保証として渡す",
           "gloss": "約束する",
           "status": "verified"
@@ -355,7 +310,7 @@
         {
           "key": "mw/1/vt/6b/1",
           "fingerprint": "fd2814dfce1e8db7ccfdbec6a384bd34a59df4df61ec77d196acf92d00740bde",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "権利を新しい人の手に移す",
           "gloss": "移転する",
           "status": "verified"
@@ -363,7 +318,7 @@
         {
           "key": "mw/1/vt/7a/1",
           "fingerprint": "0b3eeca1682c2600758116d522d5e43f2e7a19ef786e22d07fc6463c59713e22",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "支払いとして人の手に渡す",
           "gloss": "使う",
           "status": "verified"
@@ -371,7 +326,7 @@
         {
           "key": "mw/1/vt/7b(1)/1",
           "fingerprint": "98c613eb0d91875769569c7e92ad9061bbdefeb26251b70cb82111c0fe81f47c",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "手元の物を相手に届ける",
           "gloss": "取って渡す",
           "status": "verified"
@@ -379,7 +334,7 @@
         {
           "key": "mw/1/vt/7b(2)/1",
           "fingerprint": "934a8ecf20e519233bf4bc7721c7b35dec66b41bcbce2b57a5e45e952bb4a81f",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "預かった言葉を本人に届ける",
           "gloss": "伝える",
           "status": "verified"
@@ -395,7 +350,7 @@
         {
           "key": "mw/1/vt/7d/1",
           "fingerprint": "fce077fb7935fb885b893a1c87de8f58c617277254af7c28b919cc59588b4ee9",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "味方が取れるように球を送る",
           "gloss": "パスする",
           "status": "verified"
@@ -403,7 +358,7 @@
         {
           "key": "mw/1/vt/8a/1",
           "fingerprint": "e6974d540cd1bafaaf190bd9050b52a3382ab1090b3c1d5c6b81cb44acd0eb0f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "審理を経て刑を決めて告げる",
           "gloss": "刑を言い渡す",
           "status": "verified"
@@ -411,7 +366,7 @@
         {
           "key": "mw/1/vt/8b/1",
           "fingerprint": "622a6ae86ddbb999ebb898562e8f559d650eb404238a15ea2a885edb1d0400fc",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "言葉を相手に向けて放つ",
           "gloss": "ひと言述べる",
           "status": "verified"
@@ -467,7 +422,7 @@
         {
           "key": "mw/2/noun/1/1",
           "fingerprint": "5588d5c62500d84684c282b15da9de90b756a17539c4cd517f3d44a109cf6643",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "山を越えて向こう側へ抜ける道",
           "gloss": "峠",
           "status": "verified"
@@ -475,7 +430,7 @@
         {
           "key": "mw/2/noun/2/1",
           "fingerprint": "5c2ea0c9e7cc550867701c05e7be60c10417d2600872cbcb2db46ffb2fef4d8b",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "両側から迫る地形の間の道",
           "gloss": "隘路",
           "status": "verified"
@@ -484,7 +439,7 @@
           "key": "mw/3/noun/1/1",
           "fingerprint": "fc753dbb25f1fae1af92c61a175e729c26f4d136b4c100384513729547e43b7f",
           "core": "c1",
-          "interpretation": "予想が現実の出来事になる",
+          "interpretation": "予想の段階から現実へ移る",
           "gloss": "実現する",
           "status": "verified"
         },
@@ -507,15 +462,15 @@
         {
           "key": "mw/3/noun/4a/1",
           "fingerprint": "fe51175f45160940ccba26f96c199e863d2871e927968f5ab2e9ab36e40d2364",
-          "core": "c2",
-          "interpretation": "立ち入りを認める証明",
+          "core": "c1",
+          "interpretation": "入り口を通るための証明",
           "gloss": "入場証",
           "status": "verified"
         },
         {
           "key": "mw/3/noun/4b/1",
           "fingerprint": "531acd78c49d95b350c2c9a3303b1323d5f7a1a71697a469bb84f8e96682974d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "兵営を出る許可を示す書面",
           "gloss": "外出許可証",
           "status": "verified"
@@ -523,8 +478,8 @@
         {
           "key": "mw/3/noun/4c/1",
           "fingerprint": "f219218cfa206317403a3ca7e0b3f203df89a522e689f62f041865cd5e1498ab",
-          "core": "c2",
-          "interpretation": "期間内の乗車を認める券",
+          "core": "c1",
+          "interpretation": "期間中何度も改札を通れる券",
           "gloss": "定期券",
           "status": "verified"
         },
@@ -540,14 +495,14 @@
           "key": "mw/3/noun/6b/1",
           "fingerprint": "ac68751ce9be81ede87c405efb8eabeeb182b0f9438e18a533be7550a79f66f6",
           "core": "c1",
-          "interpretation": "手を相手の顔の上で動かすこと",
+          "interpretation": "相手の顔の上を手が横切る動き",
           "gloss": "手をかざす動作",
           "status": "verified"
         },
         {
           "key": "mw/3/noun/8/1",
           "fingerprint": "c51602f5aefc195a1eeaef7c6d5e8b837978ef754a42c5f78e1fa950efffdf31",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "科目の基準を満たした結果",
           "gloss": "合格",
           "status": "verified"
@@ -555,7 +510,7 @@
         {
           "key": "mw/3/noun/8.also/1",
           "fingerprint": "7469bd3ec6289058367db6ddaa995082a36a486e68a3daf8c29a43ad2c0dac10",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "合格の境目になる得点",
           "gloss": "合格点",
           "status": "verified"
@@ -579,7 +534,7 @@
         {
           "key": "mw/3/noun/10a(1)/1",
           "fingerprint": "284da9b2738b5a994c3b4ce980c6b6cebd36425603a18e17509d5610de0e3958",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "球を味方へ送り渡すプレー",
           "gloss": "パス",
           "status": "verified"
@@ -587,7 +542,7 @@
         {
           "key": "mw/3/noun/10a(2)/1",
           "fingerprint": "f3a8254cfd7e68f9956ee986009d428bbbbc963e8e6bf740a27cc29b642756f4",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "味方から送られてきた球",
           "gloss": "パスされた球",
           "status": "verified"
@@ -603,7 +558,7 @@
         {
           "key": "mw/3/noun/11/1",
           "fingerprint": "99bd7da9d2c0c32288006f6cacf8e521a6d1795a4ca1632dc2e8d0755293e4ee",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "打たずに一塁へ進める四球",
           "gloss": "四球",
           "status": "verified"
@@ -611,8 +566,8 @@
         {
           "key": "mw/3/noun/12a/1",
           "fingerprint": "2865e5e9d017c2835241852369761fa7e1ebf1160a03035b421d3db322d95508",
-          "core": "c2",
-          "interpretation": "例外として違反を見逃すこと",
+          "core": "c1",
+          "interpretation": "違反をとがめずに通すこと",
           "gloss": "おとがめなし",
           "status": "verified"
         },
@@ -636,7 +591,7 @@
           "key": "mw/3/noun/15b/1",
           "fingerprint": "6e118977e5cd762c8f0f6289bd235a8fba682c1e8103593bb2a981fcd59bb002",
           "core": "c1",
-          "interpretation": "好意を伝えようと近づく",
+          "interpretation": "相手の気を引こうと一歩踏み出す",
           "gloss": "言い寄る",
           "status": "verified"
         },
@@ -659,7 +614,7 @@
         {
           "key": "extra/pass down",
           "fingerprint": "24007dbb16f3171715aa881c8c5e6d0342abe30d63175dbe0a2d254ddc0b8ec6",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "世代を越えて下へ伝わる",
           "gloss": "受け継がれる",
           "status": "verified"
@@ -675,7 +630,7 @@
         {
           "key": "extra/pass on to",
           "fingerprint": "6ebea5a8ecde5eddd8dbae01e19fe185887dded892aeb37ffa6393fe6dd60be6",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "受け取った物をさらに先へ渡す",
           "gloss": "回す",
           "status": "verified"
