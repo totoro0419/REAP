@@ -1,0 +1,561 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:3",
+      "headword": "and",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/and",
+        "https://www.merriam-webster.com/dictionary/and"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "もう一つをつなぐ",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 and／ond",
+                "meaning": "続いて、と"
+              }
+            ],
+            "meaning": "続いて、その次に"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/conjunction/1/1",
+          "fingerprint": "cb5bd755fa6ce4981d7c3188467d52b8cdccd92a37a48f7a683e69aec42dfcd6",
+          "core": "c1",
+          "interpretation": "二人を同じ働きの担い手に並べる",
+          "gloss": "～と…の両方",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/conjunction/1/2",
+          "fingerprint": "70be21a2205b14471d74f75e4a9694a69f7078366031e55d67cbd6d90a676d7c",
+          "core": "c1",
+          "interpretation": "知りたい二つの内容を並べる",
+          "gloss": "～と…",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/conjunction/2a/1",
+          "fingerprint": "e64faedb12b21a37c4c3d933f55b4181541f5b03a06013fcc4888eec358c290e",
+          "core": "c1",
+          "interpretation": "先に起きた事に結果をつなぐ",
+          "gloss": "それで",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/conjunction/2b/1",
+          "fingerprint": "42cf18602d41e6bf5a595da51bf23f33aa8a1ceb99038589109fe6c99ba1275e",
+          "core": "c1",
+          "interpretation": "移動とその先でする行為を結ぶ",
+          "gloss": "～しに行く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/conjunction/4/1",
+          "fingerprint": "0b72747179296e99f1e8b8961d93f76760fac416cf41d8464e1003364daffe37",
+          "core": "c1",
+          "interpretation": "二つとも成り立つことを求める",
+          "gloss": "かつ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/—/1",
+          "fingerprint": "e9d83fc23df70ef87869fffc129fa17d024021f6f4c66299f81f6f9c7f728e28",
+          "core": "c1",
+          "interpretation": "両方の入力がそろって出力する",
+          "gloss": "論理積",
+          "status": "verified"
+        },
+        {
+          "key": "extra/命令文 and 結果",
+          "fingerprint": "22c2a82377d8c7231c6d1eb7f80fe45a304d8b85a41e471a6964d520a2e97b95",
+          "core": "c1",
+          "interpretation": "指示の後に実行した場合の結果を置く",
+          "gloss": "そうすれば",
+          "status": "verified"
+        },
+        {
+          "key": "extra/名詞句 and 結果",
+          "fingerprint": "11aace2f352694ab7d6e9260a5eb97a2c975db5a139f3a0db3e34b2d95e5bad8",
+          "core": "c1",
+          "interpretation": "もう一歩を条件に結果を続ける",
+          "gloss": "～したら",
+          "status": "verified"
+        },
+        {
+          "key": "extra/and yet（逆接）",
+          "fingerprint": "fe55b47e6256a03f4109db80f0ee2f99145b7d2bcafba77aa279de3f8d8a6bfc",
+          "core": "c1",
+          "interpretation": "逆の内容も同時に成り立たせる",
+          "gloss": "それなのに",
+          "status": "verified"
+        },
+        {
+          "key": "extra/and that（補足）",
+          "fingerprint": "dbe51e85fbdf2ce98faada212898fc4b85f346775480264b46fd8dbe528b5686",
+          "core": "c1",
+          "interpretation": "前の話に意外な事情を付け足す",
+          "gloss": "しかも",
+          "status": "verified"
+        },
+        {
+          "key": "extra/try and do",
+          "fingerprint": "12c57025454adfe5df06c87e15c4caf8d5c32864f17352c7850d9cc66eb86d7f",
+          "core": "c1",
+          "interpretation": "試みとその中身を一続きにする",
+          "gloss": "～してみる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/比較級 and 比較級",
+          "fingerprint": "696c001785913e0a0e1aac77c520e6328f1c9cbe050f517a20bc7e4d3012cbb0",
+          "core": "c1",
+          "interpretation": "同じ比較級を重ねて変化を進める",
+          "gloss": "ますます",
+          "status": "verified"
+        },
+        {
+          "key": "extra/反復の強調",
+          "fingerprint": "2363e8d21fb841f79fcd9592991dc2b3ac4e24d8c202180181f718c71d720fc6",
+          "core": "c1",
+          "interpretation": "同じ動作を重ね長さを際立たせる",
+          "gloss": "何度も",
+          "status": "verified"
+        },
+        {
+          "key": "extra/形容詞 and 形容詞（程度）",
+          "fingerprint": "36cdde56a69c43132a084b0376e6f1412e3ab9418b7e551f55eebafb2bd89f25",
+          "core": "c1",
+          "interpretation": "後ろの性質に心地よさを添える",
+          "gloss": "ほどよく",
+          "status": "verified"
+        },
+        {
+          "key": "extra/and so on",
+          "fingerprint": "a61152154f96d45e45a67c4e009a4a5c72a3a6cd458f1152087dc38798110aa1",
+          "core": "c1",
+          "interpretation": "同類の項目がまだ続く",
+          "gloss": "～など",
+          "status": "verified"
+        },
+        {
+          "key": "extra/文頭のAnd",
+          "fingerprint": "7d3fc8a45909999450f04bc81972d9725b7822762a52bef582dc604616956cf5",
+          "core": "c1",
+          "interpretation": "前の発言を受けて念を押す",
+          "gloss": "そして",
+          "status": "verified"
+        },
+        {
+          "key": "extra/andによる動詞の省略",
+          "fingerprint": "0196fdabab211749c6e4f2b0ef31f441ea13ce51294ada3572d84d5e40f0cf0b",
+          "core": "c1",
+          "interpretation": "共通の動詞を省いて二組を並べる",
+          "gloss": "～は…を、～は…を",
+          "status": "verified"
+        },
+        {
+          "key": "extra/andでつなぐ一つの料理",
+          "fingerprint": "898423ffa1a8638b47e7c8d9405f215d153eb59c67ce67989bd5564e0df59846",
+          "core": "c1",
+          "interpretation": "二つの材料を一つの料理名にする",
+          "gloss": "～と…のセット",
+          "status": "verified"
+        },
+        {
+          "key": "extra/数の読み方",
+          "fingerprint": "ae83fb87cf3bab3bf7c34923911c83ec266b4281517cc149ff89d3adbe5fff94",
+          "core": "c1",
+          "interpretation": "大きい位の数に端数を足す",
+          "gloss": "～と…",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:4",
+      "headword": "of",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/of",
+        "https://www.merriam-webster.com/dictionary/of"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "関係のよりどころ",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 of",
+                "meaning": "離れて"
+              }
+            ],
+            "meaning": "離れて、～から"
+          },
+          "bridge": "出どころを示す働きから、全体・持ち主・内容などにも関係を広げた。"
+        },
+        {
+          "id": "c2",
+          "image": "切り離す",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 of",
+                "meaning": "離れて"
+              }
+            ],
+            "meaning": "離れて"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c3",
+          "image": "弱いhaveの音",
+          "origin": {
+            "parts": [
+              {
+                "form": "英語 have",
+                "meaning": "完了の助動詞"
+              }
+            ],
+            "meaning": "haveの弱形と音が重なる"
+          },
+          "bridge": "should’veの音をofと書いた非標準形。"
+        },
+        {
+          "id": "c4",
+          "image": "野球の略記",
+          "origin": {
+            "parts": [
+              {
+                "form": "O",
+                "meaning": "out"
+              },
+              {
+                "form": "F",
+                "meaning": "field"
+              }
+            ],
+            "meaning": "外野・外野手"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/preposition/1/1",
+          "fingerprint": "3979e6949d8cd587b3e0cbf0670ce2e6edf21396bb03dadeea1f05d1314d702a",
+          "core": "c1",
+          "interpretation": "位置を測る起点を示す",
+          "gloss": "～から見て",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/2a/1",
+          "fingerprint": "19841b5738c635469da6d437f38cfd777ce2cf515b8e0efe981667ed6ced18d8",
+          "core": "c1",
+          "interpretation": "家系をその起源に結びつける",
+          "gloss": "～系の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/2b/1",
+          "fingerprint": "d742bfc419b5f2f9fda5be043d4d46e8aa26270834480d1f2db2f18d64afb2d2",
+          "core": "c1",
+          "interpretation": "結果を引き起こした元を示す",
+          "gloss": "～が原因で",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/2c/1",
+          "fingerprint": "fafba7c3eb0b03b7a2defa2fa3fda671e14cf381da521d73165d4587e0ca277c",
+          "core": "c1",
+          "interpretation": "作品と生みの親を結ぶ",
+          "gloss": "～作の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/2d/1",
+          "fingerprint": "836e86d3cd6c9ce7e827547a78b8ac9969312a12d02e853ceff13ba12cd03f08",
+          "core": "c1",
+          "interpretation": "行動から評価される人を示す",
+          "gloss": "～するとは",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/2e/1",
+          "fingerprint": "8749dc3495e8d64b57c7331a341d0d0f92f330ab0ca7247bc1f735b90d419be1",
+          "core": "c1",
+          "interpretation": "生き物を分布する地域に結ぶ",
+          "gloss": "～にいる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/3/1",
+          "fingerprint": "cb497a09846ab4fb52db420256cafc1f2e7e169ae6cf7a5eec0186d1388c63e2",
+          "core": "c1",
+          "interpretation": "容器を満たす中身を示す",
+          "gloss": "～一杯の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/4a/1",
+          "fingerprint": "0db963ab6edc731f64bd7e76bf8ba95f6ceb96491ede45234a225c48fa407b90",
+          "core": "c1",
+          "interpretation": "一部を取り出す元の集団を示す",
+          "gloss": "～のうち",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/4b/1",
+          "fingerprint": "9ae75fd9f0ac5e6a98fbc123e3c9370f0c7dc0aed212f5e8569a88d8e650da4d",
+          "core": "c1",
+          "interpretation": "自分の持つものから一部を出す",
+          "gloss": "～を割いて",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/5a/1",
+          "fingerprint": "de71942ed1b1829e578e8c1ed7766b50a121b3b3ee1fb35dbfd9da16a3f8d544",
+          "core": "c1",
+          "interpretation": "話の中身になる題材を示す",
+          "gloss": "～について",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/5b/1",
+          "fingerprint": "047ad0f392bd2db5796d3efddb7ebd7a153828e068ed72a282e69a0fc7170e67",
+          "core": "c1",
+          "interpretation": "どの機能に難があるかを限る",
+          "gloss": "～の点で",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/6a/1",
+          "fingerprint": "8d5df8e294fccc3cbefbbe1fd253c4ab76a1b4604f621430079f830a689a2af3",
+          "core": "c1",
+          "interpretation": "部分をそれが属する全体に結ぶ",
+          "gloss": "～の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/6b/1",
+          "fingerprint": "a82810e4fbbba7da644be9ecdcf12e6c9910accbf5575220250d36aec4d42fbd",
+          "core": "c1",
+          "interpretation": "計算の元になる数を示す",
+          "gloss": "～の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/7/1",
+          "fingerprint": "15070e15a7f9bfe5a0a10e8876c850c2008242de8cbe8556404fe8b4f20e8537",
+          "core": "c2",
+          "interpretation": "人から負担を取り去る",
+          "gloss": "～を取り除く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/8a/1",
+          "fingerprint": "ae9c154c54f069b4a74f68c50f655e33944169afdad29043ffee6e94a3f80514",
+          "core": "c1",
+          "interpretation": "一般名に具体的な名を重ねる",
+          "gloss": "～という",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/8b/1",
+          "fingerprint": "e9f55a023cbe65644b77564ea03b38c8061be941f67a01327ffdd2ad4b9f52c0",
+          "core": "c1",
+          "interpretation": "評価のたとえを実物に重ねる",
+          "gloss": "宝石のような",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/9a/1",
+          "fingerprint": "6552cc6b28f90d81a1944d332083fe4aa4a8fbc3dd9994b4339cbc9ecd40a5ee",
+          "core": "c1",
+          "interpretation": "動作を表す名詞にその対象を結ぶ",
+          "gloss": "～を…すること",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/9b/1",
+          "fingerprint": "7bfcd24fd331d4e619b26959b17f33be48ae346f108cf9da86590a3a2535e3e3",
+          "core": "c1",
+          "interpretation": "記憶に呼び戻す内容を示す",
+          "gloss": "～を",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/10/1",
+          "fingerprint": "b7e541e09e96a186b006cc91f41c203daff8aeead9bfe023149116852a2858f9",
+          "core": "c1",
+          "interpretation": "性質を備えた人とその特徴を結ぶ",
+          "gloss": "～を備えた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/11a/1",
+          "fingerprint": "71bfa122e9510327c8e93ee322f00543e54aaac67ad942bf22556a3dc5ec855b",
+          "core": "c1",
+          "interpretation": "習慣が繰り返される時間帯を示す",
+          "gloss": "夕方になると",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/11b/1",
+          "fingerprint": "acfd7c60283203e9acd217c51acbd313568057301b4df05d0ac568b265bd2052",
+          "core": "c2",
+          "interpretation": "次の時刻まで足りない分を数える",
+          "gloss": "～分前",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/auxiliary verb/—/1",
+          "fingerprint": "569fed0b7b225fa5367038cf36a651d4ca0dbba4413472a79ce3002359b3105a",
+          "core": "c3",
+          "interpretation": "助動詞の弱い音を前置詞と取り違えた",
+          "gloss": "haveの誤記",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/abbreviation/—/1",
+          "fingerprint": "c596e32f89d8b00f00a27128551b18f47f4498203e0cd8ef618912afdac63b5b",
+          "core": "c4",
+          "interpretation": "守備位置を頭文字で示す",
+          "gloss": "外野手",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be made of",
+          "fingerprint": "9e3b4066e651e0a7412d4bff8e7bced0036cea0ef2965c54841f933217d03d87",
+          "core": "c1",
+          "interpretation": "完成品を形作る素材を示す",
+          "gloss": "～でできた",
+          "status": "verified"
+        },
+        {
+          "key": "extra/consist of",
+          "fingerprint": "7ddc7256f71b438311b37c1df12d10c4fac98173ce6826ea3f50a2f31207cbe7",
+          "core": "c1",
+          "interpretation": "全体を構成する要素を挙げる",
+          "gloss": "～から成る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/deprive A of B",
+          "fingerprint": "cbb808abe56c044112c8f7895990a0cdb9c7a8c8b0a5c70670959b3e73bbb9cb",
+          "core": "c2",
+          "interpretation": "人から大切なものを奪い去る",
+          "gloss": "～を奪う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/accuse A of doing",
+          "fingerprint": "bd7316d815c0a482e6df52e93b01219a4be1c30f2adfe6917ee69404a5a4fbeb",
+          "core": "c1",
+          "interpretation": "非難の根拠となる行為を示す",
+          "gloss": "～したとして",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be proud of doing",
+          "fingerprint": "0239309f6f0fb5b2cac5593992788555227ac25129043251f8e51f94b84abfe3",
+          "core": "c1",
+          "interpretation": "誇りが生まれる理由を示す",
+          "gloss": "～を誇る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/a friend of mine",
+          "fingerprint": "8eaf4a39cec3df9418c98331b0d0d17739cb808861fa58451310b08df0dc9b76",
+          "core": "c1",
+          "interpretation": "自分の友人の中から一人を指す",
+          "gloss": "私の友人の一人",
+          "status": "verified"
+        },
+        {
+          "key": "extra/of all ...（意外性）",
+          "fingerprint": "59a6a91cf1b33dc3c2c20686da8268a3452260a46f1a25df7e61831c05ef9bad",
+          "core": "c1",
+          "interpretation": "全候補から意外な一つを強調する",
+          "gloss": "よりによって",
+          "status": "verified"
+        },
+        {
+          "key": "extra/of + 抽象名詞",
+          "fingerprint": "744683493c34658e0f228fa3754aaecedf8f287dd29b873de0f9c8a18b1a676f",
+          "core": "c1",
+          "interpretation": "抽象名詞の性質を主語に結ぶ",
+          "gloss": "～の性質がある",
+          "status": "verified"
+        },
+        {
+          "key": "extra/the idea of doing",
+          "fingerprint": "a25dfadd168eeb94a0f87388577b5b085771480aefc5562431619287c9feacbe",
+          "core": "c1",
+          "interpretation": "考えの中身を具体的に示す",
+          "gloss": "～するという",
+          "status": "verified"
+        },
+        {
+          "key": "extra/of one's own",
+          "fingerprint": "4d4dfb61fee884280e5f09c2aceb8eb5927cbb8728d62a88d1dd3db040537a36",
+          "core": "c1",
+          "interpretation": "自分に属することを強調する",
+          "gloss": "自分専用の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/some of whom",
+          "fingerprint": "4cf87cba1a1706ddac0bc6d3357eb1895dc5bcaeb7f97333b972d8649746ffec",
+          "core": "c1",
+          "interpretation": "先に挙げた人々から一部を取る",
+          "gloss": "そのうちの",
+          "status": "verified"
+        },
+        {
+          "key": "extra/all of a sudden",
+          "fingerprint": "47310594ca0c65b8bf2a9a91ed873a717dbda21c86cdd4e12401c09cc45709d1",
+          "core": "c1",
+          "interpretation": "句全体で変化の唐突さを示す",
+          "gloss": "突然",
+          "status": "verified"
+        },
+        {
+          "key": "extra/out of + 動機",
+          "fingerprint": "8fffe08b192847eba52a5993b3ec22442b57ec1bcc23a8ef44c2db4ad585eadc",
+          "core": "c1",
+          "interpretation": "行動の出どころを気持ちに求める",
+          "gloss": "～から",
+          "status": "verified"
+        },
+        {
+          "key": "extra/the fear of being done",
+          "fingerprint": "a3f94cee0cce692bf7747a282767c6e55ab762f56a0a4e706a63d86c1a55c73b",
+          "core": "c1",
+          "interpretation": "恐れを向ける出来事を示す",
+          "gloss": "～することへの",
+          "status": "verified"
+        },
+        {
+          "key": "extra/of late",
+          "fingerprint": "93998079639eeef850b186b8a79afb0108aed087416d65a3d45079d83bf40cb7",
+          "core": "c1",
+          "interpretation": "時期を今に近い範囲に限る",
+          "gloss": "最近",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

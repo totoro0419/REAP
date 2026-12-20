@@ -1,0 +1,616 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:1831",
+      "headword": "exotic",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/exotic",
+        "https://www.merriam-webster.com/dictionary/exotic"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "外から来た珍しさ",
+          "origin": {
+            "parts": [
+              {
+                "form": "ギリシャ語 exo",
+                "meaning": "外"
+              },
+              {
+                "form": "-ikos",
+                "meaning": "に属する"
+              }
+            ],
+            "meaning": "よそから来た"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "特定の呼び名",
+          "origin": {
+            "parts": [
+              {
+                "form": "ギリシャ語 exotikos",
+                "meaning": "異国の"
+              }
+            ],
+            "meaning": "異国の、珍しい"
+          },
+          "bridge": "踊りの婉曲表現や猫の品種名は、まとまりで捉える。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1/1",
+          "fingerprint": "732b85e369eb911a6486f555e9867242222f186b86a4d217cb16622ba9abf5e3",
+          "core": "c1",
+          "interpretation": "その土地の外から持ち込まれた",
+          "gloss": "外来の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "295c8c52b7289f9bf620136d0004b292912417dcd75f013214d2d5202ba3604d",
+          "core": "c1",
+          "interpretation": "なじみのないものに魅力を感じる",
+          "gloss": "物珍しい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3/1",
+          "fingerprint": "fe96d6c6c1c7a23daa94953a9965a31a0c29df07b6b0ddbfc44178e192705a89",
+          "core": "c2",
+          "interpretation": "exotic",
+          "gloss": "danceで特定の舞踊を婉曲に呼ぶ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "7e50b47ad176090de943b1e0e3d5f4dfa893940d25be08f9b34a4f7e542b4c5a",
+          "core": "c1",
+          "interpretation": "遠い土地から来た珍しい生き物",
+          "gloss": "珍しい外来動物",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "3fa7923af2f185609b353d51b35fbbb3a56b61a660d52b56c6649b82dca0e7fe",
+          "core": "c2",
+          "interpretation": "踊りをする人を指す旧来の呼称",
+          "gloss": "ストリップダンサー",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3/1",
+          "fingerprint": "f43a255d679a2fb7cf94c7fa0fd9eadbf7489980f75ee8e9d1c07743b53ec991",
+          "core": "c2",
+          "interpretation": "大文字で猫の品種を区別する名前",
+          "gloss": "エキゾチック",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1832",
+      "headword": "tame",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/tame",
+        "https://www.merriam-webster.com/dictionary/tame"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "荒さが収まる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 tam",
+                "meaning": "人に慣れた"
+              }
+            ],
+            "meaning": "飼い慣らされた"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1/1",
+          "fingerprint": "2ea597d9e17461b750390706e85db2697d938f2628eb57e04be0a96b3c51b4b3",
+          "core": "c1",
+          "interpretation": "野生の警戒心が薄れた",
+          "gloss": "人に慣れた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "0c0d16fc60994ad0a43b4b4a509fee0c7f323d109a9db2b1776a29b87f2bd21a",
+          "core": "c1",
+          "interpretation": "抵抗する気概を失った",
+          "gloss": "従順な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3/1",
+          "fingerprint": "661ce85c40a457f7a1f5b0e87a76e3b1160104a363852f4c665cc6b497a63abd",
+          "core": "c1",
+          "interpretation": "刺激まで失われてしまった",
+          "gloss": "物足りない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1a/1",
+          "fingerprint": "ad7bd831d9e79a6e065b50b4224e7720c5428f13e9ef233cfa60db9a90e43e0e",
+          "core": "c1",
+          "interpretation": "野性を抑え人に従わせる",
+          "gloss": "飼い慣らす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1b/1",
+          "fingerprint": "38687322a77128160ffd40b1eea9a5f9e5003896d7be53332dd5ae100e5fab30",
+          "core": "c1",
+          "interpretation": "荒れ地を扱える状態に変える",
+          "gloss": "開墾する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1c/1",
+          "fingerprint": "d8d405c02b25f6a07de4bde7a5d60914488f7be841aa040c8ec450ae7abaa8e5",
+          "core": "c1",
+          "interpretation": "荒れる水の勢いを管理する",
+          "gloss": "抑える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "c6cfadef08bb6c2f102cb9a240a25525d5e03acb23461ae4d7a95d8ece783b0d",
+          "core": "c1",
+          "interpretation": "かつての勢いを失わせる",
+          "gloss": "おとなしくさせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3/1",
+          "fingerprint": "5e310ad80af7f91c4d2cfd209b5eef691eb776b1965dc9b333f833ea406f225b",
+          "core": "c1",
+          "interpretation": "舌への強い刺激を弱める",
+          "gloss": "和らげる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/—/1",
+          "fingerprint": "8fe63aa1ddb0ba0aa19b730f78786de16bb9ff9109a6e9f34d0ea17406a3d86a",
+          "core": "c1",
+          "interpretation": "自ら警戒を解いていく",
+          "gloss": "人に慣れる",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1833",
+      "headword": "manifest",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/manifest",
+        "https://www.merriam-webster.com/dictionary/manifest"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "はっきり表に出る",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 manifestus",
+                "meaning": "明白な（細かな分解には異説）"
+              }
+            ],
+            "meaning": "目にも理解にも明らかな"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1/1",
+          "fingerprint": "0196db80c0fef8669cb29c77f4f57f6ba95c4f87db3003cce39786b1bdfd7715",
+          "core": "c1",
+          "interpretation": "内心が表情にくっきり出た",
+          "gloss": "明らかな",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "006aacccfb848fc3c5a3a6483ab51b07a536f4e3fab7e565fbba264c4efb1f3c",
+          "core": "c1",
+          "interpretation": "考えれば疑う余地がない",
+          "gloss": "明白な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/—/1",
+          "fingerprint": "fdd93cfc4566e58d425a1ec3c84868a0d33a00648dafa7ca497eafffee1640e1",
+          "core": "c1",
+          "interpretation": "内心の興味を態度に出す",
+          "gloss": "示す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/1/1",
+          "fingerprint": "1f29a80212232155ed1655bbeb66af8fe88f6c060a6f93cb63805ebf7895b0e4",
+          "core": "c1",
+          "interpretation": "見えない豊かさが外に現れた証拠",
+          "gloss": "表れ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/2/1",
+          "fingerprint": "74ebba9940e07a8a07e67298a8d9b1adff30f60903a0e5fff4872ef2487a97bf",
+          "core": "c1",
+          "interpretation": "主張を公に書き出したもの",
+          "gloss": "宣言書",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/3/1",
+          "fingerprint": "c8d4df7c3c41fb7c752a1385d4cf2cd3a133cdd04f9171bf69c0f5fdbdca8f88",
+          "core": "c1",
+          "interpretation": "乗っている人を明記した一覧",
+          "gloss": "乗客名簿",
+          "status": "verified"
+        },
+        {
+          "key": "extra/manifest itself as",
+          "fingerprint": "18e180ce3efb51b2058e9f5a1c9dccae04419bbde5ca6c7d4d03b11c345bf0e2",
+          "core": "c1",
+          "interpretation": "内側の問題が症状として表に出る",
+          "gloss": "現れる",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1834",
+      "headword": "dense",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/dense",
+        "https://www.merriam-webster.com/dictionary/dense"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "隙間なく詰まる",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 densus",
+                "meaning": "密集した"
+              }
+            ],
+            "meaning": "ぎっしり集まった"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "c1c68221a9bbb2d681ea7c84754e22431e490d9fb810b66320c1003435e740b0",
+          "core": "c1",
+          "interpretation": "人と人との間がほとんどない",
+          "gloss": "密集した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "277f159ccae4fb926d93d3154e9c7a42a927fee3d511902c939ead53b98f6c19",
+          "core": "c1",
+          "interpretation": "同じ体積に多くの質量が詰まる",
+          "gloss": "密度が高い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a/1",
+          "fingerprint": "79940ba3b83d621642ced31992c8ae636a8dea803ff31895bf9bd7b43005eaa6",
+          "core": "c1",
+          "interpretation": "説明が頭に通りにくい",
+          "gloss": "理解が鈍い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2b/1",
+          "fingerprint": "f00f52e1efc26d1f602c85c16b057a39111be3e15572b79cb4162f8755bf3388",
+          "core": "c1",
+          "interpretation": "理解の光も通さないほどの",
+          "gloss": "甚だしい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3/1",
+          "fingerprint": "11032ef52c60ca7aab9d8dcee88ec19fb778233cc892b2aae4023a1a8b49e446",
+          "core": "c1",
+          "interpretation": "どんな二点の間にも別の点がある",
+          "gloss": "稠密な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4/1",
+          "fingerprint": "9dd4c977fae0bf7ad839d91314cafa6e7ce021a20cb2c931ac53eb851d030466",
+          "core": "c1",
+          "interpretation": "情報が詰まり一読ではほぐせない",
+          "gloss": "難解な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5/1",
+          "fingerprint": "5b6ea75f970996fe4a58d67cad6052b0ce36a0e4cbf51d91afc639824d960354",
+          "core": "c1",
+          "interpretation": "粒子が詰まって視界を遮る",
+          "gloss": "濃い",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1835",
+      "headword": "transparent",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/transparent",
+        "https://www.merriam-webster.com/dictionary/transparent"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "向こうまで通す",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 trans-",
+                "meaning": "通り抜けて"
+              },
+              {
+                "form": "parere",
+                "meaning": "現れる"
+              }
+            ],
+            "meaning": "透けて見える"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a(1)/1",
+          "fingerprint": "a03422b9d3752821a788da8e01c50a64339368bb54595788f00f740b86c36bb7",
+          "core": "c1",
+          "interpretation": "光を通して奥の物が見える",
+          "gloss": "透明な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1a(2)/1",
+          "fingerprint": "0537e7f02acf2ec64f8e347607e93b9590deadfd75be4c70efbb0879cc09de10",
+          "core": "c1",
+          "interpretation": "特定の波を遮らず通す",
+          "gloss": "電波を通す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "299960a48e2e982912af77df3a75116564fc0de5065e19166f191fe08f9dab46",
+          "core": "c1",
+          "interpretation": "布越しでも先が見える薄さの",
+          "gloss": "透けるような",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a/1",
+          "fingerprint": "011f7c876cbc53c83ba4f32d96b21f046bc068538344a0ca9620d5867bfeecec",
+          "core": "c1",
+          "interpretation": "本心まで見えるよう隠さず話す",
+          "gloss": "率直な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2b/1",
+          "fingerprint": "872fd6a6ee21a64c2e7a79aa596f22a4a63a48fbd3a3c457943bc1f2cad0fde6",
+          "core": "c1",
+          "interpretation": "隠した意図が外から透ける",
+          "gloss": "見え見えの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2c/1",
+          "fingerprint": "1a5b2838f74971d1fd9d951b84219dd82015470eba8218fc01b4fafade37eea5",
+          "core": "c1",
+          "interpretation": "記号から意味がすぐ読み取れる",
+          "gloss": "分かりやすい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2d/1",
+          "fingerprint": "cd7a512cac393d5a9e5d05a677b951da95e4383f287bb2212194e890d336d976",
+          "core": "c1",
+          "interpretation": "決め方の内側を外から確かめられる",
+          "gloss": "透明性の高い",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1836",
+      "headword": "consistent",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/consistent",
+        "https://www.merriam-webster.com/dictionary/consistent"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "ずれずにそろう",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 con-",
+                "meaning": "共に"
+              },
+              {
+                "form": "sistere",
+                "meaning": "立たせる"
+              },
+              {
+                "form": "-ent",
+                "meaning": "している"
+              }
+            ],
+            "meaning": "しっかり立つ"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "6a1973207ab2ad93a81e819633e1970173ce9431c728a72e5356e13919a6bcf2",
+          "core": "c1",
+          "interpretation": "時間がたっても値がぶれない",
+          "gloss": "一定の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "891b0459882b4d14da43e7036cbff9c587805a20430b9316cd9469abf871d65f",
+          "core": "c1",
+          "interpretation": "異なる証拠を並べても矛盾しない",
+          "gloss": "一致する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1c/1",
+          "fingerprint": "dc8a7c16bdf3f6da9e2946245ad6299b2561fef0d9093702fd3cc68d6464a244",
+          "core": "c1",
+          "interpretation": "長い間立場がぶれない",
+          "gloss": "一貫した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1d/1",
+          "fingerprint": "66f55aba77a7c25489f680b40213a4d3d4c3352c9f25a20209a2f5b4da6c0c72",
+          "core": "c1",
+          "interpretation": "伸びる傾向が途切れない",
+          "gloss": "着実な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "9bc3d0cbb22f87227dc5cf35689e24f9fb939a9b7c8e187a4df9a5d3cf82ad9c",
+          "core": "c1",
+          "interpretation": "標本を増やすと真の値に確率収束する",
+          "gloss": "一致性のある",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be consistent in",
+          "fingerprint": "82562ba97f55c4168431b1be2192510718129ba7e64cc8d3b173b4af342f00ca",
+          "core": "c1",
+          "interpretation": "相手や場面で基準を変えない",
+          "gloss": "一貫した",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1837",
+      "headword": "coherent",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/coherent",
+        "https://www.merriam-webster.com/dictionary/coherent"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "つながって一つになる",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 co-",
+                "meaning": "共に"
+              },
+              {
+                "form": "haerere",
+                "meaning": "くっつく"
+              },
+              {
+                "form": "-ent",
+                "meaning": "している"
+              }
+            ],
+            "meaning": "くっつき合う"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "5843f4ebf3af2d185e628d154165fc5395da74b2c89ec41ae1ae51fd45300037",
+          "core": "c1",
+          "interpretation": "論点がつながり結論に至る",
+          "gloss": "筋の通った",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "1959db7ae4b873811b4c2008c6425a67da88649580e18c7248207e68efdea9aa",
+          "core": "c1",
+          "interpretation": "言葉がつながって意図が伝わる",
+          "gloss": "まとまりのある",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "cecd10e5f32f7c7faf526a2ff78fbc7922aa1321bbbf959852f3f0a96c3eba62",
+          "core": "c1",
+          "interpretation": "粒が離れず一体となった",
+          "gloss": "凝集した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2.especially/1",
+          "fingerprint": "796479276220b0f71000f82d5374b8740005817ec2c5724e878021823df6648d",
+          "core": "c1",
+          "interpretation": "各人の音が一つにまとまる",
+          "gloss": "息の合った",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3a/1",
+          "fingerprint": "816305a5ec1ebe8126a972fcdd2098d0d1ed402a86dc974d0682be7ab930e360",
+          "core": "c1",
+          "interpretation": "波どうしの位相関係が保たれる",
+          "gloss": "コヒーレントな",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3b/1",
+          "fingerprint": "dbe123bb62a28b70686c89c6567bb07ca77770433288399cb8c0cd124e1225dd",
+          "core": "c1",
+          "interpretation": "光の波の位相に安定した関係がある",
+          "gloss": "位相のそろった",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,629 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:128",
+      "headword": "become",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/become",
+        "https://www.merriam-webster.com/dictionary/become"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "ある姿に至る",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 be-",
+                "meaning": "～に、～へ"
+              },
+              {
+                "form": "cuman",
+                "meaning": "来る"
+              }
+            ],
+            "meaning": "近づく、起こる"
+          },
+          "bridge": "到達点を場所から状態へ広げる。"
+        },
+        {
+          "id": "c2",
+          "image": "その人に合う",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 becuman",
+                "meaning": "出会う、到達する"
+              }
+            ],
+            "meaning": "人のもとに来る"
+          },
+          "bridge": "人と物事の取り合わせがよいことに注目する。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vi/1a/1",
+          "fingerprint": "484293c2d90ecc2905223141535eecdd838cead58aa5e6118735449977249680",
+          "core": "c1",
+          "interpretation": "一定の姿にとどまらず変わり続ける",
+          "gloss": "生成する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1b/1",
+          "fingerprint": "61c22f0f9470a74cecf791b97e01badd03764c7b3163c1e9f510263a5b61b3e7",
+          "core": "c1",
+          "interpretation": "変化の行き先を職業で示す",
+          "gloss": "～になる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "0faec1e94a966327f27053f89c06b046bbe700ba6b3bbb5c1e4f66df992fa9a6",
+          "core": "c1",
+          "interpretation": "元と違う性質を帯びていく",
+          "gloss": "～になっていく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/—/1",
+          "fingerprint": "bf96e8836c059d4bca1bb63e847a2f5b8aefbfae5f954f47d72a6aaa7ba060ed",
+          "core": "c2",
+          "interpretation": "振る舞いが立場と釣り合う",
+          "gloss": "ふさわしい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/—.especially/1",
+          "fingerprint": "a433585dce55c3fa6bf48133ad6762338d2f939ab752e59a4d43d76f81f34f7a",
+          "core": "c2",
+          "interpretation": "服が着る人の魅力を引き立てる",
+          "gloss": "似合う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/become of",
+          "fingerprint": "80882963ebed0c4a8f951dcb858465b783ceb9079a921c17a32dbe80663c0604",
+          "core": "c1",
+          "interpretation": "その後どんな境遇に至ったかを問う",
+          "gloss": "～はどうなったか",
+          "status": "verified"
+        },
+        {
+          "key": "extra/become aware of",
+          "fingerprint": "d90f76095bad72f19216beeddb7d79dbe0710aa55f122ac6fb7243dda33d5935",
+          "core": "c1",
+          "interpretation": "気づいていない状態から意識に上る",
+          "gloss": "気づく",
+          "status": "verified"
+        },
+        {
+          "key": "extra/it becomes clear that",
+          "fingerprint": "53d7c65c867a6f0de21b455082ac9ebac0db23c8c5474026138bf32771e1e8a0",
+          "core": "c1",
+          "interpretation": "事実をはっきり見通せる段階に至る",
+          "gloss": "明らかになる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/become known as",
+          "fingerprint": "3f50488d9bd593062d8ff13e0f5cb465af25b1fe4efcf4a5a12d8ae62b935584",
+          "core": "c1",
+          "interpretation": "ある呼び名や評判が定着する",
+          "gloss": "～として知られるようになる",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:129",
+      "headword": "country",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/country",
+        "https://www.merriam-webster.com/dictionary/country"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "ひとまとまりの土地",
+          "origin": {
+            "parts": [
+              {
+                "form": "古仏語 contree",
+                "meaning": "地方、国"
+              }
+            ],
+            "meaning": "ある地方、地域"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "937017a91f9336369179a4f76b063cc5d3fb3d9ae90809fca61bdf7982c50b2c",
+          "core": "c1",
+          "interpretation": "地形が一帯に広がる",
+          "gloss": "地帯",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "fee62fc85d51dedca0d5b3cd10571ffdecd278ba5c65a49f31a1e6a4489e14a2",
+          "core": "c1",
+          "interpretation": "自分の出身と結びついた土地",
+          "gloss": "母国",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "de52b0eed95b20d32cdd6f7d2dad3936872220a4013166ba4ebb56a3f5a2fe87",
+          "core": "c1",
+          "interpretation": "国境で区切られた政治的なまとまり",
+          "gloss": "国",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "1187d37ef2c9383fd0d4696f7aa7fe06971b7430c34a0e5766cfda0b47ee2dfc",
+          "core": "c1",
+          "interpretation": "国をそこに暮らす人々として捉える",
+          "gloss": "国民全体",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3c/1",
+          "fingerprint": "c4bed7d667775065eec5656da5f41aa1eeecfc9554a27b816224b07251d94b86",
+          "core": "c1",
+          "interpretation": "国を有権者と捉えその判断を仰ぐ",
+          "gloss": "総選挙に訴える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "be76bd7855ba11ef76ffd3760e511287ff3d70d2674f1d8f73953afa5c534e9b",
+          "core": "c1",
+          "interpretation": "都市の外に広がる土地",
+          "gloss": "田舎",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5/1",
+          "fingerprint": "0ba8ee659df9fd76844b62fa6f5a1a3e3c172b97f1944409a654dfbb8f29650e",
+          "core": "c1",
+          "interpretation": "米国の農村部に育った音楽",
+          "gloss": "カントリー音楽",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1/1",
+          "fingerprint": "a083dd99b18d596e170bebceee29f4c9eed7b1448a4c47dfbd755f826b63c05a",
+          "core": "c1",
+          "interpretation": "街を離れた農村にある",
+          "gloss": "田舎の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/2a/1",
+          "fingerprint": "c862a8c2afdcf926d64d31e2d02fb30760dc91ec1042769fb6a44ee42e27b117",
+          "core": "c1",
+          "interpretation": "田園の暮らしを手本にした",
+          "gloss": "田園風の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/2a.also/1",
+          "fingerprint": "beefb05131ae41f193ecf1b5fcd4ba6d0f1546d4c1186d492e95d7d4d28c9a15",
+          "core": "c1",
+          "interpretation": "農村の素朴さを感じさせる",
+          "gloss": "素朴な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/2b/1",
+          "fingerprint": "ececdd794b09e74111dad75133b35c4e865628faa0d2f60503487bfb8c1e2840",
+          "core": "c1",
+          "interpretation": "農村に伝わる製法で仕上げた",
+          "gloss": "田舎風の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/3/1",
+          "fingerprint": "3f895d9779ae291cc972f7a3de8876a7a68ee1df85a65fa573d397cfe5493f57",
+          "core": "c1",
+          "interpretation": "農村発祥の音楽様式に属する",
+          "gloss": "カントリーの",
+          "status": "verified"
+        },
+        {
+          "key": "extra/across the country",
+          "fingerprint": "574ed8bf6430e94c0af24b235a3b2adcf37c541a5b6d52ad2a927b273044afc1",
+          "core": "c1",
+          "interpretation": "一国の端から端までを範囲にする",
+          "gloss": "全国",
+          "status": "verified"
+        },
+        {
+          "key": "extra/country of origin",
+          "fingerprint": "11d0861c42c59e74022cb59643bb41381b0e4ae6ce9ee7b4882125b257ae499d",
+          "core": "c1",
+          "interpretation": "産物がもともと生まれた国",
+          "gloss": "原産国",
+          "status": "verified"
+        },
+        {
+          "key": "extra/from country to country",
+          "fingerprint": "723539b2adfbf61666c17efc420bbb5f9ae281a25fd728cfd82b85ce6f0dec4d",
+          "core": "c1",
+          "interpretation": "一国ずつ別の単位で比べる",
+          "gloss": "国ごとに",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:130",
+      "headword": "old",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/old",
+        "https://www.merriam-webster.com/dictionary/old"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "時間をさかのぼる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 eald",
+                "meaning": "古い、年を取った"
+              }
+            ],
+            "meaning": "古くからある、年を重ねた"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "親しみを添える",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 eald",
+                "meaning": "長く続く"
+              }
+            ],
+            "meaning": "長い付き合いのある"
+          },
+          "bridge": "長年なじんだ感じから、親しみや軽い評価を添える使い方へ。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "f3d27cc60af1dc11f48b7d18b4de0e952c04f8d23d404f5d6465a690ed2420bc",
+          "core": "c1",
+          "interpretation": "始まりが比べる物よりさらに昔の",
+          "gloss": "より古い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "d1589ccb05582d1b7e6466d7ccdacf4b5b9ad7b95ea99dbdd25a3cab900d2f6c",
+          "core": "c1",
+          "interpretation": "ずっと前に負った",
+          "gloss": "古傷の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1c/1",
+          "fingerprint": "e96751845ac019c385a5285fba485d91f1c727286881eed46acaa801a231aa06",
+          "core": "c1",
+          "interpretation": "付き合いが昔までさかのぼる",
+          "gloss": "昔からの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a/1",
+          "fingerprint": "f019b4b011ad0c7f309eeadeafbdac2339adf45d0b7b7c8fa169f16f9a07add7",
+          "core": "c1",
+          "interpretation": "今の物に替える前に使っていた",
+          "gloss": "以前の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2b/1",
+          "fingerprint": "854655bf89e9264fc0d2fcf286b6b5960d26b4f5ddc5fc9a13793c0315041d41",
+          "core": "c1",
+          "interpretation": "言語の歴史を初期までさかのぼった",
+          "gloss": "古英語の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3/1",
+          "fingerprint": "1d4c5db13c8d3ac0f85c450378f99b74aa28b354a1f2ea2db0496cb91484260d",
+          "core": "c1",
+          "interpretation": "造られてからの経過年数を測る",
+          "gloss": "築～年",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4/1",
+          "fingerprint": "566874b8100791c9cc088767c9a29dc9570d338456e274abfd28b735700b53d3",
+          "core": "c1",
+          "interpretation": "過去の時点を記録している",
+          "gloss": "昔の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5a/1",
+          "fingerprint": "d01552458bd1d8be1e2e8a017110dfad141eef405b508bf466b96ad5752ddedd",
+          "core": "c1",
+          "interpretation": "生まれてから長い年月を経た",
+          "gloss": "高齢の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5b/1",
+          "fingerprint": "ffa96a8ff72c1524d7e4bd8424a3004086e90b926cdea4c79e525dc1c064f72c",
+          "core": "c1",
+          "interpretation": "長い年月を経たように見える",
+          "gloss": "老けた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/6/1",
+          "fingerprint": "fa095f04020ff0fa784b12d62b2f0465a099393a42853852c438014c08217916",
+          "core": "c1",
+          "interpretation": "経験を長く積んで慣れている",
+          "gloss": "ベテラン",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/7/1",
+          "fingerprint": "cd1f910f13f4d242cea1f5b5b2c00ad871725c3e21289a3b41ad4ad0ea879893",
+          "core": "c1",
+          "interpretation": "かつて自分が通っていた",
+          "gloss": "母校の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/8a/1",
+          "fingerprint": "1868ccd52cc11e5a684ab3ffafea7e3573d4027bd6bd48b096c1e3a35ff28773",
+          "core": "c1",
+          "interpretation": "長い使用で傷みが進んだ",
+          "gloss": "古びた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/8b/1",
+          "fingerprint": "09f431594b8d61ff98ad2e7b36a58fb90157b5ad609ab62a7da9e62e03c51d46",
+          "core": "c1",
+          "interpretation": "役目を終えた過去の号の",
+          "gloss": "古新聞の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/8c/1",
+          "fingerprint": "2de24b37920a0ac260939d8a8fe8936f0977e4d6349d27ed0f701c8f7e255317",
+          "core": "c1",
+          "interpretation": "時間がたって色あせたような",
+          "gloss": "くすんだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/8d/1",
+          "fingerprint": "c131318df6a10e28be1e056eea233510d114c36a978fcad08021a8ef3655718a",
+          "core": "c1",
+          "interpretation": "繰り返しで新鮮さがなくなる",
+          "gloss": "飽きられる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/9a/1",
+          "fingerprint": "a65d5111a7836d74918850c61ff2c789c1d5d574427e425fc0c38c8f7213f6bb",
+          "core": "c1",
+          "interpretation": "以前から続けてきた",
+          "gloss": "いつもの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/9b/1",
+          "fingerprint": "e4cf8e1e1700d4c7946e8fcba907e030a79b63e4ed0bc10e73f53c874a0c841c",
+          "core": "c2",
+          "interpretation": "形容詞に感情を乗せて強める",
+          "gloss": "実に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/9c/1",
+          "fingerprint": "e312a00759e1540a66a3ce1eed3fbf5a2feff0efbb50ef63aa241d38c9722e66",
+          "core": "c2",
+          "interpretation": "軽い悪口に愛着をにじませる",
+          "gloss": "かわいい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "7572c95abd1a9895641a2153bf569bff0bbbbeb521138497017bb5efbbab20ac",
+          "core": "c1",
+          "interpretation": "生後の年数で人をひとまとめにする",
+          "gloss": "～歳児",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "340f36faf83df883cf28e148f49f4d235236771622628a4851b957bf4c45a02d",
+          "core": "c1",
+          "interpretation": "今から遠くさかのぼった時代の",
+          "gloss": "昔の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/how old",
+          "fingerprint": "74df025e8d51e2a79b6f10241d69a28afefdaf0b7f04d6645a17d6249e738ad1",
+          "core": "c1",
+          "interpretation": "生まれてからの年数を尋ねる",
+          "gloss": "何歳",
+          "status": "verified"
+        },
+        {
+          "key": "extra/number + years older than",
+          "fingerprint": "827a4e820c57c32a0c8e445beedd66878e7a001f7d2025dd42489b96ebccdcaa",
+          "core": "c1",
+          "interpretation": "生まれた時点がその分早い",
+          "gloss": "年上の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/old enough to",
+          "fingerprint": "081e0d05385904e77d25f1f948ee7abb265d2e932abe87873623f50454797651",
+          "core": "c1",
+          "interpretation": "必要な年齢に達している",
+          "gloss": "十分な年齢の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/too old to",
+          "fingerprint": "6cf2e120361a36f510d52f905917549e215fb3a7635c24a452c1ad72fc31ebd8",
+          "core": "c1",
+          "interpretation": "始めるには年齢が高すぎる",
+          "gloss": "年を取りすぎた",
+          "status": "verified"
+        },
+        {
+          "key": "extra/young and old",
+          "fingerprint": "08de368cd6f720e8c2ed8083482e57bc6a2791f80d2f9b97f16470fc5a3591a1",
+          "core": "c1",
+          "interpretation": "長く生きた人々を一括して指す",
+          "gloss": "年配の人",
+          "status": "verified"
+        },
+        {
+          "key": "extra/any old",
+          "fingerprint": "1729d3293141e03024cd4e43c9352b1098e8f6d780064390fd91e13a7adeb6f3",
+          "core": "c2",
+          "interpretation": "どれでも大差ないと軽く扱う",
+          "gloss": "そこらの",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:131",
+      "headword": "each",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/each",
+        "https://www.merriam-webster.com/dictionary/each"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "一つずつ漏れなく",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 a",
+                "meaning": "いつも"
+              },
+              {
+                "form": "gelic",
+                "meaning": "同じように"
+              }
+            ],
+            "meaning": "どれも等しく"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/—/1",
+          "fingerprint": "da8cb5976c830142916bcc678dc0045b0df1a22012987882f25ae22569616390",
+          "core": "c1",
+          "interpretation": "席を一つずつ見て例外を作らない",
+          "gloss": "各～",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/pronoun/—/1",
+          "fingerprint": "c350806fb85fa7c22a68015854ab7f880adf1dd8a62c2b123f4d5fa1baf715b2",
+          "core": "c1",
+          "interpretation": "二つを別々に取り上げる",
+          "gloss": "それぞれ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/—/1",
+          "fingerprint": "4e5543218262b3ecb5fdb227750faf0f9e638c63f234f029f1fb68c0cbccc031",
+          "core": "c1",
+          "interpretation": "全体の額を一人単位で示す",
+          "gloss": "一人につき",
+          "status": "verified"
+        },
+        {
+          "key": "extra/each of + plural",
+          "fingerprint": "837a7510b131bafbbd5d2579e8958e77dc00c07c995b3f989bc5bb57185b4b3f",
+          "core": "c1",
+          "interpretation": "集まりの中から一つずつ取り出す",
+          "gloss": "一つ一つ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/plural subject + each",
+          "fingerprint": "4a56aeba24f2b9a6fc21522d76c019fd869c4e7edae1b4520c61f2dac1aec8fe",
+          "core": "c1",
+          "interpretation": "複数の人に一つずつ行き渡る",
+          "gloss": "それぞれ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/each other",
+          "fingerprint": "9178c2f9784ea68b2e71576bcf0bab256e8e3b222c3c9f1eeee9d4047ade53f3",
+          "core": "c1",
+          "interpretation": "一方ずつがもう一方に向き合う",
+          "gloss": "互いに",
+          "status": "verified"
+        },
+        {
+          "key": "extra/each other's",
+          "fingerprint": "dd46d0c5ddf635c1435ff2ec13a572e4d00e0a57966d0df242ef6c4c34f7c96c",
+          "core": "c1",
+          "interpretation": "相手のものを双方から見合う",
+          "gloss": "お互いの",
+          "status": "verified"
+        },
+        {
+          "key": "extra/each time",
+          "fingerprint": "e9e960262fdaa8fe0dbd9d5883537eedc06c5327029eeabc3a7ecb1b70281dae",
+          "core": "c1",
+          "interpretation": "起こる一回一回を拾う",
+          "gloss": "～するたびに",
+          "status": "verified"
+        },
+        {
+          "key": "extra/each and every",
+          "fingerprint": "1291abe81c590824695b90e6533a7a05c97aa43c5aed6fb48f388fbc9004a627",
+          "core": "c1",
+          "interpretation": "一人ずつと全員を重ねて強調する",
+          "gloss": "一人残らず",
+          "status": "verified"
+        },
+        {
+          "key": "extra/each ... own",
+          "fingerprint": "978cc3d578a0e9719c360e4905eeb2ab60be33aaddcfae03c9d093cf03315bdd",
+          "core": "c1",
+          "interpretation": "集団の中で個々の違いを保つ",
+          "gloss": "生徒一人一人",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

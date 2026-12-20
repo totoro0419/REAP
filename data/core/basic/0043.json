@@ -1,0 +1,826 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:43",
+      "headword": "who",
+      "status": "verified",
+      "sources": [
+        "https://www.who.int/about/frequently-asked-questions",
+        "https://www.etymonline.com/word/who",
+        "https://www.merriam-webster.com/dictionary/who"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "人を指す空所",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 hwa",
+                "meaning": "誰、ある人"
+              }
+            ],
+            "meaning": "どの人か"
+          },
+          "bridge": "答えを求めれば疑問、前の名詞から人を受ければ関係詞。"
+        },
+        {
+          "id": "c2",
+          "image": "世界保健機関",
+          "origin": {
+            "parts": [
+              {
+                "form": "World",
+                "meaning": "世界"
+              },
+              {
+                "form": "Health",
+                "meaning": "保健"
+              },
+              {
+                "form": "Organization",
+                "meaning": "機関"
+              }
+            ],
+            "meaning": "英語名の頭文字"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/pronoun/1/1",
+          "fingerprint": "059604239022fabe2d50ccf6cbcdcbd0e57dd463f0fed2eeeae37a278f0752e1",
+          "core": "c1",
+          "interpretation": "行為をした人をたずねる",
+          "gloss": "誰が",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/pronoun/1/2",
+          "fingerprint": "024c7c6f9c09a04740ec7c365b120c91953aa5c81b6100c6e8aec4ad8049726c",
+          "core": "c1",
+          "interpretation": "行為の相手をたずねる",
+          "gloss": "誰を",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/pronoun/1/3",
+          "fingerprint": "a5eba6038b623e411a6d513ac4d984ac3a9d7930865f661e610fda7770d25d99",
+          "core": "c1",
+          "interpretation": "toの向かう話し相手をたずねる",
+          "gloss": "誰と",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/pronoun/2/1",
+          "fingerprint": "3e013415a4b864db07f5d1d41bc446f9fa96a245993d085a98645de99c91aee6",
+          "core": "c1",
+          "interpretation": "好みに当てはまる人を特定せず指す",
+          "gloss": "好きな人を誰でも",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/pronoun/3/1",
+          "fingerprint": "88457e92d5373f073151c7451103e2cc5a37fbb5014388b6c8218461946442b0",
+          "core": "c1",
+          "interpretation": "後ろの行為をした人に絞る",
+          "gloss": "～した人",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/pronoun/3/2",
+          "fingerprint": "e455a5a926f3c5466fb6689d923e68bf3574ca969f17d8882243c9f666f04bd3",
+          "core": "c1",
+          "interpretation": "自分が会った相手に絞る",
+          "gloss": "～に会った",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/pronoun/3/3",
+          "fingerprint": "6ee12b5e011bc3fa8eaad12f564a4c799e7505318e7e47e0bd6553079afc242d",
+          "core": "c1",
+          "interpretation": "話しかけた先の人に絞る",
+          "gloss": "～と話した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/pronoun/3/4",
+          "fingerprint": "87e69a7314cd42bcd0d49a14e457fd4ab34b16d2bdb7bd242abe327ba0d2e8f1",
+          "core": "c1",
+          "interpretation": "人のように親しむ動物を受ける",
+          "gloss": "その犬は",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/abbreviation/—/1",
+          "fingerprint": "492818fd8b0a47641743ef7f94eafba2f4e927423701c77cb294b141dc6247b7",
+          "core": "c2",
+          "interpretation": "組織名の三語を頭文字でまとめる",
+          "gloss": "世界保健機関",
+          "status": "verified"
+        },
+        {
+          "key": "extra/間接疑問",
+          "fingerprint": "8bb2e2a5230f4013e1ed062ec481eeb2c02a7a73b53c70e3049c72b13a2a6de3",
+          "core": "c1",
+          "interpretation": "知りたい人物を文の中で問う",
+          "gloss": "誰が～か",
+          "status": "verified"
+        },
+        {
+          "key": "extra/who do you think",
+          "fingerprint": "4f09d42038d87bc2298fa24057e2cb45a6f1b3d59fda0948645648c67b7b4eab",
+          "core": "c1",
+          "interpretation": "予想の中で勝つ人をたずねる",
+          "gloss": "誰が",
+          "status": "verified"
+        },
+        {
+          "key": "extra/連鎖関係節",
+          "fingerprint": "b82b5ab8ee4816a884060b36d656ca36de2db3ea71d36af034d51d813056da42",
+          "core": "c1",
+          "interpretation": "話者の予想の中で活躍する人を指す",
+          "gloss": "～すると思う人",
+          "status": "verified"
+        },
+        {
+          "key": "extra/非制限用法",
+          "fingerprint": "22751ab1bccfcdf800000e3ad3de22726d6767c40d347054eae0dae1f255c92e",
+          "core": "c1",
+          "interpretation": "すでに特定した人に情報を足す",
+          "gloss": "その人は",
+          "status": "verified"
+        },
+        {
+          "key": "extra/those who",
+          "fingerprint": "c40d3c4fb7989df6a0a506411738db78a9fb69306131bb3d0759b1c7815f3dbf",
+          "core": "c1",
+          "interpretation": "thoseのうち条件を満たす人を選ぶ",
+          "gloss": "～する人たち",
+          "status": "verified"
+        },
+        {
+          "key": "extra/who else",
+          "fingerprint": "775787caf62380cefa3e060dda94871d8246a6c53004c3b624ac3fe72879a839",
+          "core": "c1",
+          "interpretation": "既知の人以外に範囲を広げて問う",
+          "gloss": "ほかに誰が",
+          "status": "verified"
+        },
+        {
+          "key": "extra/whoeverに相当する no matter who",
+          "fingerprint": "797661c8a3f338cb97e6ff50b6ac7466be5e48cfd7fa4f8f7de9e08187393df2",
+          "core": "c1",
+          "interpretation": "人が誰に変わっても結果は同じ",
+          "gloss": "誰が～しても",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:44",
+      "headword": "like",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/like",
+        "https://www.etymonline.com/word/liking",
+        "https://www.merriam-webster.com/dictionary/like"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "好みに合う",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 lician",
+                "meaning": "喜ばせる"
+              }
+            ],
+            "meaning": "人の気に入る"
+          },
+          "bridge": "古くは物が人を喜ばせた。今は好む人を主語にする。"
+        },
+        {
+          "id": "c2",
+          "image": "似た性質を持つ",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 gelic",
+                "meaning": "似ている"
+              }
+            ],
+            "meaning": "同じような姿をした"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c3",
+          "image": "こんな感じで",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 gelic",
+                "meaning": "似ている"
+              }
+            ],
+            "meaning": "似ている"
+          },
+          "bridge": "話し言葉では、印象や発言をおおよその形で示す。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "092f272cf3a05ec6a5c2d3580b35e476a862c8f1e7fba2c87fc93cfcbeaff17a",
+          "core": "c1",
+          "interpretation": "すること自体が心地よい",
+          "gloss": "～するのが好きだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "af77e4ad7f5fbfceedf439299b7cf02b6cde52d7f054a609d6ea323290fc35b3",
+          "core": "c1",
+          "interpretation": "どの程度好みに合うかを聞く",
+          "gloss": "～はどう",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "f5454d8ce2e7651da98855d231175cba8b6d3d0596b6147d5d30004bff7b0c02",
+          "core": "c1",
+          "interpretation": "好みに合う物を控えめに求める",
+          "gloss": "～が欲しい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "4ff2948e3245be8f321d15e3e31b82a50efa066be25066efc1ee0f2d9157eda9",
+          "core": "c1",
+          "interpretation": "植物の育ちに都合がよい",
+          "gloss": "好む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4/1",
+          "fingerprint": "c616b7296972fd07df2a7b45b840af7f3ec8f9c47122af8eea56acb2fc29934b",
+          "core": "c1",
+          "interpretation": "好意をボタンで伝える",
+          "gloss": "いいねを押す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "75e0da72943687020ee55457b32663eb35b71a4a6f164a316920c3eddf75358e",
+          "core": "c1",
+          "interpretation": "自分の好みで選ぶ",
+          "gloss": "好きなように",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "8e5de4499d84b94f972fa2a79f2c0e22dc8778d8c6b7166ebcb714ab591b2004",
+          "core": "c1",
+          "interpretation": "嫌いなものと対になる好み",
+          "gloss": "好きなもの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "baaada1a36a165c175ed569bc8d903b1ce7b2a116f3f376417f7238307258c65",
+          "core": "c1",
+          "interpretation": "自分が楽しむ対象",
+          "gloss": "好きなもの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3/1",
+          "fingerprint": "dc575e1f7a082563fe961592556ca3f39542429236f64749dc2578ca7b520219",
+          "core": "c1",
+          "interpretation": "好意が記録された一回分",
+          "gloss": "いいね",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/1a/1",
+          "fingerprint": "f55200a82ded7e17d1beadb45d784eddcc0f0c68084c22ef111c96c60f72925f",
+          "core": "c2",
+          "interpretation": "大きさの点で共通している",
+          "gloss": "同じような",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/1b/1",
+          "fingerprint": "305eb6143fe82994a982348b3f9dda441649c26f4ed89d32bd95caa2b3eabf7d",
+          "core": "c2",
+          "interpretation": "描かれた姿が実物に近い",
+          "gloss": "似ている",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/2/1",
+          "fingerprint": "f74dd9617adb658fd77443f55c4cc900d453df954942ce0022dbc226bea9b875",
+          "core": "c2",
+          "interpretation": "ある事態にかなり近づいている",
+          "gloss": "～しそうだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/preposition/1a/1",
+          "fingerprint": "dd09d9e74508f3a364cd998d59a69b408bc2b2d285d350cf63bfecc9992b9a93",
+          "core": "c2",
+          "interpretation": "見える形を別の物に重ねる",
+          "gloss": "～のように見える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/preposition/1b/1",
+          "fingerprint": "6244d9d336e15e67983b3fcd42c4b609de9e47db02905b895303f3b0a3e05aa1",
+          "core": "c2",
+          "interpretation": "行動がその人の普段の姿と重なる",
+          "gloss": "～らしい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/preposition/1c/1",
+          "fingerprint": "07169c3c0155a49229884a153be94aebe4398237395c5e69e8fb01d110e1757d",
+          "core": "c2",
+          "interpretation": "示した額に近い見積もり",
+          "gloss": "およそ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/preposition/2/1",
+          "fingerprint": "0d6b5353fa4269901abac2e98b5d4761dbaa6a876476225615b8280ee9c337b7",
+          "core": "c2",
+          "interpretation": "技量が手本となる人に近い",
+          "gloss": "～並みに",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/preposition/3/1",
+          "fingerprint": "34e33c0786eeaa64ba244ef5504d904c27599eb2a097c7d013dc8dc7a5437362",
+          "core": "c2",
+          "interpretation": "今の空模様が雪の兆しと重なる",
+          "gloss": "～になりそうだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/preposition/4/1",
+          "fingerprint": "e9972caa650dbeea61c45260b8bec2b88ad019da39e40a11c50ff4485e1d5f1d",
+          "core": "c2",
+          "interpretation": "同じ種類の代表例を挙げる",
+          "gloss": "～のような",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/preposition/5/1",
+          "fingerprint": "666df7a9b441adc334223707239b3e4788ee7582f370f7d177cacae33f018370",
+          "core": "c2",
+          "interpretation": "like",
+          "gloss": "anythingで程度の激しさを強調する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/noun/1a/1",
+          "fingerprint": "026ac2b50f08f627e6ddf29dbb1a0843ac102c6a59446ac7fcb9bbbe5302d7ec",
+          "core": "c2",
+          "interpretation": "比べられるほど似たもの",
+          "gloss": "～に匹敵するもの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/noun/1b/1",
+          "fingerprint": "80ea1eec315dbcf324e5504b0e921b6d7b8a958323574143baa5093a04f33768",
+          "core": "c2",
+          "interpretation": "自分と同じ部類に入る人たち",
+          "gloss": "同類",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/noun/2/1",
+          "fingerprint": "fb7239b8b083fc8ddae100d81c832236f4140bd561ee3c0e68d48898048f092b",
+          "core": "c2",
+          "interpretation": "共通点のあるもの同士を指す",
+          "gloss": "類",
+          "status": "verified"
+        },
+        {
+          "key": "mw/6/adverb/2/1",
+          "fingerprint": "0347ac51c95262753fcab02b966bba37330ebabb959b6e4a417b332955ec6f99",
+          "core": "c2",
+          "interpretation": "起こっても不思議ではないと見込む",
+          "gloss": "たぶん",
+          "status": "verified"
+        },
+        {
+          "key": "mw/6/adverb/3a/1",
+          "fingerprint": "9f67f0cdaa854be8ba02db44fd2dcbd2728483e5133dd5f4ba954cb83363421c",
+          "core": "c3",
+          "interpretation": "見た印象を言い切らずに添える",
+          "gloss": "～みたいに",
+          "status": "verified"
+        },
+        {
+          "key": "mw/6/adverb/3b/1",
+          "fingerprint": "cfc1c959145ee42cc2abb3bd2ca13c80a2d73cd7148eeadaa7b8abf5c3a39a62",
+          "core": "c3",
+          "interpretation": "強い実感に合う言葉を探す",
+          "gloss": "もう",
+          "status": "verified"
+        },
+        {
+          "key": "mw/6/adverb/3b/2",
+          "fingerprint": "1e8e3ade5f7bb9a57511567141df12b55a2b287eaf5f2fb29a7d8e809495e708",
+          "core": "c3",
+          "interpretation": "言いにくい話の前に間を置く",
+          "gloss": "あの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/6/adverb/4/1",
+          "fingerprint": "c6ec6bec2320ed0c46742097c67cfdd83e16b114bb8996dfe11a69d507e0bfa2",
+          "core": "c3",
+          "interpretation": "数を大まかな印象で伝える",
+          "gloss": "～くらい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/7/conjunction/1a/1",
+          "fingerprint": "00fef4a1fc32b73022b8017a88a8c2702ceb6017666d0102c134c6ead74815e2",
+          "core": "c2",
+          "interpretation": "目に入る様子から事態を推し量る",
+          "gloss": "～みたいだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/7/conjunction/1b/1",
+          "fingerprint": "293c4c2236546d0174e9fdae7f9393cb9c1122216043da051b034371a80e0bdd",
+          "core": "c2",
+          "interpretation": "普通ではないほどの勢いにたとえる",
+          "gloss": "必死で",
+          "status": "verified"
+        },
+        {
+          "key": "mw/7/conjunction/2/1",
+          "fingerprint": "efe3bd4951c0e2f75bb0289f856031e52045095206d84103fdb51ceb73207ea5",
+          "core": "c2",
+          "interpretation": "動作の仕方を別の人と比べる",
+          "gloss": "～のように",
+          "status": "verified"
+        },
+        {
+          "key": "mw/7/conjunction/3a/1",
+          "fingerprint": "c0a90afe71e95d7448e86e6e29315ef005f9683e645b416b846d2438b07cb50f",
+          "core": "c2",
+          "interpretation": "示されたやり方に合わせる",
+          "gloss": "～のとおりに",
+          "status": "verified"
+        },
+        {
+          "key": "mw/7/conjunction/3b/1",
+          "fingerprint": "f0b1bf41182f0a2bf4d235657d33d25559b1bc8e66be9cf326b898a020294d5c",
+          "core": "c3",
+          "interpretation": "そのときの反応をせりふで再現する",
+          "gloss": "～って言う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/7/conjunction/3b/2",
+          "fingerprint": "c5ba0375474de693d6c815897b1da000ba54404db4baef9b7567d002db8e57ea",
+          "core": "c3",
+          "interpretation": "頭に浮かんだ疑問をそのまま示す",
+          "gloss": "～って感じだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/7/conjunction/4/1",
+          "fingerprint": "645f22544c7eb1cbab0abf2a21b7e61a597870cbed0665f2d4c3e7ea78ba97ac",
+          "core": "c2",
+          "interpretation": "似た状況を一例として挙げる",
+          "gloss": "例えば～のとき",
+          "status": "verified"
+        },
+        {
+          "key": "mw/9/adjective combining form/—/1",
+          "fingerprint": "c7f7645279d89dc9d034d8261711661a37afb2c901dbe7653c1be8ff7f25e82c",
+          "core": "c2",
+          "interpretation": "語尾につき材質に似た性質を添える",
+          "gloss": "～のような",
+          "status": "verified"
+        },
+        {
+          "key": "extra/like to do",
+          "fingerprint": "d0db68dd30f8234d5eea4185b6068d98c478ca79796f619f6daeebb37a123ad1",
+          "core": "c1",
+          "interpretation": "習慣として進んでそうする",
+          "gloss": "好んで～する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/like A to do",
+          "fingerprint": "4d313e584d9ca5c1a04d34cf5373365c1387e0b2ef2d665352f08ce1b4390edd",
+          "core": "c1",
+          "interpretation": "人がそうするのが望ましい",
+          "gloss": "～してほしい",
+          "status": "verified"
+        },
+        {
+          "key": "extra/like A doing",
+          "fingerprint": "0e5a4051319a63ed6f161af37d4d099dd635be94ab975e177de236202c957a5a",
+          "core": "c1",
+          "interpretation": "人のすることが気に入らない",
+          "gloss": "～されるのが嫌だ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/like A 過去分詞",
+          "fingerprint": "aa5ce9265b4ba7e0958d77fd03a01e0753731e6381e4b71ff869a9526742f83b",
+          "core": "c1",
+          "interpretation": "物がその状態なのが好みだ",
+          "gloss": "～が好みだ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/would like to do",
+          "fingerprint": "333ad530cd9cc21646b1a9a8b9767b71f831acd1eb0968d2bbac0b516921b5fb",
+          "core": "c1",
+          "interpretation": "希望する行為を控えめに伝える",
+          "gloss": "～したい",
+          "status": "verified"
+        },
+        {
+          "key": "extra/would like to have done",
+          "fingerprint": "1b1a9fd1828f4e5446957f4bd758b0aa15b6c05ef646c31ed5135eb52addf401",
+          "core": "c1",
+          "interpretation": "実現しなかった願いを振り返る",
+          "gloss": "～したかった",
+          "status": "verified"
+        },
+        {
+          "key": "extra/feel like doing",
+          "fingerprint": "11ac13b3d984bcb042a31927957086f218a0318410f8109ac7bbc723fce12564",
+          "core": "c2",
+          "interpretation": "気持ちがその行動に向かない",
+          "gloss": "～する気になれない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/what ... like",
+          "fingerprint": "500c75b511113e6e59c15388bb576d22223b66b9ecf077051e15953c85380f6c",
+          "core": "c2",
+          "interpretation": "どんな特徴の人かたずねる",
+          "gloss": "どんな人",
+          "status": "verified"
+        },
+        {
+          "key": "extra/what ... look like",
+          "fingerprint": "41ef7aab2b4f067852f3451d6b233b0a653c260fa90d98b88b378ff4be350124",
+          "core": "c2",
+          "interpretation": "外見で見分ける特徴をたずねる",
+          "gloss": "どんな見た目",
+          "status": "verified"
+        },
+        {
+          "key": "extra/more like",
+          "fingerprint": "b6067f0780160c2292ca52bd2a714971ffd74cf996e2cd9ddbe200a5768afc69",
+          "core": "c2",
+          "interpretation": "二つのうち近い方にたとえ直す",
+          "gloss": "むしろ～に近い",
+          "status": "verified"
+        },
+        {
+          "key": "extra/nothing like",
+          "fingerprint": "bef1d38e1b92bec441ab0ff9f22198164392c7e842f10eeed9c11c57ace420e5",
+          "core": "c2",
+          "interpretation": "似ている部分が少しもない",
+          "gloss": "全然似ていない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/and the like",
+          "fingerprint": "5a0ff41bfd723faa19f9915ff07560c40cae04099177564becb47abf68c0b44a",
+          "core": "c2",
+          "interpretation": "列挙した例と共通するものを添える",
+          "gloss": "～など",
+          "status": "verified"
+        },
+        {
+          "key": "extra/the likes of",
+          "fingerprint": "cb5dcfd0e7a2adf170d480d277a0fc6d128f5adfc4cde60883c180e1facfdcf8",
+          "core": "c2",
+          "interpretation": "自分をある部類に入れてへりくだる",
+          "gloss": "自分のような者",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:45",
+      "headword": "when",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/when",
+        "https://www.merriam-webster.com/dictionary/when"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "時を指定する",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 hwænne",
+                "meaning": "いつ"
+              }
+            ],
+            "meaning": "どの時に"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adverb/1/1",
+          "fingerprint": "daba7c1b585e1f5198031f148d531399efbf19ec10c14b9f090e5626b8851127",
+          "core": "c1",
+          "interpretation": "時刻を空けて答えを求める",
+          "gloss": "いつ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2a/1",
+          "fingerprint": "7a75227da54a28beaa81481b2d8cce8b3dac92b60f776c71abfa16073ac89fe7",
+          "core": "c1",
+          "interpretation": "先に示した季節を出来事で絞る",
+          "gloss": "～した時の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2b/1",
+          "fingerprint": "d2701b6adfda9f0d858b993897d1aca70d429615287c500a44b8ef4e6fd43148",
+          "core": "c1",
+          "interpretation": "直前の時点での出来事を補う",
+          "gloss": "その時",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/3/1",
+          "fingerprint": "c2d15cc389907635068bc1a80280092857b5685f0730879ea890bfc656ffc8fe",
+          "core": "c1",
+          "interpretation": "今と違う昔の時期を言わずに残す",
+          "gloss": "昔から",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/conjunction/1a/1",
+          "fingerprint": "b2b2d8c79a6ae189538ad67d6aab8cf0996d51666ad556db02028c6c5e9656c4",
+          "core": "c1",
+          "interpretation": "過去のある期間に話を置く",
+          "gloss": "～の頃",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/conjunction/1b/1",
+          "fingerprint": "f345ff72b0a6d44d2c615ea65cacd948067ecdc969a1534b31ab9154f1cd248c",
+          "core": "c1",
+          "interpretation": "進行中の動作に別の出来事が入る",
+          "gloss": "その時",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/conjunction/1c/1",
+          "fingerprint": "c49a9b5bc86a37271d7906a1f5553fbb238c16f0702f2180727031dbcfd51660",
+          "core": "c1",
+          "interpretation": "その時が来るたびに起こる",
+          "gloss": "～すると決まって",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/conjunction/2/1",
+          "fingerprint": "81b15a2517d7442d4ad0d994820fb7762969f6cb4d83296cbee36781670ebc57",
+          "core": "c1",
+          "interpretation": "出来事が成立する場合を区切る",
+          "gloss": "～の場合",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/conjunction/3a/1",
+          "fingerprint": "2ef568d4f80ae1df583232c94744c94196f0dc8bae051b167758d12960011fec",
+          "core": "c1",
+          "interpretation": "すでにある事情から必要性を疑う",
+          "gloss": "～なのに",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/conjunction/3b/1",
+          "fingerprint": "073f9684cfbf810e812bcaee06abcc5073c222517de60346928c790b70b62cad",
+          "core": "c1",
+          "interpretation": "その状況での予想を裏切る",
+          "gloss": "～できたのに",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/conjunction/4/1",
+          "fingerprint": "a0291dce3ff534215d2f6c9deb69efff176786ee37df0b24001457fb3dceb2a8",
+          "core": "c1",
+          "interpretation": "出来事の起こる時点を名指す",
+          "gloss": "～する時",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/pronoun/—/1",
+          "fingerprint": "17818186988e35358e352f3179646c1d2039b154e2780e97bf42cbea333f0783",
+          "core": "c1",
+          "interpretation": "始まりの時点を意外に思って問う",
+          "gloss": "いつから",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/—/1",
+          "fingerprint": "deada3190d848f013243ce229a93ecd2e44b32e3eae425164a2e1548db813643",
+          "core": "c1",
+          "interpretation": "場所や理由と並べて日時を指す",
+          "gloss": "日時",
+          "status": "verified"
+        },
+        {
+          "key": "extra/時の副詞節",
+          "fingerprint": "c35812b57122ad8a6dca96bb5a2e6073c2f86859a34b1689c9a1a360d0c5b34b",
+          "core": "c1",
+          "interpretation": "未来の出来事を合図にする",
+          "gloss": "～したら",
+          "status": "verified"
+        },
+        {
+          "key": "extra/間接疑問の未来",
+          "fingerprint": "37988f43cb88c5923ab34c67bfc02f2159e85a4fcbceb0d0bb3d3cacb985ea34",
+          "core": "c1",
+          "interpretation": "未確定の時点を疑問として残す",
+          "gloss": "いつ～するか",
+          "status": "verified"
+        },
+        {
+          "key": "extra/when to do",
+          "fingerprint": "67b78d160229accc6171ec2dc9ceaafb45b4f17e11328a3e8a57226bf833a153",
+          "core": "c1",
+          "interpretation": "始めるべき時点が問題になる",
+          "gloss": "いつ～すべきか",
+          "status": "verified"
+        },
+        {
+          "key": "extra/when doing",
+          "fingerprint": "a75f1102ce79d1b946902f9f47c4478b09017ac153e1744c90469d5b45eed99f",
+          "core": "c1",
+          "interpretation": "作業中に限って注意を促す",
+          "gloss": "～する際",
+          "status": "verified"
+        },
+        {
+          "key": "extra/when done",
+          "fingerprint": "7509f27e595770b3964ed91088edef8795598c112d1faa4d64b7b9e5d817b7c6",
+          "core": "c1",
+          "interpretation": "熱が加わる時を条件にする",
+          "gloss": "～されると",
+          "status": "verified"
+        },
+        {
+          "key": "extra/when 形容詞",
+          "fingerprint": "6f49332365451228dcdfbb7d194ae99df66a554f48fd4d18c587dcd88bc175e6",
+          "core": "c1",
+          "interpretation": "その感情が続く間に限る",
+          "gloss": "～している時",
+          "status": "verified"
+        },
+        {
+          "key": "extra/hardly ... when",
+          "fingerprint": "35f1b650d1e38c8e7bf185f940d93fc911fda4ceef612d343a5222e3ff9eab52",
+          "core": "c1",
+          "interpretation": "最初の動作とほぼ間を置かず続く",
+          "gloss": "～するやいなや",
+          "status": "verified"
+        },
+        {
+          "key": "extra/when it comes to",
+          "fingerprint": "17be60403718f4e2e250ddf2233ef85712b28948f7cb2663b8fd8fc70c6b7890",
+          "core": "c1",
+          "interpretation": "話題がその分野に移った時に限る",
+          "gloss": "～のことなら",
+          "status": "verified"
+        },
+        {
+          "key": "extra/even when",
+          "fingerprint": "c263a21a548385bd8051e14d4d1a3e2a22b2c5247c0b87f556f96741a6a29296",
+          "core": "c1",
+          "interpretation": "例外になりそうな時も含める",
+          "gloss": "～の時でも",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

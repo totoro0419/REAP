@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:1841",
+      "headword": "mock",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/mock",
+        "https://www.merriam-webster.com/dictionary/mock"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "まともに取り合わない",
+          "origin": {
+            "parts": [
+              {
+                "form": "古仏語 mocquer",
+                "meaning": "あざ笑う"
+              }
+            ],
+            "meaning": "あざける"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "本物そっくりの形だけ",
+          "origin": {
+            "parts": [
+              {
+                "form": "古仏語 mocquer",
+                "meaning": "あざ笑う"
+              }
+            ],
+            "meaning": "あざける"
+          },
+          "bridge": "人をまねて笑うことから、笑いを伴わない模倣にも広がった。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "84202c4fa16d4930240bfcbb79d29894b209eae12fead6eac02d609a1402bb44",
+          "core": "c1",
+          "interpretation": "人の特徴を笑いの種にする",
+          "gloss": "からかう",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "6462c5885eef40fa86bfc738c1942064b331d137dca406187c709e98a3897a04",
+          "core": "c1",
+          "interpretation": "期待をあざ笑うように外す",
+          "gloss": "裏切る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "c05a138d9340f7f3f8f42aa9b9f2d871e7aa2528b4819558426693dbecb870db",
+          "core": "c1",
+          "interpretation": "力が及ばないかのように振る舞う",
+          "gloss": "ものともしない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4a/1",
+          "fingerprint": "63e835e09873b9f2d9ef49636e1637defee349b5be2f6cd61c82e0a87937398e",
+          "core": "c2",
+          "interpretation": "音の特徴をそっくり再現する",
+          "gloss": "まねる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4b/1",
+          "fingerprint": "43a66e5ac3d34e430a73a64810ef2efb4caff57afc47c9655420d88b94f10aed",
+          "core": "c2",
+          "interpretation": "動作を写し取って笑いにする",
+          "gloss": "まねてふざける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/—/1",
+          "fingerprint": "9ae518bccd3eaa5c01edf6b2b8defb02704fbcb5e8b1d9014d51edfd9b7dd8e6",
+          "core": "c1",
+          "interpretation": "真面目に考える価値もないと笑う",
+          "gloss": "ばかにする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "90d52f1d26c17e2cec23b8af904f8bf9db08d645d311341ee0100a5e81b4c04a",
+          "core": "c1",
+          "interpretation": "相手を笑いものにする言葉",
+          "gloss": "冷やかし",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "8070f14f57a39e0db6372704a1f52e9ebce5ef410d7ed93fbb0191380d0b88ac",
+          "core": "c1",
+          "interpretation": "周囲にあざ笑われる人",
+          "gloss": "笑いもの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3/1",
+          "fingerprint": "2d27c5edc98e84985f5fc72b919224a02ddbcf99f85dd4c02ea4e1274c059a32",
+          "core": "c2",
+          "interpretation": "本来の中身を欠く見せかけ",
+          "gloss": "形だけのもの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4a/1",
+          "fingerprint": "f7c962f11a1c41381510c1123e8eddb86f826d453d6a7f081f7310eafa2ea7c1",
+          "core": "c2",
+          "interpretation": "大げさに似せたしぐさ",
+          "gloss": "おどけたまね",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4b/1",
+          "fingerprint": "313021d132245d3f796ccc2e62d10c889a68b5fc8969ca08edbe48dd80fd8f04",
+          "core": "c2",
+          "interpretation": "本番を再現した練習用の試験",
+          "gloss": "模試",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/1/1",
+          "fingerprint": "cdfae6c04b5c2b8cf54f65921e5b0ba7e557c6d681df6a35d5ac3535cb49beb3",
+          "core": "c2",
+          "interpretation": "感情の外形だけを演じる",
+          "gloss": "見せかけの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/2/1",
+          "fingerprint": "9fd3d4aac400627aa37c5412e61dddacc00fdee2770372b37be75ff4f4aa5661",
+          "core": "c2",
+          "interpretation": "仕組みを学ぶため本番に似せた",
+          "gloss": "模擬の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adverb/—/1",
+          "fingerprint": "13f30b33cfce15ba8e30d28668b29c300d9eebdccad70e170d26aadc8972c21f",
+          "core": "c2",
+          "interpretation": "本心とは違う表情を作った",
+          "gloss": "わざとらしい",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1842",
+      "headword": "collective",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/collective",
+        "https://www.merriam-webster.com/dictionary/collective"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "集まって一つになる",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 col-",
+                "meaning": "共に"
+              },
+              {
+                "form": "lect（legere）",
+                "meaning": "集める"
+              },
+              {
+                "form": "-ive",
+                "meaning": "性質を持つ"
+              }
+            ],
+            "meaning": "寄せ集めた"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1/1",
+          "fingerprint": "a1418b5c2cf6e1e8389c06343e0289b160e7e40c9a5a46dd1a96c354c978042e",
+          "core": "c1",
+          "interpretation": "複数のものを一語でまとめて呼ぶ",
+          "gloss": "集合の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a/1",
+          "fingerprint": "9d8d3a8b56fcb3de8c0a7b130ce8a4c7e30420a0ff05eb795e03518ef713bef5",
+          "core": "c1",
+          "interpretation": "各自の経験を一つに合わせた",
+          "gloss": "全員分の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2b/1",
+          "fingerprint": "0a16df0c37a8b92b5ae6e49e52eb0342bac8ccbdd0b8634d0d5938877603c01c",
+          "core": "c1",
+          "interpretation": "多くの花がまとまって一つの実になる",
+          "gloss": "集合性の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3a/1",
+          "fingerprint": "0da8747251cfe50f3a1ae462ac49435dd33a5bdc46de855e8d904132356ad671",
+          "core": "c1",
+          "interpretation": "集まった人々を一単位と見る",
+          "gloss": "集団の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3b/1",
+          "fingerprint": "04270fb00c52c8c839406ba9df207fcafb70094c27b2483e2848dee3d11ca514",
+          "core": "c1",
+          "interpretation": "一人ずつの力を合わせる",
+          "gloss": "共同の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4/1",
+          "fingerprint": "8897f0918ca698418100836b6431904decb70b3ff6d236877830114070b7f2bf",
+          "core": "c1",
+          "interpretation": "集団全体が共有する",
+          "gloss": "共通の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5/1",
+          "fingerprint": "31e3bf9991237522890ee63f56c0376b08b7b8c04eeb518c37ba39270ba87b26",
+          "core": "c1",
+          "interpretation": "生産を集団で運営する",
+          "gloss": "集団経営の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/6/1",
+          "fingerprint": "cc87e836eee155eff60dd7fefc62b7ae95c3f86b214c79737d8f873dd798e7f5",
+          "core": "c1",
+          "interpretation": "個人に帰さず全員で負う",
+          "gloss": "連帯の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "5ffc9f9bdbd4c9b23ae6adf0911f764d4c39b8a91cdeec100bcbc611207471cf",
+          "core": "c1",
+          "interpretation": "一体として動く人々",
+          "gloss": "集団",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "3147d037072eb5af23feb0baa80a7947133773c434d8c70664ba78b9796b96c7",
+          "core": "c1",
+          "interpretation": "参加者が対等に運営する組織",
+          "gloss": "共同組織",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/2",
+          "fingerprint": "8491fe1617855ea9b6ff4324569c692d4166ae0b01a4cf5bedaf071eccb3e030",
+          "core": "c1",
+          "interpretation": "土地や労働力を共有する農業組織",
+          "gloss": "集団農場",
+          "status": "verified"
+        },
+        {
+          "key": "extra/collective bargaining",
+          "fingerprint": "1519af346c367642093a79448c1d834ce71415a41789730ba868d86a84e6a82f",
+          "core": "c1",
+          "interpretation": "労働者が一体で相手に向き合う",
+          "gloss": "団体での",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1843",
+      "headword": "vertical",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/vertical",
+        "https://www.merriam-webster.com/dictionary/vertical"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "上と下を結ぶ",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 vertic-",
+                "meaning": "頂点"
+              },
+              {
+                "form": "-al",
+                "meaning": "に関する"
+              }
+            ],
+            "meaning": "頭上の頂点に関する"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "a12ba333d3173fca340b50d0338a698f91ba81e91e32f07d563d7748febdc47a",
+          "core": "c1",
+          "interpretation": "紙面の上下を結ぶ",
+          "gloss": "縦の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b(1)/1",
+          "fingerprint": "e48a580b193cc3989159445bc5c0ebfffbb422ca5f526cee25038c804e80982a",
+          "core": "c1",
+          "interpretation": "基準面から直角に立つ",
+          "gloss": "垂直な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b(2)/1",
+          "fingerprint": "e220be57e81d440b8d0711dedb411614e2dd058fb700d9d533a93376111e726c",
+          "core": "c1",
+          "interpretation": "根元と先端を結ぶ方向の",
+          "gloss": "縦方向の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a/1",
+          "fingerprint": "211f8b3046807112cfb1190b0a5ed15b9dfba19b0d96350e05491632a5bc41c2",
+          "core": "c1",
+          "interpretation": "頭の真上に位置する",
+          "gloss": "天頂近くの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2b/1",
+          "fingerprint": "05552631b030ff3f9d968c6308a1f85491e09fdd0dbcfdfc38f39494723a1d5a",
+          "core": "c1",
+          "interpretation": "真上から地面へまっすぐ向かう",
+          "gloss": "鉛直の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3a/1",
+          "fingerprint": "ab0118724d229b741c144cad8717c709a91252586f4a60e4b9f921c57c382174",
+          "core": "c1",
+          "interpretation": "生産の川上と川下を一つにする",
+          "gloss": "垂直的な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3b/1",
+          "fingerprint": "0f947ab38411fa3d2377c2ffbaf506246aed0ee5ae182f1d26f169d3bbc48aff",
+          "core": "c1",
+          "interpretation": "異なる階層をまたぐ",
+          "gloss": "縦の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4/1",
+          "fingerprint": "a06eb90df258be4018b77465e9a9d938a8ea1660e64c9bd498168d4654e335c9",
+          "core": "c1",
+          "interpretation": "親から子へ世代をまたぐ",
+          "gloss": "垂直の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/the vertical",
+          "fingerprint": "d5aa58db58bdcf9967007cc97a83096b693bdc80b43a9b81ba9710ceba631ea8",
+          "core": "c1",
+          "interpretation": "重力に沿って上下に伸びる方向",
+          "gloss": "鉛直",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1844",
+      "headword": "ongoing",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/ongoing",
+        "https://www.merriam-webster.com/dictionary/ongoing"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "今も先へ続く",
+          "origin": {
+            "parts": [
+              {
+                "form": "on",
+                "meaning": "引き続き"
+              },
+              {
+                "form": "go",
+                "meaning": "進む"
+              },
+              {
+                "form": "-ing",
+                "meaning": "している"
+              }
+            ],
+            "meaning": "進み続ける"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "92942bf9b07c33320649e6f779ede91d0a003f65752411973475cb5744602852",
+          "core": "c1",
+          "interpretation": "始まってまだ終わっていない",
+          "gloss": "進行中の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "086b4ab773a1a30f2b6aca19a41898e9b519506675b971d04f2a012444860d94",
+          "core": "c1",
+          "interpretation": "節目を過ぎても途切れない",
+          "gloss": "継続的な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "c55e705212a2d2f0c8ac87dd6aa35c36d729cc229db5092d5ee5ad43f8c5bdf8",
+          "core": "c1",
+          "interpretation": "今も変化の途中にある",
+          "gloss": "進化し続ける",
+          "status": "verified"
+        },
+        {
+          "key": "extra/on an ongoing basis",
+          "fingerprint": "5d6bfc0d75f2a391701843dd12f96b9d4de8265f377e1772423255199fc18940",
+          "core": "c1",
+          "interpretation": "一度で終えず必要のたびに行う",
+          "gloss": "随時の",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

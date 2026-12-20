@@ -1,0 +1,691 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:1655",
+      "headword": "suspend",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/suspend",
+        "https://www.merriam-webster.com/dictionary/suspend"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "宙につるしておく",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 sus-（sub-）",
+                "meaning": "下から上へ"
+              },
+              {
+                "form": "pendere",
+                "meaning": "つるす"
+              }
+            ],
+            "meaning": "下から持ち上げてつるす"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "0227ea65a341a2faad8e25ea6c5401402b67b41664b87fb351966df02c636bfe",
+          "core": "c1",
+          "interpretation": "登校の権利を一時止める",
+          "gloss": "停学にする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "f89e9a25951c2c131d26be9783c0e15892567bc3b7d6e09bc5f605c6e51366fe",
+          "core": "c1",
+          "interpretation": "運行を再開できるまで止めておく",
+          "gloss": "見合わせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "0f3ccfee89966904c2e3250e62657346e475822f4023d8b7a4ed37eaf5d01b96",
+          "core": "c1",
+          "interpretation": "規則の効力を一時働かなくする",
+          "gloss": "適用を停止する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "27404e14d51c7adb62ff010d6cfe2840b6497bf76d4b16b7a084a711ab8ad93e",
+          "core": "c1",
+          "interpretation": "刑をすぐには実行せずにおく",
+          "gloss": "執行を猶予する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4/1",
+          "fingerprint": "2e6448611184f6d95ede00c3ae63be99bef3dbc93adbf1570364837280d3fb3b",
+          "core": "c1",
+          "interpretation": "結論を出さず宙に浮かせておく",
+          "gloss": "保留する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5a/1",
+          "fingerprint": "7d39ad3d5d9125ad98421a76c1351cba87af764283cea14964ebf6763cd5410b",
+          "core": "c1",
+          "interpretation": "上から支えて空中に下げる",
+          "gloss": "つるす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5a.especially/1",
+          "fingerprint": "bfc9209ed1b9694672ae84a0c32f21f94c79aab7484488d6a201cd3a37b3f1b2",
+          "core": "c1",
+          "interpretation": "固定点から下げて動けるようにする",
+          "gloss": "つり下げる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5b/1",
+          "fingerprint": "14c058be8e05e501c3c96184dd713ffb786dfc6e661b87a772073244fa56f356",
+          "core": "c1",
+          "interpretation": "落ちる力に逆らい空中に保つ",
+          "gloss": "浮かせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5c/1",
+          "fingerprint": "d95904ecc152041fc7f926ac2382f54ebcf7eedcf42359ba5863f6a3f4575c34",
+          "core": "c1",
+          "interpretation": "粒が底に沈み切らず浮かぶ",
+          "gloss": "浮遊する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6a/1",
+          "fingerprint": "1850ea5c5412befd2e26150f9b3c19b8202b6df108d7b0ac16a2ca5cd6a99416",
+          "core": "c1",
+          "interpretation": "美しさに引き込まれて動きが止まる",
+          "gloss": "見とれさせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6b/1",
+          "fingerprint": "5064300128ccb7f411bfcb53d39b12f92a345eab7be188dfc55fffbaff2401b2",
+          "core": "c1",
+          "interpretation": "どちらにも決まらず宙ぶらりんになる",
+          "gloss": "気をもむ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/7/1",
+          "fingerprint": "a0f93f4fd4c428e2c17495c3be0e5f8b23c64597c8c38acde46f8f638491b4d1",
+          "core": "c1",
+          "interpretation": "前の音を次の和音まで残す",
+          "gloss": "掛留する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "0ef9e56463975cd25001629e3f4c1c2069953ea3cf76b8b7585c7661e44a0ec0",
+          "core": "c1",
+          "interpretation": "活動が再開を待つ状態になる",
+          "gloss": "一時停止する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "1a5cf196c362404c20116821452f2db619588f9459800b489f1b1627336ca07f",
+          "core": "c1",
+          "interpretation": "支払うべき金を出せなくなる",
+          "gloss": "支払いを停止する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3/1",
+          "fingerprint": "26bc146633054a90a6835345664b25ff49d6495d2ab68534ca5a4d2f272a5fab",
+          "core": "c1",
+          "interpretation": "上の一点に支えられ宙にある",
+          "gloss": "つり下がる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/suspend disbelief",
+          "fingerprint": "b9afe936d150b313ab8fca2dbf215e911351647c8462095d5a79754d66e184f5",
+          "core": "c1",
+          "interpretation": "疑う気持ちを一時脇に置く",
+          "gloss": "疑いを棚上げする",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1656",
+      "headword": "extract",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/extract",
+        "https://www.merriam-webster.com/dictionary/extract"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "中から引き出す",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 ex-",
+                "meaning": "外へ"
+              },
+              {
+                "form": "tract（trahere）",
+                "meaning": "引く"
+              }
+            ],
+            "meaning": "外へ引く"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "b84f09fe7bc361cc884a06c5684207a0f77a4503934fb19dd60c8d3d7ed842f4",
+          "core": "c1",
+          "interpretation": "大量の記録から必要な情報を選ぶ",
+          "gloss": "拾い出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "47ab5c5202a3b8047b7b6fc7aeff80485f7c4076d7f06409bd9f92934e742c8a",
+          "core": "c1",
+          "interpretation": "しっかり埋まったものを引き離す",
+          "gloss": "抜く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1c/1",
+          "fingerprint": "691f7e4f98b91d0eb1b90d51c0f0b4041a6b60a25060ecd3c487f93735202ab7",
+          "core": "c1",
+          "interpretation": "相手が出し渋る言葉を得る",
+          "gloss": "引き出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "9d6a1fd9a5cbce166c2cf5a26469f9f4e0104e5d53665c685559f254795b47bd",
+          "core": "c1",
+          "interpretation": "圧力をかけて中の液を分ける",
+          "gloss": "搾り取る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "1898707105327c5029ffbc7b972572bac2d9ab0df53444f2cab3a9ac4723e031",
+          "core": "c1",
+          "interpretation": "原料から目的の成分を分ける",
+          "gloss": "抽出する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4/1",
+          "fingerprint": "c23d03e924a6ab2ec90ac7e9c4637137373701ae421b0ed37b4ebe5b9f3e30cf",
+          "core": "c1",
+          "interpretation": "二乗の結果から元の数を導く",
+          "gloss": "平方根を求める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5/1",
+          "fingerprint": "4e4a2425c4833a2cdda62c56d4909be7df5aff8f17c36f3d7dbdc2dcb64e1c0a",
+          "core": "c1",
+          "interpretation": "まとまった文章から一部を選ぶ",
+          "gloss": "抜粋する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "0e89a440d22d6c2f5c765c1e1c265d554c066b86882e3ddf6bd3819c2cfd421e",
+          "core": "c1",
+          "interpretation": "長い文章から取り出した部分",
+          "gloss": "抜粋",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "d5daa1adbd8d1d16946caf6c67a28043cd95ea3d3be1ecbc4c3e9a3c90b6cf6b",
+          "core": "c1",
+          "interpretation": "原料の有用な成分を集めたもの",
+          "gloss": "エキス",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2.especially/1",
+          "fingerprint": "fa30f14a5438d67feb1faeb06c4e1b71d74f05d20b3edbc5456fd0fc9f6913b3",
+          "core": "c1",
+          "interpretation": "香りの成分を取り出した液",
+          "gloss": "香料",
+          "status": "verified"
+        },
+        {
+          "key": "extra/extract files",
+          "fingerprint": "85f942899a0b94ecbc5f19961e32094c9c6ca054c42aafa756becbde175b7992",
+          "core": "c1",
+          "interpretation": "圧縮された中身を使える形で出す",
+          "gloss": "展開する",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1657",
+      "headword": "slap",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/slap",
+        "https://www.merriam-webster.com/dictionary/slap"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "ぴしゃりと当てる",
+          "origin": {
+            "parts": [
+              {
+                "form": "中英語 slappen",
+                "meaning": "平手で打つ"
+              }
+            ],
+            "meaning": "開いた手で打つ"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "e9ce706de3e811fd1e34c24d6963754e74731e34b3543125405776e68a59c4b2",
+          "core": "c1",
+          "interpretation": "開いた手を勢いよく当てる",
+          "gloss": "平手打ちする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "52f79ca61efe4467cbd26ee0c645a00eba641e4e46f60279d2fc894d33966d63",
+          "core": "c1",
+          "interpretation": "平たい部分で音を立てて打つ",
+          "gloss": "たたく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "763dd4f997d2846a0769368e678acc6cf9ea93d7b7029317add807b195942dd4",
+          "core": "c1",
+          "interpretation": "物を勢いよく面に当てて置く",
+          "gloss": "たたきつける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "2245d1af00c3a5205a079beb932fa16527b1ecaeb5011002b8b830e2c1c3251b",
+          "core": "c1",
+          "interpretation": "負担を一方的に押しつける",
+          "gloss": "科す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4/1",
+          "fingerprint": "5e2bedf3aa4d2f0164a8f3ea4669ef48a67bebb495c00843944d6f1158c732fe",
+          "core": "c1",
+          "interpretation": "言葉で強い一撃を加える",
+          "gloss": "痛烈に批判する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1a/1",
+          "fingerprint": "b99e5e04c9470a85276c525dedb60d02caede9ee841f56f07485ad222c3cf8f2",
+          "core": "c1",
+          "interpretation": "手のひらが一度強く当たること",
+          "gloss": "平手打ち",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b/1",
+          "fingerprint": "892a6022ac7a281b68cc3f14e4034cfb67258125feb2813af759378e1b447f7a",
+          "core": "c1",
+          "interpretation": "しなったものが勢いよく当たる一撃",
+          "gloss": "痛い一打",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "60c929e7186c66726a6264ce85124697c53fb3dd463bc24936f432a24564552b",
+          "core": "c1",
+          "interpretation": "表面を繰り返し打つ響き",
+          "gloss": "ぴしゃぴしゃいう音",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3/1",
+          "fingerprint": "bfa471fc963d1aa2288c62eba912fb199b14d680329f9e1ee48ebffa65da0393",
+          "core": "c1",
+          "interpretation": "顔を打たれたように自尊心が傷つくこと",
+          "gloss": "侮辱",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/—/1",
+          "fingerprint": "1b9c96844cb702f539986535d341f6336d4cf1e9165cc2248357ba050048bb03",
+          "core": "c1",
+          "interpretation": "狙った一点にぴたりと重なる",
+          "gloss": "真正面に・ちょうど",
+          "status": "verified"
+        },
+        {
+          "key": "extra/a slap on the wrist",
+          "fingerprint": "adf2d09ff00ffdf0091c500a63061ba1542abd854bf598f77fce145a4c4db1ea",
+          "core": "c1",
+          "interpretation": "手首を軽くたたく程度の罰",
+          "gloss": "軽い処分",
+          "status": "verified"
+        },
+        {
+          "key": "extra/slap together",
+          "fingerprint": "cbdc4975919e8e3fee4306bf72447aa52714def6c1d4dcd8aeed0ab7f5c50395",
+          "core": "c1",
+          "interpretation": "材料をぱっと合わせて形にする",
+          "gloss": "大急ぎで作る",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1658",
+      "headword": "embrace",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/embrace",
+        "https://www.merriam-webster.com/dictionary/embrace"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "両腕で包み込む",
+          "origin": {
+            "parts": [
+              {
+                "form": "古仏語 em-",
+                "meaning": "中に"
+              },
+              {
+                "form": "brace",
+                "meaning": "腕"
+              }
+            ],
+            "meaning": "腕の中に入れる"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "1ecd06fa8234a41306b3cf26df2e7ff1306685991b9312217908eb6c2f1a5b7b",
+          "core": "c1",
+          "interpretation": "腕の中に相手を引き寄せる",
+          "gloss": "抱きしめる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "14015bc15fd772941c6ba7a59913cc5cd308d481540834b2050e09db895a398e",
+          "core": "c1",
+          "interpretation": "家族の輪に入れて愛情を注ぐ",
+          "gloss": "かわいがる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "01c13719713e6bc18f60cadaaaba759616548698b8d2245cf52302967ee33d14",
+          "core": "c1",
+          "interpretation": "腕を回すように周りを取り巻く",
+          "gloss": "囲む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3a/1",
+          "fingerprint": "c52053e934be5444e34b4a42c2a220452960e9672772779372375d246dd48d71",
+          "core": "c1",
+          "interpretation": "新しい考えを進んで自分のものにする",
+          "gloss": "取り入れる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3b/1",
+          "fingerprint": "4454267c5845a2bdc2e2be8760c1696629000af5bae1f0468ade8e579ad7d5a4",
+          "core": "c1",
+          "interpretation": "訪れた機会を両手で受け取る",
+          "gloss": "喜んで受け入れる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4a/1",
+          "fingerprint": "7e07c7d8b734ead0aaa8e308426aab851f8d93d42d966991cda135197671d14d",
+          "core": "c1",
+          "interpretation": "扱う範囲にさまざまな内容を含む",
+          "gloss": "網羅する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4b/1",
+          "fingerprint": "7fc145405a50fa40c25631e7ea4690a93ad8d5b651323806a2cafccbb4e1382c",
+          "core": "c1",
+          "interpretation": "全体の内に収まるものを数え上げる",
+          "gloss": "全部で～になる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/—/1",
+          "fingerprint": "4686a3f4072ac04624e0b837a7b33012499a538afc61c30965c54b4b16922a1c",
+          "core": "c1",
+          "interpretation": "互いに腕を回して引き寄せる",
+          "gloss": "抱き合う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "2d57b88c692accb7a48d91af01003a9fa2a6836dc4c9e18c2087f9397039e1e2",
+          "core": "c1",
+          "interpretation": "相手を腕の中に迎え入れるしぐさ",
+          "gloss": "抱擁",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "e6c0d273fef00ce948981ca87af01400c30ff52eaffa26c5f424de3c67e51515",
+          "core": "c1",
+          "interpretation": "周りの地形が包み込むような位置",
+          "gloss": "懐",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3/1",
+          "fingerprint": "fb588694bc4472b1d5e579c151b3ac762104c1e17748fe214f3d45df4538bb32",
+          "core": "c1",
+          "interpretation": "新しい習慣を進んで迎えること",
+          "gloss": "積極的な採用",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1659",
+      "headword": "embark",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/embark",
+        "https://www.merriam-webster.com/dictionary/embark"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "船に乗り出す",
+          "origin": {
+            "parts": [
+              {
+                "form": "フランス語 em-",
+                "meaning": "中に"
+              },
+              {
+                "form": "barque",
+                "meaning": "小舟"
+              }
+            ],
+            "meaning": "船に乗せる"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "99bfd71dbcb87dba059dd762e1db9f578b5f21308e78966d8fd77856a651ad8d",
+          "core": "c1",
+          "interpretation": "旅に出るため船の中へ入る",
+          "gloss": "乗船する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "bf75ceb2bfdac8f5879d179612a4f5a201f33649eb2d92567f91ec6c924c5df8",
+          "core": "c1",
+          "interpretation": "新しい仕事を航海のように始める",
+          "gloss": "道に進む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "c0f2befcae8b1ba504a692213b13a89f0996be5ee5623ba8db9b5447bcefce85",
+          "core": "c1",
+          "interpretation": "船の中に人を迎え入れる",
+          "gloss": "乗船させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "a30d109b68ba41344e960030b9030e07331e1cb0835e68bac7503249cc05f97c",
+          "core": "c1",
+          "interpretation": "資金も事業に乗せて運命を託す",
+          "gloss": "投じる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/embark on doing",
+          "fingerprint": "27ed10b4bf6bc3687322864ae7161d0887d63d0f3a8d7e59419244fb5d77303d",
+          "core": "c1",
+          "interpretation": "計画を実行する第一歩を踏み出す",
+          "gloss": "着手する",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1660",
+      "headword": "intervene",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/intervene",
+        "https://www.merriam-webster.com/dictionary/intervene"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "間に入る",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 inter-",
+                "meaning": "間に"
+              },
+              {
+                "form": "venire",
+                "meaning": "来る"
+              }
+            ],
+            "meaning": "間に来る"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "906a9cc47346354d7e2f7fd2bfa0b698b461f5fdf28e71910e9251dbe47ee65f",
+          "core": "c1",
+          "interpretation": "二つの出来事の間を時間が隔てる",
+          "gloss": "間があく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2a/1",
+          "fingerprint": "ca552f9bc610e407797790c44869fdd9dc18299cbbde75f6c6e09b385228626c",
+          "core": "c1",
+          "interpretation": "事態の進行を変えようと間に入る",
+          "gloss": "介入する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2b/1",
+          "fingerprint": "6f2b17d6243a424e30333d30f19c2308c4a617d7b112614813310ca3ab0f1a52",
+          "core": "c1",
+          "interpretation": "別の出来事が割り込み流れを変える",
+          "gloss": "立ちはだかる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3/1",
+          "fingerprint": "08a8809fd709417ae2a9563bae99fb91be92ebdd8283462a15ffa4b2f798b477",
+          "core": "c1",
+          "interpretation": "予定の途中に別の用事が生じる",
+          "gloss": "割り込む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/4/1",
+          "fingerprint": "23c55b3938256f53e8da3d75d5023c80c2d340eb87ed397c50427de0361e81ea",
+          "core": "c1",
+          "interpretation": "二つの場所の間を占める",
+          "gloss": "間にある",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/5a/1",
+          "fingerprint": "6b51022de9ddb58611ac9947671b5433cc5d228119f6372de8d618fb62125325",
+          "core": "c1",
+          "interpretation": "第三者が進行中の裁判に加わる",
+          "gloss": "訴訟参加する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/5b/1",
+          "fingerprint": "fc28cefb75e96bd6eeecd7f23c610f1f2a2b499b24939de10ec32c943d1c2a6b",
+          "core": "c1",
+          "interpretation": "外部の国が争いに関与する",
+          "gloss": "軍事介入する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/intervene between people",
+          "fingerprint": "79eaa499ca6dcba930c7160c5a6ef8769cea2b25db6517be8a21b6cc9bf47910",
+          "core": "c1",
+          "interpretation": "争う双方を隔てる位置に入る",
+          "gloss": "割って入る",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}
