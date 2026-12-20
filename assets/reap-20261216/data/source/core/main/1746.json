@@ -468,7 +468,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "際立った行い",
+          "image": "力を使って成果を引き出す",
           "origin": {
             "parts": [
               {
@@ -476,23 +476,10 @@
                 "meaning": "達成、成果"
               }
             ],
-            "meaning": "実行して得た成果"
+            "meaning": "実行して得た成果",
+            "detail": "フランス語 exploiter（利用する）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "利益を引き出す",
-          "origin": {
-            "parts": [
-              {
-                "form": "フランス語 exploiter",
-                "meaning": "利用する"
-              }
-            ],
-            "meaning": "成果、利益"
-          },
-          "bridge": "資源から価値を得ることも、人から不当に利益を得ることもある。"
+          "bridge": "目立った成果に注目すれば手柄。何を利用したかに注目すれば活用や、人から不当に利益を得る搾取になる。"
         }
       ],
       "examples": [
@@ -515,7 +502,7 @@
         {
           "key": "mw/2/vt/1/1",
           "fingerprint": "927e7583755f01fb13e8b6a97fb13718a439c4f1c6479fed52f7009256be97b5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "使える力を引き出して役立てる",
           "gloss": "活用する",
           "status": "verified"
@@ -523,8 +510,8 @@
         {
           "key": "mw/2/vt/2/1",
           "fingerprint": "94ef786635de69f0af9a5a7dbd7ad131a58f8f1f7694810abba71dbc0612dfbb",
-          "core": "c2",
-          "interpretation": "相手の不利益で自分がもうける",
+          "core": "c1",
+          "interpretation": "人を利用して不当に利益を引き出す",
           "gloss": "搾取する",
           "status": "verified"
         }

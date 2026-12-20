@@ -538,7 +538,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "中身のない空間",
+          "image": "中身が抜けて空いた空間",
           "origin": {
             "parts": [
               {
@@ -546,23 +546,10 @@
                 "meaning": "空の"
               }
             ],
-            "meaning": "何も入っていない状態"
+            "meaning": "何も入っていない状態",
+            "detail": "ラテン語 vacuum（空の空間）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "空気を抜いて吸う",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 vacuum",
-                "meaning": "空の空間"
-              }
-            ],
-            "meaning": "空気のない空間"
-          },
-          "bridge": "内部の気圧を下げ、外との圧力差でものを吸い込む。"
+          "bridge": "そこにあるはずのものが抜けた状態。空気を抜けば内部の気圧が下がり、外との圧力差で吸い込める。"
         }
       ],
       "examples": [
@@ -610,14 +597,14 @@
           "key": "mw/1/noun/3b/1",
           "fingerprint": "0f6df175a94e72b59b3d1b88432557364cd2f67e80cae8f0a63c9257aa724014",
           "core": "c1",
-          "interpretation": "周囲から切り離された仮想の状態",
+          "interpretation": "周囲からの影響を取り去った状況",
           "gloss": "孤立した環境",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/4/1",
           "fingerprint": "e2d1b19fdd24fedb62440724b46853c735dcdb229ab5cc4101ce06eebb4fa757",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "圧力差で液体を吸う装置",
           "gloss": "吸引器",
           "status": "verified"
@@ -625,7 +612,7 @@
         {
           "key": "mw/1/noun/4.especially/1",
           "fingerprint": "b784ebd629284717da1f7a13d8ac3908ef9c502f9696954963ce65e517f2e9e2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "ほこりを空気ごと吸い込む機械",
           "gloss": "掃除機",
           "status": "verified"
@@ -633,7 +620,7 @@
         {
           "key": "mw/2/vt/1/1",
           "fingerprint": "caf6c70e65ee0fd5cdbb316b60a177171a1132d898536a3d011f21dbddfbe78e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "吸引して敷物をきれいにする",
           "gloss": "掃除機をかける",
           "status": "verified"
@@ -641,15 +628,15 @@
         {
           "key": "mw/2/vt/2/1",
           "fingerprint": "703654598143f66a7a6ba63c954f68d5035f287eb77d48896969d402bcd92c3e",
-          "core": "c2",
-          "interpretation": "軽いものを流れに乗せて取り込む",
+          "core": "c1",
+          "interpretation": "気圧の低い方への流れに乗せて吸う",
           "gloss": "吸い上げる",
           "status": "verified"
         },
         {
           "key": "mw/2/vi/—/1",
           "fingerprint": "2ceae005461c8883479d0612594cc88e7883970a67e0ba81622ad24933861bb2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "吸引する道具で掃除する",
           "gloss": "掃除機をかける",
           "status": "verified"
@@ -665,7 +652,7 @@
         {
           "key": "mw/3/adjective/2/1",
           "fingerprint": "22c5c2b7958c3f1845d1beda49756034466b7388dc9b9071db4379269385ff44",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "吸い込む空気が通る管",
           "gloss": "掃除機のホース",
           "status": "verified"

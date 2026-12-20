@@ -12,45 +12,18 @@
       "cores": [
         {
           "id": "c1",
-          "image": "パキッと響く",
+          "image": "パキッと割れる",
           "origin": {
             "parts": [
               {
                 "form": "古英語 cracian",
-                "meaning": "突然大きな音を出す"
+                "meaning": "突然大きな音を出す、鋭く鳴る"
               }
             ],
-            "meaning": "鋭い音を立てる"
+            "meaning": "鋭い音を立てる",
+            "detail": "中英語 craken（音を立てる、話す）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "ひびが入る",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 cracian",
-                "meaning": "鋭く鳴る"
-              }
-            ],
-            "meaning": "鋭い音を立てる"
-          },
-          "bridge": "物が割れる音から、割れ目や強さの崩れへ。"
-        },
-        {
-          "id": "c3",
-          "image": "声に出して言う",
-          "origin": {
-            "parts": [
-              {
-                "form": "中英語 craken",
-                "meaning": "音を立てる、話す"
-              }
-            ],
-            "meaning": "大きな声で話す"
-          },
-          "bridge": "大声で自慢する用法から、人がほめそやす評判にもつながる。"
+          "bridge": "割れる瞬間の鋭い音と、そこに生じる裂け目を思い描く。声なら短く言い放つことや、声高に言い立てることに重なる。"
         }
       ],
       "examples": [
@@ -65,7 +38,7 @@
         {
           "key": "mw/1/vi/2/1",
           "fingerprint": "3738f243603f75105454784e3ed333f949fa8e5ea4532a53013d80991abf2853",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "重みに耐えきれず表面が割れる",
           "gloss": "ひびが入る",
           "status": "verified"
@@ -73,7 +46,7 @@
         {
           "key": "mw/1/vi/3a/1",
           "fingerprint": "b995ea19091a5906a32d40403785758e13e8ca70fd290a61fdf05572503c0ca7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "重圧で心の支えが崩れる",
           "gloss": "プレッシャーに負ける",
           "status": "verified"
@@ -81,7 +54,7 @@
         {
           "key": "mw/1/vi/3b/1",
           "fingerprint": "13be3259fe6e44f795e0ce3969f35bd8f40bedeeee4e60e9775658894a518d31",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "高音で声の滑らかさが途切れる",
           "gloss": "声が裏返る",
           "status": "verified"
@@ -97,7 +70,7 @@
         {
           "key": "mw/1/vt/1a/1",
           "fingerprint": "a0ee3f71692d90d69b8e2ebf29622161571b1181d39f6d815c9ad2f7a438ccd9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "衝撃で画面に割れ目を作る",
           "gloss": "ひびを入れる",
           "status": "verified"
@@ -105,7 +78,7 @@
         {
           "key": "mw/1/vt/1b/1",
           "fingerprint": "cb4c03e97e5aa6b8f626a53a337b9be8d8706d8232e234f94c461f4cf65a08f2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "殻を割って中身を出す",
           "gloss": "卵を割る",
           "status": "verified"
@@ -113,7 +86,7 @@
         {
           "key": "mw/1/vt/2/1",
           "fingerprint": "230fe87a7bd66121415a1c661ea9031c5e886d36e8382fcae9937be48d540188",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "場を和ませるひと言を放つ",
           "gloss": "冗談を言う",
           "status": "verified"
@@ -129,7 +102,7 @@
         {
           "key": "mw/1/vt/4a(1)/1",
           "fingerprint": "ca95f875fa659c60167a1a8f87fe319def26d83e767fb556ad1ef6179541d089",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "密閉した栓をぱっと外す",
           "gloss": "栓を開ける",
           "status": "verified"
@@ -137,15 +110,15 @@
         {
           "key": "mw/1/vt/4a(2)/1",
           "fingerprint": "622f6d65480719b078b859ec567b8e7a859eb8e7e57b0a1e4d539b6501846e7c",
-          "core": "c2",
-          "interpretation": "閉じた本のページを開く",
+          "core": "c1",
+          "interpretation": "閉じていたページの間を開ける",
           "gloss": "本を開く",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/4b/1",
           "fingerprint": "6607a8fafe826a6a2ba8a9523d7c13f63ce283c24aa3c35db79f7f51e966faa7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "難事件の謎を突き破る",
           "gloss": "解決する",
           "status": "verified"
@@ -153,7 +126,7 @@
         {
           "key": "mw/1/vt/4c/1",
           "fingerprint": "b24a75762a1d172fb41350c65d572c7b99afffae59f33de09e51c3da2e1a7939",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "鍵の仕組みを攻略して開ける",
           "gloss": "金庫を破る",
           "status": "verified"
@@ -161,7 +134,7 @@
         {
           "key": "mw/1/vt/4d/1",
           "fingerprint": "8aaed15994c4c17e9ff7230ee0ac9fcb2e0fc9a9ab417c9a171819cb1d504771",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "細い隙間だけを作る",
           "gloss": "少し開ける",
           "status": "verified"
@@ -169,7 +142,7 @@
         {
           "key": "mw/1/vt/4e/1",
           "fingerprint": "c5ee21c6d2ecaa0213bf66f0c925cf1f94811d8b90cd0d13ee474e691933736a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "参入を阻む壁を破る",
           "gloss": "市場に食い込む",
           "status": "verified"
@@ -177,15 +150,15 @@
         {
           "key": "mw/1/vt/4f/1",
           "fingerprint": "a27f1d73ab3e2cea2481ae13847bf072f2429344145ad7f49b8333d6b648a413",
-          "core": "c2",
-          "interpretation": "固い表情が少し緩む",
+          "core": "c1",
+          "interpretation": "固い表情の一角がほころぶ",
           "gloss": "笑みを浮かべる",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/5a/1",
           "fingerprint": "16e2f25d6cb68a267e392ac4c33b9bd3fc8fb8ec702b474626f741434003e483",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "揺るがなかった自信に傷がつく",
           "gloss": "自信を揺るがす",
           "status": "verified"
@@ -193,7 +166,7 @@
         {
           "key": "mw/1/vt/5b/1",
           "fingerprint": "3946a4c38b283829c75071e12537cd1f5ae922d5e6d186cc60523cd0d6ef23b4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "悲しみで声の流れが切れる",
           "gloss": "声を詰まらせる",
           "status": "verified"
@@ -201,7 +174,7 @@
         {
           "key": "mw/1/vt/5c/1",
           "fingerprint": "99b6aac90f8d6290115382598ad7da353fd021c7bb3a6cf7561cc391830f9e28",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "ひと声で静けさを破る",
           "gloss": "静寂を破る",
           "status": "verified"
@@ -233,7 +206,7 @@
         {
           "key": "mw/2/noun/2/1",
           "fingerprint": "034d476d7629e180db8eec934781820ff08346f4f63f39b8bb23aa433fd744cc",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "ひと言で相手をちくりとからかう",
           "gloss": "軽口",
           "status": "verified"
@@ -241,7 +214,7 @@
         {
           "key": "mw/2/noun/3a/1",
           "fingerprint": "24e047be7c4d363b3ac7a5543f57abf716ad09e1dbe03fe6692408b724543d41",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "表面が割れて細い線が残る",
           "gloss": "ひび",
           "status": "verified"
@@ -249,7 +222,7 @@
         {
           "key": "mw/2/noun/3b/1",
           "fingerprint": "67bf3fa09adbf22e64813f45c630c2044a765289c98a50dfaa8c65384f32ab61",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "布の合わせ目が少し開く",
           "gloss": "隙間",
           "status": "verified"
@@ -257,7 +230,7 @@
         {
           "key": "mw/2/noun/4a/1",
           "fingerprint": "b64771f759970357e1d966fb2d1f024b45ac03b156eac95c2fd463aa05e9173a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "協力関係が崩れ始めた跡",
           "gloss": "亀裂",
           "status": "verified"
@@ -265,7 +238,7 @@
         {
           "key": "mw/2/noun/4b/1",
           "fingerprint": "0d2beba74bb93a49ae6ff6440dadc13a3ad1a580533f9055ac9e255dea0b49ae",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "緊張で声の調子が急に変わる",
           "gloss": "声の上ずり",
           "status": "verified"
@@ -273,7 +246,7 @@
         {
           "key": "mw/2/noun/4c/1",
           "fingerprint": "baed3b002fb5b674340b7b8dfcbdaf5a8193802e01aabd61bd36790f6a51eb2c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "常識から外れた人を見下す呼び名",
           "gloss": "変人",
           "status": "verified"
@@ -281,7 +254,7 @@
         {
           "key": "mw/2/noun/5/1",
           "fingerprint": "08494141fbf487d49f5a0238935798e461176111f2319c2362aed426c832e41c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "夜の闇が初めて切れる頃",
           "gloss": "夜明け直後",
           "status": "verified"
@@ -289,7 +262,7 @@
         {
           "key": "mw/2/noun/6/1",
           "fingerprint": "b1415cdae45d933f3a192ac77ce8e91b3068792844e253639346288bcb563ea3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "戸締まりを破って盗みに入ること",
           "gloss": "押し込み盗",
           "status": "verified"
@@ -321,8 +294,8 @@
         {
           "key": "mw/3/adjective/—/1",
           "fingerprint": "85ad676e1f393200f62c52ddf4ba11bc01b6ef32b068335f7dd736c44e383ac0",
-          "core": "c3",
-          "interpretation": "腕前を広くほめられるほどの",
+          "core": "c1",
+          "interpretation": "周囲がこぞって腕をほめるほどの",
           "gloss": "腕利きの",
           "status": "verified"
         },
@@ -330,14 +303,14 @@
           "key": "extra/crack down on",
           "fingerprint": "31f68d0a42ead1ac58aa71540ae6d5ac3e113d324256fff8b55b23a74825fb35",
           "core": "c1",
-          "interpretation": "違反に厳しい措置で臨む",
+          "interpretation": "厳しい一撃で違反を抑え込む",
           "gloss": "取り締まりを強める",
           "status": "verified"
         },
         {
           "key": "extra/crack someone up",
           "fingerprint": "7b2e082ba60ea577fdc5ee5753983af49b2a2b550f0e278b75cb3a845a0b5d30",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "こらえきれず笑いが吹き出すようにする",
           "gloss": "大笑いさせる",
           "status": "verified"
@@ -345,7 +318,7 @@
         {
           "key": "extra/fall through the cracks",
           "fingerprint": "07c7b244c5ec427fe1ff4ee430667b7ce98676719d18bd564db999dba488b309",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "制度の隙間に落ちて見過ごされる",
           "gloss": "支援から漏れる",
           "status": "verified"
@@ -353,7 +326,7 @@
         {
           "key": "extra/not all it is cracked up to be",
           "fingerprint": "0872ca9b4dc609ca2e257512eb2c6b63dcd5e736edb3653decaebcd32626655c",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "実際以上によいと周囲が言い立てる",
           "gloss": "ほめそやす",
           "status": "verified"

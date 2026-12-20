@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "空をさっと進む",
+          "image": "空をさっと飛ぶ",
           "origin": {
             "parts": [
               {
@@ -20,41 +20,14 @@
                 "meaning": "空を飛ぶ"
               }
             ],
-            "meaning": "空を飛ぶ"
+            "meaning": "空を飛ぶ",
+            "detail": "古英語 flēon（逃げる）。古英語 flēoge（飛ぶ虫）。fly（片側を留めた布）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "逃れて離れる",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 flēon",
-                "meaning": "逃げる"
-              }
-            ],
-            "meaning": "逃げる"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "羽のある小さな虫",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 flēoge",
-                "meaning": "飛ぶ虫"
-              }
-            ],
-            "meaning": "飛ぶ虫"
-          },
-          "bridge": ""
+          "bridge": "飛び去れば逃げる動きになる。風に舞う布や、羽で飛び回る虫にも注目する。"
         },
         {
           "id": "c4",
-          "image": "機転が利く",
+          "image": "人をうならせる鮮やかさ",
           "origin": {
             "parts": [
               {
@@ -64,35 +37,7 @@
             ],
             "meaning": "抜け目のない（由来不詳）"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c5",
-          "image": "風になびく布",
-          "origin": {
-            "parts": [
-              {
-                "form": "fly",
-                "meaning": "片側を留めた布"
-              }
-            ],
-            "meaning": "片側を留めた布"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c6",
-          "image": "しゃれて目を引く",
-          "origin": {
-            "parts": [
-              {
-                "form": "fly（俗語）",
-                "meaning": "抜け目のない（由来不詳）"
-              }
-            ],
-            "meaning": "抜け目のない（由来不詳）"
-          },
-          "bridge": "昔の俗語が復活したのか、新たに生まれたのかは不明。"
+          "bridge": "機転の鮮やかさと装いの鮮やかさ。古い俗語の復活か、新たな用法かは不明。"
         }
       ],
       "examples": [
@@ -115,7 +60,7 @@
         {
           "key": "mw/1/vi/1c/1",
           "fingerprint": "87a8b2456ff7547f69d408b55e3529862efd565e7d8b10cef101f3219c4f1141",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "風に乗って布が空中で揺れる",
           "gloss": "はためく",
           "status": "verified"
@@ -123,7 +68,7 @@
         {
           "key": "mw/1/vi/2a/1",
           "fingerprint": "b2523dad3d04f116e2206c4812e7e52de69640d15d8e7ac8cfda38bc9e445726",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "危険な場所を一気に離れる",
           "gloss": "逃げる",
           "status": "verified"
@@ -131,8 +76,8 @@
         {
           "key": "mw/1/vi/2b/1",
           "fingerprint": "a5d8e051449aa385930e5487171876e6c1d3598eb089f0939af26b4b83e8b3a0",
-          "core": "c2",
-          "interpretation": "心に残らず消えていく",
+          "core": "c1",
+          "interpretation": "心から飛び去ってしまう",
           "gloss": "吹き飛ぶ",
           "status": "verified"
         },
@@ -180,14 +125,14 @@
           "key": "mw/1/vi/6/1",
           "fingerprint": "b90994dffd77cf40e56ef0b9aec86eed2328f8b994d5f49a32498daefcf7ab96",
           "core": "c1",
-          "interpretation": "案や言い分が相手に通用する",
+          "interpretation": "案が飛び立つように受け入れられる",
           "gloss": "通る",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/1a/1",
           "fingerprint": "44c08fb09f8a437a857943f0c7d2f71a836d14031d4ced56345092d029c5de50",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "風にはためくように旗を上げる",
           "gloss": "掲げる",
           "status": "verified"
@@ -211,7 +156,7 @@
         {
           "key": "mw/1/vt/2a/1",
           "fingerprint": "e68f425cc971e7025a8d0665797842ae26e3b2f4303be7334af5e766383a5cd9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "危険を避けてその地を去る",
           "gloss": "国外へ逃れる",
           "status": "verified"
@@ -219,8 +164,8 @@
         {
           "key": "mw/1/vt/2b/1",
           "fingerprint": "9fd8698bf27e4f1a73f6d37dfb7079365a3f0ebbba51fedf93330ca8b8a7d068",
-          "core": "c2",
-          "interpretation": "人との関わりから遠ざかる",
+          "core": "c1",
+          "interpretation": "飛びのくように関わりを避ける",
           "gloss": "避ける",
           "status": "verified"
         },
@@ -251,15 +196,15 @@
         {
           "key": "mw/2/noun/4a/1",
           "fingerprint": "946ba3b9ad4400b6742bb0cbc55b63184f3b99eb6f43a665f02c1b06ac655941",
-          "core": "c5",
-          "interpretation": "片側に縫い付け留め具を覆う部分",
+          "core": "c1",
+          "interpretation": "片側だけ留めてめくれる布",
           "gloss": "前開き",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/4b(2)/1",
           "fingerprint": "8c2fde6039f64d10f56b6347b7d510eafea2d1d0f39eaf9420b38c9da4c26332",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "旗ざおから離れ自由になびく端",
           "gloss": "旗の先端",
           "status": "verified"
@@ -275,8 +220,8 @@
         {
           "key": "mw/2/noun/7/1",
           "fingerprint": "2fb0403189f59f72e56e228036e923a33d9ba8a612ea57e93fd2ade0d763a270",
-          "core": "c5",
-          "interpretation": "上からかぶせ雨を防ぐ布",
+          "core": "c1",
+          "interpretation": "テントの上に広げて雨を防ぐ布",
           "gloss": "外張り",
           "status": "verified"
         },
@@ -299,7 +244,7 @@
         {
           "key": "mw/4/noun/1/1",
           "fingerprint": "db54b051ea80edd6ec14523491a75bf69b76fbcdca2e70daedfa8b2bea8cd81b",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "飛ぶ虫の名に使われる要素",
           "gloss": "カゲロウ",
           "status": "verified"
@@ -307,7 +252,7 @@
         {
           "key": "mw/4/noun/2a/1",
           "fingerprint": "55d2c80c397263a7a5693cde10d88cbeb0c0d538c53ca4ec28873616cea7eaae",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "ハエと同じ分類の昆虫",
           "gloss": "ハエの仲間",
           "status": "verified"
@@ -315,7 +260,7 @@
         {
           "key": "mw/4/noun/2b/1",
           "fingerprint": "edd010d90516e351f9c6c1273e54c5145be25b76418b3f04600794027f8c4bc1",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "羽音を立てて飛ぶ虫",
           "gloss": "ハエ",
           "status": "verified"
@@ -323,15 +268,15 @@
         {
           "key": "mw/4/noun/3/1",
           "fingerprint": "1d124159c7ffd19b99b0db04101676152169c208d9ed4259bd9a672e691bc64c",
-          "core": "c3",
-          "interpretation": "虫に似せて魚を誘うもの",
+          "core": "c1",
+          "interpretation": "飛ぶ虫をまねた釣り針",
           "gloss": "毛針",
           "status": "verified"
         },
         {
           "key": "mw/5/adjective/1/1",
           "fingerprint": "3268ee646b307bc14e5da854f645d722c5409188da79faf7ebbf5428bbc6a527",
-          "core": "c6",
+          "core": "c4",
           "interpretation": "装いがうまく決まって見える",
           "gloss": "かっこいい",
           "status": "verified"
@@ -340,7 +285,7 @@
           "key": "mw/5/adjective/2/1",
           "fingerprint": "d9bd0d851e47bbe36ee2b47b6ba0deb76f77633cb94ee8a702c8a583e75b2983",
           "core": "c4",
-          "interpretation": "隙がなく簡単にはだまされない",
+          "interpretation": "機転が利いてだまされない",
           "gloss": "抜け目のない",
           "status": "verified"
         },
@@ -356,7 +301,7 @@
           "key": "extra/fly in the face of",
           "fingerprint": "044be33a1a1f2f85682a6140e3277bc87a8059f290d22442f1e6536654ace396",
           "core": "c1",
-          "interpretation": "正面からぶつかるほど相いれない",
+          "interpretation": "相手の顔めがけて飛ぶように逆らう",
           "gloss": "真っ向から反する",
           "status": "verified"
         },
@@ -371,7 +316,7 @@
         {
           "key": "extra/a fly in the ointment",
           "fingerprint": "c03fd9eae56a843f422f2d990c8fe1c717e23e2ade22fac1f4debcbd41a8f3ff",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "混じった虫のように全体を損ねる一点",
           "gloss": "玉にきず",
           "status": "verified"
@@ -536,7 +481,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "対象に当てる",
+          "image": "目的の相手や物に当てる",
           "origin": {
             "parts": [
               {
@@ -554,29 +499,7 @@
             ],
             "meaning": "折り重ねて付けること"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "相手に申し出る",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 ap-",
-                "meaning": "〜へ"
-              },
-              {
-                "form": "plic",
-                "meaning": "折る"
-              },
-              {
-                "form": "-ation",
-                "meaning": "行為"
-              }
-            ],
-            "meaning": "折り重ねて付けること"
-          },
-          "bridge": ""
+          "bridge": "課題に方法を、表面に薬を当てる。申し込みでは希望を受け付ける側に向ける。"
         }
       ],
       "examples": [
@@ -615,7 +538,7 @@
         {
           "key": "mw/1/noun/2a/1",
           "fingerprint": "9e450953e6876f654404ccd0ddfc2fe8670be05043003d3c03751704ab240e04",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "審査する相手に希望を届ける",
           "gloss": "申し込み",
           "status": "verified"
@@ -623,8 +546,8 @@
         {
           "key": "mw/1/noun/2b/1",
           "fingerprint": "e92b4342897adc0ed6e67115c4a107f4c0cf1564f98573a38f3a61639cf8894c",
-          "core": "c2",
-          "interpretation": "申し出の内容を記した書面",
+          "core": "c1",
+          "interpretation": "審査する相手に希望を伝える書面",
           "gloss": "申請書",
           "status": "verified"
         },
@@ -663,7 +586,7 @@
         {
           "key": "extra/submit an application",
           "fingerprint": "0aa261959397471e31b477911d78e82526ede3b3bee0439d54da3f8989ad7e8b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "受け付ける側へ書類を差し出す",
           "gloss": "申請書を提出する",
           "status": "verified"

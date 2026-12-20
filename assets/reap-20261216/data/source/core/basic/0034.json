@@ -303,7 +303,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "過去から先を見る",
+          "image": "一歩引いて成り行きを見込む",
           "origin": {
             "parts": [
               {
@@ -313,35 +313,7 @@
             ],
             "meaning": "望んだ、～するつもりだった"
           },
-          "bridge": "過去に立ち、その先の見込みや当時の意思を示す。"
-        },
-        {
-          "id": "c2",
-          "image": "一歩引いて見込む",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 wolde",
-                "meaning": "willanの過去形"
-              }
-            ],
-            "meaning": "望んだ、～するつもりだった"
-          },
-          "bridge": "現在の事実と距離を置けば仮定になり、相手への要求と距離を置けば丁寧になる。"
-        },
-        {
-          "id": "c3",
-          "image": "意思やいつもの傾向",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 wolde",
-                "meaning": "willanの過去形"
-              }
-            ],
-            "meaning": "望んだ"
-          },
-          "bridge": "意思だけでなく、そうなりがちな振る舞いも捉える。"
+          "bridge": "willの視点を過去に移せば当時の見込みや意思、現実から離せば仮定。相手の意思を決めつけずに聞けば丁寧になる。"
         }
       ],
       "examples": [
@@ -364,15 +336,15 @@
         {
           "key": "mw/1/auxiliary verb/3/1",
           "fingerprint": "26ff4e8c539dfc40cb377d1950481667c7895051477a9d592ae4ea8f0d547f1c",
-          "core": "c3",
-          "interpretation": "誰も自分からしようとしなかった",
+          "core": "c1",
+          "interpretation": "当時は誰にもその気がなかった",
           "gloss": "～しようとしなかった",
           "status": "verified"
         },
         {
           "key": "mw/1/auxiliary verb/4/1",
           "fingerprint": "1ae7855d2fa780129a14ff986d4816610c71d613d930b9dbc23446d3c841d690",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "状況から相手を控えめに推測する",
           "gloss": "～だろう",
           "status": "verified"
@@ -380,7 +352,7 @@
         {
           "key": "mw/1/auxiliary verb/4/2",
           "fingerprint": "caa708479be5f62b681e6bc5d3da1022f1a5af7ede5fac8cb00a4536ee031752",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "今の視点から過去を推し量る",
           "gloss": "～だっただろう",
           "status": "verified"
@@ -388,7 +360,7 @@
         {
           "key": "mw/1/auxiliary verb/5/1",
           "fingerprint": "866dadac567bb2b6bebf419a4170d96053db083c7500acf80ef078e71e75cb0d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手の意思を控えめに尋ねる",
           "gloss": "～していただけますか",
           "status": "verified"
@@ -396,7 +368,7 @@
         {
           "key": "mw/1/auxiliary verb/6/1",
           "fingerprint": "fb676b6c746fc1bcc1916bf7d1bd27018d35df35b09da17d17df0a302d1804f8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "選べるならどちらがいいかを示す",
           "gloss": "むしろ～したい",
           "status": "verified"
@@ -404,7 +376,7 @@
         {
           "key": "mw/1/auxiliary verb/7a/1",
           "fingerprint": "28b2bd649bd10f7aedc4d01495dba2de7282feb2fa9e7f95c498d075c7d8a4cc",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "現実と違う前提の先を想像する",
           "gloss": "～するだろう",
           "status": "verified"
@@ -412,31 +384,31 @@
         {
           "key": "mw/1/auxiliary verb/7b/1",
           "fingerprint": "db3f3ed5b62ada118696e3cdf2b7facd47ec4e81398610eef0cc51a2eb7e8ef9",
-          "core": "c3",
-          "interpretation": "相手に行動を変えてほしいと願う",
+          "core": "c1",
+          "interpretation": "今とは違う行動を期待する",
           "gloss": "～してくれればなあ",
           "status": "verified"
         },
         {
           "key": "mw/1/auxiliary verb/8/1",
           "fingerprint": "86893aac06fb5de2e053ad8e99c32bef203586588b8bd9e1ba6ebc45dbef853b",
-          "core": "c3",
-          "interpretation": "同じ状況でよく起きた行動",
+          "core": "c1",
+          "interpretation": "当時なら決まってそうした",
           "gloss": "よく～したものだ",
           "status": "verified"
         },
         {
           "key": "mw/1/auxiliary verb/9/1",
           "fingerprint": "2a91edc07e6992533a529aa372ea3b07100dbd12fda378c7aaefb65bbe3e5136",
-          "core": "c3",
-          "interpretation": "当時どれほどの収容力があったかを示す",
+          "core": "c1",
+          "interpretation": "当時ならどれだけ入るかを見込む",
           "gloss": "～を収容できた",
           "status": "verified"
         },
         {
           "key": "mw/1/auxiliary verb/10/1",
           "fingerprint": "d5155ab69ad32087b29a25c27a49197e1523a83bd428bc76366bee9e33d2c7a9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "見立てを断言せずに伝える",
           "gloss": "～のように思われる",
           "status": "verified"
@@ -444,15 +416,15 @@
         {
           "key": "mw/1/auxiliary verb/11a/1",
           "fingerprint": "025a625d3918b28409bddd03fc088dd32cf1778b55a82ceb74ca61a93a8d3d16",
-          "core": "c3",
-          "interpretation": "自分からその立場を目指す",
+          "core": "c1",
+          "interpretation": "その立場になった自分を思い描く",
           "gloss": "～しようとする",
           "status": "verified"
         },
         {
           "key": "mw/1/auxiliary verb/11b/1",
           "fingerprint": "e91a0c3d4c35aca739b70c47c3dd4859770d779b5ed97c781d57cf6d13cc9cc5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "選ぶとしたらどれを好むかを示す",
           "gloss": "～を希望する",
           "status": "verified"
@@ -460,7 +432,7 @@
         {
           "key": "mw/1/verb/12a/1",
           "fingerprint": "c6a11925e88964e778d80ba3bbe434aa19ce83c361a580ebca9805b0c192ac09",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "古い言い方で強い願いを直接示す",
           "gloss": "～ならいいのに",
           "status": "verified"
@@ -468,7 +440,7 @@
         {
           "key": "extra/would like to",
           "fingerprint": "392cf900ad6409a812dd03da343f50b653db2d9468524db7fbba35cfe5b93e1d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "望みを控えめに伝える",
           "gloss": "～したいのですが",
           "status": "verified"
@@ -476,7 +448,7 @@
         {
           "key": "extra/would like A to do",
           "fingerprint": "b8fcde82723b04ed53f35fe136b8e5140659f2e00166628eb65f7c857de00f19",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手にしてほしいことを控えめに示す",
           "gloss": "～していただきたい",
           "status": "verified"
@@ -484,7 +456,7 @@
         {
           "key": "extra/would love to",
           "fingerprint": "1ab5205c19bdfd55638935043745c6be8e94e76b8622df30c488d8c17140afb0",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "実現できないとしても強く望む",
           "gloss": "ぜひ～したい",
           "status": "verified"
@@ -492,7 +464,7 @@
         {
           "key": "extra/would you like ...",
           "fingerprint": "fbfa96d200a306adf7a0d736a67c2fbe9ecd7301e26c839db61f02d25dab51fc",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手の希望を尋ねて勧める",
           "gloss": "～はいかがですか",
           "status": "verified"
@@ -500,15 +472,15 @@
         {
           "key": "extra/would you mind doing",
           "fingerprint": "785cf880ceecba93f5ca0ef4ca2e3384dec381b5384e89d617d2557c515c5cb5",
-          "core": "c2",
-          "interpretation": "行動を負担に感じるかを尋ねる",
+          "core": "c1",
+          "interpretation": "仮に頼んだら負担かを尋ねる",
           "gloss": "～していただけますか",
           "status": "verified"
         },
         {
           "key": "extra/would you mind if",
           "fingerprint": "66a1f2edb306719b48898d43c166a6c36679e2b04969cc3715eb513b611a9163",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "仮に行ったら困るかを相手に尋ねる",
           "gloss": "～してもよいですか",
           "status": "verified"
@@ -516,7 +488,7 @@
         {
           "key": "extra/would rather A 過去形",
           "fingerprint": "fc1bb1c6b9857b9d0c4867853c71df01469f1f44d6f48356a203ea0930936496",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手がしない方を自分は望む",
           "gloss": "～しないでほしい",
           "status": "verified"
@@ -524,7 +496,7 @@
         {
           "key": "extra/would rather have done",
           "fingerprint": "3ed80af5afeca42c97ebb7e847eca721bfcb6a9a7aee5404939a7ea89012cd40",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "実際とは違う過去の選択を望む",
           "gloss": "～したかった",
           "status": "verified"
@@ -532,7 +504,7 @@
         {
           "key": "extra/would sooner",
           "fingerprint": "c214e92712fbe4eda292144e9eebd488b3687a345bf08e7e8dac77d980ccc94c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "二つなら先に選ぶ方を強く示す",
           "gloss": "～するくらいなら…する",
           "status": "verified"
@@ -540,7 +512,7 @@
         {
           "key": "extra/would have done",
           "fingerprint": "27614d02df34662a8f5ea227d103b1a5686ae91d087775b923149d2452cfe723",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "なかった場合の過去の結果を想像する",
           "gloss": "～していただろう",
           "status": "verified"
@@ -548,23 +520,23 @@
         {
           "key": "extra/wouldn't 無生物",
           "fingerprint": "a884fda31041fcdc374f45949c90dd63f363eb07af3c47959f9d332bde98bc4f",
-          "core": "c3",
-          "interpretation": "物がこちらの意図にどうしても応じない",
+          "core": "c1",
+          "interpretation": "何度試しても期待どおりに動かなかった",
           "gloss": "どうしても～なかった",
           "status": "verified"
         },
         {
           "key": "extra/would いかにもその人らしい行動",
           "fingerprint": "1db6c2a99f322fa193ca70d3d6ca7a1a233381ac1ba8a4ab633907150485d2a5",
-          "core": "c3",
-          "interpretation": "いかにも相手らしい行動を皮肉る",
+          "core": "c1",
+          "interpretation": "やっぱりそうするかと皮肉る",
           "gloss": "よりによって～する",
           "status": "verified"
         },
         {
           "key": "extra/would you care to",
           "fingerprint": "ce1e806ed2a086359afd247c1cffd22f7a1a716008026638873a02a116cb61b2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "参加したい気持ちがあるか丁寧に尋ねる",
           "gloss": "～なさいませんか",
           "status": "verified"
@@ -580,7 +552,7 @@
         {
           "key": "extra/if ... would",
           "fingerprint": "72d57b658f86720c905b0b1f39720038d70552b862150d2e2fd6ea79f165abde",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "相手の協力する意思を条件にする",
           "gloss": "～してさえくれれば",
           "status": "verified"
@@ -588,9 +560,9 @@
         {
           "key": "extra/used to do",
           "status": "verified",
-          "core": "c3",
+          "core": "c1",
           "gloss": "よく～したものだ",
-          "interpretation": "昔繰り返していた行動を振り返る",
+          "interpretation": "昔ならそうしたものだと振り返る",
           "fingerprint": "798b7d24ded6b964498115c5941e83d9b99193b40d90d64e908aec2d61927ba0"
         }
       ]

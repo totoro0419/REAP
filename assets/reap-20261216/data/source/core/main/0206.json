@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "次の成長のもとになる粒",
+          "image": "成長のもととしてまく種",
           "origin": {
             "parts": [
               {
@@ -20,24 +20,10 @@
                 "meaning": "まくもの・種の一粒"
               }
             ],
-            "meaning": "まけば芽を出す種"
+            "meaning": "まけば芽を出す種",
+            "detail": "種をまくことを表す語の競技用法。英語 seed（まく種）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "組み合わせの中に分けて置く",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 seed",
-                "meaning": "まく種"
-              }
-            ],
-            "meaning": "種をまくこと",
-            "detail": "種をまくことを表す語の競技用法"
-          },
-          "bridge": "種を離してまくように、強い選手を別々の枠に置く。"
+          "bridge": "将来育つ小さなもと。競技では、種を離してまくように強い選手を別々の枠に置く。"
         }
       ],
       "examples": [
@@ -108,8 +94,8 @@
         {
           "key": "mw/1/noun/5/1",
           "fingerprint": "b387b2bf2563fe316bc5933ef534113cb462dc0de840401295c1b5663ebeb064",
-          "core": "c2",
-          "interpretation": "最上位の枠を与えられた選手",
+          "core": "c1",
+          "interpretation": "分けて配置した強豪のうち最上位の選手",
           "gloss": "第1シードの選手",
           "status": "verified"
         },
@@ -172,7 +158,7 @@
         {
           "key": "mw/2/vt/4a/1",
           "fingerprint": "2458bb099cf7e7c0518102e80cd8a117ca25318a8f37637ff17b0a1132d036cd",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "強豪が早く当たらないよう分ける",
           "gloss": "シードを割り振る",
           "status": "verified"
@@ -180,7 +166,7 @@
         {
           "key": "mw/2/vt/4b/1",
           "fingerprint": "6ffc7e38bc971de37dd4b8039445fa87beba7c2e375070d61fab87cb80590ae1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "実力を評価して三番手の枠に置く",
           "gloss": "第3シードにする",
           "status": "verified"
@@ -206,7 +192,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "その場に根づかせる",
+          "image": "その場にしっかり据える",
           "origin": {
             "parts": [
               {
@@ -215,24 +201,9 @@
               }
             ],
             "meaning": "植えたばかりの草木",
-            "detail": "植えたばかりの若木や草（古英語 plante）"
+            "detail": "植えたばかりの若木や草（古英語 plante）。一定の場所に設置した機械や道具。英語 plant（植える・据える）。"
           },
-          "bridge": "植物のように人や考えを定着させる。"
-        },
-        {
-          "id": "c2",
-          "image": "据え付けた設備一式",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 plant",
-                "meaning": "植える・据える"
-              }
-            ],
-            "meaning": "据え付けた機械や道具",
-            "detail": "一定の場所に設置した機械や道具"
-          },
-          "bridge": "据えた機械から、それを収める施設全体へ。"
+          "bridge": "土に据えれば植物が根づく。機械を据え付ければ、生産に使う設備や工場をまとめて指せる。"
         }
       ],
       "examples": [
@@ -351,7 +322,7 @@
         {
           "key": "mw/2/noun/2a/1",
           "fingerprint": "8758d4c600f969c2b283d338adc782dc8e325de20e4eeb6cc6c293917934240a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "生産のために据えた施設",
           "gloss": "工場施設",
           "status": "verified"
@@ -359,15 +330,15 @@
         {
           "key": "mw/2/noun/2b/1",
           "fingerprint": "13f87eafc87b19419d6ba7a71dece72d9ecf61fb42642aed542d58bd24afa25b",
-          "core": "c2",
-          "interpretation": "生産設備をまとめた場所",
+          "core": "c1",
+          "interpretation": "生産設備をまとめて据えた場所",
           "gloss": "工場",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/2b.also/1",
           "fingerprint": "1e39d7b714c4133756751a02b2beda6c4f6ce5fb13094c66ca125578897f7c99",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "発電設備を一か所に集めた施設",
           "gloss": "発電所",
           "status": "verified"
@@ -375,15 +346,15 @@
         {
           "key": "mw/2/noun/2c/1",
           "fingerprint": "7c8d2742a9682ee61a4b594120e6cb5cdb90c5ac1f00ec9686a92cffd5ed93fe",
-          "core": "c2",
-          "interpretation": "事業を支える施設や機械の総体",
+          "core": "c1",
+          "interpretation": "事業のために据えた設備全体",
           "gloss": "設備一式",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/2d/1",
           "fingerprint": "64362aa744079f3af6595726693e8b88e1130250d3882f542e6f39f4843ef60f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "教育に使う建物や装置の全体",
           "gloss": "校舎や設備",
           "status": "verified"
@@ -400,7 +371,7 @@
           "key": "mw/2/noun/4/1",
           "fingerprint": "bf6f1305bee455a943f65cf54549b7528913c4b7f9b2a8459497b712e00c23f7",
           "core": "c1",
-          "interpretation": "前もって人中に紛れ込ませた人",
+          "interpretation": "前もって人の中に配置した仕込み役",
           "gloss": "さくら",
           "status": "verified"
         },
@@ -425,7 +396,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "花開いて勢いを見せる",
+          "image": "花のように表に広がる",
           "origin": {
             "parts": [
               {
@@ -433,24 +404,10 @@
                 "meaning": "花"
               }
             ],
-            "meaning": "開いた花・咲いている姿"
+            "meaning": "開いた花・咲いている姿",
+            "detail": "花を表す語が表面の色や薄い付着物も指す。英語 bloom（花・花のような色つや）。"
           },
-          "bridge": "花が開くように、勢いや成長が目に見えてくる。"
-        },
-        {
-          "id": "c2",
-          "image": "表面をふんわり覆う色や粉",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 bloom",
-                "meaning": "花・花のような色つや"
-              }
-            ],
-            "meaning": "花のような色つや",
-            "detail": "花を表す語が表面の色や薄い付着物も指す"
-          },
-          "bridge": "花の色つやを頬の赤みや果実の薄い粉に重ねる。"
+          "bridge": "成長が目に見える様子にも、表面にふわっと現れる色や粉にも重なる。"
         }
       ],
       "examples": [
@@ -513,15 +470,15 @@
         {
           "key": "mw/2/noun/3a/1",
           "fingerprint": "f3eb3457136644a5413078e01ff80b5b942b6dacb0b7d7c65fef9b64777e0cbd",
-          "core": "c2",
-          "interpretation": "果実の表面を薄く覆う粉",
+          "core": "c1",
+          "interpretation": "果皮にふわっと広がる薄い粉",
           "gloss": "果粉",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/3b/1",
           "fingerprint": "c0f2971067aca04513a537a7b278e6efcb51018748215cf45f314a165386aea0",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "頬の表面に差す淡い色",
           "gloss": "赤み",
           "status": "verified"
@@ -529,7 +486,7 @@
         {
           "key": "mw/2/noun/3b.broadly/1",
           "fingerprint": "ebc626c993bf03b1b01f02f5e01716ad76a4a2a9edd3aad03fdfe8efe0e23058",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "健康が肌の表面に表れた輝き",
           "gloss": "健康的なつや",
           "status": "verified"
@@ -537,7 +494,7 @@
         {
           "key": "mw/2/noun/3d/1",
           "fingerprint": "3ee44ee6b8130adbc37627c6a34cfcf687b5aa002e1276e1cd8ca110cad1d3eb",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "表面に浮かぶ薄い粉の層",
           "gloss": "白っぽい粉状の膜",
           "status": "verified"
@@ -577,7 +534,7 @@
         {
           "key": "mw/3/vi/2b/1",
           "fingerprint": "778cdf421af416e5731c35e8dd9c6b7b48357e02d01cbe3302b336c321921eb3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "頬に赤い色がふわっと差す",
           "gloss": "赤みが広がる",
           "status": "verified"
@@ -609,7 +566,7 @@
         {
           "key": "mw/3/vt/2/1",
           "fingerprint": "6199453c42c95cb71f8c981dd02c257830232955784f7e49f2d3a414153f7271",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "刺激で頬に赤みを浮かばせる",
           "gloss": "赤く染める",
           "status": "verified"

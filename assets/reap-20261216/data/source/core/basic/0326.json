@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "薄い紙の一枚",
+          "image": "薄く広がる一枚の紙",
           "origin": {
             "parts": [
               {
@@ -22,49 +22,7 @@
             ],
             "meaning": "紙・文書"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "紙に記したもの",
-          "origin": {
-            "parts": [
-              {
-                "form": "古仏語 papier",
-                "meaning": "紙・文書"
-              }
-            ],
-            "meaning": "紙・文書"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "紙で覆う",
-          "origin": {
-            "parts": [
-              {
-                "form": "古仏語 papier",
-                "meaning": "紙・文書"
-              }
-            ],
-            "meaning": "紙・文書"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c4",
-          "image": "書面にとどまる",
-          "origin": {
-            "parts": [
-              {
-                "form": "古仏語 papier",
-                "meaning": "紙・文書"
-              }
-            ],
-            "meaning": "紙・文書"
-          },
-          "bridge": ""
+          "bridge": "紙で包んだり覆ったりできる。文字を記せば紙がその内容を指し、紙の上だけなら現実とは限らない。"
         }
       ],
       "examples": [
@@ -95,7 +53,7 @@
         {
           "key": "mw/1/noun/2a/1",
           "fingerprint": "e4b5d69cb6722c420a7693379f65566f2f4a17489a41f16fc9b4a4cb7325b68c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "登録の事実を示す書類",
           "gloss": "登録証",
           "status": "verified"
@@ -103,7 +61,7 @@
         {
           "key": "mw/1/noun/2b/1",
           "fingerprint": "55c503e3dfee51e7c8e539775bf3500b6d3c3a9e3f5cecc6786eb1de37a6a15e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "情報を記した紙を一枚ずつ捉える",
           "gloss": "書類",
           "status": "verified"
@@ -111,7 +69,7 @@
         {
           "key": "mw/1/noun/2c/1",
           "fingerprint": "a9a8c86d78737d1cd7f63ca8dbdf6aba43df49423a389010b8a6f229d1793ff2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "研究成果をまとめて発表する文書",
           "gloss": "論文",
           "status": "verified"
@@ -119,7 +77,7 @@
         {
           "key": "mw/1/noun/2d/1",
           "fingerprint": "162947a1e719618b90b72181992cdfcea4d25a781d8f05a6e631f94e111bb768",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "課題への答えをまとめた文章",
           "gloss": "レポート",
           "status": "verified"
@@ -135,7 +93,7 @@
         {
           "key": "mw/1/noun/4/1",
           "fingerprint": "9769166c7031a2314644d74ce316d91e64cc4e90a60781a1e92fa1a7c9337557",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "定期的に印刷される報道媒体",
           "gloss": "新聞",
           "status": "verified"
@@ -143,7 +101,7 @@
         {
           "key": "mw/1/noun/5/1",
           "fingerprint": "d074d15ff65e09098371f85a5800f1b9ab51e154fc22e0ab824bdbb4b2b41372",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "支払いの約束を記した証券",
           "gloss": "短期社債",
           "status": "verified"
@@ -167,7 +125,7 @@
         {
           "key": "mw/2/vt/2/1",
           "fingerprint": "50b89b8f67e793d3eb81e076b8f293b88aeb81073e24973407dc4ad06aefa286",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "品物の周囲に紙を巻く",
           "gloss": "紙で包む",
           "status": "verified"
@@ -175,7 +133,7 @@
         {
           "key": "mw/2/vt/3/1",
           "fingerprint": "6c6d428e0793941196e8757684de8578e311ae43f0a3bb0de9d405d4d986653a",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "表面を紙で覆って飾る",
           "gloss": "紙を貼る",
           "status": "verified"
@@ -183,7 +141,7 @@
         {
           "key": "mw/2/vt/3.especially/1",
           "fingerprint": "bbb1cfa8c0ea2c031ddcaade5242393d656400774daa4f653aed4486eedd66a5",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "部屋の壁を紙で仕上げる",
           "gloss": "壁紙を貼る",
           "status": "verified"
@@ -192,14 +150,14 @@
           "key": "mw/2/vt/4/1",
           "fingerprint": "8ce46f23bcc92ef464c890f542703c6425517a47b7de521f0ebe8ef684eae6b4",
           "core": "c1",
-          "interpretation": "空席を招待券の客で埋める",
+          "interpretation": "紙の招待券を配って空席を埋める",
           "gloss": "無料招待で満席にする",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/5/1",
           "fingerprint": "f84c2b8e292a7c13ded390d0420e54125af933d510c43a623ca679f66c1e1087",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "多数の紙を一面に貼る",
           "gloss": "貼り尽くす",
           "status": "verified"
@@ -207,7 +165,7 @@
         {
           "key": "mw/2/vi/—/1",
           "fingerprint": "2a03df16ca1835cb8f6e3d0a7523b7dd7101e5856e9e981a492c6efc758abd48",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "壁の仕上げに紙を使う",
           "gloss": "壁紙を貼る",
           "status": "verified"
@@ -231,7 +189,7 @@
         {
           "key": "mw/3/adjective/2/1",
           "fingerprint": "f9e3c1816434e04fc583dee61f4239df3f04dd6495a82f3dc8421e2497577125",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "情報を物理的な紙に残す",
           "gloss": "紙の記録",
           "status": "verified"
@@ -239,15 +197,15 @@
         {
           "key": "mw/3/adjective/3/1",
           "fingerprint": "2043aba6a0f707800776defb0ae6de079912562b9bfd3da7dcf73687f1f5a8a0",
-          "core": "c4",
-          "interpretation": "現実の変化を伴わない",
+          "core": "c1",
+          "interpretation": "紙に記されただけで実態が伴わない",
           "gloss": "名目上の",
           "status": "verified"
         },
         {
           "key": "extra/on paper（理論上）",
           "fingerprint": "55049d80884241649b02af58ad851a185beff596e5665a0242f4147f24beaf82",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "計画を文字にした段階では",
           "gloss": "書面上は",
           "status": "verified"
@@ -255,7 +213,7 @@
         {
           "key": "extra/put ... on paper",
           "fingerprint": "56d4e3901b5f6d18546116b2e781330a617fab28f0c902768788d5a4f3ddaf67",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "頭の中の考えを文字に残す",
           "gloss": "書き出す",
           "status": "verified"
@@ -263,7 +221,7 @@
         {
           "key": "extra/paper over",
           "fingerprint": "39ddd77fcd94463ecbbefc8f4c2a0e8d9da2c4a82f8778fdba0228aa3dc45a04",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "表面だけ覆い問題を残す",
           "gloss": "取り繕う",
           "status": "verified"
@@ -279,7 +237,7 @@
         {
           "key": "extra/exam paper",
           "fingerprint": "f2a7301e7a6348197d4d366615f723d6c47425c1c6b1b24efaf96ef80f550841",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "問題を印刷した用紙",
           "gloss": "試験問題用紙",
           "status": "verified"
@@ -287,7 +245,7 @@
         {
           "key": "extra/paper trail",
           "fingerprint": "7b0d89f8d28c243bd141a5621efe2a820090fb48251d54232000eb3fdfaf95d3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "後から経緯をたどれる一連の記録",
           "gloss": "書類上の痕跡",
           "status": "verified"
@@ -305,25 +263,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "置かれた位置",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 posit",
-                "meaning": "置く"
-              },
-              {
-                "form": "-ion",
-                "meaning": "こと"
-              }
-            ],
-            "meaning": "置くこと"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "立っている側",
+          "image": "全体の中で占める位置",
           "origin": {
             "parts": [
               {
@@ -352,8 +292,8 @@
         {
           "key": "mw/1/noun/2/1",
           "fingerprint": "6559195362bf9dc4a8222e47b2a9ef32da882fe7b0777beea162de7f91491eac",
-          "core": "c2",
-          "interpretation": "議論で自分が支持する考え",
+          "core": "c1",
+          "interpretation": "議論で自分が立つ側の考え",
           "gloss": "立場",
           "status": "verified"
         },
@@ -377,7 +317,7 @@
           "key": "mw/1/noun/4/1",
           "fingerprint": "281a8b7890b15a2e0fb8f83cad93ac3b0d25397e5805e007191ad0fff70b187d",
           "core": "c1",
-          "interpretation": "投資対象をどれだけ保有しているか",
+          "interpretation": "市場での立場を決める保有量",
           "gloss": "持ち分",
           "status": "verified"
         },
@@ -432,7 +372,7 @@
         {
           "key": "extra/be in no position to",
           "fingerprint": "b9c88157847689e59a9da8319eb2063a4df74139360af3e944a7e35b9ef977b9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "他人に意見できる立場にいない",
           "gloss": "〜する資格がない",
           "status": "verified"
@@ -448,7 +388,7 @@
         {
           "key": "extra/take a position on",
           "fingerprint": "22a7d1d5f0a085246786050450effcfab1a1ee41fe5947586d8028111b5132c0",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "賛否のどちらに立つか決める",
           "gloss": "態度を決める",
           "status": "verified"
@@ -490,25 +430,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "隔たりが小さい",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 nēah",
-                "meaning": "近い"
-              },
-              {
-                "form": "-r",
-                "meaning": "比較"
-              }
-            ],
-            "meaning": "より近く"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "届く寸前",
+          "image": "隔たりがほんのわずか",
           "origin": {
             "parts": [
               {
@@ -537,7 +459,7 @@
         {
           "key": "mw/1/adverb/2/1",
           "fingerprint": "adcf21c5f02e42d992245699d946c4102b7742f57bc7941b66735d0e81b6a558",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "不可能という限界に近い",
           "gloss": "ほとんど",
           "status": "verified"
@@ -569,7 +491,7 @@
         {
           "key": "mw/3/adjective/1b/1",
           "fingerprint": "5b2967956ee8303abce00dfde68fd99edbd474d5058856cfb760b52015b3ce40",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "接触する寸前まで行く",
           "gloss": "衝突しかけた",
           "status": "verified"
@@ -577,7 +499,7 @@
         {
           "key": "mw/3/adjective/1c/1",
           "fingerprint": "e33e568b2085ac048c48cc1304d319ebd0fdd872261209525ba176d7450cace7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "危険との差がわずか",
           "gloss": "間一髪の",
           "status": "verified"
@@ -617,7 +539,7 @@
         {
           "key": "mw/3/adjective/6a/1",
           "fingerprint": "9781ee5530c1899eeb4029d379d0e73f05c8008c81a50449fa454830f0328c29",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "本来の状態とほぼ区別がつかない",
           "gloss": "ほぼ〜同然の",
           "status": "verified"
@@ -626,7 +548,7 @@
           "key": "mw/3/adjective/6b/1",
           "fingerprint": "73e9783f94e44be05205c2f4548bef77abb14df2428f38f9dc7a9da841a1da28",
           "core": "c1",
-          "interpretation": "本物の質感に似せた",
+          "interpretation": "本物との差が小さくなるよう似せた",
           "gloss": "模造の",
           "status": "verified"
         },
@@ -649,7 +571,7 @@
         {
           "key": "extra/near to doing",
           "fingerprint": "36d8da45209e6c66b497bfaf2a7d535b9e2036bfddddd2d380b3494e5d8a7b2c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "行動に移す一歩手前で止まる",
           "gloss": "〜しかける",
           "status": "verified"
@@ -657,7 +579,7 @@
         {
           "key": "extra/nowhere near",
           "fingerprint": "1b306c9eb6d415e2c9de2b5462510bd80fed97ac5e5fdf17f55ae82053ff202d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "到達点との距離の小ささを否定する",
           "gloss": "完成には程遠い",
           "status": "verified"

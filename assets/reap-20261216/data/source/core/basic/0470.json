@@ -91,7 +91,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "何かを限定しない",
+          "image": "何なのかを絞らない",
           "origin": {
             "parts": [
               {
@@ -105,25 +105,7 @@
             ],
             "meaning": "何であっても"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "何かを強く問う",
-          "origin": {
-            "parts": [
-              {
-                "form": "what",
-                "meaning": "何"
-              },
-              {
-                "form": "ever",
-                "meaning": "どこまでも"
-              }
-            ],
-            "meaning": "何であっても"
-          },
-          "bridge": ""
+          "bridge": "どの可能性も残せば「何でも」。疑問文では見当もつかないことを強めて「一体何が」になる。"
         }
       ],
       "examples": [
@@ -154,7 +136,7 @@
         {
           "key": "mw/1/pronoun/2/1",
           "fingerprint": "95f2df8cca59bab6a5058e14060495aa1b91db4b073a157d46331baf6a2c476f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "理由が思い当たらず強く尋ねる",
           "gloss": "一体何が",
           "status": "verified"
@@ -234,8 +216,8 @@
         {
           "key": "extra/whatever became of",
           "fingerprint": "57ebbc7180c0fc8c7bb1daa9d145826f3da971b90ed995cdc06e47b2559ef140",
-          "core": "c2",
-          "interpretation": "その後の行方を強く尋ねる",
+          "core": "c1",
+          "interpretation": "行方の見当もつかず強く尋ねる",
           "gloss": "一体どうなった",
           "status": "verified"
         },

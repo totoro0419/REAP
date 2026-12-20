@@ -247,31 +247,17 @@
       "cores": [
         {
           "id": "c1",
-          "image": "目印を付けて取り出す",
+          "image": "見分けるための目印",
           "origin": {
             "parts": [
               {
                 "form": "ラテン語 nota",
-                "meaning": "印・記号"
+                "meaning": "印・記号、文字・記号"
               }
             ],
             "meaning": "ほかと見分けるための印"
           },
-          "bridge": "心に印を付けるように注意を向ける。"
-        },
-        {
-          "id": "c2",
-          "image": "一つ聞き分けられる響き",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 nota",
-                "meaning": "文字・記号"
-              }
-            ],
-            "meaning": "音を表す記号にも使われた印"
-          },
-          "bridge": "楽譜の印から音へ、さらに目立つ印象へ。"
+          "bridge": "紙や心に残せば記録になる。楽譜の印は一つの音を表し、香りや声の中にも聞き分けるように拾える特徴がある。"
         }
       ],
       "examples": [
@@ -310,15 +296,15 @@
         {
           "key": "mw/2/noun/1a(2)/1",
           "fingerprint": "5e05526822f4642b21221bad644adbbd19b48f666dffb63acdc4e2f957857247",
-          "core": "c2",
-          "interpretation": "一つの高さを保った響き",
+          "core": "c1",
+          "interpretation": "楽譜の一つの印に対応する響き",
           "gloss": "音",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/1a(3)/1",
           "fingerprint": "da7dea76c642b44a02276209b84325316cace8d8f4fc5a9471ffc59a60ae85bf",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "続く声の一音ずつを捉える",
           "gloss": "鳴き声",
           "status": "verified"
@@ -326,7 +312,7 @@
         {
           "key": "mw/2/noun/1b/1",
           "fingerprint": "0649247c7ef7b51457d5d15bf9119ee3d36cee1b3d9f112efdac5b9470249626",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一つの音を紙の上で表す印",
           "gloss": "音符",
           "status": "verified"
@@ -334,15 +320,15 @@
         {
           "key": "mw/2/noun/2a/1",
           "fingerprint": "72a3cbdd420c4e9139155c128743ac4d5211f76fd86e62b7546cd3e9cca6a501",
-          "core": "c2",
-          "interpretation": "混ざった香りの一成分を拾う",
+          "core": "c1",
+          "interpretation": "混じった香りの中に一つを嗅ぎ分ける",
           "gloss": "ほのかな香り",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/2b/1",
           "fingerprint": "5d55eb4093ecd9179130b2a4f2a63e53ca9a9aaffac98b4e04a82bda0b79eddb",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "声に混じる気持ちを聞き取る",
           "gloss": "響き",
           "status": "verified"
@@ -478,8 +464,8 @@
         {
           "key": "extra/on a different note",
           "fingerprint": "9daaa70cc5b7a7169658bb67c61ab881bf1846a96b7f2ac5ad5991d1c4f57b26",
-          "core": "c2",
-          "interpretation": "曲調を変えるように話題を移す",
+          "core": "c1",
+          "interpretation": "別の音に移るように話題を変える",
           "gloss": "話は変わるが",
           "status": "verified"
         }

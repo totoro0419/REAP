@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "価値をやり取りするお金",
+          "image": "価値を金額に表したもの",
           "origin": {
             "parts": [
               {
@@ -20,23 +20,10 @@
                 "meaning": "造幣所・鋳造貨幣"
               }
             ],
-            "meaning": "造幣所・鋳造貨幣"
+            "meaning": "造幣所・鋳造貨幣",
+            "detail": "英語 money（金銭）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "勝負どころで頼れる",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 money",
-                "meaning": "金銭"
-              }
-            ],
-            "meaning": "金銭"
-          },
-          "bridge": "選手を評価する形容詞での用法。"
+          "bridge": "お金が価値の目安になる。選手については、大事な場面で価値を発揮することを表す。"
         }
       ],
       "examples": [
@@ -131,8 +118,8 @@
         {
           "key": "mw/2/adjective/—/1",
           "fingerprint": "3f334f85f0b0e38625400a17a439ad3abb41abcd570d8507d2561b33d22b5dfe",
-          "core": "c2",
-          "interpretation": "勝負がかかった場面で頼りになる",
+          "core": "c1",
+          "interpretation": "勝負どころで真価を発揮する",
           "gloss": "勝負強い",
           "status": "verified"
         },
@@ -180,7 +167,7 @@
           "key": "extra/right on the money",
           "fingerprint": "1b7d00ec50bba4396258c741e36850d2d72a151bbcbb43c3d80d04031be01ec4",
           "core": "c1",
-          "interpretation": "見積もりが的にぴたりと合う",
+          "interpretation": "見積もりが狙った値にぴたりと合う",
           "gloss": "正確に",
           "status": "verified"
         },
@@ -336,7 +323,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "方法や程度を限定しない",
+          "image": "「どんなに」と幅を広げる",
           "origin": {
             "parts": [
               {
@@ -345,48 +332,12 @@
               },
               {
                 "form": "ever",
-                "meaning": "範囲を限定しない"
+                "meaning": "範囲を限定しない、疑問を強める"
               }
             ],
             "meaning": "どのようにでも"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "予想を覆してつなぐ",
-          "origin": {
-            "parts": [
-              {
-                "form": "how",
-                "meaning": "どのように・どれほど"
-              },
-              {
-                "form": "ever",
-                "meaning": "範囲を限定しない"
-              }
-            ],
-            "meaning": "どのようであっても"
-          },
-          "bridge": "前の内容を認めた上で、別の面を示す。"
-        },
-        {
-          "id": "c3",
-          "image": "方法を強く問う",
-          "origin": {
-            "parts": [
-              {
-                "form": "how",
-                "meaning": "どのように・どれほど"
-              },
-              {
-                "form": "ever",
-                "meaning": "疑問を強める"
-              }
-            ],
-            "meaning": "一体どうやって"
-          },
-          "bridge": ""
+          "bridge": "方法や程度を限らず、どうであれと受ければ譲歩や逆接になる。疑問文では方法への強い疑問を表す。"
         }
       ],
       "examples": [
@@ -417,16 +368,16 @@
         {
           "key": "mw/2/adverb/2/1",
           "fingerprint": "ce2e358d8de3dd5803907865ef9cb39763693d66097e2c76d3ae91f47ee7b82e",
-          "core": "c2",
-          "interpretation": "前の内容からの予想を覆す",
+          "core": "c1",
+          "interpretation": "前の話を踏まえて逆の面を示す",
           "gloss": "しかし",
           "status": "verified"
         },
         {
           "key": "mw/2/adverb/3/1",
           "fingerprint": "1e916758e3228468b0ed688380625245cb85b123d2e127e2d8002acdba3577ae",
-          "core": "c3",
-          "interpretation": "方法への疑問を驚きで強める",
+          "core": "c1",
+          "interpretation": "どんな方法なら可能かと驚く",
           "gloss": "一体どうやって",
           "status": "verified"
         },
@@ -465,16 +416,16 @@
         {
           "key": "extra/however in mid-sentence",
           "fingerprint": "8d78d5b7590b251a5ee6ecfe2b21b1ee3cf4537ccb3abade459e32f9587b9c9c",
-          "core": "c2",
-          "interpretation": "先の結果との対照を文中で示す",
+          "core": "c1",
+          "interpretation": "先の結果を認めつつ別の面を示す",
           "gloss": "ところが",
           "status": "verified"
         },
         {
           "key": "extra/however at the end",
           "fingerprint": "52db7fc754daf722f51c12bbd347753ff6ff97b4bf66f04e1a6473a9e17f240e",
-          "core": "c2",
-          "interpretation": "文末で前の情報に制約を添える",
+          "core": "c1",
+          "interpretation": "先の情報を認めつつ制限を加える",
           "gloss": "とはいえ",
           "status": "verified"
         },

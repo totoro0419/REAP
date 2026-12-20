@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "段階を踏んで進む",
+          "image": "順を追って先へ進む",
           "origin": {
             "parts": [
               {
@@ -24,23 +24,10 @@
                 "meaning": "行く"
               }
             ],
-            "meaning": "前に進むこと"
+            "meaning": "前に進むこと",
+            "detail": "英語 procession（行列・行進）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "列をなして進む",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 procession",
-                "meaning": "行列・行進"
-              }
-            ],
-            "meaning": "行列で進む"
-          },
-          "bridge": ""
+          "bridge": "手続きなら段階を追って進み、行列なら人が順に進む。"
         }
       ],
       "examples": [
@@ -120,7 +107,7 @@
           "key": "mw/2/vt/1b(2)/1",
           "fingerprint": "b050da07ba65fd88cafbc4f9553932ab0368929ffa28b458b312b79c0162aec3",
           "core": "c1",
-          "interpretation": "信号を判断に使える形にする",
+          "interpretation": "信号を手順に沿って使える形にする",
           "gloss": "処理する",
           "status": "verified"
         },
@@ -136,7 +123,7 @@
           "key": "mw/2/vt/1c/1",
           "fingerprint": "c7c4f271ceeb91cafbc04632dc3fc57054acec4c078bf652edd08beefa508952",
           "core": "c1",
-          "interpretation": "薬を使って髪の性質を変える",
+          "interpretation": "薬剤を使う工程で髪質を変える",
           "gloss": "薬剤で処理する",
           "status": "verified"
         },
@@ -167,7 +154,7 @@
         {
           "key": "mw/4/vi/—/1",
           "fingerprint": "b232a73e17586ef0e2868b6e08ac2e61c95c655340d3f1e5f377c0d23772caf4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "二人ずつ列を組んで進む",
           "gloss": "行進して入る",
           "status": "verified"
@@ -306,7 +293,7 @@
           "key": "mw/2/vi/2/1",
           "fingerprint": "3e4f322321c0cc72f31e35fe19879f06379d835404fbaffc753ce60a01a319f8",
           "core": "c1",
-          "interpretation": "ほかに手がなく代わりを使う",
+          "interpretation": "ほかに道がなくその手段に向かう",
           "gloss": "〜に頼る",
           "status": "verified"
         },

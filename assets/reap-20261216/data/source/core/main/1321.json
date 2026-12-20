@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "支えや目印になる長い棒",
+          "image": "両端を結ぶ一本の軸",
           "origin": {
             "parts": [
               {
@@ -20,23 +20,10 @@
                 "meaning": "くい・棒"
               }
             ],
-            "meaning": "地面に立てるくい"
+            "meaning": "地面に立てるくい",
+            "detail": "ギリシャ語 polos（回転の軸・極）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "軸の端や基準になる極",
-          "origin": {
-            "parts": [
-              {
-                "form": "ギリシャ語 polos",
-                "meaning": "回転の軸・極"
-              }
-            ],
-            "meaning": "回転の基準となる軸"
-          },
-          "bridge": ""
+          "bridge": "実物なら長い棒。別由来の「極」も、見えない軸の端を思い描くと、地球の両極や対立する二つの立場が見えてくる。"
         },
         {
           "id": "c3",
@@ -74,7 +61,7 @@
           "key": "mw/1/noun/4/1",
           "fingerprint": "d3c563bb00087c180c91c2d42485cc5b17ddf0eaa128956134a752e1bfb89e02",
           "core": "c1",
-          "interpretation": "スタートで先頭に立つ位置",
+          "interpretation": "目印の柱に近い最前の出発位置",
           "gloss": "ポールポジション",
           "status": "verified"
         },
@@ -113,7 +100,7 @@
         {
           "key": "mw/3/noun/1/1",
           "fingerprint": "5502832c2c29a1be7674ab22cb9ae3b624427a8f89586a054384f91c2894431c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "地球の自転軸の両端",
           "gloss": "両極",
           "status": "verified"
@@ -121,7 +108,7 @@
         {
           "key": "mw/3/noun/2a/1",
           "fingerprint": "6cf4242a8d1498fad5eb673becaa594ca0f85d74405e62edc74e2d0ed8b33c31",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "感情が振れる両端",
           "gloss": "両極端",
           "status": "verified"
@@ -129,15 +116,15 @@
         {
           "key": "mw/3/noun/2b/1",
           "fingerprint": "8e9b20acca8b1e08089491cba34dc4ed35337ccf48e1e4303b9476391f60b8d2",
-          "core": "c2",
-          "interpretation": "磁石のように人を集める点",
+          "core": "c1",
+          "interpretation": "磁極のように人を引きつける点",
           "gloss": "人を引きつける中心",
           "status": "verified"
         },
         {
           "key": "mw/3/noun/3a/1",
           "fingerprint": "a4b7900912cf3d6d26d32872882c2bbbec2c67364442b38f7685ea00c84a1013",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "電池の正負に分かれた端",
           "gloss": "電極",
           "status": "verified"
@@ -145,7 +132,7 @@
         {
           "key": "mw/3/noun/3b/1",
           "fingerprint": "6d63af7ba90eb0c182fa51f3a9bba00ead1110a145d1c3d65a1950cd2e7275cc",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "磁力が強く働く端",
           "gloss": "磁極",
           "status": "verified"
@@ -153,7 +140,7 @@
         {
           "key": "mw/3/noun/4/1",
           "fingerprint": "263d69c29e8b61afc5d8bc1ea7465405e39038130efd671a67c1c31dd2ba909a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "細胞内で向かい合う二つの端",
           "gloss": "細胞の極",
           "status": "verified"
@@ -161,7 +148,7 @@
         {
           "key": "mw/3/noun/5a/1",
           "fingerprint": "b0df4b084cd86b407b941bfa90df38ab151ab280f14030046a7a29880eb830ed",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "距離を測り始める基準点",
           "gloss": "極・原点",
           "status": "verified"
@@ -185,7 +172,7 @@
         {
           "key": "extra/poles apart",
           "fingerprint": "3e9d29e3bcf3b3368642fcfeb1ebf9e1b60de27c74b29ab4d67d3c15b4d0b2fe",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "両極ほど離れ一致しない",
           "gloss": "正反対だ",
           "status": "verified"

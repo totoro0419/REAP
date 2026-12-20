@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "先の実りを見込んで注ぎ込む",
+          "image": "衣を着せるように与える",
           "origin": {
             "parts": [
               {
@@ -20,27 +20,10 @@
                 "meaning": "資金を投じる"
               }
             ],
-            "meaning": "資本に新しい形を与える"
+            "meaning": "資本に新しい形を与える",
+            "detail": "in-（中へ）。vestire（衣を着せる）。"
           },
-          "bridge": "衣を着せるように資金の形を変える発想とされる"
-        },
-        {
-          "id": "c2",
-          "image": "衣のようにまとわせる",
-          "origin": {
-            "parts": [
-              {
-                "form": "in-",
-                "meaning": "中へ"
-              },
-              {
-                "form": "vestire",
-                "meaning": "衣を着せる"
-              }
-            ],
-            "meaning": "衣を着せて包む"
-          },
-          "bridge": ""
+          "bridge": "地位や力をまとわせる。投資は衣を着せ替えるように、資金に新しい形を与えて実りを待つと捉える。"
         }
       ],
       "examples": [
@@ -48,7 +31,7 @@
           "key": "mw/1/vt/1/1",
           "fingerprint": "207bf91d2b9dcd3c60500e2eac6732079edea4a81918fdcd08d975076163802e",
           "core": "c1",
-          "interpretation": "成長を見込んで会社に金を入れる",
+          "interpretation": "成長を期待して会社に資金を持たせる",
           "gloss": "出資した",
           "status": "verified"
         },
@@ -56,7 +39,7 @@
           "key": "mw/1/vt/2/1",
           "fingerprint": "3770ef80bcda54aa31d5930e6bca1779c2c9c34f16f5c3a5d0ece315ef308977",
           "core": "c1",
-          "interpretation": "成果を願って時間と労力を注ぐ",
+          "interpretation": "成果を願い時間と労力をそこに振り向ける",
           "gloss": "費やしてきた",
           "status": "verified"
         },
@@ -79,7 +62,7 @@
         {
           "key": "mw/2/vt/1a/1",
           "fingerprint": "f6feaffed6d7642d6825ddfa0ce426b5563c9f7c7257d05149bc39fff9357ead",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "地位を示す品を身に帯びさせる",
           "gloss": "授けられた",
           "status": "verified"
@@ -87,7 +70,7 @@
         {
           "key": "mw/2/vt/1b/1",
           "fingerprint": "035f4213a96bdb377c6952df0151dfbf512443446ab891bdeaeee45c240afc18",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "人に権限をまとわせる",
           "gloss": "権限を与える",
           "status": "verified"
@@ -95,7 +78,7 @@
         {
           "key": "mw/2/vt/1c/1",
           "fingerprint": "6b994e7a08a2eadfe8df82647deaae7b0a9ebd1fefa84d28ca63dcae0e51e2ac",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "inの相手に権力を持たせる",
           "gloss": "権力を委ねる",
           "status": "verified"
@@ -103,7 +86,7 @@
         {
           "key": "mw/2/vt/2/1",
           "fingerprint": "d483e4340a4236712e85ce54be3b890fd98147aba3aa3db8cc48d1c72143b7f9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "言葉に感情をまとわせる",
           "gloss": "温かみを添えた",
           "status": "verified"
@@ -111,7 +94,7 @@
         {
           "key": "mw/2/vt/3/1",
           "fingerprint": "66a8ba6ee31679a2ee3ef842daf02ba99f92e11cfe6b8d24577e5a6be7676d2c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一帯を衣のように包み込む",
           "gloss": "覆った",
           "status": "verified"
@@ -119,7 +102,7 @@
         {
           "key": "mw/2/vt/4/1",
           "fingerprint": "b1321da712edf42b8a443e0b70dbad6319f64f5873c4d71eed685e9d2bafd961",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "身に衣をまとわせる",
           "gloss": "着せた",
           "status": "verified"
@@ -127,7 +110,7 @@
         {
           "key": "mw/2/vt/5/1",
           "fingerprint": "1c6c8635777e34641003daf0d99763b47aed63563ccdc062a3931f95391aa208",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "周囲を囲んで外と切り離す",
           "gloss": "包囲した",
           "status": "verified"
@@ -136,7 +119,7 @@
           "key": "extra/invest in",
           "fingerprint": "ae082dfe7de49c343d11c1f9a7cbeff3d3df0dab930aae2645cd0c4bd1407879",
           "core": "c1",
-          "interpretation": "長く役立つと見て金をかける",
+          "interpretation": "長く使う物にお金の形を変える",
           "gloss": "奮発して買った",
           "status": "verified"
         }

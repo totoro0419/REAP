@@ -14,7 +14,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "最初の次に続く",
+          "image": "一番目に続く",
           "origin": {
             "parts": [
               {
@@ -22,63 +22,10 @@
                 "meaning": "後に続く"
               }
             ],
-            "meaning": "後に続く"
+            "meaning": "後に続く",
+            "detail": "ラテン語 secundāre は「助ける」。秒は secunda pars minuta（二度目に細分した部分）。出向の用法にはフランス語 en second（第二の位置に）が関わる。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "人の後ろで支える",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 secundāre",
-                "meaning": "助ける"
-              }
-            ],
-            "meaning": "助ける"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "分をさらに六十分割",
-          "origin": {
-            "parts": [
-              {
-                "form": "secunda",
-                "meaning": "二番目の"
-              },
-              {
-                "form": "pars",
-                "meaning": "部分"
-              },
-              {
-                "form": "minuta",
-                "meaning": "細分された"
-              }
-            ],
-            "meaning": "二度目に細かくした部分"
-          },
-          "bridge": "時間や角度では分の次の単位。短い瞬間にも使う。"
-        },
-        {
-          "id": "c4",
-          "image": "別の所属へ一時移す",
-          "origin": {
-            "parts": [
-              {
-                "form": "フランス語 en",
-                "meaning": "〜の位置に"
-              },
-              {
-                "form": "second",
-                "meaning": "第二の"
-              }
-            ],
-            "meaning": "士官の第二の地位に"
-          },
-          "bridge": "軍人を通常の任務から別の任務に回す用法が、会社などにも広がった。"
+          "bridge": "先に立つ人に続けば補佐、本来の任務に次ぐ別の任務に回せば出向。時間や角度は二度目の六十分割で秒になる。"
         }
       ],
       "examples": [
@@ -165,16 +112,16 @@
         {
           "key": "mw/2/noun/2/1",
           "fingerprint": "716534944101010a2ae17c32d46b0a725db5820072c5c5e5216a74a47d3560cc",
-          "core": "c2",
-          "interpretation": "主となる人のそばで仕事を支える",
+          "core": "c1",
+          "interpretation": "主役の次に控えて支える人",
           "gloss": "補佐役",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/2.especially/1",
           "fingerprint": "fd3fb84863aed230337b4e5ba0c1a207e5e4c9303ac49eaafff7f9198290c67f",
-          "core": "c2",
-          "interpretation": "試合の合間に選手を支える人",
+          "core": "c1",
+          "interpretation": "選手の後ろに控えて支える人",
           "gloss": "セコンド",
           "status": "verified"
         },
@@ -214,7 +161,7 @@
           "key": "mw/2/noun/4a/1",
           "fingerprint": "453870948978201aa843762ce3270e20d6c12955a6be86204c61cfcda37f03fa",
           "core": "c1",
-          "interpretation": "一級品の基準から外れた品",
+          "interpretation": "一級の次の等級に入る品",
           "gloss": "二級品",
           "status": "verified"
         },
@@ -229,7 +176,7 @@
         {
           "key": "mw/2/noun/5/1",
           "fingerprint": "18170083138e8170867cc705e858a13552f34c12f8b2d731967c7c0ef4fab127",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "提案に続いて支持を示すこと",
           "gloss": "賛同",
           "status": "verified"
@@ -285,7 +232,7 @@
         {
           "key": "mw/4/noun/1a/1",
           "fingerprint": "fc7357e03f2610bebf795a0548c4b946d7c7a9b0e8a5f956dbba9dd2751ac7ae",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "角度の一分をさらに六十分割する",
           "gloss": "角秒",
           "status": "verified"
@@ -293,7 +240,7 @@
         {
           "key": "mw/4/noun/1b/1",
           "fingerprint": "965e3801be1352437e5fbf8e83a6d8c38ddd49a0bdb0a9d5c7510c98d34a0d92",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "一分をさらに六十分割した時間",
           "gloss": "秒",
           "status": "verified"
@@ -301,15 +248,15 @@
         {
           "key": "mw/4/noun/1b/2",
           "fingerprint": "32196fb63c6fe58f975e111b32a46dc5e4688a7b3719abe5d924ee1db62df0e5",
-          "core": "c3",
-          "interpretation": "時間を測る基本の単位",
+          "core": "c1",
+          "interpretation": "分をさらに割った秒を時間の基準とする",
           "gloss": "秒",
           "status": "verified"
         },
         {
           "key": "mw/4/noun/2/1",
           "fingerprint": "5ced28fbfa1dbd0680fb86b61d9fc47c330cd217086bf49aa7eaa69eba22c5e7",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "ごく短い時間を一秒にたとえる",
           "gloss": "ちょっと",
           "status": "verified"
@@ -317,7 +264,7 @@
         {
           "key": "mw/5/vt/1a/1",
           "fingerprint": "1c6271ec491a50912b8eaefa4944fda992f28955182214adaa9630d2de1b89e2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "先に動いた人に力を添える",
           "gloss": "後押しする",
           "status": "verified"
@@ -325,7 +272,7 @@
         {
           "key": "mw/5/vt/2a/1",
           "fingerprint": "5c59f6a9e8bcd0f885d20b8b7ade255958bf422b42bb2458265ac90c5941672e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手の意見に続いて支持を示す",
           "gloss": "賛成する",
           "status": "verified"
@@ -333,16 +280,16 @@
         {
           "key": "mw/5/vt/2b/1",
           "fingerprint": "6e1a74a5d51cc87d65361a7770fe6e7fe42024449530bd6e1cbcafbffb0b8568",
-          "core": "c2",
-          "interpretation": "動議を審議に進めるため支持する",
+          "core": "c1",
+          "interpretation": "提案者に続いて動議を支持する",
           "gloss": "賛同する",
           "status": "verified"
         },
         {
           "key": "mw/5/vt/3/1",
           "fingerprint": "5efeb6748de7b06ae9946a09ac4f548f043c1da69bb97742fd8532a21631e9e6",
-          "core": "c4",
-          "interpretation": "元の所属を残して別の任務に回す",
+          "core": "c1",
+          "interpretation": "本来の任務から第二の任務へ回す",
           "gloss": "出向させる",
           "status": "verified"
         },
@@ -389,7 +336,7 @@
         {
           "key": "extra/the second + clause",
           "fingerprint": "a86c518122bd3487cf3429e203fbcf93572d11065a484fcbe1696229e4097fa7",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "二つの出来事が同じ一瞬に重なる",
           "gloss": "〜した瞬間に",
           "status": "verified"
@@ -397,7 +344,7 @@
         {
           "key": "extra/in a second",
           "fingerprint": "98a4a31cd421d3e9895c7e19d66f00ec180b1fc65eef109dadaae6a639e1db61",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "ごく短い時間がたったら",
           "gloss": "すぐに",
           "status": "verified"
@@ -423,7 +370,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "認めた上で予想を覆す",
+          "image": "いったんそうだと認める",
           "origin": {
             "parts": [
               {
@@ -431,23 +378,10 @@
                 "meaning": "〜ではあるが"
               }
             ],
-            "meaning": "〜ではあるが"
+            "meaning": "〜ではあるが",
+            "detail": "as though（あたかも〜のように）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "仮の状況と重ねる",
-          "origin": {
-            "parts": [
-              {
-                "form": "as though",
-                "meaning": "あたかも〜のように"
-              }
-            ],
-            "meaning": "あたかも〜のように"
-          },
-          "bridge": "as though全体で様子や見立てを示す。"
+          "bridge": "一つの事情を認めても予想通りとは限らない。asと組むと、仮にそうだとした場合と様子を重ねる。"
         }
       ],
       "examples": [
@@ -486,16 +420,16 @@
         {
           "key": "extra/as though + hypothetical",
           "fingerprint": "a29b5d3d24c7fa1816747411163063625c0464d7fa84a70efc0f137f9ec36405",
-          "core": "c2",
-          "interpretation": "仮の状況に重ねて振る舞いを描く",
+          "core": "c1",
+          "interpretation": "仮にそうならと振る舞いを重ねる",
           "gloss": "まるで〜かのように",
           "status": "verified"
         },
         {
           "key": "extra/as though + indicative",
           "fingerprint": "2b7cafe08ed05674fd58eaf3c0306d022f107f6412164755807c60591bbadbc4",
-          "core": "c2",
-          "interpretation": "見た様子から状況を推し量る",
+          "core": "c1",
+          "interpretation": "そうだとした場合に似た様子から推し量る",
           "gloss": "〜のようだ",
           "status": "verified"
         },

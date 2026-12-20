@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "第一に位置する",
+          "image": "一番先に位置する",
           "origin": {
             "parts": [
               {
@@ -20,23 +20,10 @@
                 "meaning": "最初の・第一の"
               }
             ],
-            "meaning": "順序や重要度で第一の"
+            "meaning": "順序や重要度で第一の",
+            "detail": "英語 prime（第一の（推定））。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "前もって動けるようにする",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 prime",
-                "meaning": "第一の（推定）"
-              }
-            ],
-            "meaning": "最初の操作をする"
-          },
-          "bridge": "形容詞から動詞化したとみられる。"
+          "bridge": "順序なら最初、重要さなら最上位。動詞では次に備えて最初の一手を打つ。"
         }
       ],
       "examples": [
@@ -76,7 +63,7 @@
           "key": "mw/1/adjective/3a/1",
           "fingerprint": "d325c85288bae084a28bb7cf42c02c0f3db95a4f8c893eb7d36ee0a3c3bd5070",
           "core": "c1",
-          "interpretation": "一と自身以外に正の約数がない",
+          "interpretation": "一と自身のほかに正の約数を持たない",
           "gloss": "素数の",
           "status": "verified"
         },
@@ -148,7 +135,7 @@
           "key": "mw/2/noun/5/1",
           "fingerprint": "64378860277efa1a47a5ce1e48784835aee3c4c3486ace4299542e4b2b184f1a",
           "core": "c1",
-          "interpretation": "一より大きく正の約数が二個の整数",
+          "interpretation": "一より大きく一と自身だけが正の約数",
           "gloss": "素数",
           "status": "verified"
         },
@@ -171,7 +158,7 @@
         {
           "key": "mw/3/vt/1/1",
           "fingerprint": "6fb36a3457ce9114909877c26f3a5ed582ff08323b0d27b0fb580289ad91aba5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "始動に備えて管に燃料を通す",
           "gloss": "あらかじめ燃料を満たす",
           "status": "verified"
@@ -179,7 +166,7 @@
         {
           "key": "mw/3/vt/2a/1",
           "fingerprint": "b7f8d403e4416430f07d302e9e61381d0a1c30f2feb75b88931fab82263aaa73",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "発射に備えて火種を仕込む",
           "gloss": "点火薬を込める",
           "status": "verified"
@@ -187,15 +174,15 @@
         {
           "key": "mw/3/vt/3/1",
           "fingerprint": "0a9fef91b99b994d61cda5622b1f858eb5c2394a6a3887b12c8a1d47af45b4d3",
-          "core": "c2",
-          "interpretation": "色の乗りをよくする土台を作る",
+          "core": "c1",
+          "interpretation": "本塗りの前に土台を作る",
           "gloss": "下塗りする",
           "status": "verified"
         },
         {
           "key": "mw/3/vt/4a/1",
           "fingerprint": "3948e3b55ba5c2a67d4d713709d200298490292df6e548602242d7ef525d6df6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "水をくめるよう先に水を注ぐ",
           "gloss": "呼び水を入れる",
           "status": "verified"
@@ -203,7 +190,7 @@
         {
           "key": "mw/3/vt/4b/1",
           "fingerprint": "57408a3e2b5b5c38274fb2546127993ec3b5327a90977116951f852fd37e5d51",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "次の刺激に反応できるよう備える",
           "gloss": "準備を整える",
           "status": "verified"
@@ -211,7 +198,7 @@
         {
           "key": "mw/3/vt/5/1",
           "fingerprint": "4e8763f4191e1dddc9b74ac9f818bf2424bc3d471b0a053d86db3cfe0ddc4bab",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "予備知識を与えて行動に備えさせる",
           "gloss": "事前に教える",
           "status": "verified"
@@ -219,7 +206,7 @@
         {
           "key": "mw/3/vt/6/1",
           "fingerprint": "12139544eaa477bbf9c285e26108b36cfdb7c4d6e94dbcbe951e58c3d2ace22a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "本編の前に知りたい気持ちを起こす",
           "gloss": "かき立てる",
           "status": "verified"
@@ -227,7 +214,7 @@
         {
           "key": "mw/3/vi/—/1",
           "fingerprint": "8b8d891b5de68f8e365179cd9acf630cf55eb2136c135859c9197a9c8ff8f3fb",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "自ら水を吸い上げる準備が整う",
           "gloss": "呼び水が入る",
           "status": "verified"
@@ -235,7 +222,7 @@
         {
           "key": "extra/prime the pump",
           "fingerprint": "4d27d06397aad1bade1bb9b550e4c15d6c7bb41c34f6d33b12a22168f706aa57",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "最初の資金で次の投資を引き出す",
           "gloss": "呼び水となる",
           "status": "verified"

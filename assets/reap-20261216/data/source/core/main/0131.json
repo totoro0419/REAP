@@ -491,12 +491,12 @@
       "cores": [
         {
           "id": "c1",
-          "image": "後に続いて入れ替わる",
+          "image": "前のものに続いて現れる",
           "origin": {
             "parts": [
               {
                 "form": "ラテン語 sub-（suc-）",
-                "meaning": "すぐ後に"
+                "meaning": "すぐ後に、下から上へ"
               },
               {
                 "form": "cedere",
@@ -504,28 +504,9 @@
               }
             ],
             "meaning": "後に続いて進む",
-            "detail": "後に続いて進む（succedere）"
+            "detail": "後に続いて進む（succedere）。上へ進む・栄える（succedere）。"
           },
-          "bridge": "前の人に続き地位を引き継ぐ。"
-        },
-        {
-          "id": "c2",
-          "image": "うまくいって実を結ぶ",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 sub-（suc-）",
-                "meaning": "下から上へ"
-              },
-              {
-                "form": "cedere",
-                "meaning": "進む"
-              }
-            ],
-            "meaning": "上へ進む・栄える",
-            "detail": "上へ進む・栄える（succedere）"
-          },
-          "bridge": ""
+          "bridge": "後に来るのが人なら前任者の役を継ぎ、結果なら努力に続いて望む成果が生じる。"
         }
       ],
       "examples": [
@@ -548,15 +529,15 @@
         {
           "key": "mw/1/vi/2a/1",
           "fingerprint": "9a0c119ed411f2cb8a49dc3e7235ba305169f07f44637774e7ccecf72190aecb",
-          "core": "c2",
-          "interpretation": "計画が狙いどおりの成果を生む",
+          "core": "c1",
+          "interpretation": "計画に望ましい結果が続く",
           "gloss": "成功する",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/2b/1",
           "fingerprint": "e9c55aab4a8dee9841b5f5ce2b7690b7eed2b8b248f85ab2d44ce78d57df2491",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "努力が実り目的を達成する",
           "gloss": "見つけ出すことに成功する",
           "status": "verified"
@@ -580,8 +561,8 @@
         {
           "key": "extra/succeed in life",
           "fingerprint": "0955bc8a663fdbf2e5133ee72024907bf16953fdb7bcf829f47a2f82d11bfa4b",
-          "core": "c2",
-          "interpretation": "世の中で望む地位や成果を得る",
+          "core": "c1",
+          "interpretation": "積み重ねた努力が望む成果になる",
           "gloss": "人生で成功する",
           "status": "verified"
         }

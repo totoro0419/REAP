@@ -195,7 +195,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "一瞬の時",
+          "image": "物事のひと動き",
           "origin": {
             "parts": [
               {
@@ -209,43 +209,7 @@
             ],
             "meaning": "動き・動かす力"
           },
-          "bridge": "わずかな動きの間を時間で捉える。"
-        },
-        {
-          "id": "c2",
-          "image": "結果を左右する重み",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 movēre",
-                "meaning": "動かす"
-              },
-              {
-                "form": "-mentum",
-                "meaning": "働き・結果"
-              }
-            ],
-            "meaning": "動き・動かす力"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "回転させる働き",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 movēre",
-                "meaning": "動かす"
-              },
-              {
-                "form": "-mentum",
-                "meaning": "働き・結果"
-              }
-            ],
-            "meaning": "動き・動かす力"
-          },
-          "bridge": ""
+          "bridge": "ひと動きにかかる短さと、動かす力の両方に注目する。後者は結果への影響や物体を回す働きに当たる。"
         }
       ],
       "examples": [
@@ -284,15 +248,15 @@
         {
           "key": "mw/1/noun/3/1",
           "fingerprint": "3d71744b25d97ca02df4af9c48d413c0ab285ffbd9bb590dc9a3328621eac2b6",
-          "core": "c2",
-          "interpretation": "物事の行方を左右する重み",
+          "core": "c1",
+          "interpretation": "流れを動かすほどの重み",
           "gloss": "重要性",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/5/1",
           "fingerprint": "c2d3c2ac97ce2330c5bb42bdddb373a3e1132cca26cc2f84fbb6ff507dc5025c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "その後を決める分かれ目",
           "gloss": "決定的な瞬間",
           "status": "verified"
@@ -300,7 +264,7 @@
         {
           "key": "mw/1/noun/6a/1",
           "fingerprint": "2028983464f3bee445880acd9a6c0675f18c9092038fdf8cde48943f511853bc",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "同じ力でも支点に近いほど回しにくい",
           "gloss": "力のモーメント",
           "status": "verified"
@@ -308,8 +272,8 @@
         {
           "key": "mw/1/noun/6b/1",
           "fingerprint": "30014b2117d6b34801883c4631fe8bb931c7902ba33eb4443dc2d74218015631",
-          "core": "c3",
-          "interpretation": "力と作用線までの腕の長さで決まる",
+          "core": "c1",
+          "interpretation": "力の大きさに支点から作用線までの距離を掛ける",
           "gloss": "力のモーメント",
           "status": "verified"
         },
@@ -406,7 +370,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "売り手から買い手へ",
+          "image": "代金と引き換えに売る",
           "origin": {
             "parts": [
               {
@@ -416,21 +380,7 @@
             ],
             "meaning": "売ること"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "値を下げる売り出し",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 sala",
-                "meaning": "売ること"
-              }
-            ],
-            "meaning": "売ること"
-          },
-          "bridge": ""
+          "bridge": "売る行為やその成果のほか、値段を下げて多く売る催しも指す。"
         }
       ],
       "examples": [
@@ -462,7 +412,7 @@
           "key": "mw/1/noun/2b/1",
           "fingerprint": "6564ff22258e9ecca62b9b1cac163190b874e16969545138ab194ee2ee1a01d7",
           "core": "c1",
-          "interpretation": "市場に品を届ける仕事",
+          "interpretation": "市場で買い手に品を渡す仕事",
           "gloss": "販売",
           "status": "verified"
         },
@@ -477,7 +427,7 @@
         {
           "key": "mw/1/noun/4/1",
           "fingerprint": "bf52061f00016c75998e416d8eea7a0e7cfe647121f045b3985624539f84fef7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "期間を限って安く売る",
           "gloss": "特売",
           "status": "verified"
@@ -517,7 +467,7 @@
         {
           "key": "extra/on sale（値引き）",
           "fingerprint": "80572a866c510706d564fa1b53ca836143bc7b6f9e8df486ff630c0ec0cc8751",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "通常価格を下回って売られる",
           "gloss": "特売中の",
           "status": "verified"

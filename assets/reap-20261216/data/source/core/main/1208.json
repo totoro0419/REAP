@@ -12,52 +12,25 @@
       "cores": [
         {
           "id": "c1",
-          "image": "そうしようと心が向く",
+          "image": "そうなる方へ心が向く",
           "origin": {
             "parts": [
               {
                 "form": "古英語 willan",
-                "meaning": "望む、進んでする"
+                "meaning": "望む、進んでする、〜するつもりだ、〜しがちだ"
               }
             ],
-            "meaning": "そうしたいと望む"
+            "meaning": "そうしたいと望む",
+            "detail": "英語 will（意思、遺言）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "そうなると見込む",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 willan",
-                "meaning": "〜するつもりだ、〜しがちだ"
-              }
-            ],
-            "meaning": "意志や見込みを持つ"
-          },
-          "bridge": "古英語から未来用法が発達。見通しに意志や未来時は必須ではない。"
-        },
-        {
-          "id": "c3",
-          "image": "死後にどうするか意思を残す",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 will",
-                "meaning": "意思、遺言"
-              }
-            ],
-            "meaning": "死後の処分についての意思"
-          },
-          "bridge": ""
+          "bridge": "自分でそうしようとするのが意志、そうなると考えるのが見込み。助動詞では本人の意志も未来の時点も必須ではない。"
         }
       ],
       "examples": [
         {
           "key": "mw/1/auxiliary/1/1",
           "fingerprint": "68c53e220f71f71839b1507a33b4df621d0c149c45643be6ec623ec04225e574",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "時刻表どおりの出発を見込む",
           "gloss": "〜する予定だ",
           "status": "verified"
@@ -73,7 +46,7 @@
         {
           "key": "mw/1/auxiliary/3/1",
           "fingerprint": "9c1b5288c4ab74f438623e3ac31046e2a8ad40338bc93ac42533ffb1d26afc81",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "従うのが当然として命じる",
           "gloss": "必ず〜しなさい",
           "status": "verified"
@@ -81,15 +54,15 @@
         {
           "key": "mw/1/auxiliary/4/1",
           "fingerprint": "4b7d5bd474b769d18a6b481cb6dc34dd13d065ec4dbed67f3855e2f5f98900c9",
-          "core": "c2",
-          "interpretation": "決まった状況で繰り返す行動",
+          "core": "c1",
+          "interpretation": "その場面ならそうすると見込める",
           "gloss": "よく〜する",
           "status": "verified"
         },
         {
           "key": "mw/1/auxiliary/5/1",
           "fingerprint": "060984342e78b3b9bbc8a5f61bf6560bf63786b9f2769ffc908e6613d74308c9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "今の状況から相手を推し量る",
           "gloss": "〜だろう",
           "status": "verified"
@@ -97,7 +70,7 @@
         {
           "key": "mw/1/auxiliary/6a/1",
           "fingerprint": "6198a90dc446b0bb277eb2c94373505bd4bf98610c2100d450a933ebbfc1c28b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "時には起こると見込めること",
           "gloss": "〜することもあるものだ",
           "status": "verified"
@@ -113,7 +86,7 @@
         {
           "key": "mw/1/auxiliary/7/1",
           "fingerprint": "94fa30baf1b375ed9ba2404025f446ee985ec888b3d59f0c5ec4041139b20435",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "入ると見込める量を示す",
           "gloss": "〜だけ入る",
           "status": "verified"
@@ -137,7 +110,7 @@
         {
           "key": "mw/2/noun/1/1",
           "fingerprint": "595d09904b256ef4c451904b3e5cdb9fabaab7e33f112ee7999f034cedb7a864",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "死後の希望を書き残す文書",
           "gloss": "遺言書",
           "status": "verified"
@@ -257,16 +230,16 @@
         {
           "key": "mw/3/vt/2a/1",
           "fingerprint": "94d482c9c5681ace748370bdd37ac39f7c71154065aa3ee917ea726126e07c4d",
-          "core": "c3",
-          "interpretation": "死後の譲り先を指定する",
+          "core": "c1",
+          "interpretation": "死後に誰に譲るか意思を残す",
           "gloss": "遺贈する",
           "status": "verified"
         },
         {
           "key": "mw/3/vt/2b/1",
           "fingerprint": "f02b4c7746fa97c485d441a76696c106bc8e1ebb4f3620279809f07cd3fd0b48",
-          "core": "c3",
-          "interpretation": "死後の家の扱いを決めておく",
+          "core": "c1",
+          "interpretation": "死後の家の扱いを意思として残す",
           "gloss": "遺言で指示する",
           "status": "verified"
         },
@@ -305,7 +278,7 @@
         {
           "key": "extra/won't (inanimate subject)",
           "fingerprint": "5ad9ea20d6a7e246634d22f8e09a60f67a935c1b0f162f6f93c8e0b3b90057ff",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "力を加えても期待した動きがない",
           "gloss": "どうしても〜しない",
           "status": "verified"
@@ -329,7 +302,7 @@
         {
           "key": "extra/will be doing",
           "fingerprint": "27bbf6969beb6a0872b0bb06ced45a40a7d40c5200fe32f764ec829bcc5e7d17",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "未来のある時点での進行を見込む",
           "gloss": "〜しているだろう",
           "status": "verified"
@@ -337,7 +310,7 @@
         {
           "key": "extra/will have done",
           "fingerprint": "bbff8a2deaaa8be4b93eb045b9fc2a3ceaacc705f0c55accc2ba409cca5155da",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "未来の時点までの完了を見込む",
           "gloss": "〜し終えているだろう",
           "status": "verified"
@@ -369,7 +342,7 @@
         {
           "key": "extra/will keep doing",
           "status": "verified",
-          "core": "c2",
+          "core": "c1",
           "gloss": "どうしても〜する",
           "interpretation": "同じ行動を繰り返す強い傾向",
           "fingerprint": "4ce7e21d82463c0f4f5bb4d87ce71ef98973303574bbc7ace0725ee8409a9d7c"

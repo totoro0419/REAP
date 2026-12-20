@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "動きが止まる",
+          "image": "そこから先へ進まなくなる",
           "origin": {
             "parts": [
               {
@@ -22,49 +22,7 @@
             ],
             "meaning": "詰めてふさぐ"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "通り道をふさぐ",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 -stoppian",
-                "meaning": "詰めてふさぐ"
-              }
-            ],
-            "meaning": "詰めてふさぐ"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "途中で足を止める",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 -stoppian",
-                "meaning": "詰めてふさぐ"
-              }
-            ],
-            "meaning": "詰めてふさぐ"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c4",
-          "image": "進行を阻む",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 -stoppian",
-                "meaning": "詰めてふさぐ"
-              }
-            ],
-            "meaning": "詰めてふさぐ"
-          },
-          "bridge": ""
+          "bridge": "流れをふさげばその先に進めない。移動の途中でいったん足を止める場合もある。"
         }
       ],
       "examples": [
@@ -103,7 +61,7 @@
         {
           "key": "mw/1/vi/2b/1",
           "fingerprint": "688de09df6f688b6f1ecb6ae16cf59d4d32a34fca65cd1d55fb1676652f820b6",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "考えるために一息置く",
           "gloss": "立ち止まる",
           "status": "verified"
@@ -111,7 +69,7 @@
         {
           "key": "mw/1/vi/3a/1",
           "fingerprint": "38e96b224fe68ef86c019578f9c69511b1e9d7f4b8ac14fc219c4708a7b3deb1",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "旅を中断して一晩過ごす",
           "gloss": "一泊する",
           "status": "verified"
@@ -119,15 +77,15 @@
         {
           "key": "mw/1/vi/3b/1",
           "fingerprint": "457962a13e1be377efd5ae3faa06d9e91475f0a813a5cb715ff4db73b12c4b71",
-          "core": "c3",
-          "interpretation": "途中の駅で客を乗せ降ろしする",
+          "core": "c1",
+          "interpretation": "途中で運転を中断して客を乗せ降ろしする",
           "gloss": "停車する",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/3c/1",
           "fingerprint": "e85080695bd764c1435cae52a4b8fa780ac3a802e29db7c906fd8d59339b9400",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "お茶のために足を止める",
           "gloss": "寄っていく",
           "status": "verified"
@@ -135,7 +93,7 @@
         {
           "key": "mw/1/vi/3d/1",
           "fingerprint": "b7a69abdf2dc272513d047f0a19ca2727fdc36fc7137966aa1c9abb0465ef4ea",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "道の途中で短く訪ねる",
           "gloss": "立ち寄る",
           "status": "verified"
@@ -143,7 +101,7 @@
         {
           "key": "mw/1/vi/4/1",
           "fingerprint": "d0ec37f626d5e28c74ee1b2f6c28970eaf1a5913ef53308eb48fad9a28819a1b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "異物で流れが通らなくなる",
           "gloss": "詰まる",
           "status": "verified"
@@ -151,7 +109,7 @@
         {
           "key": "mw/1/vt/1a/1",
           "fingerprint": "03e96fb35d59be99497d540ee206cf0b15f37ece2cd8a430c3830c8ea26ba1b9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "音の入口を指でふさぐ",
           "gloss": "耳をふさぐ",
           "status": "verified"
@@ -159,7 +117,7 @@
         {
           "key": "mw/1/vt/1b/1",
           "fingerprint": "9eac6ba952a0b74a69b6f75a7e5983f8186aa23b0a074392c3e6cc39a54b2558",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "光の進路を遮る",
           "gloss": "遮断する",
           "status": "verified"
@@ -167,15 +125,15 @@
         {
           "key": "mw/1/vt/1c/1",
           "fingerprint": "77fcba3824924a351439cc6e38bfed0c5f778d51ed463dda6d8f6a1a70248b64",
-          "core": "c2",
-          "interpretation": "飛んできた弾を体で受ける",
+          "core": "c1",
+          "interpretation": "弾の進路を体で遮る",
           "gloss": "銃弾を受ける",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/2a/1",
           "fingerprint": "e8f67b794deebbe3b860c27a060c22e26fb4796c135faf3a09adbd2b48913706",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "開口部を栓でふさぐ",
           "gloss": "栓をする",
           "status": "verified"
@@ -183,7 +141,7 @@
         {
           "key": "mw/1/vt/2b/1",
           "fingerprint": "8785ff9256194c896360ca09c9f0a04d927a1ff90ee6bf92f4aca5011533b7e0",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "道路を通行不能にする",
           "gloss": "ふさぐ",
           "status": "verified"
@@ -191,7 +149,7 @@
         {
           "key": "mw/1/vt/2c/1",
           "fingerprint": "74e4aa721179dd0fd4d9668052cd0ebc8770133c67c16dd2c676bbec8b73a83f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "物を詰めて隙間をなくす",
           "gloss": "目張りする",
           "status": "verified"
@@ -199,7 +157,7 @@
         {
           "key": "mw/1/vt/3a/1",
           "fingerprint": "b587044805d434aa5f57bb75143787b7cd9830043efa2af4be6602181bc6ca5a",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "途中で行動を中断させる",
           "gloss": "言葉を止める",
           "status": "verified"
@@ -207,7 +165,7 @@
         {
           "key": "mw/1/vt/3b/1",
           "fingerprint": "5f3e7bcee9c4416c4f050032aaee888343b6940627aa1486d1418b8187acad63",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "目的地に着けなくする",
           "gloss": "妨げる",
           "status": "verified"
@@ -231,7 +189,7 @@
         {
           "key": "mw/1/vt/5a/1",
           "fingerprint": "6486b74eaaeb35b897a798cef0cdf64c63e6576ceb2f9f22780f87bda9d5adaf",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "支給前に金額の一部を留める",
           "gloss": "天引きする",
           "status": "verified"
@@ -255,7 +213,7 @@
         {
           "key": "mw/1/vt/6b/1",
           "fingerprint": "2c677dbb469c2f4aef804b72e137174a692d96ffee13ef513debea4579e626c0",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "球の進行を阻んで守る",
           "gloss": "防ぐ",
           "status": "verified"
@@ -263,7 +221,7 @@
         {
           "key": "mw/1/vt/6c/1",
           "fingerprint": "8ee6f11a22a5057af1e1f7c5b9699d969e5a10dca246057ee4fc307b539aa22a",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "突進を続けられなくする",
           "gloss": "仕留める",
           "status": "verified"
@@ -271,7 +229,7 @@
         {
           "key": "mw/1/vt/6d/1",
           "fingerprint": "b3daf26928b79a6ca67cd496f4d3bb580e0869b12d467d14823dcf37a7a3e95e",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "相手を続行不能にして勝つ",
           "gloss": "ＫＯで破る",
           "status": "verified"
@@ -279,7 +237,7 @@
         {
           "key": "mw/1/vt/6d.broadly/1",
           "fingerprint": "829b2d816262949ba28cc24d29e7443b3a64e262044f3f251d15e4dd336ab3a4",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "勝ち進む勢いを抑える",
           "gloss": "打ち破る",
           "status": "verified"
@@ -287,7 +245,7 @@
         {
           "key": "mw/1/vt/6e/1",
           "fingerprint": "1e4d265845f5c09733b0c5db7ba764e229736bf81f59109614367427edc24333",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "答えにたどり着けなくする",
           "gloss": "お手上げにする",
           "status": "verified"
@@ -295,7 +253,7 @@
         {
           "key": "mw/1/vt/7a/1",
           "fingerprint": "26b862089ff18964d00ce583355ea4d2b1b16234f63998c98acf266183affe7f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "弦の振動する長さを指で区切る",
           "gloss": "押さえる",
           "status": "verified"
@@ -319,15 +277,15 @@
         {
           "key": "mw/2/noun/2a(1)/1",
           "fingerprint": "8c96c2a3acded32ba5d21ffeee5e3477f3fe8664103e3ccb6508f2b025d90071",
-          "core": "c2",
-          "interpretation": "空気の流れで選ぶ音色の系統",
+          "core": "c1",
+          "interpretation": "送風を止めたり通したりして選ぶ音色",
           "gloss": "音栓",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/2a(3)/1",
           "fingerprint": "46b6da7468fd12584446fc38f7db03a0442335f1e4f666694de69acf44698791",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "管への送風を切り替える装置",
           "gloss": "音栓",
           "status": "verified"
@@ -335,7 +293,7 @@
         {
           "key": "mw/2/noun/3a/1",
           "fingerprint": "9c95b2643095735557d3aad101aaa1d2cf0b642414413c6f2bcf8a908ac84450",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "可動範囲を制限する部品",
           "gloss": "戸当たり",
           "status": "verified"
@@ -343,7 +301,7 @@
         {
           "key": "mw/2/noun/3b/1",
           "fingerprint": "7dfc1b6902383d84492c3717e25f4cb741c7f5ce696fc1d76d217e4bf37336d6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "通る光の量を制限する開口",
           "gloss": "絞り",
           "status": "verified"
@@ -351,7 +309,7 @@
         {
           "key": "mw/2/noun/3b.also/1",
           "fingerprint": "357bb0ad794bb559871af95e79b81dc0de81bdcc0b97f7cc20ea772f0b840686",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "光の通る量を示す目盛り",
           "gloss": "絞り値",
           "status": "verified"
@@ -359,7 +317,7 @@
         {
           "key": "mw/2/noun/3c/1",
           "fingerprint": "7fe98961a9b8c7cc4822cab1175be206cdb5e03237a35c1643927f46594df9c0",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "排水口を閉じる部品",
           "gloss": "栓",
           "status": "verified"
@@ -367,7 +325,7 @@
         {
           "key": "mw/2/noun/4/1",
           "fingerprint": "cc3dcd42cebe6da4b4265a864eeabc13c365025a467d72ce85e645196b3803c7",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "引き出せる範囲を限る部品",
           "gloss": "留め具",
           "status": "verified"
@@ -383,7 +341,7 @@
         {
           "key": "mw/2/noun/6a/1",
           "fingerprint": "87de4f1306e9b4dc32b6fe4ac8bbd25977ede000708e9a9f8c314b195e6d99de",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "移動を短く中断すること",
           "gloss": "小休止",
           "status": "verified"
@@ -391,7 +349,7 @@
         {
           "key": "mw/2/noun/6b/1",
           "fingerprint": "25fe62f6421b63d47aa8808cc41f86d1eaa9c56a6d88f20370245080500c8dfd",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "乗り物が決まって止まる場所",
           "gloss": "停留所",
           "status": "verified"
@@ -423,7 +381,7 @@
         {
           "key": "mw/2/noun/9/1",
           "fingerprint": "cf6c785e52d85dd701ae3c3ff91e4086f87883ace4d18624795758070c106029",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "息の流れを一度ふさぐ子音",
           "gloss": "閉鎖音",
           "status": "verified"
@@ -455,7 +413,7 @@
         {
           "key": "extra/stop to do",
           "fingerprint": "87c573d25bec0524a94f2e5763506ec319b84501e87fffd9cbdbc2e004ef0cbe",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "地図を見るため歩みを止める",
           "gloss": "立ち止まって〜する",
           "status": "verified"
@@ -463,7 +421,7 @@
         {
           "key": "extra/stop A doing（英）",
           "fingerprint": "2c92b4540ffd2fea03538c2104d1a6f337eda34a5ef28376a40dfb52dab3ae06",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "行動に踏み出せない原因を問う",
           "gloss": "妨げる",
           "status": "verified"
@@ -479,15 +437,15 @@
         {
           "key": "extra/stop at nothing to",
           "fingerprint": "19756d9a69fd3f01595b5e243b5e98e53d2f216e6e2cfb707cfc261f7efd477c",
-          "core": "c4",
-          "interpretation": "何があっても行動を控えない",
+          "core": "c1",
+          "interpretation": "どんな障害も行動を止めない",
           "gloss": "手段を選ばない",
           "status": "verified"
         },
         {
           "key": "extra/stop off",
           "fingerprint": "588b0ed6c9156893b1937947e10eebd884d3c03ed5d4a4550eb24ce2e78f4e79",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "目的地への途中で一か所に寄る",
           "gloss": "立ち寄る",
           "status": "verified"
@@ -495,7 +453,7 @@
         {
           "key": "extra/stop over",
           "fingerprint": "50ccf57ca94adc2563a38a80cbd8e506c485f15deb148d2c1bd64c2829ba591c",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "乗り継ぎ地にしばらく滞在する",
           "gloss": "途中滞在する",
           "status": "verified"
@@ -503,7 +461,7 @@
         {
           "key": "extra/pull out all the stops",
           "fingerprint": "661b54fea8a0fa447719f35bdf862d5ff725494469120f90cf9b7610c13f838b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "オルガンの音栓を全て引くように力を尽くす",
           "gloss": "総力を挙げる",
           "status": "verified"
@@ -537,7 +495,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "個別に分かれた",
+          "image": "一つずつ分けて数えられる",
           "origin": {
             "parts": [
               {
@@ -548,20 +506,6 @@
             "meaning": "分かれた"
           },
           "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "いくつかある",
-          "origin": {
-            "parts": [
-              {
-                "form": "中世ラテン語 separalis",
-                "meaning": "分かれた"
-              }
-            ],
-            "meaning": "分かれた"
-          },
-          "bridge": "別々に数えられる複数のもの。"
         }
       ],
       "examples": [
@@ -592,23 +536,23 @@
         {
           "key": "mw/1/adjective/2a/1",
           "fingerprint": "4df43c4c4f04e4e63d7144da094058b08dbe8e4199e345f1d02b104274c1112f",
-          "core": "c2",
-          "interpretation": "二人以上をまとめて扱う",
+          "core": "c1",
+          "interpretation": "別々の人が複数いることを示す",
           "gloss": "複数の",
           "status": "verified"
         },
         {
           "key": "mw/1/adjective/2b/1",
           "fingerprint": "540d4976985770cbefc6bad5a168cddac6cda92cb2dfc0bc20b2894ae45de7e0",
-          "core": "c2",
-          "interpretation": "特定しない数の候補",
+          "core": "c1",
+          "interpretation": "候補を一つずつ数えられるが数はぼかす",
           "gloss": "何本かの",
           "status": "verified"
         },
         {
           "key": "mw/2/pronoun/—/1",
           "fingerprint": "6a2476bb14b3bd788ea030d4082acdf103728f2df2b98204f1fdf0ba9e5998dc",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "集団のうち数人を取り出す",
           "gloss": "何人か",
           "status": "verified"
@@ -616,7 +560,7 @@
         {
           "key": "extra/several of",
           "fingerprint": "fe4649df1d109860e5d5fa457bff036818aa06bacd066599fef7235b4ef9f98a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "友人全体のうち不特定の人数",
           "gloss": "数人",
           "status": "verified"
@@ -624,7 +568,7 @@
         {
           "key": "extra/several times a",
           "fingerprint": "1019da9c73d3de74b182fb12f6cd567497706f4ede60342fd6c81729d9c73840",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一日の中で複数回繰り返す",
           "gloss": "数回",
           "status": "verified"
@@ -632,7 +576,7 @@
         {
           "key": "extra/several more",
           "fingerprint": "514c6d941c0ede8a380d77545f16dc0af0299936a894be279300a61416c627b4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "今ある数に複数を加える",
           "gloss": "あと何脚か",
           "status": "verified"

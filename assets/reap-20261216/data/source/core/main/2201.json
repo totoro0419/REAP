@@ -271,7 +271,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "次の動きを促す合図",
+          "image": "次の出番を示す印",
           "origin": {
             "parts": [
               {
@@ -281,11 +281,11 @@
             ],
             "meaning": "舞台での出番の印"
           },
-          "bridge": ""
+          "bridge": "次の行動に移る目印を指す。文字名Qも同じ音で、cueと書き表せる。"
         },
         {
           "id": "c2",
-          "image": "細長い棒",
+          "image": "尾のように細長く伸びる形",
           "origin": {
             "parts": [
               {
@@ -295,21 +295,7 @@
             ],
             "meaning": "尾のように細長いもの"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "順番待ちの列",
-          "origin": {
-            "parts": [
-              {
-                "form": "フランス語 queue",
-                "meaning": "尾"
-              }
-            ],
-            "meaning": "尾のように後ろに連なるもの"
-          },
-          "bridge": "この系統の現代の標準綴りは queue。"
+          "bridge": "一本の棒も、後ろへ続く行列も細長い。列を指す現代の標準綴りはqueue。"
         }
       ],
       "examples": [
@@ -357,7 +343,7 @@
           "key": "mw/3/vt/2/1",
           "fingerprint": "94040fdc150c226ff7c1a62122ae8e0b8f3007cc81ee3d5647f78b3688fbc86a",
           "core": "c1",
-          "interpretation": "決めた時に音を出し始める",
+          "interpretation": "合図に合わせ音を流し始める",
           "gloss": "音を入れる",
           "status": "verified"
         },
@@ -372,7 +358,7 @@
         {
           "key": "mw/4/noun/2/1",
           "fingerprint": "6822809d03a77976ef06a62faf86dafdc971b35607fdb76970c18e408bc7242f",
-          "core": "c3",
+          "core": "c2",
           "interpretation": "人が後ろへ一列につながる",
           "gloss": "行列",
           "status": "verified"
@@ -380,8 +366,8 @@
         {
           "key": "mw/5/vt/1/1",
           "fingerprint": "96ff0744fdd3713c8df5fd984e26bca81a856a635d54e62fbf26312ea5a30c88",
-          "core": "c3",
-          "interpretation": "処理を待つ列の最後に入れる",
+          "core": "c2",
+          "interpretation": "後ろへ続く列の末尾に加える",
           "gloss": "待ち行列に入れる",
           "status": "verified"
         },
@@ -396,8 +382,8 @@
         {
           "key": "mw/5/vi/1/1",
           "fingerprint": "4104b5911a6eb8af3e0a44bf541034cfe8412d76a13880a4bb7da10c50467c68",
-          "core": "c3",
-          "interpretation": "順番の来るのを列で待つ",
+          "core": "c2",
+          "interpretation": "前の人の後ろにつながって待つ",
           "gloss": "並ぶ",
           "status": "verified"
         },
@@ -428,7 +414,7 @@
         {
           "key": "extra/cue（queueの異綴り。列を表す通常の綴りはqueue）",
           "fingerprint": "8c19cd96386592b146581295ab61960ec272cfa46fd47f11d7985f7ddc7229e7",
-          "core": "c3",
+          "core": "c2",
           "interpretation": "同じ音でも人の列ならqueueと書く",
           "gloss": "行列",
           "status": "verified"

@@ -236,21 +236,7 @@
             ],
             "meaning": "喜ばせる・満足させる"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "相手の意向を尊重する",
-          "origin": {
-            "parts": [
-              {
-                "form": "古仏語 plaisir",
-                "meaning": "喜ばせる・満足させる"
-              }
-            ],
-            "meaning": "喜ばせる・満足させる"
-          },
-          "bridge": "if　you　pleaseのような言い方から依頼へ。"
+          "bridge": "相手の意にかなえばと添えれば、指示も相手の意向を尊重した頼みになる。"
         }
       ],
       "examples": [
@@ -289,15 +275,15 @@
         {
           "key": "mw/2/adverb/1/1",
           "fingerprint": "6ebe96824d2590570813a7d72f752a6ae7550c883d8ab2b3100b6b327871f08d",
-          "core": "c2",
-          "interpretation": "命令の響きを和らげて頼む",
+          "core": "c1",
+          "interpretation": "相手の都合を尊重して頼む",
           "gloss": "どうか",
           "status": "verified"
         },
         {
           "key": "mw/2/adverb/2/1",
           "fingerprint": "4b6a7542f0ac3a731993a3f89215d6cf188ae2606516d4dba7ced7b8e0b2b3e6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "勧めを受けて依頼を添える",
           "gloss": "お願いします",
           "status": "verified"
@@ -305,8 +291,8 @@
         {
           "key": "mw/2/adverb/3/1",
           "fingerprint": "cadbe9d127961f428d3cab2daa768df203295db3a4889e7c0f6e45f261849cef",
-          "core": "c2",
-          "interpretation": "無理な話をやめてほしいと訴える",
+          "core": "c1",
+          "interpretation": "もうやめてと相手にすがる",
           "gloss": "勘弁してよ",
           "status": "verified"
         },
@@ -337,7 +323,7 @@
         {
           "key": "extra/please don't",
           "fingerprint": "0e2225d1fa7d6165ca36bcaed38d5539d8ad722d9a32a06ae367d754a6accd40",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "禁止を相手へのお願いとして伝える",
           "gloss": "〜しないでください",
           "status": "verified"
@@ -345,7 +331,7 @@
         {
           "key": "extra/名詞 + please",
           "fingerprint": "0ac6b8a19294e5cf8d47a60a44ac95d3e4fe54fec16288b91d4022ca080efde1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "品名だけの注文に丁寧さを添える",
           "gloss": "お願いします",
           "status": "verified"
@@ -361,7 +347,7 @@
         {
           "key": "extra/if you please",
           "fingerprint": "42fb1f302611f5b4da498f01dd60a284dc484fd7a9a58b8a761261705d1ee795",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手の意にかなえばと頼む",
           "gloss": "よろしければ",
           "status": "verified"
@@ -542,7 +528,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "実際の行い",
+          "image": "実際に起こす動き",
           "origin": {
             "parts": [
               {
@@ -556,61 +542,7 @@
             ],
             "meaning": "実行すること"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "動きや働き",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 act",
-                "meaning": "行う"
-              },
-              {
-                "form": "-ion",
-                "meaning": "こと"
-              }
-            ],
-            "meaning": "実行すること"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "公的に起こす行動",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 act",
-                "meaning": "行う"
-              },
-              {
-                "form": "-ion",
-                "meaning": "こと"
-              }
-            ],
-            "meaning": "実行すること"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c4",
-          "image": "出来事の展開",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 act",
-                "meaning": "行う"
-              },
-              {
-                "form": "-ion",
-                "meaning": "こと"
-              }
-            ],
-            "meaning": "実行すること"
-          },
-          "bridge": ""
+          "bridge": "人が動けば行動、物が動いて効果を生めば作用。物語では実際に起きる出来事を追う。"
         }
       ],
       "examples": [
@@ -625,7 +557,7 @@
         {
           "key": "mw/1/noun/1b/1",
           "fingerprint": "3ea11277b635157f0d5cd5f351bfa100018221fac6f7b5a1e9f4b0e000776154",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "動かす過程そのものが引き金になる",
           "gloss": "動作",
           "status": "verified"
@@ -657,7 +589,7 @@
         {
           "key": "mw/1/noun/3/1",
           "fingerprint": "5a669425c4e3b20a049f1856187b4fdb3251ad98c57acaf138f05d35766f52ff",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "繰り返す力が形を変える働き",
           "gloss": "作用",
           "status": "verified"
@@ -665,7 +597,7 @@
         {
           "key": "mw/1/noun/4a/1",
           "fingerprint": "451349e8751d86020b69a807be3f6e178d811c6b2e9471024e7ee1a01e785fff",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "気持ちが表に出る小さな動き",
           "gloss": "しぐさ",
           "status": "verified"
@@ -673,7 +605,7 @@
         {
           "key": "mw/1/noun/4b/1",
           "fingerprint": "25a3e845cb604266f921a9741bd13b9c04ecd26042801dc599dfa7e874cd0be4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "足を運ぶときの動き方",
           "gloss": "足取り",
           "status": "verified"
@@ -681,7 +613,7 @@
         {
           "key": "mw/1/noun/4c/1",
           "fingerprint": "5d18379cc98477a16cdc0d9f310d9364e297e47e2cd15c7f619775c3c89e1d85",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "器官が果たす機械的な働き",
           "gloss": "ポンプ作用",
           "status": "verified"
@@ -689,7 +621,7 @@
         {
           "key": "mw/1/noun/5/1",
           "fingerprint": "4bd3c92668b5d40de426e63716771fc74c6bd4c351d34d989f95139cfe41c29a",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "法的手続きを起こすこと",
           "gloss": "訴え",
           "status": "verified"
@@ -697,15 +629,15 @@
         {
           "key": "mw/1/noun/5.also/1",
           "fingerprint": "a61c45f18cee54dd406d29c0a62f251f35eb55040bc8c19d54070b224b28eb2a",
-          "core": "c3",
-          "interpretation": "裁判所が扱う争い",
+          "core": "c1",
+          "interpretation": "法的な手続きが動き出した争い",
           "gloss": "訴訟",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/6a(1)/1",
           "fingerprint": "12a51a11c11dabae9669109b7a6f3aa4dd6b958764bdf11eef24b1769132915e",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "部隊が相手と武力でぶつかること",
           "gloss": "交戦",
           "status": "verified"
@@ -713,7 +645,7 @@
         {
           "key": "mw/1/noun/6a(2)/1",
           "fingerprint": "cbae654740faf93a2ff9e8e5d835c5fbbb861015bbc345ffbcc44413227817f5",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "作戦を実行して戦っている間",
           "gloss": "戦闘中",
           "status": "verified"
@@ -721,15 +653,15 @@
         {
           "key": "mw/1/noun/6b(1)/1",
           "fingerprint": "0622bc82d9456be90730c159cb4c576c993dc4a98129a222709516867c2313cd",
-          "core": "c4",
-          "interpretation": "物語で起こる出来事全体",
+          "core": "c1",
+          "interpretation": "物語を動かす出来事の連なり",
           "gloss": "筋",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/6b(2)/1",
           "fingerprint": "8fa670b62bfd3a8917d0a7625d98dfb40a00e0082779430dd391edd17608bbc9",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "連なる事件が動き始めること",
           "gloss": "物語の展開",
           "status": "verified"
@@ -737,7 +669,7 @@
         {
           "key": "mw/1/noun/6b(3)/1",
           "fingerprint": "100becd8b880a920b1b07cad2bffb69b91a9db55fac0c92ff77b0b293f42bc73",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "場面が次へ進む勢い",
           "gloss": "展開",
           "status": "verified"
@@ -745,7 +677,7 @@
         {
           "key": "mw/1/noun/6c/1",
           "fingerprint": "a5057091e98faacb78f969bd49d322ad3c07905bf2abcaa1bc180858c1719141",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "絵の中で描かれた一瞬の動き",
           "gloss": "動き",
           "status": "verified"
@@ -753,7 +685,7 @@
         {
           "key": "mw/1/noun/7a/1",
           "fingerprint": "2983061eaea53f1ae100f3bfd809cff3fd780539e8c0a0c1c7baa19f70053818",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "指の動きを内部に伝える仕組み",
           "gloss": "打弦機構",
           "status": "verified"
@@ -761,7 +693,7 @@
         {
           "key": "mw/1/noun/7b/1",
           "fingerprint": "50c01a3a33452ac09ad0b90e33c3afc9b297ade73ef923e1783c074858ad5f8a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "同じ動きが繰り返される働き",
           "gloss": "揺れ",
           "status": "verified"
@@ -769,7 +701,7 @@
         {
           "key": "mw/1/noun/7c/1",
           "fingerprint": "7dd271ffe202f1e5af4b444702841ea562f2eff7add960942f134b2203f07a5f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "弦を押し下げる距離を決める高さ",
           "gloss": "弦高",
           "status": "verified"
@@ -777,7 +709,7 @@
         {
           "key": "mw/1/noun/7c.especially/1",
           "fingerprint": "efdb1c6de9fead37621fe5d4ba092b27e596142b6c087c40f0264c0768f59770",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "鍵を動かしたときの手応え",
           "gloss": "タッチ",
           "status": "verified"
@@ -785,7 +717,7 @@
         {
           "key": "mw/1/noun/8a/1",
           "fingerprint": "18c98ff259955232cdff07cba48c8022792bb8cb8629b194d5b782aa2bc368dc",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "市場で価格や取引が動く様子",
           "gloss": "市況",
           "status": "verified"
@@ -793,7 +725,7 @@
         {
           "key": "mw/1/noun/8c/1",
           "fingerprint": "5aca26e4f396ca1b55a4baebc74225f33914a179fb3fa3272c2757a5d5c9c11e",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "活発な事業が生む利益の一部",
           "gloss": "分け前",
           "status": "verified"
@@ -809,8 +741,8 @@
         {
           "key": "mw/1/noun/10/1",
           "fingerprint": "34d66cd75d971ee0a8b07e6b1dd57ccc75c72e5bdcecee1c3b19fbf9b4d1100a",
-          "core": "c4",
-          "interpretation": "人や出来事が集中する場所",
+          "core": "c1",
+          "interpretation": "多くの人や物事が動く場所",
           "gloss": "にぎわい",
           "status": "verified"
         },
@@ -825,7 +757,7 @@
         {
           "key": "mw/1/noun/12/1",
           "fingerprint": "54a3172da3ce15e2e393dfb2f6ff53c57c21bdfa11a4d8b689cdd59fd358bd65",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "投じた球が軌道を変える動き",
           "gloss": "球の変化",
           "status": "verified"
@@ -849,7 +781,7 @@
         {
           "key": "extra/out of action",
           "fingerprint": "749a47fcbd65b55d1609ad022a3b1df3dcef2958e59e51780b67764848a62499",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "本来の働きができない状態",
           "gloss": "使用不能の",
           "status": "verified"

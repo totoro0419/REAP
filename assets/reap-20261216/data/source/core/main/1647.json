@@ -345,7 +345,7 @@
           "key": "mw/2/vt/2/1",
           "fingerprint": "8a5507fea0e5dfebafc40cabc23e27e6061449d3b83abc31dff158a881331d03",
           "core": "c1",
-          "interpretation": "番組を取り仕切って進める",
+          "interpretation": "番組の迎え役として進行を担う",
           "gloss": "司会をする",
           "status": "verified"
         },
@@ -418,7 +418,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "高く上がる",
+          "image": "高い位置に上がる",
           "origin": {
             "parts": [
               {
@@ -426,23 +426,10 @@
                 "meaning": "山"
               }
             ],
-            "meaning": "山、高まり"
+            "meaning": "山、高まり",
+            "detail": "古仏語 monter（上る、上げる）。"
           },
-          "bridge": "古仏語 monter は「上る」。山のような高まりから、そこへ上がる動きへ。"
-        },
-        {
-          "id": "c2",
-          "image": "載せて据える",
-          "origin": {
-            "parts": [
-              {
-                "form": "古仏語 monter",
-                "meaning": "上る、上げる"
-              }
-            ],
-            "meaning": "上に置く"
-          },
-          "bridge": "台に載せて使えるようにすることから、活動の準備を整え実施することへ。"
+          "bridge": "山のような高まりに上がる動き。物なら台に上げて使える状態にし、活動なら準備を整えて立ち上げる。"
         }
       ],
       "examples": [
@@ -474,7 +461,7 @@
           "key": "mw/2/vi/2/1",
           "fingerprint": "07c6243aeb4f73522cc66617f70db1355dd932127aec52b41b0d385e66a28e7b",
           "core": "c1",
-          "interpretation": "心理的な負担が増していく",
+          "interpretation": "心にかかる負担が高まる",
           "gloss": "強まる",
           "status": "verified"
         },
@@ -529,15 +516,15 @@
         {
           "key": "mw/2/vt/2b(1)/1",
           "fingerprint": "7b8c7d73fe775e88105b0d520ed28ca3698c77a1e521ffd28a1b551cf320c667",
-          "core": "c2",
-          "interpretation": "撮影できる位置に機材を固定する",
+          "core": "c1",
+          "interpretation": "機材を撮影用の台に据える",
           "gloss": "設置する",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/2b(2)/1",
           "fingerprint": "855b5883abbdf7170f191fc27db2631edb1d2f06ce9141f5bd170e83dfd620c4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "船に機器を据えて使えるようにする",
           "gloss": "装備する",
           "status": "verified"
@@ -545,23 +532,23 @@
         {
           "key": "mw/2/vt/2c(1)/1",
           "fingerprint": "ad06a9ab730cb824937f211460b2e4c8e1122d5d345519efde7fcde13422931f",
-          "core": "c2",
-          "interpretation": "派遣できるよう人員と装備を整える",
+          "core": "c1",
+          "interpretation": "人員と装備をそろえ部隊を立ち上げる",
           "gloss": "編成し装備する",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/2c(2)/1",
           "fingerprint": "2575fee0b46e2da24102f0427eed5fdbe4fe6ef684c6a6ca90fad5db560d475e",
-          "core": "c2",
-          "interpretation": "人を集め組織的な行動を始める",
+          "core": "c1",
+          "interpretation": "人を集め組織的な活動を立ち上げる",
           "gloss": "運動を展開する",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/3/1",
           "fingerprint": "07890533c6e58186d0c337348dbe941b4ccd547c4c3a4242c6addc8169355344",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "像を支える台の上に置く",
           "gloss": "台に載せる",
           "status": "verified"
@@ -569,7 +556,7 @@
         {
           "key": "mw/2/vt/4a/1",
           "fingerprint": "94418d39c3841e1c4cff82a8ee1b0e09ca6f6afd7411a27089e2243a2c452919",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "子どもの体を馬の上へ移す",
           "gloss": "馬に乗せる",
           "status": "verified"
@@ -577,7 +564,7 @@
         {
           "key": "mw/2/vt/4b/1",
           "fingerprint": "ec5e0b7f217ab064b96d96eff3b467a1cabac989d43b8a1c1b721268eab5247d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "人が乗れるよう馬をあてがう",
           "gloss": "馬を用意する",
           "status": "verified"
@@ -585,7 +572,7 @@
         {
           "key": "mw/2/vt/5/1",
           "fingerprint": "0f618ea8e8840f7951d9b74d41843078319e5a5561341398f56fa58dafd8d057",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "警戒に必要な人を配置する",
           "gloss": "見張りを立てる",
           "status": "verified"
@@ -593,7 +580,7 @@
         {
           "key": "mw/2/vt/6a/1",
           "fingerprint": "29703dab80005af1082b58a43fe6a8a685bad6d0447215287ca3062b2a375837",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "使う場所に動かないよう据える",
           "gloss": "固定する",
           "status": "verified"
@@ -601,7 +588,7 @@
         {
           "key": "mw/2/vt/6b/1",
           "fingerprint": "56eca5342ccccbb0279f7d95e81b161f19d69f38ef94230be4bd176a0b11f959",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "作品をそろえて公開の場を整える",
           "gloss": "展覧会を開く",
           "status": "verified"
@@ -609,7 +596,7 @@
         {
           "key": "mw/2/vt/7a/1",
           "fingerprint": "84af922b609f144817ce3631224e056745c827bb46809fbe4a634f24aaed6cf9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "展示できる形に骨を固定する",
           "gloss": "組み立てる",
           "status": "verified"
@@ -617,7 +604,7 @@
         {
           "key": "mw/2/vt/7b/1",
           "fingerprint": "737ca33b1280121c3b460fc9f9b71db9a2c034494407553448cd1114ecb06983",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "劇を舞台に載せて観客に見せる",
           "gloss": "上演する",
           "status": "verified"
@@ -641,7 +628,7 @@
         {
           "key": "mw/3/noun/2a/1",
           "fingerprint": "9e6da4229812b01a45428c1a616b7eb604f7ea2d16adfe06ae0481691087b7e1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "写真を載せて支える厚紙",
           "gloss": "台紙",
           "status": "verified"
@@ -649,7 +636,7 @@
         {
           "key": "mw/3/noun/2b/1",
           "fingerprint": "04e4d9973e80cf97f5315b07ece88a27a18c3b1a9b134a4b1b8ea23c15c74736",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "石をはめて支える土台",
           "gloss": "台座",
           "status": "verified"
@@ -657,7 +644,7 @@
         {
           "key": "mw/3/noun/2c(1)/1",
           "fingerprint": "3e1d9464b20f2bcad2f245a9a9f508d74c06177f253309035f05db110b299b0d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "機械を所定の位置で支える部品",
           "gloss": "支持部品",
           "status": "verified"
@@ -665,7 +652,7 @@
         {
           "key": "mw/3/noun/2c(2)/1",
           "fingerprint": "0ad1d425892ce8bd769a84798b6b83eb5cea0fd89cb12454120729322e252cc1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "レンズを本体に固定する接合部",
           "gloss": "取り付け口",
           "status": "verified"
@@ -673,7 +660,7 @@
         {
           "key": "mw/3/noun/2d/1",
           "fingerprint": "26275f7ba3224130a92d16c84bebdc92fddcc6e7c05578bc469bff72c002064d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "切手を台紙に保つための入れ物",
           "gloss": "ホルダー",
           "status": "verified"
@@ -681,7 +668,7 @@
         {
           "key": "mw/3/noun/2e/1",
           "fingerprint": "b228912b79d6d51691f849a258e43e0a523f4cc52d33fff091804ef88c37c57f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "試料をガラスに載せた観察用標本",
           "gloss": "プレパラート",
           "status": "verified"

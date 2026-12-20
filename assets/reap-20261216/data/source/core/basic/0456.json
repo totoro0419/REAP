@@ -274,7 +274,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "一枚ずつの区切り",
+          "image": "ひと続きの中の一ページ",
           "origin": {
             "parts": [
               {
@@ -288,7 +288,7 @@
         },
         {
           "id": "c2",
-          "image": "人に仕える少年",
+          "image": "用を取り次ぐ従者",
           "origin": {
             "parts": [
               {
@@ -296,23 +296,10 @@
                 "meaning": "従者の少年"
               }
             ],
-            "meaning": "従者の少年"
+            "meaning": "従者の少年",
+            "detail": "page（使い走りの少年）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "人を呼び出す",
-          "origin": {
-            "parts": [
-              {
-                "form": "page",
-                "meaning": "使い走りの少年"
-              }
-            ],
-            "meaning": "使い走りの少年"
-          },
-          "bridge": "使いの者が名前を呼んで人を探したことから。"
+          "bridge": "使いの少年が人を探して名前を呼ぶ。放送や機器を使って呼び出す場合にも同じ語を使う。"
         }
       ],
       "examples": [
@@ -383,16 +370,16 @@
         {
           "key": "mw/3/vt/1/1",
           "fingerprint": "ca324999f76d1d8d223dd28e50b3426486dcb750ce95a3dafdd152a6faa49405",
-          "core": "c3",
-          "interpretation": "場内の人に名前を伝えて探す",
+          "core": "c2",
+          "interpretation": "使いの代わりに放送で人を探す",
           "gloss": "放送で呼び出す",
           "status": "verified"
         },
         {
           "key": "mw/3/vt/2/1",
           "fingerprint": "b967be18e5cbd5c3f17e43442193e4e01fc947c8509a3d90b67775b5bda3c8ac",
-          "core": "c3",
-          "interpretation": "離れた人に機器で呼びかける",
+          "core": "c2",
+          "interpretation": "機器に呼び出しを取り次がせる",
           "gloss": "呼び出す",
           "status": "verified"
         },
@@ -439,8 +426,8 @@
         {
           "key": "mw/4/noun/3/1",
           "fingerprint": "140a20491fd48252dae11b5eaf3c4fcf01bea82357f2710b4b4233b93c4f19ca",
-          "core": "c3",
-          "interpretation": "探す人に向けた呼びかけ",
+          "core": "c2",
+          "interpretation": "本人に用があると取り次ぐ放送",
           "gloss": "呼び出し放送",
           "status": "verified"
         },

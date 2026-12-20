@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "はっきり「ある」と置く",
+          "image": "「そうだ」とはっきり認める",
           "origin": {
             "parts": [
               {
@@ -24,37 +24,10 @@
                 "meaning": "〜の性質の"
               }
             ],
-            "meaning": "明確に定められた"
+            "meaning": "明確に定められた",
+            "detail": "ラテン語 positivus（取り決めで定めた）。ラテン語 ponere（置く）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "対になるもののうち正とする側",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 positivus",
-                "meaning": "取り決めで定めた"
-              }
-            ],
-            "meaning": "取り決めで定まった"
-          },
-          "bridge": "数や電荷の正負に良しあしはない。"
-        },
-        {
-          "id": "c3",
-          "image": "よい方向へ向ける",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 ponere",
-                "meaning": "置く"
-              }
-            ],
-            "meaning": "はっきり立場を置く"
-          },
-          "bridge": ""
+          "bridge": "存在を認めれば「あり」、価値を認めれば好意的な評価。数や電荷では一方を正と定めるだけで、良しあしは含まない。"
         }
       ],
       "examples": [
@@ -125,8 +98,8 @@
         {
           "key": "mw/1/adjective/3b/1",
           "fingerprint": "b1de6185e0873337128a1ba0c4dd8dc45e583c62dd50ff93f45149f3f0f26363",
-          "core": "c3",
-          "interpretation": "改善へ自ら働きかける役目",
+          "core": "c1",
+          "interpretation": "改善につながる行動を自ら選ぶ",
           "gloss": "積極的な",
           "status": "verified"
         },
@@ -141,15 +114,15 @@
         {
           "key": "mw/1/adjective/4b/1",
           "fingerprint": "e8824d491317a4629100734ab32279086ccd05f3fec62edefea8021de4f2e286",
-          "core": "c2",
-          "interpretation": "元の明暗を逆転させずに写す",
+          "core": "c1",
+          "interpretation": "元の明暗をそのまま示す側の像",
           "gloss": "ポジの",
           "status": "verified"
         },
         {
           "key": "mw/1/adjective/4c/1",
           "fingerprint": "6b76f59362e85443a05541b86b28fc2f2941eef973f534806e1fa2fb7a0c99e2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "増減のうち増える側にある",
           "gloss": "プラスの",
           "status": "verified"
@@ -157,7 +130,7 @@
         {
           "key": "mw/1/adjective/4d/1",
           "fingerprint": "a55009293be1c8638e0cf33e03fdd196692ed40df7b3eba001af51d1e15bfc66",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "刺激源に向かう方へ伸びる",
           "gloss": "正の",
           "status": "verified"
@@ -165,7 +138,7 @@
         {
           "key": "mw/1/adjective/4e/1",
           "fingerprint": "bc36c479e1496ee695c025105072067a400caf5954e0531bf115034986eaf3a5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "数直線でゼロの右側に来る",
           "gloss": "正の",
           "status": "verified"
@@ -173,7 +146,7 @@
         {
           "key": "mw/1/adjective/5a(1)/1",
           "fingerprint": "57460b89e97d89206be37bc3b8a43f9b79436a991835c9cbbf7b17105ca678e4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "電荷のうち陽子が帯びる側",
           "gloss": "正の",
           "status": "verified"
@@ -181,7 +154,7 @@
         {
           "key": "mw/1/adjective/5a(2)/1",
           "fingerprint": "d2a01603f9867325e98893e41b390339f43c74b5b3cbe42dcf40826e82ba2003",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "電子を失い正の電気が上回る",
           "gloss": "陽イオンの",
           "status": "verified"
@@ -189,7 +162,7 @@
         {
           "key": "mw/1/adjective/5b(1)/1",
           "fingerprint": "ce7b16a0b4634258728a443283beb6952b79eabc45cfc0fe9d4c744bbd453e83",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "電位が高い側の端子",
           "gloss": "正極の",
           "status": "verified"
@@ -197,7 +170,7 @@
         {
           "key": "mw/1/adjective/6a/1",
           "fingerprint": "1ecfd1db0a06467600088324fc5e317ddcfc99fd2cf572bd645a9d08212ec65f",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "提案をよいものと受け止める",
           "gloss": "好意的な",
           "status": "verified"
@@ -221,7 +194,7 @@
         {
           "key": "mw/1/adjective/7/1",
           "fingerprint": "3e120c899e711d74dd3b4661bbdc3e61dad23af384495a81ff9dc7c24e279628",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "光を一点に集める側のレンズ",
           "gloss": "正の（光を集める）",
           "status": "verified"
@@ -229,7 +202,7 @@
         {
           "key": "mw/1/adjective/8a/1",
           "fingerprint": "986637bcf501b57a18ace5b04a99ffafdf06af60e35e05dc16e68457188d657c",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "集中力を高める方向に働く",
           "gloss": "よい",
           "status": "verified"
@@ -237,7 +210,7 @@
         {
           "key": "mw/1/adjective/8b/1",
           "fingerprint": "7eed58457e5433bcd96d688999e2d7c598da05fa2c78671e6138f7798e2c5b07",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "よい可能性に目を向け続ける",
           "gloss": "前向きな",
           "status": "verified"
@@ -246,7 +219,7 @@
           "key": "mw/2/noun/a(1)/1",
           "fingerprint": "8d180ab14e6c263b7ec014aa43a1790b152ec489b9cd90e0790baa2ff8ffc04f",
           "core": "c1",
-          "interpretation": "比較を加える前の形",
+          "interpretation": "比較をせず性質をそのまま述べる形",
           "gloss": "原級",
           "status": "verified"
         },
@@ -262,14 +235,14 @@
           "key": "mw/2/noun/b/1",
           "fingerprint": "72ff53d7887e8541c23ea02af41477f26ae73b3b002d1bac53258cfff1d0450a",
           "core": "c1",
-          "interpretation": "何かの欠如でなくそれ自体で存在する",
+          "interpretation": "それ自体の存在を認められるもの",
           "gloss": "それ自体で存在するもの",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/c/1",
           "fingerprint": "7888bf7da6c97417d575a141930a030c6c59c4429ca5b42d84a0eb072051a882",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "明暗を元に戻した写真",
           "gloss": "ポジ写真",
           "status": "verified"
@@ -293,8 +266,8 @@
         {
           "key": "extra/on the positive side",
           "fingerprint": "70caa1fb42f4abd9f18982cf691a889d88214459244169afcadeaf04c2c14431",
-          "core": "c3",
-          "interpretation": "有利になる面に目を向ける",
+          "core": "c1",
+          "interpretation": "価値を認められる面",
           "gloss": "よい面",
           "status": "verified"
         },

@@ -13,31 +13,17 @@
       "cores": [
         {
           "id": "c1",
-          "image": "そのように",
+          "image": "「そう」と様子を指す",
           "origin": {
             "parts": [
               {
                 "form": "古英語 swā",
-                "meaning": "そのように、それほど"
+                "meaning": "そのように、それほど、したがって"
               }
             ],
             "meaning": "その方法で、その程度に"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "そこから話を進める",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 swā",
-                "meaning": "そのように、したがって"
-              }
-            ],
-            "meaning": "そのようにして、それゆえ"
-          },
-          "bridge": ""
+          "bridge": "様子や程度を指せる。文をつなぐときは前の状況を受けて、結果や次の話へ進む。"
         },
         {
           "id": "c3",
@@ -55,7 +41,7 @@
         },
         {
           "id": "c4",
-          "image": "三振の記録",
+          "image": "三振を表す略号",
           "origin": {
             "parts": [
               {
@@ -100,7 +86,7 @@
         {
           "key": "mw/1/adverb/1d/1",
           "fingerprint": "4272f25053893834442d7351c13b630f0d80d8ee852bf5964bed78d93c8af51c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "前の行動の結果へ進む",
           "gloss": "そうして",
           "status": "verified"
@@ -125,7 +111,7 @@
           "key": "mw/1/adverb/2b/1",
           "fingerprint": "e6f17a945136cd9f442f520059e81a2bd2d143e9ca8688ed13dcd56ba24d600a",
           "core": "c1",
-          "interpretation": "感情の大きさを強調する",
+          "interpretation": "これほどまでにと感情を強める",
           "gloss": "とても",
           "status": "verified"
         },
@@ -149,14 +135,14 @@
           "key": "mw/1/adverb/2e/1",
           "fingerprint": "683bb17002c6b9cda0c03047039d4f7b5c4d3b3c130ba80df64ef3224df90345",
           "core": "c1",
-          "interpretation": "否定を口語で強める",
+          "interpretation": "否定の程度を強く押し出す",
           "gloss": "全然～ない",
           "status": "verified"
         },
         {
           "key": "mw/1/adverb/3/1",
           "fingerprint": "32e98f2a48778fb6252e6160ffeac1a171218ff8978aea0929b591c4480786dc",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "前の性質が次の判断を導く",
           "gloss": "そのため",
           "status": "verified"
@@ -164,7 +150,7 @@
         {
           "key": "mw/2/conjunction/1a/1",
           "fingerprint": "437bcc4e23c6afbf65e86fc3e17b760290770b1494250ba63a6035d51826e46f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "原因を受けて起きた事を示す",
           "gloss": "それで",
           "status": "verified"
@@ -172,15 +158,15 @@
         {
           "key": "mw/2/conjunction/1b/1",
           "fingerprint": "418a2a9d41fe0ad48bf81c321a794c9a0e7ee830918beb4d6e5ac9a598144383",
-          "core": "c2",
-          "interpretation": "実現を目指す結果を示す",
+          "core": "c1",
+          "interpretation": "そうなるようにと結果を示す",
           "gloss": "～できるように",
           "status": "verified"
         },
         {
           "key": "mw/2/conjunction/3a/1",
           "fingerprint": "10d0f2c5a6cea9fe90172e01337f6c7b308a7886c6b5853f8c963770f46556df",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "前の事情を踏まえて行動を続ける",
           "gloss": "だから",
           "status": "verified"
@@ -188,15 +174,15 @@
         {
           "key": "mw/2/conjunction/3b(1)/1",
           "fingerprint": "16bdc7fe9170792dcb3ef2fdb4f389d791368085e5261f826aeac85548165887",
-          "core": "c2",
-          "interpretation": "話の区切りで次を切り出す",
+          "core": "c1",
+          "interpretation": "ここまでを受け次の話を切り出す",
           "gloss": "ところで",
           "status": "verified"
         },
         {
           "key": "mw/2/conjunction/3b(1)/2",
           "fingerprint": "7801c2dfabbdf99543b6334c67b0611371a2dc60fb3e70688ee6126229356fe9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "そこから何が言えるのかと問う",
           "gloss": "だから何だ",
           "status": "verified"
@@ -204,7 +190,7 @@
         {
           "key": "mw/2/conjunction/3b(2)/1",
           "fingerprint": "be8dbd7a7add32bc83c4c86f6203f150d87ba151fadf62a2e15c4f4b95ce5abf",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "状況を結びつけて謎が解ける",
           "gloss": "なるほど",
           "status": "verified"
@@ -212,7 +198,7 @@
         {
           "key": "mw/2/conjunction/3b(2)/2",
           "fingerprint": "1c1ac89a0ccf1d3a3659289dff390b7ac5f50def0ac56e37ad65510ad9774bbc",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手の発言を受けて念を押す",
           "gloss": "つまり",
           "status": "verified"
@@ -269,7 +255,7 @@
           "key": "mw/7/abbreviation/2/1",
           "fingerprint": "a9825b274784db0380484ab6cfe1c87bab5e7d6de681a33f337ed9bf8ac00d04",
           "core": "c4",
-          "interpretation": "投手が取った三振を数える",
+          "interpretation": "三振の略号で投手の記録を示す",
           "gloss": "奪三振",
           "status": "verified"
         },
@@ -300,7 +286,7 @@
         {
           "key": "extra/so that 目的",
           "fingerprint": "d917a2f26753cac05dbb230001e3d80f7d18a5a9d4c995aad5625dede3d494b9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "後の事態を意図して行動する",
           "gloss": "～するように",
           "status": "verified"
@@ -308,8 +294,8 @@
         {
           "key": "extra/so as to",
           "fingerprint": "007f230697ba1ebcb8680d66572825cce996f175d1ac35de114cde7d0b916160",
-          "core": "c2",
-          "interpretation": "行動の目的を不定詞で示す",
+          "core": "c1",
+          "interpretation": "そうなるようにと目的を添える",
           "gloss": "～するために",
           "status": "verified"
         },

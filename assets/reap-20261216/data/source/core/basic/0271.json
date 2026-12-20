@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "生み育てる親",
+          "image": "生み育てる母親",
           "origin": {
             "parts": [
               {
@@ -22,49 +22,7 @@
             ],
             "meaning": "母親"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "生み出すもと",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 mōdor",
-                "meaning": "母親"
-              }
-            ],
-            "meaning": "母親"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "手ごわいもの",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 mōdor",
-                "meaning": "母親"
-              }
-            ],
-            "meaning": "母親"
-          },
-          "bridge": "難しさや規模を強調する俗語。"
-        },
-        {
-          "id": "c4",
-          "image": "発酵の種",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 mōdor",
-                "meaning": "母親"
-              }
-            ],
-            "meaning": "母親"
-          },
-          "bridge": "発酵に使う塊や元種を指す。"
+          "bridge": "新しいものを生む源や、次の発酵の元になる種にも重ねる。規模や難しさを強調する俗用では、母親の意味は薄い。"
         }
       ],
       "examples": [
@@ -80,7 +38,7 @@
           "key": "mw/1/noun/1b(1)/1",
           "fingerprint": "54fa58cf7f063ad5e59785b53b1574d98d40387e87df2c2de24a0a10b02f2f96",
           "core": "c1",
-          "interpretation": "集団を導く女性への敬称",
+          "interpretation": "母のように集団を導く女性への敬称",
           "gloss": "マザー",
           "status": "verified"
         },
@@ -88,7 +46,7 @@
           "key": "mw/1/noun/1b(1)/2",
           "fingerprint": "5d7ccee3869a27435d845bfa7fce28f272726d0931ebfa8c427a731a4c09bc35",
           "core": "c1",
-          "interpretation": "修道女を率いる立場への敬称",
+          "interpretation": "修道女の母役を担う人への敬称",
           "gloss": "修道院長",
           "status": "verified"
         },
@@ -103,7 +61,7 @@
         {
           "key": "mw/1/noun/2/1",
           "fingerprint": "5cf5d88fb46a3767ee267a8f43e1f33e097666ac8b3ca5e76c97fcb1b4b084a5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "文化が生まれた土地",
           "gloss": "発祥の地",
           "status": "verified"
@@ -119,15 +77,15 @@
         {
           "key": "mw/1/noun/4/1",
           "fingerprint": "cee031d6c568b0ab7a5c89cf83660f3f17218993583cfdc02c8b882e19bd74a7",
-          "core": "c3",
-          "interpretation": "取り組むのに苦労するもの",
+          "core": "c1",
+          "interpretation": "並外れて手ごわいものを指す俗用",
           "gloss": "難所",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/5/1",
           "fingerprint": "051570a61f8c084db1c3174de7ab41c9146134b905e51870129bce5ddcfcc183",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "同類で最大級の規模を強調する",
           "gloss": "とてつもない",
           "status": "verified"
@@ -143,7 +101,7 @@
         {
           "key": "mw/2/adjective/1b/1",
           "fingerprint": "e0bad485241d3a3f1f1209f4a79ac703f52daf756508f973368e25d3c37ef1ec",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "分かれた組織の元になる",
           "gloss": "母体の",
           "status": "verified"
@@ -151,7 +109,7 @@
         {
           "key": "mw/2/adjective/2/1",
           "fingerprint": "b261250d7aeac796e1874f6aabdb667d6ef799177c7e7dcf8dec9b5fc9a0c080",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "育つ中で最初に覚えた言語",
           "gloss": "母語",
           "status": "verified"
@@ -159,7 +117,7 @@
         {
           "key": "mw/2/adjective/3/1",
           "fingerprint": "e985ead070aab623386f1161722dd7384136a0d1930d08d210482d0191b8af7b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "新しい株を生み出す元の株",
           "gloss": "親株",
           "status": "verified"
@@ -175,7 +133,7 @@
         {
           "key": "mw/3/vt/1b/1",
           "fingerprint": "a47321f443eb3d22a3a464548a2a83af1e4958489fd784133c243faca17d7c72",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "出来事が新たな動きを生む",
           "gloss": "生み出す",
           "status": "verified"
@@ -191,23 +149,23 @@
         {
           "key": "mw/4/noun/1a/1",
           "fingerprint": "0f90fe66cdddbf44a0f14d3c5bcb5f93e3f2b9a797a884880ace1b647676e2e4",
-          "core": "c4",
-          "interpretation": "酢の発酵中にできる塊",
+          "core": "c1",
+          "interpretation": "次の発酵の元にもなる酢の膜",
           "gloss": "酢酸菌膜",
           "status": "verified"
         },
         {
           "key": "mw/4/noun/1b/1",
           "fingerprint": "286464537068d43986daca73f62b873b7b496b062e64d8639eaa8ce9301594d4",
-          "core": "c4",
-          "interpretation": "発酵液の表面に浮かぶ膜",
+          "core": "c1",
+          "interpretation": "発酵の元になる菌が作る膜",
           "gloss": "菌膜",
           "status": "verified"
         },
         {
           "key": "mw/4/noun/2/1",
           "fingerprint": "83c428138926aabb2fd21a3673e620dc7e834ddb0337ae91a8d5ef31366b9d82",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "継ぎ足して発酵に使う種",
           "gloss": "パンの元種",
           "status": "verified"
@@ -241,7 +199,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "一歩ずつ進む",
+          "image": "一歩ずつ足を運ぶ",
           "origin": {
             "parts": [
               {
@@ -251,35 +209,7 @@
             ],
             "meaning": "転がす・動かす"
           },
-          "bridge": "中英語walkenで徒歩移動の意味に。"
-        },
-        {
-          "id": "c2",
-          "image": "歩いて進む道",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 wealcan",
-                "meaning": "転がす・動かす"
-              }
-            ],
-            "meaning": "転がす・動かす"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "生き方や振る舞い",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 wealcan",
-                "meaning": "転がす・動かす"
-              }
-            ],
-            "meaning": "転がす・動かす"
-          },
-          "bridge": ""
+          "bridge": "どこを歩くかに注目すると道を、人生をどう歩むかに注目すると生き方を表せる。"
         }
       ],
       "examples": [
@@ -327,7 +257,7 @@
           "key": "mw/1/vi/3/1",
           "fingerprint": "fc68706bdfedb3bc141c83efb3f490f6d107e56fb9f1d7a931dea249114487d4",
           "core": "c1",
-          "interpretation": "刑罰を受けず自由の身になる",
+          "interpretation": "自由に歩いてその場を去れる",
           "gloss": "放免される",
           "status": "verified"
         },
@@ -335,14 +265,14 @@
           "key": "mw/1/vi/4a/1",
           "fingerprint": "8ecc121fa06d2626acf35c76afd57f34f706b7ce8f4fa9f750ba409c5e807723",
           "core": "c1",
-          "interpretation": "抗議して職場を離れる",
+          "interpretation": "抗議のため職場から歩み去る",
           "gloss": "仕事を放棄する",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/4b/1",
           "fingerprint": "c698472907790109017fc1c5d19f3de0dd64141e87f989ea233a8fb303968275",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "足運びの慎重さを言動に重ねる",
           "gloss": "慎重に振る舞う",
           "status": "verified"
@@ -350,7 +280,7 @@
         {
           "key": "mw/1/vi/4c/1",
           "fingerprint": "78429fb620ec66155e0569a328e687e3bdc5bc9fccbee9ab0830ccca81b1ae02",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "将来の道を共に進む",
           "gloss": "共に歩む",
           "status": "verified"
@@ -359,7 +289,7 @@
           "key": "mw/1/vi/5/1",
           "fingerprint": "cfb13c49a8812241494f5f94da4943e891063895b8d2fa61a5050f8d187b51b6",
           "core": "c1",
-          "interpretation": "宇宙船の外に出て活動する",
+          "interpretation": "地上を歩くように船外で移動する",
           "gloss": "宇宙遊泳する",
           "status": "verified"
         },
@@ -487,14 +417,14 @@
           "key": "mw/2/noun/1b/1",
           "fingerprint": "ff5e7b32aed7e48a8c3108b203e40b085d217a1b72a20cbe8ae113c08cc78269",
           "core": "c1",
-          "interpretation": "宇宙船の外での活動",
+          "interpretation": "地上の歩行に見立てた船外活動",
           "gloss": "宇宙遊泳",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/2a(1)/1",
           "fingerprint": "088f7a37a97e610813ed7fc94ffb2a639adac056ee233afc8e75a84386140763",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "石を敷いて歩けるようにした道",
           "gloss": "石畳の道",
           "status": "verified"
@@ -502,7 +432,7 @@
         {
           "key": "mw/2/noun/2a(2)/1",
           "fingerprint": "fb877a80131b50294b9efc04f36a80caaec755816c634637a0d1635e9bacf4f7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "歩行者のための公共の道",
           "gloss": "歩道",
           "status": "verified"
@@ -510,7 +440,7 @@
         {
           "key": "mw/2/noun/2b/1",
           "fingerprint": "81f529352a3f45080fe8268818e864ce88c95a3ff09fde54f76498c55e053e4c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "景色を楽しみながら歩く道",
           "gloss": "遊歩道",
           "status": "verified"
@@ -526,7 +456,7 @@
         {
           "key": "mw/2/noun/4/1",
           "fingerprint": "fac0c5a65cb8d68a2d9990c17901e788caf091f7457cbab9e10e809a72e3f3d5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "好んで散策する場所",
           "gloss": "散歩道",
           "status": "verified"
@@ -534,7 +464,7 @@
         {
           "key": "mw/2/noun/5/1",
           "fingerprint": "863f93d2e352381e5a2d3c97f83351b1fe00f50595565b374aeda3b073eb511b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "羊が歩き回って草を食べる土地",
           "gloss": "放牧地",
           "status": "verified"
@@ -598,7 +528,7 @@
         {
           "key": "mw/2/noun/10/1",
           "fingerprint": "3b834d0bc0ca379a338ec927700549452cb5ed28e0d39c6ced0a5522f4d313af",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "配達で毎日歩いて回る区域",
           "gloss": "配達区域",
           "status": "verified"
@@ -606,7 +536,7 @@
         {
           "key": "mw/2/noun/11a/1",
           "fingerprint": "81b7edd9b9375131bb897c906bb58927349e39da92420afb289328bb7c4927f9",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "人々が歩む様々な人生の道",
           "gloss": "社会各層",
           "status": "verified"
@@ -614,15 +544,15 @@
         {
           "key": "mw/2/noun/11b(1)/1",
           "fingerprint": "304cb97fa9bf298a8b078bf27676745c0ec23bf2aad731e1dc24d5c482e960a2",
-          "core": "c3",
-          "interpretation": "社会活動の各領域",
+          "core": "c1",
+          "interpretation": "人がそれぞれに歩む活動の道",
           "gloss": "分野",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/11b(2)/1",
           "fingerprint": "344067f83d42aa63ef90c70ded2aa9221d4ed120cff2d2c2f71e5fd068d95c04",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "生涯の仕事として選んだ道",
           "gloss": "職業",
           "status": "verified"
@@ -630,8 +560,8 @@
         {
           "key": "mw/2/noun/12/1",
           "fingerprint": "fe6fb2d9a8590ce9f76734c692d1f3770b9166a4105505eaa1254438a18995e6",
-          "core": "c3",
-          "interpretation": "毎日の生活で示す態度",
+          "core": "c1",
+          "interpretation": "日々どんな歩み方をするか",
           "gloss": "日々の行い",
           "status": "verified"
         },
@@ -663,7 +593,7 @@
           "key": "extra/walk someone through",
           "fingerprint": "1e03827bf11c76b9badca81a6e73c67c6e6eaf368d23c1525ef8212614d2cdbd",
           "core": "c1",
-          "interpretation": "段階を追って相手を導く",
+          "interpretation": "一歩ずつ順を追って理解に導く",
           "gloss": "順に説明する",
           "status": "verified"
         },
@@ -687,7 +617,7 @@
           "key": "extra/walk on eggshells",
           "fingerprint": "d15b4792f03f9ba02a2246e4e90ca7968fd27b1c38375b41b2cf91af9a237d93",
           "core": "c1",
-          "interpretation": "殻を割らぬよう細心の注意を払う",
+          "interpretation": "殻を踏み割らないよう足を運ぶ",
           "gloss": "びくびくする",
           "status": "verified"
         },
@@ -702,7 +632,7 @@
         {
           "key": "extra/walk all over",
           "fingerprint": "aef4e96319c76be1d4b2ac63c1be7de5c2c711adf3eef272d88e961afb13958e",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "相手の意思を踏みにじる",
           "gloss": "いいように扱う",
           "status": "verified"
@@ -710,8 +640,8 @@
         {
           "key": "extra/walk the talk",
           "fingerprint": "6ea92eb4e93f81feb0a928efffe2a7c9fe78d1b9599b63ab1161f2547d01c6c1",
-          "core": "c3",
-          "interpretation": "発言を実際の行動に移す",
+          "core": "c1",
+          "interpretation": "口にした道を実際に歩む",
           "gloss": "言行を一致させる",
           "status": "verified"
         }
@@ -728,7 +658,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "担う役目",
+          "image": "引き受けて果たす務め",
           "origin": {
             "parts": [
               {
@@ -738,50 +668,22 @@
             ],
             "meaning": "職務・奉仕"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "仕事を担う場所",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 officium",
-                "meaning": "職務・奉仕"
-              }
-            ],
-            "meaning": "職務・奉仕"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "務めとしての儀式",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 officium",
-                "meaning": "職務・奉仕"
-              }
-            ],
-            "meaning": "職務・奉仕"
-          },
-          "bridge": ""
+          "bridge": "務めを果たす場所や組織も指す。宗教では決められた時に行う祈りも務めとなる。"
         }
       ],
       "examples": [
         {
           "key": "mw/1/noun/1a/1",
           "fingerprint": "4e03ad6af61c216b1df94df23a4dfb45d52448dfc35f0ab2f3d6fd6e998da12f",
-          "core": "c2",
-          "interpretation": "税を扱う行政機関",
+          "core": "c1",
+          "interpretation": "税を扱う役目を担う機関",
           "gloss": "税務署",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/1b/1",
           "fingerprint": "1b9c0bb506831343a56a15e485310c1e200e42e4863c414b0756b778b30b3e14",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "企業全体をまとめる拠点",
           "gloss": "本社",
           "status": "verified"
@@ -789,7 +691,7 @@
         {
           "key": "mw/1/noun/1c/1",
           "fingerprint": "8e91b7f7351b0d1784839efdd315422daae7ea41bf02550784f9f9e825982343",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "診療の仕事をする場所",
           "gloss": "診療所",
           "status": "verified"
@@ -797,7 +699,7 @@
         {
           "key": "mw/1/noun/1d/1",
           "fingerprint": "790d115e82dd390c6d99d1301048f697ad506573f742dab0e1a6e917d0afdf7d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "仕事をする部屋にいる",
           "gloss": "仕事部屋",
           "status": "verified"
@@ -821,23 +723,23 @@
         {
           "key": "mw/1/noun/3/1",
           "fingerprint": "2a2327588cc24f697a0b81bb4fa3d380f9c1faa4b6f23afa38b29cc6139ae0f6",
-          "core": "c3",
-          "interpretation": "定められた朝の祈り",
+          "core": "c1",
+          "interpretation": "朝の務めとしてささげる祈り",
           "gloss": "朝の祈り",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/3/2",
           "fingerprint": "1a9a2193edb7420c0686839baec37facde5908f36d74ffc40046484b5b5c3aaf",
-          "core": "c3",
-          "interpretation": "定時に繰り返す礼拝",
+          "core": "c1",
+          "interpretation": "日々の務めとして繰り返す礼拝",
           "gloss": "聖務日課",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/4/1",
           "fingerprint": "2b22a13e0950c6fc02e3fc7cbcb099be7636f27d97e2ab1d38da683287f6bc7b",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "死者を送るための務め",
           "gloss": "葬送の儀式",
           "status": "verified"
@@ -862,14 +764,14 @@
           "key": "mw/1/noun/5c/1",
           "fingerprint": "404c1ea0d3651821cded8535b979c3e5be8837d7f7ce4e2bc01618e0a38bd065",
           "core": "c1",
-          "interpretation": "人のために力を貸すこと",
+          "interpretation": "人のために仲立ちを務めること",
           "gloss": "口添え",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/6/1",
           "fingerprint": "3f9e9a8deec25622ba17b9c087d4417faaf2d08251e68f17c695f7918f9e59d4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "家事を担う作業用の部屋",
           "gloss": "家事室",
           "status": "verified"
@@ -877,7 +779,7 @@
         {
           "key": "mw/1/noun/7a/1",
           "fingerprint": "a1298f06b0a3739fca8ee7ce175330a6051461bad5c3385432e230d686b26ef7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "外交を担当する英国の機関",
           "gloss": "外務省",
           "status": "verified"
@@ -885,7 +787,7 @@
         {
           "key": "mw/1/noun/7b/1",
           "fingerprint": "150627083abc8fda6195b7964ed1300eed9683da264676cb0e5774648afda55e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "特許を扱う行政機関",
           "gloss": "特許庁",
           "status": "verified"
@@ -917,7 +819,7 @@
         {
           "key": "extra/out of the office",
           "fingerprint": "b58157a6fd8f87cd5b1b645ff2785ab6da9f8500a07723627fa3dcae84a759d6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "普段の仕事場を離れている",
           "gloss": "オフィスを留守にする",
           "status": "verified"
@@ -925,7 +827,7 @@
         {
           "key": "extra/office hours",
           "fingerprint": "4a1012d2ebf83943f4923924bf042fa73af6bff2bf508af303decc42d25562dc",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "研究室で相談を受ける時間",
           "gloss": "面談時間",
           "status": "verified"
@@ -933,8 +835,8 @@
         {
           "key": "extra/box office",
           "fingerprint": "270b0ad0f6ab28c31932638d2fc79087dbebd2c3445752949a5291bd2aee7499",
-          "core": "c2",
-          "interpretation": "券売所での売れ行きから見る成績",
+          "core": "c1",
+          "interpretation": "券を売る窓口で売れ行きを表す",
           "gloss": "興行成績",
           "status": "verified"
         }

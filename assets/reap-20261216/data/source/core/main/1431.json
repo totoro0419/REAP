@@ -202,7 +202,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "外から中へ送り込む",
+          "image": "外から決まった先へ送り込む",
           "origin": {
             "parts": [
               {
@@ -218,23 +218,10 @@
                 "meaning": "行為"
               }
             ],
-            "meaning": "中に投げ入れること"
+            "meaning": "中に投げ入れること",
+            "detail": "英語 injection（中へ送り込むこと）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "異なる入力を別々の先に送る",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 injection",
-                "meaning": "中へ送り込むこと"
-              }
-            ],
-            "meaning": "数学でいう単射"
-          },
-          "bridge": ""
+          "bridge": "送り込む先は体内や軌道など。数学では一つ一つを別の行き先に送るという条件が加わる。"
         }
       ],
       "examples": [
@@ -250,7 +237,7 @@
           "key": "mw/1/noun/1b/1",
           "fingerprint": "1b584820aab6c224fb6c1fe9ec054e51cf0828cf179bda5e274e80b643c56f78",
           "core": "c1",
-          "interpretation": "衛星を軌道に乗せる",
+          "interpretation": "衛星を狙った軌道へ送り込む",
           "gloss": "軌道投入",
           "status": "verified"
         },
@@ -273,8 +260,8 @@
         {
           "key": "mw/1/noun/3/1",
           "fingerprint": "c52be9320777691d1088d8799088d68bfc6c6e7513c578958de5cfd5fa59f021",
-          "core": "c2",
-          "interpretation": "異なる入力が同じ出力に集まらない",
+          "core": "c1",
+          "interpretation": "違う入力を必ず別々の出力に送る",
           "gloss": "単射",
           "status": "verified"
         },
@@ -299,7 +286,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "一回に与える分量",
+          "image": "一度に受ける分量",
           "origin": {
             "parts": [
               {
@@ -307,23 +294,10 @@
                 "meaning": "与えること・処方された量"
               }
             ],
-            "meaning": "一度に与えるもの"
+            "meaning": "一度に与えるもの",
+            "detail": "英語 dose（性感染症の一例を指す俗語）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "病名をぼかす古い俗語",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 dose",
-                "meaning": "性感染症の一例を指す俗語"
-              }
-            ],
-            "meaning": "性感染症を指す用法"
-          },
-          "bridge": "一回分とは区別する歴史的な俗称。"
+          "bridge": "薬のように一度に与えたり受けたりする量。病気の一件をぼかして指す古い俗語では量を表さない。"
         }
       ],
       "examples": [
@@ -362,8 +336,8 @@
         {
           "key": "mw/1/noun/4/1",
           "fingerprint": "4466b797ab9e8f27994c0ca95af24e9166d10d6adb22cff51941755288438933",
-          "core": "c2",
-          "interpretation": "病名を直接言わずに済ませる",
+          "core": "c1",
+          "interpretation": "感染の一件を病名を避けて言う",
           "gloss": "淋病の俗称",
           "status": "verified"
         },

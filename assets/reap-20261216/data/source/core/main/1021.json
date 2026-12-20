@@ -330,7 +330,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "中心を巡る道筋",
+          "image": "中心をぐるりと囲む輪",
           "origin": {
             "parts": [
               {
@@ -338,30 +338,17 @@
                 "meaning": "車輪の跡、通り道"
               }
             ],
-            "meaning": "車輪が通って残す道筋"
+            "meaning": "車輪が通って残す道筋",
+            "detail": "中世ラテン語 orbita（眼窩）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "眼球が収まるくぼみ",
-          "origin": {
-            "parts": [
-              {
-                "form": "中世ラテン語 orbita",
-                "meaning": "眼窩"
-              }
-            ],
-            "meaning": "目の入るくぼみ"
-          },
-          "bridge": "解剖学では骨に囲まれたくぼみに転用。"
+          "bridge": "車輪の跡のように中心を巡るのが軌道。解剖学では眼球を囲む骨のくぼみに目を向ける。"
         }
       ],
       "examples": [
         {
           "key": "mw/1/noun/—/1",
           "fingerprint": "8b250067654a97c6e7e94187a6e907c0d73e63611e882b00ced647469b5b817a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "眼球を囲む骨のくぼみ",
           "gloss": "眼窩",
           "status": "verified"
@@ -394,7 +381,7 @@
           "key": "mw/2/noun/2/1",
           "fingerprint": "24d3242ab5f4153e5ede40bfb5f51f73ee231b93d6a25662d4c022f878e51180",
           "core": "c1",
-          "interpretation": "強い国を中心に影響が及ぶ範囲",
+          "interpretation": "強国を中心に周囲を囲む影響の輪",
           "gloss": "勢力圏",
           "status": "verified"
         },

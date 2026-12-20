@@ -12,49 +12,21 @@
       "cores": [
         {
           "id": "c1",
-          "image": "話題を一つに受ける",
+          "image": "話題をひとまとめに指す",
           "origin": {
             "parts": [
               {
                 "form": "古英語 hit",
-                "meaning": "三人称単数の中性代名詞"
+                "meaning": "三人称単数の中性代名詞、それ"
               }
             ],
             "meaning": "それ"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "文の位置を埋める",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 hit",
-                "meaning": "それ"
-              }
-            ],
-            "meaning": "それ"
-          },
-          "bridge": "特定の物を指さず、状況を述べたり、長い内容を後に回したりする。"
-        },
-        {
-          "id": "c3",
-          "image": "注目の的",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 hit",
-                "meaning": "それ"
-              }
-            ],
-            "meaning": "それ"
-          },
-          "bridge": "その場で皆が意識している一つを指す。"
+          "bridge": "話の中心にあるものを受ける。形式的な主語や目的語なら、具体的に何かを指さず文の位置を確保する。"
         },
         {
           "id": "c4",
-          "image": "綴りを縮めた印",
+          "image": "頭文字などによる略記",
           "origin": {
             "parts": [
               {
@@ -79,7 +51,7 @@
         {
           "key": "mw/1/pronoun/2/1",
           "fingerprint": "e7949f81510b06c8885d4cbd0ad308c5c5fbb4d2fa6288ab29a08c32e5fe0a2c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "特定の動作主を立てずに天候を述べる",
           "gloss": "雪が降った",
           "status": "verified"
@@ -87,7 +59,7 @@
         {
           "key": "mw/1/pronoun/3a/1",
           "fingerprint": "4a41d3bf3e7b70d339d1a2c4fe092d3851c60c795164dcb2b23de8ec21b5f35e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "評価する動作を後ろに回す",
           "gloss": "～するのは",
           "status": "verified"
@@ -111,7 +83,7 @@
         {
           "key": "mw/1/pronoun/5/1",
           "fingerprint": "cd3b55473bda38645971e626ce5376f656a1582fea74c99d02f295ca6e8b583b",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "今この瞬間こそが大事な時だ",
           "gloss": "いよいよだ",
           "status": "verified"
@@ -119,7 +91,7 @@
         {
           "key": "mw/2/noun/1/1",
           "fingerprint": "7001f8c88ae2a40d9d8c26414203af57fed4cbf111a2b848f7e2a3e3b8411a3d",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "皆が意識する追い手の役",
           "gloss": "鬼",
           "status": "verified"
@@ -127,7 +99,7 @@
         {
           "key": "mw/2/noun/2/1",
           "fingerprint": "7048e425759ca54faa6d6fadeb98817c3237b425c98001f99a751dc3bcd45997",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "今いちばん注目を集める",
           "gloss": "流行の",
           "status": "verified"
@@ -151,7 +123,7 @@
         {
           "key": "extra/it（時刻）",
           "fingerprint": "9ac1a534ab7e8fe92d98c55a741babbb770b19069b10b28c475b0df740bcb483",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "特定の物を指さず今の時刻を述べる",
           "gloss": "今は",
           "status": "verified"
@@ -159,7 +131,7 @@
         {
           "key": "extra/it（距離）",
           "fingerprint": "9d08ced10eb06ec3b647b93a767c39f0adbc122a3eb3d9f3d6993617c87d1549",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "二地点の隔たりを尋ねる",
           "gloss": "距離は",
           "status": "verified"
@@ -183,7 +155,7 @@
         {
           "key": "extra/it takes A 時間 to do",
           "fingerprint": "d0c547fec0a67a34baec1ded5429d212f5b1f125a8b022333398952c1d32ba69",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "時間のかかる作業を後に回す",
           "gloss": "～するのに",
           "status": "verified"
@@ -191,7 +163,7 @@
         {
           "key": "extra/it is ... for A to do",
           "fingerprint": "008b60434170171adb3e94289bab5cdd83910b52af041498a300f0617d8f5ed8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "誰が何をするのかを後で示す",
           "gloss": "～が…するのは",
           "status": "verified"
@@ -199,7 +171,7 @@
         {
           "key": "extra/it is ... of A to do",
           "fingerprint": "6a3949cc22eed606fa491759991a5e695a35a0ec91fbb230bc390e221eee4ecf",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "行為から人柄を評価する文を先に置く",
           "gloss": "～するとは",
           "status": "verified"
@@ -207,7 +179,7 @@
         {
           "key": "extra/it is ... that",
           "fingerprint": "1607991f4bcf4fb32b009804a2b7aa5382da9db67e97bd07067f44e3ea4c2f44",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "評価の対象になる事実を後ろに置く",
           "gloss": "～なのは",
           "status": "verified"
@@ -215,7 +187,7 @@
         {
           "key": "extra/it seems that",
           "fingerprint": "9349094f55d3e53c296f9610d6d82e9161904ccfd2455986c5699fa344ffa17c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "見込みを先に述べて内容を続ける",
           "gloss": "～のようだ",
           "status": "verified"
@@ -223,7 +195,7 @@
         {
           "key": "extra/it turns out that",
           "fingerprint": "2e3e2800a8afd6630a38ddec42f208d45d28b0639da5f65e6c47c90ec4ae1101",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "後から判明した内容を続ける",
           "gloss": "～とわかった",
           "status": "verified"
@@ -231,7 +203,7 @@
         {
           "key": "extra/it is said that",
           "fingerprint": "e0c94855189e2c0ba1ad8649eead18d3e39c3c469a2566210992996cf3e3f233",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "誰が言ったかを示さず内容を伝える",
           "gloss": "～と言われる",
           "status": "verified"
@@ -239,7 +211,7 @@
         {
           "key": "extra/find it ... to do",
           "fingerprint": "70083dbb7efd91f4960f14ad10ec8bc708b9bc051a683011ffde30a75c0291fb",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "難しいと感じる対象を後から述べる",
           "gloss": "～することを",
           "status": "verified"
@@ -247,7 +219,7 @@
         {
           "key": "extra/make it ... for A to do",
           "fingerprint": "11829cc2771d4184610443679160a9f5a1c4f59de9bd2129c2f3111cf6f704de",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "容易になる動作を後ろに置く",
           "gloss": "～しやすくする",
           "status": "verified"
@@ -255,7 +227,7 @@
         {
           "key": "extra/take it for granted that",
           "fingerprint": "0d23b05a982d5e5dbf3f9b8bfa7e415ed437c581a7eb778a4b9027bcc72c548e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "当然視した中身を後から明かす",
           "gloss": "～ということを",
           "status": "verified"
@@ -263,7 +235,7 @@
         {
           "key": "extra/it is ... that（強調構文）",
           "fingerprint": "16663b567b600b3e88e7044be8fff52eaf2edb430e2f7cb09e093d38a40c2942",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "焦点を先に置いて残りを後で説明する",
           "gloss": "～したのは…だ",
           "status": "verified"
@@ -271,7 +243,7 @@
         {
           "key": "extra/it was not until ... that",
           "fingerprint": "982170583af6567bf0b718061ce3aa354977a7a55d3753e186b20922828a190b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "それまで起きなかったことの時点を強調する",
           "gloss": "～して初めて",
           "status": "verified"
@@ -279,7 +251,7 @@
         {
           "key": "extra/it has been ... since",
           "fingerprint": "b04c68e5504f47729aee09d678734e8a1e2f7dfa785b26814e0a51767f7f06f3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "ある出来事からの経過時間を述べる",
           "gloss": "～以来…になる",
           "status": "verified"
@@ -287,7 +259,7 @@
         {
           "key": "extra/it won't be long before",
           "fingerprint": "9316aed77a01c3d47213f90c2b6fa608799b0b2e0cc758abd16f3686bcd7d8f9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "次の出来事までの短さを示す",
           "gloss": "まもなく～する",
           "status": "verified"
@@ -295,7 +267,7 @@
         {
           "key": "extra/it is no use doing",
           "fingerprint": "4d51e1ad4fcc117307e871b6c8e47def78e563a69a28e0af2ca33bf24755edf6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "無駄だと判断する行為を後ろに置く",
           "gloss": "～しても無駄だ",
           "status": "verified"
@@ -303,7 +275,7 @@
         {
           "key": "extra/it doesn't matter whether",
           "fingerprint": "3feb531ac79a5db1b0f94132e24ebee7444015cb3bca4f0672a3babae396b58b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "重要でない選択肢を後から示す",
           "gloss": "～かどうかは",
           "status": "verified"
@@ -311,7 +283,7 @@
         {
           "key": "extra/it is time + 過去形",
           "fingerprint": "d397619b0e851e463c2ef9181a84281be7c494208399c9d57ba1996884a3fd19",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "今こそするべき行動を後に続ける",
           "gloss": "もう～する時間だ",
           "status": "verified"
@@ -320,7 +292,7 @@
           "key": "extra/see to it that",
           "fingerprint": "e20c9a118e26ab17e61e7507824bdf1e17995329646bde392829d788de8f4ad3",
           "core": "c1",
-          "interpretation": "後に続く内容を責任を持って実現する",
+          "interpretation": "後で示す事柄の実現に責任を持つ",
           "gloss": "必ず～する",
           "status": "verified"
         },
@@ -336,7 +308,7 @@
           "key": "extra/make it（間に合う）",
           "fingerprint": "58f87a77616ce8183dc886ef6ddb127dc670635ad314f74f6a5348fa0405df55",
           "core": "c1",
-          "interpretation": "目指す地点に期限までにたどり着く",
+          "interpretation": "間に合わせたい目標をまとめて受ける",
           "gloss": "間に合う",
           "status": "verified"
         },
@@ -344,7 +316,7 @@
           "key": "extra/make it（出席できる）",
           "fingerprint": "bc6ba255fdbf65e5ffadb611ee30480bf9080f6071a2ddd9d510b119e240704d",
           "core": "c1",
-          "interpretation": "予定の場に足を運ぶことがかなう",
+          "interpretation": "予定の場に行くことをまとめて受ける",
           "gloss": "出席できる",
           "status": "verified"
         },
@@ -359,8 +331,8 @@
         {
           "key": "extra/that's it",
           "fingerprint": "536d41157cf452e62921a789e5c1336c46bc1c4fc886f5d5576c90129be5f054",
-          "core": "c3",
-          "interpretation": "ここで扱う内容が尽きる",
+          "core": "c1",
+          "interpretation": "今示したのがすべてだと区切る",
           "gloss": "これで終わり",
           "status": "verified"
         },
@@ -391,7 +363,7 @@
         {
           "key": "extra/it was A who …",
           "status": "verified",
-          "core": "c2",
+          "core": "c1",
           "gloss": "～なのは…だ",
           "interpretation": "人物を取り出して強調する",
           "fingerprint": "0c3a113612db1dbad8ed71018ecc2f596e9711355ccf62b5fb77dc2b4c94e588"
@@ -399,7 +371,7 @@
         {
           "key": "extra/make it a rule to do",
           "status": "verified",
-          "core": "c2",
+          "core": "c1",
           "gloss": "～することを",
           "interpretation": "後で述べる習慣を先に受ける",
           "fingerprint": "f6d3a9eb48c5b06d0229510dbf001d0c522572cc7a4508fd9be6f2bc62b4aa1e"

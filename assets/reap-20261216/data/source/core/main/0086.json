@@ -257,7 +257,7 @@
           "key": "mw/3/noun/—/1",
           "fingerprint": "d95aa371f04975703946ab820d8af29c81845142bb901a7202a78e36e3f73f91",
           "core": "c2",
-          "interpretation": "現地の金額を表す単位",
+          "interpretation": "ウズベキスタンで額を数える単位",
           "gloss": "スム",
           "status": "verified"
         },
@@ -282,7 +282,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "収支の枠を決めて配分する",
+          "image": "一つの枠に収めた分",
           "origin": {
             "parts": [
               {
@@ -295,23 +295,9 @@
               }
             ],
             "meaning": "小袋",
-            "detail": "bougetteは小袋。財政計画を入れる袋から予算の意味へ"
+            "detail": "bougetteは小袋。財政計画を入れる袋から予算の意味へ。古仏語 bougette（小袋）。"
           },
-          "bridge": "財政案を入れる袋からその中身へ"
-        },
-        {
-          "id": "c2",
-          "image": "ひとまとまりの蓄え",
-          "origin": {
-            "parts": [
-              {
-                "form": "古仏語 bougette",
-                "meaning": "小袋"
-              }
-            ],
-            "meaning": "一袋分の品々"
-          },
-          "bridge": ""
+          "bridge": "袋の中身のようにまとめた量。お金や時間なら、使える分を決めて振り分ける。"
         }
       ],
       "examples": [
@@ -342,8 +328,8 @@
         {
           "key": "mw/1/noun/2/1",
           "fingerprint": "89f5ffd0e7b57e7392f5b0106fb8a245308025e972c581fb362439caf7a48a05",
-          "core": "c2",
-          "interpretation": "ひとまとめにして抱えた多くの話",
+          "core": "c1",
+          "interpretation": "一袋分のようにまとめた多くの話",
           "gloss": "ひと山",
           "status": "verified"
         },
@@ -432,32 +418,18 @@
       "cores": [
         {
           "id": "c1",
-          "image": "権利として保有する土地",
+          "image": "務めの見返りに得る財産",
           "origin": {
             "parts": [
               {
                 "form": "英仏語 fee",
-                "meaning": "封土・保有財産"
+                "meaning": "封土・保有財産、奉仕と結びついた財産"
               }
             ],
             "meaning": "封土・財産（複数の系統が合流）",
-            "detail": "古仏語fieuと古英語feoh（財産）の系統が合流・相互に影響"
+            "detail": "古仏語fieuと古英語feoh（財産）の系統が合流・相互に影響。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "役務や権利への支払い",
-          "origin": {
-            "parts": [
-              {
-                "form": "英仏語 fee",
-                "meaning": "奉仕と結びついた財産"
-              }
-            ],
-            "meaning": "職務に伴う収益"
-          },
-          "bridge": "仕事や権利の対価へ"
+          "bridge": "奉仕の見返りが土地なら封土、仕事や権利と引き換えに支払うお金なら料金や報酬になる。"
         }
       ],
       "examples": [
@@ -465,7 +437,7 @@
           "key": "mw/1/noun/1a(1)/1",
           "fingerprint": "cc586251b12fc91656c40cba15c7974e7cef09822f4023f2bd3fd7ee9ffe3600",
           "core": "c1",
-          "interpretation": "主君から与えられた土地として",
+          "interpretation": "主君への奉仕の見返りとなる土地",
           "gloss": "封土として",
           "status": "verified"
         },
@@ -481,14 +453,14 @@
           "key": "mw/1/noun/1b/1",
           "fingerprint": "14ef4a4eccc22dc6a408d0ff8fb959314e08d20c2e02303db543af8a86773797",
           "core": "c1",
-          "interpretation": "相続人を限定せず受け継げる所有権",
+          "interpretation": "授かった土地を広く相続できる権利",
           "gloss": "完全土地所有権",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/2a/1",
           "fingerprint": "c5ebae4dbcf8b94f6a63bccf85014d0868546142735cf5e3a0abd67458c06100",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "中に入る権利への支払い",
           "gloss": "入場料",
           "status": "verified"
@@ -496,7 +468,7 @@
         {
           "key": "mw/1/noun/2b/1",
           "fingerprint": "a7109b908efbcb5a0b23b42f967177631e032df06e75a1f25c3a85669e8ec5cf",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "専門的な仕事に対する支払い",
           "gloss": "報酬",
           "status": "verified"
@@ -504,7 +476,7 @@
         {
           "key": "mw/2/vt/2/1",
           "fingerprint": "f9ee8588e4b84dd73df013d73e180817e81c468496a1c4a09f8cc7fbc9ba2650",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "してくれた仕事への礼に金を渡す",
           "gloss": "心付けを渡す",
           "status": "verified"
@@ -522,7 +494,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "道のりを進む",
+          "image": "旅の道のりを進む",
           "origin": {
             "parts": [
               {
@@ -530,38 +502,10 @@
                 "meaning": "旅をする・進む"
               }
             ],
-            "meaning": "旅をする・ある状態にある"
+            "meaning": "旅をする・ある状態にある",
+            "detail": "提供される食物（中英語fare）。旅とのつながりは不詳。古英語 fær・faru（旅・移動）。古英語 fær（旅・移動）。"
           },
-          "bridge": "旅の進み具合から暮らしぶりへ"
-        },
-        {
-          "id": "c2",
-          "image": "乗せて運ぶ対価",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 fær・faru",
-                "meaning": "旅・移動"
-              }
-            ],
-            "meaning": "人を運ぶこと"
-          },
-          "bridge": "移動の対価を指す"
-        },
-        {
-          "id": "c3",
-          "image": "人に供するもの",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 fær",
-                "meaning": "旅・移動"
-              }
-            ],
-            "meaning": "食物（旅との関連は不詳）",
-            "detail": "提供される食物（中英語fare）。旅とのつながりは不詳"
-          },
-          "bridge": ""
+          "bridge": "旅の進み具合を暮らしぶりに重ねる。運んでもらう対価は運賃。食事は道中でもてなされる場面で覚えられるが、旅との歴史的なつながりは不詳。"
         }
       ],
       "examples": [
@@ -569,7 +513,7 @@
           "key": "mw/1/vi/1/1",
           "fingerprint": "8223af703f8864e949dfd6c5b5e28a243c1a3471449f0b41f09a9b52248fe144",
           "core": "c1",
-          "interpretation": "困難な時期をどう過ごしたか",
+          "interpretation": "苦しい時期をどう切り抜けて進んだか",
           "gloss": "どんな具合だったか",
           "status": "verified"
         },
@@ -584,15 +528,15 @@
         {
           "key": "mw/1/vi/3/1",
           "fingerprint": "b3c1d416fab8e269869c4f695a23bf19d9d0d3bc7710d74277354f197f2d2c34",
-          "core": "c3",
-          "interpretation": "出された食事に恵まれる",
+          "core": "c1",
+          "interpretation": "食事の面で順調に過ごす",
           "gloss": "よい食事をする",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/1a/1",
           "fingerprint": "9485ab63159d188e733774fecbff8d0407f5bdd9f0f23de8b4354c33c7a1f4c9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "乗せて運んでもらうための料金",
           "gloss": "運賃",
           "status": "verified"
@@ -600,7 +544,7 @@
         {
           "key": "mw/2/noun/1b/1",
           "fingerprint": "915d169d2938ba9dce68d2708339678800342fcdf97699112bbc512f6cd6b765",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "運賃を払う人を指す",
           "gloss": "乗客",
           "status": "verified"
@@ -608,15 +552,15 @@
         {
           "key": "mw/2/noun/2a/1",
           "fingerprint": "0ac9bff9ff67c54029678b4e26d23f30447b854a1932f4f33159e7e2a518fa43",
-          "core": "c3",
-          "interpretation": "客のために用意する食べ物",
+          "core": "c1",
+          "interpretation": "もてなしとして人に出す食事",
           "gloss": "料理",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/2b/1",
           "fingerprint": "b4353fa9e3e2fec052d35cce49709da624fcdb448454ba3de64dcec344c64b1d",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "食事のように人に提供する娯楽",
           "gloss": "作品",
           "status": "verified"
@@ -642,29 +586,15 @@
       "cores": [
         {
           "id": "c1",
-          "image": "前に突き出すくちばし",
+          "image": "くちばし状に突き出た先",
           "origin": {
             "parts": [
               {
                 "form": "古英語 bill",
-                "meaning": "くちばし"
+                "meaning": "くちばし、剣・切る道具"
               }
             ],
             "meaning": "くちばし（刃物と同系とされる）"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "切りつける刃物",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 bill",
-                "meaning": "剣・切る道具"
-              }
-            ],
-            "meaning": "切ったり打ったりする道具"
           },
           "bridge": ""
         },
@@ -728,16 +658,16 @@
         {
           "key": "mw/3/noun/1/1",
           "fingerprint": "01d7545eb81820700df9dc09ea762ec0d76f1fb78f2fe69899730ce8b136173b",
-          "core": "c2",
-          "interpretation": "長い柄の先に鉤状の刃がある武器",
+          "core": "c1",
+          "interpretation": "柄の先でくちばしのように曲がる刃",
           "gloss": "鉤槍",
           "status": "verified"
         },
         {
           "key": "mw/3/noun/2/1",
           "fingerprint": "df08663d6524ce5ddf145af4ab499f18de762760660b3a3379b182387e1fffbd",
-          "core": "c2",
-          "interpretation": "枝を払うための厚い刃物",
+          "core": "c1",
+          "interpretation": "先に厚い刃を備えて枝を払う道具",
           "gloss": "なた",
           "status": "verified"
         },
@@ -906,7 +836,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "相手とやり取りする",
+          "image": "決まった道筋を行き来する",
           "origin": {
             "parts": [
               {
@@ -914,38 +844,10 @@
                 "meaning": "通り道・進路"
               }
             ],
-            "meaning": "決まった道筋・日々の営み"
+            "meaning": "決まった道筋・日々の営み",
+            "detail": "trade windに古い進路の意味が残る。英語 trade（いつもの仕事、決まった進路）。"
           },
-          "bridge": "日々の商いで品物を交換する"
-        },
-        {
-          "id": "c2",
-          "image": "日々携わる仕事の分野",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 trade",
-                "meaning": "いつもの仕事"
-              }
-            ],
-            "meaning": "日常の営み・職業"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "決まった方向に吹く風",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 trade",
-                "meaning": "決まった進路"
-              }
-            ],
-            "meaning": "決まった進路",
-            "detail": "trade windに古い進路の意味が残る"
-          },
-          "bridge": "風が吹く一定の方向に注目"
+          "bridge": "決まった道を通うように日々営むのが仕事、そこで品物が行き来すれば取引。貿易風の名では一定の進路に注目する。"
         }
       ],
       "examples": [
@@ -985,14 +887,14 @@
           "key": "mw/1/noun/2b/1",
           "fingerprint": "d203337b40d02f9586de91a7c50d18a561d8e9270e0b42bbd5170b7c76474f74",
           "core": "c1",
-          "interpretation": "特定の時間に来る客層",
+          "interpretation": "その時間に店に通う人々",
           "gloss": "昼食客",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/2c/1",
           "fingerprint": "71fbbec4cc4c8ffc8ab009602da56e4865d837f9fbf4d3f0b291f01020d87138",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "同じ商品を扱う仕事の分野",
           "gloss": "出版・書籍業界",
           "status": "verified"
@@ -1000,15 +902,15 @@
         {
           "key": "mw/1/noun/3a/1",
           "fingerprint": "4e2b6822d78b83e49c7c09f15f843fcc9a1f550941f01594d344a0ade15d55c0",
-          "core": "c2",
-          "interpretation": "仕事にするため身につけた技",
+          "core": "c1",
+          "interpretation": "日々の仕事で身につける技",
           "gloss": "専門技能",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/3b/1",
           "fingerprint": "5884313939483373971dc137d4170a1b516934abc108b80ca770a108d2b2586b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "日々の仕事としては",
           "gloss": "職業は",
           "status": "verified"
@@ -1016,7 +918,7 @@
         {
           "key": "mw/1/noun/3c/1",
           "fingerprint": "5d55149aa1b52c8a79afa5b445ba45cdf878a6cb81ca9a103de9035fe9b4e3be",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "同じ仕事に携わる人々全体",
           "gloss": "業界の人々",
           "status": "verified"
@@ -1024,7 +926,7 @@
         {
           "key": "mw/1/noun/4/1",
           "fingerprint": "2e3c4aa11bdb99487a7e59458942215d63d09dfff6dcd49359ca1d0460bda5c7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "仕事のように毎日する行い",
           "gloss": "日課",
           "status": "verified"
@@ -1032,15 +934,15 @@
         {
           "key": "mw/1/noun/5/1",
           "fingerprint": "8da496ec2f9662f3cc66b62c037d08e79915ccc3513ea176e8730b6f1fb69df5",
-          "core": "c3",
-          "interpretation": "熱帯で東寄りに吹く恒常風",
+          "core": "c1",
+          "interpretation": "熱帯で決まって東寄りに吹く風",
           "gloss": "貿易風",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/6/1",
           "fingerprint": "83b2d5fa59f8e193ad0b4334e238a9b5899f982b1b273f8351e48fd4da7d6e43",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "業界の人に向けた刊行物",
           "gloss": "業界紙",
           "status": "verified"
@@ -1112,7 +1014,7 @@
         {
           "key": "mw/3/adjective/2a/1",
           "fingerprint": "0659ca0ff04f7712daa9da4768e6254a6e578bdf62745a883af117be1cdebd53",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "特定の仕事に携わる人向けの",
           "gloss": "業界向けの",
           "status": "verified"
@@ -1120,7 +1022,7 @@
         {
           "key": "mw/3/adjective/2b/1",
           "fingerprint": "e6ac8fad0477d92875bca9304f57aff470df13f86b679a30fd42a991327e7bf2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "同じ業界の業者を顧客とする",
           "gloss": "同業者向けの",
           "status": "verified"
@@ -1128,7 +1030,7 @@
         {
           "key": "mw/3/adjective/3/1",
           "fingerprint": "1420d59402c8c0a15034bcf009c4642e041869baa734296dff38668419af090d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "働く人が共通の利益のために組む団体",
           "gloss": "労働組合",
           "status": "verified"
@@ -1136,7 +1038,7 @@
         {
           "key": "mw/3/adjective/4/1",
           "fingerprint": "e19ea6587d571544f80cf457cdcc16221800a60f1bbdf110139a6fb39fa33bf6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一般書店向けの大きめの紙表紙本",
           "gloss": "大判ペーパーバック",
           "status": "verified"
@@ -1144,7 +1046,7 @@
         {
           "key": "mw/3/adjective/4.also/1",
           "fingerprint": "8acf65c65fab4da2e35b8d0ebc7752d0c114e25fc01068731e26bfc9410e975b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一般読者向けに書店で扱う本の",
           "gloss": "一般書の",
           "status": "verified"

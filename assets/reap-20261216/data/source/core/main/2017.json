@@ -107,7 +107,7 @@
           "key": "mw/2/vi/2/1",
           "fingerprint": "b33e30015b75d02f834ae9f3ad677b0618aacba97d99ade98807ed94a5dbaa88",
           "core": "c1",
-          "interpretation": "以前の勢いを保てなくなる",
+          "interpretation": "以前の速さに追いつかなくなる",
           "gloss": "勢いが衰える",
           "status": "verified"
         },
@@ -255,7 +255,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "勢いよく現れる",
+          "image": "一気に表まで出る",
           "origin": {
             "parts": [
               {
@@ -263,37 +263,10 @@
                 "meaning": "急に飛び出す"
               }
             ],
-            "meaning": "ぱっと動き出す"
+            "meaning": "ぱっと動き出す",
+            "detail": "英語 flush（勢いよく流れる、同じ高さの）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "あふれるほど満ちる",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 flush",
-                "meaning": "勢いよく流れる"
-              }
-            ],
-            "meaning": "一気に流れ込む"
-          },
-          "bridge": "勢いよく流れ込み、いっぱいになった状態に注目する。"
-        },
-        {
-          "id": "c3",
-          "image": "面をぴたりとそろえる",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 flush",
-                "meaning": "同じ高さの"
-              }
-            ],
-            "meaning": "段差なく平らな（由来は不確か）"
-          },
-          "bridge": ""
+          "bridge": "鳥が飛び出し、血が顔に上る。水が縁まで満ちる姿は、面の高さがそろう意味にも重ねられるが、その由来は不確か。"
         }
       ],
       "examples": [
@@ -444,8 +417,8 @@
         {
           "key": "mw/4/vt/2/1",
           "fingerprint": "29ece4726cbf23f7bdc04070d8d533b8b14b45f0184abc626c01dcd3a0768b07",
-          "core": "c2",
-          "interpretation": "喜びで気持ちが高ぶっている",
+          "core": "c1",
+          "interpretation": "喜びが一気にこみ上げている",
           "gloss": "興奮した",
           "status": "verified"
         },
@@ -468,7 +441,7 @@
         {
           "key": "mw/5/adjective/1b/1",
           "fingerprint": "3b9b4e8d79a4eb4aa1eb274f88ba481f55c1c58bc73f818ac55f144d9e24a781",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "活力が内からあふれる",
           "gloss": "元気いっぱいの",
           "status": "verified"
@@ -476,7 +449,7 @@
         {
           "key": "mw/5/adjective/2a/1",
           "fingerprint": "e61cbb28c301560b509d319b7fca37441ba642f17590de837fa8a2139dfdaff3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "水が岸の高さまで達する",
           "gloss": "満々とした",
           "status": "verified"
@@ -484,23 +457,23 @@
         {
           "key": "mw/5/adjective/2b/1",
           "fingerprint": "dfe1efc4706d9bdc5478148c095fc235cefd1fd2ad91793e5efbdea0ddc1bf61",
-          "core": "c2",
-          "interpretation": "財布の中身が十分にある",
+          "core": "c1",
+          "interpretation": "財布が満ちるほど金がある",
           "gloss": "懐が豊かな",
           "status": "verified"
         },
         {
           "key": "mw/5/adjective/3/1",
           "fingerprint": "56b71a9de2d8321433ec1c8589d6752411de49e5e438578e320422287ad8abcd",
-          "core": "c2",
-          "interpretation": "必要以上に資金がある",
+          "core": "c1",
+          "interpretation": "あふれるほどの資金がある",
           "gloss": "潤沢な",
           "status": "verified"
         },
         {
           "key": "mw/5/adjective/4a/1",
           "fingerprint": "9023b80c59aae346fd42ba64126190763b419a60e7f503e2822d4017f1a99456",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "周りの面と高さがそろう",
           "gloss": "段差のない",
           "status": "verified"
@@ -508,15 +481,15 @@
         {
           "key": "mw/5/adjective/4b(1)/1",
           "fingerprint": "9927b6f93fd4e837e1a2397635080c3515093f74c53b0ece6840dabb30596bd1",
-          "core": "c3",
-          "interpretation": "端との間に余白を置かない",
+          "core": "c1",
+          "interpretation": "左の縁まで文字を詰める",
           "gloss": "左端にそろった",
           "status": "verified"
         },
         {
           "key": "mw/5/adjective/4b(2)/1",
           "fingerprint": "253433e26550109439b28dcbbe86b98d7069bb52a4f69c2565dd1bfc5cd026b0",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "継ぎ目にずれを残さず",
           "gloss": "ぴったり",
           "status": "verified"
@@ -524,7 +497,7 @@
         {
           "key": "mw/6/adverb/1/1",
           "fingerprint": "cb3dc154a4d2e76b4b2a1f17004ba31ca877e00b63276b9b407fd13f339714d3",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "文字の端を一直線にする",
           "gloss": "左にそろえる",
           "status": "verified"
@@ -532,15 +505,15 @@
         {
           "key": "mw/6/adverb/2/1",
           "fingerprint": "506992ee94e734a891785b84f0f159cc8d58aa9788f266e549876b8e55fd29d4",
-          "core": "c3",
-          "interpretation": "狙ったように真っすぐ当たる",
+          "core": "c1",
+          "interpretation": "ずれずに正面からぴたりと当たる",
           "gloss": "まともに",
           "status": "verified"
         },
         {
           "key": "mw/7/vt/—/1",
           "fingerprint": "6b906b5b17b911244196666308b09016a93c7eec08d6298616b06e7abcee2bd8",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "端のずれをなくす",
           "gloss": "そろえる",
           "status": "verified"

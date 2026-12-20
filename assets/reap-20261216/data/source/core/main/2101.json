@@ -51,31 +51,17 @@
       "cores": [
         {
           "id": "c1",
-          "image": "血をろ過する腎臓",
+          "image": "体の奥にある腎臓",
           "origin": {
             "parts": [
               {
                 "form": "中英語 kidenere",
-                "meaning": "腎臓（語源不詳）"
+                "meaning": "腎臓（語源不詳）、腎臓"
               }
             ],
             "meaning": "腎臓"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "人の気質",
-          "origin": {
-            "parts": [
-              {
-                "form": "中英語 kidenere",
-                "meaning": "腎臓"
-              }
-            ],
-            "meaning": "体内の臓器"
-          },
-          "bridge": "人の内にある性質を指す比喩にも使う。"
+          "bridge": "血液をろ過する内臓。その人の内側にあるものという点で気質にもたとえる。"
         }
       ],
       "examples": [
@@ -98,8 +84,8 @@
         {
           "key": "mw/1/noun/3/1",
           "fingerprint": "d42949e20491be6bce38175e7c3bef5bb119b25f92ed2e7a3f50ddc550c5d9f0",
-          "core": "c2",
-          "interpretation": "内に持つ性質が同じという言い方",
+          "core": "c1",
+          "interpretation": "体の奥の臓器に人の内面を重ねる",
           "gloss": "同じ気質",
           "status": "verified"
         },

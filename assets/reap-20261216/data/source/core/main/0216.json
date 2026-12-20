@@ -846,7 +846,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "神経が張り詰める",
+          "image": "体を走る筋の張り",
           "origin": {
             "parts": [
               {
@@ -859,23 +859,9 @@
               }
             ],
             "meaning": "筋が発達した",
-            "detail": "筋が発達した（nervosus）"
+            "detail": "筋が発達した（nervosus）。ラテン語 nervosus（筋張った・力強い）。"
           },
-          "bridge": "筋や神経を表す語から、気持ちの緊張にも。"
-        },
-        {
-          "id": "c2",
-          "image": "筋の通った力強さ",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 nervosus",
-                "meaning": "筋張った・力強い"
-              }
-            ],
-            "meaning": "筋が発達して力がある"
-          },
-          "bridge": "古い文体評で筋肉の力を文章の勢いに重ねる。"
+          "bridge": "神経を表すときは刺激を伝える働きや緊張に注目する。古い文体評では筋肉の強さを文章の勢いに重ねる。"
         }
       ],
       "examples": [
@@ -891,7 +877,7 @@
           "key": "mw/1/adjective/1b/1",
           "fingerprint": "ab40d5439b9595e984c9c21f340bd25d1ea8feb081dda338fd8450ee6f5ef7de",
           "core": "c1",
-          "interpretation": "小さな刺激にも警戒する",
+          "interpretation": "神経が張って小さな刺激にも反応する",
           "gloss": "おびえやすい",
           "status": "verified"
         },
@@ -938,7 +924,7 @@
         {
           "key": "mw/1/adjective/4/1",
           "fingerprint": "fd7de4804066ad77185f9030df33e96c70cce3f4d77bff16a2531a7010e104a4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "筋肉のような力強さを感じさせる",
           "gloss": "力強い",
           "status": "verified"

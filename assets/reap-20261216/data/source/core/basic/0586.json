@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "熱を帯びる",
+          "image": "強い熱を帯びている",
           "origin": {
             "parts": [
               {
@@ -22,21 +22,7 @@
             ],
             "meaning": "熱い・激しい"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "危険が迫る",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 hāt",
-                "meaning": "熱い・激しい"
-              }
-            ],
-            "meaning": "熱い・激しい"
-          },
-          "bridge": ""
+          "bridge": "熱は勢いや関心の強さにも重なる。熱くて触れないものを思えば、手を出すと危険な状態もつかめる。"
         }
       ],
       "examples": [
@@ -92,7 +78,7 @@
           "key": "mw/1/adjective/2b(2)/1",
           "fingerprint": "38289210c6cad405103a73c4632d422db6af46f2264507c870f436bb025ed770",
           "core": "c1",
-          "interpretation": "強く人を引きつける外見の",
+          "interpretation": "見る人の気持ちを熱くする外見の",
           "gloss": "セクシーな",
           "status": "verified"
         },
@@ -180,7 +166,7 @@
           "key": "mw/1/adjective/6d/1",
           "fingerprint": "9b352b833e1db20c741bd383c7ffee093f53977140e5d81f0cbf1f9279147d14",
           "core": "c1",
-          "interpretation": "需要が高まっている",
+          "interpretation": "欲しがる人の熱が高まっている",
           "gloss": "人気の",
           "status": "verified"
         },
@@ -203,7 +189,7 @@
         {
           "key": "mw/1/adjective/7a/1",
           "fingerprint": "5748c93e041994cb76a8539fe45779700b6dce9c11d9326f365921266dcaffe5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "電気が通り触れると危ない",
           "gloss": "通電している",
           "status": "verified"
@@ -211,7 +197,7 @@
         {
           "key": "mw/1/adjective/7b/1",
           "fingerprint": "abef2ee932a74aa7f4ea74ea1dd4368a18c7a1fd6b5724eb68dbe67dcab14d9b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "放射線を強く出している",
           "gloss": "放射能の強い",
           "status": "verified"
@@ -219,23 +205,23 @@
         {
           "key": "mw/1/adjective/8a/1",
           "fingerprint": "129a4f8f5be83303a39497b0d5312d84344df30c2b7ef91304d6a7758dc112e6",
-          "core": "c2",
-          "interpretation": "盗まれた物で発覚の危険がある",
+          "core": "c1",
+          "interpretation": "手を出せば危ない盗品の",
           "gloss": "盗品の",
           "status": "verified"
         },
         {
           "key": "mw/1/adjective/8b/1",
           "fingerprint": "86656bf78eea478623a9f8950dd28418cc77ec32a3d75424e37378d23aa64dbb",
-          "core": "c2",
-          "interpretation": "警察に追われている",
+          "core": "c1",
+          "interpretation": "警察の追跡の熱が冷めていない",
           "gloss": "指名手配中の",
           "status": "verified"
         },
         {
           "key": "mw/1/adjective/8b.also/1",
           "fingerprint": "9e6f76c5ca1ac3d960f9bc5f08ad4dfc848ffe5105d3c82ec662f800bfa5c654",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "追及の手が迫り居づらい",
           "gloss": "危険な",
           "status": "verified"
@@ -307,8 +293,8 @@
         {
           "key": "extra/be in hot water",
           "fingerprint": "34ab71f4da4cc3b8c1de32a9509b141eecc42d7d05e26a9c6b0193b52e17f5ac",
-          "core": "c2",
-          "interpretation": "責められて身の置き所がない",
+          "core": "c1",
+          "interpretation": "非難の熱を浴びて逃げ場がない",
           "gloss": "窮地にいる",
           "status": "verified"
         },

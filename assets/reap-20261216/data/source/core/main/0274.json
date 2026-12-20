@@ -13,32 +13,18 @@
       "cores": [
         {
           "id": "c1",
-          "image": "くじで決まる割り当て",
+          "image": "分けてひとまとめにした分",
           "origin": {
             "parts": [
               {
                 "form": "古英語 hlot",
-                "meaning": "取り分を決めるくじ"
+                "meaning": "取り分を決めるくじ、割り当てられた分"
               }
             ],
             "meaning": "くじとその取り分",
-            "detail": "くじと、それで当たったもの"
+            "detail": "くじと、それで当たったもの。"
           },
-          "bridge": "くじで当たる取り分から、土地や運命へ。"
-        },
-        {
-          "id": "c2",
-          "image": "ひとまとめにした分",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 hlot",
-                "meaning": "割り当てられた分"
-              }
-            ],
-            "meaning": "一人分の取り分"
-          },
-          "bridge": "一まとまりの品や人を指し、量の大きさも表す。"
+          "bridge": "くじで決める取り分を、土地や運命に重ねる。ひとかたまりの大きさに注目すると多さを示せる。"
         },
         {
           "id": "c3",
@@ -131,7 +117,7 @@
         {
           "key": "mw/1/noun/5a/1",
           "fingerprint": "83e9f0939cf81f8a23c1c561031beae385ec27c3b2b7d6d082630e81b7ed8dbe",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "まとめて一度に競りにかける分",
           "gloss": "一括の出品単位",
           "status": "verified"
@@ -139,15 +125,15 @@
         {
           "key": "mw/1/noun/5b/1",
           "fingerprint": "701c4bad9a1f8715537c3b54bed58df5e38a673135765fbf80c075163bc07fc1",
-          "core": "c2",
-          "interpretation": "ひとまとまりの残らずすべて",
+          "core": "c1",
+          "interpretation": "ひとかたまりを丸ごと取る",
           "gloss": "全部",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/6a/1",
           "fingerprint": "8ffda753d91d14fc99887c21dd4f273c1a51f54b03e3ba3f33261fb65552bdc8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "同じ側に属する人のまとまり",
           "gloss": "仲間",
           "status": "verified"
@@ -155,7 +141,7 @@
         {
           "key": "mw/1/noun/6b/1",
           "fingerprint": "0896cf1adc7db47820f6c9fd4de86ab0ee58ae1a3f756159d782d119daa0692c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "共通点でひとくくりにした人々",
           "gloss": "〜な人たち",
           "status": "verified"
@@ -163,7 +149,7 @@
         {
           "key": "mw/1/noun/7/1",
           "fingerprint": "07cdcb0b30c5ce4223d72af48e0c3080e789dfe09a8349fcde9d97fb54f838bb",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "ひとまとめにした量の大きさを示す",
           "gloss": "たっぷりの",
           "status": "verified"
@@ -179,7 +165,7 @@
         {
           "key": "mw/2/vt/2/1",
           "fingerprint": "5488f7bae004ceebc72e6e868c6ded476f15c3bd63c5cc1bdae6879ca024c153",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "ひとまとめに売る単位に分ける",
           "gloss": "出品単位にまとめる",
           "status": "verified"
@@ -195,16 +181,16 @@
         {
           "key": "extra/a lot + comparative",
           "fingerprint": "2ad0cf4c86db2b9ad222c7ee9ba88847b0bd20ecb80c48a2db857bf12b1af117",
-          "core": "c2",
-          "interpretation": "比べたときの差の大きさを強調する",
+          "core": "c1",
+          "interpretation": "ひとまとまり分も差がつくと強める",
           "gloss": "ずっと",
           "status": "verified"
         },
         {
           "key": "extra/a lot",
           "fingerprint": "9a7a334f35bbfeba7d65b2ac260d7bfca273937f2141a7588f0234b3f0b973ae",
-          "core": "c2",
-          "interpretation": "行為の量や頻度の多さを示す",
+          "core": "c1",
+          "interpretation": "行動の量や回数をまとめて多いと見る",
           "gloss": "たくさん",
           "status": "verified"
         },
@@ -412,7 +398,7 @@
           "key": "extra/pile on",
           "fingerprint": "e59527b6e4ae4e1bee11760e6e559104eccfe5b29a9f12d35dd7a79ca3c1aad8",
           "core": "c2",
-          "interpretation": "すでにある重圧をさらに強める",
+          "interpretation": "今ある重圧の上にさらに積み増す",
           "gloss": "さらに圧力をかける",
           "status": "verified"
         }

@@ -198,7 +198,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "高みを目指す願い",
+          "image": "一点へ向かう息の流れ",
           "origin": {
             "parts": [
               {
@@ -214,27 +214,10 @@
                 "meaning": "こと"
               }
             ],
-            "meaning": "～に向けて息を吹くこと"
+            "meaning": "～に向けて息を吹くこと",
+            "detail": "ラテン語 aspirare（息を吹きかける）。"
           },
-          "bridge": "目標に向けて熱意を注ぐ姿を思い浮かべる。"
-        },
-        {
-          "id": "c2",
-          "image": "息・吸引の働き",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 aspirare",
-                "meaning": "息を吹きかける"
-              },
-              {
-                "form": "-tion",
-                "meaning": "こと"
-              }
-            ],
-            "meaning": "息を吹きかけること"
-          },
-          "bridge": ""
+          "bridge": "口から出る息と、吸うときに内へ向かう流れを捉える。願いは目標に向けて息を吹き込むように熱意を注ぐ姿で考える。"
         }
       ],
       "examples": [
@@ -242,7 +225,7 @@
           "key": "mw/1/noun/1a/1",
           "fingerprint": "51e8eef46ec48eca2e0f3ee0bf1c7abe47b3b1019910989be12750ab0b6b4b83",
           "core": "c1",
-          "interpretation": "将来成し遂げたいことを望む",
+          "interpretation": "将来の目標に熱意を注ぐ",
           "gloss": "夢",
           "status": "verified"
         },
@@ -250,30 +233,30 @@
           "key": "mw/1/noun/1b/1",
           "fingerprint": "b35cc54549e19b026023b245e20396661dfd36e96c909c1879a7b9cffe87b68f",
           "core": "c1",
-          "interpretation": "将来への大きな望みを抱く",
+          "interpretation": "大きな望みへ気持ちを向ける",
           "gloss": "願い",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/2b/1",
           "fingerprint": "1c7222c84fd6ed0a4a57fe402f965f9e47a74002787813c9e62ac130248eee39",
-          "core": "c2",
-          "interpretation": "圧力の差で液体を引き出すこと",
+          "core": "c1",
+          "interpretation": "息を吸うように圧力差で液体を引く",
           "gloss": "吸引",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/2c/1",
           "fingerprint": "13088d23d84f8f839c1eb9497314f30583472ce039a49acf18a0c46dbb0568c1",
-          "core": "c2",
-          "interpretation": "食べ物などが気道に入ること",
+          "core": "c1",
+          "interpretation": "空気の通り道に食べ物などが入る",
           "gloss": "誤嚥",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/3a/1",
           "fingerprint": "53c3b72fce8f727a3f46df7f45735164d9b41a0da81f6e2a9d81785c0982289e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "子音の破裂に続いて出る強い息",
           "gloss": "呼気",
           "status": "verified"
@@ -281,7 +264,7 @@
         {
           "key": "mw/1/noun/3b/1",
           "fingerprint": "e2fd88490baeccf57558c1c51e8a13937918eeaafa23a7e3fe259f4d3ac893a5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "破裂の後に息を伴わせる発音",
           "gloss": "帯気",
           "status": "verified"

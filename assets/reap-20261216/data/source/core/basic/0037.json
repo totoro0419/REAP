@@ -26,7 +26,7 @@
         },
         {
           "id": "c2",
-          "image": "中身を収める器",
+          "image": "中に物を収める器",
           "origin": {
             "parts": [
               {
@@ -36,21 +36,7 @@
             ],
             "meaning": "カップ、容器"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "くだけた呼び名",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 canne",
-                "meaning": "器"
-              }
-            ],
-            "meaning": "容器"
-          },
-          "bridge": "形や用途にちなんだ俗称や慣用句。個々の意味は文脈で区別する。"
+          "bridge": "容器の形や中に入れる動作を手掛かりにする。俗語には単独では意味を推測しにくいものもある。"
         },
         {
           "id": "c4",
@@ -191,15 +177,15 @@
         {
           "key": "mw/2/noun/2/1",
           "fingerprint": "bd64920feaa51d518530389305166bca8ff866ec5bd5acf5e63a01533fe3340c",
-          "core": "c3",
-          "interpretation": "転んで地面に着いた体の部分",
+          "core": "c2",
+          "interpretation": "転んで地面につく尻を指す俗称",
           "gloss": "尻",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/3a/1",
           "fingerprint": "63279241d682ed4f1c46444c41348526ae7db54a5f950107538051db5cbe9093",
-          "core": "c3",
+          "core": "c2",
           "interpretation": "物が中に落ちる器の部分",
           "gloss": "便器",
           "status": "verified"
@@ -207,15 +193,15 @@
         {
           "key": "mw/2/noun/3b/1",
           "fingerprint": "0b16e22c7671c47d9930b26e4aefddf7062f8d810063ece9c89887da52d536e9",
-          "core": "c3",
-          "interpretation": "用を足す場所のくだけた呼び名",
+          "core": "c2",
+          "interpretation": "便器の名を場所全体に広げる",
           "gloss": "トイレ",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/4/1",
           "fingerprint": "5a44e70a4e054f8be4841f667837d1c79766042b6400695e133ac0db9cec138a",
-          "core": "c3",
+          "core": "c2",
           "interpretation": "人が刑期の間閉じ込められる所",
           "gloss": "刑務所",
           "status": "verified"
@@ -223,8 +209,8 @@
         {
           "key": "mw/2/noun/6/1",
           "fingerprint": "265fc9492bfe7658b0bcc7660e204d8b75a691cded85971a3e7291b15c7abfa7",
-          "core": "c3",
-          "interpretation": "両耳を覆う機器の俗称",
+          "core": "c2",
+          "interpretation": "缶のように両耳を覆う機器",
           "gloss": "ヘッドホン",
           "status": "verified"
         },
@@ -255,7 +241,7 @@
         {
           "key": "mw/3/vt/2/1",
           "fingerprint": "d47c74c34f8b9a54fdc001fa6af1ba98c1631fc940e8147d7c2f58668dda7996",
-          "core": "c3",
+          "core": "c2",
           "interpretation": "人を職から外すくだけた表現",
           "gloss": "解雇する",
           "status": "verified"
@@ -263,8 +249,8 @@
         {
           "key": "mw/3/vt/3/1",
           "fingerprint": "fb5b23e2133605549d26ba0ebf79c499f2cb42f1895ba4ddc04b8b262a9a0702",
-          "core": "c3",
-          "interpretation": "続いていることを打ち切らせる",
+          "core": "c2",
+          "interpretation": "ふたをするように話を打ち切らせる",
           "gloss": "やめる",
           "status": "verified"
         },
@@ -304,7 +290,7 @@
           "key": "extra/can see",
           "fingerprint": "783f4280aaa1f7f1d15c913c10317366b538b9542501745b8d77f44772048d81",
           "core": "c1",
-          "interpretation": "その場所から視界に入る",
+          "interpretation": "そこからなら目で捉えられる",
           "gloss": "見える",
           "status": "verified"
         },
@@ -585,7 +571,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "そこを指す",
+          "image": "そこへ注意を向ける",
           "origin": {
             "parts": [
               {
@@ -595,35 +581,7 @@
             ],
             "meaning": "その場所に"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "存在を話に出す",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 þær",
-                "meaning": "そこに"
-              }
-            ],
-            "meaning": "そこに"
-          },
-          "bridge": "場所に注目を集めてから物を紹介する形が、場所を指さず存在を示す形にもなった。"
-        },
-        {
-          "id": "c3",
-          "image": "相手の注意を引く",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 þær",
-                "meaning": "そこに"
-              }
-            ],
-            "meaning": "そこに"
-          },
-          "bridge": "何かを指して注意を向けるところから生まれた呼びかけ。"
+          "bridge": "場所や話の一点を指し示す。存在を示す構文では具体的な場所を指さず、後ろに登場する人や物へ注意を向ける。"
         }
       ],
       "examples": [
@@ -638,7 +596,7 @@
         {
           "key": "mw/1/adverb/1/2",
           "fingerprint": "ce7e08e0ae0626c404fc3882125996755be9ee8f2a2bc33fdf1eeba8c5ec9e75",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "目を向けるべき場所を教える",
           "gloss": "ほらそこ",
           "status": "verified"
@@ -670,7 +628,7 @@
         {
           "key": "mw/1/adverb/5/1",
           "fingerprint": "fbac8b9f085718818f09e1e104dc53e6d389b63a7d4ef94d74356ad0e615ec73",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "作業が済んだ所で結果に注意を向ける",
           "gloss": "よし",
           "status": "verified"
@@ -678,7 +636,7 @@
         {
           "key": "mw/1/adverb/5/2",
           "fingerprint": "17ae28b6b0b35ec0aa4e9a25765a1bb452dd7a8e01f3b83e5672b5fc0f1b60df",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "うまくできた瞬間を捉えて励ます",
           "gloss": "そうそう",
           "status": "verified"
@@ -686,7 +644,7 @@
         {
           "key": "mw/1/adverb/5/3",
           "fingerprint": "383aea39062cf9bfc1b0b7f2844dbfd07c432eb6dc9eb0a07df6d3771e89a649",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "繰り返し声をかけて落ち着かせる",
           "gloss": "よしよし",
           "status": "verified"
@@ -694,15 +652,15 @@
         {
           "key": "mw/1/adverb/5/4",
           "fingerprint": "8badcc0c5512d4b70430d7ebe1983d6982b09a6f03164aa7e72c1ae8eb62f069",
-          "core": "c3",
-          "interpretation": "最後に自分の主張を押し通す",
+          "core": "c1",
+          "interpretation": "自分の言い分に改めて注意を引く",
           "gloss": "どうだ",
           "status": "verified"
         },
         {
           "key": "mw/2/pronoun/1/1",
           "fingerprint": "d132771368e66d5429c2850a311ffe7205baf72b4227d5bc91f4e5fad55f32a5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "その場にあるものを新しく紹介する",
           "gloss": "～がある",
           "status": "verified"
@@ -710,8 +668,8 @@
         {
           "key": "mw/2/pronoun/2/1",
           "fingerprint": "fc93daf503efe23c6f239849505cb7b841800934881592ba1f4156b9d7372e27",
-          "core": "c3",
-          "interpretation": "近くの人に親しく呼びかける",
+          "core": "c1",
+          "interpretation": "そこにいる相手に声をかける",
           "gloss": "やあ",
           "status": "verified"
         },
@@ -766,7 +724,7 @@
         {
           "key": "extra/there used to be",
           "fingerprint": "5a70b750904a816531a3fb470dfb9600bf9715dcc2d56ef85fbb2f298b3b31c6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "かつて存在していたものを示す",
           "gloss": "以前は～があった",
           "status": "verified"
@@ -774,7 +732,7 @@
         {
           "key": "extra/there seems to be",
           "fingerprint": "1bb8e3c11a22efea5478c0dfdf6daf09613795b7a8b2c2da4cc9b53a6e239ceb",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "存在するらしいものを述べる",
           "gloss": "～があるようだ",
           "status": "verified"
@@ -782,7 +740,7 @@
         {
           "key": "extra/there is likely to be",
           "fingerprint": "3e5fedc1bdaba6beb27d20b18cad6c5d04c6a5f562fb581f9f70e40c59c09853",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "これから起こる可能性を示す",
           "gloss": "～がありそうだ",
           "status": "verified"
@@ -790,7 +748,7 @@
         {
           "key": "extra/there has been",
           "fingerprint": "22b3abd3f660e6aabbf7d30fd971ed2903b419f1fad57d8a87cf5acda9d1ba60",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "今までに生じた量に注目する",
           "gloss": "～があった",
           "status": "verified"
@@ -798,7 +756,7 @@
         {
           "key": "extra/there will be",
           "fingerprint": "f8f57a6b6b6dc96cc3bb271ce5728b1ac75802f727a008a5dd600665c8b2fe93",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "これから必要な数がそろうかを問う",
           "gloss": "～はあるか",
           "status": "verified"
@@ -806,7 +764,7 @@
         {
           "key": "extra/there lived",
           "fingerprint": "3e25b4a7d41ebd986e9b45c331e99609a1b33c322ea29afe012b0b12063111e9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "物語に初登場する人を後ろに置く",
           "gloss": "～が住んでいた",
           "status": "verified"
@@ -814,7 +772,7 @@
         {
           "key": "extra/there being",
           "fingerprint": "f0642d24a2b5944fdca6f0e8dead8db470f2036b761fe695ba05a7752384b313",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "何も残っていない状況を理由に添える",
           "gloss": "～がないので",
           "status": "verified"
@@ -822,15 +780,15 @@
         {
           "key": "extra/for there to be",
           "fingerprint": "2ed47439523754e25c5442af5ce1717cba9c635866676fad52e4e6284cdaa17a",
-          "core": "c2",
-          "interpretation": "あることの成立を不定詞で表す",
+          "core": "c1",
+          "interpretation": "必要なものが存在することを前提にする",
           "gloss": "～が成立するために",
           "status": "verified"
         },
         {
           "key": "extra/there is no doing",
           "fingerprint": "4d2dc6aa1b24c6ba1214e22221f1a141c8facfc2a8bdb36cebdcad53e0da0020",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "判断する方法が存在しない",
           "gloss": "～はわからない",
           "status": "verified"
@@ -838,7 +796,7 @@
         {
           "key": "extra/there is no point in doing",
           "fingerprint": "14a39edaf3ad08e98fc59f188f4194bfa12b22b02ba0606412da8d954ffdc6a1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "行為に意味を見いだせない",
           "gloss": "～しても意味がない",
           "status": "verified"
@@ -854,7 +812,7 @@
         {
           "key": "extra/there you are",
           "fingerprint": "0a4e2beac2ed5170f90907c81de64604d1ede49c3aaad071f28846f66e85edb3",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "探していた相手を見つけて声をかける",
           "gloss": "そこにいたのか",
           "status": "verified"

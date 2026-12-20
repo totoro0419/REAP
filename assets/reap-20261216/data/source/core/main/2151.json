@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "南北の位置を示す幅",
+          "image": "基準からの広がり幅",
           "origin": {
             "parts": [
               {
@@ -24,23 +24,10 @@
                 "meaning": "性質"
               }
             ],
-            "meaning": "広がり、幅"
+            "meaning": "広がり、幅",
+            "detail": "ラテン語 latitudo（幅）。"
           },
-          "bridge": "地球上では赤道から南北への隔たりを角度で示す。"
-        },
-        {
-          "id": "c2",
-          "image": "許される幅",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 latitudo",
-                "meaning": "幅"
-              }
-            ],
-            "meaning": "広がり"
-          },
-          "bridge": ""
+          "bridge": "地球では赤道から南北への隔たりを角度で示す。判断や解釈なら、許される範囲の広さになる。"
         }
       ],
       "examples": [
@@ -48,7 +35,7 @@
           "key": "mw/1/noun/1a/1",
           "fingerprint": "f05cfbbbf59af864f9e827dfd4346b57edf1895912d0776dfa3537ac5ad514ea",
           "core": "c1",
-          "interpretation": "南北の位置を角度で表す",
+          "interpretation": "赤道からの南北の隔たりを角度にする",
           "gloss": "緯度",
           "status": "verified"
         },
@@ -63,7 +50,7 @@
         {
           "key": "mw/1/noun/2/1",
           "fingerprint": "31498d447757a78210ad62260bf77a4932885e4e9218afe9140a0a0bde10f28b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "自分の判断で選べる幅",
           "gloss": "裁量",
           "status": "verified"
@@ -71,7 +58,7 @@
         {
           "key": "mw/1/noun/3a/1",
           "fingerprint": "c4988dc3895d97eaff4e57c530d2584bed2b3fd4214e1ddc11767f763464aba3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "いくつもの読み方が成り立つ余地",
           "gloss": "解釈の幅",
           "status": "verified"
@@ -79,7 +66,7 @@
         {
           "key": "mw/1/noun/3b/1",
           "fingerprint": "29038c17524ec43a4daae84b4d4ec74bf2d3a6e63914a7de671628732a2c6da7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "適正に写る光量の許容範囲",
           "gloss": "露光許容度",
           "status": "verified"

@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "自分の側にある",
+          "image": "自分の側に抱えている",
           "origin": {
             "parts": [
               {
@@ -22,49 +22,7 @@
             ],
             "meaning": "持つ、手元に置く"
           },
-          "bridge": "物に限らず、経験や関係も自分の側にあるものとして捉える。"
-        },
-        {
-          "id": "c2",
-          "image": "ある状況を抱える",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 habban",
-                "meaning": "持つ、保つ"
-              }
-            ],
-            "meaning": "持つ、保つ"
-          },
-          "bridge": "目的語の後ろにその動作や状態を置く。自分でそうするときも、そうされるときもある。"
-        },
-        {
-          "id": "c3",
-          "image": "基準時までを見渡す",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 habban",
-                "meaning": "持つ、保つ"
-              }
-            ],
-            "meaning": "持つ、保つ"
-          },
-          "bridge": "過去分詞と組み、ある時点までの経験・継続・結果などを捉える。"
-        },
-        {
-          "id": "c4",
-          "image": "必要がある",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 habban",
-                "meaning": "持つ"
-              }
-            ],
-            "meaning": "持つ"
-          },
-          "bridge": "自分の前に残された課題から、行動の必要性へ。"
+          "bridge": "物に加え、状況や課題も抱えられる。have toは必要に迫られること、完了形は基準時までの経験や結果などをその時点と結びつける形。"
         }
       ],
       "examples": [
@@ -207,15 +165,15 @@
         {
           "key": "mw/1/vt/7a/1",
           "fingerprint": "9d58364cf8c32753cf4f4612d24c079e8c417a03c44adaad5e2749374bd7b64b",
-          "core": "c2",
-          "interpretation": "相手に働きかけて動作を実現させる",
+          "core": "c1",
+          "interpretation": "相手が動く状況を自分で作る",
           "gloss": "～してもらう",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/7b/1",
           "fingerprint": "96f7f40cc873b9a707f158f70c9c5ff5f47fdd68015798a383255a81eb261551",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "必要な状態にして手元に置く",
           "gloss": "～にしておく",
           "status": "verified"
@@ -223,7 +181,7 @@
         {
           "key": "mw/1/vt/8/1",
           "fingerprint": "43f003d902ba3230902f447c4773d1b84499c43ae120fbc530a39d3b1a2d1590",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "好ましくない行動を許す余地はない",
           "gloss": "～させておかない",
           "status": "verified"
@@ -248,7 +206,7 @@
           "key": "mw/1/vt/10b/1",
           "fingerprint": "ca71712abc8d5a442d6032f47774c54d4688e6c6db6962026a28929c934940f4",
           "core": "c1",
-          "interpretation": "相手の思うつぼにはまった",
+          "interpretation": "相手の手中に落ちた状態",
           "gloss": "だまされた",
           "status": "verified"
         },
@@ -287,15 +245,15 @@
         {
           "key": "mw/1/auxiliary verb/1/1",
           "fingerprint": "58a7c4473744160f5b98d8a60162139e567feb85fdadf1eef1e73cf59281477e",
-          "core": "c3",
-          "interpretation": "今までに行為が済んでいる",
+          "core": "c1",
+          "interpretation": "行為を済ませた結果が今ある",
           "gloss": "もう～した",
           "status": "verified"
         },
         {
           "key": "mw/1/auxiliary verb/2/1",
           "fingerprint": "e0dc2912aa3ef1758b190145988836bb4124ec42cf14146c5499c3796f4be6cd",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "事情から避けられない行動がある",
           "gloss": "～しなければならない",
           "status": "verified"
@@ -319,7 +277,7 @@
         {
           "key": "extra/have + O + 過去分詞（依頼）",
           "fingerprint": "163a28dcb6b2c0ea519f08bae43184d0d1853b808b476549e110a0fdf5e145ca",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "他人の作業で望む結果を得る",
           "gloss": "～してもらう",
           "status": "verified"
@@ -327,7 +285,7 @@
         {
           "key": "extra/have + O + 過去分詞（被害）",
           "fingerprint": "d0a7de8f7d2018217303dc7362ae981bc68bb0961e0470ea065b323b747f5e68",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "自分の持ち物に被害が及ぶ",
           "gloss": "～される",
           "status": "verified"
@@ -335,15 +293,15 @@
         {
           "key": "extra/have + O + doing（引き起こす）",
           "fingerprint": "37e878c60dabd5d7a9ed5cc95780153dc443ece56e41dca6ca4da4e52ffe0987",
-          "core": "c2",
-          "interpretation": "働きかけて相手が動作を続ける",
+          "core": "c1",
+          "interpretation": "相手が動き続ける状況を作る",
           "gloss": "～させる",
           "status": "verified"
         },
         {
           "key": "extra/have + O + doing（状況）",
           "fingerprint": "adf26e0b62ff4f629b04a8ddbc8c4eae78db3518c03e9bdddc40e2f5e9f40241",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "周りで起き続ける事態を経験する",
           "gloss": "～されて困る",
           "status": "verified"
@@ -399,15 +357,15 @@
         {
           "key": "extra/have yet to do",
           "fingerprint": "776adc8ea46e6cd051f63b79a5699b7836926db405b4ffde5a32696714ad8ae1",
-          "core": "c4",
-          "interpretation": "まだ行っていないことが残る",
+          "core": "c1",
+          "interpretation": "これからすべきこととして残る",
           "gloss": "まだ～していない",
           "status": "verified"
         },
         {
           "key": "extra/have been doing",
           "fingerprint": "a5ef3ea001bd62bc27c6474dbe2aaa1743fe17640621b6996ff9ada29ce2b21e",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "過去から今まで動作が続く",
           "gloss": "ずっと～している",
           "status": "verified"
@@ -415,7 +373,7 @@
         {
           "key": "extra/have done（経験）",
           "fingerprint": "03e33662ee411efd1f7857c04824c799bbfea3bcc5ab7fa5b370f863fe717b94",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "今までのどこかで経験したかを問う",
           "gloss": "～したことがある",
           "status": "verified"
@@ -423,7 +381,7 @@
         {
           "key": "extra/have done（継続）",
           "fingerprint": "78649d9b9adfca859fe27f2ef52ae9fce8916e2277b95885c2b8c39d820e8c24",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "始まった関係が今も続いている",
           "gloss": "ずっと～だ",
           "status": "verified"
@@ -431,7 +389,7 @@
         {
           "key": "extra/have done（現在の結果）",
           "fingerprint": "d2364da0b0eef7a5984221414a49b3ea36b08dd1396847d32804e31d80948ba8",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "以前の変化の結果が今も残る",
           "gloss": "～してしまった",
           "status": "verified"
@@ -439,7 +397,7 @@
         {
           "key": "extra/had done",
           "fingerprint": "7bbe304952d64c182c651ea311beffd5ce4493540e8b9d3543c8a2141e44bd8f",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "過去の基準点より先に終わっていた",
           "gloss": "すでに～していた",
           "status": "verified"
@@ -447,7 +405,7 @@
         {
           "key": "extra/will have done",
           "fingerprint": "9c4c8af6290c7586f90ccd7b134fe6a0aff999f875dcc3a498e3b9741d3f2468",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "未来の時点でそれだけの期間になる",
           "gloss": "～していることになる",
           "status": "verified"
@@ -455,15 +413,15 @@
         {
           "key": "extra/had I done（仮定の倒置）",
           "fingerprint": "be87a92864ca71d23464592ec1c7b4b1c29fcc2a29882d52d569b51bc92ba9db",
-          "core": "c3",
-          "interpretation": "実際と異なる過去を倒置で仮定する",
+          "core": "c1",
+          "interpretation": "過去に済んでいた場合を仮定する",
           "gloss": "もし～していたら",
           "status": "verified"
         },
         {
           "key": "extra/should have done",
           "fingerprint": "6de30862698b7836505053b041bbc49e47d4f724827fec93ecb12477c5e09bfe",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "過去にすべきだったことを振り返る",
           "gloss": "～すべきだった",
           "status": "verified"
@@ -471,7 +429,7 @@
         {
           "key": "extra/don't have to",
           "fingerprint": "f3cdec0d7f6ef592c0c9fb4c615e1c13c17328193afc4ec72d38c4f0643e0fde",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "する必要そのものを否定する",
           "gloss": "～しなくてよい",
           "status": "verified"
@@ -479,7 +437,7 @@
         {
           "key": "extra/have got to",
           "fingerprint": "374c585ea4a8b2d02ff09e0a38aef95278641deb3d108639edfa9f9b994420e8",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "今まさにする必要に迫られている",
           "gloss": "～しなければ",
           "status": "verified"
@@ -487,23 +445,23 @@
         {
           "key": "extra/have to（確信）",
           "fingerprint": "74f38128a454db976d822a7e6d5f678c86d856dcac079531bf21c39b15a425c7",
-          "core": "c4",
-          "interpretation": "ほかの結論は考えにくい",
+          "core": "c1",
+          "interpretation": "事情から必然の結論が一つ残る",
           "gloss": "～に違いない",
           "status": "verified"
         },
         {
           "key": "extra/had better not",
           "fingerprint": "dba0bccec7533fbc9769d5fca935697812c56bef6d57fc0c1e1374c9ac51b1da",
-          "core": "c4",
-          "interpretation": "避ける方が賢明だと勧める",
+          "core": "c1",
+          "interpretation": "しない選択がよりよいと勧める",
           "gloss": "～しない方がいい",
           "status": "verified"
         },
         {
           "key": "extra/have had enough of",
           "fingerprint": "d1151d2eaf2d1ac2a60a770b52c15fc4f60b73c4d7143aa3449e9fc10cf50661",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "許容できる量にもう達した",
           "gloss": "もううんざりだ",
           "status": "verified"
@@ -511,7 +469,7 @@
         {
           "key": "extra/have had it",
           "fingerprint": "a558b789d0ea9a1638bd3d8ba000a0fc4ec4caa9bfa09328f70ab71284ab724a",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "使える限界まで来ている",
           "gloss": "もうだめだ",
           "status": "verified"
@@ -520,7 +478,7 @@
           "key": "extra/have it that",
           "fingerprint": "0f40d69b3b378f66e6f5480e5d5f6b0686b30c55862cdf9b8780721b622dc7bf",
           "core": "c1",
-          "interpretation": "言い伝えがその内容を伝えている",
+          "interpretation": "言い伝えがその内容を含んでいる",
           "gloss": "言い伝えでは",
           "status": "verified"
         },
@@ -535,7 +493,7 @@
         {
           "key": "extra/have it out with",
           "fingerprint": "620f4ee6ded4bfe06840eb02f9676b8e73d9acd11895455e7d7de47c1d4c241b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "わだかまりを表に出して決着をつける",
           "gloss": "腹を割って話す",
           "status": "verified"
@@ -543,7 +501,7 @@
         {
           "key": "extra/have one's way",
           "fingerprint": "9d4c52908e26258e06673129dedeb2479090b2d0305b85c45d42a929d2fc17c0",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "自分の望む状態を実現する",
           "gloss": "思いどおりにする",
           "status": "verified"
@@ -567,7 +525,7 @@
         {
           "key": "extra/have on（着用）",
           "fingerprint": "4cd4623558a550aa69078c8bb3066f993da79815390994903134f666956a595d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "身につけた状態を保っている",
           "gloss": "着ている",
           "status": "verified"
@@ -575,7 +533,7 @@
         {
           "key": "extra/have only to do",
           "fingerprint": "5453dd8b7aeddb5f6cfe0005f54cbf11da398d09f697d935ab8312707eb506c4",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "必要なことはその一つだけ",
           "gloss": "～しさえすればよい",
           "status": "verified"
@@ -583,7 +541,7 @@
         {
           "key": "extra/have difficulty with A",
           "status": "verified",
-          "core": "c2",
+          "core": "c1",
           "gloss": "苦労する",
           "interpretation": "うまくいかないことを抱える",
           "fingerprint": "e3a7ab059bfb9453e161a1f030d6314ddd3e84fdb0850a28824bee59887a3baa"
@@ -591,7 +549,7 @@
         {
           "key": "extra/what does B have to do with A?",
           "status": "verified",
-          "core": "c2",
+          "core": "c1",
           "gloss": "関係がある",
           "interpretation": "二つの事柄の間に関係がある",
           "fingerprint": "df6b1237271f466f4d7dab8b09d6a9b09b3006ed108e52081b1bb96ac3e773ad"

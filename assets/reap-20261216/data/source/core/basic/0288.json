@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "二つに分けた片方",
+          "image": "全体を二つに分けた片方",
           "origin": {
             "parts": [
               {
@@ -22,21 +22,7 @@
             ],
             "meaning": "片側・一部"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "完全になる手前",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 healf",
-                "meaning": "片側・一部"
-              }
-            ],
-            "meaning": "片側・一部"
-          },
-          "bridge": ""
+          "bridge": "全体の半分なら、完成までまだ半分残る。そこから中途半端な程度も表せる。"
         }
       ],
       "examples": [
@@ -76,7 +62,7 @@
           "key": "mw/1/noun/2b/1",
           "fingerprint": "0e93a4d38d5f373070224809a0c81fee43ebd4d7247da98c9d6ab896733e979d",
           "core": "c1",
-          "interpretation": "学年を区切った期間の一つ",
+          "interpretation": "学年を二つに区切った一方",
           "gloss": "学期",
           "status": "verified"
         },
@@ -131,8 +117,8 @@
         {
           "key": "mw/2/adjective/1b(2)/1",
           "fingerprint": "dd601e97f4b04546e13c37207a9152b0d6e8a32a779da05fcf0afb8e11a02393",
-          "core": "c2",
-          "interpretation": "十分な笑顔になる手前",
+          "core": "c1",
+          "interpretation": "笑顔になりかけて半ばで止まる",
           "gloss": "かすかな",
           "status": "verified"
         },
@@ -155,16 +141,16 @@
         {
           "key": "mw/3/adverb/1b/1",
           "fingerprint": "09c457f0197772aa95a270aaaab852f9607b1e19ea929f585bc6bc9980cb2b77",
-          "core": "c2",
-          "interpretation": "まだ目が覚めきっていない",
+          "core": "c1",
+          "interpretation": "眠りと目覚めの中間にいる",
           "gloss": "半ば",
           "status": "verified"
         },
         {
           "key": "mw/3/adverb/2/1",
           "fingerprint": "167caa6d803f473999cb7a3ae697372d3e1cf06d3210e4111cee3783c92f01d1",
-          "core": "c2",
-          "interpretation": "悪くないという形でほめる",
+          "core": "c1",
+          "interpretation": "半分も悪くないと控えめにほめる",
           "gloss": "なかなかよい",
           "status": "verified"
         },
@@ -220,14 +206,14 @@
           "key": "extra/half the battle",
           "fingerprint": "b8fa2ecde1ddd390355697a16796a5889319fd134eb1b793be20dad2360a836c",
           "core": "c1",
-          "interpretation": "解決への大きな部分を占める",
+          "interpretation": "解決まで半分進んだとみなす",
           "gloss": "半ば成功",
           "status": "verified"
         },
         {
           "key": "extra/by halves",
           "fingerprint": "f2161ba95aebe01380bb4071831860ce4f29164629671fd05a1fc4aecbc6bd9c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "中途半端な段階でやめる",
           "gloss": "半端に",
           "status": "verified"

@@ -404,7 +404,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "ある方向へ傾く",
+          "image": "自然とそちらに向く",
           "origin": {
             "parts": [
               {
@@ -412,23 +412,10 @@
                 "meaning": "伸ばす、向ける"
               }
             ],
-            "meaning": "ある向きへ進む"
+            "meaning": "ある向きへ進む",
+            "detail": "中英語 atenden（注意を向ける、世話をする）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "気を配って世話をする",
-          "origin": {
-            "parts": [
-              {
-                "form": "中英語 atenden",
-                "meaning": "注意を向ける、世話をする"
-              }
-            ],
-            "meaning": "attendの短縮。世話をする"
-          },
-          "bridge": ""
+          "bridge": "行動がそちらを向きやすければ傾向。attendを縮めた用法では、注意を相手に向けて世話をする。"
         }
       ],
       "examples": [
@@ -451,7 +438,7 @@
         {
           "key": "mw/2/vi/1/1",
           "fingerprint": "e7cc9c53c57fe79c2d116d03f287dab2a62f888c77507e3f30244da749b30d95",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "仕事に注意を向けて片づける",
           "gloss": "処理する",
           "status": "verified"
@@ -459,15 +446,15 @@
         {
           "key": "mw/2/vi/2/1",
           "fingerprint": "59afbed319813f8cde1bfed5206ccc4a57a082597b9f0c8fd16806aafd308de7",
-          "core": "c2",
-          "interpretation": "傷の具合に応じて世話をする",
+          "core": "c1",
+          "interpretation": "傷に注意を向け必要な処置をする",
           "gloss": "手当てする",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/1a/1",
           "fingerprint": "0199bfdcdf2d41a3ee3f12a3e380a65ea484729249fe511e27586dd4cda08194",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "病人のそばで気を配る",
           "gloss": "看病する",
           "status": "verified"
@@ -475,7 +462,7 @@
         {
           "key": "mw/2/vt/1b/1",
           "fingerprint": "a2ee350a161cd83245b08f2811821a2bc712ebf12cfa8d55cecc3642bc32a778",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "家畜に必要な世話を続ける",
           "gloss": "世話をする",
           "status": "verified"
@@ -483,7 +470,7 @@
         {
           "key": "mw/2/vt/1c/1",
           "fingerprint": "7edd2ae2e600fc41c27720223dff6c5ac5b71b60a3f6291697ba5df8e59b8502",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "育ち具合に合わせて手をかける",
           "gloss": "手入れする",
           "status": "verified"
@@ -491,7 +478,7 @@
         {
           "key": "mw/2/vt/1d/1",
           "fingerprint": "d7602b038bab202c69d4c6c017a56973012a4b79beaf9b72800f2a32f1cd421c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "火が消えないように見守る",
           "gloss": "火の番をする",
           "status": "verified"

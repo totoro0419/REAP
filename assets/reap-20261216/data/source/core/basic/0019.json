@@ -199,7 +199,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "文字としてのI",
+          "image": "文字のI",
           "origin": {
             "parts": [
               {
@@ -207,9 +207,10 @@
                 "meaning": "文字イオタ"
               }
             ],
-            "meaning": "アルファベットの第九字"
+            "meaning": "アルファベットの第九字",
+            "detail": "i／I（文字を使った表記）。"
           },
-          "bridge": ""
+          "bridge": "字の形や音を指すほか、この字で表す数や分野別の略号にも使う。"
         },
         {
           "id": "c2",
@@ -222,20 +223,6 @@
               }
             ],
             "meaning": "私が"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "記号や略記",
-          "origin": {
-            "parts": [
-              {
-                "form": "i／I",
-                "meaning": "文字を使った表記"
-              }
-            ],
-            "meaning": "分野ごとに定めた記号"
           },
           "bridge": ""
         }
@@ -268,7 +255,7 @@
         {
           "key": "mw/1/noun/2/1",
           "fingerprint": "8a056796b29295afd3f4c08977427fa0c8fc3dd51fd1b5d827d7f907bea0ff18",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "ローマ数字で一番目を示す",
           "gloss": "第1巻",
           "status": "verified"
@@ -300,7 +287,7 @@
         {
           "key": "mw/1/noun/6/1",
           "fingerprint": "0ffd23d4a53ca37c80634fd079c4dd49d09ba66f5f4d98560d5ce14a34f902cf",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "座標の一方向を示す基準のベクトル",
           "gloss": "x方向の単位ベクトル",
           "status": "verified"
@@ -308,7 +295,7 @@
         {
           "key": "mw/1/noun/7a/1",
           "fingerprint": "dd241b18c515acb8521baeb145f4b44ff643ecb19c3f320ebe758527afae19e2",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "Incompleteの頭文字で保留を示す",
           "gloss": "未完了",
           "status": "verified"
@@ -316,7 +303,7 @@
         {
           "key": "mw/1/noun/7b/1",
           "fingerprint": "55b0455c9cda59f2bcc6f19c89a20a08e69ed0967c14a2af49b34da9e0fb1ace",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "同じ成績記号を件数として数える",
           "gloss": "未完了の科目",
           "status": "verified"
@@ -324,7 +311,7 @@
         {
           "key": "mw/2/abbreviation/5/1",
           "fingerprint": "af22e39b9df3c798c8b2d0f8d194d2fd1ebb1145e2d2f79ae757b800ac1a110f",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "走査方式を頭文字で示す",
           "gloss": "インターレース",
           "status": "verified"
@@ -332,7 +319,7 @@
         {
           "key": "mw/3/symbol/—/1",
           "fingerprint": "78af6bd2d055f1e8fb14548b85d7f1ccf4786b630a8e3b1cbb73afd92714d68f",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "二乗して負の一になる数を表す",
           "gloss": "虚数単位",
           "status": "verified"
@@ -356,7 +343,7 @@
         {
           "key": "mw/6/abbreviation/1/1",
           "fingerprint": "644ba13671d6d24d15c828b4e31768616eeecd0277e75f2a35f5f41c05e2735c",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "回路を流れる電流の記号",
           "gloss": "電流",
           "status": "verified"
@@ -364,7 +351,7 @@
         {
           "key": "mw/6/abbreviation/3/1",
           "fingerprint": "9af652788de40a9c959ca6b0bed1286f43642afd289af3dcbf8be63679a0f731",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "Interstateの頭文字を道路名に付ける",
           "gloss": "州間高速道路",
           "status": "verified"
@@ -372,7 +359,7 @@
         {
           "key": "mw/7/symbol/—/1",
           "fingerprint": "cd1f64263aa996dd9e66ee92fed20374d9250f6cb225e0482cb3b5a5f07c57a6",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "元素名iodineを頭文字で示す",
           "gloss": "ヨウ素",
           "status": "verified"

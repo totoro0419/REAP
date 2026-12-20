@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "基点から離れる",
+          "image": "もとの所から離れる",
           "origin": {
             "parts": [
               {
@@ -23,20 +23,6 @@
             "meaning": "ある所から離れて"
           },
           "bridge": "場所を離れることから、接触の断絶や基準からのずれへ。"
-        },
-        {
-          "id": "c2",
-          "image": "つながりが切れる",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 of",
-                "meaning": "離れて"
-              }
-            ],
-            "meaning": "離れて"
-          },
-          "bridge": "電気や活動の流れがそこで途切れる。"
         }
       ],
       "examples": [
@@ -107,23 +93,23 @@
         {
           "key": "mw/1/adverb/3a/1",
           "fingerprint": "e96c4ff0c0cc1d0344a96153d7dd8e4d836b91c05c50b3f3feb1058ff974adeb",
-          "core": "c2",
-          "interpretation": "電気の供給が途切れる",
+          "core": "c1",
+          "interpretation": "接点が離れて電気が途切れる",
           "gloss": "切れて",
           "status": "verified"
         },
         {
           "key": "mw/1/adverb/3b/1",
           "fingerprint": "af4f5de07f8341b0741e18d92adc49a8d661bfea275eb42d5f0c591e7b2e6b7f",
-          "core": "c2",
-          "interpretation": "最後まで済ませて残りをなくす",
+          "core": "c1",
+          "interpretation": "残りを片づけて手元からなくす",
           "gloss": "すっかり",
           "status": "verified"
         },
         {
           "key": "mw/1/adverb/4/1",
           "fingerprint": "84b1ed4d7d6ea65d0fab4cf53b34e214132ba510723e0b8cada3cf11f1861732",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "仕事の流れから一日外す",
           "gloss": "休みにして",
           "status": "verified"
@@ -171,7 +157,7 @@
         {
           "key": "mw/2/preposition/4a/1",
           "fingerprint": "32b2542c358f24afc9e72bc41302f29f05f60a81b97bfedb92d23d9e42457cdb",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "勤務する時間から外れている",
           "gloss": "勤務外で",
           "status": "verified"
@@ -211,23 +197,23 @@
         {
           "key": "mw/3/adjective/2b/1",
           "fingerprint": "9db2213b4f5eb80a4f6fa60b8ab37cbf41b153d78e30cd542145df97f6936717",
-          "core": "c2",
-          "interpretation": "予定の流れが断たれる",
+          "core": "c1",
+          "interpretation": "実行する予定から外れる",
           "gloss": "中止だ",
           "status": "verified"
         },
         {
           "key": "mw/3/adjective/2c/1",
           "fingerprint": "a27e7ea914d36860dfb976af5a4bc1c16fe2cdcd9ec5bb87b3556feb7d3f3250",
-          "core": "c2",
-          "interpretation": "機器が働いていない",
+          "core": "c1",
+          "interpretation": "作動していた状態から外れる",
           "gloss": "止まっている",
           "status": "verified"
         },
         {
           "key": "mw/3/adjective/2d/1",
           "fingerprint": "1ccf043ce3938c12a40071c8a6c43eae5050c6be65412233887214dbb12fe165",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "電気の流れを断つ位置の",
           "gloss": "切の",
           "status": "verified"
@@ -267,7 +253,7 @@
         {
           "key": "mw/3/adjective/4a/1",
           "fingerprint": "8e14aad9fcfaea7f3c1e7b67e38f1b3ab6f6e08e1735359ebbb864857ddd6ec6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "勤務を離れている日の",
           "gloss": "休みの",
           "status": "verified"
@@ -332,7 +318,7 @@
           "key": "mw/4/vt/—/1",
           "fingerprint": "231f28bccf65f5cc28947b383e36566fd0c8164fcd7a3b0af802d8ac0a260700",
           "core": "c1",
-          "interpretation": "人を消すという俗な言い方",
+          "interpretation": "人をこの世から消すという俗な表現",
           "gloss": "殺す",
           "status": "verified"
         },
@@ -340,7 +326,7 @@
           "key": "mw/6/noun combining form/—/1",
           "fingerprint": "3ba4ed3e46a7e448519a86956378b8f87c6505841e5c2e36f63cde998aa0c42a",
           "core": "c1",
-          "interpretation": "勝敗を決める競い合いを作る",
+          "interpretation": "勝負で両者の優劣を分ける",
           "gloss": "～対決",
           "status": "verified"
         },
@@ -356,14 +342,14 @@
           "key": "extra/off the top of one's head",
           "fingerprint": "f417f5e059467b161802e0ab7797eec4e8a9a99fbe4787b29cd857c893250bb0",
           "core": "c1",
-          "interpretation": "頭にすぐ浮かぶ範囲だけで",
+          "interpretation": "頭に浮かんだままをすぐ口にする",
           "gloss": "即座には",
           "status": "verified"
         },
         {
           "key": "extra/off and on",
           "fingerprint": "abbf2587de1641772929837e5d7bf10c72ddd59d9214fda16247448810adddf2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "継続と中断を交互に繰り返す",
           "gloss": "断続的に",
           "status": "verified"

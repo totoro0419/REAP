@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "位置を占める",
+          "image": "その場に立って位置を保つ",
           "origin": {
             "parts": [
               {
@@ -22,49 +22,7 @@
             ],
             "meaning": "立つ・とどまる・抵抗する"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "状態を保つ",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 standan",
-                "meaning": "立つ・とどまる・抵抗する"
-              }
-            ],
-            "meaning": "立つ・とどまる・抵抗する"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "踏みとどまる",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 standan",
-                "meaning": "立つ・とどまる・抵抗する"
-              }
-            ],
-            "meaning": "立つ・とどまる・抵抗する"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c4",
-          "image": "物を支える台",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 standan",
-                "meaning": "立つ・とどまる・抵抗する"
-              }
-            ],
-            "meaning": "立つ・とどまる・抵抗する"
-          },
-          "bridge": ""
+          "bridge": "位置を保つのは体だけでなく、意見や状態でもよい。圧力を受けても保てば耐えることになり、物の位置を保つ道具なら台になる。"
         }
       ],
       "examples": [
@@ -103,7 +61,7 @@
         {
           "key": "mw/1/vi/2b/1",
           "fingerprint": "2e050f679ccff2bebe5a42233a5b26047a07a3b5652e2e4dd3696df1765a2c25",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "圧力に立場を譲らない",
           "gloss": "断固として譲らない",
           "status": "verified"
@@ -111,7 +69,7 @@
         {
           "key": "mw/1/vi/3/1",
           "fingerprint": "60cd0b62f25c853b6f69641cfda5a7c14f71b483b1924a3b15de3811e073fe50",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "非難を受ける立場にある",
           "gloss": "告発されている",
           "status": "verified"
@@ -120,7 +78,7 @@
           "key": "mw/1/vi/4/1",
           "fingerprint": "5bbe3ec0023d1064d3ffb59cd5e3a6e023f48de0e80d06f4926a115f1dd3abdd",
           "core": "c1",
-          "interpretation": "船が沖の方に針路を取る",
+          "interpretation": "沖に向けた針路を保つ",
           "gloss": "沖へ進む",
           "status": "verified"
         },
@@ -167,7 +125,7 @@
         {
           "key": "mw/1/vi/9a/1",
           "fingerprint": "82b30c30ee2fca3c982bc7de2c0e2dc749d663e8e0a00f69597a36452dfaf821",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "手を加えずそのままにする",
           "gloss": "置いておく",
           "status": "verified"
@@ -175,7 +133,7 @@
         {
           "key": "mw/1/vi/9b/1",
           "fingerprint": "9fdb8b1c33dd9687738d7a0279ae574261f5ce4d4a494883057812696cfacb20",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "流れず同じ所に残る",
           "gloss": "たまる",
           "status": "verified"
@@ -183,15 +141,15 @@
         {
           "key": "mw/1/vi/10/1",
           "fingerprint": "c1906199b865a1fe001eb61562aca9cc960ec44406ded0e43356f3424edb1df6",
-          "core": "c2",
-          "interpretation": "理由に照らして筋が通る",
+          "core": "c1",
+          "interpretation": "理由に照らしても理屈が成り立つ",
           "gloss": "当然だ",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/11a/1",
           "fingerprint": "fbbee2a88b61f512e3508c19793c465ce41ba08f582134586cc8154ac957113e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "今の文面を変えないまま",
           "gloss": "現状のままでは",
           "status": "verified"
@@ -199,7 +157,7 @@
         {
           "key": "mw/1/vi/11b/1",
           "fingerprint": "7b2e4b263ce0717b330a183e43002f80ac065f04aceeb34d32d5d154f12de335",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "申し出が取り消されず残る",
           "gloss": "有効だ",
           "status": "verified"
@@ -207,7 +165,7 @@
         {
           "key": "mw/1/vi/11c/1",
           "fingerprint": "669f6339bf1b759425a6999db1e14f4e753a79f0353a1867fbfdd87aba884b8b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "物事の今の状態を前提とする",
           "gloss": "現状では",
           "status": "verified"
@@ -223,7 +181,7 @@
         {
           "key": "mw/1/vt/1a/1",
           "fingerprint": "2166ad3c76bdd1850f957cfd8cd407a13047585ee9f769c65ae84fe36a47b895",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "外力を受けても壊れない",
           "gloss": "耐える",
           "status": "verified"
@@ -231,7 +189,7 @@
         {
           "key": "mw/1/vt/1b/1",
           "fingerprint": "d7df8a6c9f315ed20d98cf1500243767340c511d3b74943428d4cbfc5cd7dedc",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "不快さを何とかこらえる",
           "gloss": "我慢する",
           "status": "verified"
@@ -239,7 +197,7 @@
         {
           "key": "mw/1/vt/1c/1",
           "fingerprint": "04f5367f846e47846eb4f57137c0ec9449f966db161017dc6ac48fd74420cd42",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "嫌なことに耐えきれない",
           "gloss": "我慢できない",
           "status": "verified"
@@ -248,14 +206,14 @@
           "key": "mw/1/vt/1d/1",
           "fingerprint": "7a9fb42318fba6d6d83d2cca88e493cde3783df802557aca6ec31f881da954ed",
           "core": "c1",
-          "interpretation": "手を加える余地がある",
+          "interpretation": "手を加えてもよい状態にある",
           "gloss": "〜してもよい",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/2/1",
           "fingerprint": "90dc7ac5bb8eb3fea23a91c201b017c89e697cbc78e598a19eb1e07e1c99be00",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "攻撃に屈せず持ちこたえる",
           "gloss": "耐え抜く",
           "status": "verified"
@@ -280,7 +238,7 @@
           "key": "mw/1/vt/5/1",
           "fingerprint": "c0fdcc79842018b6cf7c5f99c7236e5ac4e1acd098a60a9967d7bda591fbbe01",
           "core": "c1",
-          "interpretation": "相手の分まで費用を引き受ける",
+          "interpretation": "支払う側に立ち相手の分も持つ",
           "gloss": "おごる",
           "status": "verified"
         },
@@ -295,7 +253,7 @@
         {
           "key": "mw/2/noun/1a/1",
           "fingerprint": "15b5d9c2767582dc22d943ebe64d41fb6bd1be1c82c0720a0e197c35e24ea815",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "最後に踏みとどまって戦うこと",
           "gloss": "最後の抵抗",
           "status": "verified"
@@ -303,7 +261,7 @@
         {
           "key": "mw/2/noun/1b/1",
           "fingerprint": "883eef8d7fbf2b6a5419fe207e08a6e75da32505903380b4919632aa8c20f434",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "相手の攻めを食い止める守り",
           "gloss": "守備",
           "status": "verified"
@@ -327,7 +285,7 @@
         {
           "key": "mw/2/noun/2/1",
           "fingerprint": "efac2a5c612be4bdc22e712abb4d07d8da222178e2e85d5ac97e8fa9ede666a3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "動きが止まってその場にとどまる",
           "gloss": "停止",
           "status": "verified"
@@ -375,7 +333,7 @@
         {
           "key": "mw/2/noun/4c/1",
           "fingerprint": "225a8bb9cfd5da0842ee0168bfc4de2a763ac199cfb3e7d759231c807cd681b6",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "指揮する人が上がる台",
           "gloss": "指揮台",
           "status": "verified"
@@ -407,7 +365,7 @@
         {
           "key": "mw/2/noun/8/1",
           "fingerprint": "574189218da2e5c847a6e32a8bb2fb995e1f25f8d7c35b1cbeff6b8665e485f0",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "楽譜を立てて支える道具",
           "gloss": "譜面台",
           "status": "verified"
@@ -440,14 +398,14 @@
           "key": "extra/stand for（理念）",
           "fingerprint": "9ba3f90f1bfe773eede219f65045a108a8e9e9f7b83b4c840df485824e65106f",
           "core": "c1",
-          "interpretation": "物が抽象的な理念を代表する",
+          "interpretation": "目に見えない理念の代わりに立つ",
           "gloss": "象徴する",
           "status": "verified"
         },
         {
           "key": "extra/won't stand for",
           "fingerprint": "3055252a9e8fd859cc3b88a245af9aff054e24ed1c905f10c5e11489061f7a13",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "行為を黙って受け入れない",
           "gloss": "許さない",
           "status": "verified"
@@ -463,7 +421,7 @@
         {
           "key": "extra/stand by（待機）",
           "fingerprint": "3eba9e3644f2c7c9575831df85d6e2c334d4825577edf2fc5eff808c72357244",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "すぐ動ける状態を保つ",
           "gloss": "待機する",
           "status": "verified"
@@ -471,7 +429,7 @@
         {
           "key": "extra/stand by（発言を維持）",
           "fingerprint": "cf5a77955ac53f273ec19f350eabc40d4f8b2a88953bb4e8b74afc5f43bc25fe",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "自分の主張を取り下げない",
           "gloss": "堅持する",
           "status": "verified"
@@ -487,7 +445,7 @@
         {
           "key": "extra/stand up for",
           "fingerprint": "10b94c2b83cd9fc169551651a9b2853dac6afe86376acf0b589a2907eeb4cc81",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "人を守るために立ち上がる",
           "gloss": "かばう",
           "status": "verified"
@@ -495,7 +453,7 @@
         {
           "key": "extra/stand up to",
           "fingerprint": "0975a3869a9ead70e5f46739e54d64be6b9f8641beb3a535cbc467503c72406c",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "相手に屈せず向かい合う",
           "gloss": "立ち向かう",
           "status": "verified"
@@ -527,7 +485,7 @@
         {
           "key": "extra/can't stand doing",
           "fingerprint": "93b05620a48318c7b795796e4df405d0b521ba3c8adce4c36a3a41963d2ca96a",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "続く行為に耐えられない",
           "gloss": "我慢できない",
           "status": "verified"
@@ -535,7 +493,7 @@
         {
           "key": "extra/can't stand to do",
           "fingerprint": "d68f2cf9dc8224f91f291ab4ba16babb6406ec4646ff00c45b0e866a30fb0664",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "つらい光景に耐えられない",
           "gloss": "見るに忍びない",
           "status": "verified"
@@ -544,7 +502,7 @@
           "key": "extra/stand someone up",
           "fingerprint": "1af5a0415bedf778c5ae05f7ff3bb094689409d92edad14a9e04a24c182111d8",
           "core": "c1",
-          "interpretation": "約束の場で相手を待ちぼうけにする",
+          "interpretation": "約束の場に相手を立たせたままにする",
           "gloss": "すっぽかす",
           "status": "verified"
         },

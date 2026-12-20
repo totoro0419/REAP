@@ -76,32 +76,18 @@
       "cores": [
         {
           "id": "c1",
-          "image": "より大きく中心となる",
+          "image": "比べて大きい側",
           "origin": {
             "parts": [
               {
                 "form": "ラテン語 maior",
-                "meaning": "より大きい（magnus の比較級）"
+                "meaning": "より大きい（magnus の比較級）、より大きい"
               }
             ],
-            "meaning": "ほかより大きい・重要な"
+            "meaning": "ほかより大きい・重要な",
+            "detail": "音楽で同じ度数の短音程より広い側。"
           },
-          "bridge": "量なら大部分、学業なら中心に据える専攻。"
-        },
-        {
-          "id": "c2",
-          "image": "短音程より半音広い側",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 maior",
-                "meaning": "より大きい"
-              }
-            ],
-            "meaning": "同じ度数でより広い側",
-            "detail": "音楽で同じ度数の短音程より広い側"
-          },
-          "bridge": "短三度より半音広い長三度が、長調や長和音の目印。"
+          "bridge": "重要度なら中心を占める。音程なら同じ度数の短音程より半音広く、長三度は長調の目印になる。"
         }
       ],
       "examples": [
@@ -125,7 +111,7 @@
           "key": "mw/1/adjective/3/1",
           "fingerprint": "8f446d24152afd21e7696e270d76d0f0fec04ea4169091c43cdcd4f85a076a72",
           "core": "c1",
-          "interpretation": "法律が定める年齢に達した",
+          "interpretation": "年齢が成人の側に入った",
           "gloss": "成年の",
           "status": "verified"
         },
@@ -164,15 +150,15 @@
         {
           "key": "mw/1/adjective/7a/1",
           "fingerprint": "b15f656bf9a429eec17e8fe93ccd1f65ab01618c7809c333fcbf1dc4d96cad5e",
-          "core": "c2",
-          "interpretation": "主音から第三音が長三度の",
+          "core": "c1",
+          "interpretation": "主音から第三音までが短音階より半音広い",
           "gloss": "長音階の",
           "status": "verified"
         },
         {
           "key": "mw/1/adjective/7b/1",
           "fingerprint": "4b3deff37bde39a406e410dc54782531aaff607fb3267cf43fc3bf9426402b55",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "長音階を基礎とする",
           "gloss": "長調の",
           "status": "verified"
@@ -180,7 +166,7 @@
         {
           "key": "mw/1/adjective/7c/1",
           "fingerprint": "f644d633dd04f101ea00d1a16db7e98fe7eb305844b660b636b2c30df673e770",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "短三度より半音広い",
           "gloss": "長三度の",
           "status": "verified"
@@ -188,7 +174,7 @@
         {
           "key": "mw/1/adjective/7d/1",
           "fingerprint": "41fe30a95129515484b83013b9dd06992910d815ea9dc7215141b141f6181e43",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "根音から長三度と完全五度を重ねた",
           "gloss": "長和音の",
           "status": "verified"
@@ -212,7 +198,7 @@
         {
           "key": "mw/2/noun/2b/1",
           "fingerprint": "50f48de3cfac613f1dcffa4c68e98fb9c9d31fd83418202f0f9602263235e1da",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "長音階を基礎とした調",
           "gloss": "長調",
           "status": "verified"

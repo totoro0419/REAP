@@ -12,47 +12,18 @@
       "cores": [
         {
           "id": "c1",
-          "image": "勢いをつけて放つ",
+          "image": "振った勢いで動かす",
           "origin": {
             "parts": [
               {
                 "form": "古英語 þrawan",
-                "meaning": "ひねる・回す"
+                "meaning": "ひねる・回す、回す・ひねる"
               }
             ],
             "meaning": "ひねる・回す",
-            "detail": "回す。振り回して投げる動作を介した可能性"
+            "detail": "回す。振り回して投げる動作を介した可能性。外に放つ。結実や出産を表す経緯は未確認。英語 throw（外へ送り出す）。"
           },
-          "bridge": "振り回して投げる動作からとも。"
-        },
-        {
-          "id": "c2",
-          "image": "回しながら形を作る",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 þrawan",
-                "meaning": "回す・ひねる"
-              }
-            ],
-            "meaning": "回転させる"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "実や子を生み出す",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 throw",
-                "meaning": "外へ送り出す"
-              }
-            ],
-            "meaning": "外に放つ",
-            "detail": "外に放つ。結実や出産を表す経緯は未確認"
-          },
-          "bridge": "出産や結実を指す経緯は未確認。"
+          "bridge": "腕を振れば物が手を離れ、ろくろを回せば土が動く。実や子は外へ送り出すものと捉える。結実や出産に至る語史は未確認。"
         }
       ],
       "examples": [
@@ -100,7 +71,7 @@
           "key": "mw/1/vt/2c/1",
           "fingerprint": "9a9c834a12a4aedab938b34cc340ad829f11b41952c4fc38a8ca5dc0de9a1d02",
           "core": "c1",
-          "interpretation": "不意打ちで心の平衡を崩す",
+          "interpretation": "心のバランスを不意に崩す",
           "gloss": "面食らわせる",
           "status": "verified"
         },
@@ -156,7 +127,7 @@
           "key": "mw/1/vt/5/1",
           "fingerprint": "0bb66f508cff0b735d2531a0af05bdd6e150067697756aa86b8819c970f701f4",
           "core": "c1",
-          "interpretation": "人を集めて催しを仕立てる",
+          "interpretation": "人を集めて催しを企画する慣用句",
           "gloss": "送別会を開く",
           "status": "verified"
         },
@@ -179,7 +150,7 @@
         {
           "key": "mw/1/vt/8/1",
           "fingerprint": "e9f9a754c5bf83d16ae0b634dc45f7ddb1a85a37aff2c1ac44cf251e74824ed6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "回転する粘土に手を当てて形を作る",
           "gloss": "ろくろで成形する",
           "status": "verified"
@@ -251,15 +222,15 @@
         {
           "key": "mw/1/vt/15a/1",
           "fingerprint": "32b9c3cb5a7d4edc55dc5716311745a15eae692c13c359861d92c33bd3f7f957",
-          "core": "c3",
-          "interpretation": "木が成長の結果として実を生む",
+          "core": "c1",
+          "interpretation": "木が枝に実を送り出す",
           "gloss": "実をつける",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/15b/1",
           "fingerprint": "3555a1d22cdf96c170d013028f5c4ae799a875b8e6d7dcc4ae9a7eda00caa437",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "母体から新しい命を送り出す",
           "gloss": "産む",
           "status": "verified"
@@ -388,7 +359,7 @@
           "key": "extra/throw off",
           "fingerprint": "d68fa044165781bf7755931a39e091730caeaf472eedebc111a1a01a2fc5b695",
           "core": "c1",
-          "interpretation": "予定の位置から調子をずらす",
+          "interpretation": "調子を本来の軌道から弾き出す",
           "gloss": "狂わせる",
           "status": "verified"
         },

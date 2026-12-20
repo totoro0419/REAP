@@ -12,45 +12,17 @@
       "cores": [
         {
           "id": "c1",
-          "image": "上を越えて向こうへ",
+          "image": "上にかぶさる弧",
           "origin": {
             "parts": [
               {
                 "form": "古英語 ofer",
-                "meaning": "上に、越えて"
+                "meaning": "上に、越えて、より多く"
               }
             ],
             "meaning": "上方に、向こう側へ"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "上から覆う",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 ofer",
-                "meaning": "上に、越えて"
-              }
-            ],
-            "meaning": "上方に、上に"
-          },
-          "bridge": "視線が全体に及ぶように、場所や時間の広がりも捉える。"
-        },
-        {
-          "id": "c3",
-          "image": "基準の先まで",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 ofer",
-                "meaning": "より多く、越えて"
-              }
-            ],
-            "meaning": "限度を超えて"
-          },
-          "bridge": ""
+          "bridge": "橋のような弧の位置に注目すれば真上、下の範囲に注目すれば全体を覆う。弧をたどると境を越えて向こう側に出る。"
         }
       ],
       "examples": [
@@ -106,7 +78,7 @@
           "key": "mw/1/adverb/1f/1",
           "fingerprint": "5126970cb7bf28ff8f8cac50439e80e82e7b3d0ba5b17081e5b50a0ec358023e",
           "core": "c1",
-          "interpretation": "自分の手から相手の手へ",
+          "interpretation": "手から手へと間を越えて渡す",
           "gloss": "引き渡す",
           "status": "verified"
         },
@@ -145,7 +117,7 @@
         {
           "key": "mw/1/adverb/2a(1)/1",
           "fingerprint": "c888152d58db610c59b86306e9bfbb02514ed7db47412c79322f650d87b2ae4d",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "予定の終点を過ぎる",
           "gloss": "延びる",
           "status": "verified"
@@ -153,7 +125,7 @@
         {
           "key": "mw/1/adverb/2a(2)/1",
           "fingerprint": "dee5d7a97269e2a36c87504857fc0be43c4bd5948e8d1eb2ecadb7c80ce364c8",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "必要な分を超えて手元に残る",
           "gloss": "余る",
           "status": "verified"
@@ -161,7 +133,7 @@
         {
           "key": "mw/1/adverb/2a(3)/1",
           "fingerprint": "e26649d1440aabd573e28b5fa81fa7e6f9bcd5563ab24efdc7b52f7d23ceb0be",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "普通以上に熱心というほどでない",
           "gloss": "あまり～ない",
           "status": "verified"
@@ -185,7 +157,7 @@
         {
           "key": "mw/1/adverb/3b/1",
           "fingerprint": "329423c586dc54c032ebd324e461018e1ef6c9094ced2773370956017ed62cc7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "氷が水面を覆い尽くす",
           "gloss": "一面に凍る",
           "status": "verified"
@@ -201,7 +173,7 @@
         {
           "key": "mw/1/adverb/5a/1",
           "fingerprint": "a2a859e19ebdac4c1f2287728a2990911a3291c6ca397e95142a157a25cb2d6d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "初めから終わりまで目を通す",
           "gloss": "ひととおり読む",
           "status": "verified"
@@ -209,7 +181,7 @@
         {
           "key": "mw/1/adverb/5a.also/1",
           "fingerprint": "36ceba5d686b2c0eb583f34f6c8185e1b639b8a82f0772be7042cac7b47c1f8c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "各面に考えを行き渡らせる",
           "gloss": "熟考する",
           "status": "verified"
@@ -218,7 +190,7 @@
           "key": "mw/1/adverb/5b/1",
           "fingerprint": "f4771beb4e1908eb3dfe18c628e60b0c20ba4c2f70f7905be35233407ec3c44d",
           "core": "c1",
-          "interpretation": "再び始点から同じ道をたどる",
+          "interpretation": "通った範囲を初めからもう一度たどる",
           "gloss": "やり直す",
           "status": "verified"
         },
@@ -233,7 +205,7 @@
         {
           "key": "mw/2/preposition/2a/1",
           "fingerprint": "7ceebcf5d480ca1d2cb45bba49f447e7bfe32a4a09dd130c23fe89181924f7ce",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "上の立場から決定を左右する",
           "gloss": "～に対する",
           "status": "verified"
@@ -241,7 +213,7 @@
         {
           "key": "mw/2/preposition/2b/1",
           "fingerprint": "b9bb668daee4ceec1911f2f82f81bf30c31ae3ca6aac0afa59e27f1c144bfd00",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "比べた相手より上に立つ",
           "gloss": "～に勝る",
           "status": "verified"
@@ -257,7 +229,7 @@
         {
           "key": "mw/2/preposition/3a/1",
           "fingerprint": "27983e1904f9fc5e4467d74654cc5b495bd032f2efac54d7ce86b4faf6cfc3d1",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "数値の境を越えた側に",
           "gloss": "～を超えて",
           "status": "verified"
@@ -265,7 +237,7 @@
         {
           "key": "mw/2/preposition/3b/1",
           "fingerprint": "86d5d3c589d194529f400e70e942b111f76ce0cb9896e1699363e5a9038e7a41",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "元の金額を超えて加わる",
           "gloss": "～に加えて",
           "status": "verified"
@@ -273,7 +245,7 @@
         {
           "key": "mw/2/preposition/4a/1",
           "fingerprint": "bc54247cdc20ece6aa816881f3711c5affb3465dd2c1daaff29c957b73e4fc5c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "上から包むようにかける",
           "gloss": "かぶせて",
           "status": "verified"
@@ -281,7 +253,7 @@
         {
           "key": "mw/2/preposition/4b(1)/1",
           "fingerprint": "179766226f24677919dd71597ce49a0c986365e1cc3ef4810dc88bef8736ce0c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "範囲全体に行き渡る",
           "gloss": "～中に",
           "status": "verified"
@@ -321,7 +293,7 @@
         {
           "key": "mw/2/preposition/6a/1",
           "fingerprint": "d5dcd7ebc3aa37e91f5a176c2040cee29eaa735597bd42263d8524c5bf4d3d4d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "変化が期間全体に及ぶ",
           "gloss": "～にわたって",
           "status": "verified"
@@ -329,7 +301,7 @@
         {
           "key": "mw/2/preposition/6b/1",
           "fingerprint": "b901b3f1847774e68a431220c891eaf715d0d3fccbdef832622597632361f4ea",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "その期間を丸ごと含む",
           "gloss": "～の間ずっと",
           "status": "verified"
@@ -337,7 +309,7 @@
         {
           "key": "mw/2/preposition/7a/1",
           "fingerprint": "f61309290ab67089ee04a66b39a04992dd85658e6eda734fe53ed408f63eea07",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "目を行き届かせて守る",
           "gloss": "見守る",
           "status": "verified"
@@ -345,15 +317,15 @@
         {
           "key": "mw/2/preposition/7b/1",
           "fingerprint": "0cba26cb5b2f85695fade8b3fc45d273198008d40859d7971623c93034febfc5",
-          "core": "c2",
-          "interpretation": "一つの問題に双方が向き合う",
+          "core": "c1",
+          "interpretation": "一つの問題の上で両者の関心が重なる",
           "gloss": "～をめぐって",
           "status": "verified"
         },
         {
           "key": "mw/2/preposition/7b/2",
           "fingerprint": "8360df7fe159ad37c6bec025da14d8443121587834ac101514e1d33eba207781",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "食事の時間に話が重なる",
           "gloss": "～をしながら",
           "status": "verified"
@@ -361,7 +333,7 @@
         {
           "key": "mw/3/adjective/1a/1",
           "fingerprint": "93a5b3f76333da2e3e498c457176152faf22f965ea659681155091273e186a34",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "上を向いた側にある",
           "gloss": "表の",
           "status": "verified"
@@ -369,7 +341,7 @@
         {
           "key": "mw/3/adjective/1b/1",
           "fingerprint": "c3eaeebd3921ed7838904b38927781c11ba7732a9734309feb0343017125fdfd",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "内側を覆う位置にある",
           "gloss": "外側の",
           "status": "verified"
@@ -377,7 +349,7 @@
         {
           "key": "mw/3/adjective/1c/1",
           "fingerprint": "52ee4f19cb579b48c5d8392f0d57c788b6b8071660ee27fedd1468108029a0f2",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "適度な範囲を超えた",
           "gloss": "過度の",
           "status": "verified"
@@ -385,7 +357,7 @@
         {
           "key": "mw/3/adjective/2a/1",
           "fingerprint": "24d849792c1f4ca7c7af7eced1cb90cdbc245c6a92fcbf4657de92734c7e26f3",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "使う分より多く残った量",
           "gloss": "余り",
           "status": "verified"
@@ -393,7 +365,7 @@
         {
           "key": "mw/3/adjective/2b/1",
           "fingerprint": "9db025cf669a87270e7f7ed66f58bf305e906da27af5e8f78b3d1502d40660fc",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "帳簿上の額より多い",
           "gloss": "超過して",
           "status": "verified"
@@ -410,7 +382,7 @@
           "key": "mw/3/adjective/4/1",
           "fingerprint": "7576d53207c30a0a0641f037aac9385f730466219e32743976b78cd45e0e8c69",
           "core": "c1",
-          "interpretation": "反対側も軽く焼く調理法",
+          "interpretation": "裏返して反対側も軽く焼く",
           "gloss": "両面焼きの半熟",
           "status": "verified"
         },
@@ -433,7 +405,7 @@
         {
           "key": "mw/5/prefix/1/1",
           "fingerprint": "7b66f54a2758a44084cbc1865d0fa2c8860478951a4713e0ad92232c5dc06784",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "実力から見込める線を超える",
           "gloss": "実力以上の成果を出す",
           "status": "verified"
@@ -441,7 +413,7 @@
         {
           "key": "mw/5/prefix/2/1",
           "fingerprint": "533ea49f1af1c397736bae89e65c140f938aa0e79c69684930dd488cf28cc926",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "許容量を超えて人が集まる",
           "gloss": "過密",
           "status": "verified"
@@ -449,7 +421,7 @@
         {
           "key": "mw/5/prefix/3/1",
           "fingerprint": "3e28aaba8c0ea7d4c91ba6fe97e9f9235f69d897b7753ad9521d4b5b9063d730",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "実際より上に見積もる",
           "gloss": "過大評価する",
           "status": "verified"
@@ -489,7 +461,7 @@
         {
           "key": "extra/over the years",
           "fingerprint": "57691d66c67837f7faa736122ed1ffbb9e531585eb913892641153975a25963c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "何年にもわたり変化を重ねる",
           "gloss": "長年かけて",
           "status": "verified"
@@ -497,7 +469,7 @@
         {
           "key": "extra/over time",
           "fingerprint": "131d49fadd9d9391d7504d048b04f0f13dd217478c6027c77bc8e966f025770a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "時間の広がりに沿って",
           "gloss": "徐々に",
           "status": "verified"
@@ -505,7 +477,7 @@
         {
           "key": "extra/over 数学",
           "fingerprint": "2cf03ba6f661a627ad97d28761137dea721ed47dc94a0d9a0bcc3d2716ce6e37",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "分子を分母の上に置く",
           "gloss": "～分の",
           "status": "verified"
@@ -513,7 +485,7 @@
         {
           "key": "extra/come over",
           "fingerprint": "7305137f9b98d62bf9150588768c19c80a81b3e2f15727205041d96fa5f1db25",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "感情が全身を包み込む",
           "gloss": "～に襲われる",
           "status": "verified"
@@ -530,7 +502,7 @@
           "key": "extra/pull over",
           "fingerprint": "636a5e929387d0a0c62ab07b4fb4415daad26d5478d2cff0b2e7496ed7d22c99",
           "core": "c1",
-          "interpretation": "進路を脇へ移して止まる",
+          "interpretation": "今の車線を外れて脇に寄る",
           "gloss": "路肩に寄せる",
           "status": "verified"
         }

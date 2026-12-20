@@ -348,7 +348,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "相手と言葉を交わす",
+          "image": "こちらと相手の向きが入れ替わる",
           "origin": {
             "parts": [
               {
@@ -360,27 +360,10 @@
                 "meaning": "繰り返し向きを変える"
               }
             ],
-            "meaning": "共に過ごし交際する"
+            "meaning": "共に過ごし交際する",
+            "detail": "ラテン語 vertere（向きを変える）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "向きを逆にした関係",
-          "origin": {
-            "parts": [
-              {
-                "form": "con",
-                "meaning": "共に"
-              },
-              {
-                "form": "ラテン語 vertere",
-                "meaning": "向きを変える"
-              }
-            ],
-            "meaning": "向きをくるりと変える"
-          },
-          "bridge": ""
+          "bridge": "会話では話し手と聞き手が交替する。二つの項の関係では、出発点と到着点を入れ替える。"
         }
       ],
       "examples": [
@@ -388,7 +371,7 @@
           "key": "mw/1/vi/1/1",
           "fingerprint": "3c5d430e9023fdbe8b54619b6a92aec632d23fcbc3f317e06b52012214b5e113",
           "core": "c1",
-          "interpretation": "手話で互いに思いを伝える",
+          "interpretation": "手話で伝え手と受け手が交替する",
           "gloss": "会話する",
           "status": "verified"
         },
@@ -403,7 +386,7 @@
         {
           "key": "mw/3/noun/a/1",
           "fingerprint": "f3d475d70f83fee4a823002bc755137111d7fb9c8ea3c0f194e9c24cf46c8f19",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "定理の条件と結論を入れ替えたもの",
           "gloss": "逆",
           "status": "verified"
@@ -411,7 +394,7 @@
         {
           "key": "mw/3/noun/b/1",
           "fingerprint": "db5f5a9207f45664ef0b454a09499363e536fb7e73d4139947dbfbadd7d1e3b3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "前提と結論の向きを逆にした命題",
           "gloss": "逆命題",
           "status": "verified"
@@ -419,7 +402,7 @@
         {
           "key": "mw/4/adjective/1/1",
           "fingerprint": "1f35abaed4132baffc407728e3758b227aaec5770b567daefe6a52954d1f5a90",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "二つの条件の組み合わせが逆転した",
           "gloss": "正反対の",
           "status": "verified"
@@ -427,7 +410,7 @@
         {
           "key": "mw/4/adjective/2/1",
           "fingerprint": "6fcc7641b74d93e363717e1b1bb99ccc6a73da29e27542a84d0644055eb39b26",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "仮定と結論を交換した",
           "gloss": "逆の",
           "status": "verified"
@@ -436,14 +419,14 @@
           "key": "extra/converse with someone about",
           "fingerprint": "3ad6f84b1b985027e5bc9e20639fae32cd8b93ad89266c527afbbdf515030e4e",
           "core": "c1",
-          "interpretation": "相手と話題を共有して語り合う",
+          "interpretation": "同じ話題で互いに言葉を返す",
           "gloss": "話をする",
           "status": "verified"
         },
         {
           "key": "extra/the converse is true",
           "fingerprint": "b073ed36ec38b0cda9f56b44fc6efadffb9b15345fd599c046891d3d5e1f5a13",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "原因と結果を入れ替えた関係",
           "gloss": "逆のこと",
           "status": "verified"

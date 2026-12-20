@@ -13,7 +13,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "何かを通じて",
+          "image": "何かを通して捉える",
           "origin": {
             "parts": [
               {
@@ -23,21 +23,7 @@
             ],
             "meaning": "〜を通じて"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "一単位ごとに",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 per",
-                "meaning": "〜を通じて"
-              }
-            ],
-            "meaning": "〜を通じて"
-          },
-          "bridge": ""
+          "bridge": "手段を通じて届け、指示に沿って動く。数量は単位を通して見れば、一つ当たりの量になる。"
         },
         {
           "id": "c3",
@@ -66,7 +52,7 @@
         {
           "key": "mw/1/preposition/2/1",
           "fingerprint": "4d3bde68d1152cdb4e526ef5337d5c9cc45b3591ac1aae2edbb837f63da4d664",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "競技の各区切りで回数を数える",
           "gloss": "〜につき",
           "status": "verified"
@@ -82,7 +68,7 @@
         {
           "key": "mw/2/adverb/—/1",
           "fingerprint": "c65bd6f205e0a592ae73ecab3a194bc3ee910cfb463fad95c6dfc3f547a669fe",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "単位を省いて一枚の値を示す",
           "gloss": "一枚当たり",
           "status": "verified"
@@ -106,7 +92,7 @@
         {
           "key": "extra/per hour",
           "fingerprint": "060036d482642c38a09ef97f5a835d718ee43b080c7d001c2b025a833ccea8a8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "時間を一区切りに量を測る",
           "gloss": "毎時",
           "status": "verified"
@@ -114,7 +100,7 @@
         {
           "key": "extra/per capita",
           "fingerprint": "ec53f0c75d81a0bdc216cb1157aec1b0921d238349a681239e27f6a9d78d3e40",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "人口で割って一人分を出す",
           "gloss": "一人当たり",
           "status": "verified"
@@ -130,7 +116,7 @@
         {
           "key": "extra/per cent",
           "fingerprint": "3c2056e5decc82d25b5afcfacf41bc86906b2bdd6e555eedcde73de2ff3fcda5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "百を単位に割合を示す",
           "gloss": "パーセント",
           "status": "verified"
@@ -148,7 +134,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "最も上にある",
+          "image": "いちばん上の部分",
           "origin": {
             "parts": [
               {
@@ -402,7 +388,7 @@
           "key": "mw/3/vt/2e/1",
           "fingerprint": "bb3746ea0c67e0716235a3417bf8723fe0b7595c948571c8652cba5a054c9dec",
           "core": "c1",
-          "interpretation": "最後に一つ加えて完成させる",
+          "interpretation": "最後の一つを上に載せて完成させる",
           "gloss": "締めくくる",
           "status": "verified"
         },
@@ -498,7 +484,7 @@
           "key": "extra/stay on top of",
           "fingerprint": "35072128d3e9d54a38b4a6bc9174419807b80f7438a18460ffd92528b634fc59",
           "core": "c1",
-          "interpretation": "全体を見渡せる立場を保つ",
+          "interpretation": "上から全体を見渡せる立場を保つ",
           "gloss": "把握しておく",
           "status": "verified"
         },
@@ -506,7 +492,7 @@
           "key": "extra/off the top of one's head",
           "fingerprint": "b2f32f899185ddbc5ef48c173ce56e2beef5a756c0e93296bdb9bb48eefeed94",
           "core": "c1",
-          "interpretation": "深く考えずすぐ浮かぶ範囲で",
+          "interpretation": "頭の表面にすぐ浮かぶ範囲で",
           "gloss": "思いつく限り",
           "status": "verified"
         },
@@ -530,7 +516,7 @@
           "key": "extra/top up",
           "fingerprint": "20cd376c87bc64031a74dc58d8fa8a714ad5e6773f01b9f44c951ff39881f436",
           "core": "c1",
-          "interpretation": "残高を補って増やす",
+          "interpretation": "減った残高を上乗せして補う",
           "gloss": "チャージする",
           "status": "verified"
         },
@@ -698,7 +684,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "争いに勝つ",
+          "image": "難関を越えて望む結果を得る",
           "origin": {
             "parts": [
               {
@@ -706,21 +692,8 @@
                 "meaning": "争い努力する"
               }
             ],
-            "meaning": "争い努力する"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "努力して手に入れる",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 gewinnan",
-                "meaning": "奮闘して得る"
-              }
-            ],
-            "meaning": "奮闘して得る"
+            "meaning": "争い努力する",
+            "detail": "古英語 gewinnan（奮闘して得る）。"
           },
           "bridge": ""
         }
@@ -729,7 +702,7 @@
         {
           "key": "mw/1/vt/1a/1",
           "fingerprint": "06cc263c936289969b1da5c00109e88bf6105eca2ef85d2bac86a51f05e22a59",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "働きかけて承認を得る",
           "gloss": "許可を取り付ける",
           "status": "verified"
@@ -737,7 +710,7 @@
         {
           "key": "mw/1/vt/1b/1",
           "fingerprint": "bbc73088d1ce03ae1c8ed58b7d3ba51a84baafab6970802f4601a89114723fce",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "厳しい土地から生活の糧を得る",
           "gloss": "生計を立てる",
           "status": "verified"
@@ -745,7 +718,7 @@
         {
           "key": "mw/1/vt/2a/1",
           "fingerprint": "c0b183192d200fb72710d2217026203105e8a0ca1825a0a13b1d53b635806af5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "競争の成果として得る",
           "gloss": "獲得する",
           "status": "verified"
@@ -761,7 +734,7 @@
         {
           "key": "mw/1/vt/3a/1",
           "fingerprint": "5f26cfb8e0272048b7dfe96fb090098fc4e2deb3653295c5ea558c9c418b47ce",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "考えを変えさせて支持を得る",
           "gloss": "味方につける",
           "status": "verified"
@@ -769,15 +742,15 @@
         {
           "key": "mw/1/vt/3b/1",
           "fingerprint": "6e30cde98c255d8c70ab3afbccf7aa813284b6c36cbe40de0a9138144a46d604",
-          "core": "c2",
-          "interpretation": "相手の愛情を得る",
+          "core": "c1",
+          "interpretation": "相手に働きかけて愛情を得る",
           "gloss": "心を射止める",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/5/1",
           "fingerprint": "9f522dd21416853c15acfc672e568e149dd09bfe237a9a23604bcb1d7e18018a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "苦労の末に高所に到達する",
           "gloss": "頂上を極める",
           "status": "verified"
@@ -793,7 +766,7 @@
         {
           "key": "mw/1/vi/2/1",
           "fingerprint": "b6361bd67904fb7921ce8eb9ad29915a461107731f840b3241dddd081ef83d9d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "困難を越えて目的地へ出る",
           "gloss": "切り抜ける",
           "status": "verified"
@@ -817,7 +790,7 @@
         {
           "key": "extra/win back",
           "fingerprint": "7d7eea98b2cb6abcc49face52d2e5f35536539f5253b734f20a3113fedc51030",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "失った信用を努力で取り戻す",
           "gloss": "取り戻す",
           "status": "verified"
@@ -825,7 +798,7 @@
         {
           "key": "extra/win someone something",
           "fingerprint": "616f6559bec13570d4dad5ba09aa49e3657552cae929869a59c28e5e21b15d82",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "作品の力で機会を得させる",
           "gloss": "もたらす",
           "status": "verified"
@@ -834,7 +807,7 @@
           "key": "extra/win out over",
           "fingerprint": "b89de83c55c7587a4b9733449e145a89efe3a28d24624b0d9b4ea1ebee521355",
           "core": "c1",
-          "interpretation": "二つの感情の一方が勝る",
+          "interpretation": "自分の中で一方の感情が勝ちを収める",
           "gloss": "勝る",
           "status": "verified"
         },

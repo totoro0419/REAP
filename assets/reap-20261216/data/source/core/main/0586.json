@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "別の形に置き換える",
+          "image": "ある形を別の形に替える",
           "origin": {
             "parts": [
               {
@@ -24,24 +24,10 @@
                 "meaning": "変える"
               }
             ],
-            "meaning": "すっかり変える"
+            "meaning": "すっかり変える",
+            "detail": "まとめ払いの乗車券で通う。commutation ticket（複数回分をまとめた割引乗車券）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "決まった区間を通う",
-          "origin": {
-            "parts": [
-              {
-                "form": "commutation ticket",
-                "meaning": "複数回分をまとめた割引乗車券"
-              }
-            ],
-            "meaning": "まとめ払いの定期券で通う",
-            "detail": "まとめ払いの乗車券で通う"
-          },
-          "bridge": "定期券で通う人がcommuter。"
+          "bridge": "乗るたびの支払いをまとめ払いに替えるのが定期券。その券で繰り返し通う人に目を移せば通勤や通学に結びつく。"
         }
       ],
       "examples": [
@@ -96,8 +82,8 @@
         {
           "key": "mw/1/vi/3/1",
           "fingerprint": "ce97e94ea8c93ec2175964036b7ffae0b4d15f115cdab4f356360cd9afa33cd8",
-          "core": "c2",
-          "interpretation": "自宅と学校の間を日々往復する",
+          "core": "c1",
+          "interpretation": "定期券で通うように学校へ往復する",
           "gloss": "通学している",
           "status": "verified"
         },
@@ -112,23 +98,23 @@
         {
           "key": "mw/2/noun/1/1",
           "fingerprint": "5f87899e3face99883c5b1b1ec1c70766ecede9d76309bfb833c97a87a3e3fe2",
-          "core": "c2",
-          "interpretation": "毎日仕事場へ向かう時間",
+          "core": "c1",
+          "interpretation": "決まった職場へ繰り返し通う道中",
           "gloss": "通勤の道中",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/2/1",
           "fingerprint": "f01620d84d02da1c8431e26cf3d2dd98276cb4370fc7fee7ba7cb2967b2c8406",
-          "core": "c2",
-          "interpretation": "家から仕事場までの道のり",
+          "core": "c1",
+          "interpretation": "繰り返し通う家と職場の間の距離",
           "gloss": "通勤距離",
           "status": "verified"
         },
         {
           "key": "extra/commute between",
           "fingerprint": "0e167c9941aefd7b09270d5f9e438bd908067d02e0fe3dacfe4e2f561465483b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "決まった二地点を行き来する",
           "gloss": "通勤で往復する",
           "status": "verified"

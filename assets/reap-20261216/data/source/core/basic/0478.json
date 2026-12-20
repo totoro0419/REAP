@@ -246,21 +246,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "体を横たえる所",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 bedd",
-                "meaning": "寝床・苗床"
-              }
-            ],
-            "meaning": "寝床・苗床"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "下に広がる土台",
+          "image": "下に敷いて支える面",
           "origin": {
             "parts": [
               {
@@ -318,7 +304,7 @@
           "key": "mw/1/noun/1a/1",
           "fingerprint": "f55fa2a66c3c0411937ffb25eab4820e1b5ded34022e2bfb86f589e8c18ae1a4",
           "core": "c1",
-          "interpretation": "寝るための家具に腰掛ける",
+          "interpretation": "体を横たえて支える家具",
           "gloss": "ベッド",
           "status": "verified"
         },
@@ -381,7 +367,7 @@
         {
           "key": "mw/1/noun/2a/1",
           "fingerprint": "7e022e69669e9f50ed63d1be07b4d4c8b31296b61c2ccad2ae68a5fdc1ed68ea",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "植物の根を受け止める土の区画",
           "gloss": "畝",
           "status": "verified"
@@ -389,15 +375,15 @@
         {
           "key": "mw/1/noun/2a.also/1",
           "fingerprint": "735d0e7682211948904fb3789d06f14e2bbfe95811a3cbe7af39ff6d52187230",
-          "core": "c2",
-          "interpretation": "花をまとめて育てる区画",
+          "core": "c1",
+          "interpretation": "花の根を受け止める土の区画",
           "gloss": "花壇",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/2b/1",
           "fingerprint": "db1c8974aa52ff74a0167ee9fd5a76c0aa63a470f535c105762cdb57a4b2d940",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "川の水の下に広がる地面",
           "gloss": "川底",
           "status": "verified"
@@ -405,15 +391,15 @@
         {
           "key": "mw/1/noun/2b.especially/1",
           "fingerprint": "db55cdcd33aa0c8c309466578f4871ba8de3c1276fa79f33ebc3b490f52a5258",
-          "core": "c2",
-          "interpretation": "海底にまとまって生える一帯",
+          "core": "c1",
+          "interpretation": "藻の根元を支える海底の一帯",
           "gloss": "藻場",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/3/1",
           "fingerprint": "5191f143aa8b21bc31490053169d66f1b3c1e8aa2655a47a17baf79a297dc65b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "上の構造を支える材料の層",
           "gloss": "路盤",
           "status": "verified"
@@ -421,7 +407,7 @@
         {
           "key": "mw/1/noun/4/1",
           "fingerprint": "364d6bf0de4a2d2174746d53fcbe02cf0b3d757c7fc52edbe235711f16b188c8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "地中に横たわる物質の層",
           "gloss": "炭層",
           "status": "verified"
@@ -429,7 +415,7 @@
         {
           "key": "mw/1/noun/5a/1",
           "fingerprint": "dbc08c55f165b21d76218e3896bd85a18e75b25cf50ee3b772c904e74334f1ff",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "物を据えるため下に敷く層",
           "gloss": "下地",
           "status": "verified"
@@ -437,7 +423,7 @@
         {
           "key": "mw/1/noun/6/1",
           "fingerprint": "2aa8a4bde5d61d08457e6921b06803ce35d9c25bbbd062d0e1f558ba29c13b56",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "料理の下に広げて敷いたもの",
           "gloss": "敷き詰めたご飯",
           "status": "verified"
@@ -445,7 +431,7 @@
         {
           "key": "mw/1/noun/7/1",
           "fingerprint": "7a8b22c8420aea95b880a70d6b1198a37ab83a223900b5ca01b3b4edaa162982",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "荷物を下から支える平らな部分",
           "gloss": "荷台",
           "status": "verified"
@@ -453,7 +439,7 @@
         {
           "key": "mw/1/noun/8a/1",
           "fingerprint": "3219c9cc2196cb7073a5eb5e5bc91b67d6119bfd4eb0e44130fc5a671a4fadc8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "歌声を下から支える伴奏",
           "gloss": "伴奏",
           "status": "verified"
@@ -461,8 +447,8 @@
         {
           "key": "mw/1/noun/8b/1",
           "fingerprint": "2f02a289a71b40f8ce5994ac04c6bfd49feb1dcb960ccb8095f645937a80bc4b",
-          "core": "c2",
-          "interpretation": "語りの背後に薄く流す音",
+          "core": "c1",
+          "interpretation": "語りを下で支えるように流す音",
           "gloss": "背景音楽",
           "status": "verified"
         },
@@ -485,7 +471,7 @@
         {
           "key": "mw/2/vi/2/1",
           "fingerprint": "a46915cb7078e95db5f150927de63d2b71321ccaf52257b8a7105414ba3b3a27",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "積もって平らな層を作る",
           "gloss": "層をなして堆積する",
           "status": "verified"
@@ -493,7 +479,7 @@
         {
           "key": "mw/2/vi/3/1",
           "fingerprint": "04e90dc183ba21d165883344c4d40486017e151eb10515fe3d46b03822cd6e02",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "下地にぴったりと収まる",
           "gloss": "密着する",
           "status": "verified"
@@ -517,7 +503,7 @@
         {
           "key": "mw/2/vt/2a/1",
           "fingerprint": "00e6361415623e66205514e4a3006d84cdc93e98d5bf9aab11840de61c3b9e78",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "固い土台に埋めて固定する",
           "gloss": "埋め込む",
           "status": "verified"
@@ -525,15 +511,15 @@
         {
           "key": "mw/2/vt/2b/1",
           "fingerprint": "6067d4b570420ce128034da54aa223fa5c78a111b860212430a827acb998cd1a",
-          "core": "c2",
-          "interpretation": "苗を育てる場所に移す",
+          "core": "c1",
+          "interpretation": "苗を根づかせる土の上に移す",
           "gloss": "植え出す",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/2c/1",
           "fingerprint": "2a119e62dcbc2218a546b1a4ad52e2e865392909f6407416f176e0bc8c7ea75a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "歴史を支えにして深く根づく",
           "gloss": "根ざしている",
           "status": "verified"
@@ -541,7 +527,7 @@
         {
           "key": "mw/2/vt/3a/1",
           "fingerprint": "e6dca971a6bf29b41ae302f675486de5d7b8963b59bdd916e950f608ebc0def6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "土台の上に安定させて並べる",
           "gloss": "据える",
           "status": "verified"
@@ -566,7 +552,7 @@
           "key": "mw/3/abbreviation/—/1",
           "fingerprint": "c8dc169c1f1ca0b15aaaf995de0171abdf248921379358090fad60dcb4aadaad",
           "core": "c3",
-          "interpretation": "教育分野で授与される学位",
+          "interpretation": "教育学士の英語名を縮めた表記",
           "gloss": "教育学士",
           "status": "verified"
         },
@@ -639,7 +625,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "勢いよく当たる",
+          "image": "的にぶつかる",
           "origin": {
             "parts": [
               {
@@ -649,21 +635,7 @@
             ],
             "meaning": "出くわす・打つ"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "狙いに届く",
-          "origin": {
-            "parts": [
-              {
-                "form": "古ノルド語 hitta",
-                "meaning": "出くわす・打つ"
-              }
-            ],
-            "meaning": "出くわす・打つ"
-          },
-          "bridge": ""
+          "bridge": "当たる瞬間の強さに注目すれば衝撃に、当たった先に注目すれば到達や成功につながる。"
         }
       ],
       "examples": [
@@ -703,7 +675,7 @@
           "key": "mw/1/vt/2b/1",
           "fingerprint": "4a8edc18f5c3ececb4fb94788286207eeda56298e0385e7c47278cbf693966f9",
           "core": "c1",
-          "interpretation": "打つ動きで一打を放つ",
+          "interpretation": "球に当てて一打を放つ",
           "gloss": "打つ",
           "status": "verified"
         },
@@ -711,7 +683,7 @@
           "key": "mw/1/vt/2c/1",
           "fingerprint": "135df304815213185efd980855710c4df593a705c65c93649ccca91f54403f3c",
           "core": "c1",
-          "interpretation": "急いで操作部に力を加える",
+          "interpretation": "足を勢いよく踏み当てる",
           "gloss": "踏む",
           "status": "verified"
         },
@@ -727,7 +699,7 @@
           "key": "mw/1/vt/4/1",
           "fingerprint": "cfb97f508e5742e516e4386fa442300b7ae73560fa35dbb4f7a26c0b27edb6cd",
           "core": "c1",
-          "interpretation": "相手に金の工面を持ちかける",
+          "interpretation": "相手に金の無心をぶつける",
           "gloss": "金をせびる",
           "status": "verified"
         },
@@ -742,7 +714,7 @@
         {
           "key": "mw/1/vt/6a/1",
           "fingerprint": "46dc098587df6eaf4c8a70137d5a6b4bc347b372033bc104a582cd35c5ae9091",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "好みの中心にぴたりと合う",
           "gloss": "好みに合う",
           "status": "verified"
@@ -750,7 +722,7 @@
         {
           "key": "mw/1/vt/6b/1",
           "fingerprint": "78bb87287db9c0b55f402931237d5b540ccfd5375a9f4bcf56fb6330f43abd2d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "上がった数値が目盛りに届く",
           "gloss": "達する",
           "status": "verified"
@@ -758,8 +730,8 @@
         {
           "key": "mw/1/vt/6c/1",
           "fingerprint": "a92b60448ec4f348fbcedd82c5c4121b5eb3ae5394b3ed2f804ad5b8dffc84dc",
-          "core": "c2",
-          "interpretation": "商品が市場に出て買えるようになる",
+          "core": "c1",
+          "interpretation": "商品が市場に届いて出回る",
           "gloss": "発売される",
           "status": "verified"
         },
@@ -774,7 +746,7 @@
         {
           "key": "mw/1/vt/6e/1",
           "fingerprint": "037ccf2857b1f9144af7e1e270776e1b785ec99d0894aa1e418d6250f90da963",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "場に合った調子を選び当てる",
           "gloss": "ぴったりの調子を出す",
           "status": "verified"
@@ -782,7 +754,7 @@
         {
           "key": "mw/1/vt/6f/1",
           "fingerprint": "e8c225c998fe785adaa7953ab11b6d0109f2f0d60e7d97662c400011441cede2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "ねらった場所に届く",
           "gloss": "命中する",
           "status": "verified"
@@ -790,7 +762,7 @@
         {
           "key": "mw/1/vt/6g/1",
           "fingerprint": "b783447ea290cc1a911e49a28dcb2d18857cf654f118d29ea7c011494b8f3ca1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "打撃の結果が一定の率に達する",
           "gloss": "打率を記録する",
           "status": "verified"
@@ -854,7 +826,7 @@
         {
           "key": "mw/1/vi/3/1",
           "fingerprint": "adf2c0eb41584a8a946398a50c936c6688a1b9810e9181db0b81652fe186414c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "探していた答えにふと行き当たる",
           "gloss": "思いつく",
           "status": "verified"
@@ -870,7 +842,7 @@
         {
           "key": "mw/2/noun/2a/1",
           "fingerprint": "eaef0d287ce6d141c4fdca1325ea0514b7d9ad83c3e08ff3bea2678968ea6be5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "偶然にうまく行き当たったこと",
           "gloss": "幸運な掘り出し物",
           "status": "verified"
@@ -878,7 +850,7 @@
         {
           "key": "mw/2/noun/2b/1",
           "fingerprint": "f4687e6a91a56621de65ad4392b3db18ce5faf2c4de727a5d71aaaaff09683af",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "人の好みに当たり支持を集める",
           "gloss": "大人気",
           "status": "verified"
@@ -894,7 +866,7 @@
         {
           "key": "mw/2/noun/4/1",
           "fingerprint": "6d3102f8c0e4bee4b1706d1831c5c1e76a8aa772390e52ebdd3c16788cb067bb",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "打球が守備を抜けて出塁できる",
           "gloss": "安打",
           "status": "verified"
@@ -926,8 +898,8 @@
         {
           "key": "mw/2/noun/8/1",
           "fingerprint": "934f1e05fe354894d637f3d9a029082a45bf50fdc4036251cad95fd2727430a6",
-          "core": "c2",
-          "interpretation": "条件に合う情報が見つかった件数",
+          "core": "c1",
+          "interpretation": "検索条件に当てはまった数",
           "gloss": "該当件数",
           "status": "verified"
         },
@@ -942,7 +914,7 @@
         {
           "key": "extra/hit it off",
           "fingerprint": "9cbe33d4f8b03cf06771be7a53498af11edcdb32c4156149917103441a4e87ff",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "互いの調子がすぐに合う",
           "gloss": "意気投合する",
           "status": "verified"
@@ -951,7 +923,7 @@
           "key": "extra/hit on someone",
           "fingerprint": "d2d63b83a179875c9b6a882f03ffdb042b965080da1cfde23d4174269dbbf086",
           "core": "c1",
-          "interpretation": "恋愛の相手として近づく",
+          "interpretation": "気になる相手に直接働きかける",
           "gloss": "口説く",
           "status": "verified"
         },
@@ -966,7 +938,7 @@
         {
           "key": "extra/hit the nail on the head",
           "fingerprint": "3dab18f19bf6efb38f20a43328561e4da504956bec6b61623bc9c6bddca9c499",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "釘の頭を打つように核心を突く",
           "gloss": "図星だ",
           "status": "verified"
@@ -974,7 +946,7 @@
         {
           "key": "extra/hit the spot",
           "fingerprint": "e388f842f2482af50a0219a5fd9419d59979383fbc24bf22538ead63fa8ed932",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "その時の欲求にちょうど合う",
           "gloss": "たまらなくいい",
           "status": "verified"

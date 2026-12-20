@@ -369,7 +369,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "高い所から低い所へ",
+          "image": "上から下へおりる",
           "origin": {
             "parts": [
               {
@@ -381,23 +381,10 @@
                 "meaning": "丘（dūnの与格）"
               }
             ],
-            "meaning": "丘から下へ"
+            "meaning": "丘から下へ",
+            "detail": "古英語 of dūne（丘から下へ）。"
           },
-          "bridge": "位置の低下は量や勢いの低下にも、道を下る動きは時間の進行にも広がる。"
-        },
-        {
-          "id": "c2",
-          "image": "決まった所に収める",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 of dūne",
-                "meaning": "丘から下へ"
-              }
-            ],
-            "meaning": "下の位置へ"
-          },
-          "bridge": "物を下ろして置く感覚から、記録や結果が定まった状態へ。"
+          "bridge": "物を下ろせば位置が定まり、道を下れば先へ進む。口語の賛同は相手の側に腰を下ろす感覚で捉える。"
         },
         {
           "id": "c3",
@@ -440,20 +427,6 @@
             "meaning": "この症候群を記述した医師の姓"
           },
           "bridge": ""
-        },
-        {
-          "id": "c6",
-          "image": "仲間として受け入れる",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 of dūne",
-                "meaning": "丘から下へ"
-              }
-            ],
-            "meaning": "下へ"
-          },
-          "bridge": "好意や賛同を示す口語用法は上下の方向と分けて捉える。"
         }
       ],
       "examples": [
@@ -484,16 +457,16 @@
         {
           "key": "mw/1/adverb/1b/1",
           "fingerprint": "3e30cc4fe59326c9036ab08a66aea66afba921f79220aa906cc9f32fe3a8c430",
-          "core": "c2",
-          "interpretation": "代金の一部を先に納める",
+          "core": "c1",
+          "interpretation": "代金の一部をまず差し出しておく",
           "gloss": "頭金として",
           "status": "verified"
         },
         {
           "key": "mw/1/adverb/1c/1",
           "fingerprint": "f80203b8d291dc30744a876921d774e001ef60ba70bfdea987f74544d44a5ca2",
-          "core": "c2",
-          "interpretation": "文字を紙に残して固定する",
+          "core": "c1",
+          "interpretation": "言葉を紙の上に落とす",
           "gloss": "書き留める",
           "status": "verified"
         },
@@ -581,7 +554,7 @@
           "key": "mw/1/adverb/9/1",
           "fingerprint": "a6e37d4f4fbb903c55e0df53b28da82db2d883f44ec3cbb117050661debc1570",
           "core": "c1",
-          "interpretation": "票で案を退ける",
+          "interpretation": "票の力で案を退ける",
           "gloss": "否決する",
           "status": "verified"
         },
@@ -732,39 +705,39 @@
         {
           "key": "mw/4/adjective/3/1",
           "fingerprint": "276397989f8dfa24e57bdbb4ed3323cf1903e3437e8f9e1d23b7c811d841b716",
-          "core": "c2",
-          "interpretation": "済んだ分を数に入れる",
+          "core": "c1",
+          "interpretation": "済んだ分を一つずつ消し込む",
           "gloss": "終わって",
           "status": "verified"
         },
         {
           "key": "mw/4/adjective/4/1",
           "fingerprint": "214dca37fa5e5dd4433a659109b0ef7c0a6093375a7b92b8e2a3eff2ba4a4e2f",
-          "core": "c2",
-          "interpretation": "動作が確実に身についた",
+          "core": "c1",
+          "interpretation": "動作が体にしっかり定着する",
           "gloss": "完璧に覚えて",
           "status": "verified"
         },
         {
           "key": "mw/4/adjective/5a/1",
           "fingerprint": "20112479c33e60e1aa1123b515ca2fa993c0b77fb37039d1323d6128f7d1b515",
-          "core": "c6",
-          "interpretation": "仲間から好意的に評価される",
+          "core": "c1",
+          "interpretation": "仲間の側で一目置かれる",
           "gloss": "かっこいい",
           "status": "verified"
         },
         {
           "key": "mw/4/adjective/5b/1",
           "fingerprint": "0bb4ab7d738380c086e4e2a8a2738f9aa1a9cbdab3ff7baf989a9bd44595e12b",
-          "core": "c6",
-          "interpretation": "提案に乗る気持ちがある",
+          "core": "c1",
+          "interpretation": "相手の側に腰を落ち着ける気がある",
           "gloss": "賛成で",
           "status": "verified"
         },
         {
           "key": "mw/4/adjective/6/1",
           "fingerprint": "5f97e00fb035de9a7447a947544dcf97b52473f5cde52c36ff61ba5e412b5f2c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "名簿に担当を記してある",
           "gloss": "登録して",
           "status": "verified"
@@ -797,7 +770,7 @@
           "key": "mw/5/noun/4/1",
           "fingerprint": "580b89b1d394795dead8ab26941dc87bf20457593a6510ad7078b4c0dd1d680f",
           "core": "c1",
-          "interpretation": "相手を悪く見る気持ちがある",
+          "interpretation": "相手を低く見て嫌う",
           "gloss": "反感を抱く",
           "status": "verified"
         },
@@ -916,7 +889,7 @@
         {
           "key": "extra/set down",
           "fingerprint": "54782c5ac7bfbbcaa46e2d9cf8ebf1cdc3f1ed857f2822362bdf592db55f2c4c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "文章にして内容を固定する",
           "gloss": "明記する",
           "status": "verified"
@@ -948,8 +921,8 @@
         {
           "key": "extra/track down",
           "fingerprint": "cc6d81614f270e06657c77e5df146f8b07bdd91cb06ffc5524c5c2387db2f93f",
-          "core": "c2",
-          "interpretation": "手がかりを追って所在を突き止める",
+          "core": "c1",
+          "interpretation": "手がかりをたどって所在に行き着く",
           "gloss": "探し当てる",
           "status": "verified"
         },

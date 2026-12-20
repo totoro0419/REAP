@@ -111,7 +111,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "人が泊まる宿",
+          "image": "旅人が泊まる宿",
           "origin": {
             "parts": [
               {
@@ -121,21 +121,7 @@
             ],
             "meaning": "宿泊所"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "Ｈを伝える合図",
-          "origin": {
-            "parts": [
-              {
-                "form": "古フランス語 hostel",
-                "meaning": "宿泊所"
-              }
-            ],
-            "meaning": "宿泊所"
-          },
-          "bridge": ""
+          "bridge": "通信では宿の意味を離れ、Hotelという語の頭文字でＨを伝える。"
         }
       ],
       "examples": [
@@ -150,8 +136,8 @@
         {
           "key": "mw/2/communications code word/—/1",
           "fingerprint": "73036da7ac698c65e54bfc22914f98426982fd0215e82a9cc5895899cbba362e",
-          "core": "c2",
-          "interpretation": "語頭の音で文字を聞き分ける",
+          "core": "c1",
+          "interpretation": "宿を表す語の頭文字を伝える",
           "gloss": "Ｈ",
           "status": "verified"
         },
@@ -192,7 +178,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "先の太い棒",
+          "image": "ぎゅっと集まった塊",
           "origin": {
             "parts": [
               {
@@ -200,37 +186,10 @@
                 "meaning": "こん棒"
               }
             ],
-            "meaning": "こん棒"
+            "meaning": "こん棒",
+            "detail": "club（かたまりにする、こん棒）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "一つに集まる",
-          "origin": {
-            "parts": [
-              {
-                "form": "club",
-                "meaning": "かたまりにする"
-              }
-            ],
-            "meaning": "かたまりにする"
-          },
-          "bridge": "こん棒の頭のような塊から、人の集まりへ。"
-        },
-        {
-          "id": "c3",
-          "image": "トランプのクラブ",
-          "origin": {
-            "parts": [
-              {
-                "form": "club",
-                "meaning": "こん棒"
-              }
-            ],
-            "meaning": "札の組の名"
-          },
-          "bridge": ""
+          "bridge": "先に重みの集まる棒と、目的を同じくする人の集まりを重ねる。札のクラブも名は棒に対応するが、絵柄は三つ葉。"
         }
       ],
       "examples": [
@@ -261,23 +220,23 @@
         {
           "key": "mw/1/noun/2a/1",
           "fingerprint": "a997817118ce1e8338ac628ed6a934a4f24f3febfecde24d7db5451a913f09ea",
-          "core": "c3",
-          "interpretation": "三つ葉の印を持つ一枚",
+          "core": "c1",
+          "interpretation": "棒の名で呼ぶ三つ葉の札",
           "gloss": "クラブの札",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/2b/1",
           "fingerprint": "0f18e7177a2df466c33b57efa38a482ede1f93bbd39ace5470fabd8db5d471f7",
-          "core": "c3",
-          "interpretation": "同じ印でまとめた札の組",
+          "core": "c1",
+          "interpretation": "三つ葉の印をひとまとめにした組",
           "gloss": "クラブ",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/3a/1",
           "fingerprint": "2c6b7940f96b3149289203c87db4e5805879c2571120f76b74af8adbdf61ef37",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "趣味を共にする人々の集まり",
           "gloss": "クラブ",
           "status": "verified"
@@ -285,7 +244,7 @@
         {
           "key": "mw/1/noun/3a.also/1",
           "fingerprint": "78be26f48b78ed203b99d6a058993b395152c22965d50e5600718d64bff61973",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "同じ実績を持つ限られた仲間",
           "gloss": "仲間入り",
           "status": "verified"
@@ -293,7 +252,7 @@
         {
           "key": "mw/1/noun/3b/1",
           "fingerprint": "dac57e30da7cf3e3feef0e14212caa731f7b08a442e34af10a246ce9b6658f63",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "会員が集まり利用する施設",
           "gloss": "クラブハウス",
           "status": "verified"
@@ -301,7 +260,7 @@
         {
           "key": "mw/1/noun/3c/1",
           "fingerprint": "96b27fe6d63fa2d962a7b106aa1456b786e40ff442230f512fa2f6e913a4db39",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "会員に定期的に本を届ける仕組み",
           "gloss": "会員制の読書会",
           "status": "verified"
@@ -309,7 +268,7 @@
         {
           "key": "mw/1/noun/3d/1",
           "fingerprint": "005ef144e24a1e90356ae49ef48cf790f682bdc92d738ec8ace7ee32b4038b86",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "音楽を楽しみに人が集まる店",
           "gloss": "ライブクラブ",
           "status": "verified"
@@ -317,7 +276,7 @@
         {
           "key": "mw/1/noun/3e/1",
           "fingerprint": "a6cc8c9d81351a726e3e745781b0c70a5e6932981f695fd69760cccde8f442c6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "選手を集め運営する競技団体",
           "gloss": "クラブチーム",
           "status": "verified"
@@ -325,8 +284,8 @@
         {
           "key": "mw/1/noun/4/1",
           "fingerprint": "3f53f0e041cf442c25a595f2588f06ff1256e2202cb8649fbb5bf1b933390188",
-          "core": "c2",
-          "interpretation": "料理名の後半を省いた呼び方",
+          "core": "c1",
+          "interpretation": "クラブサンドの名を前半だけで呼ぶ",
           "gloss": "クラブサンド",
           "status": "verified"
         },
@@ -341,7 +300,7 @@
         {
           "key": "mw/2/vt/1b/1",
           "fingerprint": "f95de9ce4d1c4fcbdc0c638ff68f44cc8dc331ec9ec5af5980d7ba31a962502f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "ばらばらの髪を一か所で束ねる",
           "gloss": "まとめる",
           "status": "verified"
@@ -349,7 +308,7 @@
         {
           "key": "mw/2/vt/2a/1",
           "fingerprint": "1dc086bc42805360ab3ab42862e7f269e299e68e3ef28388651ca4ba39330694",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "別々の団体を一つに合わせる",
           "gloss": "統合する",
           "status": "verified"
@@ -357,7 +316,7 @@
         {
           "key": "mw/2/vt/2b/1",
           "fingerprint": "60444d636c87ed7ce6bbe0bdfd1bca66be4735583fc4553335307a239ff4e9f0",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "各自の持ち分を一緒にする",
           "gloss": "出し合う",
           "status": "verified"
@@ -365,7 +324,7 @@
         {
           "key": "mw/2/vi/1/1",
           "fingerprint": "5176f39897c53983f8927f66818f7809e0c30dc7f0c8a709450ee7a978ea65fa",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "目的を共有して力を合わせる",
           "gloss": "手を組む",
           "status": "verified"
@@ -373,7 +332,7 @@
         {
           "key": "mw/2/vi/2/1",
           "fingerprint": "3186cefeb9c087efe190908efba536265c8852eda2bc6dc40b2489083f438f47",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "必要なお金をみんなで集める",
           "gloss": "お金を出し合う",
           "status": "verified"
@@ -381,7 +340,7 @@
         {
           "key": "mw/2/vi/3/1",
           "fingerprint": "47845b96dc791a518be571f68761eb872e58678c5d718f14b98df34dbc5d438d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "音楽や踊りを楽しむ店へ出かける",
           "gloss": "クラブに遊びに行く",
           "status": "verified"
@@ -389,7 +348,7 @@
         {
           "key": "extra/join the club（同じ境遇）",
           "fingerprint": "37f1e3df075cfab49dd92afa6abdadc4b1d5971c0e4be9e97dabed5b4b0d8f65",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "同じ悩みを持つ仲間だと伝える",
           "gloss": "こっちも同じだ",
           "status": "verified"
@@ -397,7 +356,7 @@
         {
           "key": "extra/belong to a club",
           "fingerprint": "879ad629c295620fe47dc1f69bb0972a00ac6400184457e5bb8ed20827c225f8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "学校で活動を共にする集団",
           "gloss": "部",
           "status": "verified"
@@ -693,7 +652,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "学問を修めた人",
+          "image": "専門知識を身につけた人",
           "origin": {
             "parts": [
               {
@@ -707,25 +666,7 @@
             ],
             "meaning": "教える人"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "専門の手で直す",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 docēre",
-                "meaning": "教える"
-              },
-              {
-                "form": "-tor",
-                "meaning": "人"
-              }
-            ],
-            "meaning": "教える人"
-          },
-          "bridge": "医師が治療することから、物や情報に手を加える用法へ。"
+          "bridge": "学識を持つ博士や医師。医師の手当てに重ねて、物に手を加えることや記録の改ざんにも使う。"
         }
       ],
       "examples": [
@@ -780,15 +721,15 @@
         {
           "key": "mw/1/noun/4/1",
           "fingerprint": "5fe4fd7c2cd9d11a3dd597766847fb77b594b2eee0f682b7146f89bf0fd049cc",
-          "core": "c2",
-          "interpretation": "脚本の弱い所を見つけ直す人",
+          "core": "c1",
+          "interpretation": "脚本の弱点に手を入れる専門家",
           "gloss": "脚本の修正役",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/1a/1",
           "fingerprint": "f7b7d45f32876512c97948ef518b1d3136462bb23f64c09e28fba7c7b9920f2b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "病気の動物に手当てをする",
           "gloss": "看病する",
           "status": "verified"
@@ -796,7 +737,7 @@
         {
           "key": "mw/2/vt/1b/1",
           "fingerprint": "678892de49642ba53e7d31ecfeefe0b926194cefc299e39748591d7601b0a123",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "故障を治すように手を加える",
           "gloss": "修理する",
           "status": "verified"
@@ -804,15 +745,15 @@
         {
           "key": "mw/2/vt/2a/1",
           "fingerprint": "f83e0af12a212b0f8e84a1687ca00997799c098a9451fdb14ab92323ac524b81",
-          "core": "c2",
-          "interpretation": "足りない味を加えてよくする",
+          "core": "c1",
+          "interpretation": "手当てするように味を補う",
           "gloss": "ひと工夫する",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/2b/1",
           "fingerprint": "b5336d047dc3c82167cf00e185621bb44a2c42abb54834388190201be274c8b7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "事実と違って見えるよう手を加える",
           "gloss": "改ざんする",
           "status": "verified"
@@ -820,7 +761,7 @@
         {
           "key": "mw/2/vi/1/1",
           "fingerprint": "d9009041f83ed89fae89738974d9c18f23030f7dcc1d224a9055f1a040ddc236",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "医師として人を治療する",
           "gloss": "診療する",
           "status": "verified"

@@ -194,7 +194,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "吟味して判断する",
+          "image": "分かれ目を見定める",
           "origin": {
             "parts": [
               {
@@ -206,23 +206,10 @@
                 "meaning": "〜に関する"
               }
             ],
-            "meaning": "批評や判断に関わる"
+            "meaning": "批評や判断に関わる",
+            "detail": "ギリシャ語 krinein（分ける、決める）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "結果を分ける境目",
-          "origin": {
-            "parts": [
-              {
-                "form": "ギリシャ語 krinein",
-                "meaning": "分ける、決める"
-              }
-            ],
-            "meaning": "成り行きを決する"
-          },
-          "bridge": "医学で病状の先行きを決める局面に使った。"
+          "bridge": "人が良し悪しを見分けるのが批評。物事の側では結果が決まる境目を指し、医学では病状の先行きが決まる局面に使った。"
         }
       ],
       "examples": [
@@ -254,7 +241,7 @@
           "key": "mw/1/adjective/1d/1",
           "fingerprint": "707a820304633d40d348b58cb5938e49d801548e3b2b695479e53341428af391",
           "core": "c1",
-          "interpretation": "うのみにせず根拠を確かめる",
+          "interpretation": "根拠を確かめて正否を見分ける",
           "gloss": "吟味する",
           "status": "verified"
         },
@@ -269,7 +256,7 @@
         {
           "key": "mw/1/adjective/2a/1",
           "fingerprint": "a8af811c9bf1ae2c6498c58523abade8343cad86a619a51ab53fee7c0ad225a1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "交渉の行方が決まる分かれ目",
           "gloss": "重大な",
           "status": "verified"
@@ -277,7 +264,7 @@
         {
           "key": "mw/1/adjective/2a(1)/1",
           "fingerprint": "67c6da74acc0aef75db0ef5f46ca89d28a711e1295c39769f6eb9fa746f20074",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "命が助かるかどうかの瀬戸際",
           "gloss": "危篤の",
           "status": "verified"
@@ -285,7 +272,7 @@
         {
           "key": "mw/1/adjective/2a(2)/1",
           "fingerprint": "5a01c1c209fb4464659fa142835749608cef7f09df111ee9a0d406abf074aca5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "回復と悪化の分かれ目",
           "gloss": "峠となる",
           "status": "verified"
@@ -293,7 +280,7 @@
         {
           "key": "mw/1/adjective/2a(3)/1",
           "fingerprint": "5b52aba337032d34d55ee8d22d825aec03efb19930d5e217d780d04bc373b2e1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "超えると全反射に変わる角度",
           "gloss": "臨界の",
           "status": "verified"
@@ -301,7 +288,7 @@
         {
           "key": "mw/1/adjective/2b/1",
           "fingerprint": "b85865cb5de257f72847f99ca61d5fae162480d6fed2a6eff64d845889d591a9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "川に出られるかが生死を分ける",
           "gloss": "不可欠な",
           "status": "verified"
@@ -309,15 +296,15 @@
         {
           "key": "mw/1/adjective/2c/1",
           "fingerprint": "1566c911d55d37c447e129e022a66cab1e40b5cad3c644b12cfbe03560ceb33a",
-          "core": "c2",
-          "interpretation": "不足が病院の機能を脅かす",
+          "core": "c1",
+          "interpretation": "不足が病院の存続を左右する",
           "gloss": "深刻な",
           "status": "verified"
         },
         {
           "key": "mw/1/adjective/2d/1",
           "fingerprint": "f0fe03fe56f8c72271cb1db968379665c1bb561ad373625ac8610b823fa1bdbe",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "勝敗の分かれ目となる",
           "gloss": "決定的な",
           "status": "verified"
@@ -325,7 +312,7 @@
         {
           "key": "mw/1/adjective/3b/1",
           "fingerprint": "c11ecc322d6f6b2dfa4ddbf5747184a18ab06aaa45a91eb7c3bf9d6408f09d46",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "連鎖反応が自ら続く境目に達する",
           "gloss": "臨界に達した",
           "status": "verified"
@@ -341,7 +328,7 @@
         {
           "key": "extra/critical mass",
           "fingerprint": "49fe03d43c915cc1ac4d3fa037c53d2c42e400247da5e3c3bc0ef16aa5713cc9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "活動が続けられる人数の境目",
           "gloss": "活動が成り立つだけの人数",
           "status": "verified"

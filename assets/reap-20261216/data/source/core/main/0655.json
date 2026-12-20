@@ -256,7 +256,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "熱や光を放ちながら消耗する",
+          "image": "火のように熱を帯びる",
           "origin": {
             "parts": [
               {
@@ -264,23 +264,10 @@
                 "meaning": "燃える・火をつける"
               }
             ],
-            "meaning": "火が燃える・燃やす"
+            "meaning": "火が燃える・燃やす",
+            "detail": "中英語 brennen（燃える・情熱に燃える）。"
           },
-          "bridge": "熱や光を出し、燃料を使う。"
-        },
-        {
-          "id": "c2",
-          "image": "焼けるような熱や痛みを受ける",
-          "origin": {
-            "parts": [
-              {
-                "form": "中英語 brennen",
-                "meaning": "燃える・情熱に燃える"
-              }
-            ],
-            "meaning": "火に焼かれるほど熱くなる"
-          },
-          "bridge": "熱さを感情に、痛みを苦い経験に重ねる。"
+          "bridge": "火は熱や光を出しながら燃料を使う。熱さを感情の高まりに、焼ける痛みを苦い経験に重ねる。"
         },
         {
           "id": "c3",
@@ -342,14 +329,14 @@
           "key": "mw/1/vi/1e/1",
           "fingerprint": "761cefa043523b38f4b22679ad6ebbaa64239b2676b558f443b890807642f756",
           "core": "c1",
-          "interpretation": "使い捨てられるほど余りがある",
+          "interpretation": "燃やしても惜しくないほど余る",
           "gloss": "時間があり余る",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/2a/1",
           "fingerprint": "99bff903541fa8a3c7ac58c5a9ad74018e798a3c2410b307e7e99029b562008e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "熱を帯びて火のように感じる",
           "gloss": "熱くなっていた",
           "status": "verified"
@@ -357,7 +344,7 @@
         {
           "key": "mw/1/vi/2b/1",
           "fingerprint": "a975c376983f0a6226cb2feacdf068c4b39ac877f7257f0393153e71ce46c39d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "熱に似た刺激で痛む",
           "gloss": "ひりひりした",
           "status": "verified"
@@ -365,15 +352,15 @@
         {
           "key": "mw/1/vi/2c(1)/1",
           "fingerprint": "186d1dfa91ba1e061c4b384718428f1889747158561dc41ac71177166b61a5dd",
-          "core": "c2",
-          "interpretation": "欲求が抑えられないほど高まる",
+          "core": "c1",
+          "interpretation": "心の中で欲求が燃え上がる",
           "gloss": "知りたくてたまらなかった",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/2c(2)/1",
           "fingerprint": "124cc1a9ad246b3d7f4e04e401b62a12a0dafc37b70b3007428553142b6a1057",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "怒りで心が熱くなる",
           "gloss": "怒りに燃えた",
           "status": "verified"
@@ -389,7 +376,7 @@
         {
           "key": "mw/1/vi/3b/1",
           "fingerprint": "37804f51dae878434e02b9298c8f655ab627fe1727daae9e4728e8a827fd2ad2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "電流による処刑を指す俗用",
           "gloss": "電気椅子で処刑される",
           "status": "verified"
@@ -397,7 +384,7 @@
         {
           "key": "mw/1/vi/4/1",
           "fingerprint": "76bf72b3b99c1f87efafd987c3b8837b027f2aa8335b3f94a20c479878fffbe3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "腐食で布が焼けたように破れる",
           "gloss": "焼くように穴をあけた",
           "status": "verified"
@@ -405,7 +392,7 @@
         {
           "key": "mw/1/vi/5/1",
           "fingerprint": "7375560257b393364fb30daf7a4ebee98a235a27845acc16a9247544212f37d3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "日光で皮膚に炎症が起こる",
           "gloss": "日焼けする",
           "status": "verified"
@@ -430,7 +417,7 @@
           "key": "mw/1/vt/1c/1",
           "fingerprint": "1556abd992570fbb0fb7f665b398e30782c7d17825e9a51e2e42ddaa17ce1873",
           "core": "c1",
-          "interpretation": "体を動かすエネルギーを使う",
+          "interpretation": "燃料のようにエネルギーを使う",
           "gloss": "消費する",
           "status": "verified"
         },
@@ -469,7 +456,7 @@
         {
           "key": "mw/1/vt/3a/1",
           "fingerprint": "4fc68aa6f0a60b53f6d5b1a9ea07d0beecfc070cf734fc40d8fb64daca921dad",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "熱で舌の表面を傷める",
           "gloss": "舌をやけどした",
           "status": "verified"
@@ -477,7 +464,7 @@
         {
           "key": "mw/1/vt/3b/1",
           "fingerprint": "65e8cefdf1289e9e3d59ff419216e322fa7c7e2c3b4686d6555cdcd8e2b445a0",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "火で焼く刑を受ける",
           "gloss": "火刑に処される",
           "status": "verified"
@@ -485,7 +472,7 @@
         {
           "key": "mw/1/vt/3c/1",
           "fingerprint": "50fb63b6b46e9fa43de00296c510d8e79b30f71548b865937d467198c69cf881",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "電流で処刑することを指す俗用",
           "gloss": "電気椅子で処刑する",
           "status": "verified"
@@ -493,7 +480,7 @@
         {
           "key": "mw/1/vt/4a/1",
           "fingerprint": "1c5b45c0bc9938a47eb8c89aa052884ff5eb7874c26336599b89512b0fd16cc6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "怒りが一気に燃え上がる",
           "gloss": "激しく腹が立つ",
           "status": "verified"
@@ -501,7 +488,7 @@
         {
           "key": "mw/1/vt/4b/1",
           "fingerprint": "2a157a9fff880944b7b66a69043d35599a05242d1a7e2185e23a2f2460d5a91a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "やけどのような手痛い損をする",
           "gloss": "痛い目に遭った",
           "status": "verified"
@@ -509,7 +496,7 @@
         {
           "key": "mw/1/vt/4c/1",
           "fingerprint": "61f4b0222675367612c15e7cbbc7150c82548099963752ee81bfca544dad98d9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "抜き去って相手に痛手を与える",
           "gloss": "守備を振り切った",
           "status": "verified"
@@ -517,7 +504,7 @@
         {
           "key": "mw/2/noun/1a/1",
           "fingerprint": "83324459e8d40eed08f8772794a90705ec3b1db10f67e041a76f1a40aa248e9e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "熱で皮膚が傷ついた所",
           "gloss": "やけど",
           "status": "verified"
@@ -525,7 +512,7 @@
         {
           "key": "mw/2/noun/1b/1",
           "fingerprint": "31dbb04033757961c455df7235c1a313c3f5cc095a3f5af5e4ca385da5845ead",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "熱で表面が変色した跡",
           "gloss": "焦げ跡",
           "status": "verified"
@@ -533,7 +520,7 @@
         {
           "key": "mw/2/noun/1c/1",
           "fingerprint": "83cc36a01bf67201ecffebb887b95f6f5acdb3376f73c1c842697dd052fb760c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "摩擦で皮膚が熱を持ち傷ついた所",
           "gloss": "擦り傷",
           "status": "verified"
@@ -541,7 +528,7 @@
         {
           "key": "mw/2/noun/1d/1",
           "fingerprint": "4708be437ac32de24bd41da43957c19b6611d5a7f57a474440c364a4f050fde6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "筋肉に走る熱い痛み",
           "gloss": "焼けるような痛み",
           "status": "verified"
@@ -557,15 +544,15 @@
         {
           "key": "mw/2/noun/3/1",
           "fingerprint": "1280aebfc4073ff5130e3b909fd57bf08c028ea8b196c5d3ee7948e69d35e9a4",
-          "core": "c2",
-          "interpretation": "内側でゆっくり強まる怒り",
+          "core": "c1",
+          "interpretation": "内側で怒りがじわじわ熱を帯びる",
           "gloss": "じわじわ腹が立った",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/4/1",
           "fingerprint": "94695aec24ca83cd407954943a0ef415790bb340e72dc734e31c6ef3c8b57429",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手に痛みを感じさせる一言",
           "gloss": "痛烈な切り返し",
           "status": "verified"

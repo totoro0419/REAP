@@ -441,7 +441,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "ぐるりと一巡する",
+          "image": "ぐるりと大きく回る",
           "origin": {
             "parts": [
               {
@@ -457,38 +457,25 @@
                 "meaning": "運動"
               }
             ],
-            "meaning": "回って戻ること"
+            "meaning": "回って戻ること",
+            "detail": "ラテン語 revolutio（回転）。"
           },
-          "bridge": "天体や車輪の運動から季節などの周期にも広げる。"
-        },
-        {
-          "id": "c2",
-          "image": "仕組みが根底からひっくり返る",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 revolutio",
-                "meaning": "回転"
-              }
-            ],
-            "meaning": "向きが大きく変わること"
-          },
-          "bridge": "大きな回転を社会の転換に重ねる。元に戻るとは限らない。"
+          "bridge": "天体や車輪は一周して元の位置に戻る。社会では大きく回って仕組みがひっくり返るところに注目し、元に戻るとは限らない。"
         }
       ],
       "examples": [
         {
           "key": "mw/1/noun/1a/1",
           "fingerprint": "33b95cebcbce3f36367ed6b79e2e22ddf134ad56ff5b2a76d859d2e29d4ea8ff",
-          "core": "c2",
-          "interpretation": "日々の暮らしが根本から変わる",
+          "core": "c1",
+          "interpretation": "暮らしの向きががらりと変わる",
           "gloss": "一変",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/1b/1",
           "fingerprint": "c67a4761fc438792ba8edc272ff13fcc586f4fea34e44076dbd3c39e17acdf08",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "それまでの統治の仕組みを覆す",
           "gloss": "革命",
           "status": "verified"
@@ -496,7 +483,7 @@
         {
           "key": "mw/1/noun/1c/1",
           "fingerprint": "90606c1c8ab8569e13bad9e2868d9090a1b1ecdfc9b8fea6182bdc51b024119c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "社会の仕組みを土台から変える",
           "gloss": "社会革命",
           "status": "verified"
@@ -504,15 +491,15 @@
         {
           "key": "mw/1/noun/1d/1",
           "fingerprint": "7aaaf547c68bb56bd0967af6338b9ff4833b6c06878988fa6118f49b520980f0",
-          "core": "c2",
-          "interpretation": "物の見方が根本から変わる",
+          "core": "c1",
+          "interpretation": "物の見方がひっくり返る",
           "gloss": "大転換",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/1e/1",
           "fingerprint": "de0d6cffee0f5b51ba67bb81bf131218f822c91664d47c982d89a6d233003914",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "技術が従来の習慣を一変させる",
           "gloss": "革命",
           "status": "verified"

@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "例外を取り出す",
+          "image": "そこだけ外して取り出す",
           "origin": {
             "parts": [
               {
@@ -24,23 +24,10 @@
                 "meaning": "外側に"
               }
             ],
-            "meaning": "外に、～を除いて"
+            "meaning": "外に、～を除いて",
+            "detail": "古英語 būtan（～以外は）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "予想と違う方へ転じる",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 būtan",
-                "meaning": "～以外は"
-              }
-            ],
-            "meaning": "～を除いて"
-          },
-          "bridge": "例外を持ち出すように、前の話から予想しなかった点を加える。"
+          "bridge": "全体から外せば例外、予想の筋から外れれば逆接。ほかをすべて除けば「それだけ」になる。"
         }
       ],
       "examples": [
@@ -56,7 +43,7 @@
           "key": "mw/1/conjunction/1b/1",
           "fingerprint": "98afeb1659775e9ba84999f1c7b289327a7f7408d2822ddbcf5b98b35398510f",
           "core": "c1",
-          "interpretation": "疑う余地を残さず内容を肯定する",
+          "interpretation": "疑いを退けて事実を強く示す",
           "gloss": "～なのは確かだ",
           "status": "verified"
         },
@@ -64,7 +51,7 @@
           "key": "mw/1/conjunction/1c/1",
           "fingerprint": "9d32f5b4b64efafd0526d54ea215911f92832f7bee5ecc0abd01895b3951e8f4",
           "core": "c1",
-          "interpretation": "思い出さない場合が一度もない",
+          "interpretation": "思い出さずに通る例外はない",
           "gloss": "～すれば必ず",
           "status": "verified"
         },
@@ -72,7 +59,7 @@
           "key": "mw/1/conjunction/1d/1",
           "fingerprint": "a347f2a72bb3cd4f2881625df444b3145223c2ce2bbe1ecbc7b4680abc29e5a7",
           "core": "c1",
-          "interpretation": "古い言い方で救いとなる条件を示す",
+          "interpretation": "例外として助かる条件を挙げる",
           "gloss": "～しない限り",
           "status": "verified"
         },
@@ -80,14 +67,14 @@
           "key": "mw/1/conjunction/1e/1",
           "fingerprint": "3910a8a6627e1b1f5c842e3cc52a2bf896f4bc2a8ebf04e78a8365c98da9faa5",
           "core": "c1",
-          "interpretation": "古い形で二つの出来事の間を置かない",
+          "interpretation": "間を置く余地を残さず次が起こる",
           "gloss": "～したとたん",
           "status": "verified"
         },
         {
           "key": "mw/1/conjunction/2a/1",
           "fingerprint": "253ffb44df467233e0a5ccd397751df71d4da33971216359b22432762c305d1f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "前の行動から期待する結果に反する",
           "gloss": "しかし",
           "status": "verified"
@@ -95,7 +82,7 @@
         {
           "key": "mw/1/conjunction/2b/1",
           "fingerprint": "88a3c3b1a005d40544096bde3b11944e6fe2ff141d077582e7d731f995ba5886",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一見両立しにくい特徴を添える",
           "gloss": "だが",
           "status": "verified"
@@ -120,7 +107,7 @@
           "key": "mw/2/preposition/1b/1",
           "fingerprint": "1b1220aafa6c6e00cf772684f80e245a5a7b2e608478c368b419bb557b5d2ec9",
           "core": "c1",
-          "interpretation": "見えるものを一つに限る",
+          "interpretation": "それ以外は見えないと絞る",
           "gloss": "～しかない",
           "status": "verified"
         },
@@ -136,15 +123,15 @@
           "key": "mw/3/adverb/3/1",
           "fingerprint": "18decc4bbcf472b10591ac6f9a6d5b740ea53e79d72b48cbcca215f31535aee3",
           "core": "c1",
-          "interpretation": "否定しきれない可能性を問いかける",
+          "interpretation": "その可能性も除けないと示す",
           "gloss": "ひょっとすると",
           "status": "verified"
         },
         {
           "key": "mw/3/adverb/4/1",
           "fingerprint": "3c020775f5f207c59990f8ae2aa446d5aadb0f70952f12ae041a9d53307adc00",
-          "core": "c2",
-          "interpretation": "後から加える条件を強く押し出す",
+          "core": "c1",
+          "interpretation": "速さだけを特に取り立てて強調する",
           "gloss": "それも実に",
           "status": "verified"
         },
@@ -176,7 +163,7 @@
           "key": "extra/cannot help but do",
           "fingerprint": "42dffe1e5dbed80ada2127544e428cc43c8d61d12a54b8d6ac0b4cbfcabdb25e",
           "core": "c1",
-          "interpretation": "ある反応を避ける手段がない",
+          "interpretation": "その反応以外に逃げ道がない",
           "gloss": "～せずにいられない",
           "status": "verified"
         },
@@ -200,7 +187,7 @@
           "key": "extra/all but ほとんど",
           "fingerprint": "2374c1ca3bad955469a4f772ddc71721d3cd2859d20fc1db4b8981029e5fc3a4",
           "core": "c1",
-          "interpretation": "あとわずかで完全にそうなる",
+          "interpretation": "わずかな例外を残しほぼ全部",
           "gloss": "ほとんど",
           "status": "verified"
         },
@@ -223,7 +210,7 @@
         {
           "key": "extra/but then",
           "fingerprint": "5b219e482fe547c6e862365ed364b84a3156c17faf519d4f8171882ae26fd8fb",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "前の評価を和らげる事情を添える",
           "gloss": "もっとも",
           "status": "verified"
@@ -231,7 +218,7 @@
         {
           "key": "extra/文頭の But",
           "fingerprint": "aa02c3622000fd861417a760ad10569c0eeae7bc18dd97bfb78f9b974f4f4369",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "文をまたいで予想を覆す",
           "gloss": "ところが",
           "status": "verified"

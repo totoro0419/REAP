@@ -249,7 +249,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "反応を引き出す",
+          "image": "すぐに反応が出る",
           "origin": {
             "parts": [
               {
@@ -261,23 +261,10 @@
                 "meaning": "取る"
               }
             ],
-            "meaning": "前に取り出す"
+            "meaning": "前に取り出す",
+            "detail": "ラテン語 promptus（用意のできた）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "すぐ動ける",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 promptus",
-                "meaning": "用意のできた"
-              }
-            ],
-            "meaning": "すでに取り出された"
-          },
-          "bridge": "すぐ使えるように出してある状態から、行動の早さへ。"
+          "bridge": "必要な時にすぐ反応できる様子と、合図を与えて反応を引き出す働きの両方を捉える。"
         }
       ],
       "examples": [
@@ -332,7 +319,7 @@
         {
           "key": "mw/3/adjective/1/1",
           "fingerprint": "ecf2b9f616e7d9f90e528d05c22aa8a7c3b7338fcac353c754b121330df06467",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "必要が生じると間を置かず動く",
           "gloss": "すぐ～する",
           "status": "verified"
@@ -340,7 +327,7 @@
         {
           "key": "mw/3/adjective/2/1",
           "fingerprint": "024dc728a6fd48b6376522babb74d82bd435a2339631f07b3174bef49a87630b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手を待たせずに返す",
           "gloss": "迅速な",
           "status": "verified"
@@ -349,7 +336,7 @@
           "key": "mw/4/noun/1a(1)/1",
           "fingerprint": "5840baf7081bc9f87c6de9fbb917f9eb30b4201747f7326a31c879a93b049a97",
           "core": "c1",
-          "interpretation": "行動の必要を思い出させる物",
+          "interpretation": "必要なことが頭に浮かぶきっかけ",
           "gloss": "備忘の手がかり",
           "status": "verified"
         },

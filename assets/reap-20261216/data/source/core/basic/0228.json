@@ -13,7 +13,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "実現する力がある",
+          "image": "実現できる条件がそろう",
           "origin": {
             "parts": [
               {
@@ -25,23 +25,10 @@
                 "meaning": "〜に適した"
               }
             ],
-            "meaning": "habilis（扱いやすい・適した）"
+            "meaning": "habilis（扱いやすい・適した）",
+            "detail": "ラテン語 -ābilis（〜できる・しやすい）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "可能性を備える",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 -ābilis",
-                "meaning": "〜できる・しやすい"
-              }
-            ],
-            "meaning": "〜できる・しやすい"
-          },
-          "bridge": ""
+          "bridge": "人が行う力に加え、物がその操作を受けられる性質にも注目する。形容詞と接尾辞は同じ感覚で捉えられる。"
         }
       ],
       "examples": [
@@ -88,16 +75,16 @@
         {
           "key": "mw/2/adjective suffix/1/1",
           "fingerprint": "d2406a8e9dff5b0853185e93a00353ef4a94c148e19553c729f2b0b4484c332e",
-          "core": "c2",
-          "interpretation": "取り外す操作が可能な",
+          "core": "c1",
+          "interpretation": "取り外すのに適した作りの",
           "gloss": "取り外せる",
           "status": "verified"
         },
         {
           "key": "mw/2/adjective suffix/2/1",
           "fingerprint": "34704f7231f2315d58f7037df75172a0ea54429cecd387a18f34d38c3325d4c3",
-          "core": "c2",
-          "interpretation": "傷む変化が起きやすい",
+          "core": "c1",
+          "interpretation": "傷む条件がそろいやすい",
           "gloss": "傷みやすい",
           "status": "verified"
         },
@@ -285,7 +272,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "中心から見た片側",
+          "image": "あるものの片側",
           "origin": {
             "parts": [
               {
@@ -295,53 +282,11 @@
             ],
             "meaning": "脇腹・側面"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "対立する一方",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 sīde",
-                "meaning": "脇腹・側面"
-              }
-            ],
-            "meaning": "脇腹・側面"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "主なものに添う",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 sīde",
-                "meaning": "脇腹・側面"
-              }
-            ],
-            "meaning": "脇腹・側面"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c4",
-          "image": "物事の一面",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 sīde",
-                "meaning": "脇腹・側面"
-              }
-            ],
-            "meaning": "脇腹・側面"
-          },
-          "bridge": ""
+          "bridge": "中心の脇にあれば付け添え、向かい合う片側なら一方の立場。見る側を変えると別の面が見える。"
         },
         {
           "id": "c5",
-          "image": "気取った態度",
+          "image": "尊大な気取り",
           "origin": {
             "parts": [
               {
@@ -446,7 +391,7 @@
         {
           "key": "mw/1/noun/6a/1",
           "fingerprint": "a4da9950a523d5dc0c1f2b9a6ae612e12968956844c7c4898847ab5a1486bb44",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "自分たちが属する方",
           "gloss": "こちら側",
           "status": "verified"
@@ -454,7 +399,7 @@
         {
           "key": "mw/1/noun/6b/1",
           "fingerprint": "34b21148e56d9540327e3ff5c752044df17724b463ca224f0824b698b3b0bfcb",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一方の立場から見た経緯",
           "gloss": "言い分",
           "status": "verified"
@@ -462,7 +407,7 @@
         {
           "key": "mw/1/noun/6c/1",
           "fingerprint": "91455cc0df77c7741fafde3310887c0829897abc8ff778e9786650a7019a2cbe",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "交渉で向き合う当事者",
           "gloss": "双方",
           "status": "verified"
@@ -470,7 +415,7 @@
         {
           "key": "mw/1/noun/6d/1",
           "fingerprint": "23ed7b7a2194cfb4dfd4fa69069049196fb370f81ea2e400404c96a7b17a8964",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "対戦する一方の集団",
           "gloss": "チーム",
           "status": "verified"
@@ -478,8 +423,8 @@
         {
           "key": "mw/1/noun/6d.also/1",
           "fingerprint": "653412c5182d7ca1faf386222ee62a9b7c7d95cf92bdd3ed0c0d108bc0b6e8c2",
-          "core": "c2",
-          "interpretation": "その回に攻撃する打者全員",
+          "core": "c1",
+          "interpretation": "攻撃する側に回った打者たち",
           "gloss": "打者三人",
           "status": "verified"
         },
@@ -494,7 +439,7 @@
         {
           "key": "mw/1/noun/8/1",
           "fingerprint": "92aa43914a588a4bf3aa63338da5fc5014c33b8300f50c45bd8209edcc1ddf85",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "性格のうち表に出た部分",
           "gloss": "一面",
           "status": "verified"
@@ -502,8 +447,8 @@
         {
           "key": "mw/1/noun/10/1",
           "fingerprint": "b1324dbde323d9f402b84bbc47d2a295e27e785d099fc28574a8b2a56c9fa084",
-          "core": "c4",
-          "interpretation": "役に必要な部分を抜いた台本",
+          "core": "c1",
+          "interpretation": "一人の役の側から抜き出した台本",
           "gloss": "抜粋台本",
           "status": "verified"
         },
@@ -518,7 +463,7 @@
         {
           "key": "mw/1/noun/12/1",
           "fingerprint": "78e7996cdb0ae5e484e2e42357368dcf566ee6f17b182c465bbce60eb464a1c1",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "主菜に付けて出す小皿",
           "gloss": "付け合わせ",
           "status": "verified"
@@ -550,7 +495,7 @@
         {
           "key": "mw/2/adjective/2b/1",
           "fingerprint": "77083e3b2fa8ad134000d93f4d1ab484e2f15ae977d249d1b41ab114be9360d8",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "本題から外れた論点",
           "gloss": "副次的な",
           "status": "verified"
@@ -558,7 +503,7 @@
         {
           "key": "mw/2/adjective/2c/1",
           "fingerprint": "d74061e369c868e3e788d7af4936d8eb03528a0eeafb6971fc0640fc2bc21520",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "本契約に別途添える取り決め",
           "gloss": "付随する",
           "status": "verified"
@@ -566,7 +511,7 @@
         {
           "key": "mw/2/adjective/2d/1",
           "fingerprint": "8a14961e977b1acd0321166e9f2c03ce113abc205c14052a9b840b6a3938cd4c",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "主食に添える小さな一品",
           "gloss": "付け合わせの",
           "status": "verified"
@@ -574,7 +519,7 @@
         {
           "key": "mw/3/vt/1/1",
           "fingerprint": "d22adf4fc4ceab833516644dca89894bab0f02afdfda6121807209c9a2c1ef12",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "当事者の一方を支持する",
           "gloss": "支持する",
           "status": "verified"
@@ -606,7 +551,7 @@
         {
           "key": "mw/3/vi/—/1",
           "fingerprint": "3ecace901e7774001050420476403f26de07e675e820e5b8229c189a5a623233",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "意見の一致する側に立つ",
           "gloss": "味方する",
           "status": "verified"
@@ -630,7 +575,7 @@
         {
           "key": "extra/take sides",
           "fingerprint": "1a60d0f44a683dbdb8ee21c5819fa68d8945aa3d1eb78cd4eb8a9ba860eb6356",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "争う一方の肩を持つ",
           "gloss": "一方に味方する",
           "status": "verified"
@@ -638,23 +583,23 @@
         {
           "key": "extra/on one's side",
           "fingerprint": "6d9fbeb748758cc68fc64a1eb9f14035909c932e5ba23754cad02aa504ae35ab",
-          "core": "c2",
-          "interpretation": "事情が自分たちに有利に働く",
+          "core": "c1",
+          "interpretation": "事情が自分たちの側に立つ",
           "gloss": "味方だ",
           "status": "verified"
         },
         {
           "key": "extra/on the side",
           "fingerprint": "bbc03da4545fe2080b6f06f0f1e87d7015b4c91290e427dfa74f73be05c6d52a",
-          "core": "c3",
-          "interpretation": "本業のほかにも行う",
+          "core": "c1",
+          "interpretation": "本業のかたわらで行う",
           "gloss": "副業で",
           "status": "verified"
         },
         {
           "key": "extra/on the side with food",
           "fingerprint": "7fc8d0407682088302a8835cc1c8694ad1a63c5a5e2667b1a7149e6c069dc933",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "主な料理と分けて添える",
           "gloss": "別添えで",
           "status": "verified"
@@ -686,15 +631,15 @@
         {
           "key": "extra/look on the bright side",
           "fingerprint": "3e057a8e8ebf18086c0644a5bc57f83822a6ef195d32b738a639ed37b685c3ed",
-          "core": "c4",
-          "interpretation": "よい点に目を向ける",
+          "core": "c1",
+          "interpretation": "よい方の面から眺める",
           "gloss": "明るい面",
           "status": "verified"
         },
         {
           "key": "extra/side with（支持する一般的な形）",
           "fingerprint": "8e509c28fd5bf8c10a79b761b5d873d345f4e8555cceef5c7cfbe111a7280128",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "争いで支持する側を選ぶ",
           "gloss": "味方する",
           "status": "verified"

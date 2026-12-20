@@ -520,7 +520,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "見つけて手にする",
+          "image": "見つけて手にした",
           "origin": {
             "parts": [
               {
@@ -528,23 +528,10 @@
                 "meaning": "出くわす、探し当てる"
               }
             ],
-            "meaning": "探し当てる"
+            "meaning": "探し当てる",
+            "detail": "find（必要な物を供給する）。"
           },
-          "bridge": "findの過去形・過去分詞。"
-        },
-        {
-          "id": "c2",
-          "image": "必要な物が用意された",
-          "origin": {
-            "parts": [
-              {
-                "form": "find",
-                "meaning": "必要な物を供給する"
-              }
-            ],
-            "meaning": "必要な物を賄う"
-          },
-          "bridge": "find（供給する）の過去分詞。古い表現。"
+          "bridge": "findの過去形や過去分詞。必要な物を見つけてそろえる意味では、用意された状態も表す古い用法がある。"
         },
         {
           "id": "c3",
@@ -587,8 +574,8 @@
         {
           "key": "mw/2/adjective/1/1",
           "fingerprint": "f4cfc24a39667c09f7107fd227d54e3ab1af96c9f29b6161c354c4d6c39c43a1",
-          "core": "c2",
-          "interpretation": "航海に必要な物がそろっている",
+          "core": "c1",
+          "interpretation": "航海に要る物が手配済みの状態",
           "gloss": "装備の整った",
           "status": "verified"
         },
@@ -603,7 +590,7 @@
         {
           "key": "mw/3/noun/—/1",
           "fingerprint": "58f19929b7e40a83166d6b213ba29e66e5a8e35edd51d6f03698cc32f076633f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "賃金に加え生活必需品も支給する",
           "gloss": "食事などの支給付き",
           "status": "verified"

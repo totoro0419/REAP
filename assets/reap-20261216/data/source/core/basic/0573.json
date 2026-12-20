@@ -12,31 +12,17 @@
       "cores": [
         {
           "id": "c1",
-          "image": "特徴の出るやり方",
+          "image": "筆先に表れるその人らしさ",
           "origin": {
             "parts": [
               {
                 "form": "ラテン語 stilus",
-                "meaning": "筆記用の尖筆・書き方"
+                "meaning": "筆記用の尖筆・書き方、杭・尖筆"
               }
             ],
             "meaning": "筆記用の尖筆・書き方"
           },
-          "bridge": "書く道具から筆づかい、さらに表現や行動の仕方へ。"
-        },
-        {
-          "id": "c2",
-          "image": "細長くとがった物",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 stilus",
-                "meaning": "杭・尖筆"
-              }
-            ],
-            "meaning": "杭・尖筆"
-          },
-          "bridge": ""
+          "bridge": "尖筆の細い形は花柱に、筆づかいに表れる癖は人や時代に特有のやり方に重なる。"
         }
       ],
       "examples": [
@@ -115,7 +101,7 @@
         {
           "key": "mw/1/noun/5a/1",
           "fingerprint": "db819a53a7474cda5e9cf3293cdb67f329060dc5c72e8cb45b07e05faa4e5d35",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "板に文字を刻む細い道具",
           "gloss": "尖筆",
           "status": "verified"
@@ -123,8 +109,8 @@
         {
           "key": "mw/1/noun/5c/1",
           "fingerprint": "479f3cf06c1c1e1d022a5df087b971443aca3c077ea4c8f7db7f6c7043f04c3d",
-          "core": "c2",
-          "interpretation": "雌しべの柱のように細い部分",
+          "core": "c1",
+          "interpretation": "尖筆のように細く伸びた雌しべの一部",
           "gloss": "花柱",
           "status": "verified"
         },
@@ -132,7 +118,7 @@
           "key": "mw/1/noun/6/1",
           "fingerprint": "537f2b0775f646ef72ce2c6a4d3d5ad374bf7e55478ebb54693bf52e9ce6a454",
           "core": "c1",
-          "interpretation": "身分に合わせた呼び方",
+          "interpretation": "身分にふさわしい呼び方の型",
           "gloss": "敬称",
           "status": "verified"
         },
@@ -180,7 +166,7 @@
           "key": "mw/2/vt/2/1",
           "fingerprint": "54b6876cfd42c1717de85454e1cb2ae45a7142f4dd94d344ed506fbcaa2c7408",
           "core": "c1",
-          "interpretation": "自分に特定の呼び名を与える",
+          "interpretation": "自分を特定の呼び方で表す",
           "gloss": "自称する",
           "status": "verified"
         },
@@ -221,37 +207,10 @@
                 "meaning": "温度の低い"
               }
             ],
-            "meaning": "温度の低い"
+            "meaning": "温度の低い",
+            "detail": "cold（寒さ、完全に・突然に）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "かぜの症状",
-          "origin": {
-            "parts": [
-              {
-                "form": "cold",
-                "meaning": "寒さ"
-              }
-            ],
-            "meaning": "寒さ"
-          },
-          "bridge": "寒さにさらされた時の症状に似ることから。"
-        },
-        {
-          "id": "c3",
-          "image": "余地を残さず",
-          "origin": {
-            "parts": [
-              {
-                "form": "cold",
-                "meaning": "完全に・突然に"
-              }
-            ],
-            "meaning": "完全に・突然に"
-          },
-          "bridge": ""
+          "bridge": "体だけでなく親しみや勢いにも熱を感じられる。すっかり冷え切った感覚で完全さも強める。かぜは寒気と結びつく病名。"
         }
       ],
       "examples": [
@@ -330,8 +289,8 @@
         {
           "key": "mw/1/adjective/2c/1",
           "fingerprint": "c6834bdd922461248240e66625988ecb620dc53ab82f0707004a1f96fec8a570",
-          "core": "c3",
-          "interpretation": "迷う所がないほど覚え込む",
+          "core": "c1",
+          "interpretation": "よどみなく言えるほど覚え切る",
           "gloss": "完璧に",
           "status": "verified"
         },
@@ -370,7 +329,7 @@
         {
           "key": "mw/1/adjective/4b/1",
           "fingerprint": "8b67869823d96fc9df1b2fc0e0c8ea73c9a95c6905236c32151ea95d0a3b5e52",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "反応できないほど意識が途絶える",
           "gloss": "完全に気絶して",
           "status": "verified"
@@ -434,23 +393,23 @@
         {
           "key": "mw/2/noun/3/1",
           "fingerprint": "9bda67af024ccd7e6dc0c4fe67d6ace84d3be7e6a3bf8b7cac408c8eec5b620d",
-          "core": "c2",
-          "interpretation": "鼻や喉に症状の出る病気にかかる",
+          "core": "c1",
+          "interpretation": "寒気などを伴う病気をもらう",
           "gloss": "かぜをひく",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/3/2",
           "fingerprint": "02f2a9b4df5fdc51777b892f62d669317de7aa5827e766ecf8d2db4308418645",
-          "core": "c2",
-          "interpretation": "かぜの症状が出ている",
+          "core": "c1",
+          "interpretation": "寒気や鼻水などを伴う病気",
           "gloss": "風邪",
           "status": "verified"
         },
         {
           "key": "mw/3/adverb/1/1",
           "fingerprint": "a58bb223a0f5acdbcdd3174a712f0b2f040fb76e8a921fb6e36c065c13260d81",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "交渉の余地を残さず断る",
           "gloss": "きっぱりと",
           "status": "verified"
@@ -458,8 +417,8 @@
         {
           "key": "mw/3/adverb/1.also/1",
           "fingerprint": "cc1c0f4d93fcd579ce7b2e757624345ee41da0a7b02d2988732769c5078444db",
-          "core": "c3",
-          "interpretation": "動きが一瞬で止まる",
+          "core": "c1",
+          "interpretation": "勢いが一瞬で冷めたように止まる",
           "gloss": "ぴたりと",
           "status": "verified"
         },
@@ -499,7 +458,7 @@
           "key": "extra/get cold feet",
           "fingerprint": "01053322b2b6598d39e60288a22284f783cc2b733e0ac14b4c7ef3c6cacb5fa8",
           "core": "c1",
-          "interpretation": "直前に勇気がしぼむ慣用句",
+          "interpretation": "足が冷えるように勇気がしぼむ",
           "gloss": "おじけづく",
           "status": "verified"
         }

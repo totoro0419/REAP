@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "一列に並ぶ",
+          "image": "端から端まで連なる広がり",
           "origin": {
             "parts": [
               {
@@ -20,37 +20,10 @@
                 "meaning": "列、並び"
               }
             ],
-            "meaning": "人や物の列"
+            "meaning": "人や物の列",
+            "detail": "古フランス語 rangier（列に並べる、中英語で広く歩き回る意もある）。中英語 range（調理用の炉）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "端から端までの広がり",
-          "origin": {
-            "parts": [
-              {
-                "form": "古フランス語 rangier",
-                "meaning": "列に並べる、中英語で広く歩き回る意もある"
-              }
-            ],
-            "meaning": "列の広がり、動き回る区域"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "こんろを備えた調理器具",
-          "origin": {
-            "parts": [
-              {
-                "form": "中英語 range",
-                "meaning": "調理用の炉"
-              }
-            ],
-            "meaning": "複数の調理ができる炉"
-          },
-          "bridge": "調理器具の呼び名になった理由は不詳。"
+          "bridge": "一列に並ぶものの両端を見れば、数値の幅や活動の及ぶ範囲になる。こんろは加熱口が並ぶ姿で覚えられるが、命名の経緯は不詳。"
         }
       ],
       "examples": [
@@ -73,7 +46,7 @@
         {
           "key": "mw/1/noun/1b/1",
           "fingerprint": "c17107f9c117f9c010e635a0676315ae945368b1a335c80d243b93f4a2633683",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "専門分野が多方面に広がる",
           "gloss": "多方面にわたる顔ぶれ",
           "status": "verified"
@@ -81,15 +54,15 @@
         {
           "key": "mw/1/noun/2/1",
           "fingerprint": "334933e69d0a278228c61abf1b4d9f32da2ae3aa3aa441556fb41b17a53494e1",
-          "core": "c3",
-          "interpretation": "ガスの火で調理する設備",
+          "core": "c1",
+          "interpretation": "ガスの火口を並べた調理設備",
           "gloss": "ガスこんろ",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/3a/1",
           "fingerprint": "49cf2a2c3857a2342ad746afa210ef2d06259f47bb0105dc1eed7fc5402c7215",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "自由に動き回れる広さ",
           "gloss": "遊び回れる区域",
           "status": "verified"
@@ -97,7 +70,7 @@
         {
           "key": "mw/1/noun/3b/1",
           "fingerprint": "76bd03cce0fc5c2eb9e75ca517d0009fa9a2fa94e9b9c57664fb9ae0c1ecb141",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "家畜が歩いて草を食む土地",
           "gloss": "放牧地",
           "status": "verified"
@@ -105,7 +78,7 @@
         {
           "key": "mw/1/noun/3c/1",
           "fingerprint": "d8c1822428ae7af132315fec288ba9ca297310e1780da38e632d62ae6846bb61",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "鳥が自然に暮らす地域の広がり",
           "gloss": "自然分布域",
           "status": "verified"
@@ -113,7 +86,7 @@
         {
           "key": "mw/1/noun/4/1",
           "fingerprint": "797103262016cfffaed92a04810df04ecda51fe9e8c039513a0dea6d72d40cef",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一日で移動する距離の広がり",
           "gloss": "一日の行動範囲",
           "status": "verified"
@@ -121,7 +94,7 @@
         {
           "key": "mw/1/noun/5a(1)/1",
           "fingerprint": "7b9eaa8c2fbc8ca4e3e7aa6670a25f8d1ac736a885088cb9e33a48e0768f109b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "矢が届く限界までの距離",
           "gloss": "飛距離",
           "status": "verified"
@@ -129,7 +102,7 @@
         {
           "key": "mw/1/noun/5a(2)/1",
           "fingerprint": "56a458330f6b5eabc04e86c3e00560896264706c29dc461dd92dafc2ca485e65",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "射手から的までの隔たり",
           "gloss": "距離",
           "status": "verified"
@@ -137,7 +110,7 @@
         {
           "key": "mw/1/noun/5b/1",
           "fingerprint": "65c1ade40af131a5e2785a21c266c9e80ddace1013b0475ddcb6841b9d8431dd",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一度の充電で走れる距離",
           "gloss": "航続距離",
           "status": "verified"
@@ -145,7 +118,7 @@
         {
           "key": "mw/1/noun/5c(1)/1",
           "fingerprint": "9e720dc6915ce8495587be4928342286f1efe9233523ed477ea59c854159243a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "弾を撃つために区切った区域",
           "gloss": "射撃場",
           "status": "verified"
@@ -153,7 +126,7 @@
         {
           "key": "mw/1/noun/5c(2)/1",
           "fingerprint": "28c78f1321fcf6f2ae8e4e4f11491ec96d8cbf1c9f35ed3ff12faeb9f17cb334",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "球を遠くまで打てる練習場所",
           "gloss": "ゴルフ練習場",
           "status": "verified"
@@ -161,7 +134,7 @@
         {
           "key": "mw/1/noun/6a/1",
           "fingerprint": "99637091f465803b03e750d2cda676e7425a88fd14568447d5460edaa0f434ef",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "研究の及ぶ範囲から外れる",
           "gloss": "対象範囲",
           "status": "verified"
@@ -169,7 +142,7 @@
         {
           "key": "mw/1/noun/6b/1",
           "fingerprint": "f0905cf310dcb9fdc775bb59fddfb761fab0dc7888ddaa3b91c3721f1c69369a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "声の出る低音から高音まで",
           "gloss": "声域",
           "status": "verified"
@@ -177,7 +150,7 @@
         {
           "key": "mw/1/noun/7a/1",
           "fingerprint": "b8ecbd62a356fcc85e61ccfc6c494f2f0c5226a33bf2ddedd194ffcb0c8c938d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "色を選べる幅が広い",
           "gloss": "幅広い選択肢",
           "status": "verified"
@@ -185,7 +158,7 @@
         {
           "key": "mw/1/noun/7b/1",
           "fingerprint": "6b49a6800c0a36e9d73a175a8ec075e07c35c752428a635bb0283ab8aa9871ee",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "安い方から高い方までの幅",
           "gloss": "価格帯",
           "status": "verified"
@@ -193,7 +166,7 @@
         {
           "key": "mw/1/noun/7c/1",
           "fingerprint": "5cfd50d21d425d6aacaeecbb61ba6913cbf660caf783e79a2fbbaabdd3bc2f65",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "両端の値の開きを測る",
           "gloss": "範囲（最大値と最小値の差）",
           "status": "verified"
@@ -201,7 +174,7 @@
         {
           "key": "mw/1/noun/8a/1",
           "fingerprint": "9d6ce14947b523c3f58c239bd8c748fc5eed1c67820e80fcd967069840005d3c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "関数が実際に取り得る値の全体",
           "gloss": "値域",
           "status": "verified"
@@ -209,7 +182,7 @@
         {
           "key": "mw/1/noun/8b/1",
           "fingerprint": "f5c19b1730be9f505d5ee5048a17d95a5bd223ab45a50f4bbfd038b1bcd65f38",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "変数の取り得る値を区切る",
           "gloss": "値の範囲",
           "status": "verified"
@@ -249,7 +222,7 @@
         {
           "key": "mw/2/vt/2a/1",
           "fingerprint": "87bb1896aa0ce64ca4bbc590e3207011a44d84f450299c039fcb14e8319894b3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "平原を広く移動する",
           "gloss": "歩き回る",
           "status": "verified"
@@ -257,7 +230,7 @@
         {
           "key": "mw/2/vt/2b/1",
           "fingerprint": "11d1b54fc0b696fbbd9a11ea43c81cd4f5abe93e44574514eefb785f8938e67a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "沿岸を広く巡って探す",
           "gloss": "探し回る",
           "status": "verified"
@@ -265,7 +238,7 @@
         {
           "key": "mw/2/vt/4/1",
           "fingerprint": "5a63da2c2b918a62d32fc310b4c0bf8fd3cc38e6b8dcb3699f62051c1b2260e5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "牧草地で牛を自由に歩かせる",
           "gloss": "放牧する",
           "status": "verified"
@@ -273,7 +246,7 @@
         {
           "key": "mw/2/vi/1a/1",
           "fingerprint": "3c0e6fe2905013a1fe1785ee0a330ef7f50fca662d850676d3967192a58c4721",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "区域内を自由に行き来する",
           "gloss": "歩き回る",
           "status": "verified"
@@ -281,7 +254,7 @@
         {
           "key": "mw/2/vi/1b/1",
           "fingerprint": "984e82ada5a7beed4dcb009b487d45e9c4e5b4d065f9fc41f89261d344ad670f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "偵察の足を遠くまで伸ばす",
           "gloss": "遠くまで見て回る",
           "status": "verified"
@@ -313,7 +286,7 @@
         {
           "key": "mw/2/vi/4/1",
           "fingerprint": "45f0788a554ae0398bff926f8d9f76ad889cd70cb2a02316d41ecf3ef8d798f3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "最安値と最高値の間に広がる",
           "gloss": "幅がある",
           "status": "verified"
@@ -321,7 +294,7 @@
         {
           "key": "mw/2/vi/5/1",
           "fingerprint": "9d2c1d1485f1724c4cff6213e2451165d90119d721c5b93a7ed8f6f807faef4c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "fromとtoで価格の両端を示す",
           "gloss": "〜から〜まで幅がある",
           "status": "verified"
@@ -329,7 +302,7 @@
         {
           "key": "mw/2/vi/6/1",
           "fingerprint": "e1503a52cc13f4fbe85242e858e44716ed3162e3cb967d67afa100aec5c3ab94",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "生息地が広い地域にわたる",
           "gloss": "広く分布する",
           "status": "verified"
@@ -337,7 +310,7 @@
         {
           "key": "extra/out of range",
           "fingerprint": "bc2957ae8e2e744a450249ba6b44bb6eb852343a3cd46a1106bc5c9e50c0ae64",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "outで電波の届く所を外れる",
           "gloss": "圏外に出る",
           "status": "verified"
@@ -345,7 +318,7 @@
         {
           "key": "extra/range over",
           "fingerprint": "ac2ddc70c330633969e60ecfd1697406236420cb42c334dc0d654c8729d8f7f6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "overで多様な話題を渡り歩く",
           "gloss": "広く話題が及ぶ",
           "status": "verified"
@@ -353,7 +326,7 @@
         {
           "key": "extra/within range of A",
           "status": "verified",
-          "core": "c2",
+          "core": "c1",
           "gloss": "範囲",
           "interpretation": "電波が届く限界までの広がり",
           "fingerprint": "57a16677b2913971c77aba49108aa24932abbdcb32f56caf9708bf40d7fca240"

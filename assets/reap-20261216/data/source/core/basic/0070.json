@@ -450,31 +450,17 @@
       "cores": [
         {
           "id": "c1",
-          "image": "目や注意を向ける",
+          "image": "目を向ける",
           "origin": {
             "parts": [
               {
                 "form": "古英語 locian",
-                "meaning": "視線を向ける"
+                "meaning": "視線を向ける、見る"
               }
             ],
             "meaning": "目を使って見る"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "目に映る様子",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 locian",
-                "meaning": "見る"
-              }
-            ],
-            "meaning": "眺める"
-          },
-          "bridge": "見る側から、相手の目にどう映るかへ視点を移す。"
+          "bridge": "見る側の動きに注目すれば視線、目を向けられた側に注目すれば見た目や印象になる。"
         }
       ],
       "examples": [
@@ -529,7 +515,7 @@
         {
           "key": "mw/1/vt/7/1",
           "fingerprint": "1dac6431be0cc777f30d67904e4ded9013092856ad883c283da62d5b6b2c2ef5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "外見が期待する役に合っている",
           "gloss": "それらしく見える",
           "status": "verified"
@@ -538,7 +524,7 @@
           "key": "mw/1/vi/1a/1",
           "fingerprint": "a7286583ac0004a640ee068bd512c1c4ab50e0e201b4dc345dc254211896f9ec",
           "core": "c1",
-          "interpretation": "目を向ける動作に焦点を置く",
+          "interpretation": "視線を一点に集める",
           "gloss": "目を凝らす",
           "status": "verified"
         },
@@ -561,7 +547,7 @@
         {
           "key": "mw/1/vi/2/1",
           "fingerprint": "06c23fb84c706a17d00cca130b6203ecfef531f389fb7c68ed44d40a53c7eb8b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "顔や姿から相手の状態を推し量る",
           "gloss": "～そうだ",
           "status": "verified"
@@ -594,7 +580,7 @@
           "key": "mw/2/noun/1a/1",
           "fingerprint": "baa1c52f0ddce92dd1ca5aafa9217d360bbd395c52c02a5a053f03bd7c9cfcef",
           "core": "c1",
-          "interpretation": "人に目を通す行為を頼む",
+          "interpretation": "対象にひとまず目を向ける",
           "gloss": "一見する",
           "status": "verified"
         },
@@ -609,7 +595,7 @@
         {
           "key": "mw/2/noun/2a/1",
           "fingerprint": "1ded25f5a5bfef3a05030354bb3fc4a7c1defdad18d8f77b97abd7a44ed07858",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "感情が顔に出た様子",
           "gloss": "表情",
           "status": "verified"
@@ -617,7 +603,7 @@
         {
           "key": "mw/2/noun/2b/1",
           "fingerprint": "cd10a3a7f5dca7a23e21502421b5801ba3eb427548fd2edd95c20e3ff63544b8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "人の目に映る体や顔の特徴",
           "gloss": "容姿",
           "status": "verified"
@@ -625,15 +611,15 @@
         {
           "key": "mw/2/noun/2b.especially/1",
           "fingerprint": "8031be9fdadd885bd9ecf83034fed42152a20513781e08b8f3e7fffd28010ef0",
-          "core": "c2",
-          "interpretation": "人を引きつける顔立ち",
+          "core": "c1",
+          "interpretation": "見る人を引きつける顔立ち",
           "gloss": "美貌",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/2c/1",
           "fingerprint": "43cfd929cf6b7347f997032b1a2dbe16b5ed757281228144462bb21a7ec43fed",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "目の前の空間の全体的な印象",
           "gloss": "外観",
           "status": "verified"
@@ -641,7 +627,7 @@
         {
           "key": "mw/2/noun/3/1",
           "fingerprint": "6195a513d587eb8935dd81cf198bdf169cad6be2f095260988e2165f7c806f89",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "見た様子が伝える先行きの兆し",
           "gloss": "様子",
           "status": "verified"
@@ -649,7 +635,7 @@
         {
           "key": "extra/look like 名詞",
           "fingerprint": "bebfe4f7dfb1249af18ff692a36023bb9856e28077e54019270b740947e88420",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "見た形をほかのものにたとえる",
           "gloss": "～のように見える",
           "status": "verified"
@@ -657,7 +643,7 @@
         {
           "key": "extra/look as if",
           "fingerprint": "5b869206deb7b0ef6a8a1fcc2c014506f65acbe095fbbd03e7117cf9bb75d5cf",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "見た様子を仮の状況に重ねる",
           "gloss": "まるで～のようだ",
           "status": "verified"
@@ -665,7 +651,7 @@
         {
           "key": "extra/look to be",
           "fingerprint": "3a853d038fcc96e63b2147c11c852f174b12bef9790b9468994ce461b7c713dd",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "見た目を根拠に判断する",
           "gloss": "～と思われる",
           "status": "verified"
@@ -745,7 +731,7 @@
         {
           "key": "extra/look up 好転",
           "fingerprint": "31a53420cac8267ebee539ccd4b571df307789ae0dc59be155a1664aa101af95",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "先の見通しが上向く",
           "gloss": "好転する",
           "status": "verified"

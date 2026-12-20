@@ -13,7 +13,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "中に人や物を収める場",
+          "image": "ひとつ屋根の下に収める",
           "origin": {
             "parts": [
               {
@@ -21,37 +21,10 @@
                 "meaning": "家、建物"
               }
             ],
-            "meaning": "住まい、建物"
+            "meaning": "住まい、建物",
+            "detail": "Warehouse（クラブの名称）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "一つの場に属する人々",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 hus",
-                "meaning": "家"
-              }
-            ],
-            "meaning": "家"
-          },
-          "bridge": "建物から、そこに集まる人や共同で営む組織へ。"
-        },
-        {
-          "id": "c3",
-          "image": "ハウス音楽",
-          "origin": {
-            "parts": [
-              {
-                "form": "Warehouse",
-                "meaning": "クラブの名称"
-              }
-            ],
-            "meaning": "シカゴのクラブ名にちなむという説"
-          },
-          "bridge": ""
+          "bridge": "建物から、中に集まる人やそこで営む組織へと目を移す。音楽名はシカゴのクラブ名にちなむという説がある。"
         }
       ],
       "examples": [
@@ -82,7 +55,7 @@
         {
           "key": "mw/1/noun/4a/1",
           "fingerprint": "9c853011d0385a10454b09edcb63d30b7b15f122ad9f65ebd490b2b501decc03",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "同じ家に住む全員を指す",
           "gloss": "家中の人",
           "status": "verified"
@@ -90,7 +63,7 @@
         {
           "key": "mw/1/noun/4b/1",
           "fingerprint": "43b5975cea92f8a5833fa4bb809ee16343921551ce52ec700067a56caa967975",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "世代を越えて同じ家に属する人々",
           "gloss": "王家",
           "status": "verified"
@@ -106,7 +79,7 @@
         {
           "key": "mw/1/noun/5b/1",
           "fingerprint": "e02efafbad943a826e4de346671162ed8dc954d7caccd2281d1124c655f5093e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "寮などを単位とする校内のチーム",
           "gloss": "寮の仲間",
           "status": "verified"
@@ -114,7 +87,7 @@
         {
           "key": "mw/1/noun/6a/1",
           "fingerprint": "5cf10840cdaf2e43499716edc65794dce63f36abe5db8675a344e465c72ef742",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "会議の場を出席者全体と見る",
           "gloss": "議員一同",
           "status": "verified"
@@ -122,7 +95,7 @@
         {
           "key": "mw/1/noun/6a.especially/1",
           "fingerprint": "a15d4a94cc7b86de1802fdadb6cbc18d670620a11e166695b412f8db0f9e9610",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "議会を構成する議員の集まり",
           "gloss": "院",
           "status": "verified"
@@ -146,7 +119,7 @@
         {
           "key": "mw/1/noun/7b(1)/1",
           "fingerprint": "33006b40e5e23295575df81fda060ebf6728775ba7008c4aa349bbade106e3d1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一つの屋号で事業を営む組織",
           "gloss": "会社",
           "status": "verified"
@@ -162,7 +135,7 @@
         {
           "key": "mw/1/noun/7c/1",
           "fingerprint": "fc07260fbaffc51406de2aacddcafd4f5d04788b5fca7bc101769a8edb99fde0",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "客席を埋める人々全体",
           "gloss": "観客一同",
           "status": "verified"
@@ -178,8 +151,8 @@
         {
           "key": "mw/1/noun/9/1",
           "fingerprint": "a2d33b9f4e9e7f51a27b162103b4792cfc0525ed0d3eb151a803a68756f50eb6",
-          "core": "c3",
-          "interpretation": "シカゴで発展したダンス音楽",
+          "core": "c1",
+          "interpretation": "シカゴのクラブと結びついた音楽",
           "gloss": "ハウス",
           "status": "verified"
         },
@@ -226,7 +199,7 @@
         {
           "key": "extra/on the house",
           "fingerprint": "171c2a3dcb1aa5cc83149e627144dcc0a997167c747976b1bfba152d916e5715",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "費用を客に代わって店が持つ",
           "gloss": "店のおごりで",
           "status": "verified"
@@ -234,7 +207,7 @@
         {
           "key": "extra/bring the house down",
           "fingerprint": "99d180c2917314d59e604f2bd20cbb7af07e37d816657e36afcf1973585eae46",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "観客全体が沸き返るほど笑わせる",
           "gloss": "大受けする",
           "status": "verified"
@@ -258,7 +231,7 @@
         {
           "key": "extra/house specialty",
           "fingerprint": "d394d9d95277e9435a14d89d946c6f7ad5720aed3a6440536a017aee6ac68efe",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "その店を代表する料理として示す",
           "gloss": "当店の",
           "status": "verified"
@@ -276,7 +249,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "情報を持ち帰り伝える",
+          "image": "起きたことが外へ伝わる",
           "origin": {
             "parts": [
               {
@@ -288,23 +261,10 @@
                 "meaning": "運ぶ"
               }
             ],
-            "meaning": "持ち帰る"
+            "meaning": "持ち帰る",
+            "detail": "英語 report（反響する音（16世紀の用法））。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "鋭く響く音",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 report",
-                "meaning": "反響する音（16世紀の用法）"
-              }
-            ],
-            "meaning": "響き渡る音"
-          },
-          "bridge": ""
+          "bridge": "人が知らせを届ける場合も、出来事を告げる音が響き渡る場合もある。"
         }
       ],
       "examples": [
@@ -351,8 +311,8 @@
         {
           "key": "mw/1/noun/3/1",
           "fingerprint": "6ad98549355bd2ee1b9a55b459d6c25827404b7c4c7feb0800b68af129a1ab36",
-          "core": "c2",
-          "interpretation": "突然の衝撃が大きく響く音",
+          "core": "c1",
+          "interpretation": "突然の衝撃が音となって伝わる",
           "gloss": "破裂音",
           "status": "verified"
         },

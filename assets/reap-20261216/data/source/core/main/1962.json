@@ -359,7 +359,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "奥まで深く近い",
+          "image": "内側深くまで届く",
           "origin": {
             "parts": [
               {
@@ -367,23 +367,10 @@
                 "meaning": "最も奥の"
               }
             ],
-            "meaning": "最も内側の"
+            "meaning": "最も内側の",
+            "detail": "後期ラテン語 intimare（知らせる）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "相手に知らせる",
-          "origin": {
-            "parts": [
-              {
-                "form": "後期ラテン語 intimare",
-                "meaning": "知らせる"
-              }
-            ],
-            "meaning": "内まで届くよう伝える"
-          },
-          "bridge": ""
+          "bridge": "心の内まで知るなら親しく、思いを相手の心に届けるならほのめかす。動詞は語尾の発音も変わる。"
         }
       ],
       "examples": [
@@ -454,16 +441,16 @@
         {
           "key": "mw/3/vt/1/1",
           "fingerprint": "0f3ecf8a56bb375d173edf54d977eac9ffb03cb9d1f597a63adaa2a3500142d2",
-          "core": "c2",
-          "interpretation": "はっきり言わず相手に悟らせる",
+          "core": "c1",
+          "interpretation": "心の内をそれとなく相手に伝える",
           "gloss": "ほのめかす",
           "status": "verified"
         },
         {
           "key": "mw/3/vt/2/1",
           "fingerprint": "994d49359c474dc0e8c6f2bde58c3ef94b88b770c5bb36d219105593edd6688a",
-          "core": "c2",
-          "interpretation": "定めた手段で相手に伝える",
+          "core": "c1",
+          "interpretation": "決まった形で内容を相手に知らせる",
           "gloss": "正式に通知する",
           "status": "verified"
         }

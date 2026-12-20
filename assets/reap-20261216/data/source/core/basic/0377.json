@@ -317,7 +317,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "好感が持てる",
+          "image": "細かな加減がちょうどよい",
           "origin": {
             "parts": [
               {
@@ -331,25 +331,7 @@
             ],
             "meaning": "知らない"
           },
-          "bridge": "「無知な」から「気難しい」「繊細な」などを経て好意的な評価へ。"
-        },
-        {
-          "id": "c2",
-          "image": "細かな差に敏感",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 ne-",
-                "meaning": "否定"
-              },
-              {
-                "form": "scire",
-                "meaning": "知る"
-              }
-            ],
-            "meaning": "知らない"
-          },
-          "bridge": "かつては好みのうるささにも使われた。"
+          "bridge": "「無知な」から「気難しい」「繊細な」などを経て好意的な評価へ。加減を見分ける側では敏感さ、合った結果では心地よさに注目する。"
         }
       ],
       "examples": [
@@ -381,7 +363,7 @@
           "key": "mw/1/adjective/2c/1",
           "fingerprint": "c0dc2006bcedb15e0609fc9dd493573d77d79c94f308fafe871239eceffcc727",
           "core": "c1",
-          "interpretation": "技の見事さに感心する",
+          "interpretation": "技の加減のよさに感心する",
           "gloss": "見事な",
           "status": "verified"
         },
@@ -404,15 +386,15 @@
         {
           "key": "mw/1/adjective/4/1",
           "fingerprint": "23ba26779040b2f329d40578b12330ebe680337c6eb823649f4e38db2d51fb67",
-          "core": "c2",
-          "interpretation": "わずかな違いまで見分ける",
+          "core": "c1",
+          "interpretation": "わずかな差まで見分ける必要がある",
           "gloss": "微妙な",
           "status": "verified"
         },
         {
           "key": "mw/1/adjective/5a/1",
           "fingerprint": "0e613117f4f470a8889364de54af0dc8eed1d7b41d128e6aa52b59251c6dda4e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "小さな違いも気になって選り好みする",
           "gloss": "好みがうるさい",
           "status": "verified"
@@ -420,7 +402,7 @@
         {
           "key": "mw/1/adjective/5b/1",
           "fingerprint": "be7ca213c009ccd3ced870d59db58cba9cde64886d6b7cc8456c4fd490e8a91b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "場に合うかを鋭く感じ取る",
           "gloss": "鋭い",
           "status": "verified"
@@ -895,7 +877,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "心が満たされる",
+          "image": "望みにかなって心が弾む",
           "origin": {
             "parts": [
               {
@@ -909,43 +891,7 @@
             ],
             "meaning": "運に恵まれた"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "うまくかみ合う",
-          "origin": {
-            "parts": [
-              {
-                "form": "hap",
-                "meaning": "運・巡り合わせ"
-              },
-              {
-                "form": "-y",
-                "meaning": "〜に恵まれた"
-              }
-            ],
-            "meaning": "運に恵まれた"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "やたらに〜する",
-          "origin": {
-            "parts": [
-              {
-                "form": "hap",
-                "meaning": "運・巡り合わせ"
-              },
-              {
-                "form": "-y",
-                "meaning": "〜に恵まれた"
-              }
-            ],
-            "meaning": "運に恵まれた"
-          },
-          "bridge": "複合語の後半で、度を越した行動や状態を指す。"
+          "bridge": "人なら喜び、その人を喜ばせる出来事なら幸運や好都合を指す。複合語では夢中になりすぎることもある。"
         }
       ],
       "examples": [
@@ -992,7 +938,7 @@
         {
           "key": "mw/1/adjective/2/1",
           "fingerprint": "37bb10922ca4e6126b952de4d9b3ac1a624724cb4493d294ffca76d180010648",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "偶然が都合よく働く",
           "gloss": "幸運な",
           "status": "verified"
@@ -1000,15 +946,15 @@
         {
           "key": "mw/1/adjective/3/1",
           "fingerprint": "2bf486ddcc49d4cd1a5ee7d064220f5b580d5bbab3aa3271177ad7ddaa1d60c7",
-          "core": "c2",
-          "interpretation": "異なる長所が引き立て合う",
+          "core": "c1",
+          "interpretation": "長所が望ましい形でかみ合う",
           "gloss": "見事な",
           "status": "verified"
         },
         {
           "key": "mw/1/adjective/4a/1",
           "fingerprint": "f76ee10e5003ef43b8c888f2078021981eca0b54efa867c2683756416802c210",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "疲れで妙に浮かれ歯止めが利かない",
           "gloss": "妙にハイな",
           "status": "verified"
@@ -1016,15 +962,15 @@
         {
           "key": "mw/1/adjective/4b/1",
           "fingerprint": "ca6414ea1501692025da81b60d67a04727a9dd146b072a435974b644b1179d74",
-          "core": "c3",
-          "interpretation": "すぐにカードを出したがる",
+          "core": "c1",
+          "interpretation": "カードを出すのに夢中になりすぎる",
           "gloss": "カードを乱発する",
           "status": "verified"
         },
         {
           "key": "mw/1/adjective/4c/1",
           "fingerprint": "e9099eb636a8cd13dd6f26562fabf16f3da7cf5ecff4d421037338e60168d58c",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "撮るのが好きで何度も撮る",
           "gloss": "写真好きの",
           "status": "verified"
@@ -1072,7 +1018,7 @@
         {
           "key": "extra/a happy medium",
           "fingerprint": "52129c6b508c13f2fb397c1c8cce27eb1425be6784e83eba6209723dadd764a1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "両側の要求がほどよく釣り合う",
           "gloss": "ちょうどよい中間点",
           "status": "verified"

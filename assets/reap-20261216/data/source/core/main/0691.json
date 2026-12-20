@@ -413,7 +413,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "行き先を決めて託す",
+          "image": "後戻りしにくい一歩を踏み出す",
           "origin": {
             "parts": [
               {
@@ -425,31 +425,18 @@
                 "meaning": "送る・放す"
               }
             ],
-            "meaning": "送り合わせて結び付ける"
+            "meaning": "送り合わせて結び付ける",
+            "detail": "ラテン語 committere（行う・罪を犯す）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "好ましくない行為を実行する",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 committere",
-                "meaning": "行う・罪を犯す"
-              }
-            ],
-            "meaning": "行為に及ぶ"
-          },
-          "bridge": "ラテン語にもある用法。「委ねる」との関係は不明。"
+          "bridge": "人や資金なら行き先を固めて託し、自分なら責任を負う。罪を犯す意味は行為に踏み込む点で捉え、由来のつながりは断定しない。"
         }
       ],
       "examples": [
         {
           "key": "mw/1/vt/1/1",
           "fingerprint": "58dd28b6dbfdff850925718b4a4a37664c7f2cba4424c29dbd1131434b49ddc4",
-          "core": "c2",
-          "interpretation": "盗むという罪に手を染める",
+          "core": "c1",
+          "interpretation": "窃盗という行為に踏み込む",
           "gloss": "窃盗を働いた",
           "status": "verified"
         },
@@ -465,7 +452,7 @@
           "key": "mw/1/vt/2b/1",
           "fingerprint": "e8d4a63faf8cb9ea4dc92b89e54c50157bd6070887b2a43aea23dee8b3e01c75",
           "core": "c1",
-          "interpretation": "資金の使い道を決める",
+          "interpretation": "資金を特定の目的に振り向ける",
           "gloss": "資金を充てた",
           "status": "verified"
         },
@@ -497,7 +484,7 @@
           "key": "mw/1/vt/3c/1",
           "fingerprint": "dcee76f641d1b3b22013b62af1e0d18906ba00fae45e2acd63f47b8fa5ec5b1a",
           "core": "c1",
-          "interpretation": "忘れぬよう記憶に預ける",
+          "interpretation": "記憶にしっかり定着させる",
           "gloss": "記憶に刻んだ",
           "status": "verified"
         },
@@ -545,7 +532,7 @@
           "key": "extra/commit to paper",
           "fingerprint": "1794ea11df5536b34b176e47ada71aa791415167e78e2f0664d4b3128eb5e34f",
           "core": "c1",
-          "interpretation": "記憶を紙の上に残す",
+          "interpretation": "紙に書いて記憶を固定する",
           "gloss": "書き留めた",
           "status": "verified"
         },

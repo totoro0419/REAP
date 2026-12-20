@@ -12,45 +12,18 @@
       "cores": [
         {
           "id": "c1",
-          "image": "力を注いで働く",
+          "image": "力を働かせて結果を生む",
           "origin": {
             "parts": [
               {
                 "form": "古英語 weorc",
-                "meaning": "行い、労働"
+                "meaning": "行い、労働、作業、成果物"
               }
             ],
-            "meaning": "仕事、行い"
+            "meaning": "仕事、行い",
+            "detail": "古英語 wyrcan（行う、作る）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "作用して変化を生む",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 wyrcan",
-                "meaning": "行う、作る"
-              }
-            ],
-            "meaning": "働く、動かす"
-          },
-          "bridge": "働き手を人から機械や自然の力にまで広げる。"
-        },
-        {
-          "id": "c3",
-          "image": "手を加えて形にする",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 weorc",
-                "meaning": "作業、成果物"
-              }
-            ],
-            "meaning": "作る、作られたもの"
-          },
-          "bridge": ""
+          "bridge": "人なら労力を注ぎ、機械なら動き、方法なら効果を発揮する。力を注いだ成果も指す。"
         }
       ],
       "examples": [
@@ -81,7 +54,7 @@
         {
           "key": "mw/1/vi/2/1",
           "fingerprint": "659634a4e2f9b4aa9faa3252d18a7154b653e8a4f423489fa37acabe9cdb839d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "機械が本来の動きをする",
           "gloss": "作動する",
           "status": "verified"
@@ -89,7 +62,7 @@
         {
           "key": "mw/1/vi/3/1",
           "fingerprint": "883b7d9d52fe9c04254ab82212c0935cf94939f91ccfcd639edfbfc50d29345f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "方法が望ましい効果を出す",
           "gloss": "うまくいく",
           "status": "verified"
@@ -97,7 +70,7 @@
         {
           "key": "mw/1/vi/4/1",
           "fingerprint": "ee165f05cf079a37208e018c2c9affd1a6e4ecde3a38d3e2018b915d2701471c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "状況がある方向に力を及ぼす",
           "gloss": "有利に働く",
           "status": "verified"
@@ -113,7 +86,7 @@
         {
           "key": "mw/1/vi/6a/1",
           "fingerprint": "6e026258be32cfb02ea2ade7f03066d379f67344dbd9646703c25ca367f11a3d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "力を受けて互いにずれ動く",
           "gloss": "こすれ合う",
           "status": "verified"
@@ -121,7 +94,7 @@
         {
           "key": "mw/1/vi/6b/1",
           "fingerprint": "c857747df93b471413220c9b84ffb7a9c8456bc7307211226cc8da968cf486b7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "動きの積み重ねで固定が外れる",
           "gloss": "緩む",
           "status": "verified"
@@ -129,7 +102,7 @@
         {
           "key": "mw/1/vi/6c/1",
           "fingerprint": "855eef0053b3884447a9de90586c27997d2ffda1fb4d3cd31f315b5389fc8a54",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "筋肉が繰り返し動く",
           "gloss": "絶えず動く",
           "status": "verified"
@@ -137,7 +110,7 @@
         {
           "key": "mw/1/vi/6d/1",
           "fingerprint": "e2ddc418e751309f20a19f444543b648cb8ca345e8489d3d92df8dc5b9a5b8bd",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "内部の働きで生地が変化する",
           "gloss": "発酵する",
           "status": "verified"
@@ -145,7 +118,7 @@
         {
           "key": "mw/1/vi/7/1",
           "fingerprint": "cf43c399d20000afb8b699be863004550a7dac036f468deb1aa8162416efe301",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "手を加えると思うように形が変わる",
           "gloss": "扱いやすい",
           "status": "verified"
@@ -153,7 +126,7 @@
         {
           "key": "mw/1/vt/1/1",
           "fingerprint": "2ee8bb02249dcc3e838432d299335fa138ff860c605687ee023903da8be36d2c",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "収穫できるよう土地に手を入れる",
           "gloss": "耕す",
           "status": "verified"
@@ -161,7 +134,7 @@
         {
           "key": "mw/1/vt/2/1",
           "fingerprint": "06ed22029625eeb94438f887a5d449c395256ffaf68e4700c395244accfe8c46",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "驚くほど大きな効果を生む",
           "gloss": "てきめんに効く",
           "status": "verified"
@@ -169,7 +142,7 @@
         {
           "key": "mw/1/vt/3/1",
           "fingerprint": "e8e7388fdc0c3ceddffe9dacce7d06cf78158c4e63aa51938d67c2caa4c60141",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "計算を進めて答えを形にする",
           "gloss": "算出する",
           "status": "verified"
@@ -185,7 +158,7 @@
         {
           "key": "mw/1/vt/4b/1",
           "fingerprint": "439c4800052cbdca0e334ce3c165c4cbc1d4f07a820a07a6a65356d141495e78",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "魅力を相手に効果的に働かせる",
           "gloss": "魅力を発揮する",
           "status": "verified"
@@ -193,7 +166,7 @@
         {
           "key": "mw/1/vt/4c/1",
           "fingerprint": "668426990d3d2aef48b394e2463490596ca3e5965c495ecfc7febf2232f85bfa",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "力を伝えて機構を動かす",
           "gloss": "操作する",
           "status": "verified"
@@ -209,7 +182,7 @@
         {
           "key": "mw/1/vt/5b/1",
           "fingerprint": "5d1af22f38973b34138788eabc3d55e9d081f8ca4906fd610d5fccff968e285d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "人々に直接働きかけて味方にする",
           "gloss": "支持を取り付ける",
           "status": "verified"
@@ -225,7 +198,7 @@
         {
           "key": "mw/1/vt/7a/1",
           "fingerprint": "52876be41b6a66394f678d2d26c727094db4162fbda0546ad5750395fac6738d",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "何度も力を加えて均一にする",
           "gloss": "こねる",
           "status": "verified"
@@ -233,7 +206,7 @@
         {
           "key": "mw/1/vt/7b/1",
           "fingerprint": "ce794c8ab89fe3cc5ebf042bb86aa97326617e0894e14e53ab954b5963554b09",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "道具の力で材質や形を変える",
           "gloss": "鍛える",
           "status": "verified"
@@ -241,7 +214,7 @@
         {
           "key": "mw/1/vt/8a/1",
           "fingerprint": "92a608cf17e99c226508c9e95a61c0acc31e745444f20c253e8076c7aa3b8cb0",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "材料を別の物に作り変える",
           "gloss": "加工する",
           "status": "verified"
@@ -249,7 +222,7 @@
         {
           "key": "mw/1/vt/8b/1",
           "fingerprint": "82784bf0838584203a5ae7b3ea8180acc1caa10b8f29876cb1b71db6aa59a73c",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "針を動かして飾りを形にする",
           "gloss": "飾り縫いする",
           "status": "verified"
@@ -257,7 +230,7 @@
         {
           "key": "mw/1/vt/8b.especially/1",
           "fingerprint": "fa464c7ab8010aef9c579067653acf0073b99a45599dad8acd05b86cad428ab2",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "糸で図柄を作り出す",
           "gloss": "刺しゅうする",
           "status": "verified"
@@ -265,7 +238,7 @@
         {
           "key": "mw/1/vt/9a/1",
           "fingerprint": "efdde41ea3879647863bdb993dbfa8dedd8f7d8173d5672ca2e292329f9bb593",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "小刻みに力を加えて離す",
           "gloss": "動かして外す",
           "status": "verified"
@@ -273,7 +246,7 @@
         {
           "key": "mw/1/vt/9b/1",
           "fingerprint": "3f9fb947b4774baf62d5191ab1dee49d21f73c9d3eabef762e7b50c2a21429de",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "条件を組み合わせて望む結果を作る",
           "gloss": "調整する",
           "status": "verified"
@@ -281,7 +254,7 @@
         {
           "key": "mw/1/vt/10a/1",
           "fingerprint": "310717608c112b053522d547cda684d8dfe33ddbbef810efa3f1b75b0f756cbf",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "自分への働きかけで興奮が高まる",
           "gloss": "自分を追い込む",
           "status": "verified"
@@ -289,7 +262,7 @@
         {
           "key": "mw/1/vt/10b/1",
           "fingerprint": "300a57f6d7a8c42703ff910df6f996b47268c66e1f5b5a6cf165fcec2d9506a9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手に巧みに働きかけ要求を通す",
           "gloss": "うまく言いくるめる",
           "status": "verified"
@@ -329,7 +302,7 @@
         {
           "key": "mw/2/noun/3a/1",
           "fingerprint": "a53eb9d5a076d3d9f7fc01d400dcd979ff85605d89bb2dc0f0bc4cfeb5b5842b",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "人が力を注いで生み出した結果",
           "gloss": "成果",
           "status": "verified"
@@ -337,7 +310,7 @@
         {
           "key": "mw/2/noun/3b/1",
           "fingerprint": "2ab72f50830a4f08440cfbee5dce831e858fc6210e07d8920de2e6af16d9f4d5",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "創作活動で生み出した一つのもの",
           "gloss": "作品",
           "status": "verified"
@@ -353,7 +326,7 @@
         {
           "key": "mw/2/noun/4b/1",
           "fingerprint": "75c4defeded1cca4d68658870404dd0e23130f305cad20bf40155b131eab1159",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "材料に手を加えた工芸品",
           "gloss": "銀細工",
           "status": "verified"
@@ -361,7 +334,7 @@
         {
           "key": "mw/2/noun/5a/1",
           "fingerprint": "77c26954cb979d76bdd1e4fd63449ff42b0c847f2ba30153495de9a25b00aef2",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "土木工事で築き上げた物",
           "gloss": "構造物",
           "status": "verified"
@@ -369,7 +342,7 @@
         {
           "key": "mw/2/noun/5b/1",
           "fingerprint": "7320158915ea12295f6c3726b9a9f63399117a2dc4bce1835ce7ea7610d649c3",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "守りのために築いた建造物",
           "gloss": "防御施設",
           "status": "verified"
@@ -377,7 +350,7 @@
         {
           "key": "mw/2/noun/6/1",
           "fingerprint": "a6084bf9c47f7eaf0e13d574848e8975b44e79f8d7d37d703a1f736562d931bd",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "製造のための設備をまとめた場所",
           "gloss": "工場",
           "status": "verified"
@@ -385,7 +358,7 @@
         {
           "key": "mw/2/noun/7/1",
           "fingerprint": "16b0c8bf73c92a37894cf70f865be9fc40b767f8492308af9bbb60e6b668d599",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "機械を動かす内側の仕組み",
           "gloss": "内部機構",
           "status": "verified"
@@ -393,23 +366,23 @@
         {
           "key": "mw/2/noun/8a/1",
           "fingerprint": "eb0c17430e17fc4ce0e145557d73a038f6412cca49a3a6892bcb3c81cc242c7a",
-          "core": "c3",
-          "interpretation": "用意できる物をすべて組み合わせる",
+          "core": "c1",
+          "interpretation": "提供できる品を一式そろえる",
           "gloss": "全部のせ",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/8b/1",
           "fingerprint": "76455eb70afc5958b1af0dde88fbea540a297fbbfd5516aaa6d28b6fd056316a",
-          "core": "c2",
-          "interpretation": "手加減せず一切を相手に浴びせる",
+          "core": "c1",
+          "interpretation": "持てる力を残らず相手にぶつける",
           "gloss": "徹底的に攻撃する",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/9a/1",
           "fingerprint": "011810b68d63b79bf22ad044dee5342d325261c0b1f76358369ad5cd28746434",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "力が物体を動かして移すエネルギー",
           "gloss": "仕事",
           "status": "verified"
@@ -417,7 +390,7 @@
         {
           "key": "mw/2/noun/9b/1",
           "fingerprint": "69d6d17fd0fe908d01e3fca405d292eeada828b320b5fda12ae58e5f89d7ae19",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "自然の力が物に及ぼす働き",
           "gloss": "作用",
           "status": "verified"
@@ -425,7 +398,7 @@
         {
           "key": "mw/2/noun/9c/1",
           "fingerprint": "8635b05281eca32830b3da7657bbc6de427bfa935707321a061aa3399fc13032",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "自然の働きで生まれた地形",
           "gloss": "作用の結果",
           "status": "verified"
@@ -433,7 +406,7 @@
         {
           "key": "mw/2/noun/10a/1",
           "fingerprint": "4731660a15bd26d2c9ed58f0d98562226dfca36764a638fb9de1f5f420d93ea8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "期待された効果を発揮する",
           "gloss": "働きをする",
           "status": "verified"
@@ -441,7 +414,7 @@
         {
           "key": "mw/2/noun/10b/1",
           "fingerprint": "2270ff135849b7cb34bb0a587d4e0f1057212a8edd5fcfb262d7a5a84e070f01",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "仕上がりに表れた作業の質",
           "gloss": "仕事ぶり",
           "status": "verified"
@@ -457,7 +430,7 @@
         {
           "key": "mw/2/noun/12/1",
           "fingerprint": "1ecbe4b8b14e3fdd3e6d132fc0cd50dd1576f905dc0758ed3dc04d5d07b54d88",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "今まさに手を加えている物",
           "gloss": "加工材",
           "status": "verified"
@@ -505,7 +478,7 @@
         {
           "key": "extra/work out 計画",
           "fingerprint": "375647fd3f1696affca4424370e4e150f357fcd41029d53478af5b50a7b1c47c",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "条件をすり合わせ案を作る",
           "gloss": "練り上げる",
           "status": "verified"
@@ -513,7 +486,7 @@
         {
           "key": "extra/work out at",
           "fingerprint": "1487c0e1a2d3a5e7fb66ff7d8617f6ae7328d673fde2d2f6b92bb2ce1783f137",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "計算をたどるとその額になる",
           "gloss": "計算すると～になる",
           "status": "verified"
@@ -529,7 +502,7 @@
         {
           "key": "extra/work up the courage",
           "fingerprint": "16f39484d76fa9428f52b824312d9eceb046ae33aa4fbad5013803b67566a02c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "気持ちに働きかけて力を高める",
           "gloss": "奮い起こす",
           "status": "verified"
@@ -537,15 +510,15 @@
         {
           "key": "extra/work for 都合",
           "fingerprint": "e1d160ccdebbcb2a5e5e39f27b463303a3b366d9a3d3c5e77e030454421cd4d9",
-          "core": "c2",
-          "interpretation": "予定が相手の都合に合う",
+          "core": "c1",
+          "interpretation": "その予定で物事を進められる",
           "gloss": "都合がよい",
           "status": "verified"
         },
         {
           "key": "extra/at work",
           "fingerprint": "a9cda1edd968df5daa125c8c2efea58ba6fe43a4d944f73084d806ae4f1df874",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "複数の力が実際に働いている",
           "gloss": "作用している",
           "status": "verified"
@@ -561,7 +534,7 @@
         {
           "key": "extra/in the works",
           "fingerprint": "1a2df9c19b207490c18b63063cfe3c4ba58ebb516262a81a2d5d002b406d83dd",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "完成に向けて手が加えられている",
           "gloss": "制作中だ",
           "status": "verified"
@@ -577,7 +550,7 @@
         {
           "key": "extra/a work of art",
           "status": "verified",
-          "core": "c3",
+          "core": "c1",
           "gloss": "作品",
           "interpretation": "手をかけて生み出した作品",
           "fingerprint": "dce01884374f2b2e9ab134f91bfaf03c5caa7b68d4fed7dfc267ad494b956123"
@@ -595,31 +568,17 @@
       "cores": [
         {
           "id": "c1",
-          "image": "目的に役立てる",
+          "image": "実際に用いる",
           "origin": {
             "parts": [
               {
                 "form": "ラテン語 usus",
-                "meaning": "用いること"
+                "meaning": "用いること、習慣、慣れ"
               }
             ],
             "meaning": "使用、活用"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "繰り返して定着する",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 usus",
-                "meaning": "習慣、慣れ"
-              }
-            ],
-            "meaning": "習慣、慣行"
-          },
-          "bridge": "繰り返し使うことで普段の行動や慣れが生まれる。"
+          "bridge": "繰り返し用いれば習慣になる。used toは過去の習慣だけでなく、以前の状態にも使う。"
         }
       ],
       "examples": [
@@ -690,8 +649,8 @@
         {
           "key": "mw/1/vi/1/1",
           "fingerprint": "356779c2e3108631b99818791e92ab022b96c8917fc56ac2bde31d419e25494e",
-          "core": "c2",
-          "interpretation": "かつて続いていた状態を振り返る",
+          "core": "c1",
+          "interpretation": "昔はそれが普通の状態だった",
           "gloss": "以前は～があった",
           "status": "verified"
         },
@@ -794,7 +753,7 @@
         {
           "key": "mw/2/noun/6a(1)/1",
           "fingerprint": "265d07342d1e23b4493b75779e726c5970c8dcbcec1c83a5198b154c75f8bce9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "言葉が繰り返し使われること",
           "gloss": "使用",
           "status": "verified"
@@ -802,7 +761,7 @@
         {
           "key": "mw/2/noun/6a(2)/1",
           "fingerprint": "5beff0e831f228eeed9c3270c7b798af01c1c203b9f40ca77b09e78101317769",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "地域で定着した行い",
           "gloss": "慣習",
           "status": "verified"
@@ -810,7 +769,7 @@
         {
           "key": "extra/used to do 習慣",
           "fingerprint": "a4e7ffd79de3add8a0bf846025b808b7a192318526551f0ffa1af0482c65bb6a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "過去に繰り返したことを振り返る",
           "gloss": "昔はよく～した",
           "status": "verified"
@@ -818,15 +777,15 @@
         {
           "key": "extra/didn't use to",
           "fingerprint": "f3bba09d0337cf60bc84200cd17978a2cd3a5e6ecc7eff286005345fc5ca9c42",
-          "core": "c2",
-          "interpretation": "かつての状態が今と違う",
+          "core": "c1",
+          "interpretation": "当時の常態と今を対比する",
           "gloss": "以前は～でなかった",
           "status": "verified"
         },
         {
           "key": "extra/did ... use to",
           "fingerprint": "725877c54607172f3adca65be115f8583f07ea1fc9a0c2288081cfc7093fb15d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "以前に続いていた状況を問う",
           "gloss": "以前は～していたか",
           "status": "verified"
@@ -834,7 +793,7 @@
         {
           "key": "extra/be used to doing",
           "fingerprint": "293e6d22fe7618d3290c08b97126595075521738f941c64d54508af3fe8ba89d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "繰り返すうち普通のことになっている",
           "gloss": "慣れている",
           "status": "verified"
@@ -842,7 +801,7 @@
         {
           "key": "extra/get used to 名詞",
           "fingerprint": "9ae61f24d33f699b78a094f7d1018b3f44e10b71d650507e956ea683bb4d8224",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "なじみのないものが日常に変わる",
           "gloss": "慣れる",
           "status": "verified"
@@ -874,7 +833,7 @@
         {
           "key": "extra/come into use",
           "fingerprint": "efc54dba26d509c0e37a6074d63570456f034ccad0b3e0d76ba4ccf4cf4e3052",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "人々の間で用いられ始める",
           "gloss": "使われ始める",
           "status": "verified"
@@ -882,7 +841,7 @@
         {
           "key": "extra/go out of use",
           "fingerprint": "a92663c7f93f39801bc96cde7843cc8f3936c43e090bb06558064c6808bba182",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "慣習として定着した使い方が廃れる",
           "gloss": "使われなくなる",
           "status": "verified"

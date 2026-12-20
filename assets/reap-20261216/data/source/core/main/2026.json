@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "力を加えて形づくる",
+          "image": "力を込めて道を切り開く",
           "origin": {
             "parts": [
               {
@@ -20,23 +20,10 @@
                 "meaning": "金属を鍛える"
               }
             ],
-            "meaning": "金属を加工する"
+            "meaning": "金属を加工する",
+            "detail": "英語 forge（困難を押して進む（語源不詳））。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "力強く進む",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 forge",
-                "meaning": "困難を押して進む（語源不詳）"
-              }
-            ],
-            "meaning": "力を込めて前進する"
-          },
-          "bridge": ""
+          "bridge": "硬い金属を打って形を作る力を、困難を押し切って進む力に重ねる。前進の意味の由来は不詳。"
         }
       ],
       "examples": [
@@ -76,7 +63,7 @@
           "key": "mw/2/vt/2/1",
           "fingerprint": "e0da2f116472aad0830a8c27027d37a1ae166a468c8ce056577012b6e24c2837",
           "core": "c1",
-          "interpretation": "本物そっくりに作り上げる",
+          "interpretation": "本物に似せて形を作り込む",
           "gloss": "偽造する",
           "status": "verified"
         },
@@ -84,7 +71,7 @@
           "key": "mw/2/vt/3/1",
           "fingerprint": "e7101f565376610b37a2faac2a033027ffd5e1326784e61775b0f024b731f58e",
           "core": "c1",
-          "interpretation": "努力を重ね強い関係を築く",
+          "interpretation": "困難を越えて強い関係を作り上げる",
           "gloss": "結ぶ",
           "status": "verified"
         },
@@ -107,7 +94,7 @@
         {
           "key": "mw/3/vi/1/1",
           "fingerprint": "41e506a61c317c810a7a47c629727f261f8b727a28633f70f22c7100811f5107",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "抵抗を押しのけて進む",
           "gloss": "押し進む",
           "status": "verified"
@@ -115,7 +102,7 @@
         {
           "key": "mw/3/vi/2/1",
           "fingerprint": "2144f3907e68253e734f807b2f7ea1c10dbc38dbeedbc3158ed143a15341f8ac",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "勢いをつけて前に出る",
           "gloss": "躍り出る",
           "status": "verified"
@@ -123,8 +110,8 @@
         {
           "key": "extra/forge ahead with",
           "fingerprint": "a48636812f5ec2a62921c9f6a7af92502b89d89c8a38d5ff83c8226aa32ec188",
-          "core": "c2",
-          "interpretation": "障害があっても歩みを止めない",
+          "core": "c1",
+          "interpretation": "障害を押し切り前へ進み続ける",
           "gloss": "邁進する",
           "status": "verified"
         }

@@ -167,7 +167,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "付いているものをはぎ取る",
+          "image": "表面から一枚はぎ取る",
           "origin": {
             "parts": [
               {
@@ -175,23 +175,10 @@
                 "meaning": "奪い取る"
               }
             ],
-            "meaning": "身に付けたものを奪う"
+            "meaning": "身に付けたものを奪う",
+            "detail": "中低ドイツ語 strippe など（推定）（細いひも）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "細長く延びる帯",
-          "origin": {
-            "parts": [
-              {
-                "form": "中低ドイツ語 strippe など（推定）",
-                "meaning": "細いひも"
-              }
-            ],
-            "meaning": "細長い一片"
-          },
-          "bridge": ""
+          "bridge": "動作に注目すれば何かを取り去ること。はぎ取った皮のような細長い一片を思い浮かべると帯状の物にもつながる。"
         }
       ],
       "examples": [
@@ -294,15 +281,15 @@
         {
           "key": "mw/2/noun/1a/1",
           "fingerprint": "0121d61d45a1bce7f9234d6686377a56d027ade57e2da8b7fd28d80db6fb6b8e",
-          "core": "c2",
-          "interpretation": "紙を幅の狭い帯に切る",
+          "core": "c1",
+          "interpretation": "切り離した細長い紙の一片",
           "gloss": "短冊状の紙片",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/1b/1",
           "fingerprint": "f1fb0a972b641641fb57644f275b99f252674d03d4e55f67335c3a23e9a52a7f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "陸地が帯状に延びてつなぐ",
           "gloss": "細長い土地",
           "status": "verified"
@@ -310,7 +297,7 @@
         {
           "key": "mw/2/noun/2/1",
           "fingerprint": "53f5b462c3ea08cb11e2efbf2a51881e2fccf8708cc5d98e16792bbd9d36a358",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "飛行機が走れる細長い地面",
           "gloss": "滑走路",
           "status": "verified"
@@ -318,7 +305,7 @@
         {
           "key": "mw/2/noun/3/1",
           "fingerprint": "5c99715b96abfa4fa9756ee3831711fb66532ed4cc6618781ccb4b7c224eab1b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "道沿いに店が帯状に連なる",
           "gloss": "帯状の商業地区",
           "status": "verified"
@@ -326,7 +313,7 @@
         {
           "key": "mw/2/noun/4/1",
           "fingerprint": "181008806e482714992d444ad5f953e5a0f261192eafd44274f920a5bf16c94b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "コマが帯のように並ぶ",
           "gloss": "続き漫画・コマ漫画",
           "status": "verified"

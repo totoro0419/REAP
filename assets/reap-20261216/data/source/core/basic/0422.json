@@ -422,35 +422,21 @@
       "cores": [
         {
           "id": "c1",
-          "image": "申し分がない",
+          "image": "細部まで粗さがない",
           "origin": {
             "parts": [
               {
                 "form": "古フランス語 fin",
-                "meaning": "申し分なく仕上がった"
+                "meaning": "申し分なく仕上がった、精緻な"
               }
             ],
             "meaning": "申し分なく仕上がった"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "きめが細かい",
-          "origin": {
-            "parts": [
-              {
-                "form": "古フランス語 fin",
-                "meaning": "精緻な"
-              }
-            ],
-            "meaning": "精緻な"
-          },
-          "bridge": ""
+          "bridge": "粗いところがなければ、粒は細かく、仕上がりは上質。日常の返事では気になる点がないことを示す。"
         },
         {
           "id": "c3",
-          "image": "金銭での決着",
+          "image": "違反に科す金銭",
           "origin": {
             "parts": [
               {
@@ -513,7 +499,7 @@
         {
           "key": "mw/1/adjective/3a(1)/1",
           "fingerprint": "dfffc55203e691e9ba08f83c51b43e2fc711ca97c857ffb80f601a34fed4600c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一本ごとの太さが小さい",
           "gloss": "細い",
           "status": "verified"
@@ -521,7 +507,7 @@
         {
           "key": "mw/1/adjective/3a(2)/1",
           "fingerprint": "3a8f3f40a29e2e4220efb0dcb2cf0db67f25287b9943170e5298239fed48aafa",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一粒ずつがごく小さい",
           "gloss": "細かな",
           "status": "verified"
@@ -529,7 +515,7 @@
         {
           "key": "mw/1/adjective/3a(3)/1",
           "fingerprint": "59956c0e589dfd129e08ddc6cc325b7f30dbcc56c5bbc1317308a03d53feeade",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "目を凝らすほど幅が狭い",
           "gloss": "細い",
           "status": "verified"
@@ -537,7 +523,7 @@
         {
           "key": "mw/1/adjective/3a(4)/1",
           "fingerprint": "60585fb33843a5d8017fef662a6b22b58d8c2a2a4db1b70ce79b973ae13a035a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "小さな模様まで丁寧に作られた",
           "gloss": "精巧な",
           "status": "verified"
@@ -545,7 +531,7 @@
         {
           "key": "mw/1/adjective/3a(5)/1",
           "fingerprint": "bcd3408da2ea475540602614a0118bdc1ca2079c15d8005ee5367e950bc971a4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "先に行くほど幅が小さくなる",
           "gloss": "鋭い",
           "status": "verified"
@@ -553,7 +539,7 @@
         {
           "key": "mw/1/adjective/3a(6)/1",
           "fingerprint": "92cba2751571e9baad731ab30e00bb0d1ae14e1d0c94b97bc8e8edbb3fb9598f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "ごく小さな幅で加減できる",
           "gloss": "微妙な",
           "status": "verified"
@@ -569,7 +555,7 @@
         {
           "key": "mw/1/adjective/4/1",
           "fingerprint": "8c6913c613fbb07f6feabaf62113ceebd5f9338704d3608d599d4e9b804364c4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "わずかな音の差まで聞き取れる",
           "gloss": "鋭い",
           "status": "verified"
@@ -626,14 +612,14 @@
           "key": "mw/2/adverb/1b/1",
           "fingerprint": "f6909dbe0b22b2e9591eeca35bf0d2a8d036caffccaec90b53b75a85b4b71ce6",
           "core": "c1",
-          "interpretation": "提案を受け入れ先へ進める",
+          "interpretation": "提案に問題点がないと認める",
           "gloss": "いいよ",
           "status": "verified"
         },
         {
           "key": "mw/2/adverb/1c/1",
           "fingerprint": "e3d8fe84dcc963c618ae75c8fd505ce31ea2448803bc7ac00ff0a3ab7f0ce5cc",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "切った一片を小さくそろえる",
           "gloss": "細かく",
           "status": "verified"
@@ -641,7 +627,7 @@
         {
           "key": "mw/2/adverb/2/1",
           "fingerprint": "bb9c03856d7657f2129f10e55eed2cd21bc110e4ab47c7ddfaf404b49cc58063",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "残り時間の幅を限界まで狭める",
           "gloss": "ぎりぎりで間に合う",
           "status": "verified"
@@ -665,7 +651,7 @@
         {
           "key": "mw/5/vt/2/1",
           "fingerprint": "3c1b61b3fb684e22be11cf2feb59431b1af7cd9ef3a0854fe74a7a08feb88f8a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "粒をさらに小さく砕く",
           "gloss": "細かくする",
           "status": "verified"
@@ -673,7 +659,7 @@
         {
           "key": "mw/5/vi/2/1",
           "fingerprint": "68cdaf688ab70088d2e5c5d6231bf9119f7417370100b9a1bc6d4784c595a09f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "枝分かれするにつれ細くなる",
           "gloss": "細くなる",
           "status": "verified"
@@ -697,7 +683,7 @@
         {
           "key": "extra/a fine line between",
           "fingerprint": "5fba0e1b117f05bf3b2cf65c79e2485fa1d30f5c2f6c91410c71b068c4202ebc",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "二つを分ける境がごく微妙な",
           "gloss": "紙一重の",
           "status": "verified"
@@ -705,7 +691,7 @@
         {
           "key": "extra/read the fine print",
           "fingerprint": "e84dcb6ba869fa5caa17826efc9e0fe4ed8541b22e64a4357653728474ef112f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "小さな活字で記された条件",
           "gloss": "細則",
           "status": "verified"
@@ -722,7 +708,7 @@
           "key": "extra/do just fine",
           "fingerprint": "f6177b70b637fa7be1d669331f5f1faebc5235b9a2958d06558ffd719e8b9c49",
           "core": "c1",
-          "interpretation": "結果に心配する点がない",
+          "interpretation": "結果に差し障りがないと見込む",
           "gloss": "うまくやれる",
           "status": "verified"
         },

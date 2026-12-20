@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "予定を順に示す",
+          "image": "進める手順を前もって組む",
           "origin": {
             "parts": [
               {
@@ -27,24 +27,6 @@
             "meaning": "公に書き出す"
           },
           "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "手順を組み込む",
-          "origin": {
-            "parts": [
-              {
-                "form": "ギリシャ語 pro",
-                "meaning": "前へ"
-              },
-              {
-                "form": "graphein",
-                "meaning": "書く"
-              }
-            ],
-            "meaning": "公に書き出す"
-          },
-          "bridge": "実行する順序を先に決めておく。"
         }
       ],
       "examples": [
@@ -60,7 +42,7 @@
           "key": "mw/1/noun/2a/1",
           "fingerprint": "7d67d529dcd50ad46a403cefb48928903f23e6bf10dfb1a2e93a1028591bd51c",
           "core": "c1",
-          "interpretation": "演目と出演者を印刷したもの",
+          "interpretation": "演目と出演者を進行順に印刷したもの",
           "gloss": "曲目表",
           "status": "verified"
         },
@@ -107,7 +89,7 @@
         {
           "key": "mw/1/noun/6a/1",
           "fingerprint": "11ca36a638114a6b5acefa95ea0aaee106830bb64e877ea73e19730ce16bb906",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "機械が実行する命令の列",
           "gloss": "プログラム",
           "status": "verified"
@@ -115,15 +97,15 @@
         {
           "key": "mw/1/noun/6c/1",
           "fingerprint": "07bd0e2ed35bd2777e8e452f4ba62245cbf7b5da350d284d5d06faebf0f9b474",
-          "core": "c2",
-          "interpretation": "成長を導く遺伝情報の働き",
+          "core": "c1",
+          "interpretation": "成長の手順を組み込んだ遺伝情報",
           "gloss": "発生の仕組み",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/6c.also/1",
           "fingerprint": "8d2ae3c9d71f32af0ca20b0afdad107cbf5bbcb605e13be1afdceac382c8ce28",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "生まれつき備わった行動の型",
           "gloss": "行動様式",
           "status": "verified"
@@ -147,15 +129,15 @@
         {
           "key": "mw/2/vt/2/1",
           "fingerprint": "6cbc1998326665c49946fb1566d155ba96bfd596f1f6d1d513a76796eb94535f",
-          "core": "c2",
-          "interpretation": "機械に動作を指示する",
+          "core": "c1",
+          "interpretation": "機械に動作の手順を与える",
           "gloss": "プログラムする",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/3a/1",
           "fingerprint": "4e0132ee562b2995e6bf39f64a9083ed8f6823f8d37afbef41b39ca186baaab5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "待ち時間を動作に組み込む",
           "gloss": "設定する",
           "status": "verified"
@@ -163,7 +145,7 @@
         {
           "key": "mw/2/vt/3b/1",
           "fingerprint": "7d49851fc08d264679672d05cfeb9a2dfd88b51b2c3a7eac76ee5ca579f906e0",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "点灯の順序を指定する",
           "gloss": "制御する",
           "status": "verified"
@@ -171,7 +153,7 @@
         {
           "key": "mw/2/vt/3c(1)/1",
           "fingerprint": "289f5ef46544546a71eeb3737ba335f7aefa3d44062c98f6bd63508a7e9890b4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "行動の型を遺伝情報に記す",
           "gloss": "組み込む",
           "status": "verified"
@@ -179,7 +161,7 @@
         {
           "key": "mw/2/vt/3c(2)/1",
           "fingerprint": "39e3ef670deb34c5991b998129e2b53ea385adc1b8c65e94ef5f2da7506449cf",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "生まれつき行動が決まっている",
           "gloss": "本能的に〜する",
           "status": "verified"
@@ -187,7 +169,7 @@
         {
           "key": "mw/2/vt/4/1",
           "fingerprint": "c1499185a2118a13344d05267d600e54b92742d96cb9e18b4710185a3a4d0b7d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "反復で期待の仕方を定着させる",
           "gloss": "刷り込む",
           "status": "verified"
@@ -195,7 +177,7 @@
         {
           "key": "extra/program something to do",
           "fingerprint": "678cd1ba867cd0c16c895033b82b9b2d70a7e9dd31715da204b8eb0c3f40b26e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "機器の動く条件を決める",
           "gloss": "設定する",
           "status": "verified"
@@ -229,7 +211,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "代価と引き換えに得る",
+          "image": "価値を認めて引き取る",
           "origin": {
             "parts": [
               {
@@ -239,21 +221,7 @@
             ],
             "meaning": "代価を払って得る"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "納得して受け入れる",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 bycgan",
-                "meaning": "代価を払って得る"
-              }
-            ],
-            "meaning": "代価を払って得る"
-          },
-          "bridge": ""
+          "bridge": "物なら代価を払って手に入れる。話なら、売り込まれた説明に納得して信じる。"
         }
       ],
       "examples": [
@@ -300,8 +268,8 @@
         {
           "key": "mw/1/vt/5/1",
           "fingerprint": "baebf1da842762db60e55f2c6533f72165404a4fe416c924dc67e06930909398",
-          "core": "c2",
-          "interpretation": "説明を本当だと受け取る",
+          "core": "c1",
+          "interpretation": "話を買うように本当だと受け入れる",
           "gloss": "信じる",
           "status": "verified"
         },
@@ -356,8 +324,8 @@
         {
           "key": "extra/buy into",
           "fingerprint": "87551874621d83a6bfde9e353643d859ae37397e9fa68ddaec68a5390a4ee399",
-          "core": "c2",
-          "interpretation": "考えに賛同して乗る",
+          "core": "c1",
+          "interpretation": "提案に価値を認めて自分も加わる",
           "gloss": "受け入れる",
           "status": "verified"
         },
@@ -406,7 +374,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "意味をつかむ",
+          "image": "表に出たことの意味をつかむ",
           "origin": {
             "parts": [
               {
@@ -420,43 +388,7 @@
             ],
             "meaning": "古英語understandanで理解する"
           },
-          "bridge": "位置と理解を結ぶ由来は確定していない。"
-        },
-        {
-          "id": "c2",
-          "image": "心情をくみ取る",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 under",
-                "meaning": "間に（異説あり）"
-              },
-              {
-                "form": "standan",
-                "meaning": "立つ"
-              }
-            ],
-            "meaning": "古英語understandanで理解する"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "情報から判断する",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 under",
-                "meaning": "間に（異説あり）"
-              },
-              {
-                "form": "standan",
-                "meaning": "立つ"
-              }
-            ],
-            "meaning": "古英語understandanで理解する"
-          },
-          "bridge": ""
+          "bridge": "言葉から内容を、振る舞いから心情を、知らせから事情をつかむ。古形の位置関係と理解を結ぶ由来は未確定。"
         }
       ],
       "examples": [
@@ -480,14 +412,14 @@
           "key": "mw/1/vt/1c/1",
           "fingerprint": "dff4dd0762e1ad0e339844845e6275001c0312f932a3b628576669532c47c92d",
           "core": "c1",
-          "interpretation": "仕組みを十分に知っている",
+          "interpretation": "仕組みを細部までつかむ",
           "gloss": "精通する",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/1d/1",
           "fingerprint": "fe47bf6b018b6e2d31307e31294cdc51bfb9c8db9cd2440c839202733de467fb",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "性格や考えを深く知る",
           "gloss": "よく理解する",
           "status": "verified"
@@ -495,7 +427,7 @@
         {
           "key": "mw/1/vt/1e/1",
           "fingerprint": "1949ed5e080ca8938c757b4a7c2eabc759878985fdd4259fc41dcf3207323376",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "同じ経験から感情を察する",
           "gloss": "気持ちが分かる",
           "status": "verified"
@@ -503,15 +435,15 @@
         {
           "key": "mw/1/vt/2/1",
           "fingerprint": "fbb3e0be9b622adcca540d36eb953c085f0d2b52883c96669c7c6f3082888cb4",
-          "core": "c3",
-          "interpretation": "伝え聞いた内容を述べる",
+          "core": "c1",
+          "interpretation": "聞いた情報を自分の認識として示す",
           "gloss": "〜と聞いている",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/3/1",
           "fingerprint": "8ae9ad765a5d2a6eb21997afce10f12039f2b1d2cff10d0f1699f875680be996",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "沈黙に意図を読み取る",
           "gloss": "解釈する",
           "status": "verified"
@@ -543,7 +475,7 @@
         {
           "key": "mw/1/vi/3/1",
           "fingerprint": "0ec5a9577d282ffbc7105f3a2eeab34dc8d86dca0125843f6126be6d288d1013",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "自分の把握した範囲を示す",
           "gloss": "私の理解では",
           "status": "verified"
@@ -551,7 +483,7 @@
         {
           "key": "mw/1/vi/4/1",
           "fingerprint": "75b2fd79de696a27ccd524385f161314666d1fffdb9b78ab492ea9e0bc638aec",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手の事情を受け止める",
           "gloss": "分かるよ",
           "status": "verified"
@@ -567,7 +499,7 @@
         {
           "key": "extra/understand someone doing",
           "fingerprint": "059b0f90eb82644f82bdc351f37f99c4903ab28be4c6f8fe884fb081f3b6f525",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "人がそう望む理由に共感する",
           "gloss": "無理もない",
           "status": "verified"
@@ -583,15 +515,15 @@
         {
           "key": "extra/be understood to have done",
           "fingerprint": "032ea2084aabc90f9c45ccb49ac26aa9bca64c061339d5f65b01bd7acce0c314",
-          "core": "c3",
-          "interpretation": "得られた情報に基づく見方",
+          "core": "c1",
+          "interpretation": "得た情報から事情をそう捉える",
           "gloss": "〜とみられる",
           "status": "verified"
         },
         {
           "key": "extra/give someone to understand",
           "fingerprint": "15253c497ece174d249aa47562632bf2ff59856ce67045947fe6729a1a54a960",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "人の説明からそう受け取る",
           "gloss": "〜と聞かされる",
           "status": "verified"
@@ -599,7 +531,7 @@
         {
           "key": "extra/it is understood that",
           "fingerprint": "7cf639260ea5d139e3853d276b671cc6d9c6c4ea07be6c7d182b227dc6baa7dd",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "言わずとも認識を共有する",
           "gloss": "暗黙の了解だ",
           "status": "verified"
@@ -617,7 +549,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "恩を感じて伝える",
+          "image": "おかげだと感謝を示す",
           "origin": {
             "parts": [
               {
@@ -627,21 +559,7 @@
             ],
             "meaning": "感謝する"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "結果を人に帰する",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 þancian",
-                "meaning": "感謝する"
-              }
-            ],
-            "meaning": "感謝する"
-          },
-          "bridge": ""
+          "bridge": "感謝は結果をもたらした相手に向く。悪い結果を誰かのおかげと言えば皮肉になる。"
         }
       ],
       "examples": [
@@ -656,8 +574,8 @@
         {
           "key": "mw/1/vt/2/1",
           "fingerprint": "d73d0ff98141404c838befc6b9728b84cf4705342e44d3b07bd807ba51f0597d",
-          "core": "c2",
-          "interpretation": "悪い結果を皮肉に自分に帰す",
+          "core": "c1",
+          "interpretation": "悪い結果も自分のおかげだと皮肉る",
           "gloss": "自業自得だ",
           "status": "verified"
         },
@@ -673,7 +591,7 @@
           "key": "extra/thank goodness",
           "fingerprint": "81fe7a87ebeee19a1ae4ffd1617e1f345ba2615386a94d24b136bd4177d111a1",
           "core": "c1",
-          "interpretation": "悪い結果を免れた安堵を示す",
+          "interpretation": "悪い結果を免れたことに感謝する",
           "gloss": "よかった",
           "status": "verified"
         },
@@ -704,7 +622,7 @@
         {
           "key": "extra/have someone to thank for",
           "fingerprint": "122a31a83832c94899d01eb131547cf518d1921e4762f2c4a35f3c972bccaa5b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "よい結果を生んだ人を示す",
           "gloss": "〜のおかげだ",
           "status": "verified"
@@ -712,7 +630,7 @@
         {
           "key": "extra/thanks to",
           "fingerprint": "b84d2af9ad5f5a9a8a3498797301192b1d482eeaba3b9f0081957e98e6b0734c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "よい結果につながった原因",
           "gloss": "〜のおかげで",
           "status": "verified"

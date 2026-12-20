@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "外へ投げ出す",
+          "image": "狙った先へ投げ込む",
           "origin": {
             "parts": [
               {
@@ -20,51 +20,10 @@
                 "meaning": "投げる"
               }
             ],
-            "meaning": "勢いよく放つ"
+            "meaning": "勢いよく放つ",
+            "detail": "中英語 cast（投げること、投げた結果）。英語 cast の古い動詞用法（曲げる、向きを変える）。中英語 casten（計算する、見積もる）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "形を与える、形が表れる",
-          "origin": {
-            "parts": [
-              {
-                "form": "中英語 cast",
-                "meaning": "投げること、投げた結果"
-              }
-            ],
-            "meaning": "投げ出されたものの形"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "向きが変わる",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 cast の古い動詞用法",
-                "meaning": "曲げる、向きを変える"
-              }
-            ],
-            "meaning": "一方へ傾ける"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c4",
-          "image": "計算して見通す",
-          "origin": {
-            "parts": [
-              {
-                "form": "中英語 casten",
-                "meaning": "計算する、見積もる"
-              }
-            ],
-            "meaning": "計算で答えを出す"
-          },
-          "bridge": "古くから計算にも使い、先の見通しも出す。"
+          "bridge": "向けた先が型なら形が、役なら配役が決まる。計算や予測は、数や見通しを出すという慣用的な使い方。"
         }
       ],
       "examples": [
@@ -104,7 +63,7 @@
           "key": "mw/1/vt/1d/1",
           "fingerprint": "39fe2459b61b2539896115dca617ee2edcb11046f4d8f5c0340b25b16ea4f483",
           "core": "c1",
-          "interpretation": "自分の意思を一票に託す",
+          "interpretation": "意思を託した票を投じる",
           "gloss": "一票を投じる",
           "status": "verified"
         },
@@ -151,15 +110,15 @@
         {
           "key": "mw/1/vt/2a(1)/1",
           "fingerprint": "4ef8549b711d1f9dfd99e5dbfe504ef0e05cb8fbbbdcbdfad2b0e085b54ecd61",
-          "core": "c4",
-          "interpretation": "個々の数字を足し合わせる",
+          "core": "c1",
+          "interpretation": "数を合わせ総計を出す",
           "gloss": "合計する",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/2a(2)/1",
           "fingerprint": "49dd0f46847711fa02e289ea265f2b373eaeb9a3c9336631a35b66010f563303",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "星の位置を計算して図にする",
           "gloss": "星占いの図を作る",
           "status": "verified"
@@ -167,31 +126,31 @@
         {
           "key": "mw/1/vt/3a/1",
           "fingerprint": "c968c50e14ed7c2919c5956b782c39c19c7a55b8e87eb93667943ffe0bb71d2f",
-          "core": "c2",
-          "interpretation": "主張に対話という形を与える",
+          "core": "c1",
+          "interpretation": "主張を対話という型に入れる",
           "gloss": "〜の形にまとめる",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/3b(1)/1",
           "fingerprint": "1856d36706f9cf8bbbbdcee5e9d4f44b4f0cdd06b8edf3a74eb4a8a42e25ca69",
-          "core": "c2",
-          "interpretation": "劇全体の役割を割り振る",
+          "core": "c1",
+          "interpretation": "俳優をそれぞれの役に当てる",
           "gloss": "配役を決める",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/3b(2)/1",
           "fingerprint": "bcf867a90ef64da1a9135b7545b21a8c8aa77d668b6890680f3bb22aeaae9515",
-          "core": "c2",
-          "interpretation": "asで演じさせる役を定める",
+          "core": "c1",
+          "interpretation": "asの後の役に俳優を当てる",
           "gloss": "〜役に起用する",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/4a/1",
           "fingerprint": "2fb20a9ed744c33037a210433ae7f8dfc0b45dc1aa451331dccf53695efa10b5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "砂の型に流して形を作る",
           "gloss": "鋳る",
           "status": "verified"
@@ -199,15 +158,15 @@
         {
           "key": "mw/1/vt/4b/1",
           "fingerprint": "dcc382054820fa8ce27bdeb453692a7d2ed2b8c6b0c364a9e21ffc73c4dd6503",
-          "core": "c2",
-          "interpretation": "溶かした金属を鐘の形に固める",
+          "core": "c1",
+          "interpretation": "溶けた金属を鐘の型に流す",
           "gloss": "鋳造する",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/5/1",
           "fingerprint": "e06935936f5bf8c289e87c8a66b68966be197c605eae10362a4739f3ff6c556d",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "形勢を有利な側へ傾ける",
           "gloss": "傾ける",
           "status": "verified"
@@ -215,7 +174,7 @@
         {
           "key": "mw/1/vt/6/1",
           "fingerprint": "5501ef65b22375e3e8fb539697ce0189e9cd4aad386f3781363219a5e7b26499",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "針に最初の編み目を作る",
           "gloss": "作り目をする",
           "status": "verified"
@@ -223,8 +182,8 @@
         {
           "key": "mw/1/vt/7/1",
           "fingerprint": "9770c4a43aedb6d9406358ae74b95341cef78ebba4b14c66c216a480769c98fd",
-          "core": "c3",
-          "interpretation": "湿気で板の形をゆがめる",
+          "core": "c1",
+          "interpretation": "湿気で板を一方へ曲げる",
           "gloss": "反らせる",
           "status": "verified"
         },
@@ -247,7 +206,7 @@
         {
           "key": "mw/1/vi/4a/1",
           "fingerprint": "39f2c07f9f93c02d73b5aa8e5a34ba67a248c2f05fa28bf516287fc773b28174",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "数を合わせて答えを出す",
           "gloss": "足し算をする",
           "status": "verified"
@@ -255,15 +214,15 @@
         {
           "key": "mw/1/vi/5/1",
           "fingerprint": "db40dc2c570d98d58c652c2f0c5357f9194cb3d247e4c066000ff05cafa56403",
-          "core": "c3",
-          "interpretation": "乾燥で板の形がゆがむ",
+          "core": "c1",
+          "interpretation": "乾いて板が片側へ曲がる",
           "gloss": "反る",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/6/1",
           "fingerprint": "344aec72ffaafeccab3480bbd447d2ca18f97af959970f903a1b3ddd5515ea88",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "向きを変えながら跡を探す",
           "gloss": "探し回る",
           "status": "verified"
@@ -271,7 +230,7 @@
         {
           "key": "mw/1/vi/7/1",
           "fingerprint": "020d92df38dac7b881f3d61bb5ebf4ac2c88f556966bc0971fd871ff7792e738",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "船首を左側へ振る",
           "gloss": "向きを変える",
           "status": "verified"
@@ -296,7 +255,7 @@
           "key": "mw/2/noun/1c/1",
           "fingerprint": "f20bb417b054a4a5f45bbf8a984efd1577118a8bf1ada78ebb14e6e9e916e447",
           "core": "c1",
-          "interpretation": "さいころを一度投げて出る目",
+          "interpretation": "さいころを一度投げる動作",
           "gloss": "さいころを一度振ること",
           "status": "verified"
         },
@@ -311,7 +270,7 @@
         {
           "key": "mw/2/noun/2a/1",
           "fingerprint": "a41c0b00348c4fb7198f230576ff397b2b4c3cacdcec9f4b7c1b3ba96fb99a2e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "物語を形作る組み立て",
           "gloss": "構成",
           "status": "verified"
@@ -319,7 +278,7 @@
         {
           "key": "mw/2/noun/2b(1)/1",
           "fingerprint": "4b87885745cf1a19c2c05cbeb2d3117daa41a88f79422bde9decb679590db7e3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "役を割り当てられた人々",
           "gloss": "出演者",
           "status": "verified"
@@ -327,7 +286,7 @@
         {
           "key": "mw/2/noun/2b(2)/1",
           "fingerprint": "dec353ea043f89b54c540804daf3d3517d96777f36c3626cc9b77f458a43a973",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "物語を形作る人物の集まり",
           "gloss": "登場人物の顔ぶれ",
           "status": "verified"
@@ -343,7 +302,7 @@
         {
           "key": "mw/2/noun/4a/1",
           "fingerprint": "e0f9728cfea0b412a6a7e49f226fd5c2df218c68fd93e920cc94146f4a03f0ce",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "視線の向かう方向",
           "gloss": "目の向き",
           "status": "verified"
@@ -351,7 +310,7 @@
         {
           "key": "mw/2/noun/4a.also/1",
           "fingerprint": "f7e9439175ce0ac512e6d577fe0ab19cbb0b895f4ea4856e39b7e3e718cfb4a3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "考え込む様子が目に表れる",
           "gloss": "目つき",
           "status": "verified"
@@ -367,7 +326,7 @@
         {
           "key": "mw/2/noun/6a(1)/1",
           "fingerprint": "0e25e7ec7347d73f7f90b50d1cd896621a58859bb5687a6115df3ce7f1f77e5c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "型から元の像を写したもの",
           "gloss": "石こうの複製",
           "status": "verified"
@@ -375,7 +334,7 @@
         {
           "key": "mw/2/noun/6a(2)/1",
           "fingerprint": "2d623f490a6848bf25d790faca992a371ac6e797fdc7d2be0deacb5c4a6c955b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "殻の跡に物質が詰まって写った形",
           "gloss": "鋳型にできた化石",
           "status": "verified"
@@ -383,7 +342,7 @@
         {
           "key": "mw/2/noun/6b/1",
           "fingerprint": "9f03d97073535da55cc243f6e33da60565a0a88033f575b947623fce0e1a06f6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "歯の形をそのまま写したもの",
           "gloss": "歯型",
           "status": "verified"
@@ -391,7 +350,7 @@
         {
           "key": "mw/2/noun/6c/1",
           "fingerprint": "034d8eaca2714fb19f176b16f96f780a7a66d14d89062e0a513a1a1c3ad7d2e3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "腕に合わせて固めた固定具",
           "gloss": "ギプス",
           "status": "verified"
@@ -399,15 +358,15 @@
         {
           "key": "mw/2/noun/7/1",
           "fingerprint": "8f18e0ef8f24eb80b635bac62a37742ff7feca3514facbdcb289b5d6295727ee",
-          "core": "c4",
-          "interpretation": "先の成り行きを読んだ結果",
+          "core": "c1",
+          "interpretation": "考えを先へ巡らせ出した見通し",
           "gloss": "予想",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/8a/1",
           "fingerprint": "f02324e700c2016e9c8e529f0ad4b2a5e7d4388fb77911140ba11ddae69aa0aa",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "写真全体にうっすら表れる色",
           "gloss": "色合い",
           "status": "verified"
@@ -415,7 +374,7 @@
         {
           "key": "mw/2/noun/8b/1",
           "fingerprint": "1077fe2450b14e482001abb372a76b9c7b16ab1cc84f0a1b20b7c0b1afbdf859",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "物語ににじみ出る悲しさ",
           "gloss": "気配",
           "status": "verified"
@@ -431,7 +390,7 @@
         {
           "key": "mw/2/noun/10a/1",
           "fingerprint": "3ba5e25c180905f649cc9258decc5586e1443d1a907af601debf95f37d84a8fe",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "顔の各部分が作る形",
           "gloss": "顔立ち",
           "status": "verified"
@@ -439,7 +398,7 @@
         {
           "key": "mw/2/noun/10b/1",
           "fingerprint": "180920c1cc6fe84e7e3dae38fa8294656df24ba07c3de296aede0872ea7e1fcf",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "考え方に表れる一定の傾き",
           "gloss": "思考の傾向",
           "status": "verified"
@@ -471,7 +430,7 @@
         {
           "key": "extra/cast about for",
           "fingerprint": "989c527851f3fa886e13475b84d9a44c45ba9fa45617c850aa28762b992e9ee0",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "あれこれ方向を変えて方策を探る",
           "gloss": "探し回る",
           "status": "verified"

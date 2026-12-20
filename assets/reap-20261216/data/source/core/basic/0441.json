@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "体から伸びる腕",
+          "image": "本体から伸びる腕",
           "origin": {
             "parts": [
               {
@@ -20,13 +20,14 @@
                 "meaning": "腕"
               }
             ],
-            "meaning": "腕"
+            "meaning": "腕",
+            "detail": "ラテン語 arma（武具）。"
           },
-          "bridge": ""
+          "bridge": "組織の部門は軍の兵科から広がった用法。働きを分担する腕と見立てると分かりやすい。"
         },
         {
           "id": "c2",
-          "image": "武器を備える",
+          "image": "戦いに備える武具",
           "origin": {
             "parts": [
               {
@@ -39,22 +40,8 @@
           "bridge": ""
         },
         {
-          "id": "c3",
-          "image": "役割ごとの一部門",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 arma",
-                "meaning": "武具"
-              }
-            ],
-            "meaning": "武具"
-          },
-          "bridge": "軍の兵科から一般の組織の部門にも広がった。"
-        },
-        {
           "id": "c4",
-          "image": "変動金利型住宅ローン",
+          "image": "変動金利型住宅ローンの略",
           "origin": {
             "parts": [
               {
@@ -183,16 +170,16 @@
         {
           "key": "mw/1/noun/9/1",
           "fingerprint": "d91683952b60586527aa46d9276e42a6f60b85ae370fc58e5c1009e81ce565df",
-          "core": "c3",
-          "interpretation": "組織の活動を分担する一部",
+          "core": "c1",
+          "interpretation": "組織から枝分かれして働く部分",
           "gloss": "部門",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/10/1",
           "fingerprint": "e65eb16054c8f5b14fb7b3911cd420b63137cab0d94093be84fd27ef54cffe7b",
-          "core": "c3",
-          "interpretation": "異なる条件を割り当てた集団",
+          "core": "c1",
+          "interpretation": "一つの試験から条件別に分かれた群",
           "gloss": "試験群",
           "status": "verified"
         },
@@ -247,15 +234,15 @@
         {
           "key": "mw/3/noun/1b/1",
           "fingerprint": "df3b036451feb01de346d9e466a12b9708803da724b0b4bb473e6942be829065",
-          "core": "c3",
-          "interpretation": "陸軍を役割で分けた一部",
+          "core": "c1",
+          "interpretation": "陸軍から役割ごとに分かれた部門",
           "gloss": "兵科",
           "status": "verified"
         },
         {
           "key": "mw/3/noun/1c/1",
           "fingerprint": "01a613ed38890150ea102494db2137c45363d804d1f7e2934cbdba24a10f6470",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "国防の一翼を担う組織",
           "gloss": "軍種",
           "status": "verified"
@@ -272,7 +259,7 @@
           "key": "mw/3/noun/2b/1",
           "fingerprint": "94f8269bcc22660ed95fd9f1b6eb89a5c1e71962efed766dbdec218b44cc4bf4",
           "core": "c2",
-          "interpretation": "国を識別する紋章",
+          "interpretation": "盾などに掲げて国を示す印",
           "gloss": "国章",
           "status": "verified"
         },
@@ -377,7 +364,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "命を支える中心",
+          "image": "内側で命を支える中心",
           "origin": {
             "parts": [
               {
@@ -387,35 +374,7 @@
             ],
             "meaning": "心臓・心・勇気"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "心の奥の思い",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 heorte",
-                "meaning": "心臓・心・勇気"
-              }
-            ],
-            "meaning": "心臓・心・勇気"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "ハートの形",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 heorte",
-                "meaning": "心臓・心・勇気"
-              }
-            ],
-            "meaning": "心臓・心・勇気"
-          },
-          "bridge": ""
+          "bridge": "体の中心で働く心臓に気持ちの中心を重ね、その形を愛情の印にする。"
         }
       ],
       "examples": [
@@ -446,15 +405,15 @@
         {
           "key": "mw/1/noun/1d/1",
           "fingerprint": "9703706ae3c05eba83c04cf9500e7a911dc6d07fc2a6b30c5c8f0ae19e54e5d3",
-          "core": "c3",
-          "interpretation": "上が二つに膨らみ先がとがる形",
+          "core": "c1",
+          "interpretation": "心臓を二つの丸みととがった先で描く",
           "gloss": "ハート形",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/1d/2",
           "fingerprint": "98a879b2a48a13d0193bbb967b408993cfd0db5a55efad7616574cb596f1ceb9",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "愛情を図柄に託す",
           "gloss": "ハートマーク",
           "status": "verified"
@@ -462,7 +421,7 @@
         {
           "key": "mw/1/noun/2a/1",
           "fingerprint": "c56993358b73cacedf7e7e1359762147deccdf7f4a7604d803008baa7197a41b",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "ハートの印を持つ一枚",
           "gloss": "ハートの札",
           "status": "verified"
@@ -470,7 +429,7 @@
         {
           "key": "mw/1/noun/2b/1",
           "fingerprint": "0c3ed14b7eaffbccad0bd377bd949f5b7ce7c4195c328e51561085e9abb8046a",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "同じ印の札を一組として扱う",
           "gloss": "ハート",
           "status": "verified"
@@ -478,7 +437,7 @@
         {
           "key": "mw/1/noun/2c/1",
           "fingerprint": "f4f496d46c9e84e342e7df8c49e8622653f190ae773696e11adb1fd772b90e4d",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "札の印がゲームの名前になる",
           "gloss": "ハーツ",
           "status": "verified"
@@ -486,7 +445,7 @@
         {
           "key": "mw/1/noun/3a/1",
           "fingerprint": "c0dbb59e64838625f653d4009ddc6ac50111f14610e46d34f9dea6c55bb9e456",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "外見の奥にある人柄",
           "gloss": "心根",
           "status": "verified"
@@ -494,7 +453,7 @@
         {
           "key": "mw/1/noun/4/1",
           "fingerprint": "bb011f7e51d5533c6bcf956da948ee69041c33801e1ce7c164c21bc4bc844ac2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "理屈に対して感情が選ぶ方向",
           "gloss": "気持ち",
           "status": "verified"
@@ -502,7 +461,7 @@
         {
           "key": "mw/1/noun/4a/1",
           "fingerprint": "ac5b0e2592a5d4ffcd03b0abb2ad722eb18bb59d63039b2fbdf4e093f3927a7d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "弱い立場の人に心を寄せる",
           "gloss": "思いやり",
           "status": "verified"
@@ -510,7 +469,7 @@
         {
           "key": "mw/1/noun/4b/1",
           "fingerprint": "ba7c448ce5ff3140779fd5df3b53303c95455c9f7ec0192e674b8bd7b0142d15",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手の気持ちを自分に引き寄せる",
           "gloss": "心をつかむ",
           "status": "verified"
@@ -518,15 +477,15 @@
         {
           "key": "mw/1/noun/4c/1",
           "fingerprint": "9bcc2a8332fda48b983d48a413a90b402b72a8a3665bd4af7a32cafed6a6e174",
-          "core": "c2",
-          "interpretation": "苦境でも前に進む力を手放さない",
+          "core": "c1",
+          "interpretation": "内から支える勇気を失わない",
           "gloss": "くじけない",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/5/1",
           "fingerprint": "3738f02b99a27819588b89121bedca78f8eebf0f43ca80f1292910f59acd773a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "表に出ない本当の願いに気づく",
           "gloss": "心の底で",
           "status": "verified"
@@ -558,7 +517,7 @@
         {
           "key": "mw/2/vt/1a/1",
           "fingerprint": "752f638a2403be5058f1a11f07b4dca0c05f3b067aa6982e3226912694982139",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "愛の印を動詞として使う",
           "gloss": "大好きだ",
           "status": "verified"
@@ -566,7 +525,7 @@
         {
           "key": "mw/2/vt/1b/1",
           "fingerprint": "1856d2ff425630b36a6ab3341bb53eb80dd9e5d6f8e6d0e5680e41557f2b59da",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "ハートの印をつけて好意を示す",
           "gloss": "いいねを付ける",
           "status": "verified"
@@ -574,7 +533,7 @@
         {
           "key": "extra/by heart",
           "fingerprint": "fb0b03341f2199c3c7ab6090a836916aa58e8f99a0bdef36d4920c39a2a7bc1f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "心に刻み見ずに再現できる",
           "gloss": "暗記して",
           "status": "verified"
@@ -582,7 +541,7 @@
         {
           "key": "extra/at heart",
           "fingerprint": "7cd36b3eb5de657fc1c95bbf7fc65f0f98c7592fb354bb3a645ad52d775d3fc2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "表面を除いた本来の性質",
           "gloss": "根は",
           "status": "verified"
@@ -590,7 +549,7 @@
         {
           "key": "extra/take to heart",
           "fingerprint": "c21bd96166323e2b106126cfa34a0cf4c55395895debd2a087195023f08f48e6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "言葉を深く受け止め行動に生かす",
           "gloss": "肝に銘じる",
           "status": "verified"
@@ -598,7 +557,7 @@
         {
           "key": "extra/take heart from",
           "fingerprint": "62a61c58d11f564ab91e8904d1e8077076f7d0aedc08156c7611ed408ec215f0",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "心の支えを得て力が湧く",
           "gloss": "勇気づけられる",
           "status": "verified"
@@ -606,7 +565,7 @@
         {
           "key": "extra/a change of heart",
           "fingerprint": "35c00430bc12b9b52a2241f18c7f1fe057ea44351b1e556865e78740f754e48d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "内心の決意が別の方向に変わる",
           "gloss": "心変わり",
           "status": "verified"
@@ -614,7 +573,7 @@
         {
           "key": "extra/break someone's heart",
           "fingerprint": "9c57efebafc07531fc95f64b5a65184246f5a2ed72fb9289e0aa5ec9f28afc26",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "心が壊れるほど深く悲しませる",
           "gloss": "胸が張り裂ける",
           "status": "verified"
@@ -622,7 +581,7 @@
         {
           "key": "extra/not have the heart to",
           "fingerprint": "e03f0f49c645f7f0ca03f53603068a2867779ac32877b9e2fcdaa9f714dd38ad",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "思いやりがためらいを生む",
           "gloss": "〜するに忍びない",
           "status": "verified"
@@ -630,7 +589,7 @@
         {
           "key": "extra/set one's heart on",
           "fingerprint": "9fd55a8dea17ead704fec4a7375db170328a308d5d99597b81ab9c1beec07c6b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "望む先に気持ちを固く定める",
           "gloss": "〜を切望する",
           "status": "verified"
@@ -638,7 +597,7 @@
         {
           "key": "extra/from the bottom of one's heart",
           "fingerprint": "e1f9313f357ec8e9ee485812dcfc8a18212dee82b23fe646c595be260bab35d2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "偽りのない一番深い所から言う",
           "gloss": "心の底から",
           "status": "verified"
@@ -646,7 +605,7 @@
         {
           "key": "extra/put one's heart into",
           "fingerprint": "52650dc241594bd2afe960210a25c5d7d748a503f20d861244394d3158dd5f6c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "自分の思いをすべて注ぐ",
           "gloss": "心を込める",
           "status": "verified"
@@ -654,7 +613,7 @@
         {
           "key": "extra/have someone's interests at heart",
           "fingerprint": "af07d449bb1aa158ae21dab9d8bac0838dc1a30c77e6a1e3b282f3a81445fa95",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手のためになることを心に置く",
           "gloss": "大切に思う",
           "status": "verified"

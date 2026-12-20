@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "抱えたものを外に出す",
+          "image": "抱え込んだ荷を下ろす",
           "origin": {
             "parts": [
               {
@@ -26,25 +26,7 @@
             ],
             "meaning": "積み荷を降ろす"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "負っていたものを解く",
-          "origin": {
-            "parts": [
-              {
-                "form": "古仏語 des-",
-                "meaning": "逆の動作"
-              },
-              {
-                "form": "chargier",
-                "meaning": "荷を積む"
-              }
-            ],
-            "meaning": "荷を降ろす"
-          },
-          "bridge": "人が負う役目や義務も荷物に見立てる。果たしても免じられても負担はなくなる。"
+          "bridge": "内にためた物なら外に出し、責任なら果たすか免じられることで負担がなくなる。"
         }
       ],
       "examples": [
@@ -59,7 +41,7 @@
         {
           "key": "mw/1/vt/1b/1",
           "fingerprint": "90892408513c1ddce308d8abe624e390ebf65773a4a28a60922477cc5803cc2a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "契約で負う責任から自由にする",
           "gloss": "義務を免除する",
           "status": "verified"
@@ -91,7 +73,7 @@
         {
           "key": "mw/1/vt/2c/1",
           "fingerprint": "c1ba2c2f95a39222fb4d081b7260342ba738082d429ec4ad6f162b5d3fa804d8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "病院の管理から患者を解放する",
           "gloss": "退院させる",
           "status": "verified"
@@ -107,7 +89,7 @@
         {
           "key": "mw/1/vt/3a(1)/1",
           "fingerprint": "7872aa1eb1d7f53c7fe2382f72b32fd5cfcb6820a2f1d011cf7597a2806ad28f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "雇用関係を解いて職を離れさせる",
           "gloss": "解雇する",
           "status": "verified"
@@ -115,7 +97,7 @@
         {
           "key": "mw/1/vt/3a(2)/1",
           "fingerprint": "6b1f2db225f7db35d1291c1191678577cf54f171fda45c547ed7ba2015bcf287",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "任せていた役目を終わらせる",
           "gloss": "任を解く",
           "status": "verified"
@@ -123,7 +105,7 @@
         {
           "key": "mw/1/vt/3b/1",
           "fingerprint": "8bb81c8798d0b2099501c48cfa54d6cc855d98cdbbb5c30d3ce3058db1b305cc",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "支払って返済の義務をなくす",
           "gloss": "完済する",
           "status": "verified"
@@ -131,7 +113,7 @@
         {
           "key": "mw/1/vt/3c/1",
           "fingerprint": "0268d21348f84a541f0ba0cbbaaae9b907197f4e3e9499c854c27210b385d8a7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "命令が課していた制限を外す",
           "gloss": "解除する",
           "status": "verified"
@@ -139,8 +121,8 @@
         {
           "key": "mw/1/vt/6/1",
           "fingerprint": "b0be7b18663831d3c24f0e3d3c7184eda965a0bef2e9d9d7f38304af36c8522f",
-          "core": "c2",
-          "interpretation": "返すべき本の記録を消す",
+          "core": "c1",
+          "interpretation": "本を返す義務を記録から外す",
           "gloss": "返却処理する",
           "status": "verified"
         },
@@ -203,7 +185,7 @@
         {
           "key": "mw/2/noun/1b/1",
           "fingerprint": "5bcc51352d0ce508bed4f9c97092f624e9c43f26d44657809e6fe78a980ba59c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "責任をもう負わずに済む証し",
           "gloss": "免責の証明",
           "status": "verified"
@@ -211,7 +193,7 @@
         {
           "key": "mw/2/noun/1b.especially/1",
           "fingerprint": "9b248d286c7babcaf0f52f467e9b34e602f7cd2d3b4a4fee7800e35f3dd16318",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "軍務を解かれたことを示す書類",
           "gloss": "除隊証明書",
           "status": "verified"
@@ -219,7 +201,7 @@
         {
           "key": "mw/2/noun/2/1",
           "fingerprint": "cd62e0b50dcdc625b3510600e0ca0e124437f3028d3ea126504948862ce1a12f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "病院での療養を終えて出ること",
           "gloss": "退院",
           "status": "verified"
@@ -235,7 +217,7 @@
         {
           "key": "mw/2/noun/4/1",
           "fingerprint": "79512b9e194202f614c2d9e62c005cc399bdc7bb84d8870b89d9dc74e7fb0fa8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "身柄の拘束が解かれること",
           "gloss": "釈放",
           "status": "verified"
@@ -260,7 +242,7 @@
           "key": "mw/2/noun/6a.also/1",
           "fingerprint": "6644a83952734bd3cdf712a4de6cac8c4cf7c275a114bcd49cb9645db601552e",
           "core": "c1",
-          "interpretation": "ある地点を単位時間に通過する水の量",
+          "interpretation": "一定時間にそこから流れ出る水量",
           "gloss": "流量",
           "status": "verified"
         },
@@ -275,7 +257,7 @@
         {
           "key": "mw/2/noun/7/1",
           "fingerprint": "7259bea77c6b0d74555ea3036756e2fc6bae1f788b6145b689cac7036327b2f9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "借金を返す法的責任がなくなること",
           "gloss": "債務免除",
           "status": "verified"
@@ -283,7 +265,7 @@
         {
           "key": "mw/2/noun/8a/1",
           "fingerprint": "13e1eb8d27d4e74ea78eadbdb8d3d51bf8efc28738361acefa19f826f4ad25ce",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "雇う側から職を解くこと",
           "gloss": "解雇",
           "status": "verified"
@@ -291,7 +273,7 @@
         {
           "key": "mw/2/noun/8b/1",
           "fingerprint": "33f6c50340eb1d7dc5c339d184af1dd3d493e635cb847d7fbff7d67b65faa1e7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "軍人としての任務を解かれること",
           "gloss": "除隊",
           "status": "verified"
@@ -315,7 +297,7 @@
         {
           "key": "extra/discharge one's duties",
           "fingerprint": "12046615b80728fe04c4fe79a2963b9c4ad6d0c99d76891bace777cbc74ca6bc",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "責任を全うして負い目を残さない",
           "gloss": "職務を果たす",
           "status": "verified"

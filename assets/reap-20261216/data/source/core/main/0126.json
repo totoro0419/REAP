@@ -266,7 +266,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "中から外へ出る",
+          "image": "内から外へ出てくる",
           "origin": {
             "parts": [
               {
@@ -279,55 +279,41 @@
               }
             ],
             "meaning": "外へ出る",
-            "detail": "外へ出る（exire）"
+            "detail": "外へ出る（exire）。古仏語 issue（出口・結末）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "決着をつけるべき点",
-          "origin": {
-            "parts": [
-              {
-                "form": "古仏語 issue",
-                "meaning": "出口・結末"
-              }
-            ],
-            "meaning": "行き着く先"
-          },
-          "bridge": "決着の行方を左右する点へ。"
+          "bridge": "世に出るのは出版物や知らせ。議論の末に出るのは結論で、その結論を求めて表に出るのが争点。"
         }
       ],
       "examples": [
         {
           "key": "mw/1/noun/1a(1)/1",
           "fingerprint": "933dae670c4db71d12ba448e5019e22e38c2a8798d0b1eda0c0fbc950c917070",
-          "core": "c2",
-          "interpretation": "意見が分かれ判断を要する点",
+          "core": "c1",
+          "interpretation": "結論を求めて浮かび上がる点",
           "gloss": "争点",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/1a(2)/1",
           "fingerprint": "1f03119956f8a495dae6e63a07fc438658e0e69dc04e61596c0532d3259b5926",
-          "core": "c2",
-          "interpretation": "手を打たないと片づかない問題",
+          "core": "c1",
+          "interpretation": "対処が必要になった問題点",
           "gloss": "不具合",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/1b/1",
           "fingerprint": "3443b16cba40ac754a40498a176ae522540f4dca4a16caca9a34466cb7a76a74",
-          "core": "c2",
-          "interpretation": "双方の折り合いがつかない点",
+          "core": "c1",
+          "interpretation": "話し合いで表に出た食い違い",
           "gloss": "対立点",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/1c/1",
           "fingerprint": "825e5dbb6b9b9a448317a124df577122af0ba39479f1f73639d427518441476a",
-          "core": "c2",
-          "interpretation": "結論を避けて通れない局面",
+          "core": "c1",
+          "interpretation": "いよいよ結論を出すべき場面",
           "gloss": "決着を迫られる段階",
           "status": "verified"
         },
@@ -470,15 +456,15 @@
         {
           "key": "extra/take issue with",
           "fingerprint": "d70742a0ad9839fef9dbc021e17f758c8e386f971264e4ab0f1db73b202dda5d",
-          "core": "c2",
-          "interpretation": "相手の主張を争点として取り上げる",
+          "core": "c1",
+          "interpretation": "相手の主張に異論を持ち出す",
           "gloss": "異議を唱える",
           "status": "verified"
         },
         {
           "key": "extra/at issue",
           "fingerprint": "af93f724360627ee4a157451b1cff236c08a9b3b1923961bbe2e5ffa2cb90a1c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "今まさに結論が問われている",
           "gloss": "問題になっている",
           "status": "verified"
@@ -486,8 +472,8 @@
         {
           "key": "extra/make an issue of",
           "fingerprint": "1228609f9977e7534db9fd1d8c85e0e79fd0397298618209e7af02dc29e52963",
-          "core": "c2",
-          "interpretation": "小さなことをわざわざ争点にする",
+          "core": "c1",
+          "interpretation": "小さな点をわざわざ表に出す",
           "gloss": "大げさに問題にする",
           "status": "verified"
         }

@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "すでに与えられている",
+          "image": "手渡された状態にある",
           "origin": {
             "parts": [
               {
@@ -24,23 +24,10 @@
                 "meaning": "過去分詞を作る"
               }
             ],
-            "meaning": "与えられた"
+            "meaning": "与えられた",
+            "detail": "英語 given（ある傾向を持つ（give の過去分詞形））。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "ある行動に傾きがち",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 given",
-                "meaning": "ある傾向を持つ（give の過去分詞形）"
-              }
-            ],
-            "meaning": "〜に傾いている"
-          },
-          "bridge": "be given toは身を任せがちな習慣や性向。"
+          "bridge": "条件を手渡されたものと見れば判断の前提になる。「be given to」では、ある行動に身を任せる傾向を表す。"
         }
       ],
       "examples": [
@@ -48,7 +35,7 @@
           "key": "mw/1/adjective/1a/1",
           "fingerprint": "4b364d43a1441e59add06c06753488f8517d3f8f684c32d6ad57984512828078",
           "core": "c1",
-          "interpretation": "どの日を一日取っても",
+          "interpretation": "どの日を指定されても",
           "gloss": "任意の",
           "status": "verified"
         },
@@ -63,8 +50,8 @@
         {
           "key": "mw/1/adjective/2/1",
           "fingerprint": "8de23f5391cb3b3517deb425ed0a2bceb7cdf6fadfc54020947baf980a69f855",
-          "core": "c2",
-          "interpretation": "愚痴に気持ちが傾く習慣はない",
+          "core": "c1",
+          "interpretation": "愚痴に流されがちな性分ではない",
           "gloss": "〜しがちだ",
           "status": "verified"
         },

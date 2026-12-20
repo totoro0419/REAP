@@ -75,7 +75,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "差やむらがなくそろう",
+          "image": "同じ線にぴたりとそろえる",
           "origin": {
             "parts": [
               {
@@ -83,23 +83,10 @@
                 "meaning": "平らな・等しい"
               }
             ],
-            "meaning": "高低や偏りがない"
+            "meaning": "高低や偏りがない",
+            "detail": "古英語 efne（ちょうど・まさに・同じく）。"
           },
-          "bridge": "高さや速さ、取り分の差がない。"
-        },
-        {
-          "id": "c2",
-          "image": "まさにそこまで含める",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 efne",
-                "meaning": "ちょうど・まさに・同じく"
-              }
-            ],
-            "meaning": "ある点にぴたりと焦点を合わせる"
-          },
-          "bridge": "予想を超える例まで含めて強める。"
+          "bridge": "差がなければ同じ線に並ぶ。意外な例までその列に並べると「～でさえ」と際立つ。"
         }
       ],
       "examples": [
@@ -226,23 +213,23 @@
         {
           "key": "mw/2/adverb/1a/1",
           "fingerprint": "4e2de98bb1f85af95c9593b77fd4cbdd5fe75c133a7f6646175a12ac396fac95",
-          "core": "c2",
-          "interpretation": "できそうな人まで例に含める",
+          "core": "c1",
+          "interpretation": "できそうな人も例外扱いせず含める",
           "gloss": "～でさえ",
           "status": "verified"
         },
         {
           "key": "mw/2/adverb/1b/1",
           "fingerprint": "8c798bb37d70139e7723204d7fd8629f4f46a8bda03845e2bda1cf5aa35087a7",
-          "core": "c2",
-          "interpretation": "比較した差をもう一段強める",
+          "core": "c1",
+          "interpretation": "すでに高い基準をも超える",
           "gloss": "さらに",
           "status": "verified"
         },
         {
           "key": "mw/2/adverb/1c/1",
           "fingerprint": "9fda4d1faf17485edc238977d1d3b321634a40e0cd72a8fb5ddf18708ba53cbe",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "最低限の行為まで否定する",
           "gloss": "～さえしない",
           "status": "verified"
@@ -250,7 +237,7 @@
         {
           "key": "mw/2/adverb/1d/1",
           "fingerprint": "90c730c0c11ccfc659c8e66ac10eb66e28adf0342413d0659ac2db6837915f18",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "より強い表現にまで踏み込む",
           "gloss": "～とさえいえる",
           "status": "verified"
@@ -258,7 +245,7 @@
         {
           "key": "mw/2/adverb/2a/1",
           "fingerprint": "f31924d2e004d3cb9ad34743a89c36119a97b6e74ada695664524049caef41ac",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "最後の一点まで例外なく含める",
           "gloss": "最後の最後まで",
           "status": "verified"
@@ -266,7 +253,7 @@
         {
           "key": "mw/2/adverb/2b/1",
           "fingerprint": "ce6ef84fb3316f093b808bc748e7c2e7254512f8ec7f06fc21f56f58e108df0a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "まさにその瞬間に焦点を当てる",
           "gloss": "まさに～している間にも",
           "status": "verified"
@@ -274,8 +261,8 @@
         {
           "key": "mw/2/adverb/2c/1",
           "fingerprint": "60bd24a62c780da357ed7bfe47cc786cf05c03a842166278f6e5fbcdec8efd31",
-          "core": "c2",
-          "interpretation": "述べたとおりだと念を押す",
+          "core": "c1",
+          "interpretation": "言ったこととぴたり合うと念を押す",
           "gloss": "まさしくそのとおり",
           "status": "verified"
         },
@@ -298,7 +285,7 @@
         {
           "key": "extra/even if",
           "fingerprint": "46b109fcb54ffd65f9671889432140667d21b7deb227137010147dcfb4e67e0b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "極端な仮定を含めても言い切る",
           "gloss": "たとえ～でも",
           "status": "verified"
@@ -306,7 +293,7 @@
         {
           "key": "extra/even though",
           "fingerprint": "d0bf50c3ba90fc908f1ae527c03249034943296d7fa08ffdeb555c6d680df4e3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "予想と逆の事実があっても成立する",
           "gloss": "～にもかかわらず",
           "status": "verified"
@@ -314,8 +301,8 @@
         {
           "key": "extra/even so",
           "fingerprint": "81d16651280d9c977814ddea361ab49d99ecebf1c10546fd2fc2352437e0c18d",
-          "core": "c2",
-          "interpretation": "前の事情を含めても予想を超える",
+          "core": "c1",
+          "interpretation": "前の事情まで含めた上で言い切る",
           "gloss": "それでも",
           "status": "verified"
         },
@@ -330,7 +317,7 @@
         {
           "key": "extra/not even close",
           "fingerprint": "48a07bbd197ff860b2a46164774f526bb939c23a7ec66d458bbad3a9245e07ca",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "近いという最低線にも届かない",
           "gloss": "まるで違う",
           "status": "verified"

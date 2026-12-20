@@ -12,45 +12,17 @@
       "cores": [
         {
           "id": "c1",
-          "image": "境の外へ",
+          "image": "内から境を越えて外へ",
           "origin": {
             "parts": [
               {
                 "form": "古英語 ut",
-                "meaning": "外に"
+                "meaning": "外に、外へ"
               }
             ],
             "meaning": "中から外へ"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "表に出る",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 ut",
-                "meaning": "外へ"
-              }
-            ],
-            "meaning": "外へ"
-          },
-          "bridge": "見えない内側から、人の目に触れる側へ移る。"
-        },
-        {
-          "id": "c3",
-          "image": "残らず終わる",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 ut",
-                "meaning": "外へ"
-              }
-            ],
-            "meaning": "外へ"
-          },
-          "bridge": "中身が出尽くす感覚から、動作の完了や機能の停止にも使う。"
+          "bridge": "隠れていたものが外に出れば人目に触れる。中身が出尽くせば、残りがないことや動作の完了を表せる。"
         }
       ],
       "examples": [
@@ -73,7 +45,7 @@
         {
           "key": "mw/1/adverb/1b/1",
           "fingerprint": "2ce9d4179c7ecb739fd83c635612a53f97a24c946faeaffe4e74d0f01e34bfc4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "集団から一人を際立たせて選ぶ",
           "gloss": "見分ける",
           "status": "verified"
@@ -114,7 +86,7 @@
           "key": "mw/1/adverb/2b/1",
           "fingerprint": "15306b246c8342b54fe6e3c473816a1ce7731cda78a421acc35c2e92a2e5d65c",
           "core": "c1",
-          "interpretation": "手元から相手のもとへ貸し出す",
+          "interpretation": "自分の手元から一時外へ出す",
           "gloss": "貸し出す",
           "status": "verified"
         },
@@ -130,7 +102,7 @@
           "key": "mw/1/adverb/2d/1",
           "fingerprint": "6cb52a23d9b15b4e2d57ebaf1133724e668200dbcbad3a9b0485120e854254da",
           "core": "c1",
-          "interpretation": "平常の気分を乱される",
+          "interpretation": "いつもの平静な状態から外れる",
           "gloss": "迷惑に思う",
           "status": "verified"
         },
@@ -145,7 +117,7 @@
         {
           "key": "mw/1/adverb/3a/1",
           "fingerprint": "a6a54000008ade69442aaa5a8952dc552a4fa6b195b707c30f59c7f61a434a68",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "使える分が残らなくなる",
           "gloss": "尽きる",
           "status": "verified"
@@ -153,15 +125,15 @@
         {
           "key": "mw/1/adverb/3a/2",
           "fingerprint": "1e0319f70b7141bcd7c79042c943b898cd775d16331a0ed04244771cbdc76015",
-          "core": "c3",
-          "interpretation": "息で炎をなくす",
+          "core": "c1",
+          "interpretation": "息で燃えている状態を終わらせる",
           "gloss": "吹き消す",
           "status": "verified"
         },
         {
           "key": "mw/1/adverb/3a/3",
           "fingerprint": "42dc4f45c12b3f1bde1bcb1b3afe17c5efeb88f2e0dd2b04eaa5ad1070c4e46a",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "体力を残らず使わせる",
           "gloss": "疲れ果てさせる",
           "status": "verified"
@@ -169,7 +141,7 @@
         {
           "key": "mw/1/adverb/3b/1",
           "fingerprint": "d14a2d73875457d93962599dc64656865e8108aacdaf1fbea3e10504a8c39f63",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "言い残しがないまで話す",
           "gloss": "とことん話し合う",
           "status": "verified"
@@ -185,7 +157,7 @@
         {
           "key": "mw/1/adverb/4a/1",
           "fingerprint": "be94fbabdfd7f88fe3d65d723fc4269dfb41a352f13ef698f5b890303ab07b86",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "物陰から急に姿を見せる",
           "gloss": "飛び出す",
           "status": "verified"
@@ -193,7 +165,7 @@
         {
           "key": "mw/1/adverb/4b/1",
           "fingerprint": "c323cc5ece92934cb5705fb979e30a633fd563d06326c88ab3438000e061d5c3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "周囲に届くよう声を外に出す",
           "gloss": "大声で言う",
           "status": "verified"
@@ -201,32 +173,32 @@
         {
           "key": "mw/1/adverb/4c/1",
           "fingerprint": "00c3e981fc5cefbb2362261d8b18884adac44254d1941c279369b657103dfcc3",
-          "core": "c2",
-          "interpretation": "作品が一般の人の手に届くようになる",
+          "core": "c1",
+          "interpretation": "作り手の手を離れて世に出る",
           "gloss": "発売される",
           "status": "verified"
         },
         {
           "key": "mw/1/adverb/5a/1",
           "fingerprint": "9328730037bfbb64d6f80734624ac92d66616e3df2c4ade26ffafa271bc9ea2c",
-          "core": "c3",
-          "interpretation": "区切られた期間が終わる",
+          "core": "c1",
+          "interpretation": "その週の終わりを通り越す",
           "gloss": "週が終わる",
           "status": "verified"
         },
         {
           "key": "mw/1/adverb/5b/1",
           "fingerprint": "b3242e88718d6e29010c4429d3a4e2dac11f4706c8ad2134ff5515c873573283",
-          "core": "c3",
-          "interpretation": "一時的に意識の働きが止まる",
+          "core": "c1",
+          "interpretation": "意識のある状態から外れる",
           "gloss": "気を失っている",
           "status": "verified"
         },
         {
           "key": "mw/1/adverb/5c/1",
           "fingerprint": "52097e291cc9e7d78fb5664f5f2ac443bd795e17836cd3544676d9eeb8237eb8",
-          "core": "c3",
-          "interpretation": "機器が働かない状態にある",
+          "core": "c1",
+          "interpretation": "正常に働く状態から外れる",
           "gloss": "不通だ",
           "status": "verified"
         },
@@ -241,7 +213,7 @@
         {
           "key": "mw/1/adverb/6/1",
           "fingerprint": "1f68c9e386230ce936c88b44c02d2dfc8170f16097786337a5c48c0ac73e12aa",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "自分の通信をここで終える",
           "gloss": "交信終了",
           "status": "verified"
@@ -249,7 +221,7 @@
         {
           "key": "mw/2/vt/1/1",
           "fingerprint": "ee2f4abc5c975a0ee8987cf180b866dff9248bc85c2aea2f4cead2c09ad4166d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "隠されていた人物の正体を公にする",
           "gloss": "正体を明かす",
           "status": "verified"
@@ -257,7 +229,7 @@
         {
           "key": "mw/2/vt/1.especially/1",
           "fingerprint": "e8652999835b2d32dbee569f3bd2d8d283795f4be977f59025493ac792e33fac",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "本人が公にしていない性的指向を暴く",
           "gloss": "アウティングする",
           "status": "verified"
@@ -265,7 +237,7 @@
         {
           "key": "mw/2/vi/2/1",
           "fingerprint": "56ab1794487a5f1d4a657f35d4ccdb065fd5c7ac7979b328b3de560cfb805883",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "伏せられた事実が明るみに出る",
           "gloss": "露見する",
           "status": "verified"
@@ -362,7 +334,7 @@
           "key": "mw/4/adjective/9/1",
           "fingerprint": "5856193c976e242ceb689f13f1c149bded960a8ac148ee6f18de499fad4a5032",
           "core": "c1",
-          "interpretation": "目的の達成に向けて行動している",
+          "interpretation": "目的を果たそうと行動に出る",
           "gloss": "～しようとしている",
           "status": "verified"
         },
@@ -377,7 +349,7 @@
         {
           "key": "mw/4/adjective/11/1",
           "fingerprint": "7ea860e8fdfe34212028f9ca93bf3db44b6123564f86563e8ca196dcc0906798",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "自身の性的指向を相手に明かしている",
           "gloss": "公表している",
           "status": "verified"
@@ -442,14 +414,14 @@
           "key": "extra/out of 動機",
           "fingerprint": "ea037a5176fbf5e6463cd76419b11f01ee8d2c8a82554b7875bc54fea1e02f05",
           "core": "c1",
-          "interpretation": "行動が生まれた感情を起点にする",
+          "interpretation": "心の中の感情から行動が出る",
           "gloss": "～心から",
           "status": "verified"
         },
         {
           "key": "extra/out of 不足",
           "fingerprint": "8be453d38335db23a46b1cdc1bd5abbe750363fd9fe6687d9195082f2bb0f189",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "使える在庫がなくなっている",
           "gloss": "～を切らしている",
           "status": "verified"
@@ -497,7 +469,7 @@
         {
           "key": "extra/find out",
           "fingerprint": "15986983411ebfcd83e5de55e04172c4b741382a22435e2e7354544abe4eb433",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "隠れていた答えを突き止める",
           "gloss": "知る",
           "status": "verified"
@@ -505,7 +477,7 @@
         {
           "key": "extra/figure out",
           "fingerprint": "a5c3b915bac69d83b2872346dbac31de8a4a8e21395ff2e55c7d3c13e90b92e4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "考えて不明な点を明らかにする",
           "gloss": "解き明かす",
           "status": "verified"
@@ -513,7 +485,7 @@
         {
           "key": "extra/work out 解決",
           "fingerprint": "2d1f14d543dc8125a4c86ea4cae6c3bd1e75786460e087b37ceda0fe2c613c44",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "工夫して解決策を生み出す",
           "gloss": "考え出す",
           "status": "verified"
@@ -521,7 +493,7 @@
         {
           "key": "extra/work out 結果",
           "fingerprint": "cb6d16fb71753698c00ddd2042bcbd8e689f178b6d25aa5d73bf6b36e87ac60e",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "経過の末に結果が出る",
           "gloss": "うまくいく",
           "status": "verified"
@@ -529,15 +501,15 @@
         {
           "key": "extra/work out 運動",
           "fingerprint": "1fbc19acb259332e7d4fad4a855250b514ae8f516c70e4e7c2f5a954a5b417b0",
-          "core": "c3",
-          "interpretation": "運動に取り組んで体を鍛える",
+          "core": "c1",
+          "interpretation": "運動で力を出して体を鍛える",
           "gloss": "トレーニングする",
           "status": "verified"
         },
         {
           "key": "extra/turn out to be",
           "fingerprint": "d78c076e88317801b50a35df0a4d4ebee952e6b2958e5863f7902ea9a9531a1c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "最後に本当の姿が明らかになる",
           "gloss": "～とわかる",
           "status": "verified"
@@ -545,15 +517,15 @@
         {
           "key": "extra/point out",
           "fingerprint": "ebf134dc7aea43748751be956cc5a591ac08289917eb34f27776413d79319039",
-          "core": "c2",
-          "interpretation": "見落とされた点に注意を向ける",
+          "core": "c1",
+          "interpretation": "見過ごされた点を表に出す",
           "gloss": "指摘する",
           "status": "verified"
         },
         {
           "key": "extra/carry out",
           "fingerprint": "cf779462cc68306e602ab48de082a049aa23f3aa423fce8f8e9a829e799173dc",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "計画を最後まで実行に移す",
           "gloss": "実施する",
           "status": "verified"
@@ -569,7 +541,7 @@
         {
           "key": "extra/stand out",
           "fingerprint": "a57bdc2a5554ce539c4bfe1831ad16d388eafe6f9786f994cc6208fb44f5850a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "周囲から浮き出て見える",
           "gloss": "目立つ",
           "status": "verified"
@@ -585,15 +557,15 @@
         {
           "key": "extra/break out",
           "fingerprint": "75cb5883565ed9e08b7c35eadcdc8ccb2608fc4959fc404b5adc21b702a9f409",
-          "core": "c2",
-          "interpretation": "突然それまでなかった事態が起こる",
+          "core": "c1",
+          "interpretation": "潜んでいた問題が表に出る",
           "gloss": "発生する",
           "status": "verified"
         },
         {
           "key": "extra/put out",
           "fingerprint": "d161013baba502517749e5731a9aa9cdb3c299a49be66b404556bd8de9a7d9a1",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "燃えている状態を終わらせる",
           "gloss": "消火する",
           "status": "verified"
@@ -601,7 +573,7 @@
         {
           "key": "extra/run out of",
           "fingerprint": "f10f829ce5bdca4b677b3056b2236cfe291f4c3ed9979a587fdff2bd04706a52",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "残された時間を使い切る",
           "gloss": "時間切れになる",
           "status": "verified"
@@ -609,8 +581,8 @@
         {
           "key": "extra/sort out",
           "fingerprint": "0868b72ebc0e36b0e188a9161a45d01102ae8014210fc9e8c7c44913cba775c7",
-          "core": "c3",
-          "interpretation": "もつれを解いて正常な状態にする",
+          "core": "c1",
+          "interpretation": "もつれを最後まで解きほぐす",
           "gloss": "解決する",
           "status": "verified"
         },

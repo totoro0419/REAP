@@ -108,7 +108,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "一つに固まったもの",
+          "image": "ずしりとしたひと塊",
           "origin": {
             "parts": [
               {
@@ -116,23 +116,10 @@
                 "meaning": "形の定まらない塊"
               }
             ],
-            "meaning": "ひと塊"
+            "meaning": "ひと塊",
+            "detail": "英語 lump（重い塊）。"
           },
           "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "重くどすんと動く",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 lump",
-                "meaning": "重い塊"
-              }
-            ],
-            "meaning": "重いもの"
-          },
-          "bridge": "重い塊を動かす音や動きに注目する。"
         },
         {
           "id": "c3",
@@ -249,7 +236,7 @@
         {
           "key": "mw/2/vt/3/1",
           "fingerprint": "f0aef3d54eeb65dd958d38985ae0f28c4995da26ec6844e5aea1e7e2f90f7775",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "重さで音を立てながら運ぶ",
           "gloss": "どたばた運ぶ",
           "status": "verified"
@@ -265,8 +252,8 @@
         {
           "key": "mw/2/vi/2/1",
           "fingerprint": "6d0bf8a87677d2b71515e3774fbdcd0bfe50da1d34faa3a5efc43c0d0dd845a7",
-          "core": "c2",
-          "interpretation": "重い足音を立てて進む",
+          "core": "c1",
+          "interpretation": "重い塊が動くように足音を立てる",
           "gloss": "どたどた歩く",
           "status": "verified"
         },
@@ -290,7 +277,7 @@
           "key": "extra/a lump in one's throat",
           "fingerprint": "839fd384092a4152e32b56ff36684cafcdeb3bc74303d804850b96a9f8849faa",
           "core": "c1",
-          "interpretation": "何かがのどに詰まったような感覚",
+          "interpretation": "のどに塊が詰まったように感じる",
           "gloss": "胸がいっぱいになる",
           "status": "verified"
         }

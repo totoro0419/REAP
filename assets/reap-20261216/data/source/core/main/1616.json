@@ -239,7 +239,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "動きを止める",
+          "image": "進む動きが途切れる",
           "origin": {
             "parts": [
               {
@@ -247,21 +247,8 @@
                 "meaning": "停止の号令"
               }
             ],
-            "meaning": "止まれ"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "足取りが乱れる",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 healt",
-                "meaning": "足の不自由な"
-              }
-            ],
-            "meaning": "足を引きずる"
+            "meaning": "止まれ",
+            "detail": "古英語 healt（足の不自由な）。"
           },
           "bridge": ""
         }
@@ -310,15 +297,15 @@
         {
           "key": "mw/3/vi/1/1",
           "fingerprint": "3f9c9a3c8811ed3615d1024f8511bd7521d28c77d2e7b458722f9ec77c89ef4f",
-          "core": "c2",
-          "interpretation": "片脚をうまく運べない",
+          "core": "c1",
+          "interpretation": "片脚を引きずり歩みが途切れがちになる",
           "gloss": "脚を引きずる",
           "status": "verified"
         },
         {
           "key": "mw/3/vi/2/1",
           "fingerprint": "c071ee59849bc6857eb7cfd689ff077a3d806e419e3c6826eecf7b57a405d8af",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "気持ちが揺れて先へ進めない",
           "gloss": "決めかねる",
           "status": "verified"
@@ -326,7 +313,7 @@
         {
           "key": "mw/3/vi/3/1",
           "fingerprint": "718c085db7181ec563f98bf3b12a15a5bef47c5a2d170a0ceeca0435b4a199c3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "言葉が滑らかに続かない",
           "gloss": "たどたどしくなる",
           "status": "verified"

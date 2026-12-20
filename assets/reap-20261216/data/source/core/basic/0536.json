@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "引く力をかける",
+          "image": "ぐっと力をかけて引く",
           "origin": {
             "parts": [
               {
@@ -20,23 +20,10 @@
                 "meaning": "引き抜く"
               }
             ],
-            "meaning": "引き抜く"
+            "meaning": "引き抜く",
+            "detail": "pull（引く）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "行動や結果を引き出す",
-          "origin": {
-            "parts": [
-              {
-                "form": "pull",
-                "meaning": "引く"
-              }
-            ],
-            "meaning": "引き出す"
-          },
-          "bridge": ""
+          "bridge": "引く力で物を動かすほか、行動を繰り出したり、結果を引き寄せたりする。"
         }
       ],
       "examples": [
@@ -139,7 +126,7 @@
         {
           "key": "mw/1/vt/8a/1",
           "fingerprint": "c9414568e28f095aa1067387c8129d33df96b7e3d07729f545bcc1ad8ad3b2f3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "割り当てられた勤務を引き受ける",
           "gloss": "勤務に就く",
           "status": "verified"
@@ -147,8 +134,8 @@
         {
           "key": "mw/1/vt/8b/1",
           "fingerprint": "2d5d4e9a7ce527a1271a31ed3df74e54c83ad8c8edf9d35ad44f3d1a2383881d",
-          "core": "c2",
-          "interpretation": "人を驚かせる仕掛けを実行する",
+          "core": "c1",
+          "interpretation": "相手を驚かす仕掛けを繰り出す",
           "gloss": "いたずらを仕掛ける",
           "status": "verified"
         },
@@ -156,15 +143,15 @@
           "key": "mw/1/vt/9a/1",
           "fingerprint": "bc3cce0735ebd3ee758b36fe49cf93b498ab23660c12b6ca501d76b5968d2f82",
           "core": "c1",
-          "interpretation": "顔の筋肉を動かし表情を作る",
+          "interpretation": "顔の筋肉を引いて表情を作る",
           "gloss": "顔をする",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/9b/1",
           "fingerprint": "989eeebed0a20ab20f7da65f8f4645d50c6874afb76f519252dfc0a3fbdeff73",
-          "core": "c2",
-          "interpretation": "有名な人物と同じ行動をしてみせる",
+          "core": "c1",
+          "interpretation": "その人らしい行動を繰り出す",
           "gloss": "〜のまねをする",
           "status": "verified"
         },
@@ -179,7 +166,7 @@
         {
           "key": "mw/1/vt/10b/1",
           "fingerprint": "39659d64694bccbf49fdbb88a1d33100ea216fb3a43e17c620bd5beb68e2d4df",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "努力して成績を手に入れる",
           "gloss": "取る",
           "status": "verified"
@@ -187,7 +174,7 @@
         {
           "key": "mw/1/vt/11/1",
           "fingerprint": "a864394977a42e3a1f09db3131c38bfaf0b53ec897fef6f14c55623e9d292549",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "地位を持ち出して要求を通す",
           "gloss": "地位を振りかざす",
           "status": "verified"
@@ -252,7 +239,7 @@
           "key": "mw/1/vi/4/1",
           "fingerprint": "b3c77a0c1f556bdb43f328f2434a626c09fb38537d73101aee45f2acde44055e",
           "core": "c1",
-          "interpretation": "勝つ側へ力を貸す気持ちを示す",
+          "interpretation": "味方を勝利へ引っ張ろうとする",
           "gloss": "応援する",
           "status": "verified"
         },
@@ -307,7 +294,7 @@
         {
           "key": "mw/2/noun/2a/1",
           "fingerprint": "71706ce0145b1cd09b6f5ee4dd8ae212633b88ffb70309db978e5f1aa0f8088f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "自分に有利な結果を引き寄せる強み",
           "gloss": "優位",
           "status": "verified"
@@ -347,8 +334,8 @@
         {
           "key": "extra/pull off",
           "fingerprint": "61e6b73a64ccf04e6269510cfce31013f1776185d7f4277896bef1c0653039bf",
-          "core": "c2",
-          "interpretation": "難しい結果をうまく手にする",
+          "core": "c1",
+          "interpretation": "難しい成功を自分の手に引き寄せる",
           "gloss": "成し遂げる",
           "status": "verified"
         },
@@ -380,7 +367,7 @@
           "key": "extra/pull through",
           "fingerprint": "5c5f0b5c856a4d518f7f36d4cab1ca02ee2caa3550d4c0080a790c78fd86b01c",
           "core": "c1",
-          "interpretation": "危険な時期を抜けて生き延びる",
+          "interpretation": "苦境から身を引き出すように抜ける",
           "gloss": "持ち直す",
           "status": "verified"
         },
@@ -420,7 +407,7 @@
           "key": "extra/pull one's leg",
           "fingerprint": "b8679743a0c8ad7bec2ee4028b3154e562ad0a814c741659df6a2f12d768e0d1",
           "core": "c1",
-          "interpretation": "本気にさせて楽しむ冗談の言い方",
+          "interpretation": "足を引くように冗談で相手を惑わす",
           "gloss": "からかう",
           "status": "verified"
         },
@@ -485,7 +472,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "血のような赤",
+          "image": "血のように目を引く赤",
           "origin": {
             "parts": [
               {
@@ -495,21 +482,7 @@
             ],
             "meaning": "赤い"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "赤を目印にする",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 rēad",
-                "meaning": "赤い"
-              }
-            ],
-            "meaning": "赤い"
-          },
-          "bridge": ""
+          "bridge": "物の色そのものを指すほか、服や旗やインクの赤を、集団や状態を見分ける目印として使う。"
         }
       ],
       "examples": [
@@ -524,8 +497,8 @@
         {
           "key": "mw/1/adjective/1b/1",
           "fingerprint": "8f219984ab686b9d4837b2c740e6ef0fd10c7f3db1212717a32aa31448b4499c",
-          "core": "c2",
-          "interpretation": "色でチームを見分ける",
+          "core": "c1",
+          "interpretation": "赤い色でチームを見分ける",
           "gloss": "赤組の",
           "status": "verified"
         },
@@ -556,7 +529,7 @@
         {
           "key": "mw/1/adjective/2a(4)/1",
           "fingerprint": "d31d6eefdfbe379793e8c28fa2aa9efb9ca5fc44d96a14c9c4c1c51ae87a92e2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "先住民を肌の色で一括する差別的表現",
           "gloss": "赤い",
           "status": "verified"
@@ -596,7 +569,7 @@
         {
           "key": "mw/1/adjective/4a/1",
           "fingerprint": "e21ac2ab1111804fa5a5ba4b16037ce6fbbc5cf2462ff3ded8452ac39fb53539",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "革命派を旗の色で呼ぶ",
           "gloss": "革命派の",
           "status": "verified"
@@ -604,7 +577,7 @@
         {
           "key": "mw/1/adjective/4b/1",
           "fingerprint": "ccf3d47648229eb8a23d1b1b1aab99e2a8951958bcdc44fdadac0d09ae9a9bf0",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "共産主義運動を象徴色で指す",
           "gloss": "共産主義の",
           "status": "verified"
@@ -612,7 +585,7 @@
         {
           "key": "mw/1/adjective/4c/1",
           "fingerprint": "eba695bdff5238e0e2516685b3deaa6c578e7880da2816bd4c9bcde86769c52c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "革命の色を軍の名に冠する",
           "gloss": "赤軍の",
           "status": "verified"
@@ -620,7 +593,7 @@
         {
           "key": "mw/1/adjective/5/1",
           "fingerprint": "1ea2b114df903ccbec3657a3281705421ed3811af408a2e493037a8d931e480f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "米国の選挙地図で共和党を示す色",
           "gloss": "共和党優勢の",
           "status": "verified"
@@ -636,7 +609,7 @@
         {
           "key": "mw/2/noun/2/1",
           "fingerprint": "d08bc8f02cf83f9d84a9615444024da397876b747483bbccc72c008ab8c7987f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "服装を色でひとまとめにする",
           "gloss": "赤い服",
           "status": "verified"
@@ -644,7 +617,7 @@
         {
           "key": "mw/2/noun/3a/1",
           "fingerprint": "de79cc39a9c23312cd23d8ee04722ae4a583de82d8e496f1d87808f0b92ab635",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "色でワインの種類を区別する",
           "gloss": "赤ワイン",
           "status": "verified"
@@ -652,7 +625,7 @@
         {
           "key": "mw/2/noun/3b/1",
           "fingerprint": "9a5986b2609ae108c63966347c48e4caccab10f30607f95f4964766517127ca6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "赤みのある毛で種類を呼ぶ",
           "gloss": "アカリス",
           "status": "verified"
@@ -676,7 +649,7 @@
         {
           "key": "mw/2/noun/5a/1",
           "fingerprint": "721de6a6f1141618babca16f6816f7bcddf68517daa3b5fcb689b7a09de8f2d3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "革命勢力を色でひとまとめにする",
           "gloss": "赤色革命派",
           "status": "verified"
@@ -684,15 +657,15 @@
         {
           "key": "mw/2/noun/5b/1",
           "fingerprint": "1443e1528d358756e6ab6b2264cdb73e1ae6ae9221bfa6f5004ad25dabe771d7",
-          "core": "c2",
-          "interpretation": "政治的な呼び名を非難に用いる",
+          "core": "c1",
+          "interpretation": "象徴の赤で相手を非難する",
           "gloss": "共産主義者",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/6/1",
           "fingerprint": "32baa224a314feb5f3196c1e553e743b90b0e066da0ce062aac8ae9804ff23f7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "帳簿に損失を赤で記したことから",
           "gloss": "赤字で",
           "status": "verified"
@@ -708,7 +681,7 @@
         {
           "key": "extra/a red flag",
           "fingerprint": "ef4de963c3924111b9129f27b1a586ea4a4ecc74559f6c529646371944d25432",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "危険を知らせる旗のような兆し",
           "gloss": "警戒すべき兆候",
           "status": "verified"
@@ -716,7 +689,7 @@
         {
           "key": "extra/red tape",
           "fingerprint": "59659d85dfe17a18ef0c26ee072dde5902f3751cde39014a2f5bc3ce414eb2e5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "公文書を束ねる赤いひもから煩雑な手続きへ",
           "gloss": "お役所仕事",
           "status": "verified"
@@ -724,8 +697,8 @@
         {
           "key": "extra/catch someone red-handed",
           "fingerprint": "40f9121a91d0a4d6ba94fb8c3a729d721912fcf33bca4b0036afbb6da65b34cc",
-          "core": "c2",
-          "interpretation": "手に証拠が残るほど行為の直後を捉える",
+          "core": "c1",
+          "interpretation": "手に赤い血が残るような犯行直後",
           "gloss": "現行犯で",
           "status": "verified"
         }
@@ -742,7 +715,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "男性の配偶者",
+          "image": "家を切り盛りする人",
           "origin": {
             "parts": [
               {
@@ -756,25 +729,7 @@
             ],
             "meaning": "一家の主人"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "家財をやりくりする",
-          "origin": {
-            "parts": [
-              {
-                "form": "古ノルド語 hūs",
-                "meaning": "家"
-              },
-              {
-                "form": "bōndi",
-                "meaning": "家の主"
-              }
-            ],
-            "meaning": "一家の主人"
-          },
-          "bridge": "家を切り盛りする人から、物を大切に使う働きへ。"
+          "bridge": "古い「一家の主人」の見方から、家族関係に注目すれば夫、家財の扱いなら限りあるものを大事に使うことになる。"
         }
       ],
       "examples": [
@@ -782,22 +737,22 @@
           "key": "mw/1/noun/1/1",
           "fingerprint": "12dea4e7c80a60db21a03d5d0c888a18e35b7d0c1fee5fae705b52104cc4cb99",
           "core": "c1",
-          "interpretation": "婚姻関係にある男性を指す",
+          "interpretation": "家庭での続柄で男性の配偶者を指す",
           "gloss": "夫",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/2/1",
           "fingerprint": "72434232ec8cfd4d6a78f80843f0b602be5f2611a5682471d84d6d7bff8d02f8",
-          "core": "c2",
-          "interpretation": "土地の管理を任された人",
+          "core": "c1",
+          "interpretation": "家財のように土地の管理を任される人",
           "gloss": "管理人",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/3/1",
           "fingerprint": "6cb20ecc12c3340a8e37d244f823e2468cc5407fb177f4cd58537853badfaf13",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "手元の資源を大事に使う人",
           "gloss": "やりくり上手",
           "status": "verified"
@@ -805,15 +760,15 @@
         {
           "key": "mw/2/vt/1a/1",
           "fingerprint": "468cca2294a457cff313a8740e840a7eb034821335a321d66ecbc071a57387a0",
-          "core": "c2",
-          "interpretation": "不足しないよう使う量を抑える",
+          "core": "c1",
+          "interpretation": "家計のように使う量をやりくりする",
           "gloss": "節約する",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/1b/1",
           "fingerprint": "8937041786c63e873557645c4597d983afc582d1279fef453f91afbc4844afdf",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "必要になる時まで力を残す",
           "gloss": "温存する",
           "status": "verified"
@@ -822,7 +777,7 @@
           "key": "extra/husband of ... years",
           "fingerprint": "e073d7ad52a33622e4ec92c5254a28ffd44d75389ec208dccd057ba1046fd6ce",
           "core": "c1",
-          "interpretation": "長く結婚生活を共にする男性",
+          "interpretation": "家庭を長く共にしてきた男性の配偶者",
           "gloss": "夫",
           "status": "verified"
         }

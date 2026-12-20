@@ -268,7 +268,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "働きかけが形になって現れる",
+          "image": "具体的な形になって現れる",
           "origin": {
             "parts": [
               {
@@ -280,23 +280,10 @@
                 "meaning": "作る・行う"
               }
             ],
-            "meaning": "やり遂げて結果を出す"
+            "meaning": "やり遂げて結果を出す",
+            "detail": "フランス語 effets（財物・持ち物）。"
           },
-          "bridge": "働きが心に残れば印象、制度で働けば効力。"
-        },
-        {
-          "id": "c2",
-          "image": "個人の持ち物",
-          "origin": {
-            "parts": [
-              {
-                "form": "フランス語 effets",
-                "meaning": "財物・持ち物"
-              }
-            ],
-            "meaning": "財産を指す複数形"
-          },
-          "bridge": "仏語にならい複数形で身の回りの品を指す。"
+          "bridge": "働きかけが心に残れば印象、制度で働けば効力。仏語にならう複数形では、財産のうち形のある身の回りの品を指す。"
         }
       ],
       "examples": [
@@ -359,8 +346,8 @@
         {
           "key": "mw/1/noun/5/1",
           "fingerprint": "e524d6a22a95ff66413f03bb2985c82c8db1a4800cedf6334339b8266edb0385",
-          "core": "c2",
-          "interpretation": "個人の財産のうち身近な品々",
+          "core": "c1",
+          "interpretation": "財産を手元にある品物として捉える",
           "gloss": "所持品",
           "status": "verified"
         },
@@ -376,7 +363,7 @@
           "key": "mw/1/noun/7/1",
           "fingerprint": "3cbc4ff5491882a7461e2dc203a76fe9fb7899fd7c4893a04027a274f0002f85",
           "core": "c1",
-          "interpretation": "実現したい内容を受けて指す",
+          "interpretation": "言葉に表れた内容を受けて指す",
           "gloss": "その趣旨の",
           "status": "verified"
         },
@@ -416,7 +403,7 @@
           "key": "extra/to the effect that",
           "fingerprint": "a83d41da86e9072b5ae7af6cf0b6325dd3ed7a608c93bac3e54d52e2031ed429",
           "core": "c1",
-          "interpretation": "伝えたい内容を後に続ける",
+          "interpretation": "言葉で表そうとする要点を続ける",
           "gloss": "～という趣旨の",
           "status": "verified"
         },

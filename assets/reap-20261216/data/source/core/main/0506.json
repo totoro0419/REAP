@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "対象までたどり着く",
+          "image": "隔たりを越えて届く",
           "origin": {
             "parts": [
               {
@@ -24,23 +24,10 @@
                 "meaning": "進む"
               }
             ],
-            "meaning": "近づいて行き着くこと"
+            "meaning": "近づいて行き着くこと",
+            "detail": "ラテン語 accessus（近づくこと・到来）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "外からどっとやって来る",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 accessus",
-                "meaning": "近づくこと・到来"
-              }
-            ],
-            "meaning": "古フランス語 acces（襲来・発病）"
-          },
-          "bridge": "熱や感情がこちらに押し寄せる。"
+          "bridge": "自分から向かえば対象を使える。逆に熱や感情が自分のもとへ急にやって来る場合もある。"
         }
       ],
       "examples": [
@@ -79,7 +66,7 @@
         {
           "key": "mw/1/noun/2a/1",
           "fingerprint": "cc56f5087e3ca3921592bafa205fd5e68100522c0d7adffdabf4882d2ff961e8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "熱が急に体を襲う",
           "gloss": "発熱",
           "status": "verified"
@@ -87,7 +74,7 @@
         {
           "key": "mw/1/noun/2b/1",
           "fingerprint": "c1efa96372337329abfdd6de3af6d121b5aeeb8a45119b88b2e0fb2699ce4f02",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "感情が一気に押し寄せる",
           "gloss": "込み上げる怒り",
           "status": "verified"
@@ -95,8 +82,8 @@
         {
           "key": "mw/1/noun/3/1",
           "fingerprint": "1c99388c07c128c7d02388b4104b4fc5c8b49c6b012fa5b618a32787b957f106",
-          "core": "c2",
-          "interpretation": "外から財産が一気に加わる",
+          "core": "c1",
+          "interpretation": "財産が外からまとめて入る",
           "gloss": "増加",
           "status": "verified"
         },

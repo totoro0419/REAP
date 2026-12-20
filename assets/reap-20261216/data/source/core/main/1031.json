@@ -135,7 +135,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "受け継がれる一筋の特徴",
+          "image": "一筋に流れる特徴",
           "origin": {
             "parts": [
               {
@@ -143,27 +143,14 @@
                 "meaning": "子をもうけること"
               }
             ],
-            "meaning": "子孫を生むこと"
+            "meaning": "子孫を生むこと",
+            "detail": "ラテン語 stringere（ぴんと張る）。"
           },
-          "bridge": "血筋から、集団を通じて流れる特徴へ。"
-        },
-        {
-          "id": "c2",
-          "image": "ひと続きに響く調子",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 stringere",
-                "meaning": "ぴんと張る"
-              }
-            ],
-            "meaning": "張りを与える"
-          },
-          "bridge": "声を張る歌い方に由来するとも。旋律から語調へ。"
+          "bridge": "血筋や作風のように、音や言葉にも一貫して流れる調子がある。旋律を声の張りに結びつける説もある。"
         },
         {
           "id": "c3",
-          "image": "力をかけて張り詰める",
+          "image": "力をかけてぴんと張る",
           "origin": {
             "parts": [
               {
@@ -171,23 +158,10 @@
                 "meaning": "引き締める、圧迫する"
               }
             ],
-            "meaning": "きつく引き締める"
+            "meaning": "きつく引き締める",
+            "detail": "古フランス語 estreindre（強く締める、絞る）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c4",
-          "image": "細かい目を通して分ける",
-          "origin": {
-            "parts": [
-              {
-                "form": "古フランス語 estreindre",
-                "meaning": "強く締める、絞る"
-              }
-            ],
-            "meaning": "絞る"
-          },
-          "bridge": ""
+          "bridge": "力がかかれば筋肉や心は張り詰める。液体なら布を絞るように、細かい目を通す。"
         }
       ],
       "examples": [
@@ -227,14 +201,14 @@
           "key": "mw/1/noun/2b/1",
           "fingerprint": "56ebcb002b22076103dce0f2038f7c5ae43bc7301d36b3efcc9eb36fbcb5b09b",
           "core": "c1",
-          "interpretation": "冗談に残酷さが少しのぞく",
+          "interpretation": "冗談の中に残酷さが一筋混じる",
           "gloss": "一面",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/3a/1",
           "fingerprint": "f25a6e3430d4dcc08ac5504df0bcd383e4ca8ce2c4386646f59a543bb74cccf5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "音がひと続きになって流れる",
           "gloss": "旋律",
           "status": "verified"
@@ -242,7 +216,7 @@
         {
           "key": "mw/1/noun/3b/1",
           "fingerprint": "a45b936b06374156411a5806e63bbbc3ef14727242d0ca9982400793e32880c1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "冒頭に流れるひと続きの音",
           "gloss": "出だしの調べ",
           "status": "verified"
@@ -250,7 +224,7 @@
         {
           "key": "mw/1/noun/3c/1",
           "fingerprint": "e09587f6267ee8ed1a96c3db0c3e6a27c1a9e7fcc2d2db3b819a29865e4bf174",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "抗議の言葉を貫く熱っぽさ",
           "gloss": "口調",
           "status": "verified"
@@ -258,7 +232,7 @@
         {
           "key": "mw/1/noun/4a/1",
           "fingerprint": "71868d2fcd3ded588c61a48bd32b074c97ca8fbbe883ce588a5b77d01e1c6ef9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "前の人の論調を引き継ぐ",
           "gloss": "同じ調子",
           "status": "verified"
@@ -266,7 +240,7 @@
         {
           "key": "mw/1/noun/4b/1",
           "fingerprint": "245d220ccc26a9d1e4646b7f40c51c484cee190881389879b19bb95dd3f2b827",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "詩の底を流れる悲しげな響き",
           "gloss": "物悲しい調べ",
           "status": "verified"
@@ -330,16 +304,16 @@
         {
           "key": "mw/2/vt/4a/1",
           "fingerprint": "05fa72c92cc7de3b45e7981117a0d233d128d799a42ed11f70723e83ebf2afb1",
-          "core": "c4",
-          "interpretation": "網目を通して固形物を分ける",
+          "core": "c3",
+          "interpretation": "絞るように網目を通して分ける",
           "gloss": "こす",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/4b/1",
           "fingerprint": "61f667862b05768f463064080d7c5951499b48cbb4f7380ffc3db6c7731a263f",
-          "core": "c4",
-          "interpretation": "網に残った種を取り除く",
+          "core": "c3",
+          "interpretation": "こして網目に残った種を除く",
           "gloss": "こし取る",
           "status": "verified"
         },
@@ -378,7 +352,7 @@
         {
           "key": "mw/2/vi/2/1",
           "fingerprint": "cc01f2b3ca3e9ba1a133c5b0ebb54224d503dc1a3fabac4e402da834dcb5fe10",
-          "core": "c4",
+          "core": "c3",
           "interpretation": "液体だけが布目を抜ける",
           "gloss": "こされて通る",
           "status": "verified"
@@ -386,7 +360,7 @@
         {
           "key": "mw/2/vi/3/1",
           "fingerprint": "3832a50932e483454ea49dccadd02508be9c651f237d17c330f7604ee79d8f57",
-          "core": "c4",
+          "core": "c3",
           "interpretation": "細かくこすように少額の出費を問題にする",
           "gloss": "〜に難色を示す",
           "status": "verified"
@@ -419,7 +393,7 @@
           "key": "mw/3/noun/1c.also/1",
           "fingerprint": "c3e958ed4721cd44bfdbaf3449c02caadafb68d7d8f5b0573b6c8c12a7aa2a6e",
           "core": "c3",
-          "interpretation": "家計のゆとりを奪う出費",
+          "interpretation": "出費が家計を圧迫する",
           "gloss": "負担",
           "status": "verified"
         },

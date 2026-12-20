@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "どこへどう進むかという道筋",
+          "image": "先へ続く道筋",
           "origin": {
             "parts": [
               {
@@ -20,23 +20,10 @@
                 "meaning": "道・進路・道のり"
               }
             ],
-            "meaning": "目的地までの道"
+            "meaning": "目的地までの道",
+            "detail": "away（離れて）。"
           },
-          "bridge": "行動の道筋なら方法や流儀。"
-        },
-        {
-          "id": "c2",
-          "image": "基準からぐんと離れて",
-          "origin": {
-            "parts": [
-              {
-                "form": "away",
-                "meaning": "離れて"
-              }
-            ],
-            "meaning": "away を縮めた副詞"
-          },
-          "bridge": "距離の大きさで程度も強める。"
+          "bridge": "何をたどるかに注目すれば方法、どれだけ先かに注目すれば隔たり。程度を強める副詞はawayの短縮形。"
         }
       ],
       "examples": [
@@ -116,7 +103,7 @@
           "key": "mw/1/noun/4b/1",
           "fingerprint": "c0c5e2a8116fee393cf88ce3ec6f6bb1e145eeea7a4fc554ddc2365a0c148de3",
           "core": "c1",
-          "interpretation": "比べるときの着眼点",
+          "interpretation": "どの方向から比べるか",
           "gloss": "点",
           "status": "verified"
         },
@@ -172,7 +159,7 @@
           "key": "mw/1/noun/8b/1",
           "fingerprint": "10c3aa649761638e2a154b671127ed485c5939588f5a6774a5ecb9ef462971f2",
           "core": "c1",
-          "interpretation": "三つの側から関わり合う",
+          "interpretation": "三つの方向から関わり合う",
           "gloss": "三者間の",
           "status": "verified"
         },
@@ -180,7 +167,7 @@
           "key": "mw/1/noun/9/1",
           "fingerprint": "130e33f3c2c81f717578bb16399971c4c5f68699ad6ebb3406cf7d7402139602",
           "core": "c1",
-          "interpretation": "物事が以前にあった姿",
+          "interpretation": "以前どんな具合に進んでいたか",
           "gloss": "状態",
           "status": "verified"
         },
@@ -203,7 +190,7 @@
         {
           "key": "mw/3/adverb/1a/1",
           "fingerprint": "1c849edaad929aa2629f5a4f025d0aa3a8846a9bd0d2dcdf4f409d68a43d15e0",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "入口から大きく離れた奥に",
           "gloss": "ずっと奥に",
           "status": "verified"
@@ -211,7 +198,7 @@
         {
           "key": "mw/3/adverb/1b/1",
           "fingerprint": "180e45a06bbca3f9dccf980635cdb4703530a5371846acc950e863e02f1f9a38",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "許容できる重さを大きく超える",
           "gloss": "あまりにも",
           "status": "verified"
@@ -219,15 +206,15 @@
         {
           "key": "mw/3/adverb/1c/1",
           "fingerprint": "159b43dc18976892a7ea7e7be3200933f7b1ad502ee234150af43b65ef808ba3",
-          "core": "c2",
-          "interpretation": "並外れていることを強める",
+          "core": "c1",
+          "interpretation": "普通の水準から大きく離れる",
           "gloss": "すごく",
           "status": "verified"
         },
         {
           "key": "mw/3/adverb/2/1",
           "fingerprint": "481f86d0a1d8c395aa91eecfe1845fc5842124260f5c7a8a89a6437cf6b09c66",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "元の位置から大きく後ろへ",
           "gloss": "ぐっと後ろへ",
           "status": "verified"

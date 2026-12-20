@@ -320,12 +320,12 @@
       "cores": [
         {
           "id": "c1",
-          "image": "目や意識の前に置かれたもの",
+          "image": "目の前に差し出す",
           "origin": {
             "parts": [
               {
                 "form": "ob-",
-                "meaning": "前に"
+                "meaning": "前に、向かい合って"
               },
               {
                 "form": "iacere",
@@ -334,25 +334,7 @@
             ],
             "meaning": "目や心の前に出す"
           },
-          "bridge": "目に映る物や思いの向かう先。"
-        },
-        {
-          "id": "c2",
-          "image": "反対の考えを差し出す",
-          "origin": {
-            "parts": [
-              {
-                "form": "ob-",
-                "meaning": "向かい合って"
-              },
-              {
-                "form": "iacere",
-                "meaning": "投げる"
-              }
-            ],
-            "meaning": "対抗するものを前に出す"
-          },
-          "bridge": "動詞では相手の案に異論を出す。"
+          "bridge": "名詞では目や意識の前にある対象。動詞では相手の案の前に反対意見を出す。"
         }
       ],
       "examples": [
@@ -439,7 +421,7 @@
         {
           "key": "mw/2/vt/—/1",
           "fingerprint": "97356d7648ed6cf67f13eebc3122bfc5fc33d8bc616295290d1a9582d6039746",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "反対の根拠を言葉にして示す",
           "gloss": "～と異議を唱える",
           "status": "verified"
@@ -447,7 +429,7 @@
         {
           "key": "mw/2/vi/1/1",
           "fingerprint": "9cc5acfeac86896228d7fae50be32bbac4d1f6db2bf65bb05de39b76eadccd58",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "案に対して異論を差し出す",
           "gloss": "反対する",
           "status": "verified"
@@ -455,8 +437,8 @@
         {
           "key": "mw/2/vi/2/1",
           "fingerprint": "8d7e4c594236bb082e0cf4bbcdda0c510a8b431a378dff5d8ab03ad0ee90dbda",
-          "core": "c2",
-          "interpretation": "受ける扱いに異議を唱える",
+          "core": "c1",
+          "interpretation": "受ける扱いに対して異論を出す",
           "gloss": "～されることに反対だ",
           "status": "verified"
         },
@@ -464,14 +446,14 @@
           "key": "mw/3/adjective/—/1",
           "fingerprint": "eda04a10c8b1c747fd653b65dfc7dc1619f3b1d025964c7c7da6bcae43194928",
           "core": "c1",
-          "interpretation": "翻訳処理の出力として得られる",
+          "interpretation": "翻訳の結果を機械が扱う対象とする",
           "gloss": "オブジェクト形式の",
           "status": "verified"
         },
         {
           "key": "extra/would you object to ...",
           "fingerprint": "49f771a8cfe21749d095b20653f022772a8ab40a980477d24e2b5d83a0c64c3c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "異論の有無を尋ねて許可を求める",
           "gloss": "～しても構いませんか",
           "status": "verified"

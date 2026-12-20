@@ -192,7 +192,7 @@
         },
         {
           "id": "c2",
-          "image": "目を凝らしてのぞく",
+          "image": "すき間を通してのぞく",
           "origin": {
             "parts": [
               {
@@ -200,23 +200,10 @@
                 "meaning": "じっと見る"
               }
             ],
-            "meaning": "よく見ようとする"
+            "meaning": "よく見ようとする",
+            "detail": "中英語 peren（姿を現す）。"
           },
-          "bridge": "さらに古い由来は不確か。"
-        },
-        {
-          "id": "c3",
-          "image": "ちらりと姿を現す",
-          "origin": {
-            "parts": [
-              {
-                "form": "中英語 peren",
-                "meaning": "姿を現す"
-              }
-            ],
-            "meaning": "見えるところに出る"
-          },
-          "bridge": "appearの短縮形がpeerに影響したとされる。"
+          "bridge": "視線を通せばのぞき込み、向こうから姿が見えれば顔をのぞかせる。古い由来は不確かで、appearの短縮形の影響があるとされる。"
         }
       ],
       "examples": [
@@ -256,7 +243,7 @@
           "key": "mw/2/vi/1/1",
           "fingerprint": "7bfa52b8393489ad01253a4df759728db5b64fb42d476fd251b3001e9ef11fa6",
           "core": "c2",
-          "interpretation": "眼鏡越しに視線を集中させる",
+          "interpretation": "眼鏡越しに目を凝らす",
           "gloss": "じっと見る",
           "status": "verified"
         },
@@ -264,14 +251,14 @@
           "key": "mw/2/vi/1/2",
           "fingerprint": "4805b9a42269977d7e4e42272fdfe0b9a4e3a8c840aefca11dcbfc68cab57223",
           "core": "c2",
-          "interpretation": "暗がりの奥まで見ようとする",
+          "interpretation": "暗がりを通して奥を見ようとする",
           "gloss": "目を凝らす",
           "status": "verified"
         },
         {
           "key": "mw/2/vi/2/1",
           "fingerprint": "974467a750d28b95d35e4bf44b902019533a083b636c414f6be788d416b1a313",
-          "core": "c3",
+          "core": "c2",
           "interpretation": "隙間から姿を少し見せる",
           "gloss": "顔をのぞかせる",
           "status": "verified"

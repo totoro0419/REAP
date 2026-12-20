@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "つついて取り出す",
+          "image": "狙いを絞って先でつつく",
           "origin": {
             "parts": [
               {
@@ -22,35 +22,7 @@
             ],
             "meaning": "つつく"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "勢いを上げる",
-          "origin": {
-            "parts": [
-              {
-                "form": "中英語 picken",
-                "meaning": "つつく"
-              }
-            ],
-            "meaning": "つつく"
-          },
-          "bridge": "pick up では動きの勢いに焦点が移る。"
-        },
-        {
-          "id": "c3",
-          "image": "競技で動きを遮る",
-          "origin": {
-            "parts": [
-              {
-                "form": "中英語 picken",
-                "meaning": "つつく"
-              }
-            ],
-            "meaning": "つつく"
-          },
-          "bridge": "競技では相手の進路やパスを遮るプレーを指す。"
+          "bridge": "指先で狙うように一つを選ぶ。競技では狙った相手を止めたり球を奪ったりする。pickとupで拾い上げる動きになり、勢いの回復にも使う。"
         }
       ],
       "examples": [
@@ -114,7 +86,7 @@
           "key": "mw/1/vt/4b/1",
           "fingerprint": "cb5b32a0f4bccef63bab076c6f2e326189f958d9e9fc076ce65e2c3460f7191a",
           "core": "c1",
-          "interpretation": "知恵を少し分けてもらう",
+          "interpretation": "知恵の一部を聞き出して使う",
           "gloss": "知恵を借りる",
           "status": "verified"
         },
@@ -122,7 +94,7 @@
           "key": "mw/1/vt/5/1",
           "fingerprint": "7de0cd51bf2fe8d47099a760c27df22b3a69e54b11db3f9ff2d3a3eb56c891f4",
           "core": "c1",
-          "interpretation": "わざわざ争いのきっかけを作る",
+          "interpretation": "相手をつつくように争いを仕掛ける",
           "gloss": "けんかを売る",
           "status": "verified"
         },
@@ -233,15 +205,15 @@
         {
           "key": "mw/2/noun/4/1",
           "fingerprint": "978ab863324c590f6e5b9a65fc1d3e6e2660cd3632678b6c802f7b69812c2251",
-          "core": "c3",
-          "interpretation": "相手の動きを遮って味方を空ける",
+          "core": "c1",
+          "interpretation": "狙った相手を止め味方を自由にする",
           "gloss": "スクリーン",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/5/1",
           "fingerprint": "6e2e730687f99f14ac8bf5411f63141bcad7c78664dafd7783f55856ea6e14b8",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "相手へのパスを途中で奪う",
           "gloss": "インターセプト",
           "status": "verified"
@@ -321,8 +293,8 @@
         {
           "key": "extra/pick up（回復）",
           "fingerprint": "b5c0f16c21ec677a2da60d04208ab6fef87c644b2f923e06046ac602c4a21fd1",
-          "core": "c2",
-          "interpretation": "低調だった動きに勢いが戻る",
+          "core": "c1",
+          "interpretation": "動きが底から持ち上がる",
           "gloss": "上向く",
           "status": "verified"
         },
@@ -393,8 +365,8 @@
         {
           "key": "extra/pick up the pace",
           "fingerprint": "2b9861a02a1c7a8faaf2aae9344152971acc5fdba34d5aee30dcdbfe31fb7ce5",
-          "core": "c2",
-          "interpretation": "進む速さを一段上げる",
+          "core": "c1",
+          "interpretation": "進む速さをぐっと引き上げる",
           "gloss": "ペースを上げる",
           "status": "verified"
         }
@@ -578,25 +550,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "生きて動くもの",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 anima",
-                "meaning": "息・命"
-              },
-              {
-                "form": "-alis",
-                "meaning": "〜を持つ"
-              }
-            ],
-            "meaning": "息をする生き物"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "その種の存在",
+          "image": "本能で動く生き物",
           "origin": {
             "parts": [
               {
@@ -665,15 +619,15 @@
         {
           "key": "mw/1/noun/4/1",
           "fingerprint": "885d6c1b31869328d88dbca0ba3e1a43e1177cae2a852edbc8b7809d6ba9b75a",
-          "core": "c2",
-          "interpretation": "特定の活動を生きがいとする人",
+          "core": "c1",
+          "interpretation": "政治の場で本領を発揮する生き物にたとえる",
           "gloss": "生粋の政治好き",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/5/1",
           "fingerprint": "035a0bb393d33cb6ef184642cd993f7e609ae6039c1facbfc2f383f4141d5086",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "生き物の種類の違いを物事に重ねる",
           "gloss": "別物",
           "status": "verified"
@@ -681,7 +635,7 @@
         {
           "key": "mw/1/noun/5.also/1",
           "fingerprint": "535dfd50b9b809b516d648a132642278d9ed5f63ae9a91e12ca86bf44df6aa26",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "想像上の生き物にたとえた存在",
           "gloss": "存在",
           "status": "verified"
@@ -713,8 +667,8 @@
         {
           "key": "extra/no such animal",
           "fingerprint": "898cda843053c8bd0a56054b9d8c04ce7501ab40bbfbc894e250d8118e97222d",
-          "core": "c2",
-          "interpretation": "その種のものの存在自体を否定する",
+          "core": "c1",
+          "interpretation": "そんな種類の生き物はいないと見る",
           "gloss": "そんなもの",
           "status": "verified"
         },

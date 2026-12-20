@@ -130,7 +130,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "人前に置く",
+          "image": "人の前に出す",
           "origin": {
             "parts": [
               {
@@ -138,23 +138,10 @@
                 "meaning": "置く"
               }
             ],
-            "meaning": "置く、提案する"
+            "meaning": "置く、提案する",
+            "detail": "中英語 posen（質問する）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "難問で詰まらせる",
-          "origin": {
-            "parts": [
-              {
-                "form": "中英語 posen",
-                "meaning": "質問する"
-              }
-            ],
-            "meaning": "問いを出す"
-          },
-          "bridge": "問う側の動作から、答えに窮する相手への作用へ。"
+          "bridge": "体の姿勢を見せることにも、考えてほしい問いを示すことにも使う。"
         }
       ],
       "examples": [
@@ -170,7 +157,7 @@
           "key": "mw/1/vt/1b/1",
           "fingerprint": "789111347a0d6fdec7a2bbfe09c674f2de31fcee7b9b38c8936999f9f7e40689",
           "core": "c1",
-          "interpretation": "人を危険にさらす",
+          "interpretation": "相手の前に危険を生じさせる",
           "gloss": "脅威となる",
           "status": "verified"
         },
@@ -233,8 +220,8 @@
         {
           "key": "mw/3/vt/—/1",
           "fingerprint": "28e70e26fafb006a5cbdf0b8f512853f23703ffc4056819ea6b0a6a034c4b2bb",
-          "core": "c2",
-          "interpretation": "難問で答えに行き詰まらせる",
+          "core": "c1",
+          "interpretation": "難問を差し出して答えに窮させる",
           "gloss": "困らせる",
           "status": "verified"
         },
@@ -338,7 +325,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "信頼に背く",
+          "image": "守るはずのものを渡す",
           "origin": {
             "parts": [
               {
@@ -350,27 +337,10 @@
                 "meaning": "欺く、裏切る"
               }
             ],
-            "meaning": "相手側に引き渡す"
+            "meaning": "相手側に引き渡す",
+            "detail": "ラテン語 trans-（向こうへ）。dare（与える）。"
           },
-          "bridge": "味方を敵に渡すように、守るはずのものを手放す。"
-        },
-        {
-          "id": "c2",
-          "image": "内側のものが漏れる",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 trans-",
-                "meaning": "向こうへ"
-              },
-              {
-                "form": "dare",
-                "meaning": "与える"
-              }
-            ],
-            "meaning": "引き渡す"
-          },
-          "bridge": "秘密を渡すことから、意図せず本心が外に出ることへ。"
+          "bridge": "味方を敵に渡せば裏切り、秘密を外に渡せば暴露。意図せず内面が外に出ることにも使う。"
         }
       ],
       "examples": [
@@ -378,7 +348,7 @@
           "key": "mw/1/vt/1/1",
           "fingerprint": "59c684135e10d84fb4b0e69bf2c6a84250ea728c7c2b32f29c5a5410942a806c",
           "core": "c1",
-          "interpretation": "自尊心がかえって判断を誤らせる",
+          "interpretation": "頼みの自尊心が逆に誤りへ導く",
           "gloss": "ついさせてしまう",
           "status": "verified"
         },
@@ -409,7 +379,7 @@
         {
           "key": "mw/1/vt/4a/1",
           "fingerprint": "db4e3f93d3cb8786a845bee86e0068b0c407f573002acd98c7597bd404a7c6a9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "隠したい感情が声に漏れる",
           "gloss": "緊張をあらわにする",
           "status": "verified"
@@ -417,15 +387,15 @@
         {
           "key": "mw/1/vt/4b/1",
           "fingerprint": "a3be08262fc88d3e908f2078aed3a5512ee8146781f7771abef4a7350e0ec44f",
-          "core": "c2",
-          "interpretation": "作品に作者の力が自然に出る",
+          "core": "c1",
+          "interpretation": "表に出そうとせずとも力がにじむ",
           "gloss": "うかがわせる",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/4c/1",
           "fingerprint": "f10ec78688cdf50a1ff8c9458e79e75446bd7697189981036ccd01ad0e8a11bc",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "託された秘密を外に出す",
           "gloss": "漏らす",
           "status": "verified"
@@ -441,7 +411,7 @@
         {
           "key": "extra/betray oneself",
           "status": "verified",
-          "core": "c2",
+          "core": "c1",
           "gloss": "正体を明かした",
           "interpretation": "自分の言動から正体が漏れる",
           "fingerprint": "8fdce4a4ec2d942e40c88b3a0cf4d2694ef787ad5465002185268be6f71730d6"
@@ -460,7 +430,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "力で相手を押さえる",
+          "image": "人を圧するほどの勢い",
           "origin": {
             "parts": [
               {
@@ -468,23 +438,10 @@
                 "meaning": "愛しい人（語源不詳）"
               }
             ],
-            "meaning": "もとは親しい人への呼びかけ"
+            "meaning": "もとは親しい人への呼びかけ",
+            "detail": "英語 bully（いいやつ）。"
           },
-          "bridge": "好人物から威張る人、さらに弱い者を苦しめる人へと変化した。"
-        },
-        {
-          "id": "c2",
-          "image": "見事だとほめる",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 bully",
-                "meaning": "いいやつ"
-              }
-            ],
-            "meaning": "立派な人"
-          },
-          "bridge": "人をほめる古い用法が残っている。"
+          "bridge": "もとは親しい相手への呼びかけ。立派な人を評価する意味と、威張って弱い者を苦しめる意味がある。今のいじめの意味を褒め言葉に使うわけではない。"
         },
         {
           "id": "c3",
@@ -561,8 +518,8 @@
         {
           "key": "mw/3/adjective/1/1",
           "fingerprint": "979673fb56aab453e286836daae035ac90eb85df21b4cc00ceff73cf67ab2e95",
-          "core": "c2",
-          "interpretation": "思いつきを心からほめる",
+          "core": "c1",
+          "interpretation": "古い褒め方で考えの見事さをたたえる",
           "gloss": "実にいい",
           "status": "verified"
         },
@@ -585,8 +542,8 @@
         {
           "key": "extra/bully for you",
           "fingerprint": "44997a3caedfba317a70ec2dfb462430f2050105d67637f9423822d73d2e0e0b",
-          "core": "c2",
-          "interpretation": "相手のやり遂げたことをたたえる",
+          "core": "c1",
+          "interpretation": "古い褒め言葉で成果を評価する",
           "gloss": "大したものだ",
           "status": "verified"
         }

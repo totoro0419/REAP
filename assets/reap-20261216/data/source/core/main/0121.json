@@ -12,12 +12,12 @@
       "cores": [
         {
           "id": "c1",
-          "image": "もともとの性質が表れる",
+          "image": "手を加えない本来の姿",
           "origin": {
             "parts": [
               {
                 "form": "ラテン語 natura",
-                "meaning": "自然・本性"
+                "meaning": "自然・本性、本来の性質"
               },
               {
                 "form": "-alis",
@@ -25,28 +25,9 @@
               }
             ],
             "meaning": "本性に即した",
-            "detail": "生まれや本性に即した（naturalis）"
+            "detail": "生まれや本性に即した（naturalis）。"
           },
-          "bridge": "素のままなら無理がない"
-        },
-        {
-          "id": "c2",
-          "image": "変化をつけない音",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 natura",
-                "meaning": "本来の性質"
-              },
-              {
-                "form": "-alis",
-                "meaning": "〜に関する"
-              }
-            ],
-            "meaning": "本来の性質に即した",
-            "detail": "本来の性質に即した（naturalis）"
-          },
-          "bridge": "音を元の高さに戻す。"
+          "bridge": "本来の性質に沿えば無理がない。音楽では音の高さに加えた変化を取り消す。"
         }
       ],
       "examples": [
@@ -134,7 +115,7 @@
           "key": "mw/1/adjective/9/1",
           "fingerprint": "ef49ec5776129fa32facde294f674037a5eb00a844059918e2f8c46f5d6d29f1",
           "core": "c1",
-          "interpretation": "親としての気持ちが自然に表れる",
+          "interpretation": "親の気持ちが無理なく表れる",
           "gloss": "自然な",
           "status": "verified"
         },
@@ -221,15 +202,15 @@
         {
           "key": "mw/1/adjective/14a/1",
           "fingerprint": "247a5e80bc41f89827d2280a07e597da59d05d2e9bf334fc3ce93cc9ab27a635",
-          "core": "c2",
-          "interpretation": "音を半音変えずに並べた",
+          "core": "c1",
+          "interpretation": "もとの音に半音の変化を加えない",
           "gloss": "幹音だけの",
           "status": "verified"
         },
         {
           "key": "mw/1/adjective/14b/1",
           "fingerprint": "728753f66800fa65c230514b5e37985fce75093848e9902d7065829389bfd594",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "指定の音を上げも下げもしない",
           "gloss": "本位の",
           "status": "verified"
@@ -237,7 +218,7 @@
         {
           "key": "mw/1/adjective/14c/1",
           "fingerprint": "136e5afbfc513f31de420748c8f2342e4a731dc3e07b36b744b6617c33b31bf5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "音の高さを元に戻す印がある",
           "gloss": "ナチュラル付きの",
           "status": "verified"
@@ -277,15 +258,15 @@
         {
           "key": "mw/2/noun/2a/1",
           "fingerprint": "26afba6e5a8be7803a5d87d1afb3a11931e3ad5fac3d40454363e16e80598d06",
-          "core": "c2",
-          "interpretation": "音の変化を取り消す印",
+          "core": "c1",
+          "interpretation": "音を本来の高さに戻す印",
           "gloss": "本位記号",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/2b/1",
           "fingerprint": "6247f8de5da18404e73f244e40bad17dfa66ab65cb4860bf5286899710dfbd7a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "半音の変化をつけない音",
           "gloss": "本位音",
           "status": "verified"
@@ -310,7 +291,7 @@
           "key": "extra/it is natural to",
           "fingerprint": "d2bb585c45b62c1d15f0d1736b862fc352f619bd288dae1237def41d0dfc01ef",
           "core": "c1",
-          "interpretation": "そう感じても無理がない",
+          "interpretation": "素直な気持ちとして無理がない",
           "gloss": "当然だ",
           "status": "verified"
         },

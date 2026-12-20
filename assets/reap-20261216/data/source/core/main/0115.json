@@ -12,45 +12,17 @@
       "cores": [
         {
           "id": "c1",
-          "image": "体のてっぺんの頭",
+          "image": "体の先端にある頭",
           "origin": {
             "parts": [
               {
                 "form": "古英語 heafod",
-                "meaning": "頭・上端"
+                "meaning": "頭・上端、上端・指導者"
               }
             ],
             "meaning": "体の上部にある頭"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "先に立つ部分",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 heafod",
-                "meaning": "上端・指導者"
-              }
-            ],
-            "meaning": "上にあるもの・集団の長"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "高さが生む圧力",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 heafod",
-                "meaning": "頭・上端"
-              }
-            ],
-            "meaning": "上の端"
-          },
-          "bridge": "水面との高低差が水圧を生む"
+          "bridge": "頭の位置から、物の先端や集団を率いる人を思い描く。高い水面を頭と見れば、そこまでの高さが水圧の目安になる。"
         }
       ],
       "examples": [
@@ -129,7 +101,7 @@
         {
           "key": "mw/1/noun/5a/1",
           "fingerprint": "ef0bebd697a02910b6289e559870c73623a85fd563302f3b329723954da55925",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "寝た人の頭が来る側",
           "gloss": "枕元",
           "status": "verified"
@@ -137,7 +109,7 @@
         {
           "key": "mw/1/noun/5b/1",
           "fingerprint": "5277144d2b5a4d638b3c3a113fe45886609589870bd0951d6aa95c040f422811",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "川の流れが始まる地点",
           "gloss": "源流",
           "status": "verified"
@@ -145,7 +117,7 @@
         {
           "key": "mw/1/noun/5c/1",
           "fingerprint": "db8f5d01193ba3b156e158f89a89c808709f979964102ee4ea48ee3b9914652a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "筒の両端を覆う面",
           "gloss": "鼓面",
           "status": "verified"
@@ -153,7 +125,7 @@
         {
           "key": "mw/1/noun/6a/1",
           "fingerprint": "e6b204f5f6f7b039fd648c03b23e07f1a2fd8b4062a0ce7c5ca0a9952e42edac",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "学校の先頭に立つ人",
           "gloss": "校長",
           "status": "verified"
@@ -161,7 +133,7 @@
         {
           "key": "mw/1/noun/6b/1",
           "fingerprint": "6a68b7bdd7c580fc17c0e97747123dbca7cde6526e1729b0a4ac6fa02ae409c7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "部門の先頭で指揮する人",
           "gloss": "責任者",
           "status": "verified"
@@ -185,7 +157,7 @@
         {
           "key": "mw/1/noun/8a/1",
           "fingerprint": "31783c2fcbcc015f76551b83a2addea4f0fc15ac6529fad9e7f3e6c639e0d77e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一団の進む方向の最前部",
           "gloss": "先頭",
           "status": "verified"
@@ -193,7 +165,7 @@
         {
           "key": "mw/1/noun/8b/1",
           "fingerprint": "55757aabb64271b3180a9be4f459be5acbe875518f495f221dace58355542162",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "先端が先へ進むこと",
           "gloss": "前進",
           "status": "verified"
@@ -201,7 +173,7 @@
         {
           "key": "mw/1/noun/9a/1",
           "fingerprint": "210defd3d5a38e377fd5762627ea3591ea4db01e056d0fa54921710413495d44",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "端で平たく広がった部分",
           "gloss": "くぎの頭",
           "status": "verified"
@@ -209,7 +181,7 @@
         {
           "key": "mw/1/noun/9b/1",
           "fingerprint": "7e125b02b7bc0257f0e870a3fe9531f26d134bb80fc816e917102a3a25b72270",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "柄の先で物を打つ部分",
           "gloss": "打撃部",
           "status": "verified"
@@ -233,7 +205,7 @@
         {
           "key": "mw/1/noun/10a/1",
           "fingerprint": "5b2c15e68f6c1489c1620bc2a295fcea719fae81d3b397f8784708c112266409",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "高い所にためて圧力を生む水",
           "gloss": "高所に蓄えた水",
           "status": "verified"
@@ -241,7 +213,7 @@
         {
           "key": "mw/1/noun/11a/1",
           "fingerprint": "e5d83f1338f5fc7f5a2b9bf5554601171eb3cd5a75b72342810c8d1dcf4975a8",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "水圧のもとになる高さの差",
           "gloss": "落差",
           "status": "verified"
@@ -249,7 +221,7 @@
         {
           "key": "mw/1/noun/11b/1",
           "fingerprint": "c4f072ae9499d703d3f7949fefe14aae898dd4b4287ef4779815eacaae1bd1c4",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "水面との高低差で生じる圧力",
           "gloss": "水圧（水頭）",
           "status": "verified"
@@ -257,7 +229,7 @@
         {
           "key": "mw/1/noun/11b.broadly/1",
           "fingerprint": "a64cf842eefdfeb89216a4c470221b5bcd224d3fdb1122ffbc4270c3c060a782",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "水圧と同じく物を押す蒸気の力",
           "gloss": "蒸気圧",
           "status": "verified"
@@ -265,7 +237,7 @@
         {
           "key": "mw/1/noun/12a/1",
           "fingerprint": "aa6cb62666062d1cda9fb5d1f75e4d6d9764fc41f0068debac9d121e6dd36bda",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "船が進む方向の先端",
           "gloss": "船首",
           "status": "verified"
@@ -273,7 +245,7 @@
         {
           "key": "mw/1/noun/12b/1",
           "fingerprint": "b494d762af2ca8fb96f2dffb512b249992d33910f1b8efdbf85ad74dfc3a3897",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "かつて船首に設けた便所",
           "gloss": "船のトイレ",
           "status": "verified"
@@ -281,7 +253,7 @@
         {
           "key": "mw/1/noun/12b.broadly/1",
           "fingerprint": "c3b7008b956a35a357786b572ca70a2b157ea525b77f219044db673db6635758",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "船の便所の名を陸でも使う",
           "gloss": "トイレ",
           "status": "verified"
@@ -297,7 +269,7 @@
         {
           "key": "mw/1/noun/14/1",
           "fingerprint": "606bc339536459225f25eb0786aeba328409b90d23dd6ef50f985c99506bc936",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一座を率いる人の席",
           "gloss": "上座",
           "status": "verified"
@@ -305,7 +277,7 @@
         {
           "key": "mw/1/noun/15a(1)/1",
           "fingerprint": "359d3c6268f55d93f3c7e30c7b8a936cd957ed570cdccd4f9d90268f6b84b574",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "記事の先頭に立つ表題",
           "gloss": "見出し",
           "status": "verified"
@@ -313,7 +285,7 @@
         {
           "key": "mw/1/noun/15a(2)/1",
           "fingerprint": "2434a860332ad9d1a4055916168ae55dd7e5a03c7c4b99251a8eb98156831195",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "見出しの下にまとめた分類",
           "gloss": "項目",
           "status": "verified"
@@ -321,7 +293,7 @@
         {
           "key": "mw/1/noun/15b/1",
           "fingerprint": "8ee3102d9d0779087c5d306cb9a497ca3e5ecd21aeefad86afc876603e8eee42",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "紙面のいちばん上の部分",
           "gloss": "上部",
           "status": "verified"
@@ -329,7 +301,7 @@
         {
           "key": "mw/1/noun/16/1",
           "fingerprint": "3eb25cae2ec0e22ad6bfd3912a0f06a093bd32d2eeee79876ad521c1d954b802",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "飲み物の上に乗る泡",
           "gloss": "泡の層",
           "status": "verified"
@@ -337,7 +309,7 @@
         {
           "key": "mw/1/noun/17a/1",
           "fingerprint": "62a00faf9c3a42bfeb2ced48ec991374b0a29f80441462f318d11522b4c6b057",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "盛り上がった先に出る白い点",
           "gloss": "白い先端",
           "status": "verified"
@@ -345,7 +317,7 @@
         {
           "key": "mw/1/noun/17b/1",
           "fingerprint": "68076ea88d87fa76c2f5c7619767b716405c87ab601131c19a5700a6c80671d7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "緊張が頂点まで高まる",
           "gloss": "山場に達する",
           "status": "verified"
@@ -353,7 +325,7 @@
         {
           "key": "mw/1/noun/18a/1",
           "fingerprint": "4e8df1e8056099f41d1fb17887688c78235a8223ca285a9b449218cf642d4d96",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "先端で穴をあける部分",
           "gloss": "ドリルの作動部",
           "status": "verified"
@@ -361,7 +333,7 @@
         {
           "key": "mw/1/noun/18a.also/1",
           "fingerprint": "da1ec688f86351b7d62b2ece7649480dff3a4bfaef078862846870c92f71e8e4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "柄の先で歯に触れる部分",
           "gloss": "ブラシの先端部",
           "status": "verified"
@@ -369,7 +341,7 @@
         {
           "key": "mw/1/noun/18b/1",
           "fingerprint": "84736befcc5c1ffaa56e9fc147695793018bf949223e133025c57b23b3cddf79",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "先端で信号を読み書きする部分",
           "gloss": "磁気ヘッド",
           "status": "verified"
@@ -377,8 +349,8 @@
         {
           "key": "mw/1/noun/19/1",
           "fingerprint": "cd6de762f301bf9d7e84de0d67bdbe902d867d948e17f414a56c11db22e57575",
-          "core": "c2",
-          "interpretation": "句全体の性質を決める語",
+          "core": "c1",
+          "interpretation": "頭のように句全体を支配する語",
           "gloss": "主要語",
           "status": "verified"
         },
@@ -386,7 +358,7 @@
           "key": "mw/1/noun/20a/1",
           "fingerprint": "9f89c7c0f7a0a7cc66c3678fe850f6517434541771a553e6208b1df5413b3655",
           "core": "c1",
-          "interpretation": "頭で薬物を常用する人を指す俗語",
+          "interpretation": "頭で人を指しここでは薬物常用者に",
           "gloss": "薬物常用者",
           "status": "verified"
         },
@@ -417,7 +389,7 @@
         {
           "key": "mw/2/adjective/2/1",
           "fingerprint": "bf6cb8080b1bc9641a16f8a8f6b917bcdfd93d24970b546e11e90ef189bbe01a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一団の上に立って指揮する",
           "gloss": "主任の",
           "status": "verified"
@@ -425,7 +397,7 @@
         {
           "key": "mw/2/adjective/3/1",
           "fingerprint": "7776ea380b5d12d81778102f591c041a943217e2aaad807a5d91c7d5cd148154",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "列のいちばん前に位置する",
           "gloss": "先頭の",
           "status": "verified"
@@ -433,7 +405,7 @@
         {
           "key": "mw/2/adjective/4/1",
           "fingerprint": "ee930accf4a335a5779c2853ed261e06b21a316574f1c37fdeb917104c3a51b7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "進む先から吹きつける",
           "gloss": "正面からの",
           "status": "verified"
@@ -441,7 +413,7 @@
         {
           "key": "mw/3/vt/1/1",
           "fingerprint": "7f0f7dfe702749d7cfec893f288a6dec372f1a852ee042353974cad6ae988b61",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一団の先頭に立って導く",
           "gloss": "率いる",
           "status": "verified"
@@ -449,7 +421,7 @@
         {
           "key": "mw/3/vt/2a/1",
           "fingerprint": "ee2cded1dffb00b4c569ad4692d0daf253f037b41ade6f3866165070352e88dc",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "先回りして進路をふさぐ",
           "gloss": "行く手を遮る",
           "status": "verified"
@@ -457,7 +429,7 @@
         {
           "key": "mw/3/vt/2b/1",
           "fingerprint": "2d498d91e04f20633075b93c12dccb81a61ab63c17be4cf432e88e953a7a168b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "競争相手の前に出る",
           "gloss": "トップに立つ",
           "status": "verified"
@@ -465,7 +437,7 @@
         {
           "key": "mw/3/vt/2c/1",
           "fingerprint": "0c073e701c3835a74d48aed8961c20e6243c08b35960d2db4c3ba45f117a2b9b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "川の始まる所を回って進む",
           "gloss": "源流を回り込む",
           "status": "verified"
@@ -473,7 +445,7 @@
         {
           "key": "mw/3/vt/3a/1",
           "fingerprint": "0a353624ec593bf3e2502f1383aab9e5d42ae38231426553ef60796ffbebd010",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "紙面の先頭に文字を置く",
           "gloss": "冒頭に記す",
           "status": "verified"
@@ -481,7 +453,7 @@
         {
           "key": "mw/3/vt/3b/1",
           "fingerprint": "8c84e42c1c04f6762f9ad6f582ce97b664a3da040ec828b787c07fb950e93b97",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "並んだ項目の最初に来る",
           "gloss": "筆頭を占める",
           "status": "verified"
@@ -489,7 +461,7 @@
         {
           "key": "mw/3/vt/4a/1",
           "fingerprint": "264ee88d7ba63663d74960be17bd3b03dcbfec4b05c38e8104947e6025487061",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "本体の先に部品を付ける",
           "gloss": "先端を取り付ける",
           "status": "verified"
@@ -497,7 +469,7 @@
         {
           "key": "mw/3/vt/4b/1",
           "fingerprint": "aafe9ba1a31292b9196d9175a4d83f2b943ee7eae083e7765850210d2fb4e11d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "最上部にあって全体を飾る",
           "gloss": "頂部を飾る",
           "status": "verified"
@@ -505,7 +477,7 @@
         {
           "key": "mw/3/vt/5/1",
           "fingerprint": "58ff347dc3a5b5df5a2355a489928b9e1786a9c53074e0d32ba481c9672a1e55",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "進みたい方に先端を向ける",
           "gloss": "船首を向ける",
           "status": "verified"
@@ -537,7 +509,7 @@
         {
           "key": "mw/3/vi/2/1",
           "fingerprint": "30e0e14f9a92a8f356313a5ffc4c4306da8dcd6ce2fc2fbd43e7786aa7e93e8a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "進む先に目的地を定める",
           "gloss": "向かう",
           "status": "verified"
@@ -545,7 +517,7 @@
         {
           "key": "mw/3/vi/3/1",
           "fingerprint": "f081119d50b1c6165b1e934de15b232e9e97f14e73d67936b4d58a394abf389b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "流れの始まりをそこに持つ",
           "gloss": "源を発する",
           "status": "verified"
@@ -561,7 +533,7 @@
         {
           "key": "extra/head off",
           "fingerprint": "60c432acc16136f90c23ebd56778eca1aa515e7610c30f3486f41eae324a4e5b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "問題が起きる先を制する",
           "gloss": "未然に防ぐ",
           "status": "verified"
@@ -569,7 +541,7 @@
         {
           "key": "extra/head back",
           "fingerprint": "cf494cbdcadc6251339d6cc6faaf2ef79812703848e57512eed047a7d2028056",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "来た方へ向き直って進む",
           "gloss": "引き返す",
           "status": "verified"
@@ -577,7 +549,7 @@
         {
           "key": "extra/head for",
           "fingerprint": "ad1ab279ad6f2c726f8a5ea20079f898d4b130b8919cf7c0a5bb400b70815efe",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "今の進路の先に問題がある",
           "gloss": "このままでは陥る",
           "status": "verified"

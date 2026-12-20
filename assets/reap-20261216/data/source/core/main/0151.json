@@ -188,7 +188,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "クマ",
+          "image": "動物のクマ",
           "origin": {
             "parts": [
               {
@@ -196,70 +196,24 @@
                 "meaning": "クマ"
               }
             ],
-            "meaning": "動物のクマ"
+            "meaning": "動物のクマ",
+            "detail": "相場の弱気派を指す用法は、英語 bearskin（クマの毛皮）と jobber（仲買人）からなる bearskin jobber の短縮。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "値下がりを見込む人",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 bearskin",
-                "meaning": "クマの毛皮"
-              },
-              {
-                "form": "jobber",
-                "meaning": "仲買人"
-              }
-            ],
-            "meaning": "毛皮を先に売る仲買人",
-            "detail": "毛皮を手に入れる前に売る人を指す bearskin jobber の短縮"
-          },
-          "bridge": "安く買い戻せば利益が出る。"
+          "bridge": "相場の弱気派の呼び名には、手に入れる前にクマの毛皮を売る人のたとえがある。"
         },
         {
           "id": "c3",
-          "image": "抱えて支える",
+          "image": "重みを支えて運ぶ",
           "origin": {
             "parts": [
               {
                 "form": "古英語 beran",
-                "meaning": "持ち運ぶ・支える・耐える"
+                "meaning": "持ち運ぶ・支える・耐える・産む"
               }
             ],
             "meaning": "重みを引き受ける"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c4",
-          "image": "内から生み出す",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 beran",
-                "meaning": "産む・実らせる"
-              }
-            ],
-            "meaning": "子や実を生む"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c5",
-          "image": "力や向きがある方へかかる",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 beran",
-                "meaning": "運ぶ・支える"
-              }
-            ],
-            "meaning": "力をかけて運ぶ"
-          },
-          "bridge": "運ぶ力の向きに注目。"
+          "bridge": "重みを受け止める側に注目すれば忍耐、抱えて育てたものに注目すれば出産や結実。身を運ぶ向きから方角も捉えられる。"
         }
       ],
       "examples": [
@@ -290,8 +244,8 @@
         {
           "key": "mw/1/noun/3/1",
           "fingerprint": "cda7e13891fadf36c2e44956a59d4ef043761ec9ffb3c60ab65011d713db811c",
-          "core": "c2",
-          "interpretation": "下落を予想して売りに回る人々",
+          "core": "c1",
+          "interpretation": "クマの皮を先に売る人になぞらえる",
           "gloss": "弱気派",
           "status": "verified"
         },
@@ -315,7 +269,7 @@
           "key": "mw/2/vt/1b/1",
           "fingerprint": "6a51dc9c2073128b8f19c026160c1f8dc72541b3091e2fd44d2e32a3b6ba9e9f",
           "core": "c3",
-          "interpretation": "繰り返しても価値を保つ",
+          "interpretation": "繰り返しに耐えて価値を保つ",
           "gloss": "繰り返す価値がある",
           "status": "verified"
         },
@@ -379,7 +333,7 @@
           "key": "mw/2/vt/2d/1",
           "fingerprint": "aaab375c6d465f4deb3c18e682add066c00641b55740a481c9261e8b2dcab987",
           "core": "c3",
-          "interpretation": "書面に記載を伴っている",
+          "interpretation": "書面が署名を帯びている",
           "gloss": "署名がある",
           "status": "verified"
         },
@@ -426,15 +380,15 @@
         {
           "key": "mw/2/vt/3a/1",
           "fingerprint": "0c3305dcac7279752113dfb5f54ccb02f3ccd513d3df8d6ca9abb3235ae925b2",
-          "core": "c4",
-          "interpretation": "体内で育てた子を産み出す",
+          "core": "c3",
+          "interpretation": "体内に抱えて育てた子を産む",
           "gloss": "出産する",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/3a.also/1",
           "fingerprint": "18a03fcf05a382c2fc3221e82e53ebf33f35be93a1988b1743d16548b424c8b3",
-          "core": "c4",
+          "core": "c3",
           "interpretation": "生まれる前の子を体内に宿す",
           "gloss": "身ごもる",
           "status": "verified"
@@ -442,16 +396,16 @@
         {
           "key": "mw/2/vt/3b/1",
           "fingerprint": "398a3cd8d0fb1934ff2e33ce4dc5429f6f4ad4ceedac9a2323db8484123578ab",
-          "core": "c4",
-          "interpretation": "枝から新しい実を生み出す",
+          "core": "c3",
+          "interpretation": "枝が育った実を支える",
           "gloss": "実をつける",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/3c(1)/1",
           "fingerprint": "4c0f5fe31ce8edbfa26498cf9ac2174c0e575461582a22ad5dc2f871deefc4ea",
-          "core": "c4",
-          "interpretation": "土が植物の命を育む",
+          "core": "c3",
+          "interpretation": "土が草木の生育を支える",
           "gloss": "生やす",
           "status": "verified"
         },
@@ -466,7 +420,7 @@
         {
           "key": "mw/2/vt/4/1",
           "fingerprint": "637d7e6124f88b90d07838a49e10a052066805214a0c9a141b7e06ecc2b41bb9",
-          "core": "c5",
+          "core": "c3",
           "interpretation": "一点に体の力を向ける",
           "gloss": "押し当てる",
           "status": "verified"
@@ -474,31 +428,31 @@
         {
           "key": "mw/2/vi/1a/1",
           "fingerprint": "cff5aa2282e78b63dc89f795443a8692fb428a63541239adb76851df7d0b33fd",
-          "core": "c5",
-          "interpretation": "進行方向を左に寄せる",
+          "core": "c3",
+          "interpretation": "左へと身を運んでいく",
           "gloss": "左へ進む",
           "status": "verified"
         },
         {
           "key": "mw/2/vi/1b/1",
           "fingerprint": "65a77847e740803c546e1a1a5c4cba965f69cddaea69c7c480b67bbc27300982",
-          "core": "c5",
-          "interpretation": "地形が特定の方角に続く",
+          "core": "c3",
+          "interpretation": "地形をたどるとある方角に進む",
           "gloss": "北へ延びる",
           "status": "verified"
         },
         {
           "key": "mw/2/vi/1c/1",
           "fingerprint": "5e4a2c0f8b8df21f696a49d76324a541297faa0a11cd30c078e473849e4d412e",
-          "core": "c5",
-          "interpretation": "観測点から見た方角を示す",
+          "core": "c3",
+          "interpretation": "観測点からそこへ向かう方角",
           "gloss": "真東に位置する",
           "status": "verified"
         },
         {
           "key": "mw/2/vi/1d/1",
           "fingerprint": "a8cd4ba8c54163e5da9c69461799e20f92c023df54505198b6fc7789667b8b13",
-          "core": "c5",
+          "core": "c3",
           "interpretation": "蓄えた力を一つの対象に向ける",
           "gloss": "活用する",
           "status": "verified"
@@ -506,15 +460,15 @@
         {
           "key": "mw/2/vi/2a/1",
           "fingerprint": "64e8fab86d50ef983af35fc57ee84ac4481c312ccd3947f21fc4a977a00cb627",
-          "core": "c5",
-          "interpretation": "ある事柄に影響が及ぶ",
+          "core": "c3",
+          "interpretation": "一つの事柄に力が及ぶ",
           "gloss": "関係する",
           "status": "verified"
         },
         {
           "key": "mw/2/vi/2b/1",
           "fingerprint": "1f50d57926f6024b75c2e7904d9c954504bac407047318bbd216d20f6f1a16eb",
-          "core": "c5",
+          "core": "c3",
           "interpretation": "ある一点に力が集中する",
           "gloss": "重みがかかる",
           "status": "verified"
@@ -522,7 +476,7 @@
         {
           "key": "mw/2/vi/3/1",
           "fingerprint": "c0730b214a6bbce152bbd37445308dcccd805ddf20b06e846a6fa4d2885a2fc9",
-          "core": "c4",
+          "core": "c3",
           "interpretation": "成長して果実を生み出す",
           "gloss": "実を結ぶ",
           "status": "verified"
@@ -570,15 +524,15 @@
         {
           "key": "extra/be born",
           "fingerprint": "17d746cda6ee5b86cc54bc635e76a4129129a1d08517f2ea4426824345525b56",
-          "core": "c4",
-          "interpretation": "母体からこの世に出る",
+          "core": "c3",
+          "interpretation": "母体に宿っていた子が世に出る",
           "gloss": "生まれる",
           "status": "verified"
         },
         {
           "key": "extra/bear fruit",
           "fingerprint": "67c482276fe6bcb3b768e99d3f92b63e6b6c32da48c2669e85e4dd3d84afd463",
-          "core": "c4",
+          "core": "c3",
           "interpretation": "努力が実のように結果を生む",
           "gloss": "成果を上げる",
           "status": "verified"

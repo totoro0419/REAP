@@ -186,7 +186,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "重荷を取り除く",
+          "image": "下から持ち上げる",
           "origin": {
             "parts": [
               {
@@ -200,25 +200,7 @@
             ],
             "meaning": "持ち上げて軽くする"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "背景から引き立てる",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 re-",
-                "meaning": "再び"
-              },
-              {
-                "form": "levare",
-                "meaning": "持ち上げる"
-              }
-            ],
-            "meaning": "持ち上げる"
-          },
-          "bridge": "周囲との対比で浮き上がって見える。"
+          "bridge": "重荷を持ち上げれば下の人は楽になり、模様を背景から浮き上がらせれば目立つ。"
         }
       ],
       "examples": [
@@ -289,8 +271,8 @@
         {
           "key": "mw/1/vt/5a/1",
           "fingerprint": "dc3e0cc009a25b530749ff11901080448af7b652bcd448eae751da15b54b3693",
-          "core": "c2",
-          "interpretation": "色の対比で相手を目立たせる",
+          "core": "c1",
+          "interpretation": "色の対比で背景から浮き上がらせる",
           "gloss": "引き立てる",
           "status": "verified"
         },
@@ -347,7 +329,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "ちょうどよく整える",
+          "image": "余分を抑えて整える",
           "origin": {
             "parts": [
               {
@@ -355,23 +337,10 @@
                 "meaning": "強くする、整える"
               }
             ],
-            "meaning": "しっかりした状態にする"
+            "meaning": "しっかりした状態にする",
+            "detail": "英語 trim（整える）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "相手を打ち負かす",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 trim",
-                "meaning": "整える"
-              }
-            ],
-            "meaning": "整える、仕込む"
-          },
-          "bridge": "人を殴る、勝負で負かす口語的な用法。"
+          "bridge": "余分を切ったり、飾りを添えて仕上げたりする。口語では人をこらしめる、試合で相手を負かす意味もある。"
         }
       ],
       "examples": [
@@ -410,7 +379,7 @@
         {
           "key": "mw/1/vt/3a/1",
           "fingerprint": "c31e5bf55e7e88f627fe72fa886841153585b112cfff0aed24951ac97b6a2f66",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "力で相手をこらしめる",
           "gloss": "殴る",
           "status": "verified"
@@ -418,8 +387,8 @@
         {
           "key": "mw/1/vt/3b/1",
           "fingerprint": "f55056a361df1516f1d13df2db82918409a639be506b515ffdb7e9724202f5c4",
-          "core": "c2",
-          "interpretation": "試合で相手を下す",
+          "core": "c1",
+          "interpretation": "勝負で相手の勢いを抑え込む",
           "gloss": "勝つ",
           "status": "verified"
         },

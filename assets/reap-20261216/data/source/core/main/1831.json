@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "外から来た珍しさ",
+          "image": "よそから来た珍しさ",
           "origin": {
             "parts": [
               {
@@ -24,23 +24,10 @@
                 "meaning": "に属する"
               }
             ],
-            "meaning": "よそから来た"
+            "meaning": "よそから来た",
+            "detail": "ギリシャ語 exotikos（異国の）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "特定の呼び名",
-          "origin": {
-            "parts": [
-              {
-                "form": "ギリシャ語 exotikos",
-                "meaning": "異国の"
-              }
-            ],
-            "meaning": "異国の、珍しい"
-          },
-          "bridge": "踊りの婉曲表現や猫の品種名は、まとまりで捉える。"
+          "bridge": "なじみの薄いものへの関心に注目する。踊りを指す婉曲表現や猫の品種名は決まった呼び名として捉える。"
         }
       ],
       "examples": [
@@ -63,8 +50,8 @@
         {
           "key": "mw/1/adjective/3/1",
           "fingerprint": "fe96d6c6c1c7a23daa94953a9965a31a0c29df07b6b0ddbfc44178e192705a89",
-          "core": "c2",
-          "interpretation": "dancingと組んで特定の踊りを婉曲に指す",
+          "core": "c1",
+          "interpretation": "異国風という語で特定の踊りをぼかす",
           "gloss": "ストリップの",
           "status": "verified"
         },
@@ -79,16 +66,16 @@
         {
           "key": "mw/2/noun/2/1",
           "fingerprint": "3fa7923af2f185609b353d51b35fbbb3a56b61a660d52b56c6649b82dca0e7fe",
-          "core": "c2",
-          "interpretation": "踊りをする人を指す旧来の呼称",
+          "core": "c1",
+          "interpretation": "踊りの婉曲な呼び名で演者を指す",
           "gloss": "ストリップダンサー",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/3/1",
           "fingerprint": "f43a255d679a2fb7cf94c7fa0fd9eadbf7489980f75ee8e9d1c07743b53ec991",
-          "core": "c2",
-          "interpretation": "大文字で猫の品種を区別する名前",
+          "core": "c1",
+          "interpretation": "異国風を表す語が猫の品種名になったもの",
           "gloss": "エキゾチック",
           "status": "verified"
         }

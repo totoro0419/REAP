@@ -335,7 +335,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "曲げて重ねる",
+          "image": "折り返して重ねる",
           "origin": {
             "parts": [
               {
@@ -343,9 +343,10 @@
                 "meaning": "折り返す・包む"
               }
             ],
-            "meaning": "一部を折り返して重ねる"
+            "meaning": "一部を折り返して重ねる",
+            "detail": "数詞に付いて何倍かを表す。古英語 -feald（〜倍の）。"
           },
-          "bridge": ""
+          "bridge": "折ると面が重なる。数につく-foldでは、重なる分を量で見れば倍率、別々に見れば側面の数になる。"
         },
         {
           "id": "c2",
@@ -361,21 +362,6 @@
             "detail": "家畜をまとめておく場所"
           },
           "bridge": "囲いから中の群れ、さらに人の集団へ。"
-        },
-        {
-          "id": "c3",
-          "image": "数に応じた倍率や内訳",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 -feald",
-                "meaning": "〜倍の"
-              }
-            ],
-            "meaning": "数詞について倍率を示す",
-            "detail": "数詞に付いて何倍かを表す"
-          },
-          "bridge": "数量なら何倍、内容なら何通り。"
         }
       ],
       "examples": [
@@ -423,7 +409,7 @@
           "key": "mw/1/vt/5b/1",
           "fingerprint": "5c68c33da11434e2abc2aa6f11ecbf9682aab91329c4211114bc6a58f9688c6b",
           "core": "c1",
-          "interpretation": "記憶を物語の中に取り込む",
+          "interpretation": "物語に記憶を重ねて取り込む",
           "gloss": "織り込んだ",
           "status": "verified"
         },
@@ -558,7 +544,7 @@
         {
           "key": "mw/5/suffix/1/1",
           "fingerprint": "77e46313559d910a83d6347f186d31f70ee2072e53f50221776583d057deae99",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "元の量を四つ合わせた大きさに",
           "gloss": "四倍に",
           "status": "verified"
@@ -566,8 +552,8 @@
         {
           "key": "mw/5/suffix/2/1",
           "fingerprint": "2a97f09b5f22339b508637d83d4d84b8a138146aa82a700966c39a998ee34a45",
-          "core": "c3",
-          "interpretation": "一つの目的に二つの側面がある",
+          "core": "c1",
+          "interpretation": "一つの目的に二つの面が重なる",
           "gloss": "二つの面がある",
           "status": "verified"
         },

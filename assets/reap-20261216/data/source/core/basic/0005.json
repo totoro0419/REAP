@@ -12,35 +12,21 @@
       "cores": [
         {
           "id": "c1",
-          "image": "向かう先を示す",
+          "image": "意識や動きが向かう先",
           "origin": {
             "parts": [
               {
                 "form": "古英語 tō",
-                "meaning": "～へ、～まで"
+                "meaning": "～へ、～まで、～のために"
               }
             ],
             "meaning": "～の方へ、～まで"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "動作をひとまとまりにする",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 tō",
-                "meaning": "～へ、～のために"
-              }
-            ],
-            "meaning": "～するために"
-          },
-          "bridge": "目的を示す形が広がり、動作そのものも指せるようになった。未来に限らない。"
+          "bridge": "行き先に動作を置くと目的を表せる。不定詞ではこの形を広く使って行為をひとまとまりで指し、未来に限らない。"
         },
         {
           "id": "c3",
-          "image": "記録上の略号",
+          "image": "攻撃権を失った回数の略号",
           "origin": {
             "parts": [
               {
@@ -225,8 +211,8 @@
         {
           "key": "mw/1/preposition/8/1",
           "fingerprint": "29b6957ba8da1b5d97cc60ff26490c09d60432b5b77294bcc515b42bb096b1c4",
-          "core": "c2",
-          "interpretation": "望む動作をひとまとまりにする",
+          "core": "c1",
+          "interpretation": "望みの向かう先を動作で示す",
           "gloss": "～することを",
           "status": "verified"
         },
@@ -361,15 +347,15 @@
         {
           "key": "extra/to do（名詞的主語）",
           "fingerprint": "7fd194dd2514a2aa022409ef0c492c9d65e959d4b9b091a3a9dc95cd0f18c743",
-          "core": "c2",
-          "interpretation": "行為全体を文の主語にする",
+          "core": "c1",
+          "interpretation": "目を向ける行為全体を主語にする",
           "gloss": "～すること",
           "status": "verified"
         },
         {
           "key": "extra/名詞を修飾する不定詞",
           "fingerprint": "9c449f991f82a2f18ed3b423766597ec7a51ec8a7c40dbc74b0278b7ec70f3c1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "名詞をどんな行為に使うか示す",
           "gloss": "～するための",
           "status": "verified"
@@ -377,7 +363,7 @@
         {
           "key": "extra/目的の不定詞",
           "fingerprint": "3002e2bbd9d1d5a70112589bcd7f809f03febadc4441be8df0599dbdc1c6ce94",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "行動が目指す目的を示す",
           "gloss": "～するために",
           "status": "verified"
@@ -385,15 +371,15 @@
         {
           "key": "extra/感情の原因",
           "fingerprint": "c7105e8d042d59c5858483d1f7bc7542124718899873faf44c2bd6bf6a3704bd",
-          "core": "c2",
-          "interpretation": "感情のきっかけを動作で示す",
+          "core": "c1",
+          "interpretation": "感情が向く先の出来事を示す",
           "gloss": "～して",
           "status": "verified"
         },
         {
           "key": "extra/結果の不定詞",
           "fingerprint": "f0b101673650a0c3d5906405561e876384ab23b175ad065cb6410722c3870516",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "成長の先に実現した結果を示す",
           "gloss": "やがて～になる",
           "status": "verified"
@@ -401,7 +387,7 @@
         {
           "key": "extra/only to do",
           "fingerprint": "def31ca21814e0500c9931ce5cd81035c01c6bab1ff37bfd8099193eecb811ee",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "期待に反する結末を後から添える",
           "gloss": "結局～しただけ",
           "status": "verified"
@@ -409,7 +395,7 @@
         {
           "key": "extra/疑問詞 + to do",
           "fingerprint": "f9eecaa6fef585aa1fc5c2329081c49ab6ef0c15cf8887f035d481454621afdb",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "未決の行動について場所を問う",
           "gloss": "どこに～するか",
           "status": "verified"
@@ -417,7 +403,7 @@
         {
           "key": "extra/for A to do",
           "fingerprint": "e3e27ab26cf8ba48d8c7ff94c389478a0e26b61bf7668a89326ef828b18e9031",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "誰が何をできるだけの広さかを示す",
           "gloss": "私たちが～できる",
           "status": "verified"
@@ -425,7 +411,7 @@
         {
           "key": "extra/動詞 + 目的語 + to do",
           "fingerprint": "4729a0e4a02004473bf28ad5ef104a7dff544f0de299134e7fd1092c694ef626",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手に求める行動を示す",
           "gloss": "～するように",
           "status": "verified"
@@ -433,15 +419,15 @@
         {
           "key": "extra/代不定詞",
           "fingerprint": "d403f8937ca7522303a9ed6542b3ef8dfa16781497430fb226e482e125648872",
-          "core": "c2",
-          "interpretation": "前の動作を省いて必要性だけ残す",
+          "core": "c1",
+          "interpretation": "toで既出の行為を指し直す",
           "gloss": "そうせざるを得ない",
           "status": "verified"
         },
         {
           "key": "extra/not to do",
           "fingerprint": "7864a9e96345b0bd73e2eb6316deb55664d48ee68bccfb1de4a949d1f5df00bb",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "行動しないことを約束の中身にする",
           "gloss": "～しないこと",
           "status": "verified"
@@ -449,7 +435,7 @@
         {
           "key": "extra/to have done",
           "fingerprint": "4a47c2805de79c7cd743092f17ee7b72d206f75968c8d5aaa0da3d1b2cafd272",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "判断より前に起きた動作を示す",
           "gloss": "～したようだ",
           "status": "verified"
@@ -457,7 +443,7 @@
         {
           "key": "extra/to be doing",
           "fingerprint": "6b1b25e9e6438d0ec7c9c11804c6974343f4ef1dfbf3e80822c6dc89a9c655bc",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "判断した時に進行中の動作を示す",
           "gloss": "～しているようだ",
           "status": "verified"
@@ -465,7 +451,7 @@
         {
           "key": "extra/to be done",
           "fingerprint": "1ef358da061c0aa6a9d63ab91452d1d7ccca94b8ccec5c68624b91534e6ed616",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "まだ処理を受けていない対象を示す",
           "gloss": "～されるべき",
           "status": "verified"
@@ -473,7 +459,7 @@
         {
           "key": "extra/too ... to do",
           "fingerprint": "1cc7d77be660f0942773a983ed8227588fc0a6e37273638cff58b07eb37b1f80",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "可能な限度を超えて動作ができない",
           "gloss": "～するには…すぎる",
           "status": "verified"
@@ -481,7 +467,7 @@
         {
           "key": "extra/enough to do",
           "fingerprint": "6ba1d20a8a9c0f18a469a992f5591874d7efdac7e560678dfc137257855c42e0",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "動作を可能にする十分な程度を示す",
           "gloss": "～できるほど",
           "status": "verified"
@@ -489,7 +475,7 @@
         {
           "key": "extra/so as to do",
           "fingerprint": "58e03cd7fce647094cbae489d0b52661e4eadf97ac19a9c43032d3a74eb6324c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "目指す結果をはっきり打ち出す",
           "gloss": "～するために",
           "status": "verified"
@@ -497,15 +483,15 @@
         {
           "key": "extra/to be honest",
           "fingerprint": "c16ab59497a685d876bf9ff41c868ad38b7605cee5e728d191a95102d23eec78",
-          "core": "c2",
-          "interpretation": "発言全体に話し手の姿勢を添える",
+          "core": "c1",
+          "interpretation": "発言をどう捉えるかの前置き",
           "gloss": "正直に言えば",
           "status": "verified"
         },
         {
           "key": "extra/to say nothing of",
           "fingerprint": "88bd9f8112f8b0fe120b01be02780e42b0ab44d891fbc18b99fe058c5dd6e923",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "さらに難しい事は言うまでもない",
           "gloss": "～はなおさら",
           "status": "verified"

@@ -119,7 +119,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "中に取り込む",
+          "image": "食べて取り込む",
           "origin": {
             "parts": [
               {
@@ -129,21 +129,7 @@
             ],
             "meaning": "食べる・消費する"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "少しずつ食い減らす",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 etan",
-                "meaning": "食べる・消費する"
-              }
-            ],
-            "meaning": "食べる・消費する"
-          },
-          "bridge": ""
+          "bridge": "食べる側は中に取り込み、食べられる側はその分減る。時間や心の余裕も同じように減っていく。"
         }
       ],
       "examples": [
@@ -158,8 +144,8 @@
         {
           "key": "mw/1/vt/2a/1",
           "fingerprint": "1a68e314c487dff7b97863b0cc6848f1e321b3f0349a9b99e98c5732293912dc",
-          "core": "c2",
-          "interpretation": "使うたびに大量に減らす",
+          "core": "c1",
+          "interpretation": "大量に食うように使い減らす",
           "gloss": "消費する",
           "status": "verified"
         },
@@ -167,14 +153,14 @@
           "key": "mw/1/vt/2b/1",
           "fingerprint": "f1a9178ac02b1e28e45620cb553a046966b10bf6da3b18cab6278147facc5bbe",
           "core": "c1",
-          "interpretation": "損を外に転嫁せず自分で引き受ける",
+          "interpretation": "損を自分でのみ込んで引き受ける",
           "gloss": "費用を負担する",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/3a/1",
           "fingerprint": "fc9574a8d8d90d4beec141e3668aa29b0d6d814efa93ac54ed8e7b28d2354f59",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "表面から少しずつ物質を奪う",
           "gloss": "腐食させる",
           "status": "verified"
@@ -182,7 +168,7 @@
         {
           "key": "mw/1/vt/3b/1",
           "fingerprint": "98aa609165d0b696b7c41b145324cab2ced28a2272a05f7d220220e3167934b3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "悩みが心の内側をむしばむ",
           "gloss": "悩ませる",
           "status": "verified"
@@ -214,7 +200,7 @@
         {
           "key": "mw/1/vi/2/1",
           "fingerprint": "1c65f4a7ab6659f0296bce3009daeed407c267a9e121d3875b9897a1b4f6293c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "不安が少しずつ心をむしばむ",
           "gloss": "心をさいなむ",
           "status": "verified"
@@ -246,7 +232,7 @@
         {
           "key": "extra/eat into",
           "fingerprint": "9eea535656569994b384c8d4e60659075bc8462ed6e481e4b13a5d9d1661cd1b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "使える時間の一部に食い込む",
           "gloss": "時間を削る",
           "status": "verified"
@@ -289,35 +275,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "一歩足を運ぶ",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 stæppan",
-                "meaning": "足を踏み出す"
-              }
-            ],
-            "meaning": "足を踏み出す"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "一段の差",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 stæppan",
-                "meaning": "足を踏み出す"
-              }
-            ],
-            "meaning": "足を踏み出す"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "前へ進む一手",
+          "image": "足を一歩踏み出す",
           "origin": {
             "parts": [
               {
@@ -420,7 +378,7 @@
         {
           "key": "mw/1/noun/3c/1",
           "fingerprint": "b295e7cc2acf5e30c1d726f17adbf7d6dc6fcd9bd2b71de1ebbcc7fad34bab55",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "足を上げて越える高さの差",
           "gloss": "段差",
           "status": "verified"
@@ -436,7 +394,7 @@
         {
           "key": "mw/1/noun/5a/1",
           "fingerprint": "6eeda2ca126a9fb561765259389beffa0620b5d18f92bbcf1039cfb3421bd4cc",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "段階表の隣り合う等級",
           "gloss": "一段階",
           "status": "verified"
@@ -444,23 +402,23 @@
         {
           "key": "mw/1/noun/5b/1",
           "fingerprint": "309b9b6b127a9ab34ef4303837003dc5cbd323142b1622cfdd6b755cc31330ad",
-          "core": "c3",
-          "interpretation": "手順を区切った一つの作業",
+          "core": "c1",
+          "interpretation": "手順を一歩ずつに区切った作業",
           "gloss": "工程",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/7/1",
           "fingerprint": "f3734436d3e1f64eff1016c1bd130d478dacd7b224f3be0c806a37090ae07010",
-          "core": "c3",
-          "interpretation": "問題の解決に向けて実行すること",
+          "core": "c1",
+          "interpretation": "解決へ一歩進むための行動",
           "gloss": "対策",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/8/1",
           "fingerprint": "3e2ea4918adae26a451a5e8bb336f95292eb2622b8b84ef9043a3b7782e277f6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "斜面を階段状にした平地",
           "gloss": "段",
           "status": "verified"
@@ -468,7 +426,7 @@
         {
           "key": "mw/1/noun/9/1",
           "fingerprint": "e6e47865c854bf6444dd8a9155f72a12388ab213c7d619ae0929742b00637915",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "音階で隣の音までの幅",
           "gloss": "音程の一段",
           "status": "verified"
@@ -540,15 +498,15 @@
         {
           "key": "mw/2/vi/4/1",
           "fingerprint": "83b8c7a784adeaa2fcbf6da8cb9847f34fa88c2fde81f53230c015e3e98aa7c8",
-          "core": "c3",
-          "interpretation": "新しい立場にそのまま入る",
+          "core": "c1",
+          "interpretation": "新しい立場に足を踏み入れる",
           "gloss": "就く",
           "status": "verified"
         },
         {
           "key": "mw/2/vi/5/1",
           "fingerprint": "dd2454c8be969e48b09dc47833d5e497562ea50bdc18489ed80b64ac010fcafa",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "段差を重ねて低くなる",
           "gloss": "段々に下がる",
           "status": "verified"
@@ -596,7 +554,7 @@
         {
           "key": "mw/2/vt/6a/1",
           "fingerprint": "28ec5fc6a6094e73e5817629a37ff83a017538cf8ac860f094ac4b3a9f1a3e15",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "登れるよう高さを段に分ける",
           "gloss": "階段状にする",
           "status": "verified"
@@ -604,7 +562,7 @@
         {
           "key": "mw/2/vt/7/1",
           "fingerprint": "f2a5e8bd8fe959244c1f4f2fcb47fa7d28a262c81c7a590af1a5684423e79d0d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "位置を少しずつ高くずらして並べる",
           "gloss": "段状に配置する",
           "status": "verified"
@@ -620,7 +578,7 @@
         {
           "key": "extra/step by step",
           "fingerprint": "dd9bca8b2da7dad561660f5951f503d1b4d00f3f403ca99e60f604aed15e6d06",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "手順を飛ばさず一つずつ進む",
           "gloss": "段階を追って",
           "status": "verified"
@@ -636,7 +594,7 @@
         {
           "key": "extra/step down as",
           "fingerprint": "130b2419a48b9f39914393f644586ecce4b65cf50f6a7a1c25235c07c43f6f7c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "役職から一段下へ移る",
           "gloss": "辞任する",
           "status": "verified"
@@ -644,7 +602,7 @@
         {
           "key": "extra/step up（強化）",
           "fingerprint": "3c44f235def69d3beeb1e61841eb1e7815b088a5d1250b87ff1fc1d9693d1c73",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "取り組みの強さを一段上げる",
           "gloss": "強化する",
           "status": "verified"
@@ -692,7 +650,7 @@
         {
           "key": "extra/one step at a time",
           "fingerprint": "be0bf38465dc5a5345e07f256c5add4e734e64fecd5005d7b2c4c432f74081be",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "次の一手だけに集中して進む",
           "gloss": "一つずつ",
           "status": "verified"
@@ -708,7 +666,7 @@
         {
           "key": "extra/a step toward doing",
           "status": "verified",
-          "core": "c3",
+          "core": "c1",
           "gloss": "一歩",
           "interpretation": "目標に向けて少し前進する",
           "fingerprint": "cd0f4ada259186a76aeea152e78b62436f7e8cf40d90c12992edcbb955859189"
@@ -726,21 +684,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "事実や基準と合う",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 trīewe",
-                "meaning": "誠実な・信頼できる"
-              }
-            ],
-            "meaning": "誠実な・信頼できる"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "信じるものを裏切らない",
+          "image": "本来の基準からずれない",
           "origin": {
             "parts": [
               {
@@ -829,15 +773,15 @@
         {
           "key": "mw/1/adjective/3a/1",
           "fingerprint": "494ba9c20a4f9dd7dcf91bb1b858d26402153444aa073f2a532ae413b6d7c318",
-          "core": "c2",
-          "interpretation": "周囲が変わっても仲間を見捨てない",
+          "core": "c1",
+          "interpretation": "周囲が変わっても仲間への忠義を保つ",
           "gloss": "忠実な",
           "status": "verified"
         },
         {
           "key": "mw/1/adjective/3b/1",
           "fingerprint": "251d8d6e3eaf43d13278f4272a8b80dace4b0d48683c41ebaf0554f4492ab040",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "信頼に背かず正しく振る舞う",
           "gloss": "誠実な",
           "status": "verified"
@@ -926,7 +870,7 @@
           "key": "mw/3/noun/1/1",
           "fingerprint": "67f6161a575b7455f2b3030ba158995483473482e32dbe1bde0351e47968e6db",
           "core": "c1",
-          "interpretation": "真であるものをまとめて捉える",
+          "interpretation": "事実から外れないもの全体",
           "gloss": "真",
           "status": "verified"
         },
@@ -965,7 +909,7 @@
         {
           "key": "extra/true to one's word",
           "fingerprint": "d141451decd04aee97f59fe3800af07adcfcad205ec2ce5be039e9a2af51c281",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "約束した内容を行動で守る",
           "gloss": "言葉通りに",
           "status": "verified"
@@ -989,7 +933,7 @@
         {
           "key": "extra/stay true to oneself",
           "fingerprint": "1887e3c706bdae436f11d789ca161e1c6383cc14ce2563ee4f9a25308f710836",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "自分の価値観を裏切らない",
           "gloss": "自分に忠実だ",
           "status": "verified"
@@ -1008,7 +952,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "離れた人に声を届ける",
+          "image": "耳に届く音",
           "origin": {
             "parts": [
               {
@@ -1016,23 +960,10 @@
                 "meaning": "電話（短縮）"
               }
             ],
-            "meaning": "電話（短縮）"
+            "meaning": "電話（短縮）",
+            "detail": "ギリシャ語 phōnē（声・音）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "音や言葉を担う",
-          "origin": {
-            "parts": [
-              {
-                "form": "ギリシャ語 phōnē",
-                "meaning": "声・音"
-              }
-            ],
-            "meaning": "声・音"
-          },
-          "bridge": ""
+          "bridge": "声は言葉を伝える音。遠くに声を届けるtelephoneを縮めたのが、通話機器を指すphone。"
         }
       ],
       "examples": [
@@ -1079,7 +1010,7 @@
         {
           "key": "mw/4/noun combining form/1/1",
           "fingerprint": "60e509f7cbc8ba3ec31c6f27ebd20f1de204b1ceeed0f34015a0e4e25294e6a4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "小さな音を拾う機器を作る要素",
           "gloss": "音",
           "status": "verified"
@@ -1087,7 +1018,7 @@
         {
           "key": "mw/4/noun combining form/2/1",
           "fingerprint": "be66b6284480a72dee1b61c3ba8cdaf9078d494a970f2e2d96b9858dd9f63963",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "木を鳴らして音を出す楽器の要素",
           "gloss": "音",
           "status": "verified"
@@ -1095,7 +1026,7 @@
         {
           "key": "mw/4/noun combining form/3/1",
           "fingerprint": "8a9761161e41e65e2fdae4c32e3c27f5623ff855a730e5ce5b0df8b0db9641c0",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "同じ音で発音する別の語",
           "gloss": "同音語",
           "status": "verified"
@@ -1103,15 +1034,15 @@
         {
           "key": "mw/4/noun combining form/4/1",
           "fingerprint": "5893b95cd623b93ad82817fa799bf076312382354f909c06f58bf622e86c7d56",
-          "core": "c2",
-          "interpretation": "話す言語で人を区別する",
+          "core": "c1",
+          "interpretation": "口にする言語で話者を分ける",
           "gloss": "フランス語話者",
           "status": "verified"
         },
         {
           "key": "mw/5/adjective combining form/—/1",
           "fingerprint": "8fc4b5b0ec5565ab3007966526f7c9e24b752497de399a2e3cf3188452e3f141",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "地域で話される言葉を示す",
           "gloss": "フランス語を話す",
           "status": "verified"
@@ -1152,7 +1083,7 @@
           "key": "extra/phone it in",
           "fingerprint": "19e282b7aa2630c542ed0db0b9190afe1de0075f7daf8a27133f999cfa162dd8",
           "core": "c1",
-          "interpretation": "その場に出ずに済ませるような手抜き",
+          "interpretation": "電話一本で済ますように手間を省く",
           "gloss": "手を抜く",
           "status": "verified"
         },

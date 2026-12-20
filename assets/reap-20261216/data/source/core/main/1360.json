@@ -12,31 +12,17 @@
       "cores": [
         {
           "id": "c1",
-          "image": "心の調子とその保ち方",
+          "image": "内にある性質の加減",
           "origin": {
             "parts": [
               {
                 "form": "ラテン語 temperare",
-                "meaning": "節度を保つ・調整する"
+                "meaning": "節度を保つ・調整する、適切な割合で混ぜる"
               }
             ],
             "meaning": "ほどよく抑える"
           },
-          "bridge": "体液の配合が気質を決めるという昔の考えから。"
-        },
-        {
-          "id": "c2",
-          "image": "性質をほどよく整える",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 temperare",
-                "meaning": "適切な割合で混ぜる"
-              }
-            ],
-            "meaning": "望ましい加減に調整する"
-          },
-          "bridge": ""
+          "bridge": "体液の配合が気質を決めるという昔の考えを手掛かりに、心の調子と、熱などで材料の性質を整える働きを結ぶ。"
         }
       ],
       "examples": [
@@ -84,14 +70,14 @@
           "key": "mw/1/noun/2b/1",
           "fingerprint": "d30c76c694effe541b99c59a791384fe0d6bd585a65004cbcd5e10492cd42883",
           "core": "c1",
-          "interpretation": "重圧にも動じない心の強さ",
+          "interpretation": "重圧の中でも心の調子を保つ強さ",
           "gloss": "気概",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/3a/1",
           "fingerprint": "88bc8e63cf18ab505aca39e612b9d032a4b2ec2053e4b05ee919167037f75778",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "成形に向く硬さと粘り",
           "gloss": "練り具合",
           "status": "verified"
@@ -99,7 +85,7 @@
         {
           "key": "mw/1/noun/3a/2",
           "fingerprint": "0631ae5baf213e7efe30feb2bed3e1fb8ad9d113e48aeac865e1df7e3a3d6a53",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "熱で整えた鋼の性質",
           "gloss": "弾力や硬さの加減",
           "status": "verified"
@@ -107,7 +93,7 @@
         {
           "key": "mw/1/noun/4/1",
           "fingerprint": "4cf04c8cfd2976a54d74849d1166c414cf40e59892d5b97f32c74e08cc59e551",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "粘土の性質を整えるための材料",
           "gloss": "混和材",
           "status": "verified"
@@ -115,7 +101,7 @@
         {
           "key": "mw/2/vt/1/1",
           "fingerprint": "fd6c1dfdfc0ffebee7e84ce7f7ff2340c252865ba613de2eaafc16b2dc086d7f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "高ぶった気持ちを抑える",
           "gloss": "和らげる",
           "status": "verified"
@@ -123,15 +109,15 @@
         {
           "key": "mw/2/vt/2a/1",
           "fingerprint": "5fd9dfcdf6d40aa19d174a5c4ea27516c585136bddee23a61af990169228e67f",
-          "core": "c2",
-          "interpretation": "処理を施して衝撃に強くする",
+          "core": "c1",
+          "interpretation": "熱などで性質を変え衝撃に強くする",
           "gloss": "強化処理する",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/2b(2)/1",
           "fingerprint": "cebc5944ea1e186952aa3df6e5ffd9c9bf514a1adbb1912fa8214496b90dcbc8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "再加熱で硬さと粘りを整える",
           "gloss": "焼き戻す",
           "status": "verified"
@@ -139,7 +125,7 @@
         {
           "key": "mw/2/vt/3/1",
           "fingerprint": "fb41984981a946bc9aee448be12381e874f699950a2910d46ff5a069ff63d90b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "苦労が心を鋼のように強くする",
           "gloss": "鍛える",
           "status": "verified"
@@ -147,7 +133,7 @@
         {
           "key": "mw/2/vt/4a/1",
           "fingerprint": "0e43ad2f80a6deafa40a40594bab8f13bfee2a38a0d51420a851dd71d3077d53",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "水を加え滑らかに整える",
           "gloss": "練り合わせる",
           "status": "verified"
@@ -155,7 +141,7 @@
         {
           "key": "mw/2/vt/5a/1",
           "fingerprint": "006a4b91461bf461cc93c7114ef4ac87bba8565776bc7f2328c7683dae0c4b2b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "場に合わせて声を加減する",
           "gloss": "調子を合わせる",
           "status": "verified"
@@ -171,7 +157,7 @@
         {
           "key": "extra/temper something with something",
           "fingerprint": "565505e4c50bb0a110ae67333731aca8482aab71583106451b226cf61265dec6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "励ましを添えて厳しさを抑える",
           "gloss": "和らげる",
           "status": "verified"
@@ -179,7 +165,7 @@
         {
           "key": "extra/tempered chocolate",
           "fingerprint": "9091d8d85b4c28a458d0e21f57bb9d8016cebd712ec57956325931eb091df856",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "温度を整えて艶を引き出す",
           "gloss": "温度調整した",
           "status": "verified"

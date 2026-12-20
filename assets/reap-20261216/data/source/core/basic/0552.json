@@ -255,7 +255,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "水中の魚",
+          "image": "水中を泳ぐ魚",
           "origin": {
             "parts": [
               {
@@ -265,21 +265,7 @@
             ],
             "meaning": "魚"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "獲物を探って取る",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 fisc",
-                "meaning": "魚"
-              }
-            ],
-            "meaning": "魚"
-          },
-          "bridge": ""
+          "bridge": "動作なら水中の魚を捕ろうとすること。目に見えない情報や物も、魚のように探って引き出せる。"
         }
       ],
       "examples": [
@@ -310,7 +296,7 @@
         {
           "key": "mw/1/noun/3a/1",
           "fingerprint": "e8f71a1dff69e747903d9bdae16d060326ca796b96173693c2f3dcb1ae9be216",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "追っている大物を獲物に見立てる",
           "gloss": "大物",
           "status": "verified"
@@ -350,7 +336,7 @@
         {
           "key": "mw/2/vi/1/1",
           "fingerprint": "8e246cfd210ecfa5528e4f2e8400c0bfe81b93dd02b324602f58b7f532ff2310",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "魚を水中から捕ろうとする",
           "gloss": "釣りをする",
           "status": "verified"
@@ -358,7 +344,7 @@
         {
           "key": "mw/2/vi/2/1",
           "fingerprint": "7ed8b0bda59aba51383319ef760fc635109a3062be38f8fbcf60f9c488e5f497",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "欲しい情報を釣り出そうとする",
           "gloss": "探りを入れる",
           "status": "verified"
@@ -366,7 +352,7 @@
         {
           "key": "mw/2/vi/3a/1",
           "fingerprint": "116893521627820bd6c838eee4bcfc907d1b6642c317974a9867f8fa133a151a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "水中を探って物を取り戻そうとする",
           "gloss": "探す",
           "status": "verified"
@@ -374,23 +360,23 @@
         {
           "key": "mw/2/vi/3b/1",
           "fingerprint": "b9ba2339f1be0757a4c2cf70b3710d9a4185f2177055323436e80e988105948f",
-          "core": "c2",
-          "interpretation": "見えない所に手を入れて探る",
+          "core": "c1",
+          "interpretation": "魚を探るように手を差し入れる",
           "gloss": "まさぐる",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/1a/1",
           "fingerprint": "460ef812cbb5dd8b706f96a9e713dab931bd2d173df54b3cefe28a937210f4f2",
-          "core": "c2",
-          "interpretation": "魚を捕る場所を直接指定する",
+          "core": "c1",
+          "interpretation": "魚を狙ってその水域を探る",
           "gloss": "〜で釣りをする",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/1b/1",
           "fingerprint": "66a6fb47ab6bd0a89fbb7a2ec6b9938545820a44a777f0b78ed9960526273838",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "疑似餌を操って魚を誘う",
           "gloss": "毛針を使う",
           "status": "verified"
@@ -398,7 +384,7 @@
         {
           "key": "mw/2/vt/2a/1",
           "fingerprint": "bba87dcf6f605a739cc470293e1020b16c2ad3a46dc53537ef4b71d4a58333f0",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "狙った種類の魚を捕る",
           "gloss": "漁獲する",
           "status": "verified"
@@ -406,7 +392,7 @@
         {
           "key": "mw/2/vt/2b/1",
           "fingerprint": "8842d2d16e0aa7ee266009a778c1dcdfe6ae5c7249699d53b674bc30f5fc069c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "中を探って目当ての物を取り出す",
           "gloss": "探り出す",
           "status": "verified"
@@ -415,14 +401,14 @@
           "key": "extra/fishes（複数種）",
           "fingerprint": "756c9b377dbebd95163545215e306368795a756f2e165163971eee4e84c2aa3c",
           "core": "c1",
-          "interpretation": "個体でなく種類の違いに目を向ける",
+          "interpretation": "泳ぐ魚を種類ごとに分ける",
           "gloss": "魚類",
           "status": "verified"
         },
         {
           "key": "extra/go fishing",
           "fingerprint": "d86a20c502e68e8773f0d0ff4ea2d473a4d0b4656593300a87f2be50220f927c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "釣りを目的に出かける",
           "gloss": "釣りに行く",
           "status": "verified"
@@ -575,7 +561,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "出来事を伝える",
+          "image": "二つの間を結ぶ",
           "origin": {
             "parts": [
               {
@@ -591,23 +577,10 @@
                 "meaning": "行為"
               }
             ],
-            "meaning": "持ち帰って伝えること"
+            "meaning": "持ち帰って伝えること",
+            "detail": "古フランス語 relacion（つながり）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "二つを結びつける",
-          "origin": {
-            "parts": [
-              {
-                "form": "古フランス語 relacion",
-                "meaning": "つながり"
-              }
-            ],
-            "meaning": "つながり"
-          },
-          "bridge": ""
+          "bridge": "人や物の結びつきのほか、語って伝えることで出来事と聞き手を結ぶと考える。"
         }
       ],
       "examples": [
@@ -615,14 +588,14 @@
           "key": "mw/1/noun/1/1",
           "fingerprint": "e98936990343f91bb5e4b65a81981d1c63e0bbb06fbd1fec6cdbd841df79e03a",
           "core": "c1",
-          "interpretation": "体験を人に伝えるためまとめた記述",
+          "interpretation": "出来事を語って読み手に伝える記述",
           "gloss": "記録",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/2/1",
           "fingerprint": "85aa553a2b6ca443fddf1c00f91c6b34ebf426d11e362d9c18dd51889bd0ce34",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "二つの要素がどう関わるかを見る",
           "gloss": "関連",
           "status": "verified"
@@ -630,7 +603,7 @@
         {
           "key": "mw/1/noun/2/2",
           "fingerprint": "f40c107873c421863a1cb8d1e35b776773dbc6a400c899d22002513d8ae68d68",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "二つの数を一定の規則で対応させる",
           "gloss": "関係",
           "status": "verified"
@@ -638,7 +611,7 @@
         {
           "key": "mw/1/noun/4a(1)/1",
           "fingerprint": "08571eaa898938ac558077c80c73d758dd305f480ef11df0e0571b39c0457003",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "家族のつながりを持つ人",
           "gloss": "親戚",
           "status": "verified"
@@ -646,7 +619,7 @@
         {
           "key": "mw/1/noun/4b/1",
           "fingerprint": "827a7fd9c8f54ac2e7c493fa6bbed33a6fe9963b456556abc663f20276d1c99b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "家系がつながっていること",
           "gloss": "血縁",
           "status": "verified"
@@ -654,7 +627,7 @@
         {
           "key": "mw/1/noun/5/1",
           "fingerprint": "097334e3f2d02e09724aae94694df0d7bf6978dd2df467bb88b603b71451c73c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "話題を直前の内容に結びつける",
           "gloss": "〜に関して",
           "status": "verified"
@@ -662,7 +635,7 @@
         {
           "key": "mw/1/noun/6/1",
           "fingerprint": "5724771f1af8003bda39a378d71ebe545cdc333746ddb571495619999fee9e88",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "互いへの接し方が作る結びつき",
           "gloss": "人間関係",
           "status": "verified"
@@ -670,7 +643,7 @@
         {
           "key": "mw/1/noun/7a/1",
           "fingerprint": "6643b3b909e6ea7aacf1b3763900685cb1534468b80941a0520a183e9dd78808",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "取引を通して続くつながり",
           "gloss": "取引関係",
           "status": "verified"
@@ -678,7 +651,7 @@
         {
           "key": "mw/1/noun/7b(1)/1",
           "fingerprint": "e989462d60fb5a0c5d35618dddfc39654b46a3fe4fbdb345d235794306e2f1cb",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "国家どうしが公式に結ぶ関係",
           "gloss": "外交関係",
           "status": "verified"
@@ -686,7 +659,7 @@
         {
           "key": "mw/1/noun/7b(2)/1",
           "fingerprint": "6476a91d22eb53d6ada984f0dc41555919f7f1ed4fd22b6ac6ca6ba876786e78",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "身体を通じた親密な関わり",
           "gloss": "性的関係",
           "status": "verified"
@@ -694,7 +667,7 @@
         {
           "key": "extra/in relation to（比較）",
           "fingerprint": "972455f78b5bfcbbced666872ca12015d1b3f6694c3d0dc16d06025d45677f3a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一方を基準に他方の大きさを見る",
           "gloss": "〜と比べて",
           "status": "verified"
@@ -702,7 +675,7 @@
         {
           "key": "extra/bear no relation to",
           "fingerprint": "4ea65c9e69ec4be7efbb61fe4eb19641b7a03bccbb3e27b725f3cd7851ecb5f4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "内容に共通する接点がない",
           "gloss": "関係がない",
           "status": "verified"
@@ -710,7 +683,7 @@
         {
           "key": "extra/what relation ... to",
           "fingerprint": "d9b72a232136e3af52c2041fbb3d49bd75f75bf6c9b8ce8408a18a2eb2ca13f3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "家族の中での結びつき方を尋ねる",
           "gloss": "続き柄",
           "status": "verified"
@@ -718,7 +691,7 @@
         {
           "key": "extra/public relations",
           "fingerprint": "2308b6e05f1e534bb45991041b56f8636efb1e467dc6e9aac00a0e6eddfc95a2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "組織と社会のつながりを築く活動",
           "gloss": "広報",
           "status": "verified"

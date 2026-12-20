@@ -127,7 +127,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "ごちゃ混ぜで乱れる",
+          "image": "一盛りに寄せ集めたもの",
           "origin": {
             "parts": [
               {
@@ -135,23 +135,10 @@
                 "meaning": "混ぜ合わせた食べ物"
               }
             ],
-            "meaning": "混ざり合ったひと塊"
+            "meaning": "混ざり合ったひと塊",
+            "detail": "後期ラテン語 missus（食卓に出す一品）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "一度に出す食事とその仲間",
-          "origin": {
-            "parts": [
-              {
-                "form": "後期ラテン語 missus",
-                "meaning": "食卓に出す一品"
-              }
-            ],
-            "meaning": "一回に供する食べ物"
-          },
-          "bridge": "一食分から一緒に食べる集団や場所へ。"
+          "bridge": "食べ物の一盛りから、食卓を共にする仲間や場所へ。雑多に混ざった様子を見れば混乱にもつながる。"
         }
       ],
       "examples": [
@@ -159,7 +146,7 @@
           "key": "mw/1/noun/1a/1",
           "fingerprint": "53e8358dc051ee8fa1bcded64793321b8a35a1e217ee5bfebcb2d16dbc67fece",
           "core": "c1",
-          "interpretation": "物の置き場が乱れている",
+          "interpretation": "物が入り混じり置き場が乱れる",
           "gloss": "散らかっている",
           "status": "verified"
         },
@@ -214,7 +201,7 @@
         {
           "key": "mw/1/noun/2c/1",
           "fingerprint": "3e413a03f653b43afbd60ab0314d38fefe88a30bcf4a83f4b99be2dba4b3d66a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一度の食事に足りる量",
           "gloss": "一食分",
           "status": "verified"
@@ -222,7 +209,7 @@
         {
           "key": "mw/1/noun/3a/1",
           "fingerprint": "feb1cdec93e34272ddefc63b3c6bd6e0968692d6163330ae84437bab86db9b5b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "食卓を共にする仲間の単位",
           "gloss": "食事班",
           "status": "verified"
@@ -230,7 +217,7 @@
         {
           "key": "mw/1/noun/3a.also/1",
           "fingerprint": "a4258114710c5f9330cbecdae3b3e8fc24be0ff9ec3c8c76fb4a057751580719",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "仲間がそろって食べるひととき",
           "gloss": "共同の食事",
           "status": "verified"
@@ -238,7 +225,7 @@
         {
           "key": "mw/1/noun/3b/1",
           "fingerprint": "e82c0ae0fcb51d74cf02003387f9c6732275688f5f1c9fc24ac1add6e0d1b13b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "仲間が集まって食べる場所",
           "gloss": "士官食堂",
           "status": "verified"
@@ -279,14 +266,14 @@
           "key": "mw/2/vt/3/1",
           "fingerprint": "2edcdaaba481c06ad81c2cdd8eb39f66025e7ad688595efbbb5011c78dfdfaff",
           "core": "c1",
-          "interpretation": "体が痛々しいほど傷つく",
+          "interpretation": "体がひどく傷んでぼろぼろになる",
           "gloss": "ひどいけがをする",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/4/1",
           "fingerprint": "5aa932d2a961b9210f9ab7ef6c1a2a6cdd8e6d0c313dd640aa488fe48c19be7d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "集団の食事を用意して出す",
           "gloss": "食事を提供する",
           "status": "verified"
@@ -342,7 +329,7 @@
         {
           "key": "mw/2/vi/4/1",
           "fingerprint": "01c54504eb28db07a8587c90505222418ed97872e202868e2ab25827f5135d48",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "仲間と食卓を囲む",
           "gloss": "一緒に食事をする",
           "status": "verified"
@@ -367,7 +354,7 @@
           "key": "extra/mess around instead of doing something",
           "fingerprint": "c87c09e6c2d2016fce68a1452119f21cbc0d38f1582e8ef0842f6a709bd5148d",
           "core": "c1",
-          "interpretation": "本気を出さず遊んでいる",
+          "interpretation": "目的もなくあれこれして遊ぶ",
           "gloss": "ふざける",
           "status": "verified"
         }

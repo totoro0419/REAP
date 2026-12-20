@@ -71,7 +71,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "信じて相手に認める",
+          "image": "相手のものと認める",
           "origin": {
             "parts": [
               {
@@ -79,23 +79,10 @@
                 "meaning": "信じる、託す"
               }
             ],
-            "meaning": "信頼して託したもの（creditum）"
+            "meaning": "信頼して託したもの（creditum）",
+            "detail": "ラテン語 creditum（貸し付けたもの）。"
           },
-          "bridge": "支払能力を信じることから実績を認めることまで。"
-        },
-        {
-          "id": "c2",
-          "image": "帳簿の貸方に記す",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 creditum",
-                "meaning": "貸し付けたもの"
-              }
-            ],
-            "meaning": "相手に託した金額"
-          },
-          "bridge": "会計では貸方。明細では本人に戻る額や残高。"
+          "bridge": "返済能力や功績を相手に認める。預けた金なら相手に返す分として貸方に記す。"
         }
       ],
       "examples": [
@@ -110,8 +97,8 @@
         {
           "key": "mw/1/noun/2a/1",
           "fingerprint": "e1818f99c9a51b36b13e3b80567d77b0673f41b3fd192d1af913de8210e3b56c",
-          "core": "c2",
-          "interpretation": "返金が口座のプラスになる",
+          "core": "c1",
+          "interpretation": "返すべき分が口座の残高に加わる",
           "gloss": "プラス残高",
           "status": "verified"
         },
@@ -142,7 +129,7 @@
         {
           "key": "mw/1/noun/2e/1",
           "fingerprint": "f667a60182c5496ce5ead2ac838a2dd3d4974dfddcce336e84b5d19a1a04226b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "借方と釣り合う反対側の計",
           "gloss": "貸方の合計",
           "status": "verified"
@@ -150,7 +137,7 @@
         {
           "key": "mw/1/noun/2f/1",
           "fingerprint": "4f7f57c5b74741374acb9f8a99ce3eaefa4d56ecea042db4ac4bc26054f1d759",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "返金分を次の請求額から差し引く",
           "gloss": "請求額の控除",
           "status": "verified"
@@ -223,7 +210,7 @@
           "key": "mw/1/noun/8b/1",
           "fingerprint": "3b5f2d579456a0c6092e51b22c1b442c82db1cba6ec3e6cd7066a9a8aa7ba7b9",
           "core": "c1",
-          "interpretation": "学んだ分を数える基準",
+          "interpretation": "認められた学習量を数える基準",
           "gloss": "単位",
           "status": "verified"
         },
@@ -246,7 +233,7 @@
         {
           "key": "mw/2/vt/4a/1",
           "fingerprint": "956256d7e358ece24d8d39898873e8e123c972892e3eb7cc8377b4b1220ad1f7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "売上を帳簿の右側に記す",
           "gloss": "貸方に記入する",
           "status": "verified"
@@ -254,7 +241,7 @@
         {
           "key": "mw/2/vt/4b/1",
           "fingerprint": "2159d202f3cf273ef41f42a4d64ffe61546001397ed31fd30a2a0e5cddf26eba",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "口座のプラスとして付ける",
           "gloss": "加算する",
           "status": "verified"

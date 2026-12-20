@@ -13,7 +13,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "どれかがわかる",
+          "image": "どれかを指し定める",
           "origin": {
             "parts": [
               {
@@ -21,37 +21,10 @@
                 "meaning": "その"
               }
             ],
-            "meaning": "その、あの"
+            "meaning": "その、あの",
+            "detail": "古英語 þȳ（それによって）。"
           },
-          "bridge": "話し手と聞き手が同じ対象を思い描けるときに使う。"
-        },
-        {
-          "id": "c2",
-          "image": "その分だけ",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 þȳ",
-                "meaning": "それによって"
-              }
-            ],
-            "meaning": "それによって"
-          },
-          "bridge": "比べたときの差や、二つの変化の対応に目を向ける。"
-        },
-        {
-          "id": "c3",
-          "image": "単位ごとに",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 þe",
-                "meaning": "その"
-              }
-            ],
-            "meaning": "その"
-          },
-          "bridge": "価格の基準となる一単位を指定する古い用法。"
+          "bridge": "名詞なら対象や単位を定める。比較級では、変化の程度を「その分」と指し示す。"
         },
         {
           "id": "c4",
@@ -240,7 +213,7 @@
         {
           "key": "mw/2/adverb/1/1",
           "fingerprint": "0859271202c370f73d50edaf9d7d307033056427edbeb73ef0c942cf9b4271fe",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "理由が加わった分だけ程度が増す",
           "gloss": "それだけいっそう",
           "status": "verified"
@@ -248,15 +221,15 @@
         {
           "key": "mw/2/adverb/2a/1",
           "fingerprint": "4e171c0c24c77ec402634a4ce363500a9364eb67ebdd0d32111c8854de49192c",
-          "core": "c2",
-          "interpretation": "一方の増加にもう一方も伴う",
+          "core": "c1",
+          "interpretation": "一方が増す分だけ他方も増す",
           "gloss": "～すればするほど",
           "status": "verified"
         },
         {
           "key": "mw/2/adverb/2b/1",
           "fingerprint": "5b0b755e927d58eb2fe88fd8f01992334b87d00e4a250868b86c6168601f919a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一方が増す分だけ他方が減る",
           "gloss": "～するほどかえって",
           "status": "verified"
@@ -264,7 +237,7 @@
         {
           "key": "mw/2/adverb/3/1",
           "fingerprint": "29f6494cf012e0c598ee63fbef4028eb49d8acef584d0937443a64b5119705c7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "比べる範囲で程度が最大になる",
           "gloss": "いちばん",
           "status": "verified"
@@ -272,7 +245,7 @@
         {
           "key": "mw/3/preposition/—/1",
           "fingerprint": "37f679192c2c3b0ca01c72c7aba92c99f9244ebd47ea83e86ee195e804cf6615",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "示した数を一組として値をつける",
           "gloss": "～当たり",
           "status": "verified"
@@ -353,7 +326,7 @@
         {
           "key": "extra/none the wiser",
           "fingerprint": "41e3513bd2deb3ac0268c11a9ccac5f4355e2e9338b6cbb3976ac4e1974ed812",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "努力に見合う変化が少しもない",
           "gloss": "依然として～ない",
           "status": "verified"
@@ -396,7 +369,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "何であるかを結ぶ",
+          "image": "主語がどうあるかを示す",
           "origin": {
             "parts": [
               {
@@ -406,21 +379,7 @@
             ],
             "meaning": "ある、存在する"
           },
-          "bridge": "主語に正体・性質・居場所などを結びつける。現在形や過去形には別語源の形もある。"
-        },
-        {
-          "id": "c2",
-          "image": "動作の局面を示す",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 bēon",
-                "meaning": "ある、なる"
-              }
-            ],
-            "meaning": "ある、なる"
-          },
-          "bridge": "後ろの形と組んで進行・受け身・これからの行動などを示す。"
+          "bridge": "主語の存在を示し、後ろに場所や性質を添えてどこにどうあるかを表す。動作の途中や受け身の立場も示せる。現在形や過去形には別語源の形もある。"
         },
         {
           "id": "c3",
@@ -553,7 +512,7 @@
         {
           "key": "mw/1/auxiliary verb/1/1",
           "fingerprint": "81a2b85d6b2d8c9ed117f27a60f8e21abab431dd95abb54cd3b32d4281d10909",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "主語を作用を受ける側に置く",
           "gloss": "～された",
           "status": "verified"
@@ -561,7 +520,7 @@
         {
           "key": "mw/1/auxiliary verb/2/1",
           "fingerprint": "68f5fbd2cf6afbd1455e0f02061b5d6ad14732adad2d3d7795be4b5cd78d6f5b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "動作の途中にいる",
           "gloss": "～している",
           "status": "verified"
@@ -569,7 +528,7 @@
         {
           "key": "mw/1/auxiliary verb/4/1",
           "fingerprint": "f22f8d6136defb5742a31456867533447a096f0dcbbe874ce3a9184d430d9839",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "これから行うことが決まっている",
           "gloss": "～する予定だ",
           "status": "verified"
@@ -577,7 +536,7 @@
         {
           "key": "mw/1/auxiliary verb/5/1",
           "fingerprint": "7487dd907411488a7d096afddaec1126e062d8ab484748d7af2c36a24847b8d6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一部の英語変種で反復する習慣を示す",
           "gloss": "常々～する",
           "status": "verified"
@@ -657,23 +616,23 @@
         {
           "key": "extra/be to do（指示・義務）",
           "fingerprint": "b2043cf84e4f48abe3912838905916b772bc9f4c3c251c4443c818c7924fa412",
-          "core": "c2",
-          "interpretation": "決められた行動を相手に課す",
+          "core": "c1",
+          "interpretation": "これからすべき立場に相手を置く",
           "gloss": "～しなさい",
           "status": "verified"
         },
         {
           "key": "extra/be to do（のちの出来事）",
           "fingerprint": "c9f6514b55522eef80ab996cf6d843e30d36922259fe226ba19c4b789319c609",
-          "core": "c2",
-          "interpretation": "後から見て実際にたどった成り行き",
+          "core": "c1",
+          "interpretation": "後にそうなる運命にあったと見る",
           "gloss": "～することになる",
           "status": "verified"
         },
         {
           "key": "extra/if ... be to do（目的達成の条件）",
           "fingerprint": "e3960a63fa7990f188232a76944dc16e6af6097cad94afa5d581fd2ad0c7aa8b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "実現を目指すことを条件に置く",
           "gloss": "～するつもりなら",
           "status": "verified"
@@ -681,7 +640,7 @@
         {
           "key": "extra/be nowhere to be found",
           "fingerprint": "da5d239dd751c580c7b2f07205a6d65e9946ae6e2555712089e8ba3121c75462",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "見つけられる場所が一つもない",
           "gloss": "どこにも見つからない",
           "status": "verified"
@@ -689,7 +648,7 @@
         {
           "key": "extra/be being + 形容詞",
           "fingerprint": "cbbcb60d2afeaca9b0d0ecc47101b9d5a8b3dd17a3cfa7a6d214078de882bc15",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一時的な振る舞いに焦点を当てる",
           "gloss": "今は～している",
           "status": "verified"
@@ -697,7 +656,7 @@
         {
           "key": "extra/be being done",
           "fingerprint": "a8b9e363eebac0be6eb36c7f81b10473f413fa9e787c6e9229b5db77d064f03e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "作用を受けている途中にある",
           "gloss": "～されている",
           "status": "verified"
@@ -705,7 +664,7 @@
         {
           "key": "extra/be going to",
           "fingerprint": "8e7ee34eaac435bda2f0ebe6cda21febfdc94e96d5179d471b1adb75a93b2667",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "今の兆候から先の展開を見通す",
           "gloss": "～しそうだ",
           "status": "verified"
@@ -713,7 +672,7 @@
         {
           "key": "extra/be about to do when",
           "fingerprint": "51a76d1e73f58ed364440a544053a1922404d8fd263786f9f04f11d231985c87",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "行動の直前まで来ている",
           "gloss": "～するところだ",
           "status": "verified"
@@ -721,7 +680,7 @@
         {
           "key": "extra/be supposed to",
           "fingerprint": "25b2624811ec03522fb3cbfb01c6c43ed26d8446066fed17c94b62b20bca202c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "周囲から期待される行動がある",
           "gloss": "～することになっている",
           "status": "verified"
@@ -737,16 +696,16 @@
         {
           "key": "extra/were ... to do（倒置）",
           "fingerprint": "10aff2bad6ae02c7fd5c0bb551d7bdf6171058a9f8b893ff46645f18823cbae6",
-          "core": "c2",
-          "interpretation": "起きたと仮定する未来を遠くに置く",
+          "core": "c1",
+          "interpretation": "仮の未来に身を置いて考える",
           "gloss": "仮に～すれば",
           "status": "verified"
         },
         {
           "key": "extra/要求のthat節の原形",
           "fingerprint": "9673565db5928ae94621fded808caeca00b171f0f6976df20990addb66bd2cd4",
-          "core": "c2",
-          "interpretation": "事実の報告をせず要求の中身を示す",
+          "core": "c1",
+          "interpretation": "求められる受け身の状態を示す",
           "gloss": "～されるように",
           "status": "verified"
         },
@@ -841,7 +800,7 @@
         {
           "key": "extra/be to be done",
           "status": "verified",
-          "core": "c2",
+          "core": "c1",
           "gloss": "～される予定だ",
           "interpretation": "これから行われる予定を示す",
           "fingerprint": "371b3da8519aef71213f2e45ec3a6b58a452dbf2961af4cabb552e01f1fa6d6f"
@@ -865,7 +824,7 @@
         {
           "key": "extra/be doing",
           "status": "verified",
-          "core": "c2",
+          "core": "c1",
           "gloss": "～することになっている",
           "interpretation": "すでに決まった先の予定を示す",
           "fingerprint": "8ba38e4aa55fe4aff11946e17a4c66f0ca8cbe5091ae86201b7e22b54e2f44cf"

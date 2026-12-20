@@ -234,7 +234,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "まだ形になっていない力",
+          "image": "内に秘めた可能性",
           "origin": {
             "parts": [
               {
@@ -248,25 +248,7 @@
             ],
             "meaning": "力や能力に関わる"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "位置に応じたエネルギーの尺度",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 potentia",
-                "meaning": "力・能力"
-              },
-              {
-                "form": "-alis",
-                "meaning": "〜に関する"
-              }
-            ],
-            "meaning": "力に関わる"
-          },
-          "bridge": ""
+          "bridge": "まだ現れていない働きに注目する。物理では位置によってどれだけの仕事ができるかに差が生じ、その差が手掛かりになる。"
         }
       ],
       "examples": [
@@ -313,7 +295,7 @@
         {
           "key": "mw/2/noun/2a/1",
           "fingerprint": "30824a5a1edeeb9806e15ca6c1de464ff524bc3db6bf375bbed3038a1a4dcf9b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "単位質量当たりの位置エネルギー",
           "gloss": "重力ポテンシャル",
           "status": "verified"
@@ -321,7 +303,7 @@
         {
           "key": "mw/2/noun/2b/1",
           "fingerprint": "b635ec06f02ec753f7d066386bb209f9a1a68a89a5ec170ddccff5645993bcdc",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "単位電荷当たりの位置エネルギー",
           "gloss": "電位",
           "status": "verified"
@@ -329,8 +311,8 @@
         {
           "key": "mw/2/noun/2c/1",
           "fingerprint": "931b2ed83ae90343440ec527e07abb7660cf313d881678ebf3e84194582389d6",
-          "core": "c2",
-          "interpretation": "両端の電位の開き",
+          "core": "c1",
+          "interpretation": "単位電荷当たりのエネルギーの差",
           "gloss": "電位差・電圧",
           "status": "verified"
         },

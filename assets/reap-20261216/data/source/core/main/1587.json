@@ -147,31 +147,17 @@
       "cores": [
         {
           "id": "c1",
-          "image": "面に沿ってはって進む",
+          "image": "体を低くして面をはう",
           "origin": {
             "parts": [
               {
                 "form": "中英語 creulen",
-                "meaning": "地面にはって進む"
+                "meaning": "地面にはって進む、はう"
               }
             ],
             "meaning": "体を低くして進む"
           },
-          "bridge": "北欧語由来とされる。低い姿勢で面をたどる。"
-        },
-        {
-          "id": "c2",
-          "image": "厳しくしかる",
-          "origin": {
-            "parts": [
-              {
-                "form": "中英語 creulen",
-                "meaning": "はう"
-              }
-            ],
-            "meaning": "はって進む（語の古い意味）"
-          },
-          "bridge": "叱責の用法とはう動作の関係は不明。"
+          "bridge": "北欧語由来とされる。姿勢の低さや遅さ、面をたどる動きに注目する。人を目的語に取る「厳しくしかる」は慣用で、由来は不明。"
         }
       ],
       "examples": [
@@ -242,8 +228,8 @@
         {
           "key": "mw/1/vt/2/1",
           "fingerprint": "2270beba6b711e14b6952414c49e4c5a77b6da5ec46d1b20e9e043e2fe4032c6",
-          "core": "c2",
-          "interpretation": "過ちを厳しい言葉でとがめる",
+          "core": "c1",
+          "interpretation": "人を直接目的語にして強くとがめる慣用",
           "gloss": "ひどくしかる",
           "status": "verified"
         },
@@ -299,7 +285,7 @@
           "key": "mw/2/noun/3/1",
           "fingerprint": "0c48cefc662bec2f93eacfdf016ce611cf94287fb3db0646079b16d758b61607",
           "core": "c1",
-          "interpretation": "文字が画面の端を流れる",
+          "interpretation": "画面の端をはうように文字が流れる",
           "gloss": "流れる字幕",
           "status": "verified"
         },

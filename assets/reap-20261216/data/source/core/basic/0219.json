@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "学んで身につける",
+          "image": "新しいことを自分に取り込む",
           "origin": {
             "parts": [
               {
@@ -22,21 +22,7 @@
             ],
             "meaning": "知識を得る"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "新たに知る",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 leornian",
-                "meaning": "知識を得る"
-              }
-            ],
-            "meaning": "知識を得る"
-          },
-          "bridge": ""
+          "bridge": "技術なら身につける。事実なら、その時はじめて知る。"
         }
       ],
       "examples": [
@@ -67,7 +53,7 @@
         {
           "key": "mw/1/vt/1c/1",
           "fingerprint": "99025ba1094ab29fbf12df725edc443477f978c4afbb074e6315e46e5a13d209",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "経験を通して事実を悟る",
           "gloss": "思い知る",
           "status": "verified"
@@ -83,7 +69,7 @@
         {
           "key": "mw/1/vt/3/1",
           "fingerprint": "0e05629cb9725391e8707eaac54bc8db289d0e4577acf162c0f5eb32b91d9ea9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "新しい知らせを受け取る",
           "gloss": "知る",
           "status": "verified"
@@ -115,7 +101,7 @@
         {
           "key": "extra/learn of",
           "fingerprint": "fbb4176a673d1863b7ff0bbf27b71e43bcf105040e30c919b458ea866db1c946",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "出来事の知らせに触れる",
           "gloss": "〜を知る",
           "status": "verified"
@@ -132,7 +118,7 @@
           "key": "extra/learn one's lesson",
           "fingerprint": "621a5229b5f8ba76b1809840c2ea89adb144056e0c117e065354e06f120be447",
           "core": "c1",
-          "interpretation": "失敗で行動を改める",
+          "interpretation": "失敗から教訓を得て行動を改める",
           "gloss": "懲りる",
           "status": "verified"
         },
@@ -173,7 +159,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "高さがそろう",
+          "image": "同じ高さにそろう線",
           "origin": {
             "parts": [
               {
@@ -187,43 +173,7 @@
             ],
             "meaning": "libella（小さな天秤・水準器）"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "尺度上の位置",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 libra",
-                "meaning": "天秤"
-              },
-              {
-                "form": "-ella",
-                "meaning": "小さいもの"
-              }
-            ],
-            "meaning": "libella（小さな天秤・水準器）"
-          },
-          "bridge": "高さを物事の程度に重ねる。"
-        },
-        {
-          "id": "c3",
-          "image": "狙いを定めて向ける",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 libra",
-                "meaning": "天秤"
-              },
-              {
-                "form": "-ella",
-                "meaning": "小さいもの"
-              }
-            ],
-            "meaning": "libella（小さな天秤・水準器）"
-          },
-          "bridge": ""
+          "bridge": "高さを物事の程度に重ねると水準になる。目標へまっすぐ線を合わせると、狙いを定めることになる。"
         }
       ],
       "examples": [
@@ -254,7 +204,7 @@
         {
           "key": "mw/1/noun/4a/1",
           "fingerprint": "723974d5b71f5ead01dab107c1ff228b1867570d8c7b3e95b000c10b9da0862b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "高さを測る基準の海面",
           "gloss": "海面",
           "status": "verified"
@@ -270,15 +220,15 @@
         {
           "key": "mw/1/noun/5/1",
           "fingerprint": "256004e9acf9835aece970f3c920d034519eb14d07746c4751a557d77d60d312",
-          "core": "c2",
-          "interpretation": "習熟の度合いを段階で捉える",
+          "core": "c1",
+          "interpretation": "どの高さまで身についたかを測る",
           "gloss": "習熟度",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/8/1",
           "fingerprint": "028ef2b3770e9cbe4aaf30b04902b73b973a709e2a3f81e98f9b6d697514bdda",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "含まれる量を尺度に置く",
           "gloss": "濃度",
           "status": "verified"
@@ -286,15 +236,15 @@
         {
           "key": "mw/1/noun/9/1",
           "fingerprint": "139a44bfb1dbd9d6c35a3c2d5b9c90d9e1202ce4722c5e55e687f362c321f738",
-          "core": "c2",
-          "interpretation": "音の強さを数値で捉える",
+          "core": "c1",
+          "interpretation": "音の強さを目盛りで測る",
           "gloss": "音量",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/9.broadly/1",
           "fingerprint": "f47dd3187f626e7add7d9d3fceaa81ff0c5158bceaadb87da2f245c7c70dc75e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "能力の高さを指す",
           "gloss": "程度",
           "status": "verified"
@@ -302,7 +252,7 @@
         {
           "key": "mw/1/noun/10/1",
           "fingerprint": "092611530c4133d146276beac24a4d040d68e6f02b08073066e64939d4b825d9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "進み具合で区切った一段階",
           "gloss": "ステージ",
           "status": "verified"
@@ -318,15 +268,15 @@
         {
           "key": "mw/2/vt/2a/1",
           "fingerprint": "92eb4f349a32ea4c458c5a9aec34d889cc97ff520953ce13a7e76d7c49ac82a3",
-          "core": "c3",
-          "interpretation": "カメラの狙いを合わせる",
+          "core": "c1",
+          "interpretation": "カメラを目標にまっすぐ合わせる",
           "gloss": "向ける",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/2b/1",
           "fingerprint": "6fda3366cab02ed57e643cfec7cc700ee077bace5c01133351d9bba7f6edf280",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "非難の矛先を人に向ける",
           "gloss": "非難を浴びせる",
           "status": "verified"
@@ -351,7 +301,7 @@
           "key": "mw/2/vt/4b/1",
           "fingerprint": "9e0d0daa042e7b417235c98a30449385e57ca21550279e91dd33e473bec6deda",
           "core": "c1",
-          "interpretation": "人を地面に倒す",
+          "interpretation": "地面の高さまで人を倒す",
           "gloss": "なぎ倒す",
           "status": "verified"
         },
@@ -383,7 +333,7 @@
           "key": "mw/2/vi/4/1",
           "fingerprint": "5c54003b2b71fd98e821d6dbcaf9ac0d89a9fb600faf0b2b228677bf378bf446",
           "core": "c1",
-          "interpretation": "相手に隠し事をせず本当のことを言う",
+          "interpretation": "ごまかさずまっすぐ相手に話す",
           "gloss": "率直に話す",
           "status": "verified"
         },
@@ -462,7 +412,7 @@
         {
           "key": "mw/3/adjective/6/1",
           "fingerprint": "ff4d9b278bd454af78b50890d4278e5bf85c643cf71e0f849b039dbdbc8a2fa0",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "大学で扱う難度に相当する",
           "gloss": "大学水準の",
           "status": "verified"
@@ -511,14 +461,14 @@
           "key": "extra/on the level",
           "fingerprint": "629cd6421fefaf32fd07e571b89a08ed9d2cfaddb91ec14fbdeaba9da7173e5d",
           "core": "c1",
-          "interpretation": "不正やごまかしがない",
+          "interpretation": "傾きがないように裏表がない",
           "gloss": "信用できる",
           "status": "verified"
         },
         {
           "key": "extra/level up",
           "fingerprint": "7ceba7d969af8ea82dd982abacfe6729350050114134b109919fa613d638517d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "今より上の段階に進む",
           "gloss": "レベルが上がる",
           "status": "verified"
@@ -536,7 +486,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "一人の人間",
+          "image": "一人として数える主体",
           "origin": {
             "parts": [
               {
@@ -546,21 +496,7 @@
             ],
             "meaning": "人物・役柄"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "独立した主体",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 persōna",
-                "meaning": "人物・役柄"
-              }
-            ],
-            "meaning": "人物・役柄"
-          },
-          "bridge": ""
+          "bridge": "一人の人間を、その人自身や、その人が担う役から捉える。法律や文法では役割に注目し、人間以外にも使う。"
         }
       ],
       "examples": [
@@ -583,7 +519,7 @@
         {
           "key": "mw/1/noun/1c/1",
           "fingerprint": "008ceff2bdb1506cd7c540bde6690100b92b0a2250278b85e939c792528aeb1b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "他人に流されず自分で決める人",
           "gloss": "自立した人",
           "status": "verified"
@@ -599,23 +535,23 @@
         {
           "key": "mw/1/noun/3/1",
           "fingerprint": "3af14205401d6bf12e3782bb84781f1fca22a71f7ac83e25b68dc4f39c5eb86e",
-          "core": "c2",
-          "interpretation": "権利と義務を持つ主体",
+          "core": "c1",
+          "interpretation": "一個の主体として権利や義務を持つ",
           "gloss": "法的主体",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/4/1",
           "fingerprint": "ffb81fb4b69fc299b9c59a1a4d50aded5f221dedab9831b800d79d23569d8db8",
-          "core": "c2",
-          "interpretation": "話し手や聞き手との関係で区別する",
+          "core": "c1",
+          "interpretation": "話す人と聞く人から見た役割を区別する",
           "gloss": "人称",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/5a/1",
           "fingerprint": "66db735ac0a5ba038006f581909d1227deef2bafa6cf1c037f39ad55a39d6925",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "三位一体の中で区別される存在",
           "gloss": "位格",
           "status": "verified"
@@ -623,7 +559,7 @@
         {
           "key": "mw/1/noun/5b/1",
           "fingerprint": "e3ea92c3080ddf56724aac242fb34961f793b112775f5afe555cdeeac04c1916",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "二つの本性を持つ一つの主体",
           "gloss": "位格",
           "status": "verified"

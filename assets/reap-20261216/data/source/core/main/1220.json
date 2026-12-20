@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "光を遮ってできる陰",
+          "image": "光が遮られてできる陰",
           "origin": {
             "parts": [
               {
@@ -20,23 +20,10 @@
                 "meaning": "陰、日陰、日よけ"
               }
             ],
-            "meaning": "光の届かない所"
+            "meaning": "光の届かない所",
+            "detail": "古英語 scead（部分的な暗さ）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "濃淡のわずかな違い",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 scead",
-                "meaning": "部分的な暗さ"
-              }
-            ],
-            "meaning": "明るさに差のある状態"
-          },
-          "bridge": ""
+          "bridge": "陰の深さで同じ色にも濃淡が生まれる。わずかな色の差を、意味や程度の小さな違いに重ねられる。"
         }
       ],
       "examples": [
@@ -52,7 +39,7 @@
           "key": "mw/1/noun/1b/1",
           "fingerprint": "a3c60a7c5e1886af25d0a5ace4e44982ac23d54582671a73ba87ba84f2a8da7c",
           "core": "c1",
-          "interpretation": "人目を離れて静かに暮らす",
+          "interpretation": "人目の光が届かない所で静かに暮らす",
           "gloss": "人目につかない静けさ",
           "status": "verified"
         },
@@ -139,15 +126,15 @@
         {
           "key": "mw/1/noun/7b/1",
           "fingerprint": "eb0c348622d687100aa0f496ff3857f26b6d38382198492044d7f97b45f8303c",
-          "core": "c2",
-          "interpretation": "曲に少しだけ悲しさが混じる",
+          "core": "c1",
+          "interpretation": "曲に悲しみの陰が少し差す",
           "gloss": "もの悲しさの漂い",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/8a/1",
           "fingerprint": "9aafb77b0e3b52deed6bfa0a8aa9f61f2cd8403613fb28658cc0c31f98d48b62",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "黒を混ぜて色を深める",
           "gloss": "色の濃さ",
           "status": "verified"
@@ -155,7 +142,7 @@
         {
           "key": "mw/1/noun/8b/1",
           "fingerprint": "e95c5f39675172488d520f0577e5be0f107e2fb940378019e114c9b59a47d5ad",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "同じ白にも微妙な違いがある",
           "gloss": "色合い",
           "status": "verified"
@@ -163,15 +150,15 @@
         {
           "key": "mw/1/noun/9a/1",
           "fingerprint": "3c6f3d74722bde53b649419527aa52f531b6051fc8b0cb6d0ffbb93c9972d2c2",
-          "core": "c2",
-          "interpretation": "言葉の意味の細かな違い",
+          "core": "c1",
+          "interpretation": "色の濃淡のような意味の差",
           "gloss": "ニュアンス",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/9b/1",
           "fingerprint": "6ad0aef08f336fd59e8ad4cfb75426c74394051644e6b9460b9db6de70149acc",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "色の濃さのわずかな差",
           "gloss": "ほんの少し",
           "status": "verified"
@@ -179,7 +166,7 @@
         {
           "key": "mw/1/noun/10/1",
           "fingerprint": "1963d36831e1437c95f52d01492bcf404e1f45c6c81be5d7e3fb82747c4b59dd",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "失望がかすかに顔に出る",
           "gloss": "かすかな表情",
           "status": "verified"
@@ -187,7 +174,7 @@
         {
           "key": "mw/1/noun/11/1",
           "fingerprint": "f5073327e7b93db21487aab12e502e7925f8b619e6ee111582f2ba8cab73ab9a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "言葉にひそむ小さな悪意",
           "gloss": "遠回しな嫌み",
           "status": "verified"
@@ -227,7 +214,7 @@
         {
           "key": "mw/2/vt/4/1",
           "fingerprint": "30949a13c2bf14266764fb778206b90b0e390be693ce37e5e993e01807073e56",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "わずかな差で相手を上回る",
           "gloss": "僅差で勝つ",
           "status": "verified"
@@ -243,7 +230,7 @@
         {
           "key": "mw/2/vt/5b/1",
           "fingerprint": "08bd50e3cc9ad778f73e5e0791b7c1e2c37c4134858148ad4de32c5a8f51fb39",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "濃淡で範囲を浮かび上がらせる",
           "gloss": "塗りつぶす",
           "status": "verified"
@@ -251,7 +238,7 @@
         {
           "key": "mw/2/vt/5c/1",
           "fingerprint": "cf83acc98dc98b5f53c1d8942c0ba748355fd5d40558c346169147411b5ca863",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "少しずつ色を移していく",
           "gloss": "色を段階的に変える",
           "status": "verified"
@@ -259,7 +246,7 @@
         {
           "key": "mw/2/vt/6/1",
           "fingerprint": "97d142277565ed19cf49c02156cb5d7a4a275526c1a0e4f2ab16bc0e16263c0c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一語で断定の度合いを弱める",
           "gloss": "少し和らげる",
           "status": "verified"
@@ -267,7 +254,7 @@
         {
           "key": "mw/2/vt/7/1",
           "fingerprint": "e2b4f60c7eb0617221022a72e3eeff73d79e2341a3ea28f04de9646997b1175c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "価格を少しだけ下げる",
           "gloss": "わずかに値引きする",
           "status": "verified"
@@ -275,7 +262,7 @@
         {
           "key": "mw/2/vt/8/1",
           "fingerprint": "b50ed4cb7385d54c8d9aa7754e262204c9fcae8dc5fa0cee6ac263cc6d1c3856",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "身びいきが語り方に色を付ける",
           "gloss": "偏らせる",
           "status": "verified"
@@ -283,7 +270,7 @@
         {
           "key": "mw/2/vi/1/1",
           "fingerprint": "9d3fee6ead386c0b4cfae157b500762043be739053da28ef692c9854e6ba4a64",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "境目なく別の色に移る",
           "gloss": "徐々に変わる",
           "status": "verified"
@@ -291,7 +278,7 @@
         {
           "key": "mw/2/vi/2/1",
           "fingerprint": "015e6b8dc72c34550f2726c6cf69d4288f7fa26ec974242d991e3c037b11f4f1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "製造ごとに色が少しずれる",
           "gloss": "微妙に異なる",
           "status": "verified"
@@ -299,8 +286,8 @@
         {
           "key": "extra/throw shade at",
           "fingerprint": "2e8566ad3b1b7f92345b87e18a7729904db9be3a66aee6d0902fdb5fa755f75e",
-          "core": "c2",
-          "interpretation": "言葉に軽い悪意を込めて放つ",
+          "core": "c1",
+          "interpretation": "表立たぬよう言葉に悪意を忍ばせる",
           "gloss": "遠回しにけなす",
           "status": "verified"
         },

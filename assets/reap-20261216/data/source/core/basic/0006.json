@@ -13,7 +13,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "最初の文字",
+          "image": "アルファベットの第一字",
           "origin": {
             "parts": [
               {
@@ -21,13 +21,14 @@
                 "meaning": "第一字"
               }
             ],
-            "meaning": "アルファベットの第一字"
+            "meaning": "アルファベットの第一字",
+            "detail": "a／A／Å（語頭などを使う記号）。"
           },
-          "bridge": ""
+          "bridge": "文字そのものを目印にしたり、語の頭文字を記号にしたりする。"
         },
         {
           "id": "c2",
-          "image": "一つとして捉える",
+          "image": "一つを取り出す",
           "origin": {
             "parts": [
               {
@@ -35,23 +36,10 @@
                 "meaning": "一つ"
               }
             ],
-            "meaning": "一つの"
+            "meaning": "一つの",
+            "detail": "古英語 an（～に）。"
           },
           "bridge": "anが弱まり、子音の前でnが落ちた。どれかを特定せずに一つ取り出せる。"
-        },
-        {
-          "id": "c3",
-          "image": "単位ごとに",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 an",
-                "meaning": "～に"
-              }
-            ],
-            "meaning": "一つにつき"
-          },
-          "bridge": ""
         },
         {
           "id": "c4",
@@ -64,20 +52,6 @@
               }
             ],
             "meaning": "ofの口語的な弱形"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c5",
-          "image": "略号",
-          "origin": {
-            "parts": [
-              {
-                "form": "a／A／Å",
-                "meaning": "語頭などを使う記号"
-              }
-            ],
-            "meaning": "語や人名から取った記号"
           },
           "bridge": ""
         },
@@ -282,7 +256,7 @@
         {
           "key": "mw/3/preposition/1/1",
           "fingerprint": "1cd3bd6a1dae11d45b65bcab96f806884a87c7ce95faba9cdc2506edc8c439ff",
-          "core": "c3",
+          "core": "c2",
           "interpretation": "一日を単位に回数を示す",
           "gloss": "一日につき",
           "status": "verified"
@@ -298,7 +272,7 @@
         {
           "key": "mw/6/abbreviation/2/1",
           "fingerprint": "e2c269da921bdfc0a5dc0b39633db9eabbd43b0b35e74a69b4060bef015bf437",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "加速度を英語の頭文字で示す",
           "gloss": "加速度",
           "status": "verified"
@@ -306,7 +280,7 @@
         {
           "key": "mw/6/abbreviation/11/1",
           "fingerprint": "cf857457ac0bc62bde8bc034c42f972fdaeae4eb4b0972709d363cfb39a2092b",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "面積の単位areを一字で示す",
           "gloss": "アール",
           "status": "verified"
@@ -314,7 +288,7 @@
         {
           "key": "mw/6/abbreviation/12/1",
           "fingerprint": "f2d31afefa40d56591fb2e9a67c0a34d497a0ce0cc3823eac638bc2c52ffe066",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "面積をareaの頭文字で示す",
           "gloss": "面積",
           "status": "verified"
@@ -339,7 +313,7 @@
           "key": "mw/7/prefix/3/1",
           "fingerprint": "2b1855c73c88567d61ccd81c0f51e49a7a5157685cca1188af7ba020b7a0aa1c",
           "core": "c6",
-          "interpretation": "音が聞こえる形で外に出す",
+          "interpretation": "音として聞こえる状態で",
           "gloss": "声に出して",
           "status": "verified"
         },
@@ -362,7 +336,7 @@
         {
           "key": "mw/11/abbreviation/1/1",
           "fingerprint": "215e50effaa66baa0336f616313c9fb9b45c98796f227b076acf2becd0ce18d9",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "カードの名aceを頭文字で示す",
           "gloss": "エース",
           "status": "verified"
@@ -370,7 +344,7 @@
         {
           "key": "mw/11/abbreviation/2/1",
           "fingerprint": "cb5c2dd662ed9518489be9dba49156c50a736a83e1d3c7b8fbafc3cc9b500f80",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "塩基名adenineの頭文字",
           "gloss": "アデニン",
           "status": "verified"
@@ -378,7 +352,7 @@
         {
           "key": "mw/11/abbreviation/3/1",
           "fingerprint": "f7097762c905c9430719d67dd3527bdc65fafb1cfccd70a35baf0916feb87b7f",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "人名にちなむ電流の単位記号",
           "gloss": "アンペア",
           "status": "verified"
@@ -386,7 +360,7 @@
         {
           "key": "mw/13/abbreviation/—/1",
           "fingerprint": "502123720f678b0aab715b142e1bf3bbd79d454cfe0db29d16729643a78322dc",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "人名の頭文字に由来する長さの単位",
           "gloss": "オングストローム",
           "status": "verified"
@@ -395,7 +369,7 @@
           "key": "extra/a / an（発音による選択）",
           "fingerprint": "a17c10bd185c0be97b489a1d6882369bb4bce2cc1d3ab172c8d5b00b5ba372ea",
           "core": "c2",
-          "interpretation": "次の音が母音ならan、子音ならa",
+          "interpretation": "一つを選ぶ冠詞は母音の前でanに",
           "gloss": "一つの",
           "status": "verified"
         },
@@ -427,7 +401,7 @@
           "key": "extra/quite a few",
           "fingerprint": "0055d4c41fc50edf8fa24be0107a6f2b47c6e88c327269d6378ec06d64aa8024",
           "core": "c2",
-          "interpretation": "少ないという予想をかなり上回る",
+          "interpretation": "少しと言いつつquiteで多さを強調",
           "gloss": "かなり多くの",
           "status": "verified"
         },

@@ -195,7 +195,7 @@
           "key": "mw/2/vi/1a/1",
           "fingerprint": "67e0beadb898f9b51be8b3654a018c2fa2f1a10c2c49341cbb9c854c567f4b38",
           "core": "c1",
-          "interpretation": "行き先を定めず人々が動き回る",
+          "interpretation": "行く先を決めずぐるぐる歩く",
           "gloss": "うろうろする",
           "status": "verified"
         },
@@ -268,7 +268,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "交差させて組む",
+          "image": "糸のように交互に通る",
           "origin": {
             "parts": [
               {
@@ -276,23 +276,10 @@
                 "meaning": "織る"
               }
             ],
-            "meaning": "糸を交互に通す"
+            "meaning": "糸を交互に通す",
+            "detail": "中英語 weven（揺れ動く）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "左右に行き来する",
-          "origin": {
-            "parts": [
-              {
-                "form": "中英語 weven",
-                "meaning": "揺れ動く"
-              }
-            ],
-            "meaning": "前後左右に動く"
-          },
-          "bridge": "糸が往復する姿を重ねると分かりやすい。"
+          "bridge": "別の糸の間を行き来すれば布になり、人の動きなら左右に曲がる道筋が見える。"
         }
       ],
       "examples": [
@@ -356,7 +343,7 @@
           "key": "mw/1/vt/4b/1",
           "fingerprint": "5028c7eb6cc06cff346f6da09894896a3051f82ce0be9144f7aaa6bcd405ace5",
           "core": "c1",
-          "interpretation": "別々の声を一本の筋にまとめる",
+          "interpretation": "別々の声を交差させて一つに組む",
           "gloss": "つなぎ合わせる",
           "status": "verified"
         },
@@ -371,7 +358,7 @@
         {
           "key": "mw/1/vt/5/1",
           "fingerprint": "15aebd75b288fb2e2adcda24dc704e4683d9692ce7ee98a442b67920c0a9afcd",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "左右に進路を変え隙間を抜ける",
           "gloss": "縫って進む",
           "status": "verified"
@@ -387,7 +374,7 @@
         {
           "key": "mw/1/vi/2/1",
           "fingerprint": "51bc0c4d3220bb6860ce222e6538e51735b93bf1e8e7f957803585206b8bcf0c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "曲がりながら木々の間を通る",
           "gloss": "縫うように続く",
           "status": "verified"
@@ -435,7 +422,7 @@
         {
           "key": "mw/3/vi/—/1",
           "fingerprint": "30ed86fc058eb58207e4c37e15c42092a8fa2d513807e6bbb960508a72747fee",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "左右に体を振って攻撃を避ける",
           "gloss": "身をかわす",
           "status": "verified"

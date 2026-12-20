@@ -178,7 +178,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "本気で向き合う",
+          "image": "本気であることの表れ",
           "origin": {
             "parts": [
               {
@@ -186,23 +186,10 @@
                 "meaning": "真剣な気持ち"
               }
             ],
-            "meaning": "真剣な意図"
+            "meaning": "真剣な意図",
+            "detail": "中英語 ernes（保証・約束）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "先に示す約束のしるし",
-          "origin": {
-            "parts": [
-              {
-                "form": "中英語 ernes",
-                "meaning": "保証・約束"
-              }
-            ],
-            "meaning": "後の履行を保証するもの"
-          },
-          "bridge": ""
+          "bridge": "真剣な態度と、契約を本当に果たすしるしとして先に渡す品を重ねて捉える。"
         }
       ],
       "examples": [
@@ -241,16 +228,16 @@
         {
           "key": "mw/3/noun/1/1",
           "fingerprint": "f99e3ce50c9779a948c71340b3e85eacc6314d504ba6d440a1341d8daa83e21e",
-          "core": "c2",
-          "interpretation": "契約の証しに先に渡すお金",
+          "core": "c1",
+          "interpretation": "契約を果たす本気を示す先払い",
           "gloss": "手付金",
           "status": "verified"
         },
         {
           "key": "mw/3/noun/2/1",
           "fingerprint": "6e7dc4a7846cb150ee89519994c9bebb5fe2dca79d338727db2b46142e56f56c",
-          "core": "c2",
-          "interpretation": "初咲きが春の訪れを約束する",
+          "core": "c1",
+          "interpretation": "初咲きを春が来る保証に見立てる",
           "gloss": "前触れ",
           "status": "verified"
         }

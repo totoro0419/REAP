@@ -67,7 +67,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "手掛かりから結論へ進む",
+          "image": "手掛かりから結論を導く",
           "origin": {
             "parts": [
               {
@@ -81,25 +81,7 @@
             ],
             "meaning": "中へ運ぶ"
           },
-          "bridge": "根拠を考えに取り込み、明言されていない結論を出す。"
-        },
-        {
-          "id": "c2",
-          "image": "結論をにおわせる",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 in-",
-                "meaning": "中へ"
-              },
-              {
-                "form": "ferre",
-                "meaning": "運ぶ"
-              }
-            ],
-            "meaning": "中へ運ぶ"
-          },
-          "bridge": "根拠や話し手の側から結論を示す用法。英作文では imply が無難。"
+          "bridge": "人が手掛かりから結論を読み取るのが基本。根拠や話し手が結論を示す用法もあるが、英作文で「ほのめかす」にはimplyが無難。"
         }
       ],
       "examples": [
@@ -122,15 +104,15 @@
         {
           "key": "mw/1/vt/3a/1",
           "fingerprint": "2f15d42003aba616137ceb6f629e74869c0ba083b9dde5e7d0989db39d735560",
-          "core": "c2",
-          "interpretation": "前提に含まれる帰結を伴う",
+          "core": "c1",
+          "interpretation": "前提から結論が必ず導かれる",
           "gloss": "必然的に伴う",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/3b/1",
           "fingerprint": "04e04de80968af45e1a2475708a270513eb1c5abdad955e0ac54b360b6d02e30",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "数値がある変化を読み取らせる",
           "gloss": "示唆する",
           "status": "verified"
@@ -138,8 +120,8 @@
         {
           "key": "mw/1/vt/4/1",
           "fingerprint": "92118816b08bf386257f91c772cca76e2d1b777c332784ab1134a7f0843134dc",
-          "core": "c2",
-          "interpretation": "言葉の裏に別の主張を込める",
+          "core": "c1",
+          "interpretation": "言葉を手掛かりに相手に察してもらう",
           "gloss": "ほのめかす",
           "status": "verified"
         },
@@ -614,7 +596,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "互いに一部を譲る",
+          "image": "保っていたものを一部譲る",
           "origin": {
             "parts": [
               {
@@ -626,23 +608,10 @@
                 "meaning": "約束する"
               }
             ],
-            "meaning": "共に約束する"
+            "meaning": "共に約束する",
+            "detail": "仏語 compromis（双方の合意）。"
           },
-          "bridge": "第三者の裁定に共に従う約束から、譲り合って折り合うことへ。"
-        },
-        {
-          "id": "c2",
-          "image": "守るべきものを危うくする",
-          "origin": {
-            "parts": [
-              {
-                "form": "仏語 compromis",
-                "meaning": "双方の合意"
-              }
-            ],
-            "meaning": "互いに譲る"
-          },
-          "bridge": "譲った結果、保つべき基準や信用が揺らぐことに注目。"
+          "bridge": "第三者の裁定に共に従う約束から、互いに譲り合うことへ。守るべきものが失われる面を見れば、信用や安全を危うくすることになる。"
         }
       ],
       "examples": [
@@ -658,14 +627,14 @@
           "key": "mw/1/noun/1b/1",
           "fingerprint": "7aa4edd4cfb19a314cabb5e8f939a7fd9e2626d68388c7b4b8aa9934845ea611",
           "core": "c1",
-          "interpretation": "二つの条件をともに生かす配分",
+          "interpretation": "両方を少しずつ譲って生かす配分",
           "gloss": "折り合い",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/2/1",
           "fingerprint": "2b013a70350986086756c7445a636fe547e80cb645b76f5224409e74f92e98e4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "大事な原則を一部手放す",
           "gloss": "信念を曲げる",
           "status": "verified"
@@ -689,7 +658,7 @@
         {
           "key": "mw/2/vi/2/1",
           "fingerprint": "7c4df212b1400b147b93b743188c978d0511f523957cc6a216d69ff580ccce2f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "守ってきた水準を下げる",
           "gloss": "妥協する",
           "status": "verified"
@@ -697,15 +666,15 @@
         {
           "key": "mw/2/vt/1a/1",
           "fingerprint": "b0bc373ae1de0277c45f8bee6fd43655deef656c05b9388c01973292e90b433b",
-          "core": "c2",
-          "interpretation": "秘密が漏れて人の安全が揺らぐ",
+          "core": "c1",
+          "interpretation": "秘密が守れず安全の一部が失われる",
           "gloss": "身元を露呈させる",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/1b/1",
           "fingerprint": "8d3ef77365f40d5c49433d8fc802556c45e55b0810bff1c42dc96a92f11fc294",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "安全を支える条件を弱める",
           "gloss": "損なう",
           "status": "verified"
@@ -713,7 +682,7 @@
         {
           "key": "mw/2/vt/1c/1",
           "fingerprint": "e6e54d7ad5bfaa5d7a0a38e10bdb1aced8d489d69c6037f0ec2914941a52d773",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "信頼される立場に疑いを招く",
           "gloss": "公正さを危うくする",
           "status": "verified"

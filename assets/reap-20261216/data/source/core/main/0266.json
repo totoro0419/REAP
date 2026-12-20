@@ -103,7 +103,7 @@
         },
         {
           "id": "c2",
-          "image": "旧称の頭文字",
+          "image": "診断名の旧称の頭文字",
           "origin": {
             "parts": [
               {
@@ -315,7 +315,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "小さな規模や形に絞る",
+          "image": "抑えて小さな形に収める",
           "origin": {
             "parts": [
               {
@@ -328,37 +328,9 @@
               }
             ],
             "meaning": "ある状態に引き戻す",
-            "detail": "ある状態に引き戻す（reducere）"
+            "detail": "ある状態に引き戻す（reducere）。ラテン語 reducere（連れ戻す、戻す）。"
           },
-          "bridge": "規模を抑えたり、複雑なものを単純な形にまとめたりする。"
-        },
-        {
-          "id": "c2",
-          "image": "本来の位置へ戻す",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 reducere",
-                "meaning": "連れ戻す"
-              }
-            ],
-            "meaning": "元の状態を回復させる"
-          },
-          "bridge": "骨のずれを元に戻す医療用法。"
-        },
-        {
-          "id": "c3",
-          "image": "電子を受け取って酸化数が下がる",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 reducere",
-                "meaning": "戻す"
-              }
-            ],
-            "meaning": "もとの状態に戻す"
-          },
-          "bridge": "酸化物から金属を取り戻す例から、酸化数が下がる反応一般へ。"
+          "bridge": "量なら減らし、複雑なものなら単純な形に収める。骨の整復ではずれをなくし、化学の還元では酸化数が下がることに注目する。"
         }
       ],
       "examples": [
@@ -414,7 +386,7 @@
           "key": "mw/1/vt/4a/1",
           "fingerprint": "4d3a748a4fd258db7a523ce315219b6e2c2bf166b53ab7418ccf33f0e0f98c88",
           "core": "c1",
-          "interpretation": "守る側の抵抗を抑え込む",
+          "interpretation": "相手の抵抗を抑えて支配下に置く",
           "gloss": "攻略する",
           "status": "verified"
         },
@@ -445,7 +417,7 @@
         {
           "key": "mw/1/vt/6/1",
           "fingerprint": "75c3aa5fc8a472abfb08adf3ef942d071c8768f43286bb096ddf3f807055a512",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "ずれた骨を本来の位置に戻す",
           "gloss": "整復する",
           "status": "verified"
@@ -486,7 +458,7 @@
           "key": "mw/1/vt/9a(1)/1",
           "fingerprint": "a213bdda679a62127cf4ab3f1bf03a45d59cfba8d0e207dd3267e4d5396174b3",
           "core": "c1",
-          "interpretation": "分母を同じ数にそろえて表す",
+          "interpretation": "異なる分母を一つの形にそろえる",
           "gloss": "通分する",
           "status": "verified"
         },
@@ -525,7 +497,7 @@
         {
           "key": "mw/1/vt/11a/1",
           "fingerprint": "7f1d428e53f2952ee6b0a9a6b87df3178c0f6c859046752b9b3a96b5247cc1df",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "鉱石中の鉄を金属の状態に戻す",
           "gloss": "還元する",
           "status": "verified"
@@ -533,7 +505,7 @@
         {
           "key": "mw/1/vt/11b/1",
           "fingerprint": "2365f42696735a19897329be580c08aa484a37ef8e68236c23c57d72d108eba7",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "酸素を取り去り銅の酸化数を下げる",
           "gloss": "還元する",
           "status": "verified"
@@ -541,7 +513,7 @@
         {
           "key": "mw/1/vt/11d(1)/1",
           "fingerprint": "208d82090fb2dfbaca08bd15cc3bea2e7064c563991e24024d5712832c844f08",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "電子を受け取り酸化数が一つ下がる",
           "gloss": "還元する",
           "status": "verified"
@@ -549,8 +521,8 @@
         {
           "key": "mw/1/vt/11d(2)/1",
           "fingerprint": "3b57796d7933eb28869e515a3c0832d5157b596d969b0a61e23af564257f71ad",
-          "core": "c3",
-          "interpretation": "電子を受け取り正の電荷が消える",
+          "core": "c1",
+          "interpretation": "電子を受け取り酸化数が下がって中性になる",
           "gloss": "還元する",
           "status": "verified"
         },
@@ -573,7 +545,7 @@
         {
           "key": "mw/1/vi/1a(2)/1",
           "fingerprint": "f0b49ac59cc6a7a2972fbf0c04e4e95ce22d79af010765069c3c3b041ed07b93",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "電子を受け取り金属の銀に戻る",
           "gloss": "還元される",
           "status": "verified"

@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "道筋に沿って進む",
+          "image": "ひと続きの流れをなして進む",
           "origin": {
             "parts": [
               {
@@ -20,79 +20,10 @@
                 "meaning": "走る・流れる"
               }
             ],
-            "meaning": "走る・流れる"
+            "meaning": "走る・流れる",
+            "detail": "古英語 ærnan（走って達する・馬を駆る）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "勢いよく進ませる",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 ærnan",
-                "meaning": "走って達する・馬を駆る"
-              }
-            ],
-            "meaning": "走って達する・馬を駆る"
-          },
-          "bridge": "他動詞では人や物を先へ進ませる。"
-        },
-        {
-          "id": "c3",
-          "image": "流れ出る",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 rinnan",
-                "meaning": "流れる"
-              }
-            ],
-            "meaning": "流れる"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c4",
-          "image": "動き続ける",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 rinnan",
-                "meaning": "走る・流れる"
-              }
-            ],
-            "meaning": "走る・流れる"
-          },
-          "bridge": "機械や事業では、動きが途切れないことに注目。"
-        },
-        {
-          "id": "c5",
-          "image": "ひと続きに連なる",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 rinnan",
-                "meaning": "走る・流れる"
-              }
-            ],
-            "meaning": "走る・流れる"
-          },
-          "bridge": "一筋の流れを、時間や順序に重ねる。"
-        },
-        {
-          "id": "c6",
-          "image": "ある状態に向かう",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 rinnan",
-                "meaning": "走る・流れる"
-              }
-            ],
-            "meaning": "走る・流れる"
-          },
-          "bridge": "進んだ先を状態や数値で捉える。"
+          "bridge": "人や水の動きをたどるように、事業の進行や道の延び方も一続きに捉える。進んだ先が状態や数値になることもある。"
         }
       ],
       "examples": [
@@ -148,7 +79,7 @@
           "key": "mw/1/vi/2b/1",
           "fingerprint": "cfa2352ce34047ba27ec8d9befb7f0426090c9ba7724616e52d5301d6b6c148e",
           "core": "c1",
-          "interpretation": "仲間といつも行動を共にする",
+          "interpretation": "仲間と同じ行動の流れに乗る",
           "gloss": "つるむ",
           "status": "verified"
         },
@@ -227,7 +158,7 @@
         {
           "key": "mw/1/vi/5d/1",
           "fingerprint": "3a78fcba5cf4272b1910a45d8ff5110739b8415b8bbbd98ad41a0ffdd8d585d1",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "編み目のほつれが一筋に進む",
           "gloss": "伝線する",
           "status": "verified"
@@ -243,7 +174,7 @@
         {
           "key": "mw/1/vi/7a/1",
           "fingerprint": "b91d51b7e16a63be07885510de9ea205595af63f00d920bf421b8a7bc17df946",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "決まった区間を繰り返し進む",
           "gloss": "運航する",
           "status": "verified"
@@ -267,7 +198,7 @@
         {
           "key": "mw/1/vi/8a/1",
           "fingerprint": "de65c3215f51238a5fe2a1c6d6011ba73631b9611bc674d420cf5c9e58ee33c3",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "軸の周りを動き続ける",
           "gloss": "回転する",
           "status": "verified"
@@ -275,7 +206,7 @@
         {
           "key": "mw/1/vi/8b/1",
           "fingerprint": "02bbf6f2d12e99b763fe298d7784ded61fdd0b18eef00d8b75db9076ec0a9471",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "内部の処理が滞りなく進む",
           "gloss": "動作する",
           "status": "verified"
@@ -283,7 +214,7 @@
         {
           "key": "mw/1/vi/9a(1)/1",
           "fingerprint": "a679b2f8f784fc0d96c152eeb13648d434951dc098fee7b38c92ac49118c7c16",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "終了日まで催しが続く",
           "gloss": "開催される",
           "status": "verified"
@@ -291,7 +222,7 @@
         {
           "key": "mw/1/vi/9a(2)/1",
           "fingerprint": "5455d34f3528f08551be1ef52b94b87eebea253a77fe97eb7d0c6cb87c5ae5f5",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "初めから終わりまで時間を占める",
           "gloss": "長さがある",
           "status": "verified"
@@ -299,23 +230,23 @@
         {
           "key": "mw/1/vi/9c/1",
           "fingerprint": "d6a2168137ed186d2993044d844c7a6985b934050502e7956110230741d505ae",
-          "core": "c5",
-          "interpretation": "起点から日々積み重なる",
+          "core": "c1",
+          "interpretation": "時の経過につれて額が積み上がる",
           "gloss": "発生する",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/10/1",
           "fingerprint": "7a3195984bc537a0ad626aaf4de78ccaca6eb0632d25ef74bc311c1fd42a4c1d",
-          "core": "c6",
-          "interpretation": "intoの先の悪い状態に入る",
+          "core": "c1",
+          "interpretation": "進むうちに借金のある状態に入る",
           "gloss": "借金を抱える",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/11a/1",
           "fingerprint": "ff0628c41bedf50cff021ac2a7f2d7ed5a91620f52bd8564a1aa4c377cdb9469",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "重力に引かれて面を伝う",
           "gloss": "流れ落ちる",
           "status": "verified"
@@ -323,7 +254,7 @@
         {
           "key": "mw/1/vi/11b/1",
           "fingerprint": "5267a55b05c1d51fa49d3af9f47d1744ad9cfab8e7f330ec2c29749df5f52c7c",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "熱で固体が流動性を帯びる",
           "gloss": "溶けて流れる",
           "status": "verified"
@@ -331,7 +262,7 @@
         {
           "key": "mw/1/vi/11c/1",
           "fingerprint": "a92fba5ba8785634ceb0510d79dcc6f6afb461e4e9ae39c1bd0297fc28be9cb0",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "染料が水に溶けて広がる",
           "gloss": "色落ちする",
           "status": "verified"
@@ -339,7 +270,7 @@
         {
           "key": "mw/1/vi/11d/1",
           "fingerprint": "24c36f5069911427bede3426fd5abddfa3c2334215061b6a65f58ab2f6cf34ec",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "鼻から液体が流れ出る",
           "gloss": "鼻水が出る",
           "status": "verified"
@@ -347,7 +278,7 @@
         {
           "key": "mw/1/vi/12a/1",
           "fingerprint": "add9b80564d7af9ff2266c804cf73bc91dfae4aede7382b6ab4b9d3b6b5839fa",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "つるの先が壁に沿って進む",
           "gloss": "伸びる",
           "status": "verified"
@@ -355,7 +286,7 @@
         {
           "key": "mw/1/vi/12a.especially/1",
           "fingerprint": "29dcab270ffc1a3ca9eb8cbb1611d4eca217785e4cb8db62d07acf8f836b6fdc",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "親株から茎を横に伸ばす",
           "gloss": "ほふく茎を出す",
           "status": "verified"
@@ -363,15 +294,15 @@
         {
           "key": "mw/1/vi/12b/1",
           "fingerprint": "40ed78b3a2ad848f66aa3e003b899f83c2a12a93516ad33370a5ac5ab3426361",
-          "core": "c6",
-          "interpretation": "体つきが一定の傾向に偏る",
+          "core": "c1",
+          "interpretation": "体格に共通の傾向が見られる",
           "gloss": "〜になりがちだ",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/13a/1",
           "fingerprint": "745b3d6e554b9105c490ba1d3e0362d92a189446ca43ec4d41ff57e525fd0843",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "道筋が一定方向に続く",
           "gloss": "延びる",
           "status": "verified"
@@ -379,7 +310,7 @@
         {
           "key": "mw/1/vi/13b/1",
           "fingerprint": "6237cee2c7aa00bd47e86bb0956d43d4f52c9fb5218ddae969fb92facb83f8e3",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "別のものに沿って線が続く",
           "gloss": "並行して延びる",
           "status": "verified"
@@ -387,7 +318,7 @@
         {
           "key": "mw/1/vi/13c/1",
           "fingerprint": "857ffac2f65517cf20c41a6280cfb5206bb48cf52a0ccf42b24d9efbeffac7a1",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "関係の始まりを過去へたどる",
           "gloss": "さかのぼる",
           "status": "verified"
@@ -395,7 +326,7 @@
         {
           "key": "mw/1/vi/13d(1)/1",
           "fingerprint": "e63a35875d70b1ddf7a1dd6eca80ae6f11719ccfad0cb941125d0ae41cd6f230",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "文言が次の順に続く",
           "gloss": "〜と書いてある",
           "status": "verified"
@@ -403,7 +334,7 @@
         {
           "key": "mw/1/vi/13d(2)/1",
           "fingerprint": "5373b24d2bbbfa711724a34cc6f9564b240695c7dc8362528fd4d02e95b508f4",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "番号が一定の順序で続く",
           "gloss": "並ぶ",
           "status": "verified"
@@ -411,7 +342,7 @@
         {
           "key": "mw/1/vi/14a/1",
           "fingerprint": "c2e1a4d14cd8c0532fec623c5989eb15d4b89d264c1b04a4c60545c1f8ba8707",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "世代を越えて性質が受け継がれる",
           "gloss": "家系に伝わる",
           "status": "verified"
@@ -419,7 +350,7 @@
         {
           "key": "mw/1/vi/14b(1)/1",
           "fingerprint": "2c6b91211e21af6176065922166b400d24004e429786ba138515c72643bba72e",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "高い水準のまま推移する",
           "gloss": "高止まりする",
           "status": "verified"
@@ -435,7 +366,7 @@
         {
           "key": "mw/1/vi/14c/1",
           "fingerprint": "1518c4a7c9498075e90760e28e93edeec0cbabc99e504cad3399570f8a8fa467",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "両端の間に各段階が並ぶ",
           "gloss": "〜にわたる",
           "status": "verified"
@@ -451,7 +382,7 @@
         {
           "key": "mw/1/vi/15b/1",
           "fingerprint": "956d93fb8d24d4b4d0943b3c73e5223ad880f9ef076ca58f96a1df8fee31ed2d",
-          "core": "c6",
+          "core": "c1",
           "interpretation": "歯止めが利かず情報が広がる",
           "gloss": "飛び交う",
           "status": "verified"
@@ -459,7 +390,7 @@
         {
           "key": "mw/1/vt/1a/1",
           "fingerprint": "b867c3c61f6149599207c6d0c06cdeb2a22b9dc7802a7dd1c90b02ae3d3d928d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "馬に勢いよく足を運ばせる",
           "gloss": "走らせる",
           "status": "verified"
@@ -467,7 +398,7 @@
         {
           "key": "mw/1/vt/1b/1",
           "fingerprint": "2c9d1ab59e71d79a481d0e3c82a9351ef2c9cd2b63806727e4b2f97efa777e92",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "疲れ切るまで自分を動かす",
           "gloss": "へとへとになる",
           "status": "verified"
@@ -475,7 +406,7 @@
         {
           "key": "mw/1/vt/1c/1",
           "fingerprint": "b0972531f0585072dbdc5141d2aa74ed0de41d216e6ade4b8267253c08e086d8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "獲物の後を走って追い続ける",
           "gloss": "追い立てる",
           "status": "verified"
@@ -491,7 +422,7 @@
         {
           "key": "mw/1/vt/1e/1",
           "fingerprint": "341024704f7394e1ad27ea4737d0134019b44dcaef21351bb9a765a77274892e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "馬を競走に参加させる",
           "gloss": "出走させる",
           "status": "verified"
@@ -499,7 +430,7 @@
         {
           "key": "mw/1/vt/1f/1",
           "fingerprint": "64cb7b891f8aec7017008dc2a28b17b05508910df3ff78dbc71fa772b51a89e4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "候補を選挙戦に送り出す",
           "gloss": "擁立する",
           "status": "verified"
@@ -507,7 +438,7 @@
         {
           "key": "mw/1/vt/1g/1",
           "fingerprint": "73f012c77ffaf56d67a94641f76f57f1225fd5f59a914955490e358edb1e9b42",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "ボールを自ら持って走る",
           "gloss": "走って運ぶ",
           "status": "verified"
@@ -515,7 +446,7 @@
         {
           "key": "mw/1/vt/2a/1",
           "fingerprint": "7c700a1b459d3f7ea1fed467d73e69c4e2786b997f57ecba551424de271a7dc4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "群れを追って目的地へ進ませる",
           "gloss": "追っていく",
           "status": "verified"
@@ -523,15 +454,15 @@
         {
           "key": "mw/1/vt/2b/1",
           "fingerprint": "41cecd2927753b1040d8bf2fd0a5d9718b5671d80233fad473d212e552acd829",
-          "core": "c2",
-          "interpretation": "放せる家畜の数で土地の収容力を測る",
+          "core": "c1",
+          "interpretation": "動き回らせて飼える頭数を示す",
           "gloss": "放牧できる",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/2c/1",
           "fingerprint": "d2a22e9a780c5ee0bf7a54f6733bb51d96cfb598bcf25a535c5fa990b89615a2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "家畜を自由に動かして育てる",
           "gloss": "放牧する",
           "status": "verified"
@@ -579,7 +510,7 @@
         {
           "key": "mw/1/vt/4a/1",
           "fingerprint": "2a33d9a9d40dc5c447e789898ab3b2c9133bee3507e5b1e0d60317085662420c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一方から他方へ突き抜けさせる",
           "gloss": "通す",
           "status": "verified"
@@ -587,7 +518,7 @@
         {
           "key": "mw/1/vt/4b/1",
           "fingerprint": "310315d36be36f1d10355863b82cf7cf125ee9d21e0fc2e8dcff7c5a93f3b91d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "縫い目を一筋に連ねる",
           "gloss": "縫い進める",
           "status": "verified"
@@ -595,7 +526,7 @@
         {
           "key": "mw/1/vt/4c/1",
           "fingerprint": "e52d200aa8754bd6426723326b2bc8eed7169d87ff99e83a5fa54f64c7150d23",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "二点を結ぶように線を通す",
           "gloss": "引く",
           "status": "verified"
@@ -603,7 +534,7 @@
         {
           "key": "mw/1/vt/4d/1",
           "fingerprint": "b35bca8a178b24eebf29c1241ca0c55a1fa8453c2782cf6e133d2ee4267d6aaf",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "動いた先で硬い物に当てる",
           "gloss": "ぶつける",
           "status": "verified"
@@ -611,7 +542,7 @@
         {
           "key": "mw/1/vt/4e/1",
           "fingerprint": "d68dceeb9440aca43b22f1655760969a8ff39fe3471c1a4c94da87b82417f740",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "取り締まりを抜けて品物を運ぶ",
           "gloss": "密輸する",
           "status": "verified"
@@ -619,7 +550,7 @@
         {
           "key": "mw/1/vt/5/1",
           "fingerprint": "1d03671bea6288abc47a386a623d220fe97255f49ebc913bd43dacb33e48953d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "並びに沿って指先を動かす",
           "gloss": "滑らせる",
           "status": "verified"
@@ -627,7 +558,7 @@
         {
           "key": "mw/1/vt/6a(1)/1",
           "fingerprint": "8b124f32d97a867846c1836edb75ab394d66c04c8423d47612e01f61acee4052",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "船を進めて岸に乗せる",
           "gloss": "乗り上げさせる",
           "status": "verified"
@@ -643,15 +574,15 @@
         {
           "key": "mw/1/vt/6b(1)/1",
           "fingerprint": "6b97106dac99d893b58d367a63bd9c5bf17350ad66c20a7af4e2ee8f8569e36c",
-          "core": "c4",
-          "interpretation": "機械の動きを人が制御する",
+          "core": "c1",
+          "interpretation": "機械の一連の動きを進める",
           "gloss": "操作する",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/6b(2)/1",
           "fingerprint": "877d015a978ff7ad0c3985967b0b88ea18a08f7d9127c357755e7a0742e50742",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "一連の命令を処理させる",
           "gloss": "実行する",
           "status": "verified"
@@ -659,7 +590,7 @@
         {
           "key": "mw/1/vt/6c(1)/1",
           "fingerprint": "45b3bd0b13280312d6afbc6d0c07f57c29e30d9971df04feb19664cabf35a6f4",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "日々の業務を回していく",
           "gloss": "経営する",
           "status": "verified"
@@ -667,7 +598,7 @@
         {
           "key": "mw/1/vt/6c(2)/1",
           "fingerprint": "0f839a25f1fb4e5f5dbaf36ddb5e547259efe09391ef28bf7b9e01e7ab3ce028",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "手順に沿って検査を進める",
           "gloss": "実施する",
           "status": "verified"
@@ -675,7 +606,7 @@
         {
           "key": "mw/1/vt/7a/1",
           "fingerprint": "320c07cb836954bac4017de02551552af2ae7b8a3680806621682abf4760a46b",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "水路が液体を先へ運ぶ",
           "gloss": "流す",
           "status": "verified"
@@ -683,7 +614,7 @@
         {
           "key": "mw/1/vt/8a/1",
           "fingerprint": "82af3bcc7b17a6779a1a45e37bde8155ae984eddc47ea0de77852b1676fb10a0",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "表面を伝うよう水を注ぐ",
           "gloss": "水をかける",
           "status": "verified"
@@ -691,7 +622,7 @@
         {
           "key": "mw/1/vt/8b/1",
           "fingerprint": "1a964ad700925825a0bbf1a2e6da1b0d5438f62b37f885749ac246238a263912",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "蛇口から水を流し続ける",
           "gloss": "出しっぱなしにする",
           "status": "verified"
@@ -699,7 +630,7 @@
         {
           "key": "mw/1/vt/8b.also/1",
           "fingerprint": "7f0aeb270f369d82317362a1691532b4450bd07a5a93301e54a47a47618f2d83",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "湯を流し入れて浴槽を満たす",
           "gloss": "風呂を用意する",
           "status": "verified"
@@ -707,7 +638,7 @@
         {
           "key": "mw/1/vt/9b/1",
           "fingerprint": "e941deb238d06c5010fb77bb3dbcb0e3e26283cf12203fb14498276c5b2e18ca",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "データを処理の工程に通す",
           "gloss": "処理にかける",
           "status": "verified"
@@ -723,7 +654,7 @@
         {
           "key": "mw/1/vt/11/1",
           "fingerprint": "37a85558bba511546d8f5947d465b865f7ddeb82e62f31f62a4f6b5c3d4d5bc4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "筆先を動かして線を残す",
           "gloss": "引く",
           "status": "verified"
@@ -731,7 +662,7 @@
         {
           "key": "mw/1/vt/12a/1",
           "fingerprint": "ae8568c278e7f0e6b0c5333b9a105d217fabc36166bc13ceaaad8032b45a9d19",
-          "core": "c6",
+          "core": "c1",
           "interpretation": "upで請求額が積み上がる",
           "gloss": "費用をかさませる",
           "status": "verified"
@@ -739,7 +670,7 @@
         {
           "key": "mw/1/vt/12b/1",
           "fingerprint": "cb5305c705572d2ecc865d912e5c0604aa3f91a72262282dd4ca59c0c5401b19",
-          "core": "c6",
+          "core": "c1",
           "interpretation": "費用がその額まで行く",
           "gloss": "かかる",
           "status": "verified"
@@ -747,7 +678,7 @@
         {
           "key": "mw/1/vt/13a/1",
           "fingerprint": "b31bb552ded47a0b32d8d5c7b7825fa548937f7b025ec4e9479bc9cf26cbe4c2",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "機械を回して必要部数を出す",
           "gloss": "印刷する",
           "status": "verified"
@@ -755,7 +686,7 @@
         {
           "key": "mw/1/vt/13b(1)/1",
           "fingerprint": "7cc83eb4aae71a2d3c5971d49e03a8cd13b0dcc8fffcbc41830b58f6488d70d1",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "紙面に記事を出して世に送る",
           "gloss": "掲載する",
           "status": "verified"
@@ -763,7 +694,7 @@
         {
           "key": "mw/1/vt/13b(2)/1",
           "fingerprint": "2c01c87e397d73f1b3cbf1a5ee9a224833c2be9c5e34df0f3a727d85868e92fe",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "定期的に紙面に載り続ける",
           "gloss": "連載される",
           "status": "verified"
@@ -771,7 +702,7 @@
         {
           "key": "mw/1/vt/14c/1",
           "fingerprint": "239e953de370e3221144fb4b6ac0cb6a382fdae9814cba0a597ca3e421eb3126",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "連続記録を次の段階へ進める",
           "gloss": "伸ばす",
           "status": "verified"
@@ -779,7 +710,7 @@
         {
           "key": "mw/1/vt/16/1",
           "fingerprint": "5a982b6e1219bec76210ecf05cc1a384364c530dfacfd7b59c49fb6883d624a3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "試合の場から外へ追い出す",
           "gloss": "退場させる",
           "status": "verified"
@@ -860,14 +791,14 @@
           "key": "mw/2/noun/1h/1",
           "fingerprint": "5e0e6660ab9447e7e546daf2faec74be7cf695712f9c1c0e6ab148638659bc67",
           "core": "c1",
-          "interpretation": "当選を目指す一度の挑戦",
+          "interpretation": "当選を目指す競走への参加",
           "gloss": "立候補",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/2b/1",
           "fingerprint": "b0e131d815f460a26fff860bc2c43c2c7e3f836208e114a55c25852f566f4d67",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "樹液がまとまって流れ出ること",
           "gloss": "樹液の流出",
           "status": "verified"
@@ -891,7 +822,7 @@
         {
           "key": "mw/2/noun/4/1",
           "fingerprint": "cd201022b471ba10ebd9f320a3f4061152e7336bab7344930ee22abaff23aec2",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "同じ天候の日が連なること",
           "gloss": "ひと続き",
           "status": "verified"
@@ -899,7 +830,7 @@
         {
           "key": "mw/2/noun/4a/1",
           "fingerprint": "e70296fb3a1137bac28f26319c5d62fe529d8f3e22515e5461af3cbe2232055c",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "音階を素早くたどる一連の音",
           "gloss": "急速な音の連なり",
           "status": "verified"
@@ -907,7 +838,7 @@
         {
           "key": "mw/2/noun/4c/1",
           "fingerprint": "477c1cf672ba85b2bb8638454b8168b4446881f273652fd551093055094a6ab1",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "成功が途切れずに続く区間",
           "gloss": "連続成功",
           "status": "verified"
@@ -915,7 +846,7 @@
         {
           "key": "mw/2/noun/4d/1",
           "fingerprint": "f1d9e75f30de3b446bc9a8af41b0f63b8a01aa532e420f4555cfae5f24132f3f",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "同じ演目を上演し続ける期間",
           "gloss": "公演期間",
           "status": "verified"
@@ -923,7 +854,7 @@
         {
           "key": "mw/2/noun/4e/1",
           "fingerprint": "51b3ad9ff6fb9b3e8aec8e1d136d2db1c47e1fc3d3a05c51282071cd4da8e016",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "似た測定値が続けて出ること",
           "gloss": "連続",
           "status": "verified"
@@ -939,7 +870,7 @@
         {
           "key": "mw/2/noun/4g/1",
           "fingerprint": "f7abefda06f0e42170ad78c681c724045c2e5f4e711520ebb1a93b0dfdb36463",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "数字が順に途切れず並ぶ",
           "gloss": "連番",
           "status": "verified"
@@ -947,7 +878,7 @@
         {
           "key": "mw/2/noun/5/1",
           "fingerprint": "6611d9b14df0919342252227ed27011640fa9cbc8cf677387de2afb67a72b8a9",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "一度に続けて印刷した分",
           "gloss": "刷",
           "status": "verified"
@@ -956,7 +887,7 @@
           "key": "mw/2/noun/6/1",
           "fingerprint": "37447e82672947ccfd0d0ce3eb39f055d8b3e165a343318896c51480fe5de3f5",
           "core": "c1",
-          "interpretation": "普通の範囲に並ぶ同類のもの",
+          "interpretation": "普段から続いて見られる類い",
           "gloss": "ありふれた類い",
           "status": "verified"
         },
@@ -987,7 +918,7 @@
         {
           "key": "mw/2/noun/8a/1",
           "fingerprint": "a4b49f78d0f2aa57642658e6ae7f99fa8dede636f20512f1ee8689cd2acfd39d",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "機械が止まらず動いた期間",
           "gloss": "連続運転",
           "status": "verified"
@@ -995,7 +926,7 @@
         {
           "key": "mw/2/noun/8b/1",
           "fingerprint": "c82b79dfbda4a8b35fb3cd83ed5389243a7d97934eaf414ea7800049bedfb833",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "一連の処理を一度行うこと",
           "gloss": "１回の実行",
           "status": "verified"
@@ -1020,7 +951,7 @@
           "key": "mw/2/noun/9c(1)/1",
           "fingerprint": "a8b1442588ab8895d4e8d6c1afb0b9b72d27d253e161e8ab7b73e0d081f0e7ae",
           "core": "c1",
-          "interpretation": "羊を放して育てる広い土地",
+          "interpretation": "羊が動き回って草を食む土地",
           "gloss": "放牧地",
           "status": "verified"
         },
@@ -1028,7 +959,7 @@
           "key": "mw/2/noun/9c(2)/1",
           "fingerprint": "a0cae44c6546cda7359d99266cef361927f3141541257f227ffb3b1a6a7c519e",
           "core": "c1",
-          "interpretation": "牛の群れを放して飼う土地",
+          "interpretation": "牛の群れを自由に歩かせる土地",
           "gloss": "牧場",
           "status": "verified"
         },
@@ -1043,7 +974,7 @@
         {
           "key": "mw/2/noun/11a/1",
           "fingerprint": "d54bf65be470ff827f4f436a5b8755710fe4ce4ac89893d313fcadbb68f65f21",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "編み目が一筋にほどけた跡",
           "gloss": "伝線",
           "status": "verified"
@@ -1051,7 +982,7 @@
         {
           "key": "mw/2/noun/11b/1",
           "fingerprint": "6d5b18e26ee85d93fabcf13ec4403ac6ad7bbff5e8be196fbe703fd1479cbb5b",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "余分な塗料が流れた筋",
           "gloss": "垂れ跡",
           "status": "verified"
@@ -1059,7 +990,7 @@
         {
           "key": "mw/2/noun/12/1",
           "fingerprint": "9dcf2b453754011e994656784943ea15f2620e5b03d2f2657b18c6c4b08d7914",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "便が水のように出る状態",
           "gloss": "下痢",
           "status": "verified"
@@ -1067,7 +998,7 @@
         {
           "key": "mw/3/adjective/1a/1",
           "fingerprint": "6001f69d0e82991cf0cd94ae4ad8bdf730710676a9f80a29e9ee0b56855b4f37",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "熱で流れる状態になった",
           "gloss": "溶かした",
           "status": "verified"
@@ -1075,7 +1006,7 @@
         {
           "key": "mw/3/adjective/3/1",
           "fingerprint": "60a69d9e9d9e7cb9828bd05ef3f98db3b85c77d929fee3f2c68918a6df8f06aa",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "走らされて力を使い切った",
           "gloss": "疲れ果てた",
           "status": "verified"
@@ -1083,7 +1014,7 @@
         {
           "key": "extra/run out of",
           "fingerprint": "c497c2ad1754f8c8e3b20e8d04b987935cce84f507e6221b1b60b9bc60302a50",
-          "core": "c6",
+          "core": "c1",
           "interpretation": "使い続けて残りがなくなる",
           "gloss": "使い切る",
           "status": "verified"
@@ -1091,7 +1022,7 @@
         {
           "key": "extra/run out",
           "fingerprint": "81e8439f3eca24ea22fae9a6b73d4fc86790987bec08f61f61cf2a1671824d09",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "有効な期間が終点に達する",
           "gloss": "期限が切れる",
           "status": "verified"
@@ -1099,7 +1030,7 @@
         {
           "key": "extra/run low on",
           "fingerprint": "1276907ddeafb95e570cc40f80d4328da232ba76cd3a777f01a55f26c1b31922",
-          "core": "c6",
+          "core": "c1",
           "interpretation": "残りが少ない状態に近づく",
           "gloss": "残り少なくなる",
           "status": "verified"
@@ -1107,8 +1038,8 @@
         {
           "key": "extra/run short of",
           "fingerprint": "d4d3c2041221431267123be0c96977b1cb1fc6193a129ce856b80b267b39c448",
-          "core": "c6",
-          "interpretation": "必要な量に届かなくなる",
+          "core": "c1",
+          "interpretation": "使ううちに必要量を下回る",
           "gloss": "不足する",
           "status": "verified"
         },
@@ -1131,7 +1062,7 @@
         {
           "key": "extra/run into an amount",
           "fingerprint": "d76b28e77f82ffebf712238120031f653923ec5bb48744cfea219118faa7c7b5",
-          "core": "c6",
+          "core": "c1",
           "interpretation": "金額が大きな桁にまで達する",
           "gloss": "〜に達する",
           "status": "verified"
@@ -1147,7 +1078,7 @@
         {
           "key": "extra/run over",
           "fingerprint": "99fcbc0e195bf8541449174f5fb1315ac2f9be9b77e1f1da2b82a577e684dffe",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "車輪が物の上を通り過ぎる",
           "gloss": "ひく",
           "status": "verified"
@@ -1155,7 +1086,7 @@
         {
           "key": "extra/run over time",
           "fingerprint": "be49c572bf6dccd929b14e258997dbeb193f209f95550878a3d7485bbc57d5d5",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "予定の終点を越えて続く",
           "gloss": "長引く",
           "status": "verified"
@@ -1172,7 +1103,7 @@
           "key": "extra/run something by someone",
           "fingerprint": "f644533cd4222a4ce77fdd973b9f1b716aede47784fd813c19183665480f8f1d",
           "core": "c1",
-          "interpretation": "案を相手に聞かせ反応を確かめる",
+          "interpretation": "相手の前に案を通して反応を見る",
           "gloss": "意見を聞く",
           "status": "verified"
         },
@@ -1195,7 +1126,7 @@
         {
           "key": "extra/run down a battery",
           "fingerprint": "804efeab8915bcf972777c4b92f84cc042c673abb8af9126d01df27e5efe0056",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "使い続けて蓄えを減らす",
           "gloss": "消耗させる",
           "status": "verified"
@@ -1211,8 +1142,8 @@
         {
           "key": "extra/run on a power source",
           "fingerprint": "560fe835416a8f8b20b354fae8e08d4973d20fa1e22830cd98a8cd239f0ed957",
-          "core": "c4",
-          "interpretation": "onが動力の供給源を示す",
+          "core": "c1",
+          "interpretation": "onの後の動力で動き続ける",
           "gloss": "〜で動く",
           "status": "verified"
         },
@@ -1220,14 +1151,14 @@
           "key": "extra/run against",
           "fingerprint": "6beae7c3f9248db0b5179005f9521ca6e4c0965ec4ff809cfb62ba8fb925a6f1",
           "core": "c1",
-          "interpretation": "対立候補と議席を争う",
+          "interpretation": "相手と同じ議席を目指して競う",
           "gloss": "対抗して出馬する",
           "status": "verified"
         },
         {
           "key": "extra/run late",
           "fingerprint": "338727d91622dad7eb1223d6b476a581b78ae5160e83dd15171efbd0e3c7fb82",
-          "core": "c6",
+          "core": "c1",
           "interpretation": "予定より遅いペースで進む",
           "gloss": "遅れている",
           "status": "verified"
@@ -1235,15 +1166,15 @@
         {
           "key": "extra/run dry",
           "fingerprint": "5979c5a895d70d7e83a4d23ca65b5548a014a7d9c5dc0f9cce30dd49d4a7011e",
-          "core": "c6",
-          "interpretation": "水の供給が絶えて空になる",
+          "core": "c1",
+          "interpretation": "流れが細って水のない状態に至る",
           "gloss": "干上がる",
           "status": "verified"
         },
         {
           "key": "extra/run a fever",
           "fingerprint": "ad6d254ca29a342c6f206a6fccf83a77d343fe16f11070bed8780a9147b1f02c",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "体温が高い状態が続く",
           "gloss": "熱がある",
           "status": "verified"
@@ -1259,7 +1190,7 @@
         {
           "key": "extra/in the long run",
           "fingerprint": "0eb550041a6fed27eeb6fcf913cbfa7521f2433ad63629c60ca6da5ec9bcf452",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "長い時間の経過を見渡す",
           "gloss": "長い目で見ると",
           "status": "verified"
@@ -1267,7 +1198,7 @@
         {
           "key": "extra/in the short run",
           "fingerprint": "5b5f030210a451f434c9a6c4d3d802805a50d2eeaba5860ce44c5cb0a44600b7",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "目先の短い期間に限って見る",
           "gloss": "短期的には",
           "status": "verified"
@@ -1283,7 +1214,7 @@
         {
           "key": "extra/up and running",
           "fingerprint": "86d688eeb0df189ba4b0a88375e64b7941e647dcd0972ae44b5b41aedae0a40f",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "立ち上がって実際に動いている",
           "gloss": "稼働中で",
           "status": "verified"
@@ -1307,7 +1238,7 @@
         {
           "key": "extra/run the gamut",
           "fingerprint": "542617d1d022dc21b877255ee8e2a9467258d38fb1bce2a54f717c7747f2ad08",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "一方の端から他方の端まで及ぶ",
           "gloss": "全範囲にわたる",
           "status": "verified"
@@ -1315,7 +1246,7 @@
         {
           "key": "extra/run to as a preference",
           "fingerprint": "fa166674c0edfc78ee2ceeb81bb8c1d050c7e4888d21cdf6f22240837fb6015f",
-          "core": "c6",
+          "core": "c1",
           "interpretation": "好みが特定の方向に傾く",
           "gloss": "〜を好む",
           "status": "verified"

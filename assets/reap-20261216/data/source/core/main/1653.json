@@ -12,31 +12,17 @@
       "cores": [
         {
           "id": "c1",
-          "image": "じっくり浸る",
+          "image": "中までたっぷりしみ込む",
           "origin": {
             "parts": [
               {
                 "form": "古英語 socian",
-                "meaning": "液に浸かる"
+                "meaning": "液に浸かる、浸る"
               }
             ],
             "meaning": "液体の中に浸る"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "お金にまつわる俗語",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 socian",
-                "meaning": "浸る"
-              }
-            ],
-            "meaning": "液体に浸る"
-          },
-          "bridge": "代金を取りすぎる動詞と、in soak「質入れ中」という決まった表現がある。"
+          "bridge": "水に浸せば中まで吸い込む。金銭の俗語では過大な代金を取ること、「in soak」では質入れ中を表す。"
         }
       ],
       "examples": [
@@ -115,8 +101,8 @@
         {
           "key": "mw/1/vt/5/1",
           "fingerprint": "df73ee6086006c2987d341cc68388eb6014533d4275d1121c46beeaf6543c451",
-          "core": "c2",
-          "interpretation": "代金として過大な額を払わせる",
+          "core": "c1",
+          "interpretation": "相手の金を吸い取るように取りすぎる",
           "gloss": "ぼったくる",
           "status": "verified"
         },
@@ -147,8 +133,8 @@
         {
           "key": "mw/2/noun/3/1",
           "fingerprint": "5c00d5ddf09b296ff1dececd65904ac3c4b949c39a3fd09adaab013869de6c0b",
-          "core": "c2",
-          "interpretation": "inと組んで品物を質屋に預けた状態",
+          "core": "c1",
+          "interpretation": "inと組み質屋に預けたままを指す慣用句",
           "gloss": "質に入っている",
           "status": "verified"
         },
@@ -182,31 +168,17 @@
       "cores": [
         {
           "id": "c1",
-          "image": "さっと中に入れる",
+          "image": "すっと下に沈む",
           "origin": {
             "parts": [
               {
                 "form": "古英語 dyppan",
-                "meaning": "水に沈める"
+                "meaning": "水に沈める、水に浸す"
               }
             ],
             "meaning": "一時的に水に浸す"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "下へ傾く",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 dyppan",
-                "meaning": "水に浸す"
-              }
-            ],
-            "meaning": "水に沈める"
-          },
-          "bridge": "液に入るときの下向きの動きに注目。"
+          "bridge": "水面より下に入れる動き。手を差し入れるときも、高さや値が一時下がるときもある。"
         },
         {
           "id": "c3",
@@ -224,7 +196,7 @@
         },
         {
           "id": "c4",
-          "image": "資格を示す証書",
+          "image": "資格証書の略記",
           "origin": {
             "parts": [
               {
@@ -281,15 +253,15 @@
         {
           "key": "mw/1/vt/3b/1",
           "fingerprint": "39d20911e40f2c2941d84f3f1d59853400944431d1ba5747a25905a1ec10cc0e",
-          "core": "c2",
-          "interpretation": "財産が借金の担保に入っている",
+          "core": "c1",
+          "interpretation": "財産が借金の重荷を負って沈む",
           "gloss": "抵当に入っている",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/4a/1",
           "fingerprint": "4942272d0629c6f12b5e97d5b19b51bb99407bf3849313b43718574e4f54ee2e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "頭の位置を少し低くする",
           "gloss": "軽く頭を下げる",
           "status": "verified"
@@ -297,7 +269,7 @@
         {
           "key": "mw/1/vt/4b/1",
           "fingerprint": "d37bea6f81a86bf9b49bc5df14395b627138fdb8053adeaaa89c236992e6087e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "光の向きを路面へ下げる",
           "gloss": "下向きにする",
           "status": "verified"
@@ -321,7 +293,7 @@
         {
           "key": "mw/1/vi/2a/1",
           "fingerprint": "af0a6bad68618ac77e29c6aebde123845fbd113d6c9cdcfd1116e2079f9c6638",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "見える高さより下へ移る",
           "gloss": "沈む",
           "status": "verified"
@@ -329,7 +301,7 @@
         {
           "key": "mw/1/vi/2b/1",
           "fingerprint": "cbcefb1440701b1749c9f2eb650f83ac312e92630b7d4b703f0e937b55ce0d79",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "いったん低い位置へ移る",
           "gloss": "高度を下げる",
           "status": "verified"
@@ -337,7 +309,7 @@
         {
           "key": "mw/1/vi/2c/1",
           "fingerprint": "2d44abd627c428a454110219b433e5b522b890df303bf55db76fa0a45dc1d056",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "数字が一時的に下を向く",
           "gloss": "小幅に落ちる",
           "status": "verified"
@@ -345,7 +317,7 @@
         {
           "key": "mw/1/vi/2d/1",
           "fingerprint": "673f21f39f414ac3f010277eecf55aad602cbf8b1f805f609eb5c324d0f4c187",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "膝を曲げ体の位置を下げる",
           "gloss": "腰を落とす",
           "status": "verified"
@@ -362,14 +334,14 @@
           "key": "mw/1/vi/4/1",
           "fingerprint": "5f5424c7e8cd23983bea6dc36168f34ff7b563a875522d6032295f2e11c83eec",
           "core": "c1",
-          "interpretation": "本の一部分だけに触れる",
+          "interpretation": "本に少しだけ入り込んで読む",
           "gloss": "拾い読みする",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/5/1",
           "fingerprint": "c249d113509abd990ad5075887bbb63f96de11026b0d4b48427bfd873ce8e0a4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "先へ行くほど低くなる",
           "gloss": "下る",
           "status": "verified"
@@ -409,7 +381,7 @@
         {
           "key": "mw/2/noun/2a/1",
           "fingerprint": "b14c9ff3fd438570b8af1aca981c8e0f2fe0da8539b28d1e63a49f1577496013",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "片側が低くなっている度合い",
           "gloss": "傾斜",
           "status": "verified"
@@ -417,7 +389,7 @@
         {
           "key": "mw/2/noun/2b/1",
           "fingerprint": "adf34ada7ac67d6d6516585a04eba1fe8bf54ef43192064334bfc5cd8c25357a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "数値が直前より下がること",
           "gloss": "低下",
           "status": "verified"
@@ -425,7 +397,7 @@
         {
           "key": "mw/2/noun/2c/1",
           "fingerprint": "ffe0ccb282ce0cecc277ae93809698ee54e79496037a1e78a3b2d8f977a77fb6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "水平面から下へ傾く角度",
           "gloss": "傾斜角",
           "status": "verified"
@@ -433,7 +405,7 @@
         {
           "key": "mw/2/noun/4/1",
           "fingerprint": "e5c65808c9811a3746c81f37306660d38d1c7dd2f68a04b515d8399d00744f3e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "周囲より低くなった部分",
           "gloss": "くぼみ",
           "status": "verified"

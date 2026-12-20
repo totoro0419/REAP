@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "目に映る色",
+          "image": "見分ける手掛かりになる色",
           "origin": {
             "parts": [
               {
@@ -22,49 +22,7 @@
             ],
             "meaning": "色・外見"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "所属を示す旗印",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 color",
-                "meaning": "色・外見"
-              }
-            ],
-            "meaning": "色・外見"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "独特の味わい",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 color",
-                "meaning": "色・外見"
-              }
-            ],
-            "meaning": "色・外見"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c4",
-          "image": "外からの見え方",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 color",
-                "meaning": "色・外見"
-              }
-            ],
-            "meaning": "色・外見"
-          },
-          "bridge": ""
+          "bridge": "目に映る色は、所属を示す印にも、そのものらしい印象にもなる。上から色をつければ見え方も変わる。"
         }
       ],
       "examples": [
@@ -159,15 +117,15 @@
         {
           "key": "mw/1/noun/6a/1",
           "fingerprint": "0f2d5c5eb39ab9c4f52d661c4b7586d2cd05b482b1ad50abd0274c08a45efc7d",
-          "core": "c2",
-          "interpretation": "国を示して船に掲げる旗",
+          "core": "c1",
+          "interpretation": "旗の色や模様で船の国籍を示す",
           "gloss": "国旗",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/6b/1",
           "fingerprint": "ba07cac6197d6f360292cd83e552d96bca4adf6ea112dcd7402af06a4e8a30ba",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "応援する集団を示す配色",
           "gloss": "チームカラー",
           "status": "verified"
@@ -175,23 +133,23 @@
         {
           "key": "mw/1/noun/7a/1",
           "fingerprint": "43d011f24de8bb709968fd59d3a1a701d9242b385c879522b247595024e14b64",
-          "core": "c2",
-          "interpretation": "隠していた本当の姿を見せる",
+          "core": "c1",
+          "interpretation": "隠していた本当の色を見せる",
           "gloss": "本性",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/7b/1",
           "fingerprint": "780607b27ecdc9eab59a1945254a4567df127b925d51303b9da69bb923532d27",
-          "core": "c2",
-          "interpretation": "立場を公然と示して貫く",
+          "core": "c1",
+          "interpretation": "自分の旗の色を隠さず掲げる",
           "gloss": "旗幟を鮮明にする",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/8a/1",
           "fingerprint": "245dfe276da3ef26d4613cd96fe9711ba3cf77dcdd73a877144abd61f9d231f9",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "言葉遣いが文章に与える個性",
           "gloss": "特色",
           "status": "verified"
@@ -199,7 +157,7 @@
         {
           "key": "mw/1/noun/8b/1",
           "fingerprint": "fcbf3ba9b20a114d64f3eb3db0c149a08c0ea4e9c49b34a453e32779071c151e",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "土地ならではの雰囲気",
           "gloss": "地方色",
           "status": "verified"
@@ -207,7 +165,7 @@
         {
           "key": "mw/1/noun/9/1",
           "fingerprint": "44cc13bfa49216e9942096135b3617e41414cb6b8162bf71a0c28ea69e81f8d8",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "単調さを破る楽しさ",
           "gloss": "彩り",
           "status": "verified"
@@ -215,15 +173,15 @@
         {
           "key": "mw/1/noun/10/1",
           "fingerprint": "c7fa5521d1e76c7e5022e7edd41c7541eb792d008a1fc7baaedb11cc379ec759",
-          "core": "c3",
-          "interpretation": "実況に深みを加える専門的な話",
+          "core": "c1",
+          "interpretation": "実況に彩りを添える専門的な話",
           "gloss": "解説",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/11a/1",
           "fingerprint": "43bdd1e4fd0efe9170c7deb7dd4306d3bf39d326f7d5350e054d4ff22a34e6b2",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "本物のように見える要素",
           "gloss": "真実味",
           "status": "verified"
@@ -231,7 +189,7 @@
         {
           "key": "mw/1/noun/11b/1",
           "fingerprint": "5f8d2da8b3c58a0240fc12a045445ba65b1802059d1cbdf364586d263559a77e",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "権限があるように装う",
           "gloss": "〜をかたって",
           "status": "verified"
@@ -239,7 +197,7 @@
         {
           "key": "mw/1/noun/11c/1",
           "fingerprint": "06599230640ae84a0d8d02a8ad66b0180cdcd948cd74c76843348e0906f7b719",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "本心を別の外見で隠す",
           "gloss": "〜を装って",
           "status": "verified"
@@ -247,7 +205,7 @@
         {
           "key": "mw/1/noun/11d/1",
           "fingerprint": "a978c0579e209bd53dbf21f53f7cb00cef3b000f5b1826f47a645586a18d1587",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "もっともらしさを増す",
           "gloss": "信憑性を与える",
           "status": "verified"
@@ -255,7 +213,7 @@
         {
           "key": "mw/1/noun/12b/1",
           "fingerprint": "30e65466fa062d35fff14b18140ba2ecb14b842b5f09b6909fb9451b04b7f24d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "軍旗の下へ呼び集める",
           "gloss": "召集する",
           "status": "verified"
@@ -263,7 +221,7 @@
         {
           "key": "mw/1/noun/13/1",
           "fingerprint": "6219dfd604a58c1f192da4cf47e499b739c3358bcbe05022a9608f4ab20c57cb",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "楽器ごとの響きの違い",
           "gloss": "音色",
           "status": "verified"
@@ -287,15 +245,15 @@
         {
           "key": "mw/2/vt/2a/1",
           "fingerprint": "29ccda8a9daa614e583e0af0de486b29b406564f39650a2af843cc120a1cf963",
-          "core": "c4",
-          "interpretation": "過去の経験が見方に作用する",
+          "core": "c1",
+          "interpretation": "過去の経験が見方を染める",
           "gloss": "影響する",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/2b/1",
           "fingerprint": "35071dc11e1c819be3e040f8aba66179b55a9de71910ff6c40f000ba0d35b378",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "自分に有利な色をつける",
           "gloss": "脚色する",
           "status": "verified"
@@ -303,7 +261,7 @@
         {
           "key": "mw/2/vt/2c/1",
           "fingerprint": "d7822676bf24fa6755cfba8f0ae0436657c9ab065d3b93c58bb50cea7301933a",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "別の動機によるものに見せる",
           "gloss": "見せかける",
           "status": "verified"
@@ -311,8 +269,8 @@
         {
           "key": "mw/2/vt/3/1",
           "fingerprint": "728dfab68b919701d2624b65e44d321720e8e4e6483cb0b6b413087dad7b1358",
-          "core": "c4",
-          "interpretation": "自分をその気持ちになった人と見てよい",
+          "core": "c1",
+          "interpretation": "感心した人として私を描いてよい",
           "gloss": "これは感心した",
           "status": "verified"
         },
@@ -351,7 +309,7 @@
         {
           "key": "extra/with flying colors",
           "fingerprint": "a2896e03d5262d7b9ce75e923c95c92d8306851581a8a2f74a4e558bf9563b2c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "旗を掲げるような見事な成功",
           "gloss": "見事に",
           "status": "verified"
@@ -369,35 +327,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "伸びて届く",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 rǣcan",
-                "meaning": "外に伸ばす・届く"
-              }
-            ],
-            "meaning": "外に伸ばす・届く"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "行き着く",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 rǣcan",
-                "meaning": "外に伸ばす・届く"
-              }
-            ],
-            "meaning": "外に伸ばす・届く"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "届く範囲",
+          "image": "先まで伸びて届く",
           "origin": {
             "parts": [
               {
@@ -447,15 +377,15 @@
           "key": "mw/1/vt/2c(1)/1",
           "fingerprint": "3c0a447251a784e12817c584d28c67818f19519e3f232b58735b0fb4f4e02bb3",
           "core": "c1",
-          "interpretation": "布の端が床に触れる",
+          "interpretation": "布の端が床まで伸びる",
           "gloss": "届く",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/2c(2)/1",
           "fingerprint": "086a107635b0529f421a61f2354a0fa490b757e804976fcb35bda6962430413b",
-          "core": "c2",
-          "interpretation": "移動の末に目的地に着く",
+          "core": "c1",
+          "interpretation": "移動を重ねて目的地まで届く",
           "gloss": "到着する",
           "status": "verified"
         },
@@ -526,7 +456,7 @@
         {
           "key": "mw/2/noun/1/1",
           "fingerprint": "5ceb8632966db31adb7761f87fcf4d9e775e18c9b4201b7ba6d30c41620f6684",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "視界に広がる水面の一帯",
           "gloss": "広がり",
           "status": "verified"
@@ -534,7 +464,7 @@
         {
           "key": "mw/2/noun/1.especially/1",
           "fingerprint": "11f8143bdc2e9efaaea432283bc416ade9135f0f88718b846ef1cfebdc6f39ec",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "川が同じ向きに延びる区間",
           "gloss": "直線区間",
           "status": "verified"
@@ -550,15 +480,15 @@
         {
           "key": "mw/2/noun/2a(2)/1",
           "fingerprint": "2d259fc5829a58609e7a1b0bb1abf22ee06f117dd0f80f0838fcec7bd1246766",
-          "core": "c3",
-          "interpretation": "道のりを区切った一部分",
+          "core": "c1",
+          "interpretation": "ひと続きに進める道のり",
           "gloss": "行程",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/2b(1)/1",
           "fingerprint": "bb4f8b282a14048c591a2fb194867c317ef97d32e2d5a52e589453203b97ea90",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "手を伸ばせる距離の外",
           "gloss": "手の届く範囲",
           "status": "verified"
@@ -566,7 +496,7 @@
         {
           "key": "mw/2/noun/2b(2)/1",
           "fingerprint": "88c17b768868b468261af26790e3d60124f7a237e00b9044cb09dec632d49fef",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "腕を伸ばして届く距離",
           "gloss": "リーチ",
           "status": "verified"
@@ -574,7 +504,7 @@
         {
           "key": "mw/2/noun/2c/1",
           "fingerprint": "862088cf9078e7c092d6914b0b3dd08d3bc1e421da4f7aef6a993f987b612698",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "理解が及ぶ限界を超える",
           "gloss": "理解の範囲",
           "status": "verified"
@@ -582,8 +512,8 @@
         {
           "key": "mw/2/noun/5/1",
           "fingerprint": "4d19abacbf351239cce9ce4f7add04cc5768b8342717667567cc0b50441cfacb",
-          "core": "c3",
-          "interpretation": "組織の階層の高い所",
+          "core": "c1",
+          "interpretation": "上へ延びる組織の高い部分",
           "gloss": "上層部",
           "status": "verified"
         },
@@ -599,30 +529,30 @@
           "key": "extra/reach out to",
           "fingerprint": "70017e8ccdfdf466eb7dd8e29390877ae57ae9c3a2342920f3fc93a72dd2ed6b",
           "core": "c1",
-          "interpretation": "人とのつながりを求めて動く",
+          "interpretation": "相手に手を伸ばすように働きかける",
           "gloss": "連絡を取る",
           "status": "verified"
         },
         {
           "key": "extra/reach an agreement",
           "fingerprint": "3a243b6417c8e5a59c8fbbad19abbf562db2061eda48d2d0fbf8971b8fdcf404",
-          "core": "c2",
-          "interpretation": "交渉の末に意見が一致する",
+          "core": "c1",
+          "interpretation": "交渉を進めて一致点に届く",
           "gloss": "合意に達する",
           "status": "verified"
         },
         {
           "key": "extra/reach a conclusion",
           "fingerprint": "2f4743991631ffc5c588ba8233c798cc71e74f4d22a335f441c8da6702504353",
-          "core": "c2",
-          "interpretation": "考えた末に答えを出す",
+          "core": "c1",
+          "interpretation": "考えを進めて答えに行き着く",
           "gloss": "結論に至る",
           "status": "verified"
         },
         {
           "key": "extra/reach the age of",
           "fingerprint": "9066a54e2912c6e2bf90e08f647664df32a8b19994fd9bed40059f651df1e500",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "時間を経て年齢の節目に着く",
           "gloss": "〜歳になる",
           "status": "verified"
@@ -630,7 +560,7 @@
         {
           "key": "extra/within reach",
           "fingerprint": "6be9b9d31489d06ddd7807d4c137fe31e3bed700cf7d75b3c42436bfd1c7273e",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "努力が届き得る位置にある",
           "gloss": "手が届く",
           "status": "verified"
@@ -638,7 +568,7 @@
         {
           "key": "extra/out of reach of",
           "fingerprint": "853d2b9c40993bd087539f4c6a5edc8b0fbd7bdfa0b4b859fb4db3d9a32aaf63",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "手を伸ばしても触れない所",
           "gloss": "手の届かない所",
           "status": "verified"
@@ -646,8 +576,8 @@
         {
           "key": "extra/the lower reaches of",
           "fingerprint": "3f20a7521f364ee7cb0a4cc7e4b5af7871360e12123b1674144b11b87ea35eca",
-          "core": "c3",
-          "interpretation": "河口に近い方の一帯",
+          "core": "c1",
+          "interpretation": "河口に向かって延びる区間",
           "gloss": "下流域",
           "status": "verified"
         }

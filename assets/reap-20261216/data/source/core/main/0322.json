@@ -715,7 +715,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "身にまとっている",
+          "image": "身に触れたまま使い続ける",
           "origin": {
             "parts": [
               {
@@ -725,21 +725,7 @@
             ],
             "meaning": "体を覆い、身に帯びる"
           },
-          "bridge": "表情も外に見える装いと捉える。"
-        },
-        {
-          "id": "c2",
-          "image": "使い続けて少しずつ変わる",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 werian",
-                "meaning": "身に着ける"
-              }
-            ],
-            "meaning": "衣類を身に着けて使う"
-          },
-          "bridge": "何度も着ると布が薄くなるような変化。"
+          "bridge": "身に帯びるのが装い。着続けた布が薄くなるように、接触や負担が続くと少しずつ消耗する。"
         }
       ],
       "examples": [
@@ -794,7 +780,7 @@
         {
           "key": "mw/1/vt/4a/1",
           "fingerprint": "9be40412706dd9f88100f4197917ce114e86336675d73475b63f8287f37edce4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "繰り返す摩擦で表面を削る",
           "gloss": "すり減らす",
           "status": "verified"
@@ -802,7 +788,7 @@
         {
           "key": "mw/1/vt/4b/1",
           "fingerprint": "46c0e832007457c3fb919333f02f5807a2294e05d3120bd8920ba796cacb1dc1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "何度も打ち寄せて削り取る",
           "gloss": "侵食する",
           "status": "verified"
@@ -810,7 +796,7 @@
         {
           "key": "mw/1/vt/5/1",
           "fingerprint": "c56baa66898be879ca74df361a15ed22e85676cf68e43b8b5934d9d6dc2f0539",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "繰り返し踏んで地面に跡を刻む",
           "gloss": "踏み固めて作る",
           "status": "verified"
@@ -818,7 +804,7 @@
         {
           "key": "mw/1/vt/6/1",
           "fingerprint": "d161accc6f1bb92d4a4111c308b86852551c06bfa788238cd80dd716728cfc7e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "刺激が続いて力を使い果たさせる",
           "gloss": "疲れ果てさせる",
           "status": "verified"
@@ -842,7 +828,7 @@
         {
           "key": "mw/1/vi/1a/1",
           "fingerprint": "198eb89960a7a600de35cf0e8e39acbc81a3cde93f778d35976720b1dd86266c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "使い続けても傷みにくい",
           "gloss": "長持ちする",
           "status": "verified"
@@ -850,7 +836,7 @@
         {
           "key": "mw/1/vi/1b/1",
           "fingerprint": "91e2a041c8ed14daded37a3bf9c181137c568d275050c617e47e7fd54ec84483",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "時がたっても面白さを保つ",
           "gloss": "長く通用する",
           "status": "verified"
@@ -858,7 +844,7 @@
         {
           "key": "mw/1/vi/2a/1",
           "fingerprint": "451854b2964332e8b9b3aef98b765b0a109e3d74e5743d56f6cf48d6c5549393",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "繰り返し踏まれて繊維が傷む",
           "gloss": "すり切れる",
           "status": "verified"
@@ -866,15 +852,15 @@
         {
           "key": "mw/1/vi/2b/1",
           "fingerprint": "eb7979d00a8e524fd74bce82a315c73aa72156f90ddf1acd3979a6a3fb4341b3",
-          "core": "c2",
-          "interpretation": "時とともに効き目が消える",
+          "core": "c1",
+          "interpretation": "効き目がしだいにすり減る",
           "gloss": "薄れる",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/2c/1",
           "fingerprint": "1b7b1f1ddd12329f2c6102776802f0da22f0f8f88d1857dee58e34c57d85c434",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "踏まれ続けて凹凸が消えた",
           "gloss": "すり減って滑らかになる",
           "status": "verified"
@@ -906,7 +892,7 @@
         {
           "key": "mw/2/noun/3/1",
           "fingerprint": "9d7ccdf3680068a00de32fa658746094e87ffe0fe3eb9de73fa8473050e8a33a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "傷んで使えなくなるまでの長さ",
           "gloss": "使える期間",
           "status": "verified"
@@ -914,7 +900,7 @@
         {
           "key": "mw/2/noun/4/1",
           "fingerprint": "80c88759641eceb2ca30c5c8df3ba4dc254cd8d26a0657f9835f1ba5b131e1b3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "使った跡が表面に残る",
           "gloss": "摩耗",
           "status": "verified"
@@ -922,7 +908,7 @@
         {
           "key": "extra/wear out",
           "fingerprint": "671829ae30bbc3c048a7c2f0d97ab07bffed53074375ddd4b3258ee8cee49604",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "使えなくなるまで履き続ける",
           "gloss": "履きつぶす",
           "status": "verified"
@@ -930,15 +916,15 @@
         {
           "key": "extra/wear on",
           "fingerprint": "80ffdee1c7e8ac0b2046e1f4de5e58258da0245b0073b4ae5a41368104fa21f5",
-          "core": "c2",
-          "interpretation": "時間が少しずつ進んでいく",
+          "core": "c1",
+          "interpretation": "残る時間が少しずつ減っていく",
           "gloss": "次第に更ける",
           "status": "verified"
         },
         {
           "key": "extra/wear and tear",
           "fingerprint": "1e8908e091ef6f7f6625eb0c81f1ef39a1ad5e8a5015b0db0e6aa1be8087cd8c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "使ううちに自然に生じる傷み",
           "gloss": "使用に伴う損耗",
           "status": "verified"

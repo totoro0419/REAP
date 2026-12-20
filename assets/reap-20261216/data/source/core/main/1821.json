@@ -102,45 +102,17 @@
       "cores": [
         {
           "id": "c1",
-          "image": "汚れて不快な",
+          "image": "汚れで本来の良さを損なう",
           "origin": {
             "parts": [
               {
                 "form": "古英語 ful",
-                "meaning": "腐った、不潔な"
+                "meaning": "腐った、不潔な、汚れた、卑劣な"
               }
             ],
             "meaning": "腐った、汚れた"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "進行を妨げる",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 ful",
-                "meaning": "不潔な"
-              }
-            ],
-            "meaning": "汚れている"
-          },
-          "bridge": "汚れがつくと動きが悪くなるように、物が絡んだり進むのを遮ったりする。"
-        },
-        {
-          "id": "c3",
-          "image": "フェアな範囲を外れる",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 ful",
-                "meaning": "汚れた、卑劣な"
-              }
-            ],
-            "meaning": "汚れた、不正な"
-          },
-          "bridge": "競技では規則に反する行為や、有効な区域を外れた打球に使う。"
+          "bridge": "汚れがつけば動きが鈍る。行為が汚ければ不正になる。競技ではフェアな範囲の外も指す。"
         }
       ],
       "examples": [
@@ -180,7 +152,7 @@
           "key": "mw/1/adjective/3b/1",
           "fingerprint": "7c741312e6e627371a601291a6a8ceb0a38259444de7ec6d8552494708665a08",
           "core": "c1",
-          "interpretation": "不快な気持ちでいっぱいの",
+          "interpretation": "心が晴れず不快さが募る",
           "gloss": "ひどく不機嫌な",
           "status": "verified"
         },
@@ -195,7 +167,7 @@
         {
           "key": "mw/1/adjective/5a/1",
           "fingerprint": "dee124b0085e30286ab386cb83a03fb7ad47f0f57b6f7a90e8ac527493be3309",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "海が荒れて出航を妨げる",
           "gloss": "荒れた",
           "status": "verified"
@@ -203,7 +175,7 @@
         {
           "key": "mw/1/adjective/5b/1",
           "fingerprint": "2e7c4c1aa7f0e6f1f6676dea775ba6a7f7a8e6cd8c146041fe4a59678d10019a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "船の進みたい向きに逆らう",
           "gloss": "逆向きの",
           "status": "verified"
@@ -211,15 +183,15 @@
         {
           "key": "mw/1/adjective/6a/1",
           "fingerprint": "6b39b103180b9b9d5f9d617f1f08fdd9294fc32e003a1d20c6c22680fa8be943",
-          "core": "c3",
-          "interpretation": "公正さを欠くやり方の",
+          "core": "c1",
+          "interpretation": "やり方が汚く公正さを欠く",
           "gloss": "卑怯な",
           "status": "verified"
         },
         {
           "key": "mw/1/adjective/6b/1",
           "fingerprint": "c7c24dffd022efd79da5122a70f4d760c7e88ce8077a0328c75fa1bd0bc9706c",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "競技で許された範囲を外れた",
           "gloss": "反則の",
           "status": "verified"
@@ -227,7 +199,7 @@
         {
           "key": "mw/1/adjective/7/1",
           "fingerprint": "2a3e0e6635c99b0958254d406a884afa947561184ee088863f28947613d61400",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "有効な打球の区域から外れた",
           "gloss": "ファウルの",
           "status": "verified"
@@ -243,7 +215,7 @@
         {
           "key": "mw/1/adjective/10/1",
           "fingerprint": "d25a373c0fc81198fed723563e2b7a42c4dd513cedc785a5f12e3bec1d67c44b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "付着物が船の進みを鈍らせる",
           "gloss": "～がこびりついた",
           "status": "verified"
@@ -251,7 +223,7 @@
         {
           "key": "mw/1/adjective/11/1",
           "fingerprint": "cb20c857525afe67d3dea4e9eebdf5652bccba9e23aabf6a26604f902670b607",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "絡んで回転を妨げる",
           "gloss": "～に絡まった",
           "status": "verified"
@@ -259,15 +231,15 @@
         {
           "key": "mw/2/noun/1a/1",
           "fingerprint": "6f0fa8872f80ec972c5b1d2bb524285512bc0b202be2fb811595e02763e1bcbd",
-          "core": "c3",
-          "interpretation": "競技の決まりを破る行為",
+          "core": "c1",
+          "interpretation": "フェアな競技を損なう行為",
           "gloss": "反則",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/1b/1",
           "fingerprint": "061a947de641789f03989db229335c5c035ca929ad3b01e760e5881f33f85799",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "相手の反則によって得たシュート",
           "gloss": "フリースロー",
           "status": "verified"
@@ -275,7 +247,7 @@
         {
           "key": "mw/2/noun/2/1",
           "fingerprint": "e8d0ed861f58e610d25da88cdbfa69e1f8c476b059b8b9d6e1c9ae59d0827975",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "有効な区域の外へ飛ぶ打球",
           "gloss": "ファウルボール",
           "status": "verified"
@@ -283,7 +255,7 @@
         {
           "key": "mw/2/noun/3/1",
           "fingerprint": "c59bdf59d381191c4cf1def370d168dcca948f91fcdb9c5b498cf01a4a3f2cd6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "互いの動きを妨げるもつれ",
           "gloss": "絡まり",
           "status": "verified"
@@ -299,7 +271,7 @@
         {
           "key": "mw/3/vt/1b/1",
           "fingerprint": "8fc1c8464bddbd529bb7b1c6ff173b8a85d0dfcfb2b846581cff3599f15697e1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "絡みついて動きを止める",
           "gloss": "絡みつく",
           "status": "verified"
@@ -315,7 +287,7 @@
         {
           "key": "mw/3/vt/1d/1",
           "fingerprint": "77746a314c41b3cd654830c3edf4cbf5302dd08cdddc60a6907f150f2dfe0239",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "進路に入り込んで通れなくする",
           "gloss": "ふさぐ",
           "status": "verified"
@@ -331,7 +303,7 @@
         {
           "key": "mw/3/vt/3/1",
           "fingerprint": "0972e376bf3f60baee150688caaf6d96d03dcf752d1a4cc788d6067aea9f9d76",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "相手に規則違反の行為をする",
           "gloss": "反則を犯す",
           "status": "verified"
@@ -339,7 +311,7 @@
         {
           "key": "mw/3/vt/4/1",
           "fingerprint": "884947e4cab4a64becf556a6795f4a03572c73f0d9a0392e6c71d55180b1b966",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "打球を許された範囲の外に飛ばす",
           "gloss": "ファウルを打つ",
           "status": "verified"
@@ -347,7 +319,7 @@
         {
           "key": "mw/3/vi/1/1",
           "fingerprint": "841e1fa255edb2a039614b3a5968a4188ca425db5bd85c6b0a12a953a0b56301",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "守備で許される限度を超える",
           "gloss": "反則をする",
           "status": "verified"
@@ -355,7 +327,7 @@
         {
           "key": "mw/3/vi/2/1",
           "fingerprint": "cab8d992b50c38885066e8e4acb71c156dbf3d18d7a49f9511d0925815185c5e",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "区域外の打球を捕られて打席を終える",
           "gloss": "ファウル飛球でアウトになる",
           "status": "verified"
@@ -371,7 +343,7 @@
         {
           "key": "mw/3/vi/3b/1",
           "fingerprint": "b65fc09c64295b2fd3b596f79117eecca4e35304d701f5a4f27a8d2be2a5f417",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "付着物がたまり流れが止まる",
           "gloss": "詰まる",
           "status": "verified"
@@ -379,7 +351,7 @@
         {
           "key": "mw/3/vi/3c/1",
           "fingerprint": "0a0038348ca23bb81329a6edad851facee79c5c884c9564a32d5c570c70d9e0e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "互いに引っかかり動けなくなる",
           "gloss": "絡まる",
           "status": "verified"
@@ -387,7 +359,7 @@
         {
           "key": "mw/4/adverb/—/1",
           "fingerprint": "c0da66afa3c2f239efbddc330ae64de023c43e874103b36244bb23fb844110ae",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "有効な区域を外れる向きに",
           "gloss": "ファウルに",
           "status": "verified"
@@ -395,7 +367,7 @@
         {
           "key": "extra/cry foul",
           "fingerprint": "1efc7044db69e6c48994b08dc12ca2829f1cfc702148b0201639cf00d5d075c9",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "公正さが破られたと声を上げる",
           "gloss": "不公平だと抗議する",
           "status": "verified"
@@ -403,7 +375,7 @@
         {
           "key": "extra/fall foul of",
           "fingerprint": "9b49008e2607d67ed2e606197f98ed967f47a3a42c69cdf2c4b545e9f03a2574",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "定められた規則とぶつかる",
           "gloss": "規則に触れる",
           "status": "verified"
@@ -411,7 +383,7 @@
         {
           "key": "extra/foul up",
           "fingerprint": "9feedc8430f5806cebc6dc596f1909788b1d7f689e3155ee1a7588ad64b30bc2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "手違いで順調な進みを妨げる",
           "gloss": "狂わせる",
           "status": "verified"
@@ -419,8 +391,8 @@
         {
           "key": "extra/foul play",
           "fingerprint": "c76f9a6779bc81813f6f61ee0a4a11b2483e8d325184c67f5323d3b58a610708",
-          "core": "c3",
-          "interpretation": "不正な行為が介在した疑い",
+          "core": "c1",
+          "interpretation": "裏に不正な手が入った疑い",
           "gloss": "事件性",
           "status": "verified"
         }

@@ -12,31 +12,17 @@
       "cores": [
         {
           "id": "c1",
-          "image": "そのまま保つ",
+          "image": "離さずに保ち続ける",
           "origin": {
             "parts": [
               {
                 "form": "古英語 cepan",
-                "meaning": "つかむ、保つ"
+                "meaning": "つかむ、保つ、見守る、気を配る"
               }
             ],
             "meaning": "つかんで離さない"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "見守って世話する",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 cepan",
-                "meaning": "見守る、気を配る"
-              }
-            ],
-            "meaning": "注意を払う"
-          },
-          "bridge": ""
+          "bridge": "手元にとどめるほか、良い状態を保つために世話を続けることも指す。"
         }
       ],
       "examples": [
@@ -107,15 +93,15 @@
         {
           "key": "mw/1/vt/3b(1)/1",
           "fingerprint": "99f4ac807f0619f5aa53d71f8681704e28fc90953e09a40fc7fa6ecf03319b3c",
-          "core": "c2",
-          "interpretation": "動物の暮らしに責任を持つ",
+          "core": "c1",
+          "interpretation": "動物を手元に置き世話を続ける",
           "gloss": "飼う",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/3b(2)/1",
           "fingerprint": "b8763d4b79fecd35f14e8b3ba3904ca01cc4a8b06acc511a0fc3aca7757104d7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "生活に必要なものを与え続ける",
           "gloss": "養う",
           "status": "verified"
@@ -123,7 +109,7 @@
         {
           "key": "mw/1/vt/3b(3)/1",
           "fingerprint": "1513f24729f84ab6d29e01c15204cfea6811c8880046555ce2be56b69217120e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "手入れで良い状態を維持する",
           "gloss": "管理する",
           "status": "verified"
@@ -131,7 +117,7 @@
         {
           "key": "mw/1/vt/3c/1",
           "fingerprint": "c99e056646c860bd8a42e3836e98ea9e4c0051f4252465077e39dc975175963c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "警戒する目を絶やさない",
           "gloss": "見張る",
           "status": "verified"
@@ -163,8 +149,8 @@
         {
           "key": "mw/1/vt/3e(2)/1",
           "fingerprint": "e3ef0a93c889fbfaae389e1cd21bd7d14e24946dd9687bc544fb72028af9ca3d",
-          "core": "c2",
-          "interpretation": "住まいと食事を提供して住まわせる",
+          "core": "c1",
+          "interpretation": "衣食住の世話をしながら家に置く",
           "gloss": "下宿人を置く",
           "status": "verified"
         },
@@ -251,7 +237,7 @@
         {
           "key": "mw/1/vt/7/1",
           "fingerprint": "db946e1c4ecc785ff7e3e83b1c0a7d88a2c5135741fc27d57d59ae4f726342ec",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "商売を管理し日々の営業を支える",
           "gloss": "経営する",
           "status": "verified"
@@ -347,7 +333,7 @@
         {
           "key": "mw/2/noun/1/1",
           "fingerprint": "a0d6d3a9de43a47827ba78ff99ab0cb69fe49209dabb35510009aad6a3a750ed",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "暮らしを支える食事や住居の分",
           "gloss": "食いぶち",
           "status": "verified"
@@ -355,7 +341,7 @@
         {
           "key": "mw/2/noun/2a/1",
           "fingerprint": "2f302bc2e0fdf63d684624437a20f514694c46864294dcb5bd4ded3a8c5b0344",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "侵入を防いで一帯を守る建物",
           "gloss": "とりで",
           "status": "verified"
@@ -363,7 +349,7 @@
         {
           "key": "mw/2/noun/2a/2",
           "fingerprint": "09ece36ed512eb60c348ef375111bd8a8d72d784e8ce6a36cc897be3170374dd",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "城の中心を最後まで守る塔",
           "gloss": "主塔",
           "status": "verified"
@@ -371,8 +357,8 @@
         {
           "key": "mw/2/noun/2b/1",
           "fingerprint": "cb2de7755399edfb7f2d4c373f57b55703db931592715a4bf625b80813d08383",
-          "core": "c2",
-          "interpretation": "動物を見守り世話する人",
+          "core": "c1",
+          "interpretation": "動物を良い状態に保つ人",
           "gloss": "飼育係",
           "status": "verified"
         },
@@ -395,7 +381,7 @@
         {
           "key": "mw/2/noun/4a/1",
           "fingerprint": "707570be1c6de1ee72615c59d268cd4884f62351171ec5cc379f7283ff7e6002",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "飼い続けるために必要な出費",
           "gloss": "飼育費",
           "status": "verified"
@@ -427,7 +413,7 @@
         {
           "key": "extra/keep an eye on",
           "fingerprint": "2aeeae9682e991839573145d50c78ceae89f9c21ac09a3ce9914141576573245",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "注意を向けたままにしておく",
           "gloss": "見ておく",
           "status": "verified"
@@ -443,7 +429,7 @@
         {
           "key": "extra/keep track of",
           "fingerprint": "b74eefcb59d0a1aa7f651519197d74e1fc812c3603fd299fdd6ab9b1396bb817",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "動きを追い続けて見失わない",
           "gloss": "把握しておく",
           "status": "verified"
@@ -507,7 +493,7 @@
         {
           "key": "extra/keep someone company",
           "fingerprint": "a0cd161529528c6308d37be9ea6918fc8f1e4149fa32de9efcc4c8265d7d1f9d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一人にせずそばに居続ける",
           "gloss": "一緒にいてあげる",
           "status": "verified"

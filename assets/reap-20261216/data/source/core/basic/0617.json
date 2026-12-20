@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "若葉の緑",
+          "image": "育ちゆく草木の緑",
           "origin": {
             "parts": [
               {
@@ -22,35 +22,7 @@
             ],
             "meaning": "草木の色・生育中の"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "まだ育ちきらない",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 grēne",
-                "meaning": "草木の色・生育中の"
-              }
-            ],
-            "meaning": "草木の色・生育中の"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "自然を守る",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 grēne",
-                "meaning": "草木の色・生育中の"
-              }
-            ],
-            "meaning": "草木の色・生育中の"
-          },
-          "bridge": ""
+          "bridge": "若い緑には生命力も未熟さもある。緑の草木を自然の象徴と見れば、環境を守る活動にもつながる。"
         }
       ],
       "examples": [
@@ -105,7 +77,7 @@
         {
           "key": "mw/1/adjective/4/1",
           "fingerprint": "0e243afbd60e5877abfbbee2c4448ee40c8d12f69c9418e6e3825fd58cbdfcae",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "熟す前の色が残る",
           "gloss": "未熟な",
           "status": "verified"
@@ -113,15 +85,15 @@
         {
           "key": "mw/1/adjective/5a/1",
           "fingerprint": "ab440ebbe4a56c05f6b3dba6befd852fb4f4bed57d511867e90b160aa3eda0cd",
-          "core": "c2",
-          "interpretation": "仕事を覚える経験がまだ足りない",
+          "core": "c1",
+          "interpretation": "青い実のように経験が足りない",
           "gloss": "未経験の",
           "status": "verified"
         },
         {
           "key": "mw/1/adjective/5b/1",
           "fingerprint": "0c20beb0fc7db5fde87d3a040435abcadc85bac7fe8d2bfb4cb751b7429d732e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "経験が浅く人を疑うことを知らない",
           "gloss": "世間知らずな",
           "status": "verified"
@@ -129,7 +101,7 @@
         {
           "key": "mw/1/adjective/5c/1",
           "fingerprint": "976d477a372a309bc98695961a0ab9cee3a4b765c93e1ae1a43d8736b44ca63c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "特定の仕事にまだ慣れていない",
           "gloss": "不慣れな",
           "status": "verified"
@@ -153,7 +125,7 @@
         {
           "key": "mw/1/adjective/8a/1",
           "fingerprint": "1faad7f925ab688a13e5cd38e69f9e679ab8af825be224ea44bdcdffb8bb0822",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "環境保護を掲げる政党に属する",
           "gloss": "緑の党の",
           "status": "verified"
@@ -161,7 +133,7 @@
         {
           "key": "mw/1/adjective/8b/1",
           "fingerprint": "b08342ff06427e48632999fd7266763b3fd1e5ccc4fea9c7679e17b064a5fe5e",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "買い方で環境への配慮を示す",
           "gloss": "環境意識の高い",
           "status": "verified"
@@ -169,7 +141,7 @@
         {
           "key": "mw/1/adjective/8c/1",
           "fingerprint": "679542b98c698d00d3009f369ab583ceb4525af55ea80554daf04ab3aa11c08c",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "自然への負担を小さく抑える",
           "gloss": "環境に優しい",
           "status": "verified"
@@ -185,15 +157,15 @@
         {
           "key": "mw/1/adjective/10a(1)/1",
           "fingerprint": "2388cf92e668f0304c34d9057c775049462cf911ff9bedec009bcb960fd31cbf",
-          "core": "c2",
-          "interpretation": "切った後まだ水分が抜けていない",
+          "core": "c1",
+          "interpretation": "生きた木のように水分が残る",
           "gloss": "生乾きの",
           "status": "verified"
         },
         {
           "key": "mw/1/adjective/10b/1",
           "fingerprint": "f29911cb6ceba98c706c7015411ce75e33948a3393706a08052f7384bca69ed6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "固まる過程が終わっていない",
           "gloss": "固まりきらない",
           "status": "verified"
@@ -202,7 +174,7 @@
           "key": "mw/2/noun/1/1",
           "fingerprint": "576826924a21c7f0651c98edf2df5ac37d015fc73ccdeddfe66ef731feedfa86",
           "core": "c1",
-          "interpretation": "壁に使う色そのもの",
+          "interpretation": "若葉に似た色を壁に使う",
           "gloss": "緑色",
           "status": "verified"
         },
@@ -289,7 +261,7 @@
         {
           "key": "mw/2/noun/6/1",
           "fingerprint": "d3e0f5699022c60dfd56952dcd05ca91016fd00d67bd661bf06957a2da9efae6",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "自然を守る立場で活動する人々",
           "gloss": "環境保護派",
           "status": "verified"
@@ -297,7 +269,7 @@
         {
           "key": "mw/2/noun/6.especially/1",
           "fingerprint": "5d9e9752a1970e4713299feec405b059946b575b7000f42298edaae01f72ae56",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "環境政党に所属する人を数える",
           "gloss": "緑の党員",
           "status": "verified"
@@ -337,7 +309,7 @@
         {
           "key": "extra/go green",
           "fingerprint": "4b127a740342f15d0faa6c386360f3ac675243b91f1ff93fc03cc83e374a1614",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "活動を環境への負担が少ない形に変える",
           "gloss": "環境対策に取り組む",
           "status": "verified"

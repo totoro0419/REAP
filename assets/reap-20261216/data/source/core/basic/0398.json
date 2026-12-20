@@ -458,7 +458,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "周りを満たす空気",
+          "image": "あたりに漂う空気",
           "origin": {
             "parts": [
               {
@@ -466,37 +466,10 @@
                 "meaning": "空気・空"
               }
             ],
-            "meaning": "空気・空"
+            "meaning": "空気・空",
+            "detail": "フランス語 air（様子・物腰）。イタリア語 aria（旋律）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "にじみ出る様子",
-          "origin": {
-            "parts": [
-              {
-                "form": "フランス語 air",
-                "meaning": "様子・物腰"
-              }
-            ],
-            "meaning": "様子・物腰"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "音の流れ",
-          "origin": {
-            "parts": [
-              {
-                "form": "イタリア語 aria",
-                "meaning": "旋律"
-              }
-            ],
-            "meaning": "旋律"
-          },
-          "bridge": ""
+          "bridge": "周囲に広がる印象や耳に流れてくる旋律も、空気のようにその場を包むものと捉える。"
         }
       ],
       "examples": [
@@ -575,7 +548,7 @@
         {
           "key": "mw/1/noun/3a/1",
           "fingerprint": "705bac0e08631f3733091a4f213bfa41abb48c8dd9419f16b4984ca5e6d56308",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "場を包み込むように伝わる印象",
           "gloss": "雰囲気",
           "status": "verified"
@@ -583,7 +556,7 @@
         {
           "key": "mw/1/noun/3b/1",
           "fingerprint": "edc69e36c9d0f9d2eb6c5d0cf0702fb74abd78c015d5545aad6c65918eeb93bb",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "その場の人々から感じ取れる様子",
           "gloss": "空気",
           "status": "verified"
@@ -591,15 +564,15 @@
         {
           "key": "mw/1/noun/3c/1",
           "fingerprint": "ce9c85f76be0a3a8e2e05c24a2a6e0ea7900ae0c09c9261ba69c250e510baa04",
-          "core": "c2",
-          "interpretation": "内面が態度ににじむ",
+          "core": "c1",
+          "interpretation": "内面が雰囲気となって漂う",
           "gloss": "様子",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/3d/1",
           "fingerprint": "84e7cf5e5ac6d37325d5c51065db23bef8ac0e509861c9b3841ba5d1cb833c8d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "実際以上に偉そうな態度をまとう",
           "gloss": "気取る",
           "status": "verified"
@@ -624,23 +597,23 @@
           "key": "mw/1/noun/4c/1",
           "fingerprint": "107c5f5ab8e927773e39bc726330e5a96ee495e94e5c022151b75ba68a922e11",
           "core": "c1",
-          "interpretation": "付き合う相手を冷たく退ける慣用句",
+          "interpretation": "外へ追い出すように相手を退ける慣用句",
           "gloss": "振る",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/5a/1",
           "fingerprint": "87b6de843bc6f1431ff3ad538006fc57afab251d08f4b0f045aa7e34e0b0169d",
-          "core": "c3",
-          "interpretation": "まとまりのある節を奏でる",
+          "core": "c1",
+          "interpretation": "耳に流れてくるひとまとまりの節",
           "gloss": "曲",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/5b/1",
           "fingerprint": "7e3f0bb7539119a5a45de037bfce651c41ce41e950cc98a19964f67f334d46bf",
-          "core": "c3",
-          "interpretation": "和声の中で中心をなす音の線",
+          "core": "c1",
+          "interpretation": "和声の中を流れる中心の旋律",
           "gloss": "主旋律",
           "status": "verified"
         },
@@ -704,7 +677,7 @@
           "key": "mw/2/vt/2/1",
           "fingerprint": "fb057a322b68029a08dbd89155e1d5a3b984ce4f730e5c36c8e9a317013680eb",
           "core": "c1",
-          "interpretation": "人前に出して広く知らせる",
+          "interpretation": "内にしまった意見を人前に出す",
           "gloss": "公に述べる",
           "status": "verified"
         },

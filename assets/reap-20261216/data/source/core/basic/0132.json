@@ -27,7 +27,7 @@
         },
         {
           "id": "c2",
-          "image": "魚が群れる",
+          "image": "まとまって泳ぐ魚の群れ",
           "origin": {
             "parts": [
               {
@@ -165,7 +165,7 @@
           "key": "mw/1/noun/4c.also/1",
           "fingerprint": "dfc4764e417491b4ff0b5254947d33bc4a770bd653a2594357580f23ee9dde1a",
           "core": "c1",
-          "interpretation": "教え方をめぐる異なる立場",
+          "interpretation": "教え方について考えを共有する立場",
           "gloss": "考え方",
           "status": "verified"
         },
@@ -270,7 +270,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "時の後ろの方",
+          "image": "時間の流れの後ろの方",
           "origin": {
             "parts": [
               {
@@ -280,21 +280,7 @@
             ],
             "meaning": "進みが遅い"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "つい先ほどまでの",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 læt",
-                "meaning": "遅い"
-              }
-            ],
-            "meaning": "時期の終わりに近い"
-          },
-          "bridge": "過去のうち今に近い側を指し、すでに変わった立場にも使う。"
+          "bridge": "予定より後なら遅れ。過去の後ろの方は今に近く、以前の立場や亡くなった人を指すこともある。"
         }
       ],
       "examples": [
@@ -333,15 +319,15 @@
         {
           "key": "mw/1/adjective/2a/1",
           "fingerprint": "786e8ebdf9ada83321b855cf876c9d45a1443e95b04a363ccc1cbf7faad68c0a",
-          "core": "c2",
-          "interpretation": "以前生きていた人をしのんで言う",
+          "core": "c1",
+          "interpretation": "生前の姿をしのんで故人に添える",
           "gloss": "亡き",
           "status": "verified"
         },
         {
           "key": "mw/1/adjective/2b/1",
           "fingerprint": "c9a849be1bcbda856a7f90d743c112a9fdf77655ad70065577564fed774c7c8f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "最近までの関係を今と対比する",
           "gloss": "かつての",
           "status": "verified"
@@ -349,7 +335,7 @@
         {
           "key": "mw/1/adjective/2c/1",
           "fingerprint": "90e6c4192ee2e76fb5e3b0ed10c63c615e65a45ee34682f058e00e6374b78983",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "今に近い過去に起きた",
           "gloss": "先日の",
           "status": "verified"
@@ -373,7 +359,7 @@
         {
           "key": "mw/2/adverb/2/1",
           "fingerprint": "792492019f034f6721dd91b92b7b1613268ba24fb1c63bec632739fef164bb41",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "直前までその組織に属していた",
           "gloss": "前～所属の",
           "status": "verified"
@@ -405,7 +391,7 @@
         {
           "key": "extra/of late",
           "fingerprint": "989d8dadf1da09942f1cb303f6e7a5a621a216c02da6e8a0d558d1a3d3a34977",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "今に近い期間に目を向ける",
           "gloss": "最近",
           "status": "verified"

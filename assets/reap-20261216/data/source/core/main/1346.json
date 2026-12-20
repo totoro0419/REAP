@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "神に関わるもの",
+          "image": "人知を超えた神の力",
           "origin": {
             "parts": [
               {
@@ -20,23 +20,10 @@
                 "meaning": "神の・神に由来する"
               }
             ],
-            "meaning": "神に属する"
+            "meaning": "神に属する",
+            "detail": "ラテン語 divinare（予見する・予言する）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "見えないことを直感で知る",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 divinare",
-                "meaning": "予見する・予言する"
-              }
-            ],
-            "meaning": "神の啓示を受けるように予知する"
-          },
-          "bridge": "divinusと同系。占いで知ることから直感へ。"
+          "bridge": "神に属するものから、人間離れしたすばらしさへ。神の啓示のように、目に見えないことを察する働きにも使う。"
         }
       ],
       "examples": [
@@ -99,15 +86,15 @@
         {
           "key": "mw/3/vt/1/1",
           "fingerprint": "9b1e5aec627f31812b4b266416ff8e2a33e3c75e9ffb48a5fd77c29e938db7ed",
-          "core": "c2",
-          "interpretation": "沈黙から異変を感じ取る",
+          "core": "c1",
+          "interpretation": "言葉にされない異変を直感で知る",
           "gloss": "察する",
           "status": "verified"
         },
         {
           "key": "mw/3/vt/2/1",
           "fingerprint": "8aab111bd5b2730dade49ad74b63d4df9264671b2b1c2bdfd594ca771bc0c647",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "見えない水脈を探り当てる",
           "gloss": "占って探り当てる",
           "status": "verified"
@@ -115,15 +102,15 @@
         {
           "key": "mw/3/vi/1/1",
           "fingerprint": "e273edc62dcbce26788f0e819a54445953ce0d9e430df4bbf793574bf6bc894e",
-          "core": "c2",
-          "interpretation": "鳥の動きに兆しを読み取る",
+          "core": "c1",
+          "interpretation": "鳥の動きに神意のような兆しを読む",
           "gloss": "占う",
           "status": "verified"
         },
         {
           "key": "mw/3/vi/2/1",
           "fingerprint": "49d7994e9ae09fb78dc05eb6bbb55dae5c86c7a242c461a016b41bbd4f46ed95",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "推論を経ず答えをつかむ",
           "gloss": "直感でわかる",
           "status": "verified"
@@ -263,7 +250,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "一つだけを取り出す",
+          "image": "ほかと分けて一つを取り出す",
           "origin": {
             "parts": [
               {
@@ -275,23 +262,10 @@
                 "meaning": "〜に関する"
               }
             ],
-            "meaning": "個々のものに関する"
+            "meaning": "個々のものに関する",
+            "detail": "ラテン語 singularis（個別の・特異な）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "通常の逆が成り立たない特別な場合",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 singularis",
-                "meaning": "個別の・特異な"
-              }
-            ],
-            "meaning": "ほかと異なる"
-          },
-          "bridge": "数学では逆行列を持たない正方行列を指す。"
+          "bridge": "数なら一つ。ほかに同じものがなければ特別な例になる。数学では逆行列を持たない正方行列を指す。"
         }
       ],
       "examples": [
@@ -346,8 +320,8 @@
         {
           "key": "mw/1/adjective/5a/1",
           "fingerprint": "7881ed4d6a3964311091e0e0adb0735b3f495ef9da39c8a8892be84e50cc5498",
-          "core": "c2",
-          "interpretation": "逆行列を持たない特殊な場合",
+          "core": "c1",
+          "interpretation": "逆行列を持つものと区別した特別な場合",
           "gloss": "特異な",
           "status": "verified"
         },

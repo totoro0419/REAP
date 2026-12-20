@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "何かを行える力",
+          "image": "何かを成し遂げる能力",
           "origin": {
             "parts": [
               {
@@ -20,23 +20,10 @@
                 "meaning": "能力、権限"
               }
             ],
-            "meaning": "何かができること"
+            "meaning": "何かができること",
+            "detail": "古フランス語 faculté（技能、学問）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "専門の力を持つ人々のまとまり",
-          "origin": {
-            "parts": [
-              {
-                "form": "古フランス語 faculté",
-                "meaning": "技能、学問"
-              }
-            ],
-            "meaning": "専門知識を持つ分野"
-          },
-          "bridge": ""
+          "bridge": "個人に備わる力から、同じ専門の力を持つ人々や、その人々が集まる部門にも目を移す。"
         }
       ],
       "examples": [
@@ -75,7 +62,7 @@
         {
           "key": "mw/1/noun/2a/1",
           "fingerprint": "9879396575774ba97ff5fd62203dff8f082777b1ed959998d8220de081811da6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "工学の専門家と学生が集う部門",
           "gloss": "学部",
           "status": "verified"
@@ -83,23 +70,23 @@
         {
           "key": "mw/1/noun/3a/1",
           "fingerprint": "ebb4035caf286e358505e89516d0d58cd23a669741426f08de02ada88052ee85",
-          "core": "c2",
-          "interpretation": "地域の医師を一団と見る",
+          "core": "c1",
+          "interpretation": "医療の専門家を一団と見る",
           "gloss": "医師団",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/3b/1",
           "fingerprint": "2aaeb3a4252ca3291c8c8b84b7dbe85aecab8da840ec791730fdcff52a5df9e3",
-          "core": "c2",
-          "interpretation": "大学の教員をひとまとまりにする",
+          "core": "c1",
+          "interpretation": "大学で教える専門家の集まり",
           "gloss": "教員団",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/3c/1",
           "fingerprint": "5802620e1e4f92768feca64f482090542ef4b909dde7e888facee6abd259857e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "大学で教える人々の一員",
           "gloss": "教員",
           "status": "verified"
@@ -236,7 +223,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "頭に抱いている考え",
+          "image": "頭に浮かぶ思いつき",
           "origin": {
             "parts": [
               {
@@ -248,23 +235,10 @@
                 "meaning": "行為や結果"
               }
             ],
-            "meaning": "知って心に持つ考え"
+            "meaning": "知って心に持つ考え",
+            "detail": "米語 notions（便利な小物類）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "裁縫などのこまごました用品",
-          "origin": {
-            "parts": [
-              {
-                "form": "米語 notions",
-                "meaning": "便利な小物類"
-              }
-            ],
-            "meaning": "工夫して作られた小物"
-          },
-          "bridge": "工夫を形にした品から。裁縫では複数形で小物。"
+          "bridge": "思いついた工夫を形にすれば便利な小物になる。裁縫用品をまとめて指すときは複数形。"
         }
       ],
       "examples": [
@@ -303,8 +277,8 @@
         {
           "key": "mw/1/noun/3/1",
           "fingerprint": "50755946bd841dfc24e12815720b6d7ecbccad97098c26f366360aa6c32ab640",
-          "core": "c2",
-          "interpretation": "縫い物に使う小さな道具や部品",
+          "core": "c1",
+          "interpretation": "工夫を形にした裁縫用の小物",
           "gloss": "裁縫小物",
           "status": "verified"
         },

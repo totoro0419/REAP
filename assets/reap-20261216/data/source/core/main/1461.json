@@ -20,23 +20,10 @@
                 "meaning": "口に液体を吸い込む"
               }
             ],
-            "meaning": "吸って中に引き込む"
+            "meaning": "吸って中に引き込む",
+            "detail": "英語 suck（ひどく劣るという俗語）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "ひどいと切り捨てる",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 suck",
-                "meaning": "ひどく劣るという俗語"
-              }
-            ],
-            "meaning": "ひどい・くだらない"
-          },
-          "bridge": "くだけた評価の用法。atの後は苦手な対象。"
+          "bridge": "中に引き込む動きが基本。くだけた会話では、吸う動作を離れて否定的な評価にも使い、atの後に苦手な対象を置く。"
         }
       ],
       "examples": [
@@ -108,15 +95,15 @@
           "key": "mw/1/vi/3/1",
           "fingerprint": "5006e18b45738477642c88de3ab1015474d1a2333f534039fe41c7927e302d32",
           "core": "c1",
-          "interpretation": "相手に取り入って気に入られようとする",
+          "interpretation": "相手にぴたりとくっつくように取り入る",
           "gloss": "〜にごまをする",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/4/1",
           "fingerprint": "e30b0c2cb120c3e1c367525c85b9b5fc06eb2d1829b2f94fd30ff7087392cf60",
-          "core": "c2",
-          "interpretation": "不満を口語で切り捨てる",
+          "core": "c1",
+          "interpretation": "吸う動作を離れ不満を表す俗語",
           "gloss": "最悪だ",
           "status": "verified"
         },
@@ -155,8 +142,8 @@
         {
           "key": "extra/suck at",
           "fingerprint": "5758243979696c7570e1abdfe6600bb1ae5a378a075cbfac2cc53f36aed15b09",
-          "core": "c2",
-          "interpretation": "atで自分の不得手をけなす",
+          "core": "c1",
+          "interpretation": "低い評価の対象をatで示す",
           "gloss": "〜がひどく苦手だ",
           "status": "verified"
         }

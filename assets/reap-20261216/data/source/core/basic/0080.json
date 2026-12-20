@@ -678,7 +678,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "量や程度の上限",
+          "image": "比べた中でいちばん先",
           "origin": {
             "parts": [
               {
@@ -686,27 +686,10 @@
                 "meaning": "最も多い"
               }
             ],
-            "meaning": "数や量が最も大きい"
+            "meaning": "数や量が最も大きい",
+            "detail": "古英語 -ma（最上級）。-est（最上級）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "位置の端を示す語尾",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 -ma",
-                "meaning": "最上級"
-              },
-              {
-                "form": "-est",
-                "meaning": "最上級"
-              }
-            ],
-            "meaning": "最も端にある"
-          },
-          "bridge": "二重の最上級語尾が独立語mostの影響で今の形になった。"
+          "bridge": "量なら最大、位置なら端を示す。語尾の-mostはもともと二重の最上級語尾で、独立語mostの影響を受けた形。"
         }
       ],
       "examples": [
@@ -722,7 +705,7 @@
           "key": "mw/1/adjective/2/1",
           "fingerprint": "0a68c4f8f1c589e5930b52676405a6bdeb5a6450b56a11abc4271ad1213dbd21",
           "core": "c1",
-          "interpretation": "全体のうち多数を占める",
+          "interpretation": "全体を大きい側と残りに分ける",
           "gloss": "大半の",
           "status": "verified"
         },
@@ -754,7 +737,7 @@
           "key": "mw/4/pronoun/—/1",
           "fingerprint": "0b047a656006b3bb8a3cf48b4dcf178d3ef3e7aa1f44b684215f7583333b1d72",
           "core": "c1",
-          "interpretation": "特定集団の人数の大半",
+          "interpretation": "集団の中で多数を占める側",
           "gloss": "ほとんど",
           "status": "verified"
         },
@@ -762,7 +745,7 @@
           "key": "mw/4/pronoun/—/2",
           "fingerprint": "247ac08b220ff8c56b6dd6e1d65939e173d4c417cf66743a2dc4fa20991e7e4c",
           "core": "c1",
-          "interpretation": "仕事量のうち大きな割合",
+          "interpretation": "全体でより大きい方の取り分",
           "gloss": "大部分",
           "status": "verified"
         },
@@ -777,7 +760,7 @@
         {
           "key": "mw/6/adjective suffix/—/1",
           "fingerprint": "6434cd2b19c1fcd35d4c4d7acd602566b25c8d60c38b672599eed696b4fa30af",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "内部に向かって最も奥の",
           "gloss": "一番内側の",
           "status": "verified"
@@ -785,7 +768,7 @@
         {
           "key": "mw/6/adjective suffix/—/2",
           "fingerprint": "d8f5d0ba5de3c908494f07c7ecbd83dd4682cbd7bc2f2f76d9a7c50c2772ab0b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "北に進んだ先の端の",
           "gloss": "最北の",
           "status": "verified"
@@ -851,47 +834,33 @@
       "cores": [
         {
           "id": "c1",
-          "image": "そうなるのが自然",
+          "image": "そうなる筋道を思い描く",
           "origin": {
             "parts": [
               {
                 "form": "古英語 sceolde",
-                "meaning": "義務を負うscealの過去形"
+                "meaning": "義務を負うscealの過去形、将来や義務を示す形"
               }
             ],
             "meaning": "義務を負っていた"
           },
-          "bridge": "規範なら望ましい行動、見通しなら順当に予想される結果を示す。"
-        },
-        {
-          "id": "c2",
-          "image": "事態を一歩引いて見る",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 sceolde",
-                "meaning": "将来や義務を示す形"
-              }
-            ],
-            "meaning": "shallの過去形"
-          },
-          "bridge": "過去から見る未来や、現実と距離を置いた想定に使う。"
+          "bridge": "望ましい筋道なら義務や助言、順当な筋道なら予想。事実と決めずに、仮の成り行きを考えることもある。"
         }
       ],
       "examples": [
         {
           "key": "mw/1/auxiliary verb/1/1",
           "fingerprint": "4e25db8d1845e5ef140367eae7de866366f9b0693edb70f00a0237216589f15d",
-          "core": "c2",
-          "interpretation": "起こると決めず念のため想定する",
+          "core": "c1",
+          "interpretation": "万一そうなる場合を思い描く",
           "gloss": "もし～なら",
           "status": "verified"
         },
         {
           "key": "mw/1/auxiliary verb/1/2",
           "fingerprint": "8aae064a66dfaec3121b53a6deb17d34f608021210ba644b7de65d944b5dd8fa",
-          "core": "c2",
-          "interpretation": "ifなしで仮の事態を先に置く",
+          "core": "c1",
+          "interpretation": "万一の成り行きを先に示す",
           "gloss": "万一～なら",
           "status": "verified"
         },
@@ -914,8 +883,8 @@
         {
           "key": "mw/1/auxiliary verb/3/1",
           "fingerprint": "b34f93ac6721fca6014150104f52ba7387994ca5d8f497997e51d6fcd599a58e",
-          "core": "c2",
-          "interpretation": "過去の自分から先を見通す",
+          "core": "c1",
+          "interpretation": "過去の時点からその先を見通す",
           "gloss": "～するだろう",
           "status": "verified"
         },
@@ -930,7 +899,7 @@
         {
           "key": "mw/1/auxiliary verb/5/1",
           "fingerprint": "5b34f8c260d77ead22d428e0cc7b648716d2636746b82b88017d1ac5f454e73e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "仮の形で望みを控えめに伝える",
           "gloss": "～なら幸いだ",
           "status": "verified"
@@ -987,7 +956,7 @@
           "key": "extra/who should ... but",
           "fingerprint": "0831b010d9bede4d35867a0830eac95f31897972de3f74266dcfcfde582ba1f4",
           "core": "c1",
-          "interpretation": "予想外の人物の出現に驚く",
+          "interpretation": "予想した筋書きと違う人が現れる",
           "gloss": "なんと～した",
           "status": "verified"
         },
@@ -1010,7 +979,7 @@
         {
           "key": "extra/lest ... should",
           "fingerprint": "86444383676dd8b373c566f9b547e4a69594e8f79397f94fd2c8092f520f5d7f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "避けたい事態を可能性として想定する",
           "gloss": "～しないように",
           "status": "verified"

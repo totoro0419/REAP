@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "枝分かれのもとになる支えの軸",
+          "image": "先へ伸びる支えの軸",
           "origin": {
             "parts": [
               {
@@ -20,23 +20,10 @@
                 "meaning": "木の幹・船の端の柱"
               }
             ],
-            "meaning": "幹や端を支える柱"
+            "meaning": "幹や端を支える柱",
+            "detail": "英語 stem（船首）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "船首を向けて逆らう",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 stem",
-                "meaning": "船首"
-              }
-            ],
-            "meaning": "船首を水に押し進める"
-          },
-          "bridge": ""
+          "bridge": "枝は幹から伸びるので、元をたどると幹に行き着く。船では先端の柱が船首を形作り、その船首を流れに向けて進む。"
         },
         {
           "id": "c3",
@@ -171,7 +158,7 @@
         {
           "key": "mw/2/vt/1/1",
           "fingerprint": "d4b93cd15bd497760a94acad85f867d5741cc30c06da1ff67950b949263298ab",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "流れに船首を向けて進む",
           "gloss": "流れに逆らって進む",
           "status": "verified"
@@ -179,7 +166,7 @@
         {
           "key": "mw/2/vt/2/1",
           "fingerprint": "e45146da7360fb29c049fba8006601776b990e4cd5c8f16965bd03c5f39772f1",
-          "core": "c2",
+          "core": "c3",
           "interpretation": "減少の流れに逆らう",
           "gloss": "食い止める",
           "status": "verified"
@@ -204,7 +191,7 @@
           "key": "mw/3/vi/—/1",
           "fingerprint": "e4e73fd83713424840047b6bb1d8fd332dd93cc4a9b88237868d81833e48d39a",
           "core": "c1",
-          "interpretation": "fromの後が問題の発生源",
+          "interpretation": "枝をたどるように問題の元へ戻る",
           "gloss": "〜に起因する",
           "status": "verified"
         },

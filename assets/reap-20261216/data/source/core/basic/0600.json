@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "二つを量ってつり合う",
+          "image": "両側の重さをつり合わせる",
           "origin": {
             "parts": [
               {
@@ -26,25 +26,7 @@
             ],
             "meaning": "二つの皿を備えた天秤"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "差し引いた残り",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 bi-",
-                "meaning": "二つ"
-              },
-              {
-                "form": "lanx",
-                "meaning": "皿"
-              }
-            ],
-            "meaning": "二つの皿を備えた天秤"
-          },
-          "bridge": "両側の帳尻を合わせるのに要る差額から。"
+          "bridge": "天秤のように両側を比べる。少ない側にあといくら足せばつり合うかを見れば差額が分かる。"
         }
       ],
       "examples": [
@@ -115,16 +97,16 @@
         {
           "key": "mw/1/noun/5a/1",
           "fingerprint": "ae28c6934cd17f95df45677aac04f520f5a887fbcb9bfebe63d984ec684864ee",
-          "core": "c2",
-          "interpretation": "代金から支払い済みの分を引く",
+          "core": "c1",
+          "interpretation": "代金に届くまでに必要な差額",
           "gloss": "残金",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/5a.especially/1",
           "fingerprint": "e867bf57951f6f77e752bcbd772c865a0000b7cd551b7c9daa50e166c82fb568",
-          "core": "c2",
-          "interpretation": "入金と出金の差で残った額",
+          "core": "c1",
+          "interpretation": "入金と出金を突き合わせた差額",
           "gloss": "預金残高",
           "status": "verified"
         },
@@ -139,8 +121,8 @@
         {
           "key": "mw/1/noun/5c/1",
           "fingerprint": "d3ca0843c103326045b993e10db71cb9bc948e6c9b2418483758599d6156ca6e",
-          "core": "c2",
-          "interpretation": "すでに過ぎた分を除いた時間",
+          "core": "c1",
+          "interpretation": "全期間と経過した分との差",
           "gloss": "残り",
           "status": "verified"
         },
@@ -309,39 +291,21 @@
       "cores": [
         {
           "id": "c1",
-          "image": "物事を支える土台",
+          "image": "物事の土台となる",
           "origin": {
             "parts": [
               {
                 "form": "base",
-                "meaning": "土台"
+                "meaning": "土台、塩基"
               },
               {
                 "form": "-ic",
-                "meaning": "〜に関する"
+                "meaning": "〜に関する、〜の性質を持つ"
               }
             ],
             "meaning": "土台となる"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "塩基に関わる",
-          "origin": {
-            "parts": [
-              {
-                "form": "base",
-                "meaning": "塩基"
-              },
-              {
-                "form": "-ic",
-                "meaning": "〜の性質を持つ"
-              }
-            ],
-            "meaning": "塩基に関する"
-          },
-          "bridge": ""
+          "bridge": "応用を支える土台をいう。化学のbaseは酸と結びついて塩を作る土台として捉えられた塩基を指し、basicはその性質を表す。"
         },
         {
           "id": "c3",
@@ -386,15 +350,15 @@
         {
           "key": "mw/1/adjective/3a/1",
           "fingerprint": "3ebd16f68c9dff1173a32ccaf95ff17b5d8556d9b8f3260ea28f275afe514393",
-          "core": "c2",
-          "interpretation": "酸と対になる物質の性質",
+          "core": "c1",
+          "interpretation": "酸と反応して塩を作る側の性質",
           "gloss": "塩基性の",
           "status": "verified"
         },
         {
           "key": "mw/1/adjective/3b/1",
           "fingerprint": "8d8947a6c956ba045a68a0daeecb75b379b7cc9b6d7557a447ea4d6aa2d82c15",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "水溶液が塩基性の側に傾く",
           "gloss": "アルカリ性の",
           "status": "verified"
@@ -402,7 +366,7 @@
         {
           "key": "mw/1/adjective/4/1",
           "fingerprint": "a934f605c48875c1355da9a38ccd2a641747c861a37e77ed9c525fd4c94494a9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "ケイ酸分の少なさで分類した岩の",
           "gloss": "塩基性の",
           "status": "verified"

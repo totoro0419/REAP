@@ -31,26 +31,12 @@
             "parts": [
               {
                 "form": "古英語 stician",
-                "meaning": "刺す"
+                "meaning": "刺す、刺さったままでいる・固定される"
               }
             ],
             "meaning": "先のとがったものを刺す"
           },
-          "bridge": "先を差し込む。outなら外へ突き出す。"
-        },
-        {
-          "id": "c3",
-          "image": "ぴたりと留まって離れない",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 stician",
-                "meaning": "刺さったままでいる・固定される"
-              }
-            ],
-            "meaning": "一か所に留まる"
-          },
-          "bridge": "刺さって動かない姿から、継続や行き詰まりへ。"
+          "bridge": "先が刺さるとその場を離れない。そこから粘着や固執、行き詰まりを捉える。outなら先が外へ出る。"
         }
       ],
       "examples": [
@@ -146,7 +132,7 @@
           "key": "mw/1/noun/6a/1",
           "fingerprint": "da7c90ca49718097ac3bd969b815e516aa74989834beaed474c5dd37813296b8",
           "core": "c1",
-          "interpretation": "人をくだけて呼ぶ言い方",
+          "interpretation": "人を一本の棒に見立てたくだけた呼称",
           "gloss": "人",
           "status": "verified"
         },
@@ -194,7 +180,7 @@
           "key": "mw/1/noun/13a/1",
           "fingerprint": "598171cf08d163a2224428b0153125c66fffdf4f8e58f5ea24baf41cb0c4c7ca",
           "core": "c1",
-          "interpretation": "人を従わせるための罰",
+          "interpretation": "棒で打つように罰で従わせる",
           "gloss": "むち",
           "status": "verified"
         },
@@ -241,7 +227,7 @@
         {
           "key": "mw/3/vt/3a/1",
           "fingerprint": "5ebc70806ba4af902eb1655545dacf30436e3925c1119c364346d9a92f74178f",
-          "core": "c3",
+          "core": "c2",
           "interpretation": "動かないようにピンで固定する",
           "gloss": "留めた",
           "status": "verified"
@@ -281,7 +267,7 @@
         {
           "key": "mw/3/vt/6/1",
           "fingerprint": "5109ae742b47a8fe3ace3c57904eda87b8ca7f2b386e742d63b166314de1d8cc",
-          "core": "c3",
+          "core": "c2",
           "interpretation": "面に付けてその場に留める",
           "gloss": "貼った",
           "status": "verified"
@@ -289,7 +275,7 @@
         {
           "key": "mw/3/vt/7a/1",
           "fingerprint": "2c6ffa9b13cb42c7a9f087ce3011f2ef071392b7efc6dd000bdc4fbde5f7007a",
-          "core": "c3",
+          "core": "c2",
           "interpretation": "支払いを一人のもとに残す",
           "gloss": "支払いを押し付けた",
           "status": "verified"
@@ -297,7 +283,7 @@
         {
           "key": "mw/3/vt/7b/1",
           "fingerprint": "da583f6a97d36ae78de7e2ce97c679934b7e28cb810424d64c4d49b17645bcce",
-          "core": "c3",
+          "core": "c2",
           "interpretation": "逃れにくい高額の負担を負わせる",
           "gloss": "法外な料金を取った",
           "status": "verified"
@@ -305,7 +291,7 @@
         {
           "key": "mw/3/vt/8a/1",
           "fingerprint": "156b5eadf4100f848e2bc18f84fcf8c8ac145df02e08b973b0c1688a8fc6de67",
-          "core": "c3",
+          "core": "c2",
           "interpretation": "はまり込んで動けなくする",
           "gloss": "はめて動けなくした",
           "status": "verified"
@@ -313,7 +299,7 @@
         {
           "key": "mw/3/vt/8b/1",
           "fingerprint": "4edec10003a7450af6a1ceb3493ae44a95a6ddda6eab2ac0110a8a7fdef04b45",
-          "core": "c3",
+          "core": "c2",
           "interpretation": "考えを先に進めなくする",
           "gloss": "行き詰まらせた",
           "status": "verified"
@@ -321,7 +307,7 @@
         {
           "key": "mw/3/vt/9a/1",
           "fingerprint": "98143ec6c1e05699d26835745a8ccade2f5e1c2cacbc9fac37bec369e2f55007",
-          "core": "c3",
+          "core": "c2",
           "interpretation": "不要な物を相手の手元に残す",
           "gloss": "偽物をつかませた",
           "status": "verified"
@@ -329,7 +315,7 @@
         {
           "key": "mw/3/vt/9b/1",
           "fingerprint": "ee400c66fd63622c16d84a21c6449122dd584acb36ee780ee771e20dc519cd11",
-          "core": "c3",
+          "core": "c2",
           "interpretation": "望まないものから逃れられない",
           "gloss": "押し付けられた",
           "status": "verified"
@@ -337,7 +323,7 @@
         {
           "key": "mw/3/vt/10/1",
           "fingerprint": "78f9e77375d1bd320387bf93261d825691e39dd323e45a103c8d15c4b692d661",
-          "core": "c3",
+          "core": "c2",
           "interpretation": "着いた位置から足を動かさない",
           "gloss": "着地をぴたりと決めた",
           "status": "verified"
@@ -353,7 +339,7 @@
         {
           "key": "mw/3/vi/1b/1",
           "fingerprint": "19c649dbac100898238650886fb403fc20e83be8ccaecfa5e4177b1678d21b36",
-          "core": "c3",
+          "core": "c2",
           "interpretation": "表面に付いて離れない",
           "gloss": "くっついた",
           "status": "verified"
@@ -361,7 +347,7 @@
         {
           "key": "mw/3/vi/2a/1",
           "fingerprint": "fb8208044c5c79dd941df65e2bf209185ac1d7ef85fafa3d06f2715c5e4b1cd0",
-          "core": "c3",
+          "core": "c2",
           "interpretation": "その場を離れず近くに残る",
           "gloss": "この辺にいる",
           "status": "verified"
@@ -369,7 +355,7 @@
         {
           "key": "mw/3/vi/2b/1",
           "fingerprint": "8f2d59d154b22a69c41733e9c6e6f454a08dfa4170cc4bcb1ae4bc7103419fae",
-          "core": "c3",
+          "core": "c2",
           "interpretation": "決めたことから離れずにいる",
           "gloss": "決断を曲げなかった",
           "status": "verified"
@@ -377,7 +363,7 @@
         {
           "key": "mw/3/vi/2c/1",
           "fingerprint": "3daac6e06ff549fae2921414b0018f9cd826ed6d48a0f4a3101f830e59fc0f59",
-          "core": "c3",
+          "core": "c2",
           "interpretation": "罪を問う根拠が崩れずに残る",
           "gloss": "容疑が立証される",
           "status": "verified"
@@ -385,7 +371,7 @@
         {
           "key": "mw/3/vi/2d/1",
           "fingerprint": "94e365919bce527595334566bcc59f90932b6e3df6ef1eed21ab11a8b308b2e5",
-          "core": "c3",
+          "core": "c2",
           "interpretation": "相手のそばを離れずついていく",
           "gloss": "ぴったりついて走った",
           "status": "verified"
@@ -393,7 +379,7 @@
         {
           "key": "mw/3/vi/3/1",
           "fingerprint": "5889a1b0f07b027a946ac4f4a203302fa2642e5962cb4d96848fa45b87597574",
-          "core": "c3",
+          "core": "c2",
           "interpretation": "途中で止まって動きにくい",
           "gloss": "引っかかる",
           "status": "verified"
@@ -401,7 +387,7 @@
         {
           "key": "mw/3/vi/4a/1",
           "fingerprint": "337b7490e6e30854e6ab587eab045135d881d09dfe9d8e820f311efe32f3e6a1",
-          "core": "c3",
+          "core": "c2",
           "interpretation": "どんな手段の前でも立ち止まらない",
           "gloss": "手段を選ばない",
           "status": "verified"
@@ -409,7 +395,7 @@
         {
           "key": "mw/3/vi/4b/1",
           "fingerprint": "bd0bea7bb6379dd9e8d5e43072d8f28dc0df595343b79f038a70f7914b2ff039",
-          "core": "c3",
+          "core": "c2",
           "interpretation": "難所で先に進めなくなる",
           "gloss": "つまずいた",
           "status": "verified"
@@ -417,7 +403,7 @@
         {
           "key": "mw/3/vi/4c/1",
           "fingerprint": "8ee889f56d2071a86390d49a7ba09bb88b1384f2e48c806d24d8635e358b3a74",
-          "core": "c3",
+          "core": "c2",
           "interpretation": "周りをふさがれ動けずにいる",
           "gloss": "立ち往生した",
           "status": "verified"
@@ -441,7 +427,7 @@
         {
           "key": "mw/4/noun/2a/1",
           "fingerprint": "6cd36792eeebb0705c79d847558c4445959303851bdd7c0fe309641b0f2d349f",
-          "core": "c3",
+          "core": "c2",
           "interpretation": "話の流れが一時止まること",
           "gloss": "停滞",
           "status": "verified"
@@ -449,7 +435,7 @@
         {
           "key": "mw/4/noun/2b/1",
           "fingerprint": "ff64ef5ff7db2fe9b785bbf139bd6bec898e869d1a0bd042ecee401615028ae2",
-          "core": "c3",
+          "core": "c2",
           "interpretation": "先へ進むのを止めるもの",
           "gloss": "障害",
           "status": "verified"
@@ -457,7 +443,7 @@
         {
           "key": "mw/4/noun/3/1",
           "fingerprint": "55c1aa7ca4d18d7f31b61efc7ef2cc7847f07039c1fdb1fcd5f69ef418648e56",
-          "core": "c3",
+          "core": "c2",
           "interpretation": "面に付いて離れない力",
           "gloss": "粘着力",
           "status": "verified"
@@ -465,15 +451,15 @@
         {
           "key": "extra/stick up for",
           "fingerprint": "5c9e79a7ea9be03b06dae2a9d2d8a1d058372d1abe9e9dd986e674d0265a6c2c",
-          "core": "c3",
-          "interpretation": "人の側に立って守る",
+          "core": "c2",
+          "interpretation": "味方の側を離れず守る",
           "gloss": "かばう",
           "status": "verified"
         },
         {
           "key": "extra/stick together",
           "fingerprint": "255ffdd8c597996f4d998c386a349bffd2e0f1892f49b1f7c438756ed8f0a2ec",
-          "core": "c3",
+          "core": "c2",
           "interpretation": "仲間同士が離れずにいる",
           "gloss": "団結する",
           "status": "verified"
@@ -481,7 +467,7 @@
         {
           "key": "extra/stick it out",
           "fingerprint": "f2f85eb54a87b825efe0d1b40b48477b8c45597d93b253a8978ba181a9985b0c",
-          "core": "c3",
+          "core": "c2",
           "interpretation": "つらくても終わりまで離れない",
           "gloss": "最後まで耐え抜いた",
           "status": "verified"
@@ -489,7 +475,7 @@
         {
           "key": "extra/stick to doing",
           "fingerprint": "2a91399329ba94748b610d03de6f8aeb5b4492b94ada4243a72f387642af4835",
-          "core": "c3",
+          "core": "c2",
           "interpretation": "決めた話題から離れずにいる",
           "gloss": "〜に話を絞る",
           "status": "verified"
@@ -497,7 +483,7 @@
         {
           "key": "extra/stick in one's mind",
           "fingerprint": "6e161f06d26d99c422c27321c8ebeb6e1680ca8465dec7adce224df62e7f2a4f",
-          "core": "c3",
+          "core": "c2",
           "interpretation": "記憶に貼り付いて離れない",
           "gloss": "心に残った",
           "status": "verified"

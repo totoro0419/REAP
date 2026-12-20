@@ -134,12 +134,12 @@
       "cores": [
         {
           "id": "c1",
-          "image": "上から見渡す",
+          "image": "上から視線を渡す",
           "origin": {
             "parts": [
               {
                 "form": "over",
-                "meaning": "上から"
+                "meaning": "上から、越えて"
               },
               {
                 "form": "look",
@@ -148,25 +148,7 @@
             ],
             "meaning": "上から見る"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "目が通り過ぎる",
-          "origin": {
-            "parts": [
-              {
-                "form": "over",
-                "meaning": "越えて"
-              },
-              {
-                "form": "look",
-                "meaning": "見る"
-              }
-            ],
-            "meaning": "上を越えて見る"
-          },
-          "bridge": ""
+          "bridge": "上から広く見れば全体を見渡せる。一点に目を留めず、その上を越えてしまうと見落とす。"
         }
       ],
       "examples": [
@@ -197,7 +179,7 @@
         {
           "key": "mw/1/vt/3a/1",
           "fingerprint": "4e3b0517062dad5e251671708796bbe90887c0a903feb6a8a966dc3a4e4cff94",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "注意が止まらず気づかない",
           "gloss": "見落とす",
           "status": "verified"
@@ -205,16 +187,16 @@
         {
           "key": "mw/1/vt/3b/1",
           "fingerprint": "3221e1be389a116849975966edc139a7a53337a85c61114c117aedb61d7614d4",
-          "core": "c2",
-          "interpretation": "知っていながら考慮から外す",
+          "core": "c1",
+          "interpretation": "気づいてもそこに目を留めない",
           "gloss": "無視する",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/3c/1",
           "fingerprint": "37ea7c65c4a0a54dd89f3b8d441c068f68f13080b11529c2a2da97970ec6e466",
-          "core": "c2",
-          "interpretation": "落ち度を問わずに済ませる",
+          "core": "c1",
+          "interpretation": "落ち度にあえて目を留めない",
           "gloss": "大目に見る",
           "status": "verified"
         },
@@ -245,7 +227,7 @@
         {
           "key": "extra/be overlooked for",
           "fingerprint": "53fa99fec221066e04fe86370a587fa522b7695a735c8501e53790cca57ae13f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "選ぶときに注意を向けず通り過ぎる",
           "gloss": "選考から外す",
           "status": "verified"

@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "眠らずに意識が働く",
+          "image": "眠りを離れて目を開く",
           "origin": {
             "parts": [
               {
@@ -20,27 +20,14 @@
                 "meaning": "起きている"
               }
             ],
-            "meaning": "眠りを離れて起きている"
+            "meaning": "眠りを離れて起きている",
+            "detail": "古英語 -wacu／古ノルド語 vaka（夜の見張り／夜の祈り、祭りの前夜）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "夜を起きて過ごす集い",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 -wacu／古ノルド語 vaka",
-                "meaning": "夜の見張り／夜の祈り、祭りの前夜"
-              }
-            ],
-            "meaning": "夜を徹して見守り祈ること"
-          },
-          "bridge": "死者に付き添う通夜や、祝日前夜の集いから祭りへ。"
+          "bridge": "眠らず夜を過ごす集いなら、故人を見守る通夜や祝日前夜の祭りを指す。"
         },
         {
           "id": "c3",
-          "image": "通り過ぎた後に残る跡",
+          "image": "通り過ぎた跡",
           "origin": {
             "parts": [
               {
@@ -73,7 +60,7 @@
         {
           "key": "mw/1/vt/1/1",
           "fingerprint": "22c288a62ba2484cf778d8dcb2e37599878e14c0fea6b734c1e70f51fe3efa3f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "故人に付き添って夜を明かす",
           "gloss": "通夜で見守る",
           "status": "verified"
@@ -113,23 +100,23 @@
         {
           "key": "mw/2/noun/2a(1)/1",
           "fingerprint": "52bfbdc0795eeea41d60f783a55031a274a0b90287180ee4fd62f9abad8e47fc",
-          "core": "c2",
-          "interpretation": "教区の人々が集う祝いの行事",
+          "core": "c1",
+          "interpretation": "祝日前夜の集いに重なる教区の祝い",
           "gloss": "教区の祭り",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/2b/1",
           "fingerprint": "fb13eb6c7c0379c67e2791d3efebfa9718528db04ca3903ca5b5910534d8070e",
-          "core": "c2",
-          "interpretation": "村の集いが娯楽の場に広がる",
+          "core": "c1",
+          "interpretation": "夜の集いが村の娯楽の場になる",
           "gloss": "村祭り",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/3/1",
           "fingerprint": "7919c3dc6109a8807ddebd3147d1515f213592584dcf6a90ea0029d0e6e35d77",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "故人をしのんで集まる夜",
           "gloss": "通夜",
           "status": "verified"

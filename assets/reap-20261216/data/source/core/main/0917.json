@@ -135,31 +135,17 @@
       "cores": [
         {
           "id": "c1",
-          "image": "一つずつ語って伝える",
+          "image": "一つずつ順に挙げる",
           "origin": {
             "parts": [
               {
                 "form": "古英語 talu",
-                "meaning": "話、報告、申し立て"
+                "meaning": "話、報告、申し立て、列、計算"
               }
             ],
             "meaning": "語られた事柄"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "一つずつ数えた結果",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 talu",
-                "meaning": "列、計算"
-              }
-            ],
-            "meaning": "数え上げた数量"
-          },
-          "bridge": "古英語から数にも使い、一つずつ数え上げる。"
+          "bridge": "出来事を順に挙げれば物語、数を順に挙げれば合計になる。古英語から数量にも使われた。"
         }
       ],
       "examples": [
@@ -183,7 +169,7 @@
           "key": "mw/1/noun/2a/1",
           "fingerprint": "c06dbeb70df18309122107eac4412574da52182ca074e97496e370e9f1c8ff08",
           "core": "c1",
-          "interpretation": "記録に残る出来事の全経過",
+          "interpretation": "出来事を順にたどった記録",
           "gloss": "一部始終",
           "status": "verified"
         },
@@ -206,7 +192,7 @@
         {
           "key": "mw/1/noun/3a/1",
           "fingerprint": "b148cd56085271ab46fa411cfdd3ba6e9197abbc64bb3f3c4682324091275d5a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一頭ずつ数えて記した数",
           "gloss": "数の記録",
           "status": "verified"
@@ -214,8 +200,8 @@
         {
           "key": "mw/1/noun/3b/1",
           "fingerprint": "d2acfe75c09362f9453757c5875a69da4a2e628fa47d22854a87249aa65be27a",
-          "core": "c2",
-          "interpretation": "すべて合わせて数えた結果",
+          "core": "c1",
+          "interpretation": "一つずつ数え上げた合計",
           "gloss": "総数",
           "status": "verified"
         },

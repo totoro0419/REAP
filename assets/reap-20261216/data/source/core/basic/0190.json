@@ -12,59 +12,18 @@
       "cores": [
         {
           "id": "c1",
-          "image": "遮るものがない",
+          "image": "閉ざすものがない",
           "origin": {
             "parts": [
               {
                 "form": "古英語 open",
-                "meaning": "閉じていない"
+                "meaning": "閉じていない、人目に触れる"
               }
             ],
-            "meaning": "閉じていない"
+            "meaning": "閉じていない",
+            "detail": "古英語 openian（開く）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "隠さず表に出す",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 open",
-                "meaning": "人目に触れる"
-              }
-            ],
-            "meaning": "人目に触れる"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "受け入れる余地がある",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 open",
-                "meaning": "閉じていない"
-              }
-            ],
-            "meaning": "閉じていない"
-          },
-          "bridge": "入口の開放を参加資格や判断に重ねる。"
-        },
-        {
-          "id": "c4",
-          "image": "物事が始まる",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 openian",
-                "meaning": "開く"
-              }
-            ],
-            "meaning": "開く"
-          },
-          "bridge": "店の扉や舞台の幕が開くように活動が始まる。"
+          "bridge": "入口が開けば人が入れ、中も見える。可能性を閉ざさずにおくことや、幕が開いて活動が始まることにも重なる。"
         }
       ],
       "examples": [
@@ -111,7 +70,7 @@
         {
           "key": "mw/1/adjective/3a/1",
           "fingerprint": "97bb2a8501e57faee84bb04abbf3fcd21fce65ea676014a811ad75dc5df445d5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "隠れていた対立が表に出る",
           "gloss": "公然たる",
           "status": "verified"
@@ -119,7 +78,7 @@
         {
           "key": "mw/1/adjective/3b/1",
           "fingerprint": "47c66f78e06b6f2dde4c2c4bc220b1d6f20882c731c79c87f01dc326d9732b41",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "解釈を一つに絞る制約がない",
           "gloss": "〜の余地がある",
           "status": "verified"
@@ -127,7 +86,7 @@
         {
           "key": "mw/1/adjective/3c/1",
           "fingerprint": "66c04586800b706b9ef7c468dc7e5dfa660b7eb0823abd534c9fffcd8c310ade",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "切開して患部を直接露出させる",
           "gloss": "切開式の",
           "status": "verified"
@@ -143,7 +102,7 @@
         {
           "key": "mw/1/adjective/4b/1",
           "fingerprint": "3b28d69c3f83162d7287c0239100efd6e7d7999d44250928be0326e8048d805a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "配線が覆いの外に出ている",
           "gloss": "むき出しの",
           "status": "verified"
@@ -151,7 +110,7 @@
         {
           "key": "mw/1/adjective/5a/1",
           "fingerprint": "a2a354e896d5e755010f6b544202ad0813a4e1a41390531c52822be8fc720488",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "皮膚が破れて内部が露出した",
           "gloss": "開いた",
           "status": "verified"
@@ -159,7 +118,7 @@
         {
           "key": "mw/1/adjective/6/1",
           "fingerprint": "16bce02afda2c6d11ebe6c415040139ca6170aa1fadf1349e502b24cf96e14fd",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "参加への入口を誰にも閉ざさない",
           "gloss": "参加できる",
           "status": "verified"
@@ -167,7 +126,7 @@
         {
           "key": "mw/1/adjective/6a/1",
           "fingerprint": "d468c1de4e8c850a0416c4a3da322c31ee31ee7f805bcebcc01021bd0c133944",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "参加資格を一方の層に限定しない",
           "gloss": "公開の",
           "status": "verified"
@@ -175,7 +134,7 @@
         {
           "key": "mw/1/adjective/6b/1",
           "fingerprint": "fceb1277563b9d80f2f88c693d1144c79c909cc0f643d136bccef26847e488d9",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "特定の党への所属で投票を制限しない",
           "gloss": "開放型の",
           "status": "verified"
@@ -215,7 +174,7 @@
         {
           "key": "mw/1/adjective/10a/1",
           "fingerprint": "54e386bd086ec4a32ddfdef1cc3570cdfe28df36de2c97f97b459c8196b644fd",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "進むことのできる道が残る",
           "gloss": "利用できる",
           "status": "verified"
@@ -223,7 +182,7 @@
         {
           "key": "mw/1/adjective/10b/1",
           "fingerprint": "0649dc8c2ecee586157e898fe196781641092fcdd4bfb2417c22a7318c8da1e9",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "時間を他の予定で埋めない",
           "gloss": "空けてある",
           "status": "verified"
@@ -231,7 +190,7 @@
         {
           "key": "mw/1/adjective/10c/1",
           "fingerprint": "6c10183bba049abac1370c38f6e520d792a07626ca92a16e71abd2de5e4c5a49",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "結論を一つに定めていない",
           "gloss": "未解決の",
           "status": "verified"
@@ -239,7 +198,7 @@
         {
           "key": "mw/1/adjective/10d/1",
           "fingerprint": "5488c23cdda823e2fcda97914fcda89ddcf709159832f715cd62ed459941003f",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "ポストを占める人が未定だ",
           "gloss": "空いている",
           "status": "verified"
@@ -247,7 +206,7 @@
         {
           "key": "mw/1/adjective/10e/1",
           "fingerprint": "a2d869afc938a94636924a5024d74df600890e49ee6e742bc50f37783bb39374",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "取引が完結せず処理が残る",
           "gloss": "未完了の",
           "status": "verified"
@@ -255,15 +214,15 @@
         {
           "key": "mw/1/adjective/10f/1",
           "fingerprint": "9c7e1394809e9bf91b5ac9cf9b1d2bd035b2b4157f422ede2f60106e1eca6ee2",
-          "core": "c3",
-          "interpretation": "セットの品を一つずつ買える",
+          "core": "c1",
+          "interpretation": "一組に縛られず単品でも選べる",
           "gloss": "ばら売りの",
           "status": "verified"
         },
         {
           "key": "mw/1/adjective/10h/1",
           "fingerprint": "4d98f5cf27e22b826345c1104cb202b288796d109574897c48878f0e82463a37",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "外部の人にも開発を認める",
           "gloss": "開放された",
           "status": "verified"
@@ -271,7 +230,7 @@
         {
           "key": "mw/1/adjective/11a(1)/1",
           "fingerprint": "e8719de370ce856c75c253112f5382718765e6869a92a5a4d7e5b04bb9f61985",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "手を閉じずに惜しみなく与える",
           "gloss": "気前よく",
           "status": "verified"
@@ -279,7 +238,7 @@
         {
           "key": "mw/1/adjective/11a(2)/1",
           "fingerprint": "1b73ba6a2dbec2327213ffce82cb5d5b6a60b48478e1fa2a5361e28134521572",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "新たな方法を初めから拒まない",
           "gloss": "前向きだ",
           "status": "verified"
@@ -287,7 +246,7 @@
         {
           "key": "mw/1/adjective/11a(3)/1",
           "fingerprint": "5402dfa566dbd73635004513bf94255a76f63e5c2e9fbf2421d2797894fc8290",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "話し合って変更する余地が残る",
           "gloss": "協議の余地がある",
           "status": "verified"
@@ -295,7 +254,7 @@
         {
           "key": "mw/1/adjective/11a(4)/1",
           "fingerprint": "1ce0d79b1fa5a162a8390b54ec29aac3e4b72763cfa7525630841b81182cd299",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "不都合なことも隠さず話す",
           "gloss": "率直な",
           "status": "verified"
@@ -303,7 +262,7 @@
         {
           "key": "mw/1/adjective/11a(5)/1",
           "fingerprint": "74da6f1513d7d64cc6777c6b1799fe4df3118d779e5cceac6c714290f9887485",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "合意の上で他の相手との交際も認める",
           "gloss": "非独占的な",
           "status": "verified"
@@ -311,7 +270,7 @@
         {
           "key": "mw/1/adjective/11b/1",
           "fingerprint": "b7063e03f4c79c17ebe3fc553e9eceef6040fb55fb41722d63bb943b8ea7d691",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "外からの資金を拒まず迎える",
           "gloss": "受け入れに積極的な",
           "status": "verified"
@@ -375,7 +334,7 @@
         {
           "key": "mw/1/adjective/14.especially/1",
           "fingerprint": "633da51ef60eca08989fb9049ee03edd560cbca5125d4e87f759942b25dc642a",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "利用者を受け入れる時間内にある",
           "gloss": "営業中の",
           "status": "verified"
@@ -383,7 +342,7 @@
         {
           "key": "mw/1/adjective/15a(1)/1",
           "fingerprint": "e20b00fa80296c4883159dca68c66bb1088f7627c1b1cd100d5d32456862a673",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "商人の活動を縛る規制が少ない",
           "gloss": "自由な",
           "status": "verified"
@@ -391,7 +350,7 @@
         {
           "key": "mw/1/adjective/15a(2)/1",
           "fingerprint": "3b8526ad6e397c94d86dc6295276911028cb765e13975b7b5f822fe8bd42b163",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "人目を避けずに取引する",
           "gloss": "公然の",
           "status": "verified"
@@ -399,7 +358,7 @@
         {
           "key": "mw/1/adjective/15b/1",
           "fingerprint": "117f45b4282ffedc4004c0af26996e71d328cfaec26a67004139da4aea387064",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "国境を越える取引の障壁が低い",
           "gloss": "開放的な",
           "status": "verified"
@@ -416,7 +375,7 @@
           "key": "mw/1/adjective/18a/1",
           "fingerprint": "46d8ce2206003c8c7f3da1dc1cbbd3f491518a6cf2a861644cf7a08da34fefd3",
           "core": "c1",
-          "interpretation": "両端の値を範囲に含めない",
+          "interpretation": "両端を境にして端そのものは空ける",
           "gloss": "開いた",
           "status": "verified"
         },
@@ -455,7 +414,7 @@
         {
           "key": "mw/2/vt/2a/1",
           "fingerprint": "d52196b433b69e3d1e97df30d2d9f03ac7d761540200022cfb1f153c9ea09a9b",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "客を迎えて商売を始める",
           "gloss": "開店する",
           "status": "verified"
@@ -463,7 +422,7 @@
         {
           "key": "mw/2/vt/2b/1",
           "fingerprint": "bfab28937f037deabc84b771cf2ecc5604b3ba143a1639b0223244293f28a041",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "人が入れる範囲を広げる",
           "gloss": "開放する",
           "status": "verified"
@@ -479,7 +438,7 @@
         {
           "key": "mw/2/vt/3a/1",
           "fingerprint": "e11f630680969971312660705b7ee0f04e13e73540118737a4a0f215a1a6d1ea",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "胸の内を隠さず人に見せる",
           "gloss": "心を開く",
           "status": "verified"
@@ -487,7 +446,7 @@
         {
           "key": "mw/2/vt/3b/1",
           "fingerprint": "a0221da0ebaede16768485605f8208d3683935b7b9031c68795a542482a8809c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "見えていなかった問題に目を向けさせる",
           "gloss": "気づかせる",
           "status": "verified"
@@ -495,7 +454,7 @@
         {
           "key": "mw/2/vt/3c/1",
           "fingerprint": "60640537dad026c39d89233f3386932171b861e56447235331a252db38652e21",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "遮るものがなくなり景色が現れる",
           "gloss": "見えるようにする",
           "status": "verified"
@@ -527,8 +486,8 @@
         {
           "key": "mw/2/vt/6a/1",
           "fingerprint": "f053c029032bc6fa3d0f4e79e357348b4965aefe43f0c43c1881921527a09d1a",
-          "core": "c4",
-          "interpretation": "最初の言葉で式を始める",
+          "core": "c1",
+          "interpretation": "最初の言葉で式の幕を開ける",
           "gloss": "開会する",
           "status": "verified"
         },
@@ -559,7 +518,7 @@
         {
           "key": "mw/2/vi/3/1",
           "fingerprint": "ebfb3cf6a0b2883f2658aab9cd086c8ccdc724603e495cc477058eea86a2cd0b",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "考えを取り込む心の壁が薄れる",
           "gloss": "受け入れるようになる",
           "status": "verified"
@@ -575,7 +534,7 @@
         {
           "key": "mw/2/vi/5/1",
           "fingerprint": "3472fc2315dc62a4b4d94556e745266bd64e87124f7c67fea5d9383b495b2bdc",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "胸にしまっていたことを話し始める",
           "gloss": "打ち明ける",
           "status": "verified"
@@ -583,23 +542,23 @@
         {
           "key": "mw/2/vi/6a/1",
           "fingerprint": "ceaf0121236b6d245adae70373c9e488594106962290b986dd38442156991f96",
-          "core": "c4",
-          "interpretation": "最初の催しから会議が始まる",
+          "core": "c1",
+          "interpretation": "最初の催しで会議の幕が開く",
           "gloss": "開幕する",
           "status": "verified"
         },
         {
           "key": "mw/2/vi/7/1",
           "fingerprint": "8e8bf60abf676c71e6354785280cb77631d0b8f32633d348d2e30e16dabd17c6",
-          "core": "c4",
-          "interpretation": "主役より先に舞台を始める",
+          "core": "c1",
+          "interpretation": "主役より先に舞台の幕を開ける",
           "gloss": "前座を務める",
           "status": "verified"
         },
         {
           "key": "mw/3/noun/1/1",
           "fingerprint": "968fd7807fa938cb72e365044d6dcb8e1eac180a9d754a503bda0cceee993b8e",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "視聴者を番組に引き込む最初の部分",
           "gloss": "冒頭",
           "status": "verified"
@@ -623,7 +582,7 @@
         {
           "key": "mw/3/noun/3/1",
           "fingerprint": "301f395b02390ac3fd91edd9ad03dd64fe830c8c7f0f549a06c3706ae16ed5dc",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "資格を広く認める競技会",
           "gloss": "オープン大会",
           "status": "verified"
@@ -631,7 +590,7 @@
         {
           "key": "mw/3/noun/4/1",
           "fingerprint": "623c060e95c10f3854beadca2645777354ce6a9589443e2d59e480e19e499fad",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "隠れた問題が人目に触れる",
           "gloss": "表面化する",
           "status": "verified"
@@ -639,7 +598,7 @@
         {
           "key": "extra/open up opportunities",
           "fingerprint": "e6bb866a3665e68a9292e28c8cfdfa5317351dafe8695002fa7c6f7ccd65dcee",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "進める道が新しく増える",
           "gloss": "切り開く",
           "status": "verified"
@@ -647,7 +606,7 @@
         {
           "key": "extra/open to the public",
           "fingerprint": "6dd6fc6e1073be0b64e3dd42782f526df18b80d0502a129c748a218b2f25e7a5",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "一般の人が中に入れる",
           "gloss": "公開されている",
           "status": "verified"
@@ -655,7 +614,7 @@
         {
           "key": "extra/keep one's options open",
           "fingerprint": "cc3321ace442e49dbc95ffa3db067cefcea878dc83d01fdb54e950a7ba81fece",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "どの選択肢もまだ閉ざさない",
           "gloss": "選択の余地を残す",
           "status": "verified"
@@ -663,7 +622,7 @@
         {
           "key": "extra/keep an open mind",
           "fingerprint": "00f6617709557a4a2976b3289d5e6058940cf5fcdec2b21e11be216c4d76e02e",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "先入観で考えを締め出さない",
           "gloss": "偏見なく考える",
           "status": "verified"
@@ -679,7 +638,7 @@
         {
           "key": "extra/open to question",
           "fingerprint": "805addc2247e9865e6ffb8cdc038a491367ade0651821d4ada012872c3345cfc",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "確定せず疑う余地が残る",
           "gloss": "疑問の余地がある",
           "status": "verified"
@@ -687,7 +646,7 @@
         {
           "key": "extra/with open arms",
           "fingerprint": "16a3d6681adda2a7d3de15f73a39442f9ce112299c47c192505e77d6a3ee566c",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "両腕を広げるように迎え入れる",
           "gloss": "大歓迎で",
           "status": "verified"
@@ -695,15 +654,15 @@
         {
           "key": "extra/open a bank account",
           "fingerprint": "2aa78deec8eb25dd03cb865d931551f322e6450220aea26b35636ea9ef8b3164",
-          "core": "c4",
-          "interpretation": "銀行との取引を始められるようにする",
+          "core": "c1",
+          "interpretation": "銀行との取引の入口を作る",
           "gloss": "開設する",
           "status": "verified"
         },
         {
           "key": "extra/open the door to",
           "fingerprint": "63f479e3123d6c3f23698164b66dda4488472cf999a31b6beca5c8c997ad466d",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "次の段階に進む道を作る",
           "gloss": "道を開く",
           "status": "verified"
@@ -711,7 +670,7 @@
         {
           "key": "extra/open letter",
           "fingerprint": "82a1112eaff3a8a2c1221337bf82dbc8f4a7df37c3e43fb765716f083ac0949d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "宛先以外の人にも読めるようにする",
           "gloss": "公開の",
           "status": "verified"
@@ -719,7 +678,7 @@
         {
           "key": "extra/open up about",
           "fingerprint": "ff216324c3b491867491b28a12798ad39d5f58455207244b33589c824885ee6a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "心の内を相手に見せ始める",
           "gloss": "打ち明ける",
           "status": "verified"

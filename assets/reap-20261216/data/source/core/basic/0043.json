@@ -13,7 +13,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "人を指す空所",
+          "image": "人が入る空所を示す",
           "origin": {
             "parts": [
               {
@@ -191,7 +191,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "好みに合う",
+          "image": "照らし合わせてよく合う",
           "origin": {
             "parts": [
               {
@@ -199,37 +199,10 @@
                 "meaning": "喜ばせる"
               }
             ],
-            "meaning": "人の気に入る"
+            "meaning": "人の気に入る",
+            "detail": "古英語 gelic（似ている）。"
           },
-          "bridge": "古くは物が人を喜ばせた。今は好む人を主語にする。"
-        },
-        {
-          "id": "c2",
-          "image": "似た性質を持つ",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 gelic",
-                "meaning": "似ている"
-              }
-            ],
-            "meaning": "同じような姿をした"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "こんな感じで",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 gelic",
-                "meaning": "似ている"
-              }
-            ],
-            "meaning": "似ている"
-          },
-          "bridge": "話し言葉では、印象や発言をおおよその形で示す。"
+          "bridge": "好みに合えば「好き」、別の物と特徴が合えば「似ている」。会話では印象に近い言葉を添える。動詞は古くは物が人を喜ばせる形で使われた。"
         }
       ],
       "examples": [
@@ -269,7 +242,7 @@
           "key": "mw/1/vt/4/1",
           "fingerprint": "c616b7296972fd07df2a7b45b840af7f3ec8f9c47122af8eea56acb2fc29934b",
           "core": "c1",
-          "interpretation": "好意をボタンで伝える",
+          "interpretation": "好みに合うとボタンで示す",
           "gloss": "いいねを押す",
           "status": "verified"
         },
@@ -308,7 +281,7 @@
         {
           "key": "mw/3/adjective/1a/1",
           "fingerprint": "f55200a82ded7e17d1beadb45d784eddcc0f0c68084c22ef111c96c60f72925f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "大きさの点で共通している",
           "gloss": "同じような",
           "status": "verified"
@@ -316,7 +289,7 @@
         {
           "key": "mw/3/adjective/1b/1",
           "fingerprint": "305eb6143fe82994a982348b3f9dda441649c26f4ed89d32bd95caa2b3eabf7d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "描かれた姿が実物に近い",
           "gloss": "似ている",
           "status": "verified"
@@ -324,7 +297,7 @@
         {
           "key": "mw/3/adjective/2/1",
           "fingerprint": "f74dd9617adb658fd77443f55c4cc900d453df954942ce0022dbc226bea9b875",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "ある事態にかなり近づいている",
           "gloss": "～しそうだ",
           "status": "verified"
@@ -332,7 +305,7 @@
         {
           "key": "mw/4/preposition/1a/1",
           "fingerprint": "dd09d9e74508f3a364cd998d59a69b408bc2b2d285d350cf63bfecc9992b9a93",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "見える形を別の物に重ねる",
           "gloss": "～のように見える",
           "status": "verified"
@@ -340,7 +313,7 @@
         {
           "key": "mw/4/preposition/1b/1",
           "fingerprint": "6244d9d336e15e67983b3fcd42c4b609de9e47db02905b895303f3b0a3e05aa1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "行動がその人の普段の姿と重なる",
           "gloss": "～らしい",
           "status": "verified"
@@ -348,7 +321,7 @@
         {
           "key": "mw/4/preposition/1c/1",
           "fingerprint": "07169c3c0155a49229884a153be94aebe4398237395c5e69e8fb01d110e1757d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "示した額に近い見積もり",
           "gloss": "およそ",
           "status": "verified"
@@ -356,7 +329,7 @@
         {
           "key": "mw/4/preposition/2/1",
           "fingerprint": "0d6b5353fa4269901abac2e98b5d4761dbaa6a876476225615b8280ee9c337b7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "技量が手本となる人に近い",
           "gloss": "～並みに",
           "status": "verified"
@@ -364,7 +337,7 @@
         {
           "key": "mw/4/preposition/3/1",
           "fingerprint": "34e33c0786eeaa64ba244ef5504d904c27599eb2a097c7d013dc8dc7a5437362",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "今の空模様が雪の兆しと重なる",
           "gloss": "～になりそうだ",
           "status": "verified"
@@ -372,7 +345,7 @@
         {
           "key": "mw/4/preposition/4/1",
           "fingerprint": "e9972caa650dbeea61c45260b8bec2b88ad019da39e40a11c50ff4485e1d5f1d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "同じ種類の代表例を挙げる",
           "gloss": "～のような",
           "status": "verified"
@@ -380,15 +353,15 @@
         {
           "key": "mw/4/preposition/5/1",
           "fingerprint": "666df7a9b441adc334223707239b3e4788ee7582f370f7d177cacae33f018370",
-          "core": "c2",
-          "interpretation": "like anythingで動作の勢いを強める",
+          "core": "c1",
+          "interpretation": "比べるものをぼかし勢いを強調する",
           "gloss": "ものすごく",
           "status": "verified"
         },
         {
           "key": "mw/5/noun/1a/1",
           "fingerprint": "026ac2b50f08f627e6ddf29dbb1a0843ac102c6a59446ac7fcb9bbbe5302d7ec",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "比べられるほど似たもの",
           "gloss": "～に匹敵するもの",
           "status": "verified"
@@ -396,7 +369,7 @@
         {
           "key": "mw/5/noun/1b/1",
           "fingerprint": "80ea1eec315dbcf324e5504b0e921b6d7b8a958323574143baa5093a04f33768",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "自分と同じ部類に入る人たち",
           "gloss": "同類",
           "status": "verified"
@@ -404,7 +377,7 @@
         {
           "key": "mw/5/noun/2/1",
           "fingerprint": "fb7239b8b083fc8ddae100d81c832236f4140bd561ee3c0e68d48898048f092b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "共通点のあるもの同士を指す",
           "gloss": "類",
           "status": "verified"
@@ -412,7 +385,7 @@
         {
           "key": "mw/6/adverb/2/1",
           "fingerprint": "0347ac51c95262753fcab02b966bba37330ebabb959b6e4a417b332955ec6f99",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "起こっても不思議ではないと見込む",
           "gloss": "たぶん",
           "status": "verified"
@@ -420,7 +393,7 @@
         {
           "key": "mw/6/adverb/3a/1",
           "fingerprint": "9f67f0cdaa854be8ba02db44fd2dcbd2728483e5133dd5f4ba954cb83363421c",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "見た印象を言い切らずに添える",
           "gloss": "～みたいに",
           "status": "verified"
@@ -428,7 +401,7 @@
         {
           "key": "mw/6/adverb/3b/1",
           "fingerprint": "cfc1c959145ee42cc2abb3bd2ca13c80a2d73cd7148eeadaa7b8abf5c3a39a62",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "強い実感に合う言葉を探す",
           "gloss": "もう",
           "status": "verified"
@@ -436,15 +409,15 @@
         {
           "key": "mw/6/adverb/3b/2",
           "fingerprint": "1e8e3ade5f7bb9a57511567141df12b55a2b287eaf5f2fb29a7d8e809495e708",
-          "core": "c3",
-          "interpretation": "言いにくい話の前に間を置く",
+          "core": "c1",
+          "interpretation": "ぴったりの言葉を探して間を置く",
           "gloss": "あの",
           "status": "verified"
         },
         {
           "key": "mw/6/adverb/4/1",
           "fingerprint": "c6ec6bec2320ed0c46742097c67cfdd83e16b114bb8996dfe11a69d507e0bfa2",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "数を大まかな印象で伝える",
           "gloss": "～くらい",
           "status": "verified"
@@ -452,7 +425,7 @@
         {
           "key": "mw/7/conjunction/1a/1",
           "fingerprint": "00fef4a1fc32b73022b8017a88a8c2702ceb6017666d0102c134c6ead74815e2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "目に入る様子から事態を推し量る",
           "gloss": "～みたいだ",
           "status": "verified"
@@ -460,7 +433,7 @@
         {
           "key": "mw/7/conjunction/1b/1",
           "fingerprint": "293c4c2236546d0174e9fdae7f9393cb9c1122216043da051b034371a80e0bdd",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "普通ではないほどの勢いにたとえる",
           "gloss": "必死で",
           "status": "verified"
@@ -468,7 +441,7 @@
         {
           "key": "mw/7/conjunction/2/1",
           "fingerprint": "efe3bd4951c0e2f75bb0289f856031e52045095206d84103fdb51ceb73207ea5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "動作の仕方を別の人と比べる",
           "gloss": "～のように",
           "status": "verified"
@@ -476,7 +449,7 @@
         {
           "key": "mw/7/conjunction/3a/1",
           "fingerprint": "c0a90afe71e95d7448e86e6e29315ef005f9683e645b416b846d2438b07cb50f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "示されたやり方に合わせる",
           "gloss": "～のとおりに",
           "status": "verified"
@@ -484,15 +457,15 @@
         {
           "key": "mw/7/conjunction/3b/1",
           "fingerprint": "f0b1bf41182f0a2bf4d235657d33d25559b1bc8e66be9cf326b898a020294d5c",
-          "core": "c3",
-          "interpretation": "そのときの反応をせりふで再現する",
+          "core": "c1",
+          "interpretation": "実際の反応に近いせりふを示す",
           "gloss": "～って言う",
           "status": "verified"
         },
         {
           "key": "mw/7/conjunction/3b/2",
           "fingerprint": "c5ba0375474de693d6c815897b1da000ba54404db4baef9b7567d002db8e57ea",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "頭に浮かんだ疑問をそのまま示す",
           "gloss": "～って感じだ",
           "status": "verified"
@@ -500,7 +473,7 @@
         {
           "key": "mw/7/conjunction/4/1",
           "fingerprint": "645f22544c7eb1cbab0abf2a21b7e61a597870cbed0665f2d4c3e7ea78ba97ac",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "似た状況を一例として挙げる",
           "gloss": "例えば～のとき",
           "status": "verified"
@@ -508,7 +481,7 @@
         {
           "key": "mw/9/adjective combining form/—/1",
           "fingerprint": "c7f7645279d89dc9d034d8261711661a37afb2c901dbe7653c1be8ff7f25e82c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "語尾につき材質に似た性質を添える",
           "gloss": "～のような",
           "status": "verified"
@@ -564,23 +537,23 @@
         {
           "key": "extra/feel like doing",
           "fingerprint": "11ac13b3d984bcb042a31927957086f218a0318410f8109ac7bbc723fce12564",
-          "core": "c2",
-          "interpretation": "気持ちがその行動に向かない",
+          "core": "c1",
+          "interpretation": "今の気分にその行動が合わない",
           "gloss": "～する気になれない",
           "status": "verified"
         },
         {
           "key": "extra/what ... like",
           "fingerprint": "500c75b511113e6e59c15388bb576d22223b66b9ecf077051e15953c85380f6c",
-          "core": "c2",
-          "interpretation": "どんな特徴の人かたずねる",
+          "core": "c1",
+          "interpretation": "どんな人物像が当てはまるかを聞く",
           "gloss": "どんな人",
           "status": "verified"
         },
         {
           "key": "extra/what ... look like",
           "fingerprint": "41ef7aab2b4f067852f3451d6b233b0a653c260fa90d98b88b378ff4be350124",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "外見で見分ける特徴をたずねる",
           "gloss": "どんな見た目",
           "status": "verified"
@@ -588,7 +561,7 @@
         {
           "key": "extra/more like",
           "fingerprint": "b6067f0780160c2292ca52bd2a714971ffd74cf996e2cd9ddbe200a5768afc69",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "二つのうち近い方にたとえ直す",
           "gloss": "むしろ～に近い",
           "status": "verified"
@@ -596,7 +569,7 @@
         {
           "key": "extra/nothing like",
           "fingerprint": "bef1d38e1b92bec441ab0ff9f22198164392c7e842f10eeed9c11c57ace420e5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "似ている部分が少しもない",
           "gloss": "全然似ていない",
           "status": "verified"
@@ -604,7 +577,7 @@
         {
           "key": "extra/and the like",
           "fingerprint": "5a0ff41bfd723faa19f9915ff07560c40cae04099177564becb47abf68c0b44a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "列挙した例と共通するものを添える",
           "gloss": "～など",
           "status": "verified"
@@ -612,7 +585,7 @@
         {
           "key": "extra/the likes of",
           "fingerprint": "cb5dcfd0e7a2adf170d480d277a0fc6d128f5adfc4cde60883c180e1facfdcf8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "自分をある部類に入れてへりくだる",
           "gloss": "自分のような者",
           "status": "verified"

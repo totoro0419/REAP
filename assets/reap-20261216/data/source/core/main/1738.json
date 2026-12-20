@@ -12,39 +12,21 @@
       "cores": [
         {
           "id": "c1",
-          "image": "人の目を引くもの",
+          "image": "目の前に広がる眺め",
           "origin": {
             "parts": [
               {
                 "form": "ラテン語 spectare",
-                "meaning": "眺める"
+                "meaning": "眺める、見る"
               },
               {
                 "form": "-culum",
-                "meaning": "もの、手段"
+                "meaning": "もの、手段、道具"
               }
             ],
             "meaning": "見る対象"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "見るための眼鏡",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 spectare",
-                "meaning": "見る"
-              },
-              {
-                "form": "-culum",
-                "meaning": "道具"
-              }
-            ],
-            "meaning": "見るための道具"
-          },
-          "bridge": ""
+          "bridge": "見られる側なら人目を引く光景。見る側では複数形で両目の前に置く眼鏡を指す。"
         }
       ],
       "examples": [
@@ -75,15 +57,15 @@
         {
           "key": "mw/1/noun/2/1",
           "fingerprint": "693813af41879b6d3845b1438039fd1bcaa926bde49e495bd945c2b5f7e5b73a",
-          "core": "c2",
-          "interpretation": "両目の前に置いて視力を補う道具",
+          "core": "c1",
+          "interpretation": "目の前の眺めを鮮明にする道具",
           "gloss": "眼鏡",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/3/1",
           "fingerprint": "926d37354e5ceddd08b94f6c6ffcc241aad925d72ea932924855216eb3157a01",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "眼鏡の縁のように両目を囲む模様",
           "gloss": "眼鏡状の模様",
           "status": "verified"

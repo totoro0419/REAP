@@ -27,27 +27,10 @@
                 "meaning": "いつも"
               }
             ],
-            "meaning": "まったく～ない"
+            "meaning": "まったく～ない",
+            "detail": "an（一つ）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "一つもない",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 ne",
-                "meaning": "～ない"
-              },
-              {
-                "form": "an",
-                "meaning": "一つ"
-              }
-            ],
-            "meaning": "一つとしてない"
-          },
-          "bridge": ""
+          "bridge": "返事なら相手の申し出を、名詞の前ならその存在や量をまるごと否定する。"
         },
         {
           "id": "c3",
@@ -124,7 +107,7 @@
         {
           "key": "mw/1/adverb/4/1",
           "fingerprint": "ac9e55b8ce722557c768d708f1ba99bcb43d28b979054754cdcb53c7f80197f4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "小さなことの部類には入らない",
           "gloss": "大した～だ",
           "status": "verified"
@@ -148,8 +131,8 @@
         {
           "key": "mw/1/adverb/7/1",
           "fingerprint": "1abdfc092b42619f6fd10f735e4e5f8aedf483cd8d9baeb06956c9eaacbec416",
-          "core": "c2",
-          "interpretation": "必要な作業を一つ省ける",
+          "core": "c1",
+          "interpretation": "縫う必要がないと打ち消す",
           "gloss": "縫わずにできる",
           "status": "verified"
         },
@@ -164,7 +147,7 @@
         {
           "key": "mw/2/adjective/1a/1",
           "fingerprint": "98c3e100e73a7aae78b470fd2f29cac7467b912c73cce327cb3b9fb6e4c85676",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "残っている量がゼロだ",
           "gloss": "全くない",
           "status": "verified"
@@ -172,7 +155,7 @@
         {
           "key": "mw/2/adjective/1b/1",
           "fingerprint": "b9dc5610bd6b612cd2b33cd92838134a81780db85c8d64f421253c22ccd175d0",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "ほぼ時間を必要としない",
           "gloss": "すぐに",
           "status": "verified"
@@ -180,7 +163,7 @@
         {
           "key": "mw/2/adjective/2/1",
           "fingerprint": "c6f04ea21079bceba414e71edf6bd2c2149857d0f841c7bab233722656d1e4f4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "その種の人には当てはまらない",
           "gloss": "～なんかではない",
           "status": "verified"
@@ -188,7 +171,7 @@
         {
           "key": "mw/2/adjective/3/1",
           "fingerprint": "cc5dc82d3ec482e0a99486e6a570e814a9a3fdc1069bb4fef7f9aca1e0789189",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "余分な飾りを一切付けない",
           "gloss": "飾り気のない",
           "status": "verified"
@@ -244,7 +227,7 @@
         {
           "key": "extra/no＋動名詞",
           "fingerprint": "279f371e368dde8ad8a8df07c23c6a0f254a22f12c4e52465e187936c60619bf",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "その行為を一切認めない",
           "gloss": "～禁止",
           "status": "verified"
@@ -260,7 +243,7 @@
         {
           "key": "extra/no matter how",
           "fingerprint": "ecf95c9ba086ae719139ce0ecd249eb4bc2b608fb5d2eed99bff42b8b8287fb9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "程度の違いが結果を左右しない",
           "gloss": "どんなに～でも",
           "status": "verified"
@@ -276,7 +259,7 @@
         {
           "key": "extra/no wonder",
           "fingerprint": "f27f67e2e12d513c9874de287c82a4026fe50f580f7bbaf213feaf4cc45ecd55",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "不思議に思う余地がない",
           "gloss": "～も当然だ",
           "status": "verified"
@@ -284,7 +267,7 @@
         {
           "key": "extra/no doubt",
           "fingerprint": "bb5af19df6fe38c23ab854aa5c1b36c29396f6cec4ada825ba6a9a6edd83af73",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "疑う余地がないと見込む",
           "gloss": "きっと",
           "status": "verified"
@@ -292,7 +275,7 @@
         {
           "key": "extra/no use doing",
           "fingerprint": "06b52ef813ad42bf144caa9792b44955c1e9e8fbb0d6a9204ea453109fe285e9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "その行為から得るものがない",
           "gloss": "～しても無駄だ",
           "status": "verified"
@@ -300,7 +283,7 @@
         {
           "key": "extra/no need to do",
           "fingerprint": "48eef681a925a60327e5e1493f40109b983b69f00b8ffd1554c8748c277be15e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "求められる必要性がない",
           "gloss": "～する必要はない",
           "status": "verified"
@@ -316,7 +299,7 @@
         {
           "key": "extra/no way",
           "fingerprint": "e23bd41f658e761adf8a6c8e69dae3e89ccfca8642200d23757ca6c04cac8cab",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "実現に至る道筋が一つもない",
           "gloss": "とても～できない",
           "status": "verified"
@@ -324,7 +307,7 @@
         {
           "key": "extra/no ... without",
           "fingerprint": "7df31c0deec4513ea7f44fe235b88af2ac4ba49b0378f28ea0a6ae28df0cf9a0",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "条件が欠ければ少しも成立しない",
           "gloss": "～なしにはあり得ない",
           "status": "verified"
@@ -332,7 +315,7 @@
         {
           "key": "extra/no one",
           "fingerprint": "8f9132ef6265dc78614974665e5939441cdf97ec3dcf62d3269d1b69b1674b56",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一人の例外も残さず否定する",
           "gloss": "誰も～ない",
           "status": "verified"
@@ -350,7 +333,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "湧き出る源",
+          "image": "奥から水が湧く井戸",
           "origin": {
             "parts": [
               {
@@ -360,25 +343,11 @@
             ],
             "meaning": "泉、井戸"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "深くくぼんだ所",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 wella",
-                "meaning": "泉、井戸"
-              }
-            ],
-            "meaning": "井戸"
-          },
-          "bridge": "水があるかに関係なく、井戸の形に着目する。"
+          "bridge": "井戸の奥から湧く力と、深くくぼんだ形の両方に注目する。"
         },
         {
           "id": "c3",
-          "image": "十分によい状態",
+          "image": "十分によい具合に",
           "origin": {
             "parts": [
               {
@@ -388,21 +357,7 @@
             ],
             "meaning": "うまく、十分に"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c4",
-          "image": "応答の間を作る",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 wel",
-                "meaning": "よく"
-              }
-            ],
-            "meaning": "よく、よろしい"
-          },
-          "bridge": "話の区切りで相手の言葉を受けたり、言葉を探したりする。"
+          "bridge": "「よし」と話を受けて間を取る用法では、よいという評価は薄れている。"
         }
       ],
       "examples": [
@@ -441,15 +396,15 @@
         {
           "key": "mw/1/noun/4/1",
           "fingerprint": "e394bfdb191a0a0440a43c841629174d1fdf614019a5750bb2d72713564fc9a8",
-          "core": "c2",
-          "interpretation": "光を下へ通す縦長の空間",
+          "core": "c1",
+          "interpretation": "井戸のような縦穴で光を通す",
           "gloss": "採光用の吹き抜け",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/5a/1",
           "fingerprint": "d8039a2e2130ecf2d5d48ad5bd48bf4f85608809cbfcb73860bb301ebf4881d8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "周囲より低くして液体を入れる所",
           "gloss": "くぼみ",
           "status": "verified"
@@ -457,7 +412,7 @@
         {
           "key": "mw/1/noun/6a/1",
           "fingerprint": "15bf5a48f8b22d100677dfdd19c1467bef51f06b78e10f6e89c2479c1c453cd0",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "高い壁に囲われた深い空間",
           "gloss": "井戸の底のような所",
           "status": "verified"
@@ -465,7 +420,7 @@
         {
           "key": "mw/1/noun/6b/1",
           "fingerprint": "4e18861b6d26e94584c71315953d349d36362c42c8079867d191b4486bc9050f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "下へ深く延びる穴",
           "gloss": "縦穴",
           "status": "verified"
@@ -673,16 +628,16 @@
         {
           "key": "mw/4/interjection/1/1",
           "fingerprint": "182a59122ec1aad2db8d10f752c7b509d5dd5f0236a314e73c2a0132e533647b",
-          "core": "c4",
-          "interpretation": "話を再開する区切りを入れる",
+          "core": "c3",
+          "interpretation": "「よし」と区切って話を進める",
           "gloss": "さて",
           "status": "verified"
         },
         {
           "key": "mw/4/interjection/2/1",
           "fingerprint": "1cc4210f3d6f08bb50cab142ac65e48220eab1651f7903ac3b138784659ecaa9",
-          "core": "c4",
-          "interpretation": "驚きでひと呼吸置く",
+          "core": "c3",
+          "interpretation": "意外なことを受けてひと呼吸置く",
           "gloss": "おや",
           "status": "verified"
         },
@@ -762,7 +717,7 @@
           "key": "extra/as well",
           "fingerprint": "a2f3ced8c4d5b4971afafa297fe4c4897198038f2f50e377a89d57d598c2a671",
           "core": "c3",
-          "interpretation": "先のものに並べて追加する",
+          "interpretation": "先のものと同様に加える",
           "gloss": "～も",
           "status": "verified"
         },
@@ -778,7 +733,7 @@
           "key": "extra/as well as 追加",
           "fingerprint": "74568566daf53bb99c0b867dffa019a3896a41f6889e08c5a718155674b4845a",
           "core": "c3",
-          "interpretation": "すでにある一つに別のものも並べる",
+          "interpretation": "先のものと同じように並べる",
           "gloss": "～に加えて",
           "status": "verified"
         },

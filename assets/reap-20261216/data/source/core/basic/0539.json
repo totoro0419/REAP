@@ -398,7 +398,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "次にそうなると見込む",
+          "image": "そうなるものと定める",
           "origin": {
             "parts": [
               {
@@ -408,35 +408,7 @@
             ],
             "meaning": "義務を負う"
           },
-          "bridge": "義務から、避けられない成り行きや改まった未来へ。"
-        },
-        {
-          "id": "c2",
-          "image": "そうすると定める",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 sceal",
-                "meaning": "義務を負う"
-              }
-            ],
-            "meaning": "義務を負う"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "次の行動を相談する",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 sceal",
-                "meaning": "義務を負う"
-              }
-            ],
-            "meaning": "義務を負う"
-          },
-          "bridge": "自分たちが何をすべきか相手の意向を聞く。"
+          "bridge": "成り行きとして見込む場合も、規則や意志で決める場合もある。疑問文ならどうするかを相手に委ねる。"
         }
       ],
       "examples": [
@@ -459,7 +431,7 @@
         {
           "key": "mw/1/auxiliary verb/2/1",
           "fingerprint": "1f208bfbc98d217a55d1f38a0be54603d716b17aa1898b50e739e88a93b6535c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "妨げを許さない決意を示す",
           "gloss": "絶対に〜させない",
           "status": "verified"
@@ -467,7 +439,7 @@
         {
           "key": "mw/1/auxiliary verb/3a/1",
           "fingerprint": "e58e5ed56201720b7d98a3c3f80b47bdd1c3d781f7bc05b2bc995f26732bfd4f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手のすべきことを強く指定する",
           "gloss": "〜しなさい",
           "status": "verified"
@@ -475,7 +447,7 @@
         {
           "key": "mw/1/auxiliary verb/3b/1",
           "fingerprint": "0b1c22431bf7dfc9aa5a3845190e913cb12a88eade0ec7f1485ab93978f9107b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "規則として権利を定める",
           "gloss": "〜を持つものとする",
           "status": "verified"
@@ -483,23 +455,23 @@
         {
           "key": "extra/Shall I ...?（申し出）",
           "fingerprint": "686b2ebcbf984f594e065e06ea74d8674f2993ea0280247ef1aa3e20b0bdac8a",
-          "core": "c3",
-          "interpretation": "自分が動くことを相手に申し出る",
+          "core": "c1",
+          "interpretation": "自分が動くのがよいか意向を聞く",
           "gloss": "〜しましょうか",
           "status": "verified"
         },
         {
           "key": "extra/Shall we ...?（提案）",
           "fingerprint": "fbc1b49826bf2d5a44270f18903a49ef485766011c02c51308b964bf55bd4f5e",
-          "core": "c3",
-          "interpretation": "一緒に取る行動を提案する",
+          "core": "c1",
+          "interpretation": "一緒にそうしようかと持ちかける",
           "gloss": "〜しませんか",
           "status": "verified"
         },
         {
           "key": "extra/疑問詞 + shall I（指示を仰ぐ）",
           "fingerprint": "d3bac776861ebc2c9baa641ffa7eaa028e7103a3b0c297d1b8cc2beb46d51656",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "自分の行動について指示を求める",
           "gloss": "どこに〜しましょうか",
           "status": "verified"
@@ -507,7 +479,7 @@
         {
           "key": "extra/疑問詞 + shall we（相談）",
           "fingerprint": "36094c69e6c6cb130f4c93579ca8955de82ccd81825a484ae09eff431bf03e52",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "一緒に動く時刻を相談する",
           "gloss": "何時に〜しようか",
           "status": "verified"
@@ -515,7 +487,7 @@
         {
           "key": "extra/let's ... shall we?",
           "fingerprint": "257799ed74e17bb7d390a8a585edc6e5b635e0095fcc99be099125287bb8511c",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "提案に同意するか相手に確かめる",
           "gloss": "そうしましょうか",
           "status": "verified"
@@ -523,7 +495,7 @@
         {
           "key": "extra/you shall（約束）",
           "fingerprint": "88c609b7df205c2eba24f35b502a83f07fe314bc9b83a4c1add35c1481f13a60",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手に届くことを話し手が確約する",
           "gloss": "必ず〜します",
           "status": "verified"
@@ -531,7 +503,7 @@
         {
           "key": "extra/shall not / shan't",
           "fingerprint": "b1d6396c7b6bdb265f82fde72c30a94fc429faa43efbec5c9e52ba5b09fc8920",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "忘れないと強く心に決める",
           "gloss": "決して〜しない",
           "status": "verified"

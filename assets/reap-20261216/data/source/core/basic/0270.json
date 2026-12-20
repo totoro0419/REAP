@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "元の所へ戻る",
+          "image": "出発点へ折り返す",
           "origin": {
             "parts": [
               {
@@ -26,61 +26,7 @@
             ],
             "meaning": "向き直って戻る"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "受けたものに応じて返す",
-          "origin": {
-            "parts": [
-              {
-                "form": "古仏語 re-",
-                "meaning": "元へ"
-              },
-              {
-                "form": "torner",
-                "meaning": "向きを変える"
-              }
-            ],
-            "meaning": "向き直って戻る"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "結果を届ける",
-          "origin": {
-            "parts": [
-              {
-                "form": "古仏語 re-",
-                "meaning": "元へ"
-              },
-              {
-                "form": "torner",
-                "meaning": "向きを変える"
-              }
-            ],
-            "meaning": "向き直って戻る"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c4",
-          "image": "投じたものから得る",
-          "origin": {
-            "parts": [
-              {
-                "form": "古仏語 re-",
-                "meaning": "元へ"
-              },
-              {
-                "form": "torner",
-                "meaning": "向きを変える"
-              }
-            ],
-            "meaning": "向き直って戻る"
-          },
-          "bridge": ""
+          "bridge": "働きかけに対して答えや結果が返ってくる。投じたものに対して返るのは利益や成果。"
         }
       ],
       "examples": [
@@ -119,7 +65,7 @@
         {
           "key": "mw/1/vi/4/1",
           "fingerprint": "195ae7c06719843a48eb74b1b6b3765c724b6f4c74c64a4afa1d71eca373358c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手の発言に鋭く応じる",
           "gloss": "言い返す",
           "status": "verified"
@@ -127,24 +73,24 @@
         {
           "key": "mw/1/vt/1a/1",
           "fingerprint": "9b764fcf3052018d36cf4f4ff57e327dbc1eceb237cc5802ee8cae79d9cfa42d",
-          "core": "c3",
-          "interpretation": "集めた数値を本部へ届ける",
+          "core": "c1",
+          "interpretation": "本部に数値をまとめて返す",
           "gloss": "報告する",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/1b/1",
           "fingerprint": "f99599e42a3bd2efc17e13bf5a4000def731169ebbab8c152aa47198e0421fa7",
-          "core": "c3",
-          "interpretation": "選挙で代表を議会へ送り出す",
+          "core": "c1",
+          "interpretation": "選挙の答えとして代表を議会に送る",
           "gloss": "選出する",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/1c/1",
           "fingerprint": "2d7ef737736400a7d5c9e16c6c3efbcece3b27cda0865ef024af3e0b0f01f24e",
-          "core": "c3",
-          "interpretation": "審議の結果を法廷に伝える",
+          "core": "c1",
+          "interpretation": "審議を託した法廷へ答えを返す",
           "gloss": "評決を下す",
           "status": "verified"
         },
@@ -175,15 +121,15 @@
         {
           "key": "mw/1/vt/4/1",
           "fingerprint": "2fdfbfd1a10aa4bd768d26ecd99fc268b852574148b6615aa64db27e5a39ab29",
-          "core": "c4",
-          "interpretation": "事業が費用を上回る金を生む",
+          "core": "c1",
+          "interpretation": "かけた費用以上の金が返る",
           "gloss": "利益を生む",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/5a/1",
           "fingerprint": "8c1117d1ebba1c581d8da13c444dfb7245bb1a7be5471e12be218e86644f3d4a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "受けた親切に親切で応じる",
           "gloss": "恩返しする",
           "status": "verified"
@@ -191,7 +137,7 @@
         {
           "key": "mw/1/vt/5a.also/1",
           "fingerprint": "c3ec1c9b77cb97ea419138e06ed277e1988aedff9ce25e9274f47647609b1d70",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "かかってきた電話に応じる",
           "gloss": "折り返し電話する",
           "status": "verified"
@@ -207,7 +153,7 @@
         {
           "key": "mw/1/vt/5c/1",
           "fingerprint": "a0dbd84f2c4defa0e642b504f91fc5d46a0117b5a45fc0de2f0802aa276ff702",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "届いた音を反射する",
           "gloss": "こだまさせる",
           "status": "verified"
@@ -215,7 +161,7 @@
         {
           "key": "mw/1/vt/8a/1",
           "fingerprint": "14c2d06f3266cddfea3c75fd638398946c7ef4eb411cddd00a26b42d56d359fa",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手の打球を打ち返す",
           "gloss": "返球する",
           "status": "verified"
@@ -223,7 +169,7 @@
         {
           "key": "mw/1/vt/8b/1",
           "fingerprint": "c5866c253a78a80c816ead6b30a35c9ef90702adc3be8f61f2324f397fa25cd7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "蹴られた球を相手側へ運ぶ",
           "gloss": "リターンする",
           "status": "verified"
@@ -255,15 +201,15 @@
         {
           "key": "mw/2/noun/2b/1",
           "fingerprint": "9ec7543abb1b4f9a2f6b8d9eabb9728416f4da533d6ae66e22535b6d60c64112",
-          "core": "c3",
-          "interpretation": "数値をまとめて提出する書類",
+          "core": "c1",
+          "interpretation": "求められた数値をまとめて返す書類",
           "gloss": "年次報告書",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/2c(1)/1",
           "fingerprint": "70486263cb641e9476e667688f7c35ab5484e49941dfcf9271d1d5b0c6c4835f",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "開票所から届く途中の数字",
           "gloss": "開票速報",
           "status": "verified"
@@ -271,7 +217,7 @@
         {
           "key": "mw/2/noun/2c(2)/1",
           "fingerprint": "29207d4681f9fb6fbfa5381f019deb04d5121cb37195b2fbe7f8fefd5abc7285",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "選挙の結果を公に記す書類",
           "gloss": "公式結果",
           "status": "verified"
@@ -279,7 +225,7 @@
         {
           "key": "mw/2/noun/2c(3)/1",
           "fingerprint": "92faf02dbb916039e0caecd8b20850baf6e1f96722b8926288d99163243990df",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "選挙を通じて再び議員になること",
           "gloss": "議会への復帰",
           "status": "verified"
@@ -287,15 +233,15 @@
         {
           "key": "mw/2/noun/2d(1)/1",
           "fingerprint": "1d6152da3a243c594664557273567e57e61e96ff0139372e4ef80ee3fa158e52",
-          "core": "c3",
-          "interpretation": "税額の計算を届け出る書類",
+          "core": "c1",
+          "interpretation": "求めに応じ税額を届け出る書類",
           "gloss": "確定申告書",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/2d(2)/1",
           "fingerprint": "87b100c587bd7349ce3afc46415e44214068a95d8bf7e3ef0cd1a64e0a487de1",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "所有物を一覧で報告する書類",
           "gloss": "財産申告書",
           "status": "verified"
@@ -319,7 +265,7 @@
         {
           "key": "mw/2/noun/4b/1",
           "fingerprint": "0175554f51b51e461a0511f9f47d3af388b58b0d7009a993c7edf8c9b966d6c2",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "航海による取引で得た収入",
           "gloss": "収益",
           "status": "verified"
@@ -327,7 +273,7 @@
         {
           "key": "mw/2/noun/4c(1)/1",
           "fingerprint": "f16882893c3f1fd94a556e2474cb108dbec270a614ca62ae8e424f10ac28dca9",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "費やした労力に対する実入り",
           "gloss": "収穫",
           "status": "verified"
@@ -335,15 +281,15 @@
         {
           "key": "mw/2/noun/4c(2)/1",
           "fingerprint": "e7b4dc84a71a31ac0422f28d1124328e8c4b1d9f48dd0603ce8fffd860b1f296",
-          "core": "c4",
-          "interpretation": "練習が試合で生んだ効果",
+          "core": "c1",
+          "interpretation": "練習の積み重ねが試合で実る",
           "gloss": "成果",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/4d/1",
           "fingerprint": "5d95131d439e461ff0f35a83a23b646a1c15ede627f336c6dd0af64495d56dc1",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "投資額に対して得た利益",
           "gloss": "投資収益",
           "status": "verified"
@@ -383,7 +329,7 @@
         {
           "key": "mw/2/noun/6a/1",
           "fingerprint": "1b8319e0e5949523849de2f7c5b18572b3fb060678481cddab3de174e0462270",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "助けてもらったことへの報い",
           "gloss": "お返し",
           "status": "verified"
@@ -391,7 +337,7 @@
         {
           "key": "mw/2/noun/6b/1",
           "fingerprint": "a39ea15868aadd4de4beadb9e3b990df8ec848cd62d4bd608238986139675371",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "問いに対して示した反応",
           "gloss": "返答",
           "status": "verified"
@@ -399,7 +345,7 @@
         {
           "key": "mw/2/noun/7b/1",
           "fingerprint": "d2a661d477046d65dfc6f67d7df8d78774218c228201c28ca9c6e2ce593ff51d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手の球を打ち返したもの",
           "gloss": "返球",
           "status": "verified"
@@ -415,7 +361,7 @@
         {
           "key": "mw/3/adjective/2a/1",
           "fingerprint": "d18089487d43077b6c959f394dc4265f3f4aa0a53668585c7c66a9680d758405",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "先に渡した相手から戻る球",
           "gloss": "折り返しの",
           "status": "verified"
@@ -423,7 +369,7 @@
         {
           "key": "mw/3/adjective/2b/1",
           "fingerprint": "1476a2e84ad292221040b63c89473b466e06726db1aa143edd0e7f1ab70df309",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "同じ相手ともう一度戦う",
           "gloss": "再試合の",
           "status": "verified"
@@ -455,7 +401,7 @@
         {
           "key": "extra/in return for",
           "fingerprint": "f62ebf5185230b59a3842d02ad61dc526a6202c8496cdb9d12e42bbe720bfeb9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "してもらったことへの感謝として",
           "gloss": "〜のお礼に",
           "status": "verified"
@@ -463,7 +409,7 @@
         {
           "key": "extra/in return",
           "fingerprint": "7af14199485973858b58bab2046c2c59bdf3c9e55f0d93962880a8a3f1a3d284",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手に求める埋め合わせ",
           "gloss": "見返り",
           "status": "verified"
@@ -487,7 +433,7 @@
         {
           "key": "extra/return a value",
           "fingerprint": "880dbc4418f9083860388bed4f7d119e5229588eba5fc14953ba7e1e8bb988f1",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "計算結果を呼び出し元に渡す",
           "gloss": "返す",
           "status": "verified"

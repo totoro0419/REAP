@@ -12,45 +12,17 @@
       "cores": [
         {
           "id": "c1",
-          "image": "位置を変える",
+          "image": "今いる位置から動く",
           "origin": {
             "parts": [
               {
                 "form": "ラテン語 movēre",
-                "meaning": "動かす"
+                "meaning": "動かす、動き出させる、揺り動かす"
               }
             ],
             "meaning": "動かす"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "事を先へ進める",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 movēre",
-                "meaning": "動き出させる"
-              }
-            ],
-            "meaning": "動き出させる"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "心を揺り動かす",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 movēre",
-                "meaning": "揺り動かす"
-              }
-            ],
-            "meaning": "揺り動かす"
-          },
-          "bridge": ""
+          "bridge": "動くのは体だけでなく、話し合いの段階や人の心の位置でもよい。"
         }
       ],
       "examples": [
@@ -65,7 +37,7 @@
         {
           "key": "mw/1/vi/1a(2)/1",
           "fingerprint": "379e9d6167cf7cf378083ac9410e2a1af38a89cf9c329a19da6aa9b30e2e711b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "双方の立場の隔たりが縮まる",
           "gloss": "近づく",
           "status": "verified"
@@ -81,8 +53,8 @@
         {
           "key": "mw/1/vi/1a(4)/1",
           "fingerprint": "5b2b8d1f39106d0074512a2dc0b8087fef445c1de7c561363bc09db34f72c126",
-          "core": "c2",
-          "interpretation": "時代の変化に合わせて変わる",
+          "core": "c1",
+          "interpretation": "時代と歩調を合わせて進む",
           "gloss": "時代に合わせる",
           "status": "verified"
         },
@@ -121,7 +93,7 @@
         {
           "key": "mw/1/vi/4/1",
           "fingerprint": "7f98d9d782509ee3df04d9ec4b748d8930efcf9a5c9727d676235519feebc352",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "目的に向けて行動を起こす",
           "gloss": "対応に乗り出す",
           "status": "verified"
@@ -137,7 +109,7 @@
         {
           "key": "mw/1/vi/5b/1",
           "fingerprint": "9ce02db35833cef02be424e56d0a47f68619c2c602ca6537cb000df918ba5934",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "滞っていた仕事が先へ進む",
           "gloss": "進展する",
           "status": "verified"
@@ -153,8 +125,8 @@
         {
           "key": "mw/1/vi/6/1",
           "fingerprint": "7b46b0a54d76e9d52123aa595ef338219db0e0eaa192531c98614347454366dd",
-          "core": "c2",
-          "interpretation": "審議してほしい内容を場に出す",
+          "core": "c1",
+          "interpretation": "審議を始めるため案を出す",
           "gloss": "動議を出す",
           "status": "verified"
         },
@@ -233,7 +205,7 @@
         {
           "key": "mw/1/vt/2c/1",
           "fingerprint": "fe5066e4b9db1f25b3b6ab576729142abfd2e8e5141ecf257a35224e099d20c6",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "気持ちだけの段階から行動に導く",
           "gloss": "行動に駆り立てる",
           "status": "verified"
@@ -249,7 +221,7 @@
         {
           "key": "mw/1/vt/4/1",
           "fingerprint": "ce9b3f803fb0f4fa9656b8d0bd22d37b6d747a48425bca1f295ec5b738ce91d1",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "人の心に働いて行動を促す",
           "gloss": "〜する気にさせる",
           "status": "verified"
@@ -257,7 +229,7 @@
         {
           "key": "mw/1/vt/5a/1",
           "fingerprint": "c75fc84f1ddb6bfc43cc1ec64dd77dae7ea7ddcbe112feabf62b60cb706cfc73",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "感情が強く揺さぶられる",
           "gloss": "感動する",
           "status": "verified"
@@ -265,7 +237,7 @@
         {
           "key": "mw/1/vt/5b/1",
           "fingerprint": "7b05b7802fb2bef86f0e9bdecd716d0913bec358ae5c5800c0f88663b922accd",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "涙が出るほど心を揺さぶる",
           "gloss": "泣かせる",
           "status": "verified"
@@ -273,15 +245,15 @@
         {
           "key": "mw/1/vt/6b/1",
           "fingerprint": "c72b756026d223edcdd83acffffe85e794fbddec605c8d1cf3810141830e04d6",
-          "core": "c2",
-          "interpretation": "裁判所に正式な判断を求める",
+          "core": "c1",
+          "interpretation": "裁判所に判断を促す手を打つ",
           "gloss": "申し立てる",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/7/1",
           "fingerprint": "157cdfbf8b0417bf6a82e364eca289f27a728e34e3bcdf3b630fa85e517c9b03",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "変更案を審議の場に出す",
           "gloss": "提案する",
           "status": "verified"
@@ -313,8 +285,8 @@
         {
           "key": "mw/2/noun/1b/1",
           "fingerprint": "d71a45edc63480d70e7c06b89635e9b12bebda832d5bb24330fd1e759c9a0f12",
-          "core": "c2",
-          "interpretation": "目的のために選んだ行動",
+          "core": "c1",
+          "interpretation": "目的へ一歩進むための行動",
           "gloss": "一手",
           "status": "verified"
         },
@@ -361,7 +333,7 @@
         {
           "key": "extra/move on to",
           "fingerprint": "79dddda1d47b203cef25e491157b7f3008d2c721db9204a536d0c8153462c48f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "今の話題を離れて先へ進む",
           "gloss": "次に移る",
           "status": "verified"
@@ -369,7 +341,7 @@
         {
           "key": "extra/move on emotionally",
           "fingerprint": "45b882f76a3e8ed03e978e1e004f357ded22f38fc65823590f143f4783e5f26f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "過去にとらわれず先へ進む",
           "gloss": "気持ちを切り替える",
           "status": "verified"
@@ -378,7 +350,7 @@
           "key": "extra/move in with",
           "fingerprint": "5a4ab54606572c00214690baa423e74fd21adbfbafb3ee901be2a4056435e227",
           "core": "c1",
-          "interpretation": "新しい住まいに生活を移す",
+          "interpretation": "相手の住まいに生活を移す",
           "gloss": "同居を始める",
           "status": "verified"
         },
@@ -425,7 +397,7 @@
         {
           "key": "extra/make the first move",
           "fingerprint": "f2c2433d39ea1d1a84c66ffcabd9d52c0baf4f3ae4f36f8f4a5a73928868d2ad",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手に先んじて行動を起こす",
           "gloss": "最初の一歩を踏み出す",
           "status": "verified"

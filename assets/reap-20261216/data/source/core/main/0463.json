@@ -79,7 +79,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "力を加えても曲がりにくい",
+          "image": "力をかけてもびくともしない",
           "origin": {
             "parts": [
               {
@@ -87,37 +87,10 @@
                 "meaning": "硬い・しなりにくい"
               }
             ],
-            "meaning": "柔軟に曲がらない"
+            "meaning": "柔軟に曲がらない",
+            "detail": "英語 stiff（硬直した死体を指す俗語）。米俗語 stiff（チップを渡さない）。"
           },
-          "bridge": "体や態度の硬さから、抵抗の強さや負担の重さへ。"
-        },
-        {
-          "id": "c2",
-          "image": "俗に人や不発のものを指す",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 stiff",
-                "meaning": "硬直した死体を指す俗語"
-              }
-            ],
-            "meaning": "硬直したものを指す名詞"
-          },
-          "bridge": "硬直した死体から、人の俗称や失敗作にも使う。"
-        },
-        {
-          "id": "c3",
-          "image": "期待されたものを渡さない",
-          "origin": {
-            "parts": [
-              {
-                "form": "米俗語 stiff",
-                "meaning": "チップを渡さない"
-              }
-            ],
-            "meaning": "受け取るはずのものを与えない"
-          },
-          "bridge": "詳しい由来は不確か。支払いや応対を拒む。"
+          "bridge": "硬直した体から人を指す俗称にもなる。支払いなどを拒む用法は由来が不確かだが、相手の求めに応じて動かない姿に重ねられる。"
         }
       ],
       "examples": [
@@ -285,14 +258,14 @@
           "key": "mw/2/adverb/3/1",
           "fingerprint": "875f1b6cf2b00d8ef4b18dfcb236b54841396a1cd5c9f2f47162cccf0e32aea6",
           "core": "c1",
-          "interpretation": "球がピンのすぐ近くで止まる",
+          "interpretation": "ピンのそばでぴたりと止まる",
           "gloss": "ピンそばに",
           "status": "verified"
         },
         {
           "key": "mw/3/noun/1/1",
           "fingerprint": "bfdf6ce12a2bf49d9ab60ccb2d429171b2cf460f7ae78eb34c12f782209b1f56",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "死後に硬直した体を指す俗語",
           "gloss": "死体",
           "status": "verified"
@@ -300,7 +273,7 @@
         {
           "key": "mw/3/noun/2a/1",
           "fingerprint": "841fa93b8e06868c0626aed6e35a699081f2a700dffb04235c5ee370807e564d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "定住しない人をぞんざいに呼ぶ",
           "gloss": "浮浪者",
           "status": "verified"
@@ -308,7 +281,7 @@
         {
           "key": "mw/3/noun/2b/1",
           "fingerprint": "58246c625e476d5c6e9edf98c911ea10a640b9c39e6eef9b6a0e6421f181e993",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "働いて暮らす人をくだけて呼ぶ",
           "gloss": "普通の労働者",
           "status": "verified"
@@ -316,7 +289,7 @@
         {
           "key": "mw/3/noun/2c/1",
           "fingerprint": "76881a4cdfadd2fbcc9d94956dfef296f3529da54d8a353e319551e6f14f6609",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "人を親しみや皮肉を込めて呼ぶ",
           "gloss": "やつ",
           "status": "verified"
@@ -324,23 +297,23 @@
         {
           "key": "mw/3/noun/3/1",
           "fingerprint": "53a7f8ca06f24cd050b4f6ab18c8e1a8a35fae0c8b95a20724e4d998805d3834",
-          "core": "c2",
-          "interpretation": "期待した反響が得られない作品",
+          "core": "c1",
+          "interpretation": "人の心を動かせず反応がない作品",
           "gloss": "大失敗作",
           "status": "verified"
         },
         {
           "key": "mw/4/vt/1a/1",
           "fingerprint": "5a6372ca8bf3486acf5efc42dff815faa17cd467253e0f3f096db47dfc63c684",
-          "core": "c3",
-          "interpretation": "受け取れるはずの謝礼を渡さない",
+          "core": "c1",
+          "interpretation": "求めに応じず謝礼を出さない",
           "gloss": "チップを払わない",
           "status": "verified"
         },
         {
           "key": "mw/4/vt/1b/1",
           "fingerprint": "52fd4d1ecc8f49c25364050836e30d0000cf6cf451860256ddc33f6338645b25",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "約束した価値のある物を渡さない",
           "gloss": "だます",
           "status": "verified"
@@ -348,7 +321,7 @@
         {
           "key": "mw/4/vt/1c/1",
           "fingerprint": "07da16276a37db33a74891e8b31c8bbac1f3d1574667f17ddc525f3e2bae076c",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "自分の払うべき分を人に負わせる",
           "gloss": "押し付ける",
           "status": "verified"
@@ -356,16 +329,16 @@
         {
           "key": "mw/4/vt/2/1",
           "fingerprint": "8a2ff8fa4b3ad88652c66b5f617769592db6f8b2ccec90e841c9d9376efd2304",
-          "core": "c3",
-          "interpretation": "期待された応対を拒む",
+          "core": "c1",
+          "interpretation": "相手の期待に応じず動かない",
           "gloss": "すっぽかす",
           "status": "verified"
         },
         {
           "key": "mw/4/vi/—/1",
           "fingerprint": "66f7d0555421402e7c08ccd65655057f827e0436350971790c0f7f137af9d4f3",
-          "core": "c2",
-          "interpretation": "期待した反響が得られない",
+          "core": "c1",
+          "interpretation": "人の心を動かせず反響がない",
           "gloss": "売れずに終わる",
           "status": "verified"
         },

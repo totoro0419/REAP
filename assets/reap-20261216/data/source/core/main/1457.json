@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "骨格に付く柔らかな肉",
+          "image": "骨を包む生身の肉",
           "origin": {
             "parts": [
               {
@@ -20,23 +20,10 @@
                 "meaning": "肉・肉体・血縁者"
               }
             ],
-            "meaning": "生き物の肉体"
+            "meaning": "生き物の肉体",
+            "detail": "英語 flesh（獲物の肉を与えて狩りに慣らす）。"
           },
-          "bridge": "骨を包む肉から具体的な中身の厚みへ。"
-        },
-        {
-          "id": "c2",
-          "image": "初めて実地に経験させる",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 flesh",
-                "meaning": "獲物の肉を与えて狩りに慣らす"
-              }
-            ],
-            "meaning": "獲物の肉で狩りを覚えさせる"
-          },
-          "bridge": "狩りの初体験を初陣に重ねる古い比喩。"
+          "bridge": "骨組みに肉がつくように中身が充実する。獲物の肉で狩りを覚えさせることを初陣に重ねた古い比喩もある。"
         }
       ],
       "examples": [
@@ -108,7 +95,7 @@
           "key": "mw/1/noun/4a/1",
           "fingerprint": "73b9aaee09a4e096568882a5e03ce461557dc06c7b8500dd0b01b14c90373b9e",
           "core": "c1",
-          "interpretation": "死を免れない人をまとめる",
+          "interpretation": "死を免れない肉体を持つ人々",
           "gloss": "人間すべて",
           "status": "verified"
         },
@@ -179,8 +166,8 @@
         {
           "key": "mw/2/vt/3/1",
           "fingerprint": "589cdccd1e0ec79d4b8bb1fee8c9af6a870d13df929edb39f68819e4674252fc",
-          "core": "c2",
-          "interpretation": "初めて実戦を味わわせる",
+          "core": "c1",
+          "interpretation": "獲物の肉に初めて触れる狩りに重ねる",
           "gloss": "初陣を経験させる",
           "status": "verified"
         },
@@ -229,7 +216,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "胴から伸びる手足や枝",
+          "image": "幹から枝のように伸びる部分",
           "origin": {
             "parts": [
               {
@@ -239,7 +226,7 @@
             ],
             "meaning": "本体から伸びる部分"
           },
-          "bridge": ""
+          "bridge": "一本の幹に対する枝のように、胴から伸びる手足や、本線から分かれる道も指す。"
         },
         {
           "id": "c2",
@@ -301,7 +288,7 @@
           "key": "mw/1/noun/5/1",
           "fingerprint": "b1777ae0cea7eb0e5482476c317efd5a7fee31e54f6633d7595bf7c53b185b8d",
           "core": "c1",
-          "interpretation": "悪さをとがめる古い呼びかけ",
+          "interpretation": "悪魔の手先になぞらえた古い呼び方",
           "gloss": "いたずらっ子",
           "status": "verified"
         },

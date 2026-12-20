@@ -12,21 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "地に着く足",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 fōt",
-                "meaning": "足"
-              }
-            ],
-            "meaning": "足"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "ひと足分の単位",
+          "image": "地面に着いて体を支える足",
           "origin": {
             "parts": [
               {
@@ -67,7 +53,7 @@
         {
           "key": "mw/1/noun/3/1",
           "fingerprint": "b201add174355415edc0dac996b625cc9cea0de3f77e75022d546316d90231d8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "足の長さをもとに測る単位",
           "gloss": "フット",
           "status": "verified"
@@ -75,7 +61,7 @@
         {
           "key": "mw/1/noun/3.especially/1",
           "fingerprint": "0027533974ce832471c7ec99c531cae7f39b3ec8b3187fedfbe5318f89d56faf",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "足に由来する長さを規格化した単位",
           "gloss": "フィート",
           "status": "verified"
@@ -83,7 +69,7 @@
         {
           "key": "mw/1/noun/4/1",
           "fingerprint": "6bf53f5507240ef43e7258b648737d2c8cc6a5e2087da6d10d4650bc8844d276",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "足で拍を取るように詩の音を区切る",
           "gloss": "韻脚",
           "status": "verified"
@@ -219,15 +205,15 @@
         {
           "key": "extra/数詞-foot + 名詞",
           "fingerprint": "df14cb75522e5876847154bf00d6f24887dc9504541a99f6378b26cde20c8a72",
-          "core": "c2",
-          "interpretation": "長さの単位を数と一緒に名詞に添える",
+          "core": "c1",
+          "interpretation": "足にちなむ単位で物の長さを添える",
           "gloss": "フィートの",
           "status": "verified"
         },
         {
           "key": "extra/feet tall",
           "fingerprint": "99608fe9c77565ee515b12b412cb9cd800b9120dfcee760b1381676358cc26ce",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "足に由来する単位で身長を測る",
           "gloss": "フィート",
           "status": "verified"
@@ -292,7 +278,7 @@
           "key": "extra/put one's foot in one's mouth",
           "fingerprint": "cdb8b6d11ed6cc2a17ed98169c0929279a3f79685c918e2b97e75cba502af5a4",
           "core": "c1",
-          "interpretation": "口にしてはいけないことを言ってしまう",
+          "interpretation": "口に足を入れる姿で発言のへまを表す",
           "gloss": "失言する",
           "status": "verified"
         },
@@ -657,7 +643,7 @@
             ],
             "meaning": "横になる・位置する"
           },
-          "bridge": ""
+          "bridge": "横になった体のように、物も抽象的なものもある場所や状態に動かずにある。"
         },
         {
           "id": "c2",

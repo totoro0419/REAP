@@ -276,7 +276,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "極限に達した",
+          "image": "いちばん外まで出る",
           "origin": {
             "parts": [
               {
@@ -284,23 +284,10 @@
                 "meaning": "より外の"
               }
             ],
-            "meaning": "外側の"
+            "meaning": "外側の",
+            "detail": "中英語 utteren（外へ出す、流通させる）。"
           },
-          "bridge": "最も外の限界まで達し、程度に余地がない。"
-        },
-        {
-          "id": "c2",
-          "image": "中から外へ出す",
-          "origin": {
-            "parts": [
-              {
-                "form": "中英語 utteren",
-                "meaning": "外へ出す、流通させる"
-              }
-            ],
-            "meaning": "外に出す"
-          },
-          "bridge": ""
+          "bridge": "程度なら外側の限界まで達して余地がない。声や考えなら内から外に出す。"
         }
       ],
       "examples": [
@@ -315,7 +302,7 @@
         {
           "key": "mw/2/vt/1a/1",
           "fingerprint": "c8265e1005c61ab6dbfa76f68bf44777cf33852c3fb459119bdd614da09b1928",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "小さな声を外へ出す",
           "gloss": "鳴き声を上げる",
           "status": "verified"
@@ -323,7 +310,7 @@
         {
           "key": "mw/2/vt/1b/1",
           "fingerprint": "2b7d546df8e5a48ade512255675f774bd06fd3494d81bf46de87c56d785c6522",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "言葉を音にして外に出す",
           "gloss": "口にする",
           "status": "verified"
@@ -331,7 +318,7 @@
         {
           "key": "mw/2/vt/1c/1",
           "fingerprint": "1b85ea395a2b852cbcf693d171ba29a758e0dcfcb753b86d3b1be50910a5de21",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "心の内の考えを公にする",
           "gloss": "表明する",
           "status": "verified"
@@ -339,7 +326,7 @@
         {
           "key": "mw/2/vt/2/1",
           "fingerprint": "1ac71d7ef4e538ceb5286dbeb5f45c30682aae613927779999d1e75d8e5e5266",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "紙幣を世の中に送り出す",
           "gloss": "発行する",
           "status": "verified"
@@ -347,15 +334,15 @@
         {
           "key": "mw/2/vt/2/2",
           "fingerprint": "cdc385675e09707a3c271839f36510865863186d6b5e3aeaa7d22819a6180327",
-          "core": "c2",
-          "interpretation": "本物と称して他人に渡す",
+          "core": "c1",
+          "interpretation": "本物だとして人の手に送り出す",
           "gloss": "行使する",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/3/1",
           "fingerprint": "65473302dc04ebc5033d48c31e264980ffa4c5f3dfe137b96e8fae89dd55e94b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "内部の物を勢いよく外に出す",
           "gloss": "噴出する",
           "status": "verified"
@@ -363,7 +350,7 @@
         {
           "key": "mw/2/vi/—/1",
           "fingerprint": "d929ed5d32007f7ee178dc0b8266645f39880ed7e1c9b5c8454cdf9034bbc77c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "口から音声を出す",
           "gloss": "声を発する",
           "status": "verified"
@@ -371,7 +358,7 @@
         {
           "key": "extra/not utter a word",
           "fingerprint": "7618ab1aed5a2f72f7b6156141374dcc45704e716ab43c5630a97ffad4896d78",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "言葉を一つでも声にする",
           "gloss": "口に出す",
           "status": "verified"

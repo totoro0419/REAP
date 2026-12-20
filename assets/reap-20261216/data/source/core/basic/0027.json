@@ -13,21 +13,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "すぐそばを通る",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 bī",
-                "meaning": "そばに"
-              }
-            ],
-            "meaning": "そばに、近くで"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "基準に沿う",
+          "image": "目印のすぐそばに",
           "origin": {
             "parts": [
               {
@@ -35,9 +21,9 @@
                 "meaning": "そばに、～によって"
               }
             ],
-            "meaning": "そばに、～によって"
+            "meaning": "そばに、近くで"
           },
-          "bridge": "何かのそばに沿うように、基準・単位・手段を示す。"
+          "bridge": "場所の目印のそばに沿って進むように、時や数量の基準に照らす。行為をすぐそばで支える人や手段も示す。"
         },
         {
           "id": "c3",
@@ -90,7 +76,7 @@
         {
           "key": "mw/1/preposition/3a/1",
           "fingerprint": "a8d80aae6b82e6cc2fdde1be4c507ab155558227e2ed811c4a358929d2e16796",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "明るい時間帯を背景にする",
           "gloss": "昼間に",
           "status": "verified"
@@ -98,7 +84,7 @@
         {
           "key": "mw/1/preposition/3b/1",
           "fingerprint": "1c4686cfb7bd9715a1040da5cf869c70acfe0bb00af049cbbc23fe9ab27a452d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "その日を越えない期限にする",
           "gloss": "～までに",
           "status": "verified"
@@ -106,7 +92,7 @@
         {
           "key": "mw/1/preposition/4a/1",
           "fingerprint": "b8cb803c0494940b779f5f1be9688fd08f6aca925c23f55e15a2b2f7c31a7348",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "行為の結果を実際の担い手に結ぶ",
           "gloss": "～によって",
           "status": "verified"
@@ -114,15 +100,15 @@
         {
           "key": "mw/1/preposition/4a/2",
           "fingerprint": "0a2e82ebf1f2582599e4c5f6c7c5a76eaf897257f4537e2a6730b32ad757178f",
-          "core": "c2",
-          "interpretation": "目的のために使った手段を示す",
+          "core": "c1",
+          "interpretation": "目的にたどり着く手段を示す",
           "gloss": "～で",
           "status": "verified"
         },
         {
           "key": "mw/1/preposition/4b/1",
           "fingerprint": "d09f8c6ba8b06fd26dce8904c09b14a5d2e6cfaf1d7b35017e50801cb94d5ce2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "子のもう一方の親を示す",
           "gloss": "～との間に",
           "status": "verified"
@@ -130,7 +116,7 @@
         {
           "key": "mw/1/preposition/4c/1",
           "fingerprint": "39366db1205936928d91d432bfe870a3835c0058b3869d1a7e55d970867222a5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "血統を父親にたどる",
           "gloss": "～を父とする",
           "status": "verified"
@@ -138,7 +124,7 @@
         {
           "key": "mw/1/preposition/5/1",
           "fingerprint": "8dd4ab15a1e1c14b0829adb8ab7ebf9c8d23d0b8a80c5d9e48330a967e00c557",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "誓いのよりどころを示す",
           "gloss": "～にかけて",
           "status": "verified"
@@ -146,7 +132,7 @@
         {
           "key": "mw/1/preposition/6a/1",
           "fingerprint": "075a28f771938d575125f8e4a97b6332a4fdc5a04cff71413af6ca76d5512319",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "決まりから外れず行動する",
           "gloss": "～に従って",
           "status": "verified"
@@ -154,15 +140,15 @@
         {
           "key": "mw/1/preposition/6b/1",
           "fingerprint": "f010f716f54dd9e88fbc0b9afa302fd7d61974d47e21816ca57e22b2cfcc1b59",
-          "core": "c2",
-          "interpretation": "分類の基準を示す",
+          "core": "c1",
+          "interpretation": "区分けのよりどころにする",
           "gloss": "～別に",
           "status": "verified"
         },
         {
           "key": "mw/1/preposition/6b/2",
           "fingerprint": "4aaf6bcaae4c117350ee7db467e01943530aa1d198fecdb9bb2a9f6ea544de01",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "売る量の単位を定める",
           "gloss": "～単位で",
           "status": "verified"
@@ -170,7 +156,7 @@
         {
           "key": "mw/1/preposition/7/1",
           "fingerprint": "e73f1565e92f226b81f0e9672c8076692bfc001ef799d01b489664bd70c4f65a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "何倍にするか倍率を示す",
           "gloss": "～を掛けて",
           "status": "verified"
@@ -178,7 +164,7 @@
         {
           "key": "mw/1/preposition/7/2",
           "fingerprint": "b4bc97b62d1cf5040fceb9a262506cb6aff657956d0f98b6562c2f5aca9d2417",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "いくつに分けるかを示す",
           "gloss": "～で割って",
           "status": "verified"
@@ -186,7 +172,7 @@
         {
           "key": "mw/1/preposition/7/3",
           "fingerprint": "41650e20e41f84829311c9f47df7c3bc7cd21bc58fedc483599b0dd1b1184318",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "縦と横の寸法を並べる",
           "gloss": "～掛ける…",
           "status": "verified"
@@ -194,7 +180,7 @@
         {
           "key": "mw/1/preposition/8a/1",
           "fingerprint": "24ed5585cb1500e855a0b218253499884de5f22304e5081fc337e825896a7eee",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "受けた訓練に照らして位置づける",
           "gloss": "教育上は",
           "status": "verified"
@@ -202,15 +188,15 @@
         {
           "key": "mw/1/preposition/8b/1",
           "fingerprint": "74c155616dc96b22b27ebf84505c048967c536ced816682f4122525938943eeb",
-          "core": "c2",
-          "interpretation": "相手を扱う際の態度を示す",
+          "core": "c1",
+          "interpretation": "その相手との関わりで態度を見る",
           "gloss": "～に対して",
           "status": "verified"
         },
         {
           "key": "mw/1/preposition/9a/1",
           "fingerprint": "d93293a1186cfb8df450b53df2935cc92a18038635aea00eb3e6f18f29fbfb64",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "基準に届かなかった差を測る",
           "gloss": "～の差で",
           "status": "verified"
@@ -218,7 +204,7 @@
         {
           "key": "mw/1/preposition/10/1",
           "fingerprint": "b4bce263b3de74a0ffdf47337462580d182890c1f1f17c9a0a2841ee4e702b5c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "同じ単位を一つずつたどる",
           "gloss": "一行ずつ",
           "status": "verified"
@@ -226,7 +212,7 @@
         {
           "key": "mw/1/preposition/11/1",
           "fingerprint": "5065f6bc4e79a5a136fa8efecde8dd30d51811c9ac3776c8846969b27afe3fae",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "受け入れる人の判断に照らす",
           "gloss": "～としては",
           "status": "verified"
@@ -298,7 +284,7 @@
         {
           "key": "extra/by doing",
           "fingerprint": "4e0839046539a922a567720dd3d5be2788c3c596d713dc7135d62ad9975dc61f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "動作を目的達成の手段にする",
           "gloss": "～することで",
           "status": "verified"
@@ -306,7 +292,7 @@
         {
           "key": "extra/by the time 現在形",
           "fingerprint": "b85cdb6b3edcf115c26a4d56eb37b97d67bb2834d94d110742a8644d0bfe13d5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "未来の基準時までに完了する",
           "gloss": "～する時までに",
           "status": "verified"
@@ -314,7 +300,7 @@
         {
           "key": "extra/by the time 過去形",
           "fingerprint": "d93f2fa9d2faf5ea680ea8fc94f5f0b7c4382ecd758be1ea63f5d19a6b8cc550",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "過去の基準時より前に済んでいた",
           "gloss": "～した時には",
           "status": "verified"
@@ -330,7 +316,7 @@
         {
           "key": "extra/by oneself 自力で",
           "fingerprint": "63060ab3657da9a6e5add415009091f83389eeddc2544ba73fc5f4fc8e7c0ce1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "頼れるのが自分だけ",
           "gloss": "自力で",
           "status": "verified"
@@ -338,7 +324,7 @@
         {
           "key": "extra/by accident",
           "fingerprint": "ab7b5b3a0b0520d16ffda79d010f35bf0b7ff9d47821321a7ffdcfacc89cec77",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "意図せず偶然の成り行きで",
           "gloss": "うっかり",
           "status": "verified"
@@ -346,7 +332,7 @@
         {
           "key": "extra/by no means",
           "fingerprint": "34f360035449a229d94e83bdbc7ad2d93ee37c91bbb56ced0bac30df5ace90df",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "どのような手段でも成立しない",
           "gloss": "決して～ない",
           "status": "verified"
@@ -354,15 +340,15 @@
         {
           "key": "extra/by all means",
           "fingerprint": "e95c19d4bbe2455fb9e4e224a506428b6412d09e05ebc6ca840a7878ae637879",
-          "core": "c2",
-          "interpretation": "制限をつけずに許可する",
+          "core": "c1",
+          "interpretation": "使える手段を何一つ制限せず許す",
           "gloss": "もちろん",
           "status": "verified"
         },
         {
           "key": "extra/by far",
           "fingerprint": "49e9c03f1384c0b54a414326ed3856be472ffa2d5f1aeed6c08d17adae33b2c4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "比較したときの差が大きい",
           "gloss": "断然",
           "status": "verified"
@@ -378,7 +364,7 @@
         {
           "key": "extra/by and large",
           "fingerprint": "a6aad1d6bd05f32962e50e69d9ec5cf4cf8d464614268b6121c12b087c3e6ba7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "細かな違いをまとめて判断する",
           "gloss": "概して",
           "status": "verified"
@@ -426,7 +412,7 @@
         {
           "key": "extra/until 時点",
           "status": "verified",
-          "core": "c2",
+          "core": "c1",
           "gloss": "～までに",
           "interpretation": "行動を終える期限を定める",
           "fingerprint": "d43df651b8781dd3027995cc628310140364612c8d60d4a467e6476869667c17"
@@ -460,7 +446,7 @@
         },
         {
           "id": "c2",
-          "image": "頭文字の略記",
+          "image": "名称を縮めた記号",
           "origin": {
             "parts": [
               {
@@ -474,7 +460,7 @@
         },
         {
           "id": "c3",
-          "image": "動作の担い手",
+          "image": "語尾で名詞を作る",
           "origin": {
             "parts": [
               {
@@ -482,23 +468,10 @@
                 "meaning": "動作主"
               }
             ],
-            "meaning": "～する人"
+            "meaning": "～する人",
+            "detail": "古仏語 -our（性質・状態の名詞語尾）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c4",
-          "image": "様子を名詞にする",
-          "origin": {
-            "parts": [
-              {
-                "form": "古仏語 -our",
-                "meaning": "性質・状態の名詞語尾"
-              }
-            ],
-            "meaning": "性質や状態"
-          },
-          "bridge": "demeanor はかつてdemenureとも綴られた。"
+          "bridge": "動作ならその担い手を指す。demeanorのように、由来の異なる同じ綴りの語尾が振る舞いを表す例もある。"
         }
       ],
       "examples": [
@@ -569,7 +542,7 @@
         {
           "key": "mw/8/noun suffix/—/1",
           "fingerprint": "65a0228b62adc4557416f9496e5035a3402bab3f428e22e4cc56022ace09c0b8",
-          "core": "c4",
+          "core": "c3",
           "interpretation": "人の振る舞いを名詞として捉える",
           "gloss": "物腰の語尾",
           "status": "verified"

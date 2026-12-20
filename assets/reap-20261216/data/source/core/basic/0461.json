@@ -302,31 +302,17 @@
       "cores": [
         {
           "id": "c1",
-          "image": "開く鍵",
+          "image": "仕組みを動かす鍵",
           "origin": {
             "parts": [
               {
                 "form": "古英語 cǣg",
-                "meaning": "錠を動かす金具"
+                "meaning": "錠を動かす金具、鍵"
               }
             ],
             "meaning": "錠を動かす金具"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "調子を定める",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 cǣg",
-                "meaning": "鍵"
-              }
-            ],
-            "meaning": "鍵"
-          },
-          "bridge": "音階の基準になる音を鍵に見立てた。"
+          "bridge": "錠に合う鍵のように、全体を動かす決め手を指す。音楽なら曲全体の響きを決める基準になる。"
         },
         {
           "id": "c3",
@@ -394,7 +380,7 @@
           "key": "mw/1/noun/3a/1",
           "fingerprint": "6e19f86ff7aba18d8c8609d3756d149d240faca939da522049fe9f3bf33de78c",
           "core": "c1",
-          "interpretation": "問題に対応する答えをまとめたもの",
+          "interpretation": "問題を解く鍵となる答えの一覧",
           "gloss": "解答集",
           "status": "verified"
         },
@@ -465,7 +451,7 @@
         {
           "key": "mw/1/noun/5/1",
           "fingerprint": "7857a6cb831e27e5ddecaf690077158b298bb51d7ad49562f74d65652194009e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "中心の音が音階の関係を定める",
           "gloss": "調",
           "status": "verified"
@@ -473,23 +459,23 @@
         {
           "key": "mw/1/noun/6a/1",
           "fingerprint": "fb786cc5c2ad7d0560db5fbd2c0919bee320110e8b990a439e79d373bf443f72",
-          "core": "c2",
-          "interpretation": "作品全体を包む感情の調子",
+          "core": "c1",
+          "interpretation": "作品全体の雰囲気を決める調子",
           "gloss": "調子",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/6b/1",
           "fingerprint": "1d6479655a3a161e55121c8683617e4efab406cb4d3aef8332fab242c5c1fc3b",
-          "core": "c2",
-          "interpretation": "声の響きの高さが変わる",
+          "core": "c1",
+          "interpretation": "声全体の響きを決める高さ",
           "gloss": "音域",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/6c/1",
           "fingerprint": "d3c08399624893d069e64cf969f4aa68754425d8aa39ef5fc5ba8cbbfa4934ba",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "写真の明暗を支配する調子",
           "gloss": "明度基調",
           "status": "verified"
@@ -553,7 +539,7 @@
         {
           "key": "mw/3/vt/2/1",
           "fingerprint": "64c3a6d3d6c5a6585ed75b5de7e0bac3828566db74100c37b004ee4b04d74415",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "基準の音に高さを合わせる",
           "gloss": "調律する",
           "status": "verified"
@@ -561,7 +547,7 @@
         {
           "key": "mw/3/vt/3/1",
           "fingerprint": "7706896216c5b141ec6c512ad65332452e3a1d080d0396554d5a3e64acc6ed8c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手を基準に内容を調整する",
           "gloss": "合わせて作る",
           "status": "verified"
@@ -585,7 +571,7 @@
         {
           "key": "mw/3/vt/6/1",
           "fingerprint": "a2ba508d007c6de3c78dfd7d1206fa16a9233defa33d9a6b6376231693e2d9f8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "弦を張るように気持ちが高ぶる",
           "gloss": "興奮した",
           "status": "verified"
@@ -673,7 +659,7 @@
         {
           "key": "extra/out of key",
           "fingerprint": "6e5f4c89deb4b66459857dbcd6b49c0bb59ca25d702a14696308e702d8993323",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "基準の調から音がずれる",
           "gloss": "調子を外して",
           "status": "verified"

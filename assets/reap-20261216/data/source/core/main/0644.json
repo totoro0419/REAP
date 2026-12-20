@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "勢いよく当たる・打つ",
+          "image": "さっとひと振りする",
           "origin": {
             "parts": [
               {
@@ -20,74 +20,17 @@
                 "meaning": "なでる・こする"
               }
             ],
-            "meaning": "表面をこするように動く"
+            "meaning": "表面をこするように動く",
+            "detail": "要求を通すため集団で仕事を止める。合意などに至る。英語 strike（作業を拒否する）。中英語 striken（打つ・取り決める）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "ある方向へさっと進む",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 strīcan",
-                "meaning": "行く・進む"
-              }
-            ],
-            "meaning": "先へ進む"
-          },
-          "bridge": "勢いよく進み、何かに行き当たる。"
-        },
-        {
-          "id": "c3",
-          "image": "ひとなでして消す・下ろす",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 strīcan",
-                "meaning": "表面をなでて平らにする"
-              }
-            ],
-            "meaning": "なでてならす"
-          },
-          "bridge": "線で消す動きや帆を下ろす動きへ。"
-        },
-        {
-          "id": "c4",
-          "image": "仕事を止めて抗議する",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 strike",
-                "meaning": "作業を拒否する"
-              }
-            ],
-            "meaning": "集団で仕事を止める",
-            "detail": "要求を通すため集団で仕事を止める"
-          },
-          "bridge": "船員が抗議で帆を下ろしたことに由来する説も。"
-        },
-        {
-          "id": "c5",
-          "image": "一つの形に決める",
-          "origin": {
-            "parts": [
-              {
-                "form": "中英語 striken",
-                "meaning": "打つ・取り決める"
-              }
-            ],
-            "meaning": "合意に至る",
-            "detail": "合意などに至る"
-          },
-          "bridge": "条件や数値を一つにまとめる。"
+          "bridge": "振った先で物に当たる感覚は、考えや合意に行き当たる場面にも使える。作業を止める意味には、船員が抗議で帆を下ろしたことに結びつける説もある。"
         }
       ],
       "examples": [
         {
           "key": "mw/1/vi/1/1",
           "fingerprint": "cd1aa6a5391c3ebb28f2a53926df252d49666e73a32f6dbcb488910979906910",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "新しい方向へ思い切って進む",
           "gloss": "横切って進み出た",
           "status": "verified"
@@ -127,15 +70,15 @@
         {
           "key": "mw/1/vi/4/1",
           "fingerprint": "db9a599d455419cdbf714900a7faf028fb520c81b47d086f5498afd7dc97b48e",
-          "core": "c3",
-          "interpretation": "発言を記録から消すよう求める",
+          "core": "c1",
+          "interpretation": "線を引くように記録から外す",
           "gloss": "証言の削除を求める",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/5/1",
           "fingerprint": "ce2ddfff345555d578593613f105902f4ca6e715648712a5449359df4ac913f9",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "旗を下げて降伏を示す",
           "gloss": "旗を降ろす",
           "status": "verified"
@@ -144,7 +87,7 @@
           "key": "mw/1/vi/6a/1",
           "fingerprint": "f54548735e548ed539609874d97b839bec9f3211e873929120218a1e5cdc4e3b",
           "core": "c1",
-          "interpretation": "鐘の音がその時刻を知らせる",
+          "interpretation": "鐘の一打が時刻を告げる",
           "gloss": "真夜中を告げる鐘が鳴った",
           "status": "verified"
         },
@@ -191,7 +134,7 @@
         {
           "key": "mw/1/vi/10/1",
           "fingerprint": "da35ecb63717579922b20876baee12d8247bc48159607a309c8bb7e18d6776f8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "考えを巡らせて解決策に行き当たる",
           "gloss": "思いついた",
           "status": "verified"
@@ -215,7 +158,7 @@
         {
           "key": "mw/1/vi/12/1",
           "fingerprint": "9d65dec61e92e2f0421bb4574e5f28e91b62dce0e79ae5afa09e63a65d081fcf",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "炎が外へ勢いよく伸びる",
           "gloss": "噴き出した",
           "status": "verified"
@@ -223,15 +166,15 @@
         {
           "key": "mw/1/vi/13a/1",
           "fingerprint": "7b561ebff3d817eff0c7a58e7d8e22b715285bc397ec2121a91ec7c20d2a09e1",
-          "core": "c2",
-          "interpretation": "挿した枝が土に根を伸ばす",
+          "core": "c1",
+          "interpretation": "挿した枝が土へ根を差し出す",
           "gloss": "根付いた",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/13b/1",
           "fingerprint": "9a7bfc0a6424053e5663534239adb6eda9e21871809581f8a5c01a2a024b693d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "種から芽が伸び始める",
           "gloss": "芽を出した",
           "status": "verified"
@@ -247,15 +190,15 @@
         {
           "key": "mw/1/vi/15/1",
           "fingerprint": "b68a3d0e3e039c9ce6b05775e0c46cb91bfb0f0fdbd939625e0e9522eec39155",
-          "core": "c4",
-          "interpretation": "要求を通すため仕事を止める",
+          "core": "c1",
+          "interpretation": "一斉に仕事の手を止めて抗議する",
           "gloss": "ストを決行する",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/16/1",
           "fingerprint": "12ff521b0df39e47fe7442a12410ba0ea995f95fa2f22b8d06c13c320f82238c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "自分の道へ踏み出す",
           "gloss": "独立して歩み出た",
           "status": "verified"
@@ -263,7 +206,7 @@
         {
           "key": "mw/1/vi/17/1",
           "fingerprint": "33d5daa88a780ed41d61b9cb00e4607ade23ab25ac083f2e5c7c03671137d783",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "進行中の話に横から入る",
           "gloss": "割って入った",
           "status": "verified"
@@ -271,7 +214,7 @@
         {
           "key": "mw/1/vi/18/1",
           "fingerprint": "3c7e512d4fd41282fda0080ea274b5cf4077eaf3b086ede9b5b3ad9e584be927",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "目標に向かって力を尽くす",
           "gloss": "懸命に目指した",
           "status": "verified"
@@ -327,7 +270,7 @@
         {
           "key": "mw/1/vt/2a/1",
           "fingerprint": "5d3cd6b985bdb1ebe83efa95f82dca3675a9b73b6a95a7ac8c5e90fe23bfe569",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "掲げていた旗を下げる",
           "gloss": "旗を降ろした",
           "status": "verified"
@@ -335,15 +278,15 @@
         {
           "key": "mw/1/vt/2b/1",
           "fingerprint": "07e74dd53a5b69bdd851089c9f841d5d84d68a4e125b55cc8eca615c13aad6fb",
-          "core": "c3",
-          "interpretation": "組み立てた装置を解いて片付ける",
+          "core": "c1",
+          "interpretation": "立てた舞台装置を下ろして片付ける",
           "gloss": "舞台装置を撤去した",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/2c/1",
           "fingerprint": "f545591894843df693dc7c709b7c6ce9c0a3a46ec1a635ad0169eabf23981f95",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "張った天幕を畳んで立ち去る",
           "gloss": "野営地を引き払った",
           "status": "verified"
@@ -375,8 +318,8 @@
         {
           "key": "mw/1/vt/5/1",
           "fingerprint": "101819f0601ef99dd0c844c7247a9b2fecd4a7bb47f4f55a0986412b8a3b042f",
-          "core": "c3",
-          "interpretation": "記載された項目を消す",
+          "core": "c1",
+          "interpretation": "項目に線を引いて消す",
           "gloss": "削除する",
           "status": "verified"
         },
@@ -399,7 +342,7 @@
         {
           "key": "mw/1/vt/6c/1",
           "fingerprint": "f8463db9f3429578b84bd644a814e2f9d96a6ddec606421b3dceef4916ca1e07",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "接した所から根を出す",
           "gloss": "根を伸ばした",
           "status": "verified"
@@ -407,7 +350,7 @@
         {
           "key": "mw/1/vt/7a/1",
           "fingerprint": "61928dc9212855a6dfe1751edf940f95cf6660f225fecc52ee0d15a82a3694a7",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "表面をなでて余分な分を落とす",
           "gloss": "すり切りにした",
           "status": "verified"
@@ -439,7 +382,7 @@
         {
           "key": "mw/1/vt/9a(3)/1",
           "fingerprint": "f6613bf64e55db16dd86b804f0895ccfe09d97d64bc2ac8c54b57f9d9b6fc6e6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "手を目標へ素早く伸ばす",
           "gloss": "さっと差し出した",
           "status": "verified"
@@ -519,8 +462,8 @@
         {
           "key": "mw/1/vt/12/1",
           "fingerprint": "51540c7cd8cbb6c6b0abdeb56ad145273127e9373d0e30e3dd91f4eb8756fcb5",
-          "core": "c5",
-          "interpretation": "交渉を一つの合意にまとめる",
+          "core": "c1",
+          "interpretation": "交渉で合意点にぴたりと行き着く",
           "gloss": "契約を結んだ",
           "status": "verified"
         },
@@ -568,7 +511,7 @@
           "key": "mw/1/vt/15b/1",
           "fingerprint": "81310784346936d6a0c8f31875d0b9154ba8b1c1aea9585e87e95d8a268ad0e4",
           "core": "c1",
-          "interpretation": "ある印象を相手に与える",
+          "interpretation": "心にふとある印象が届く",
           "gloss": "妙に思われる",
           "status": "verified"
         },
@@ -583,15 +526,15 @@
         {
           "key": "mw/1/vt/17/1",
           "fingerprint": "f73f001b42a8e931ff86b325caabcb7803f3b32b23485aba0af3acf8ca6bb66e",
-          "core": "c5",
-          "interpretation": "差し引いて金額を確定する",
+          "core": "c1",
+          "interpretation": "差し引きで一つの額に行き着く",
           "gloss": "残高を算出した",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/18a/1",
           "fingerprint": "187c71880f3957cbd76b1ce980fc0590f9d734bcb58d63d355e5b1fe3b5f9a86",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "進んだ先で別の道に行き当たる",
           "gloss": "大通りに出た",
           "status": "verified"
@@ -599,7 +542,7 @@
         {
           "key": "mw/1/vt/18b/1",
           "fingerprint": "adca9a64d4386a9508f0a13d4a9f0bbd96a8647a3c23df78e099d936e5f3fbc6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "掘り進んだ先で資源を見つける",
           "gloss": "掘り当てた",
           "status": "verified"
@@ -607,7 +550,7 @@
         {
           "key": "mw/1/vt/19/1",
           "fingerprint": "7f0cf755ae643d3024d8f840dc28744fec116611ca6bfcecd32e32dc515d5430",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "特定の雇い主に対し労働を止める",
           "gloss": "ストを仕掛けた",
           "status": "verified"
@@ -615,7 +558,7 @@
         {
           "key": "mw/1/vt/20/1",
           "fingerprint": "2bd0c5f852d7e54dc63f69ed86ccfc7c056d5b08e1c3c1d749c25a791afb0cc5",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "見せたい姿勢をぴたりと取る",
           "gloss": "ポーズを決めた",
           "status": "verified"
@@ -623,7 +566,7 @@
         {
           "key": "mw/1/vt/21a/1",
           "fingerprint": "1db09ade310a83b5b78596b6903cd1b6975b01516e6167eb77ebe0b3a94813b9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "根を出させるため枝を挿す",
           "gloss": "挿し木にした",
           "status": "verified"
@@ -631,7 +574,7 @@
         {
           "key": "mw/1/vt/21b/1",
           "fingerprint": "e1485130f0ebd40b65018fc131512551367b2db29fcbe40a431633dcd64b0bdf",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "枝に根を出させて株を増やす",
           "gloss": "挿し木で育てた",
           "status": "verified"
@@ -639,7 +582,7 @@
         {
           "key": "mw/1/vt/22/1",
           "fingerprint": "eb5a224ea882881c91049a797097a26e6be2dd376200a2662d5a21627c111236",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "進んだ先で目的の道に達する",
           "gloss": "道に出た",
           "status": "verified"
@@ -655,16 +598,16 @@
         {
           "key": "mw/2/noun/3a/1",
           "fingerprint": "d4698c2aa2507b82da1e7931c3ee9859f7e84b08c6eddc6e9fbc205ddec70c72",
-          "core": "c4",
-          "interpretation": "要求のため集団で仕事を止めること",
+          "core": "c1",
+          "interpretation": "一斉に仕事の手を止める抗議",
           "gloss": "ストライキ",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/3b/1",
           "fingerprint": "3182dc21daab69a9ea891761987e95f056b6591d44c1423ff8165b5285a40cda",
-          "core": "c4",
-          "interpretation": "授業に出ず集団で抗議すること",
+          "core": "c1",
+          "interpretation": "仕事の代わりに授業を一斉に休む抗議",
           "gloss": "同盟休校",
           "status": "verified"
         },
@@ -687,7 +630,7 @@
         {
           "key": "mw/2/noun/6/1",
           "fingerprint": "229c90811a1a1d5db350c044d33bd8dac27f1c4a8eb07bcda96f16f8794627c5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "掘り進んで金に行き当たること",
           "gloss": "金の発見",
           "status": "verified"
@@ -696,7 +639,7 @@
           "key": "mw/2/noun/7a/1",
           "fingerprint": "4c0edbaf913881e4e1c535c0e93ba5aef59b3f0ab68a5a26521dda9cdf55db1a",
           "core": "c1",
-          "interpretation": "打者に不利な判定の一つ",
+          "interpretation": "打つ機会を一つ逃した判定",
           "gloss": "ストライク",
           "status": "verified"
         },
@@ -735,15 +678,15 @@
         {
           "key": "extra/strike a balance between",
           "fingerprint": "4860bd61f1800b01f78e1356e76066032cbb3176eebb0a7eb697485046a5e5d9",
-          "core": "c5",
-          "interpretation": "両方を満たす配分を見つける",
+          "core": "c1",
+          "interpretation": "両方が釣り合う点に行き当たる",
           "gloss": "釣り合いを取る",
           "status": "verified"
         },
         {
           "key": "extra/strike up",
           "fingerprint": "89367a5df3f99557d23c9894a3447a7223542bb5b9d4886119361bd3943c7c99",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "その場で話に入っていく",
           "gloss": "会話を始めた",
           "status": "verified"

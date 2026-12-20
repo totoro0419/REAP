@@ -572,7 +572,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "九つを数える",
+          "image": "九という数",
           "origin": {
             "parts": [
               {
@@ -582,21 +582,7 @@
             ],
             "meaning": "九"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "慣用句で極まる程度",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 nigen",
-                "meaning": "九"
-              }
-            ],
-            "meaning": "九"
-          },
-          "bridge": "各表現で九が使われる理由は断定できない。"
+          "bridge": "九つを一組にしたり九番を示したりする。慣用句では徹底ぶりや喜びを強めるが、九が使われる理由は断定できない。"
         }
       ],
       "examples": [
@@ -643,24 +629,24 @@
         {
           "key": "extra/to the nines",
           "fingerprint": "25f248460b0d6d4c043fb31b18680e41ef98bf59dde2e696da96ef13d99cdece",
-          "core": "c2",
-          "interpretation": "装いにとことん手をかける",
+          "core": "c1",
+          "interpretation": "九を使って装いの徹底ぶりを強調",
           "gloss": "めかし込んで",
           "status": "verified"
         },
         {
           "key": "extra/the whole nine yards",
           "fingerprint": "81584c3cba668a5ab81c1bcbb33a74a6bae13e499d4a64dae4ac0153e32313bd",
-          "core": "c2",
-          "interpretation": "一式を余すところなくそろえる",
+          "core": "c1",
+          "interpretation": "九ヤード全部で一式を表す慣用句",
           "gloss": "何もかも",
           "status": "verified"
         },
         {
           "key": "extra/on cloud nine",
           "fingerprint": "114c21f7c2f816c15379c3575feeb353babcabb42615d8d078943e1ba41eff34",
-          "core": "c2",
-          "interpretation": "雲の上にいるように気分が高まる",
+          "core": "c1",
+          "interpretation": "九番目の雲に乗ったように気分が高まる",
           "gloss": "有頂天で",
           "status": "verified"
         }

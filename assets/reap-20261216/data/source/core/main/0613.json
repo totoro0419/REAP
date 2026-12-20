@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "位置や状態を定める",
+          "image": "決まった状態に落ち着ける",
           "origin": {
             "parts": [
               {
@@ -21,46 +21,16 @@
               }
             ],
             "meaning": "動かないよう定める",
-            "detail": "動かないように定める"
+            "detail": "動かないように定める。ある状態に定める。一回分を指す俗語 fix のもと。ラテン語 figere（固定する・定める）。英語 fix-up（一回分の用意を指した表現）。"
           },
-          "bridge": "位置から日時や責任の所在へ。"
-        },
-        {
-          "id": "c2",
-          "image": "望む状態に整える",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 figere",
-                "meaning": "固定する・定める"
-              }
-            ],
-            "meaning": "状態を定める",
-            "detail": "ある状態に定める"
-          },
-          "bridge": "具合よく整えることから修理へ。"
-        },
-        {
-          "id": "c3",
-          "image": "どうしても欲しくなる楽しみ",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 fix-up",
-                "meaning": "一回分の用意を指した表現"
-              }
-            ],
-            "meaning": "一回分を表す俗語",
-            "detail": "一回分を指す俗語 fix のもと"
-          },
-          "bridge": "繰り返し欲しくなる楽しみにも。"
+          "bridge": "望む状態に戻すなら修理。俗語の「一回分」は、繰り返す欲求をいったん静めるものと捉えられる。"
         }
       ],
       "examples": [
         {
           "key": "mw/1/vt/1a/1",
           "fingerprint": "fa3c177b275edc9e69e773d180e4569952c4fec081e4aaaa0e483e0988a113b9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "元のように動く状態に戻す",
           "gloss": "修理する",
           "status": "verified"
@@ -68,7 +38,7 @@
         {
           "key": "mw/1/vt/1b/1",
           "fingerprint": "771ae6be19821e767b0fff46b34aca0c0959b744975115919dcd79912ef5d6db",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "誤った部分を正しい形に戻す",
           "gloss": "訂正した",
           "status": "verified"
@@ -76,15 +46,15 @@
         {
           "key": "mw/1/vt/1c/1",
           "fingerprint": "b671b85ad50186549211be78dba165a50a29ac301e610c0bcb3a1633c5664169",
-          "core": "c2",
-          "interpretation": "傷めた部分に処置を施す",
+          "core": "c1",
+          "interpretation": "傷めた部分を処置して落ち着ける",
           "gloss": "手当てした",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/1d/1",
           "fingerprint": "3a5a5b129203b5beb44617df4e8edb5cae0c1135d31b30f488adeeae756d1bcd",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "手術で繁殖できない状態にする",
           "gloss": "不妊手術を受けさせた",
           "status": "verified"
@@ -101,7 +71,7 @@
           "key": "mw/1/vt/2b(1)/1",
           "fingerprint": "6e4f2f2517fd2dc683d359de7c7b5c63eee5cb6e2710f568ea91c6780fd2c44a",
           "core": "c1",
-          "interpretation": "空気中の窒素を化合物に変える",
+          "interpretation": "窒素を化合物の形でとどめる",
           "gloss": "窒素を固定する",
           "status": "verified"
         },
@@ -172,7 +142,7 @@
         {
           "key": "mw/1/vt/4d/1",
           "fingerprint": "52e46a2261c430fd075a4d927e8dc81526a67bba3c704a6b0ed7efa48f731b97",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "望む結果になるよう段取りする",
           "gloss": "手配する",
           "status": "verified"
@@ -180,7 +150,7 @@
         {
           "key": "mw/1/vt/5/1",
           "fingerprint": "66082a21bb7bd414ee418f6e946f79bdd650e0cfeba0ecd63e57e2f85f8c5fb5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "乱れた形を元に戻す",
           "gloss": "髪を整える",
           "status": "verified"
@@ -188,7 +158,7 @@
         {
           "key": "mw/1/vt/6/1",
           "fingerprint": "497e90af085793989606838d78ba32752d36af3684d820a0d639105f96cab33d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "食べられるよう用意する",
           "gloss": "作ってあげる",
           "status": "verified"
@@ -196,7 +166,7 @@
         {
           "key": "mw/1/vt/7a/1",
           "fingerprint": "eed3e98123a6e7e9392e8b9c4551ad3b6a69bbd1386eda6b96ba743f12504cdb",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手を懲らしめて始末をつける",
           "gloss": "仕返しする",
           "status": "verified"
@@ -204,7 +174,7 @@
         {
           "key": "mw/1/vt/7b/1",
           "fingerprint": "dd009bc4575abcb28febfdaa2739e122f587f59cfdce0f393975203db13b20e4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "望む勝敗を裏で決めておく",
           "gloss": "八百長を仕組む",
           "status": "verified"
@@ -220,7 +190,7 @@
         {
           "key": "mw/1/vi/2/1",
           "fingerprint": "1bec41443949f646ba0f9cf9ae446689d89c90ad68ce68fe9d00d90773cc0b3e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "行動に移る準備が整いつつある",
           "gloss": "〜するところだった",
           "status": "verified"
@@ -252,7 +222,7 @@
         {
           "key": "mw/2/noun/2/1",
           "fingerprint": "25652d8d73b49b46e5f9df872be96561a3552692690e61f38c3a27965f72befa",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "問題を解消して正常に戻す手立て",
           "gloss": "解決策",
           "status": "verified"
@@ -284,7 +254,7 @@
         {
           "key": "mw/2/noun/4/1",
           "fingerprint": "cf7dc8ad843de7ce60d4644eab34ad3dca527e77d044e16fab2b13d78eabb632",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "結果をあらかじめ決めた勝負",
           "gloss": "八百長",
           "status": "verified"
@@ -292,23 +262,23 @@
         {
           "key": "mw/2/noun/5/1",
           "fingerprint": "0629737a712d54ede6a0e4900d1a3f4246da37359694f960fe035371f594ced1",
-          "core": "c3",
-          "interpretation": "毎日の欲求を満たすひととき",
+          "core": "c1",
+          "interpretation": "日々の欲求をひとまず満たす楽しみ",
           "gloss": "日課の楽しみ",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/6/1",
           "fingerprint": "c8856748496a0592275fd52d8b0be4161edfafd8ffa64e922ce0e4f7b1f1430e",
-          "core": "c3",
-          "interpretation": "今しきりに心を引かれるもの",
+          "core": "c1",
+          "interpretation": "今の欲求を満たしてくれるもの",
           "gloss": "今夢中のもの",
           "status": "verified"
         },
         {
           "key": "extra/fix up",
           "fingerprint": "1353edd8cdbc01f4b810db25ca1e76d0a888684bb8cc83d4328504adafda0cfc",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "傷んだ箇所を直し使えるようにする",
           "gloss": "修繕している",
           "status": "verified"
@@ -316,7 +286,7 @@
         {
           "key": "extra/fix someone up with",
           "fingerprint": "a1cf30608c16f70bd629f66c7fc7e4bf41584b5d04098c452b8a5df398b2c165",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "人のために必要な手配をする",
           "gloss": "世話してくれた",
           "status": "verified"

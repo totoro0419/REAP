@@ -314,7 +314,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "決まった役目を果たす",
+          "image": "決まった働きをする",
           "origin": {
             "parts": [
               {
@@ -326,23 +326,10 @@
                 "meaning": "行為"
               }
             ],
-            "meaning": "務めを果たすこと"
+            "meaning": "務めを果たすこと",
+            "detail": "ラテン語 functio（遂行・働き）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "入力に応じて結果が決まる",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 functio",
-                "meaning": "遂行・働き"
-              }
-            ],
-            "meaning": "一定の働き"
-          },
-          "bridge": "数学では一つの入力に一つの出力が対応する。"
+          "bridge": "何を受けて何を生むかに注目すると、数学では一つの入力に一つの出力を対応させる働きになる。"
         }
       ],
       "examples": [
@@ -381,7 +368,7 @@
         {
           "key": "mw/1/noun/5a/1",
           "fingerprint": "ed7d198ef2afead43585639c817116c9617701f6da906cb1e8b4b7c969b4955b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "数を入れると対応する値が定まる",
           "gloss": "関数",
           "status": "verified"
@@ -389,7 +376,7 @@
         {
           "key": "mw/1/noun/5b/1",
           "fingerprint": "d5382dd821d7bd984382d9ba8d0353ff89e7bdeb518f649748f3118810db58c0",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "時間が決まれば距離も決まる",
           "gloss": "〜の関数",
           "status": "verified"
@@ -397,15 +384,15 @@
         {
           "key": "mw/1/noun/5b.also/1",
           "fingerprint": "fc2d15d207ed027a1424fcb00c885850bf6c948c7d2092916957387a2d137d5b",
-          "core": "c2",
-          "interpretation": "ある要因に応じて生じたもの",
+          "core": "c1",
+          "interpretation": "ある要因の働きで生じたもの",
           "gloss": "〜による結果",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/7/1",
           "fingerprint": "da93209543085e0cd3c9a138c726d1808db462b16037145d3ce8376bd57cfea7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "入力を処理して結果を返す仕組み",
           "gloss": "関数",
           "status": "verified"

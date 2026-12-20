@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "そちらを指す",
+          "image": "「それ」と指し示す",
           "origin": {
             "parts": [
               {
@@ -22,35 +22,7 @@
             ],
             "meaning": "あれ、その"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "内容を文で示す",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 þæt",
-                "meaning": "～ということ、～するように"
-              }
-            ],
-            "meaning": "～ということ"
-          },
-          "bridge": "後ろに一つの文を置き、発言・判断・結果などの中身を示す。"
-        },
-        {
-          "id": "c3",
-          "image": "後ろから絞り込む",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 þæt",
-                "meaning": "先行する語を受ける関係詞"
-              }
-            ],
-            "meaning": "その、～するところの"
-          },
-          "bridge": ""
+          "bridge": "物を指すほか、後ろの文で何を指すかを明らかにする。接続詞では指示の働きが薄れ、文をつなぐ目印になる。"
         }
       ],
       "examples": [
@@ -137,15 +109,15 @@
         {
           "key": "mw/2/conjunction/1a(1)/1",
           "fingerprint": "49ecb376191ba690cce3d2fc8f21d1b96488eb35448398b75d0c161c8a4dbed2",
-          "core": "c2",
-          "interpretation": "伝えた内容を一文で置く",
+          "core": "c1",
+          "interpretation": "何を伝えたかを後ろの文で示す",
           "gloss": "～ということを",
           "status": "verified"
         },
         {
           "key": "mw/2/conjunction/1a(2)/1",
           "fingerprint": "917c68c3d41d3b610dfd2f2d37237107e7e7bd26df24c3a7214094a20fa639dd",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "驚きの対象を後で明かす",
           "gloss": "～ということが",
           "status": "verified"
@@ -153,7 +125,7 @@
         {
           "key": "mw/2/conjunction/1a(3)/1",
           "fingerprint": "7ed41ee63221f2c4636be08d5e9d0136fe4b2b623dd90339bd01e36d95ac7bf3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "事実の中身を文で示す",
           "gloss": "～という",
           "status": "verified"
@@ -161,7 +133,7 @@
         {
           "key": "mw/2/conjunction/1a(4)/1",
           "fingerprint": "590847ea75edf2692413318bc386cc3f725cbd6c6328c03d09ee436d1eb42e6b",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "どの場所かを後ろの条件で絞る",
           "gloss": "～する所",
           "status": "verified"
@@ -169,7 +141,7 @@
         {
           "key": "mw/2/conjunction/1b/1",
           "fingerprint": "6af1da275fca42e55fb3cddf2b75c08794b0c47b928b7dda9a7c43ead8204f87",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "事態だけを取り出し驚きを込める",
           "gloss": "～するなんて",
           "status": "verified"
@@ -177,7 +149,7 @@
         {
           "key": "mw/2/conjunction/2a(1)/1",
           "fingerprint": "af12252cbf5fb755dbcc83595414fed771131729bb20a9f5337fa88255106a94",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "実現してほしい目的を続ける",
           "gloss": "～するように",
           "status": "verified"
@@ -185,7 +157,7 @@
         {
           "key": "mw/2/conjunction/2a(2)/1",
           "fingerprint": "5e372b382da2937e24d3718478e37ab4e35e487fb5f57f3acf1797e7d69263bd",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "喜びの理由になった事実を示す",
           "gloss": "～したことを",
           "status": "verified"
@@ -193,7 +165,7 @@
         {
           "key": "mw/2/conjunction/2a(3)/1",
           "fingerprint": "eea23915a2fbc92d026cd5ad98092de127b94b82e78a1bd98996badf976bec8a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "程度の大きさを結果で示す",
           "gloss": "～するほど",
           "status": "verified"
@@ -201,7 +173,7 @@
         {
           "key": "mw/2/conjunction/2b/1",
           "fingerprint": "e045164043da6e7fed12060aa6846e91d75ec8d099b53cd174c453d2be08c6e9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "願う内容だけを文として掲げる",
           "gloss": "～できたらなあ",
           "status": "verified"
@@ -241,7 +213,7 @@
         {
           "key": "mw/4/pronoun/1/1",
           "fingerprint": "bf034edff697dca88ff335cb3db2f592aacd49c8034c403600627a0a1b3648d7",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "どの事実かを後ろから絞り込む",
           "gloss": "～した",
           "status": "verified"
@@ -249,7 +221,7 @@
         {
           "key": "mw/4/pronoun/2a/1",
           "fingerprint": "db399847759f24d27821afc305917f716d5cede5987d3e6632da785e91ca8131",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "起きた出来事でその時を特定する",
           "gloss": "～した",
           "status": "verified"
@@ -257,7 +229,7 @@
         {
           "key": "mw/4/pronoun/2b/1",
           "fingerprint": "5621bc16a95b3931788863de5223cab8e7094955286365163ee14fe9c4b1f088",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "自分の知る範囲に答えを限る",
           "gloss": "知る限りでは違う",
           "status": "verified"
@@ -281,15 +253,15 @@
         {
           "key": "extra/主語の that 節",
           "fingerprint": "aee9dc371964e822166239c1dc3ff3401b4ed01e54af794194ae600e44c8d6ca",
-          "core": "c2",
-          "interpretation": "一文全体を話の主題にする",
+          "core": "c1",
+          "interpretation": "話題とする事柄を一文で示す",
           "gloss": "～したことが",
           "status": "verified"
         },
         {
           "key": "extra/目的語の that 節",
           "fingerprint": "ddc74abf4432cae95a1e674af8d2a45863c97ab9a2fabe8620863e66330a06a2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "推測の中身を示す",
           "gloss": "～ではないかと",
           "status": "verified"
@@ -297,7 +269,7 @@
         {
           "key": "extra/補語の that 節",
           "fingerprint": "facbba8457d4cbb3cbcfce909a02608c2e990c1fe11529570ba5288b27aa4f9d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "問題の中身を説明する",
           "gloss": "～ということだ",
           "status": "verified"
@@ -305,7 +277,7 @@
         {
           "key": "extra/形容詞＋that 節",
           "fingerprint": "58b4aee84b69f412c5c8c50a91837a77041da4d431acf33fcff51c64100cb87c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "何を確信するかを示す",
           "gloss": "～ということを",
           "status": "verified"
@@ -313,7 +285,7 @@
         {
           "key": "extra/要求・提案の that 節",
           "fingerprint": "53f6a9870af9c71b4645c20e4a385d71d904c7dff29c3afefbf9301620222e8e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "実現を提案する内容を続ける",
           "gloss": "～するように",
           "status": "verified"
@@ -321,7 +293,7 @@
         {
           "key": "extra/関係代名詞の目的格",
           "fingerprint": "f3b56f1c4c3e029d693fe3c6910b4980c4aa2dad6a0c6e1ebdaa6a9ecd9f593e",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "後の行為の対象となる物を絞る",
           "gloss": "～した",
           "status": "verified"
@@ -329,7 +301,7 @@
         {
           "key": "extra/前置詞を後ろに残す関係節",
           "fingerprint": "0fbb4eaa89911968b35929d919f2e2cedf482afcf59e3a326b26fd62d32abab2",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "前置詞の相手を前の名詞に結びつける",
           "gloss": "～について…した",
           "status": "verified"
@@ -337,8 +309,8 @@
         {
           "key": "extra/強調構文",
           "fingerprint": "8d2bd0f4b7ef0f27c339fdbfc2b8a7ba3d34681a6e5a602cb7bf4f5dc344566d",
-          "core": "c2",
-          "interpretation": "強調した場所に残りの文を結ぶ",
+          "core": "c1",
+          "interpretation": "指し示した場所を後ろの文と結ぶ",
           "gloss": "～したのは…だ",
           "status": "verified"
         },
@@ -361,7 +333,7 @@
         {
           "key": "extra/such ... that",
           "fingerprint": "784c6d1da738fe01667a963476c1418f530658537fae7a29d15a24a9c7b947b8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "前に述べた性質から結果へ進む",
           "gloss": "その結果",
           "status": "verified"
@@ -369,7 +341,7 @@
         {
           "key": "extra/so that",
           "fingerprint": "66ac7ba278863a3b516de2e30465d129eaf40b34fd9f0754f0cff82325290e45",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "目指す結果を文で続ける",
           "gloss": "～できるように",
           "status": "verified"
@@ -377,7 +349,7 @@
         {
           "key": "extra/now that",
           "fingerprint": "8161eac9fbdbea86a3e350b5c60a3b9d1620a1f564e69a158c0b7ebbffadd11a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "今成立したことを理由として示す",
           "gloss": "今や～なので",
           "status": "verified"
@@ -385,7 +357,7 @@
         {
           "key": "extra/in that",
           "fingerprint": "0f25ed2db1a64bfef9620e20973775590009ac94a8f3250faf3d896e23eba23f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "違いがある点を具体的に述べる",
           "gloss": "～という点で",
           "status": "verified"
@@ -418,7 +390,7 @@
           "key": "extra/at that",
           "fingerprint": "8ef849a02f22f04af2bbf416c7f9c199750257a0201579faa219e163af8debd2",
           "core": "c1",
-          "interpretation": "さらに際立つ点を付け加える",
+          "interpretation": "前のことを受けて際立つ点を添える",
           "gloss": "しかも",
           "status": "verified"
         },
@@ -457,7 +429,7 @@
         },
         {
           "id": "c2",
-          "image": "曜日の略記",
+          "image": "水曜日の略記",
           "origin": {
             "parts": [
               {

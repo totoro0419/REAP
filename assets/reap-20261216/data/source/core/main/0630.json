@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "先で表面をひっかく",
+          "image": "先で表面をかく",
           "origin": {
             "parts": [
               {
@@ -20,39 +20,10 @@
                 "meaning": "表面をひっかいて傷を付ける"
               }
             ],
-            "meaning": "浅くひっかく"
+            "meaning": "浅くひっかく",
+            "detail": "地面に印を付けた出発点。ひっかくことを表す語の競技用法。英語 scratch（競技者の出発線、競技で使われる語）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "地面に引いた基準線",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 scratch",
-                "meaning": "競技者の出発線"
-              }
-            ],
-            "meaning": "地面に引いた出発線",
-            "detail": "地面に印を付けた出発点"
-          },
-          "bridge": "出発点から、達すべき基準にも。"
-        },
-        {
-          "id": "c3",
-          "image": "競技での意図しない一打",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 scratch",
-                "meaning": "競技で使われる語"
-              }
-            ],
-            "meaning": "ひっかく（競技用法）",
-            "detail": "ひっかくことを表す語の競技用法"
-          },
-          "bridge": "競技により反則や偶然の成功を指す。"
+          "bridge": "地面をかいて引いた線は出発点や基準になる。競技では当たり損ねから思わぬ結果が出る感覚で捉え、具体的な反則は競技ごとに押さえる。"
         },
         {
           "id": "c4",
@@ -170,7 +141,7 @@
           "key": "mw/1/vi/3/1",
           "fingerprint": "2342c2288d1f30c24f443b884432cf918f8c1b6581dbf031c6e568c8082d5874",
           "core": "c1",
-          "interpretation": "少しずつ苦労してお金を残す",
+          "interpretation": "わずかな金をかき集めてしのぐ",
           "gloss": "苦労してやりくりした",
           "status": "verified"
         },
@@ -194,15 +165,15 @@
           "key": "mw/1/vi/5/1",
           "fingerprint": "d241ada10f78a263528e6d29b88d674b1af8ee16979a58ed71ac6eae0931d82d",
           "core": "c1",
-          "interpretation": "出場者の一覧から自ら抜ける",
+          "interpretation": "出場者の一覧から自分の名を消す",
           "gloss": "出場を辞退した",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/6/1",
           "fingerprint": "790c9c481a259ffba5077cb208674a3c7f44d80e81f8d2374a0ece2afab6f2b4",
-          "core": "c3",
-          "interpretation": "手玉を穴に落としてしまう",
+          "core": "c1",
+          "interpretation": "意図せず手玉まで穴に入れてしまう",
           "gloss": "手玉を落とす反則をした",
           "status": "verified"
         },
@@ -241,7 +212,7 @@
         {
           "key": "mw/2/noun/4/1",
           "fingerprint": "5ff800b8de3659b0411a1a4d37a28ceccc46c3b144fc7c93be242e0aaedbfd8c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "競走の起点として引いた線",
           "gloss": "スタートライン",
           "status": "verified"
@@ -249,15 +220,15 @@
         {
           "key": "mw/2/noun/5a/1",
           "fingerprint": "5b091457f8b688a3e0f2479a006cf1eb2e840bd694d9558e6194632775b53279",
-          "core": "c2",
-          "interpretation": "実際に勝負に臨む決定的な時",
+          "core": "c1",
+          "interpretation": "出発線に立って勝負に臨む時",
           "gloss": "いざというとき",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/5b/1",
           "fingerprint": "22136c890a2a17877544d99da831d22a88433c2cb497f52f76af0b33003b00d4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "そこまで届けばよいという基準線",
           "gloss": "合格水準",
           "status": "verified"
@@ -266,7 +237,7 @@
           "key": "mw/2/noun/6/1",
           "fingerprint": "d93cc33aa3b061324a6d6b23f8fb109756e418f712408f6035618f30cc107e19",
           "core": "c1",
-          "interpretation": "出場者一覧から外された選手や馬",
+          "interpretation": "一覧から出場者の名を消すこと",
           "gloss": "直前の出場取り消し",
           "status": "verified"
         },
@@ -281,7 +252,7 @@
         {
           "key": "mw/2/noun/8a/1",
           "fingerprint": "c8a05fb9ed0465377ae06ac2bd8d76e07b7edd79c6e2d0d323ea9fc422603131",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "手玉を落とし順番を失うミス",
           "gloss": "手玉を落とす反則",
           "status": "verified"
@@ -289,7 +260,7 @@
         {
           "key": "mw/2/noun/8b/1",
           "fingerprint": "c0c2d4c1b8b534c17eeb6b36b5ae45442047f532f59a84d576e7316564172beb",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "狙わずにうまくいった一打",
           "gloss": "まぐれ当たり",
           "status": "verified"
@@ -305,8 +276,8 @@
         {
           "key": "mw/3/adjective/1/1",
           "fingerprint": "bb715b7c3af5c6fed4f5733e9e472e815b78b6cd03a897d6532155d01cd3e27c",
-          "core": "c2",
-          "interpretation": "その場で一から寄せ集めた",
+          "core": "c1",
+          "interpretation": "手近なものをかき集めて作る",
           "gloss": "即席の",
           "status": "verified"
         },
@@ -321,15 +292,15 @@
         {
           "key": "mw/3/adjective/3/1",
           "fingerprint": "5154760d19926bfa47fbfa6890e93b0f0761cc04280461c714baca17dc162e7c",
-          "core": "c3",
-          "interpretation": "不完全な当たりが安打になったもの",
+          "core": "c1",
+          "interpretation": "かすったような当たりでも安打になる",
           "gloss": "当たり損ねの安打",
           "status": "verified"
         },
         {
           "key": "mw/3/adjective/4/1",
           "fingerprint": "5e9df992d8e8e4a627bf6c4106b8a1249c14e5cd1f3e75e399b8cabe83ac6f44",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "有利な出発点を与えられない",
           "gloss": "ハンディキャップゼロの",
           "status": "verified"
@@ -337,7 +308,7 @@
         {
           "key": "mw/3/adjective/5/1",
           "fingerprint": "994875c7c99590d25c59604c4dee327fbce9fc48981ce352311de33c49e7fc41",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "既製の生地を使わず一から作る",
           "gloss": "材料から手作りの",
           "status": "verified"
@@ -345,7 +316,7 @@
         {
           "key": "extra/from scratch",
           "fingerprint": "07e5a6908e74a4a72d23ac94af20bfd9bad33631b8864e2c71ae747cbcd485ac",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "何もない出発点から始める",
           "gloss": "一から",
           "status": "verified"
@@ -387,7 +358,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "頭や体を低く曲げる",
+          "image": "しなって弧を描く",
           "origin": {
             "parts": [
               {
@@ -395,23 +366,10 @@
                 "meaning": "体を曲げる・屈する"
               }
             ],
-            "meaning": "身をかがめる"
+            "meaning": "身をかがめる",
+            "detail": "古英語 boga（弓・弧・虹）。"
           },
-          "bridge": "/baʊ/ 頭を下げて敬意や服従を示す。"
-        },
-        {
-          "id": "c2",
-          "image": "弓なりの形",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 boga",
-                "meaning": "弓・弧・虹"
-              }
-            ],
-            "meaning": "弧を描くもの"
-          },
-          "bridge": "/boʊ/ 曲線から道具やその使い方へ。"
+          "bridge": "/baʊ/は身を曲げる動きから敬意や服従へ。/boʊ/は弧を描く形から弓などの道具へ。"
         },
         {
           "id": "c3",
@@ -433,7 +391,7 @@
           "key": "mw/1/vi/1/1",
           "fingerprint": "20d235c3ef8802b791749c58de0b9e3f85d9f5e1018cc9aa40d7d34999df46d9",
           "core": "c1",
-          "interpretation": "圧力に押されて主張を引っ込める",
+          "interpretation": "圧力に身を曲げるように従う",
           "gloss": "屈した",
           "status": "verified"
         },
@@ -465,7 +423,7 @@
           "key": "mw/1/vi/4/1",
           "fingerprint": "b16f32d4ae587bd65b41af005982fbf986a8ecfc9e95768e23df49cb34de6c14",
           "core": "c1",
-          "interpretation": "初めて人前に姿を見せる",
+          "interpretation": "初めて人前で挨拶する姿に重ねる",
           "gloss": "初登場する",
           "status": "verified"
         },
@@ -521,14 +479,14 @@
           "key": "mw/2/noun/—.also/1",
           "fingerprint": "2d84ce3198fbbbf34d7897b6f19b202bfc0b098db546238fd04fa07bb5151c37",
           "core": "c1",
-          "interpretation": "敬意を形にして示すこと",
+          "interpretation": "頭を下げるように敬意を示す",
           "gloss": "伝統への敬意",
           "status": "verified"
         },
         {
           "key": "mw/3/noun/1a/1",
           "fingerprint": "5cdabeb115731be84b97116de5eeb350a31750d9a88d535b0470e1157dbb38da",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "弓のようになめらかな曲線",
           "gloss": "弧",
           "status": "verified"
@@ -536,7 +494,7 @@
         {
           "key": "mw/3/noun/1b/1",
           "fingerprint": "c0e217280d10f0523ebbd553d750e087604e38b5cab014a63dcde3be2ba99673",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "空に弧を描く光の帯",
           "gloss": "虹",
           "status": "verified"
@@ -544,7 +502,7 @@
         {
           "key": "mw/3/noun/2/1",
           "fingerprint": "a635d159bf94f9c67963d36b3dcde93154e277eeaaf4310ae180c44551894652",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "しなりを使って矢を放つ道具",
           "gloss": "弓",
           "status": "verified"
@@ -552,7 +510,7 @@
         {
           "key": "mw/3/noun/3/1",
           "fingerprint": "7d6b73b266cb49e3d1775abb7fdff3cb5417c253f28fd4424fdb01b524b22d3c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "道具の名でその使い手を指す",
           "gloss": "弓の名手",
           "status": "verified"
@@ -560,7 +518,7 @@
         {
           "key": "mw/3/noun/4a/1",
           "fingerprint": "6c5f2b67c41261b3010d27f99443a16b0ff6595478c5e6f92d7e88f4a4c4469f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "指を掛ける丸い部分",
           "gloss": "鍵の輪",
           "status": "verified"
@@ -568,7 +526,7 @@
         {
           "key": "mw/3/noun/4b/1",
           "fingerprint": "07862949b176268eaa68b79ec0b40e569df5ffa3d2a752b09bfb2c75bddb124f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "左右に輪ができる結び方",
           "gloss": "蝶結び",
           "status": "verified"
@@ -576,7 +534,7 @@
         {
           "key": "mw/3/noun/4c/1",
           "fingerprint": "cdc0314bf073c6e6176c88cdd21f9196c8760a106b333865819cfab17e239b37",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "首元で左右に輪を作る飾り",
           "gloss": "蝶ネクタイ",
           "status": "verified"
@@ -584,7 +542,7 @@
         {
           "key": "mw/3/noun/4d.also/1",
           "fingerprint": "f184b01fad4d8e081a8baf37833682ef5995c992c84005b52d5fd5e4b5dd49d6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "耳に沿って曲がる部分",
           "gloss": "眼鏡のつる",
           "status": "verified"
@@ -592,15 +550,15 @@
         {
           "key": "mw/3/noun/5a/1",
           "fingerprint": "461a4486276f514fa468cea03c777ef87b5d927907398a08c4e286a182ccba6e",
-          "core": "c2",
-          "interpretation": "弦をこすって音を出す道具",
+          "core": "c1",
+          "interpretation": "しなる棒に毛を張って弦をこする道具",
           "gloss": "弦楽器の弓",
           "status": "verified"
         },
         {
           "key": "mw/3/noun/5b/1",
           "fingerprint": "50447b3aec7393ffe0115a4b434593495d010309ac21d2e4fcdf86f1525c2f1a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "弓を一方向に動かす一回分",
           "gloss": "一弓",
           "status": "verified"
@@ -608,7 +566,7 @@
         {
           "key": "mw/4/vi/1/1",
           "fingerprint": "9bb7aace0cfd549e20901b5096af12048d476ba6ad4031cca88d63875be76989",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "重さで中央が弧を描く",
           "gloss": "たわむ",
           "status": "verified"
@@ -616,7 +574,7 @@
         {
           "key": "mw/4/vi/2/1",
           "fingerprint": "9bf848af75c92bb5bb7d0a88d3a9038f392d9714485af0486817b2f36fab35ac",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "弦の上で弓を滑らせる",
           "gloss": "弓を動かした",
           "status": "verified"
@@ -624,7 +582,7 @@
         {
           "key": "mw/4/vt/1/1",
           "fingerprint": "35247ab12e7097b9282ce94d47bdde9e3fed0fbd7d70c490a2a505ef32509741",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "圧力で外側へ膨らませる",
           "gloss": "弓なりに曲げた",
           "status": "verified"
@@ -632,7 +590,7 @@
         {
           "key": "mw/4/vt/2/1",
           "fingerprint": "97d2e337332ce3a2bb1d69b4c4da7b1cf440c12b2a72c027526e746e8c8dbc76",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "弓で弦をこすり音を出す",
           "gloss": "弓で弾いた",
           "status": "verified"

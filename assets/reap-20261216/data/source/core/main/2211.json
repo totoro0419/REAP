@@ -282,7 +282,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "境目のすぐそば",
+          "image": "境目に寄る",
           "origin": {
             "parts": [
               {
@@ -290,23 +290,10 @@
                 "meaning": "棒"
               }
             ],
-            "meaning": "権威を示す杖"
+            "meaning": "権威を示す杖",
+            "detail": "ラテン語 vergere（傾く）。"
           },
-          "bridge": "権限の及ぶ範囲から、その外縁へ。"
-        },
-        {
-          "id": "c2",
-          "image": "ある方に傾く",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 vergere",
-                "meaning": "傾く"
-              }
-            ],
-            "meaning": "そちらへ向く"
-          },
-          "bridge": ""
+          "bridge": "権限の及ぶ範囲の外縁を思い浮かべる。そこへ向かう動きに注目すれば、ある側に傾く姿に重なる。"
         }
       ],
       "examples": [
@@ -353,23 +340,23 @@
         {
           "key": "mw/3/vi/1a/1",
           "fingerprint": "5a2ad6f868e04258debf9d7b488e489df3aba44583cd3c005790940dbd9c05db",
-          "core": "c2",
-          "interpretation": "地平線の方へ低く動く",
+          "core": "c1",
+          "interpretation": "空の縁に当たる地平線へ近づく",
           "gloss": "傾く",
           "status": "verified"
         },
         {
           "key": "mw/3/vi/1b/1",
           "fingerprint": "ec96bf94e267a977860720d139c771d4988c7799e6aa8e81bf9d997a187e3e3d",
-          "core": "c2",
-          "interpretation": "ある事態に向けて次第に動く",
+          "core": "c1",
+          "interpretation": "事態が切り替わる境へ次第に近づく",
           "gloss": "～に向かう",
           "status": "verified"
         },
         {
           "key": "mw/3/vi/2/1",
           "fingerprint": "8f0bcd923f7ff2a2db986da46e74f5ad627d0318401ac59d25fb53847cfc1978",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "色合いが別の色に近づく",
           "gloss": "移り変わる",
           "status": "verified"

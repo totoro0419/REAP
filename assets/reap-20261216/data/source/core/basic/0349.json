@@ -12,21 +12,21 @@
       "cores": [
         {
           "id": "c1",
-          "image": "命や勢いが尽きる",
+          "image": "命を支える力が尽きる",
           "origin": {
             "parts": [
               {
                 "form": "中英語 dien",
-                "meaning": "命を終える"
+                "meaning": "命を終える、死ぬ"
               }
             ],
             "meaning": "命を終える"
           },
-          "bridge": ""
+          "bridge": "命や活動の終わりを思い浮かべる。感情も、もう耐えられないほどだと大げさに表せる。"
         },
         {
           "id": "c2",
-          "image": "さいころ一個",
+          "image": "決まった形を刻んだ道具",
           "origin": {
             "parts": [
               {
@@ -36,35 +36,7 @@
             ],
             "meaning": "さいころ"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "形を写す型",
-          "origin": {
-            "parts": [
-              {
-                "form": "古仏語 de",
-                "meaning": "さいころ"
-              }
-            ],
-            "meaning": "さいころ"
-          },
-          "bridge": "さいころからの派生経緯には諸説ある。"
-        },
-        {
-          "id": "c4",
-          "image": "極端な感情にたとえる",
-          "origin": {
-            "parts": [
-              {
-                "form": "中英語 dien",
-                "meaning": "死ぬ"
-              }
-            ],
-            "meaning": "死ぬ"
-          },
-          "bridge": ""
+          "bridge": "面に目のあるさいころと、決まった形を写す型。派生の経緯には諸説がある。"
         }
       ],
       "examples": [
@@ -95,7 +67,7 @@
         {
           "key": "mw/1/vi/3a/1",
           "fingerprint": "8c669c25149b00a8fb8d55aa71027f0e368fcb9112748ec1e5394eb1ff843768",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "疲労が限界だと大げさに言う",
           "gloss": "死ぬほど疲れる",
           "status": "verified"
@@ -103,15 +75,15 @@
         {
           "key": "mw/1/vi/3b/1",
           "fingerprint": "08a4a3cc6a65bccf4153730fa6f393b5672a687704fe3ee3c922244611d9201e",
-          "core": "c4",
-          "interpretation": "抑えきれないほど強く望む",
+          "core": "c1",
+          "interpretation": "知りたくて耐えられないほどと誇張",
           "gloss": "知りたくてたまらない",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/3c/1",
           "fingerprint": "55c535cefcac91d2154a8685b751b4ba0e2f396806a2dc804de3868876c6a399",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "耐え難い感情の強さを誇張する",
           "gloss": "死ぬほど恥ずかしい",
           "status": "verified"
@@ -144,14 +116,14 @@
           "key": "mw/2/noun/1/1",
           "fingerprint": "95a9565a4cf4ddeefcd37161f268c105474ccff71cf4e432307e6a39228a8d90",
           "core": "c2",
-          "interpretation": "転がして一つの面を出す立方体",
+          "interpretation": "面に刻んだ目を転がして出す道具",
           "gloss": "さいころ",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/3a(1)/1",
           "fingerprint": "896c46f2f5de52180ddd38be11138485bec80101d956322cdb24e29d9e75d9a2",
-          "core": "c3",
+          "core": "c2",
           "interpretation": "上下で材料を挟む型の一方",
           "gloss": "下型",
           "status": "verified"
@@ -159,7 +131,7 @@
         {
           "key": "mw/2/noun/3a(2)/1",
           "fingerprint": "17838791147b0c0e2aff56f80f504e286566f2382427158a989a555c2c1c7d60",
-          "core": "c3",
+          "core": "c2",
           "interpretation": "同じ輪郭を繰り返し抜き取る道具",
           "gloss": "抜き型",
           "status": "verified"
@@ -167,7 +139,7 @@
         {
           "key": "mw/2/noun/3c/1",
           "fingerprint": "45b385fdac5c12730da39dbe9dfc38e64482da7b46c797b00f94510cad6e322b",
-          "core": "c3",
+          "core": "c2",
           "interpretation": "液体を固めて形を与える器",
           "gloss": "鋳型",
           "status": "verified"
@@ -175,7 +147,7 @@
         {
           "key": "mw/2/noun/3d/1",
           "fingerprint": "03bf8ee09f1a936bbcc3456bcef5b4e51f2d5b8a11c8c481c376c14bb4244f79",
-          "core": "c3",
+          "core": "c2",
           "interpretation": "穴に通して断面を整える道具",
           "gloss": "引き抜き型",
           "status": "verified"
@@ -239,8 +211,8 @@
         {
           "key": "extra/be dying for",
           "fingerprint": "ea5a375c4e9b0bc4465ca8be090659b6cb0769b973ba58714dc7ba351005dd78",
-          "core": "c4",
-          "interpretation": "強い欲求の対象をforで示す",
+          "core": "c1",
+          "interpretation": "死ぬほど欲しいものをforで示す",
           "gloss": "〜が欲しくてたまらない",
           "status": "verified"
         },
@@ -255,7 +227,7 @@
         {
           "key": "extra/to die for",
           "fingerprint": "afe5e64dbd70c17c6cbca9d0e672b909562a4319923f412ba63f0372b598662c",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "命を懸けるほどの価値があると強める",
           "gloss": "最高の",
           "status": "verified"
@@ -281,7 +253,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "切れ目を入れる",
+          "image": "鋭く切れ目を入れる",
           "origin": {
             "parts": [
               {
@@ -291,77 +263,7 @@
             ],
             "meaning": "切る（それ以前は不詳）"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "一部を取り除く",
-          "origin": {
-            "parts": [
-              {
-                "form": "中英語 cutten",
-                "meaning": "切る（それ以前は不詳）"
-              }
-            ],
-            "meaning": "切る（それ以前は不詳）"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "流れを断つ",
-          "origin": {
-            "parts": [
-              {
-                "form": "中英語 cutten",
-                "meaning": "切る（それ以前は不詳）"
-              }
-            ],
-            "meaning": "切る（それ以前は不詳）"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c4",
-          "image": "線を横切る",
-          "origin": {
-            "parts": [
-              {
-                "form": "中英語 cutten",
-                "meaning": "切る（それ以前は不詳）"
-              }
-            ],
-            "meaning": "切る（それ以前は不詳）"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c5",
-          "image": "形を作る",
-          "origin": {
-            "parts": [
-              {
-                "form": "中英語 cutten",
-                "meaning": "切る（それ以前は不詳）"
-              }
-            ],
-            "meaning": "切る（それ以前は不詳）"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c6",
-          "image": "要求に応える",
-          "origin": {
-            "parts": [
-              {
-                "form": "中英語 cutten",
-                "meaning": "切る（それ以前は不詳）"
-              }
-            ],
-            "meaning": "切る（それ以前は不詳）"
-          },
-          "bridge": "能力や効果が足りるかを問う口語。"
+          "bridge": "切れ目で一部を離し、残りの形を整える。場を横切る線や、流れを断つ動きにも重なる。"
         }
       ],
       "examples": [
@@ -393,7 +295,7 @@
           "key": "mw/1/vt/1d/1",
           "fingerprint": "7b89c0dbddead36611095dbb0619ddf740a0b1794b7b72838f9ecf7a815d2888",
           "core": "c1",
-          "interpretation": "斜めにこするように球を打つ",
+          "interpretation": "球の表面を切るように打つ",
           "gloss": "回転をかける",
           "status": "verified"
         },
@@ -416,7 +318,7 @@
         {
           "key": "mw/1/vt/2a/1",
           "fingerprint": "20b59b79f117d3d5807cbab6a3451d76421752482718957bed158275a96f0a8f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "伸びた先を取り除く",
           "gloss": "切りそろえる",
           "status": "verified"
@@ -424,15 +326,15 @@
         {
           "key": "mw/1/vt/2b/1",
           "fingerprint": "f3074446911e4771e1de6bb7f99f986003e45146f5b85bc393a94e08f09fcb9c",
-          "core": "c2",
-          "interpretation": "文字数を減らし目標の長さにする",
+          "core": "c1",
+          "interpretation": "文章の一部を切り詰める",
           "gloss": "短縮する",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/2c/1",
           "fingerprint": "b86d41cad429668d90989e78a1d1515a8b1f29f63dd81d7ee9a6659c58a0fa95",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "別の液体を加えて濃さを減らす",
           "gloss": "薄める",
           "status": "verified"
@@ -440,7 +342,7 @@
         {
           "key": "mw/1/vt/2d/1",
           "fingerprint": "c2ead46577531b4bd5304be266d7b348e9147c1adcf65ed253bd421c8b9c4d60",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "支出の一部をなくす",
           "gloss": "削減する",
           "status": "verified"
@@ -448,7 +350,7 @@
         {
           "key": "mw/1/vt/2e/1",
           "fingerprint": "0139dcad794fccaa2760ec7d7f82a5a76b20a1439e4974de3872128915d1f426",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "移動する範囲を元の位置から外す",
           "gloss": "切り取る",
           "status": "verified"
@@ -456,7 +358,7 @@
         {
           "key": "mw/1/vt/3a/1",
           "fingerprint": "529e8db15d8d00a626dfd5a348386557c5f710f89a31046ba63874baa3e65f4c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "伸びた部分を刈りそろえる",
           "gloss": "刈る",
           "status": "verified"
@@ -472,7 +374,7 @@
         {
           "key": "mw/1/vt/3b(2)/1",
           "fingerprint": "6fe5a5c7886e8df377dca865989f521cb4163b688042379cbbf6b8c7d9caaa73",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "材料として使う木を切り出す",
           "gloss": "伐採する",
           "status": "verified"
@@ -480,7 +382,7 @@
         {
           "key": "mw/1/vt/3c(1)/1",
           "fingerprint": "f8890defad0b40f0694ab8d56580ee472d04af01886d435e864fa326067327d5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "集団から一部の人を外す",
           "gloss": "選から外す",
           "status": "verified"
@@ -488,7 +390,7 @@
         {
           "key": "mw/1/vt/3c(2)/1",
           "fingerprint": "e4a19b2aa2815dd651719f3922463bbec705002475f036040f9f920cf45fd755",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一頭だけを群れから離す",
           "gloss": "分ける",
           "status": "verified"
@@ -496,7 +398,7 @@
         {
           "key": "mw/1/vt/3d/1",
           "fingerprint": "128797ecf22a1ea9795eaf9eac5cff10fa1a2d5d3f5ac9531f45529e1cf7ea42",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "進路を急に変えるように回す",
           "gloss": "ハンドルを切る",
           "status": "verified"
@@ -504,8 +406,8 @@
         {
           "key": "mw/1/vt/3e/1",
           "fingerprint": "6402b19c226dd6175a685894c67703dbb26a46f8f9f82fa4d3c4077306b2ce64",
-          "core": "c4",
-          "interpretation": "並ぶ人の間に入る",
+          "core": "c1",
+          "interpretation": "列を分断するように割り込む",
           "gloss": "横入りする",
           "status": "verified"
         },
@@ -520,15 +422,15 @@
         {
           "key": "mw/1/vt/4b/1",
           "fingerprint": "861a5c73ed05fea150bda26addfa669fad601f8db1568015be695045a0fc3cc8",
-          "core": "c4",
-          "interpretation": "二本の線が交わる",
+          "core": "c1",
+          "interpretation": "一方が他方を横切って分ける",
           "gloss": "交差する",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/4c/1",
           "fingerprint": "44c2fafcd22e28e958ae3f1ddae4446f370a0276be53314312ab55f03a1645f7",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "供給の流れを断つ",
           "gloss": "遮断する",
           "status": "verified"
@@ -544,7 +446,7 @@
         {
           "key": "mw/1/vt/4d(2)/1",
           "fingerprint": "9721cc75c746cf84449f317bb33c6a30a2f10abab24726cd994af0545136e7f0",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "山を分けて一枚を取り出す",
           "gloss": "引き当てる",
           "status": "verified"
@@ -568,7 +470,7 @@
         {
           "key": "mw/1/vt/5a(1)/1",
           "fingerprint": "0dfffa8c07cf0707e8f747d4e142b806789bdd5dfa69a846327d295c1c863f48",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "木を削って姿を生み出す",
           "gloss": "彫る",
           "status": "verified"
@@ -576,7 +478,7 @@
         {
           "key": "mw/1/vt/5a(2)/1",
           "fingerprint": "d3157fc6beda598076f541eddbe0f3c33d508a57494c978088dd1e950ac44da3",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "面を削って光の反射を整える",
           "gloss": "研磨する",
           "status": "verified"
@@ -600,7 +502,7 @@
         {
           "key": "mw/1/vt/5b(1)/1",
           "fingerprint": "93fdf03733b3d434b16df8e2ef4be1eb2a4c54e36e45d024604a964e1f6d2549",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "音を盤に刻むことから作品作りへ",
           "gloss": "アルバムを録音する",
           "status": "verified"
@@ -608,15 +510,15 @@
         {
           "key": "mw/1/vt/5b(2)/1",
           "fingerprint": "2e2501493067947535a9dcc9d86ba6bff32fee639bdede2d594a272f2513ef4b",
-          "core": "c5",
-          "interpretation": "演奏を一曲の形で残す",
+          "core": "c1",
+          "interpretation": "盤に音を刻むように一曲を残す",
           "gloss": "録音する",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/5d/1",
           "fingerprint": "0aac7f0a4131de8a4d2a896b702ba0414ea737a304a654339c4382e8d35ff349",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "映像を切りつないで作品にする",
           "gloss": "編集する",
           "status": "verified"
@@ -624,7 +526,7 @@
         {
           "key": "mw/1/vt/6a/1",
           "fingerprint": "b32fb5dd3a8ef8c91fea76f25486c2f9fd745d8a531a13416262c53f8c30c700",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "続けている言動をやめさせる",
           "gloss": "やめる",
           "status": "verified"
@@ -632,7 +534,7 @@
         {
           "key": "mw/1/vt/6b/1",
           "fingerprint": "1069918dd8e214d2aa4f47f507271590eb25c8e3cad3fec3a9bad020fc4d1844",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "知人との接触を完全に断つ",
           "gloss": "無視する",
           "status": "verified"
@@ -640,15 +542,15 @@
         {
           "key": "mw/1/vt/6c/1",
           "fingerprint": "91a5478ff8ec881d3a2ae84c81f1ba23607780e54c2a048ad937eb1c675b556d",
-          "core": "c2",
-          "interpretation": "出るはずの授業を飛ばす",
+          "core": "c1",
+          "interpretation": "授業一回を予定から抜く",
           "gloss": "授業をさぼる",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/6d/1",
           "fingerprint": "4a9d66a5030e66de4fbeac0099b2bf14b93c7d8d2cfea6c49f8456def5ba8175",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "機械の動作を止める",
           "gloss": "エンジンを切る",
           "status": "verified"
@@ -656,7 +558,7 @@
         {
           "key": "mw/1/vt/6e/1",
           "fingerprint": "f64d0e710db61b5cb8ee9b17980698864a5f5b2cc26391d636c3a5ebd11bc265",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "撮影の流れを止める",
           "gloss": "撮影を中断する",
           "status": "verified"
@@ -664,24 +566,24 @@
         {
           "key": "mw/1/vt/7a/1",
           "fingerprint": "fce3d4a0872c2b7c7f0ddbf07a5ace4dd558a4f1115d072f577990a74c2efbbd",
-          "core": "c5",
-          "interpretation": "跳ね回る動きを見せる",
+          "core": "c1",
+          "interpretation": "空を切るように跳ね回る",
           "gloss": "はしゃぎ回る",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/7b/1",
           "fingerprint": "764bf66e817682d2288a8dae1a8d470b9adbd2d809184de48c20027a9899e6fe",
-          "core": "c5",
-          "interpretation": "見る人にくっきりした印象を残す",
+          "core": "c1",
+          "interpretation": "輪郭を切り出すように印象を残す",
           "gloss": "ひときわ目を引く",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/8/1",
           "fingerprint": "977072a2f2e137f369540567075b21ed1cb3ea8833f8297bb0d2c0854abd9bc5",
-          "core": "c6",
-          "interpretation": "求められる速さに追いつく",
+          "core": "c1",
+          "interpretation": "求められるペースでやり切る",
           "gloss": "ついていく",
           "status": "verified"
         },
@@ -689,15 +591,15 @@
           "key": "mw/1/vt/9a/1",
           "fingerprint": "cb7bd8e4677ffd978bc955d1c29b795b15709848a33cc28592699c02f6fd4d94",
           "core": "c1",
-          "interpretation": "余裕を持たせて厳しさを緩める",
+          "interpretation": "ひもの余りを取るように締め付けを緩める",
           "gloss": "大目に見る",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/9b/1",
           "fingerprint": "5a658c8ddfddb47430c29a6c1eca27fe1de0cd29c92a67fbc8824bbe26003ccd",
-          "core": "c5",
-          "interpretation": "支払いのために小切手を用意する",
+          "core": "c1",
+          "interpretation": "支払い用に小切手を一枚切る",
           "gloss": "振り出す",
           "status": "verified"
         },
@@ -720,7 +622,7 @@
         {
           "key": "mw/1/vi/1c/1",
           "fingerprint": "4e3d2cb5e1390db99e78cf67212bd1ae293e16f4606b8a605c9cd268c216eb04",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "縫う前に布を形に合わせて分ける",
           "gloss": "裁断する",
           "status": "verified"
@@ -752,8 +654,8 @@
         {
           "key": "mw/1/vi/1g/1",
           "fingerprint": "b151ba166ceb5c7f195564ec2a916d60e009c0439736e461ee0992322e7bc997",
-          "core": "c6",
-          "interpretation": "決定を動かすほどの効果を持つ",
+          "core": "c1",
+          "interpretation": "切れ味のように効き目を示す",
           "gloss": "影響を与える",
           "status": "verified"
         },
@@ -784,7 +686,7 @@
         {
           "key": "mw/1/vi/3a/1",
           "fingerprint": "1129220e6fe3bb8f67e2008cfa88b2589213b78e53ac5bfd61b065a20e8c9a69",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "遠回りせず中を通る",
           "gloss": "横切る",
           "status": "verified"
@@ -792,7 +694,7 @@
         {
           "key": "mw/1/vi/3b/1",
           "fingerprint": "2b26f462cca90601d3893bae726597aafe74fded28e50154bdf010cf0784170f",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "波を左右に分けながら進む",
           "gloss": "切り進む",
           "status": "verified"
@@ -800,7 +702,7 @@
         {
           "key": "mw/1/vi/3c/1",
           "fingerprint": "6bdd44f7cea846fe7ee478c77c96ab1fa94c2fa148f179abd10ccf6720f8ee34",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "面を斜めに横切る",
           "gloss": "横切る",
           "status": "verified"
@@ -808,7 +710,7 @@
         {
           "key": "mw/1/vi/3d/1",
           "fingerprint": "7d5d0c7d04186bbd841399b0041e43ec517914d0fda519325a62d779a84bf701",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "別の進路の前に急に入る",
           "gloss": "割り込む",
           "status": "verified"
@@ -816,7 +718,7 @@
         {
           "key": "mw/1/vi/3e/1",
           "fingerprint": "407cfff958d6256808d809a76a1a0e121728a0284dd71c8965226cf507934153",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "映像を切って別の場面に移る",
           "gloss": "切り替わる",
           "status": "verified"
@@ -824,7 +726,7 @@
         {
           "key": "mw/1/vi/3f/1",
           "fingerprint": "bfdaee23beeacd1c2d3b11c3052ea634216adba9e64c469cdd96389a6d5f6b5f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "間の時間を省いて先に進む",
           "gloss": "一気に飛ぶ",
           "status": "verified"
@@ -832,7 +734,7 @@
         {
           "key": "mw/1/vi/4/1",
           "fingerprint": "386695ed1882d74503922375795724fac6290831ef101d0b4c78a5f7f842512b",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "監督の合図で演技を中断する",
           "gloss": "止める",
           "status": "verified"
@@ -840,8 +742,8 @@
         {
           "key": "mw/1/vi/5/1",
           "fingerprint": "0b5beb5b07a62d609cd81f48cc03e1625a09e5b85dd9ceca3bf7505044df786c",
-          "core": "c4",
-          "interpretation": "順番を無視して先に入る",
+          "core": "c1",
+          "interpretation": "並んだ列に途中から割り込む",
           "gloss": "横入りする",
           "status": "verified"
         },
@@ -904,7 +806,7 @@
         {
           "key": "mw/2/noun/1g/1",
           "fingerprint": "eba6310925a422fd738ddb1b8b99b71611b4dddbe774ed46e9926ce5bea2e81b",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "版に図を刻んで刷ったもの",
           "gloss": "挿絵",
           "status": "verified"
@@ -912,7 +814,7 @@
         {
           "key": "mw/2/noun/1h/1",
           "fingerprint": "0ebeed6dbf86f6f948fdec2c7e060e09280f4d7d7e3ae1ca6539a13350c74c72",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "音盤に区切って収めた一曲",
           "gloss": "収録曲",
           "status": "verified"
@@ -928,7 +830,7 @@
         {
           "key": "mw/2/noun/2b/1",
           "fingerprint": "b4016eeaee58d0ca5138958eaf5eddc94947dc8e5ba3a9f1f90e2ad7af79c0ae",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "間を横切って進む道",
           "gloss": "近道",
           "status": "verified"
@@ -952,7 +854,7 @@
         {
           "key": "mw/2/noun/2e/1",
           "fingerprint": "28d0d0a6a4c2b1ffbf82fc7aab2929e7de3c7046505840332815659a6fd0a580",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "予算の一部を取り除くこと",
           "gloss": "削減",
           "status": "verified"
@@ -968,7 +870,7 @@
         {
           "key": "mw/2/noun/2g/1",
           "fingerprint": "f3da116b58543b0c2d605f739fee6e22999233c6654e122f0f1ba5396dbe676d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "選手を絞る境目を通る",
           "gloss": "予選を通過する",
           "status": "verified"
@@ -976,7 +878,7 @@
         {
           "key": "mw/2/noun/3b/1",
           "fingerprint": "a0bae1cf18e9c16444a7ab2d85c85d8e7ba06586b75a59a82e1f73ca164f3aa6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一度に刈り取った分",
           "gloss": "刈り取り分",
           "status": "verified"
@@ -1000,8 +902,8 @@
         {
           "key": "mw/2/noun/4/1",
           "fingerprint": "eb961061137c02a4d10029e1b507ec46aa0bc6d70cb003f364863f26fa8cc46b",
-          "core": "c2",
-          "interpretation": "出席を一回飛ばすこと",
+          "core": "c1",
+          "interpretation": "予定から一回分が抜けること",
           "gloss": "無断欠席",
           "status": "verified"
         },
@@ -1032,7 +934,7 @@
         {
           "key": "mw/2/noun/6a/1",
           "fingerprint": "d13ea27b3cb5215933346d91b69edd989ce23c8f176fd1ec7df134f9d7067268",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "一つの場面から次への区切り",
           "gloss": "場面転換",
           "status": "verified"
@@ -1040,15 +942,15 @@
         {
           "key": "mw/2/noun/6b/1",
           "fingerprint": "653f3526e4cbc2c25777c5f5ffdf09797acf80ee918a842365ae4082d5d20bac",
-          "core": "c5",
-          "interpretation": "編集によって仕上がった版",
+          "core": "c1",
+          "interpretation": "映像を切りつないで仕上げた版",
           "gloss": "編集版",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/7a/1",
           "fingerprint": "c8225a4af36b848ee383ea322669bc17ef3c6be825d87246c107f40b24a9fa55",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "布の裁ち方で決まる形",
           "gloss": "仕立て",
           "status": "verified"
@@ -1056,7 +958,7 @@
         {
           "key": "mw/2/noun/7b/1",
           "fingerprint": "de06d056d6037957f0a467906603e30e1bb3f59ea8ce142b3f9c8cb0e1e3a664",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "仕立ての違いを人の性質に重ねる",
           "gloss": "気質",
           "status": "verified"
@@ -1064,7 +966,7 @@
         {
           "key": "mw/2/noun/7c/1",
           "fingerprint": "dafbc409da3ab2f33a80c3369e0af96eb89ac68f7a38972ee538ac439afd1a52",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "髪を切って整えた形",
           "gloss": "髪型",
           "status": "verified"
@@ -1072,7 +974,7 @@
         {
           "key": "mw/3/adjective/—/1",
           "fingerprint": "a261c868b54a9ad2c8fa51b2f263df786ea5d3b52ebff9d070d28ffebf62e049",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "彫ったように輪郭が際立つ",
           "gloss": "引き締まった",
           "status": "verified"
@@ -1080,8 +982,8 @@
         {
           "key": "extra/cut down on",
           "fingerprint": "c2288de0c091cb833181fdb8b29ba511e86ad1ead7e8319d245da8e9a5f2e56c",
-          "core": "c2",
-          "interpretation": "量を抑えて小さくする",
+          "core": "c1",
+          "interpretation": "全体から一部を削り取る",
           "gloss": "減らす",
           "status": "verified"
         },
@@ -1096,7 +998,7 @@
         {
           "key": "extra/cut off（孤立）",
           "fingerprint": "f26475eb0283acffae08b700a4db43843310e94be0324873237793432b54414c",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "外とつながる道を断つ",
           "gloss": "孤立させる",
           "status": "verified"
@@ -1104,7 +1006,7 @@
         {
           "key": "extra/cut off（通話）",
           "fingerprint": "c332ed005c1d958fd95f85bc07cb2ad75a54b2969416e4914e45a9f02cdc3050",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "通信の途中でつながりが途絶える",
           "gloss": "電話が切れる",
           "status": "verified"
@@ -1112,7 +1014,7 @@
         {
           "key": "extra/cut in（発言）",
           "fingerprint": "d211113023a0c25710492d36a25101672a2ac1cf750de81ddaf579d956d54f8d",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "人の発言を途中で遮る",
           "gloss": "口を挟む",
           "status": "verified"
@@ -1120,7 +1022,7 @@
         {
           "key": "extra/cut out for",
           "fingerprint": "dc924e9e9ff3ba41c36ccde07bed3a7881f117be857977ee26ba1fb65440104f",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "型に合わせたように適性がある",
           "gloss": "向いている",
           "status": "verified"
@@ -1128,7 +1030,7 @@
         {
           "key": "extra/cut out（取り除く）",
           "fingerprint": "653fb4d8d242db020d3a5abf87ce61888a5340ec4f7edc1293696f1ed9ee203b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "全体から不要な部分を除く",
           "gloss": "削る",
           "status": "verified"
@@ -1136,8 +1038,8 @@
         {
           "key": "extra/cut back on",
           "fingerprint": "d00e372e17b62ed4fda51a72acbce3222a3d73b789af5bc8a1182ab2ac5a5f2a",
-          "core": "c2",
-          "interpretation": "従来の規模を縮める",
+          "core": "c1",
+          "interpretation": "運行本数を一部削る",
           "gloss": "減便する",
           "status": "verified"
         },
@@ -1152,7 +1054,7 @@
         {
           "key": "extra/cut across（共通する）",
           "fingerprint": "fccd960ef14f7989891ab5aad95411120ef1b24f6cd4e9a39a88a09f0942093a",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "区分の境を越えて共通する",
           "gloss": "垣根を越える",
           "status": "verified"
@@ -1160,7 +1062,7 @@
         {
           "key": "extra/cut corners",
           "fingerprint": "c27c01fb21938c6afa3409244a5d2b8d60e5317ced22eaa051c404e86121e88a",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "角を斜めに抜けるように手順を省く",
           "gloss": "手を抜く",
           "status": "verified"
@@ -1168,7 +1070,7 @@
         {
           "key": "extra/cut to the chase",
           "fingerprint": "66e0d9d631b44d1988b8956485be9dc56a36804b0bed96aee714fb2214a4705e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "前置きを省いて要点へ移る",
           "gloss": "本題に入る",
           "status": "verified"
@@ -1184,16 +1086,16 @@
         {
           "key": "extra/cut a deal",
           "fingerprint": "896ed287097d2c34ccae9fec5ada4206be3fde5d31fe2ffa0dc3a1c7c15164fd",
-          "core": "c5",
-          "interpretation": "条件を決めて話をまとめる",
+          "core": "c1",
+          "interpretation": "取引の条件を固めて決着をつける",
           "gloss": "取引をまとめる",
           "status": "verified"
         },
         {
           "key": "extra/cut it",
           "fingerprint": "1f33bc0160b230676882204f93b8ca6226b8c195e1c582203880b66d337799c3",
-          "core": "c6",
-          "interpretation": "その場で求められる条件を満たす",
+          "core": "c1",
+          "interpretation": "求められる水準でやり切れる",
           "gloss": "通用する",
           "status": "verified"
         },
@@ -1208,8 +1110,8 @@
         {
           "key": "extra/cut the mustard",
           "fingerprint": "cb1273d185d6edba7793cdef2cfa08d8faad2dd8d5e9a1ce425f27922543c9ca",
-          "core": "c6",
-          "interpretation": "仕事に求められる性能に達する",
+          "core": "c1",
+          "interpretation": "仕事をやり切れる性能がある",
           "gloss": "用をなす",
           "status": "verified"
         }

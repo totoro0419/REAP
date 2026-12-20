@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "相手に返し渡す",
+          "image": "求めに応じて形にして出す",
           "origin": {
             "parts": [
               {
@@ -24,38 +24,25 @@
                 "meaning": "与える"
               }
             ],
-            "meaning": "返す、差し出す"
+            "meaning": "返す、差し出す",
+            "detail": "古仏語 rendre（返す、与える）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "形にして出す",
-          "origin": {
-            "parts": [
-              {
-                "form": "古仏語 rendre",
-                "meaning": "返す、与える"
-              }
-            ],
-            "meaning": "差し出す"
-          },
-          "bridge": "差し出す結果に注目すると、表現や加工後の姿が焦点になる。"
+          "bridge": "求めに応じて相手に返すものから、表現や加工で生み出すものへ。目的語の後に状態を置くと、それが仕上がりを示す。"
         }
       ],
       "examples": [
         {
           "key": "mw/1/vt/1a/1",
           "fingerprint": "f6c39c520bf9bdd8e6ffdbbe3914644316352aff39ae9a99215ebb1e682811de",
-          "core": "c2",
-          "interpretation": "目的語を補語の示す状態に変える",
+          "core": "c1",
+          "interpretation": "働きかけの結果が後ろの状態になる",
           "gloss": "～の状態にする",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/1b(1)/1",
           "fingerprint": "1341825b54152846695eae5515f58b13c7f612198a52e74c0c9753e5264dc7bf",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "見たものを別の形で表す",
           "gloss": "描いた",
           "status": "verified"
@@ -63,7 +50,7 @@
         {
           "key": "mw/1/vt/1b(2)/1",
           "fingerprint": "5ddc06f485ee775bc43a62f4ca37643ae2a4513559097a92b0b1aeaa4b81e12a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "楽譜を歌声にして届ける",
           "gloss": "歌い上げる",
           "status": "verified"
@@ -71,7 +58,7 @@
         {
           "key": "mw/1/vt/1b(3)/1",
           "fingerprint": "dbc8219649451297c0eeb918e7008d5cb9f64dc8b742f049f364ffa2bcb484ca",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "図案を色違いの形に仕上げる",
           "gloss": "作成する",
           "status": "verified"
@@ -87,7 +74,7 @@
         {
           "key": "mw/1/vt/1c/1",
           "fingerprint": "75c471128a76a4f91bf4d02714ac91874b8280c72e1200ea0218a97c7b4d8489",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "詩の内容を別の言葉に移す",
           "gloss": "訳す",
           "status": "verified"
@@ -95,7 +82,7 @@
         {
           "key": "mw/1/vt/1d/1",
           "fingerprint": "9829aab622a1ac3c20212f9a049edcb2a44c6379f6111da8edace5ccc913cf95",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "計算結果を画像にする",
           "gloss": "描画する",
           "status": "verified"
@@ -183,7 +170,7 @@
         {
           "key": "mw/1/vt/4a/1",
           "fingerprint": "36a6437b2b0c18728e711c263547179c1b1eae67725d6325526c242ab969d859",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "熱で固い脂を液状にする",
           "gloss": "溶かす",
           "status": "verified"
@@ -191,7 +178,7 @@
         {
           "key": "mw/1/vt/4a.also/1",
           "fingerprint": "2c5c240fea03d95f998415c2383d3d954f9f1456a4f3bbafa1a0a4d2135e78d1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "加熱して皮の中の脂を取り出す",
           "gloss": "溶かし出す",
           "status": "verified"
@@ -199,7 +186,7 @@
         {
           "key": "mw/1/vt/4b/1",
           "fingerprint": "f272e02db5e0da63ff3b370a2f5bbf27139056518fc16e4f49022e264fd3115d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "副産物を使える形に変える",
           "gloss": "加工する",
           "status": "verified"
@@ -215,7 +202,7 @@
         {
           "key": "mw/1/vt/6/1",
           "fingerprint": "993c3a72ed6d46169ecf07c8f144ea8388936818fa0d4576a21b607d9772cd64",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "壁の表面を塗り材で仕上げる",
           "gloss": "上塗りする",
           "status": "verified"
@@ -223,7 +210,7 @@
         {
           "key": "mw/1/vi/1/1",
           "fingerprint": "5613796ab739272b57c44aa30e84ad2ea99cd9323e5c0c48cd454af75410567b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "データが画面上で形を取る",
           "gloss": "表示される",
           "status": "verified"
@@ -231,17 +218,17 @@
         {
           "key": "extra/render someone unable to do",
           "fingerprint": "9dd7ea6add99cc67faf7b33091305944758f3dbfaa98c29e7b0745a774568748",
-          "core": "c2",
-          "interpretation": "力を奪い、できない状態にする",
+          "core": "c1",
+          "interpretation": "力を奪った結果できなくなる",
           "gloss": "～できなくする",
           "status": "verified"
         },
         {
           "key": "extra/render it C to do",
           "status": "verified",
-          "core": "c2",
+          "core": "c1",
           "gloss": "不可能にした",
-          "interpretation": "ある行為を不可能な状態にする",
+          "interpretation": "働きかけた結果できなくなる",
           "fingerprint": "4136d6246cc7dfea4956833a1f585869a87ed55232874d78cc3c7a4fda72688b"
         }
       ]

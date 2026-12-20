@@ -13,31 +13,17 @@
       "cores": [
         {
           "id": "c1",
-          "image": "妨げずに通す",
+          "image": "止めずにそのままさせる",
           "origin": {
             "parts": [
               {
                 "form": "古英語 lætan",
-                "meaning": "許す、手放す"
+                "meaning": "許す、手放す、貸し出す"
               }
             ],
             "meaning": "許す、任せる"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "人に使わせる",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 lætan",
-                "meaning": "貸し出す"
-              }
-            ],
-            "meaning": "賃料を取って貸す"
-          },
-          "bridge": ""
+          "bridge": "人の行動を許すほか、家なら人に使わせ、仕事なら相手に任せる。"
         },
         {
           "id": "c3",
@@ -55,7 +41,7 @@
         },
         {
           "id": "c4",
-          "image": "小さな仲間を作る",
+          "image": "小さなものを表す語尾",
           "origin": {
             "parts": [
               {
@@ -73,7 +59,7 @@
           "key": "mw/1/vt/1/1",
           "fingerprint": "9a728ff152bcadd3bd60cb9c0dffb13c0898ab59afa4bc2a291ac59315e7eb92",
           "core": "c1",
-          "interpretation": "自分が知ることのできる状態にしてもらう",
+          "interpretation": "情報が自分に届くようにしてもらう",
           "gloss": "知らせる",
           "status": "verified"
         },
@@ -120,7 +106,7 @@
         {
           "key": "mw/1/vt/5a/1",
           "fingerprint": "490a5176051ae5765e0acdb15e9a7474a392814b24e4669890829c05570fd914",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "対価を受けて住む権利を渡す",
           "gloss": "賃貸する",
           "status": "verified"
@@ -128,7 +114,7 @@
         {
           "key": "mw/1/vt/5b/1",
           "fingerprint": "265e6e7cb0bbbe6969f5cf2c1c3daf14f394c7a05f04951ccddc208178042618",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "仕事を引き受ける権利を与える",
           "gloss": "発注する",
           "status": "verified"
@@ -144,15 +130,15 @@
         {
           "key": "mw/1/vi/1/1",
           "fingerprint": "76c82b21cd2cecfe97911d98930c03dba75f05ed58d60926cfa1ab8e788f5ac9",
-          "core": "c2",
-          "interpretation": "貸し出しが成立する",
+          "core": "c1",
+          "interpretation": "人に使わせる契約がまとまる",
           "gloss": "借り手がつく",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/2/1",
           "fingerprint": "9215d639b5fb80f17334818315545c4b4c8358691460c0accf01e3b0b213a6a2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "仕事の引き受け手が決まる",
           "gloss": "落札される",
           "status": "verified"
@@ -241,7 +227,7 @@
           "key": "extra/let down",
           "fingerprint": "83db11d71e9d3c1e57d6de0b890c2a6e06f39cff174533762705dd1566d5b4a6",
           "core": "c1",
-          "interpretation": "期待に応えず相手を失望させる",
+          "interpretation": "支えを緩めて相手を落胆させる",
           "gloss": "がっかりさせる",
           "status": "verified"
         },
@@ -297,14 +283,14 @@
           "key": "extra/let ... be",
           "fingerprint": "081ae9017ff5573eca751695b3bf21f8d2c6ce4f7cc610c70280e67e933aeda5",
           "core": "c1",
-          "interpretation": "議論の前提として値を置く",
+          "interpretation": "ある値を前提として認めて進む",
           "gloss": "～とする",
           "status": "verified"
         },
         {
           "key": "extra/to let",
           "fingerprint": "6b57ba07e2d1ab6ded02e4f086e2947f861a69b435694cf6361fe05f92d5a0c1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "使う人を募っている",
           "gloss": "借り手募集中の",
           "status": "verified"
@@ -453,7 +439,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "共通の性質でまとめる",
+          "image": "同じ性質を持つ仲間",
           "origin": {
             "parts": [
               {
@@ -461,23 +447,10 @@
                 "meaning": "生まれつきの性質、種族"
               }
             ],
-            "meaning": "性質、血筋、種類"
+            "meaning": "性質、血筋、種類",
+            "detail": "古英語 gecynde（自然な、生来の）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "人を思いやる",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 gecynde",
-                "meaning": "自然な、生来の"
-              }
-            ],
-            "meaning": "生まれつきの、自然な"
-          },
-          "bridge": "身内に自然に向けるような温かさが手がかり。"
+          "bridge": "同じ性質を持つ仲間としてくくれば「種類」。身内のように人を思いやる側に注目すれば「親切な」。"
         }
       ],
       "examples": [
@@ -532,15 +505,15 @@
         {
           "key": "mw/2/adjective/1a/1",
           "fingerprint": "5f18fc87199f0da68cd09c67996815f90ff66aa73ad2050e0aa8c5afa50ac0c8",
-          "core": "c2",
-          "interpretation": "人のために進んで手を貸す",
+          "core": "c1",
+          "interpretation": "身内にするように進んで手を貸す",
           "gloss": "親切な",
           "status": "verified"
         },
         {
           "key": "mw/2/adjective/1b/1",
           "fingerprint": "3d15661ca1039337c7b8463f48cd23815518bbad84f4ed5d701eca704d1aebd7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "自分にも思いやりを向ける",
           "gloss": "自分に優しくする",
           "status": "verified"
@@ -548,7 +521,7 @@
         {
           "key": "mw/2/adjective/1c/1",
           "fingerprint": "3eeef69a235bca7c614822dc124a47f1e58af1b2776c039f5313973b9775fb19",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手の気持ちを支える",
           "gloss": "温かい",
           "status": "verified"
@@ -556,7 +529,7 @@
         {
           "key": "mw/2/adjective/2/1",
           "fingerprint": "b53451ddb425e200385fdd5e43f25b77201ba920141590905b7aceff73531dc1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "肌をいたわるような刺激の少なさ",
           "gloss": "心地よい",
           "status": "verified"
@@ -564,7 +537,7 @@
         {
           "key": "extra/it is kind of someone to do",
           "fingerprint": "d2ce99ef50b4207e4d53a045037679bc84dac89c0f387f33032731b3fac6919e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "行為に表れた心遣いに感謝する",
           "gloss": "親切にも～してくれる",
           "status": "verified"
@@ -572,7 +545,7 @@
         {
           "key": "extra/be kind enough to",
           "fingerprint": "20aea47416a86161681e90b81ab527981c15746745a54be3feb063a7c377bc21",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手の好意に託して丁寧に頼む",
           "gloss": "～していただけますか",
           "status": "verified"
@@ -581,7 +554,7 @@
           "key": "extra/kind of as adverb",
           "fingerprint": "80bc34791481f5b7cbf735a1e09d30d1c51d7279acf002fc8a5b8ac09117a68f",
           "core": "c1",
-          "interpretation": "ぴったりその状態とは言い切らない",
+          "interpretation": "その仲間に入る程度だとぼかす",
           "gloss": "ちょっと",
           "status": "verified"
         },

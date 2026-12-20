@@ -291,7 +291,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "ぽこっと出っ張る",
+          "image": "ぐっと押し出される感触",
           "origin": {
             "parts": [
               {
@@ -299,24 +299,10 @@
                 "meaning": "膨らんで突き出る"
               }
             ],
-            "meaning": "表面が盛り上がる"
+            "meaning": "表面が盛り上がる",
+            "detail": "衝撃を伴って接触する。英語 bump（強くぶつかる）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "ごつんと当たって動く",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 bump",
-                "meaning": "強くぶつかる"
-              }
-            ],
-            "meaning": "衝撃を伴って触れる",
-            "detail": "衝撃を伴って接触する"
-          },
-          "bridge": "衝撃で位置も変わる。起源不詳。"
+          "bridge": "ぶつかれば相手を押し動かし、打った所が外へ盛り上がればこぶになる。語の起源は不詳。"
         }
       ],
       "examples": [
@@ -339,7 +325,7 @@
         {
           "key": "mw/1/noun/2a/1",
           "fingerprint": "249528835df4fe2587dc34a8a5b2eb9218d6a7b935dbe24d762669c3cb2ab57c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "接触の瞬間に伝わる揺れ",
           "gloss": "衝撃",
           "status": "verified"
@@ -347,7 +333,7 @@
         {
           "key": "mw/1/noun/2b/1",
           "fingerprint": "a71751b8da468e4b21d2a0d913d8c0af7a0c6de3be5e8d880a2a316408bd60e2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "地位が一段下に押しやられること",
           "gloss": "降格",
           "status": "verified"
@@ -355,7 +341,7 @@
         {
           "key": "mw/1/noun/3/1",
           "fingerprint": "f98ccb25643b199d4b497a3ce644f0fa63afd205c1a4d5e57d1f258ac956dce4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "腰を一気に前へ押し出す動作",
           "gloss": "腰を突き出す動き",
           "status": "verified"
@@ -387,7 +373,7 @@
         {
           "key": "mw/1/noun/7/1",
           "fingerprint": "f36296a37e5169bd4454a47b85377cea1f9e88320d661a055c176aa5b89a3edf",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "両腕に当てて球を返す動作",
           "gloss": "両腕でのレシーブ",
           "status": "verified"
@@ -395,7 +381,7 @@
         {
           "key": "mw/2/vt/1a/1",
           "fingerprint": "f9756ce103d6712507d13c9a93991272bce9abe83da47913d70e86f3125c9428",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "動いた先で硬い物に当てる",
           "gloss": "ぶつけた",
           "status": "verified"
@@ -403,7 +389,7 @@
         {
           "key": "mw/2/vt/1b/1",
           "fingerprint": "9d441af6ac051867532a4c8be8e6d9d18b6f7ee6d541ac41d53c2738c96e0ebd",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "当たった勢いで台から押し出す",
           "gloss": "ぶつかって落とした",
           "status": "verified"
@@ -411,7 +397,7 @@
         {
           "key": "mw/2/vt/2a/1",
           "fingerprint": "bb1ab14639d691ca6f520be617e752379f5878a38b35850325e75f58e859cfea",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "予定を後ろへ押しやる",
           "gloss": "延期した",
           "status": "verified"
@@ -419,7 +405,7 @@
         {
           "key": "mw/2/vt/2b/1",
           "fingerprint": "3c2b29ecea35af950b441490d04aec568c947931fc71d296ff0f7b0ca6672773",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "予約していた席から押し出される",
           "gloss": "搭乗を断られた",
           "status": "verified"
@@ -427,15 +413,15 @@
         {
           "key": "mw/2/vt/3/1",
           "fingerprint": "f483601cf2fc1404148e0bc0f7564109c80d91b1a31126f2718066e0395d99e3",
-          "core": "c2",
-          "interpretation": "一覧での位置を上へ動かす",
+          "core": "c1",
+          "interpretation": "一覧の上へ一段押し上げる",
           "gloss": "上に押し上げた",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/4/1",
           "fingerprint": "0312693a9696b1b7729437c52daff8ab357e7cf282b534b8f5c22ce9e0848c07",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "腕に当てた反動で球を上げる",
           "gloss": "両腕で上げた",
           "status": "verified"
@@ -443,7 +429,7 @@
         {
           "key": "mw/2/vt/5/1",
           "fingerprint": "02a5fc70085fd017cb44299f86783d65df0ded89d004b0b0882a24b958652ff4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "体に響くほど大きな音で流す",
           "gloss": "大音量でかけていた",
           "status": "verified"
@@ -451,7 +437,7 @@
         {
           "key": "mw/2/vi/1/1",
           "fingerprint": "9c230dd4ddef0441728d3e2a1f41fd2e84927cd3082ba86ccacea17a77e5d101",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "動いた先で壁に当たる",
           "gloss": "ぶつかった",
           "status": "verified"
@@ -459,7 +445,7 @@
         {
           "key": "mw/2/vi/2/1",
           "fingerprint": "ffa8c99de1c589fe434110df517dd844eaf2e2aba80ec31f670576f55efa80d1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "衝撃で何度も跳ねながら進む",
           "gloss": "がたがた進んだ",
           "status": "verified"
@@ -467,7 +453,7 @@
         {
           "key": "mw/2/vi/3/1",
           "fingerprint": "499cb98dec884bb6f62176bae18993cd6d6c88f1d8094bcc9c5e1f890e87d277",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "これ以上進めない壁に当たる",
           "gloss": "上限に突き当たる",
           "status": "verified"
@@ -475,16 +461,16 @@
         {
           "key": "extra/bump into",
           "fingerprint": "39ad59093e774c1d40d836c639b5e299b61361bd41fb918ab92eb2d190f91c01",
-          "core": "c2",
-          "interpretation": "行く先で思いがけず人に出会う",
+          "core": "c1",
+          "interpretation": "人とぶつかるように偶然出会う",
           "gloss": "ばったり会った",
           "status": "verified"
         },
         {
           "key": "extra/bump up",
           "fingerprint": "9a08a06df7178648a81f54cd5935ea84ffaf29d3cfda63aa105ee5b1e5f663cc",
-          "core": "c2",
-          "interpretation": "割り当てを上の等級へ動かす",
+          "core": "c1",
+          "interpretation": "等級を一段上に押し上げる",
           "gloss": "格上げした",
           "status": "verified"
         }

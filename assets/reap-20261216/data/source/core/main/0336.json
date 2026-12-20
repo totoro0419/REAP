@@ -679,7 +679,7 @@
         },
         {
           "id": "c2",
-          "image": "条文を一つに区切る",
+          "image": "条文を示す略記",
           "origin": {
             "parts": [
               {
@@ -915,7 +915,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "物語世界を散文で描く作品",
+          "image": "これまでになかった新しさ",
           "origin": {
             "parts": [
               {
@@ -923,28 +923,10 @@
                 "meaning": "新しい話・短い物語"
               }
             ],
-            "meaning": "新たに語られる話"
+            "meaning": "新たに語られる話",
+            "detail": "novellus（新しい・若い）。ラテン語 novus（新しい）。-ellus（指小形を作る）。"
           },
-          "bridge": "今は作品の新旧を問わず主に長編を指す。"
-        },
-        {
-          "id": "c2",
-          "image": "これまでにない",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 novus",
-                "meaning": "新しい"
-              },
-              {
-                "form": "-ellus",
-                "meaning": "指小形を作る"
-              }
-            ],
-            "meaning": "新しい・若い",
-            "detail": "novellus（新しい・若い）"
-          },
-          "bridge": ""
+          "bridge": "新たに語られる話を思い浮かべる。今は名詞なら作品の新旧を問わず主に長編小説を指す。"
         }
       ],
       "examples": [
@@ -952,7 +934,7 @@
           "key": "mw/1/noun/1/1",
           "fingerprint": "760be1a78986baf25b814d7b3665b1fc2467392c28598be339bae8411c7cffa0",
           "core": "c1",
-          "interpretation": "謎解きを軸に物語を組み立てる",
+          "interpretation": "物語の形式に謎解きを取り入れた作品",
           "gloss": "推理小説",
           "status": "verified"
         },
@@ -960,14 +942,14 @@
           "key": "mw/1/noun/2/1",
           "fingerprint": "0d69e4246583217154781173a9e3ca2783582faf3c7ebebedb3c7322506c82fb",
           "core": "c1",
-          "interpretation": "個々の作品を超えて形式を指す",
+          "interpretation": "話の新旧を問わず物語の形式を指す",
           "gloss": "小説という形式",
           "status": "verified"
         },
         {
           "key": "mw/2/adjective/1a/1",
           "fingerprint": "7afdcd4f732e3b70f1d69f4d6fd90f4d7c3182042bfcbbaffde54947e6eacbc6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "経験したことのない課題",
           "gloss": "未知の",
           "status": "verified"
@@ -975,7 +957,7 @@
         {
           "key": "mw/2/adjective/1b/1",
           "fingerprint": "4a008b9219cc04abaadbb2e69883786232ee1f9bf6bfcedd1cd51ab677185397",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "これまで知られなかった種類",
           "gloss": "新たに確認された",
           "status": "verified"
@@ -983,7 +965,7 @@
         {
           "key": "mw/2/adjective/2/1",
           "fingerprint": "9595ff765c36237cc60d4c81afa600a5a9ca5e374555058cb12fcf7727998271",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "今までにない着眼点を持つ",
           "gloss": "斬新な",
           "status": "verified"
@@ -991,7 +973,7 @@
         {
           "key": "extra/a novel approach to",
           "fingerprint": "e9caef32c8d31c0366bc86a020f1d4f1248aeb8472bc5feef7995b644abe6890",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "従来と異なるやり方を試す",
           "gloss": "目新しい",
           "status": "verified"

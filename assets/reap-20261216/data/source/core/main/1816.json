@@ -27,7 +27,7 @@
         },
         {
           "id": "c2",
-          "image": "物の大きさ",
+          "image": "寸法の略記",
           "origin": {
             "parts": [
               {
@@ -41,7 +41,7 @@
         },
         {
           "id": "c3",
-          "image": "音程を狭めた和音",
+          "image": "小さくする語の略記",
           "origin": {
             "parts": [
               {
@@ -49,37 +49,10 @@
                 "meaning": "減じた"
               }
             ],
-            "meaning": "和音の種類を示す略記"
+            "meaning": "和音の種類を示す略記",
+            "detail": "イタリア語 diminuendo（次第に弱く）。diminutive（指小形）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c4",
-          "image": "次第に弱く",
-          "origin": {
-            "parts": [
-              {
-                "form": "イタリア語 diminuendo",
-                "meaning": "次第に弱く"
-              }
-            ],
-            "meaning": "音量変化を指示する略記"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c5",
-          "image": "小ささを示す語形",
-          "origin": {
-            "parts": [
-              {
-                "form": "diminutive",
-                "meaning": "指小形"
-              }
-            ],
-            "meaning": "文法用語の略記"
-          },
-          "bridge": ""
+          "bridge": "音程なら狭く、音量なら弱く、語形なら小さいものを表す。"
         }
       ],
       "examples": [
@@ -135,7 +108,7 @@
           "key": "mw/1/adjective/2d/1",
           "fingerprint": "42b57b9949389d3a38f237ccd58361fe2df2ab4eb9f3d74495835af6b71871a6",
           "core": "c1",
-          "interpretation": "好意的に見ることができない",
+          "interpretation": "明るい面が見えず低く評価する",
           "gloss": "冷ややかな",
           "status": "verified"
         },
@@ -206,7 +179,7 @@
         {
           "key": "mw/4/abbreviation/3/1",
           "fingerprint": "22efb893576e5d5e24bd69b2c60b583028e4a4216a9d0da35ccd0b6e146317af",
-          "core": "c4",
+          "core": "c3",
           "interpretation": "短い記号で音量を落とす流れを示す",
           "gloss": "ディミヌエンド",
           "status": "verified"
@@ -214,7 +187,7 @@
         {
           "key": "mw/4/abbreviation/4/1",
           "fingerprint": "3a00b3d9159f6461c086a100b87ab777a3bb1948cba533f6763160937b0a8d7f",
-          "core": "c5",
+          "core": "c3",
           "interpretation": "小ささや親しみを添える語形の印",
           "gloss": "指小形",
           "status": "verified"

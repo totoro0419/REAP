@@ -325,7 +325,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "目を向ける先と届く範囲",
+          "image": "視野に捉える",
           "origin": {
             "parts": [
               {
@@ -333,37 +333,10 @@
                 "meaning": "目標・注目する対象"
               }
             ],
-            "meaning": "狙いを定める先"
+            "meaning": "狙いを定める先",
+            "detail": "ギリシャ語 skopein（見る）。英語 horoscope（星占い）。"
           },
-          "bridge": "目標から視野の広さへ。"
-        },
-        {
-          "id": "c2",
-          "image": "対象をのぞき見る",
-          "origin": {
-            "parts": [
-              {
-                "form": "ギリシャ語 skopein",
-                "meaning": "見る"
-              }
-            ],
-            "meaning": "見るための器具"
-          },
-          "bridge": "telescopeなどの末尾が独立。動詞では詳しく見る。"
-        },
-        {
-          "id": "c3",
-          "image": "星占いの結果",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 horoscope",
-                "meaning": "星占い"
-              }
-            ],
-            "meaning": "horoscope の短縮形"
-          },
-          "bridge": "占いを指す語の短縮。日々の運勢を指す。"
+          "bridge": "視線の先が目標、見渡せる広さが範囲。telescopeなどでは見る道具、horoscopeの略なら星を見て読む運勢を指す。"
         }
       ],
       "examples": [
@@ -379,7 +352,7 @@
           "key": "mw/1/noun/2/1",
           "fingerprint": "28e79c1570b7bd2b4bc0505f32647ec208f1fb92a44da490437a826ccfd8f6af",
           "core": "c1",
-          "interpretation": "想像力を働かせられる幅",
+          "interpretation": "想像の目を向けられる広がり",
           "gloss": "余地",
           "status": "verified"
         },
@@ -387,7 +360,7 @@
           "key": "mw/1/noun/3/1",
           "fingerprint": "21e973a1f0e350cd5a357e28260fca5621218278a23ff8d950bfd6e6adff0810",
           "core": "c1",
-          "interpretation": "調べる対象が及ぶ範囲",
+          "interpretation": "調べるために視野に入れる範囲",
           "gloss": "対象範囲",
           "status": "verified"
         },
@@ -395,14 +368,14 @@
           "key": "mw/1/noun/4b/1",
           "fingerprint": "940f4784e761db1f72068fbebc817523beffb26bb66df13669134a5c40b41baa",
           "core": "c1",
-          "interpretation": "否定の働きが及ぶ範囲",
+          "interpretation": "否定がどこまでを捉えるか",
           "gloss": "作用域",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/1a/1",
           "fingerprint": "73c26b7a8c9ef9f5d3e828be92ee087c332aefe9c66135c7172185de2209c799",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "小さな対象を拡大して見る器具",
           "gloss": "顕微鏡",
           "status": "verified"
@@ -410,7 +383,7 @@
         {
           "key": "mw/2/noun/1b/1",
           "fingerprint": "ca2aa85e9c43ee789c05836804b3d8559625ae8bae9b9780e7c70c920e933187",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "遠い星を引き寄せて見る器具",
           "gloss": "望遠鏡",
           "status": "verified"
@@ -418,7 +391,7 @@
         {
           "key": "mw/2/noun/1c/1",
           "fingerprint": "274e2c2c7207fcc3a99623932bd8cf7f89dbca2cc9eb31c1f9e4fb54057f57c2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "狙う位置をのぞいて確かめる器具",
           "gloss": "照準器",
           "status": "verified"
@@ -426,7 +399,7 @@
         {
           "key": "mw/2/noun/1d/1",
           "fingerprint": "1b3138e5076caeac6e97566014275a7ef1be58e0bed64721221ae29d89bb99c0",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "体の中をのぞく器具",
           "gloss": "内視鏡",
           "status": "verified"
@@ -434,15 +407,15 @@
         {
           "key": "mw/2/noun/2/1",
           "fingerprint": "03b813bd2238a0047743a688a607384e076530db185b3ce3df07cceeec73b050",
-          "core": "c3",
-          "interpretation": "星の配置から読む一日の運勢",
+          "core": "c1",
+          "interpretation": "星の配置を見て読み取る一日の運勢",
           "gloss": "星占い",
           "status": "verified"
         },
         {
           "key": "mw/3/vt/1/1",
           "fingerprint": "ea9859e5bb1366235c5ebc8b4dc236ba604ee12005644f21bd0d0a2d30b11b37",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "決める前に辺りを見て回る",
           "gloss": "下見する",
           "status": "verified"
@@ -450,7 +423,7 @@
         {
           "key": "mw/3/vt/2a/1",
           "fingerprint": "07c195535d878ef85412ee42064193e9f9fbfe7abbb39c8f888a30ed4f2211de",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "遠くまで目を凝らして探す",
           "gloss": "詳しく観察する",
           "status": "verified"
@@ -458,7 +431,7 @@
         {
           "key": "mw/3/vt/2b/1",
           "fingerprint": "00aef29c71d45d4e0b377ee33f3211ea409a3adcff35c1bde6ff5c2e5d5f99e1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "体の内側を器具でのぞく",
           "gloss": "内視鏡で調べる",
           "status": "verified"
@@ -466,7 +439,7 @@
         {
           "key": "mw/4/noun combining form/—/1",
           "fingerprint": "b28b8b9790cc1c547debd3aebb905d2a3855116834bbbdb39af37fc4c505b4ac",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "視界を広げる観察器具",
           "gloss": "〜鏡",
           "status": "verified"

@@ -111,7 +111,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "犬とその仲間",
+          "image": "人のそばで跡を追う犬",
           "origin": {
             "parts": [
               {
@@ -121,35 +121,7 @@
             ],
             "meaning": "犬（それ以前は不詳）"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "人や物へのくだけた評価",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 docga",
-                "meaning": "犬（それ以前は不詳）"
-              }
-            ],
-            "meaning": "犬（それ以前は不詳）"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "後をつける",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 docga",
-                "meaning": "犬（それ以前は不詳）"
-              }
-            ],
-            "meaning": "犬（それ以前は不詳）"
-          },
-          "bridge": "犬が跡を追う姿から。"
+          "bridge": "跡を追う動きを動詞に、犬の呼び名を人や物のくだけた評価にも使う。親しみか侮辱かは文脈次第で、慣用句には動物の姿から推測しにくいものもある。"
         }
       ],
       "examples": [
@@ -180,23 +152,23 @@
         {
           "key": "mw/1/noun/2a/1",
           "fingerprint": "31e99588df9c9128c43bc16996d9e9d78304ff175131a1202eecb9854537894b",
-          "core": "c2",
-          "interpretation": "人の行いをさげすんで呼ぶ",
+          "core": "c1",
+          "interpretation": "人を犬にたとえて行いをさげすむ",
           "gloss": "ろくでなし",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/2b/1",
           "fingerprint": "98c648d5f5b621ed8586785b8e88a89f26576b5691c96224a38862285c141970",
-          "core": "c2",
-          "interpretation": "幸運をうらやみ親しげに呼ぶ",
+          "core": "c1",
+          "interpretation": "犬の呼び名を親しみを込めて人に使う",
           "gloss": "やつ",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/4/1",
           "fingerprint": "3035f81a540c12b5b39e26cd746671505c680a625775b7f92622da955179b274",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "人前で必要以上に立派に見せる",
           "gloss": "気取る",
           "status": "verified"
@@ -220,7 +192,7 @@
         {
           "key": "mw/1/noun/7/1",
           "fingerprint": "beb0f831a3388e2d67d6b2845fa4371a926f303423c87cf312ded56cc599f9b9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "以前の質を失いひどい状態になる",
           "gloss": "落ちぶれる",
           "status": "verified"
@@ -228,15 +200,15 @@
         {
           "key": "mw/1/noun/8/1",
           "fingerprint": "1f37d511ad79fe746ad52dee7b9ec72c33c920df665dd4ad52a96bbb54a7b1cf",
-          "core": "c2",
-          "interpretation": "出来の悪いものをけなす",
+          "core": "c1",
+          "interpretation": "犬にたとえて出来の悪さをけなす",
           "gloss": "駄作",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/9/1",
           "fingerprint": "54b001a70798c7626884f9b7da191656c502ebad73d36e8ed5a497a3c1c28151",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "外見を悪く言う侮辱的な呼び方",
           "gloss": "不細工な人",
           "status": "verified"
@@ -244,7 +216,7 @@
         {
           "key": "mw/1/noun/9.especially/1",
           "fingerprint": "87c02252940b5e49f954735586d2a8d7dd38f6068efe665118915ee569a8664c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "女性の容姿をさげすむ呼び方",
           "gloss": "不細工な女",
           "status": "verified"
@@ -268,7 +240,7 @@
         {
           "key": "mw/2/adjective/2/1",
           "fingerprint": "34b1c32f44974208685ceefb76b1b5139fbebd75d1f81153c6760eb0fbf9d750",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "出来の悪さを名詞に添える",
           "gloss": "下手な",
           "status": "verified"
@@ -276,7 +248,7 @@
         {
           "key": "mw/2/adjective/2.especially/1",
           "fingerprint": "78a3639902bff2b0cf46844a7cf017807e693fed4249bce9f67a1ac2d224eb8d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "正しい形をなさない言葉をけなす",
           "gloss": "でたらめな",
           "status": "verified"
@@ -284,23 +256,23 @@
         {
           "key": "mw/3/vt/1a/1",
           "fingerprint": "46f33fcfb10024cc5e2e6b8e1f3ebe38b8cbac4c962d91bac613fcbdf80261c7",
-          "core": "c3",
-          "interpretation": "動きを逃さず追い続ける",
+          "core": "c1",
+          "interpretation": "犬が跡を追うようについていく",
           "gloss": "つけ回す",
           "status": "verified"
         },
         {
           "key": "mw/3/vt/1b/1",
           "fingerprint": "8eba4a830b9d4fa8d85723c9576a111c989ed28ca7b856f25761b0cddc3bfda5",
-          "core": "c3",
-          "interpretation": "問題が離れず続く",
+          "core": "c1",
+          "interpretation": "問題が後を追うように離れない",
           "gloss": "つきまとう",
           "status": "verified"
         },
         {
           "key": "mw/3/vt/1c/1",
           "fingerprint": "afff34717f3aad8ba99dea9b06dfbb45995aacec147af942d42ae3757831d15d",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "何かを求めてしつこく追う",
           "gloss": "追い回す",
           "status": "verified"
@@ -308,7 +280,7 @@
         {
           "key": "mw/4/adverb/—/1",
           "fingerprint": "e92d86bb99c9c7763aa6781ed11a90d4e489d1449983e76768578147b43a2c20",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "疲れの程度を強く際立たせる",
           "gloss": "へとへとに",
           "status": "verified"
@@ -316,7 +288,7 @@
         {
           "key": "extra/dog it",
           "fingerprint": "7a286859246636617b3a77251d66720c820f18ea93c8a4e9d04b909f67a78043",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "力を出し切らずにすませる俗語",
           "gloss": "手を抜く",
           "status": "verified"

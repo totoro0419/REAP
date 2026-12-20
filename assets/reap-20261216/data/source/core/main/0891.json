@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "記録にとどめる",
+          "image": "所定の位置に合わせて収める",
           "origin": {
             "parts": [
               {
@@ -24,51 +24,10 @@
                 "meaning": "運ぶ"
               }
             ],
-            "meaning": "持ち帰って書き留める、記録する"
+            "meaning": "持ち帰って書き留める、記録する",
+            "detail": "英語 register（声や楽器の音域、印刷の見当合わせ、通風を調節する装置）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "ひとまとまりの音や表現の幅",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 register",
-                "meaning": "声や楽器の音域"
-              }
-            ],
-            "meaning": "一定の範囲の音や同じ音質の集まり"
-          },
-          "bridge": "音域の違いを場面ごとの言葉遣いに重ねる。"
-        },
-        {
-          "id": "c3",
-          "image": "基準の位置にぴたりと合う",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 register",
-                "meaning": "印刷の見当合わせ"
-              }
-            ],
-            "meaning": "印刷を重ねる際の正確な位置合わせ"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c4",
-          "image": "空気を通す調節口",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 register",
-                "meaning": "通風を調節する装置"
-              }
-            ],
-            "meaning": "空気の出入りを調節する設備"
-          },
-          "bridge": "室内設備と記録簿との歴史的関係は不明。"
+          "bridge": "情報を所定の欄に収める。版なら基準の印、声なら音域、通風口なら開き具合に注目する。通風口と記録簿の語史上の関係は不明。"
         }
       ],
       "examples": [
@@ -99,23 +58,23 @@
         {
           "key": "mw/1/noun/4a/1",
           "fingerprint": "604c82ac2daedddb39c43ece46ab9f3c225f0f04ad2cadcc8491fdc171cac808",
-          "core": "c2",
-          "interpretation": "同じ音色の管を一組で鳴らす",
+          "core": "c1",
+          "interpretation": "音色ごとにまとめて選べる管の列",
           "gloss": "音栓で選ぶパイプ列",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/4b(1)/1",
           "fingerprint": "838dc25bdb4e7a9cbd72f3cd65943e4575fe6ef811b0a76f83c0b1562b877d9c",
-          "core": "c2",
-          "interpretation": "楽器で出せる音の広がり",
+          "core": "c1",
+          "interpretation": "楽器の音が収まる高さの範囲",
           "gloss": "音域",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/4b(2)/1",
           "fingerprint": "6ef53a2b7bf2e34746f20de1e2d96da2aa0354957b7cecd7715aba1b4d6af29e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "声の中でも低い方のまとまり",
           "gloss": "低音域",
           "status": "verified"
@@ -123,16 +82,16 @@
         {
           "key": "mw/1/noun/4c/1",
           "fingerprint": "9bbbd95679c6f0b55b76769c01029deeccc948163ab702f188f8fd96d911b75d",
-          "core": "c2",
-          "interpretation": "場に合わせて選ぶ表現の調子",
+          "core": "c1",
+          "interpretation": "場に合う表現の範囲から選ぶ",
           "gloss": "言葉遣い",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/5/1",
           "fingerprint": "d3e03e40149ff97e0e91f4daaf3afb6bfecc8dd999ee41b3c231061263c93195",
-          "core": "c4",
-          "interpretation": "空気の出入りを加減する口",
+          "core": "c1",
+          "interpretation": "開き具合を調節して通す空気を加減する",
           "gloss": "通風口",
           "status": "verified"
         },
@@ -163,7 +122,7 @@
         {
           "key": "mw/1/noun/8/1",
           "fingerprint": "12f57c972e3729463f88c01f67297f5fbcf345b55692738d0a00e454bda8d53a",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "印刷の位置を重ねてそろえる",
           "gloss": "版の位置合わせ",
           "status": "verified"
@@ -220,14 +179,14 @@
           "key": "mw/2/vt/1e.also/1",
           "fingerprint": "f167bd4eb90ee50cfd6df16b8a08387f6624b6b17fec449b628d235287ebe3e2",
           "core": "c1",
-          "interpretation": "言葉の意味が意識に届く",
+          "interpretation": "言葉の意味が頭にしっかり収まる",
           "gloss": "理解する",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/2/1",
           "fingerprint": "a68793df65adbf257f51c1a8678b64c5d74cfda9ee3ea2014da8567508b95ee1",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "目印をそろえて重ねる",
           "gloss": "位置を合わせる",
           "status": "verified"
@@ -244,7 +203,7 @@
           "key": "mw/2/vt/4/1",
           "fingerprint": "116b66d4549e35b0ee33dfb0f2d517721f50b1237297843b5abb03e83d773727",
           "core": "c1",
-          "interpretation": "顔に心の動きが出る",
+          "interpretation": "心の動きが顔に刻まれる",
           "gloss": "表情に示す",
           "status": "verified"
         },
@@ -283,7 +242,7 @@
         {
           "key": "mw/2/vi/2a/1",
           "fingerprint": "2474a6e4a93ced8e2819a2b42b9ab4855e1f5741ce5c1994e186a8180f81b8e4",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "二組の穴が同じ位置に重なる",
           "gloss": "ぴったり合う",
           "status": "verified"
@@ -291,7 +250,7 @@
         {
           "key": "mw/2/vi/2b/1",
           "fingerprint": "d70628f7860aec32ccb6249258e25d4573077970cd6f13ed25d5dd1e0e3c4d9d",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "印刷の色の位置が重なる",
           "gloss": "版が合う",
           "status": "verified"
@@ -300,7 +259,7 @@
           "key": "mw/2/vi/3/1",
           "fingerprint": "936496d6f7b572ab5782d78dd6fd372ebaaa9d49476aa30dd441844d51f393aa",
           "core": "c1",
-          "interpretation": "音から意味が意識に届く",
+          "interpretation": "音の意味が頭に残る",
           "gloss": "意識に届く",
           "status": "verified"
         },

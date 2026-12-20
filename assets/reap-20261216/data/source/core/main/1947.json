@@ -115,7 +115,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "支える台や装置",
+          "image": "重みを受けて支える",
           "origin": {
             "parts": [
               {
@@ -123,27 +123,10 @@
                 "meaning": "持ち送り"
               }
             ],
-            "meaning": "壁から突き出す支え"
+            "meaning": "壁から突き出す支え",
+            "detail": "ラテン語 con-（強意）。solari（慰める）。"
           },
-          "bridge": "物を載せる台から、機器を収めて操作する装置へ。"
-        },
-        {
-          "id": "c2",
-          "image": "つらさを和らげる",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 con-",
-                "meaning": "強意"
-              },
-              {
-                "form": "solari",
-                "meaning": "慰める"
-              }
-            ],
-            "meaning": "慰める"
-          },
-          "bridge": ""
+          "bridge": "台は上に載せる物を支え、操作装置をひとまとめに収める。動詞は人の悲しみを支える姿と重ねて捉える。"
         }
       ],
       "examples": [
@@ -199,22 +182,22 @@
           "key": "mw/1/noun/5/1",
           "fingerprint": "5086eaa8c89a3ab1f6bca2703b3d60aa911e445778e10424ce289c91239e107a",
           "core": "c1",
-          "interpretation": "ゲームを動かす装置をまとめた本体",
+          "interpretation": "ゲームに必要な機器を収めた本体",
           "gloss": "ゲーム機",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/—/1",
           "fingerprint": "94cf15cf8ffdd4342d53d094424478c3284e0fd4474b357ecde229a46919cb7c",
-          "core": "c2",
-          "interpretation": "悲しむ相手の気持ちを軽くする",
+          "core": "c1",
+          "interpretation": "悲しむ人の心を支えてつらさを軽くする",
           "gloss": "慰める",
           "status": "verified"
         },
         {
           "key": "extra/console oneself with the thought that",
           "fingerprint": "d319f5666d5351c4a220363799b9c74fbbed0022ca160cb9552514326aaf4915",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "別の希望で自分の心を支える",
           "gloss": "自分を慰める",
           "status": "verified"

@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "全体を分けた一つ",
+          "image": "一つのものが分かれる",
           "origin": {
             "parts": [
               {
@@ -20,23 +20,10 @@
                 "meaning": "部分、分け前"
               }
             ],
-            "meaning": "分け前、部分"
+            "meaning": "分け前、部分",
+            "detail": "古仏語 partir（分割する、別れる）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "一つから離れる",
-          "origin": {
-            "parts": [
-              {
-                "form": "古仏語 partir",
-                "meaning": "分割する、別れる"
-              }
-            ],
-            "meaning": "分ける"
-          },
-          "bridge": ""
+          "bridge": "分かれた一つに注目すれば部分、分かれていく動きに注目すれば別れになる。"
         }
       ],
       "examples": [
@@ -180,7 +167,7 @@
           "key": "mw/1/noun/7b/1",
           "fingerprint": "437fddf70a5ca51ed0f85c23829f8072209c6a86bae321f27db36d4a37ceabfd",
           "core": "c1",
-          "interpretation": "劇の中で演じる人物",
+          "interpretation": "劇で一人に割り振られた役柄",
           "gloss": "役",
           "status": "verified"
         },
@@ -203,7 +190,7 @@
         {
           "key": "mw/2/vi/1a/1",
           "fingerprint": "a032ced2ecd2f795e3410017a842f4116928ab4d5d232f493900a63c0ef126a9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "同行していた人から離れる",
           "gloss": "別れる",
           "status": "verified"
@@ -211,7 +198,7 @@
         {
           "key": "mw/2/vi/1b/1",
           "fingerprint": "02fad8c28b9030c18a94ee8b0a21765c5cfa7ad8c7ac3996a2256b27cb41e589",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "関係を保ったまま別の道へ進む",
           "gloss": "別れる",
           "status": "verified"
@@ -219,7 +206,7 @@
         {
           "key": "mw/2/vi/2/1",
           "fingerprint": "020a9285e9cf03e4cb2f49bea2c0c6cae5c6f7b24322f321751229a567b2472d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "左右に分かれて中央が開く",
           "gloss": "開く",
           "status": "verified"
@@ -227,7 +214,7 @@
         {
           "key": "mw/2/vi/3a/1",
           "fingerprint": "4df682f2b3d055a74049eb6ea5ddc830e8cbc70d5d710f80ed33567af9c7a410",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一緒にいた人々が各自の方へ向かう",
           "gloss": "別々に出発する",
           "status": "verified"
@@ -235,7 +222,7 @@
         {
           "key": "mw/2/vi/3b/1",
           "fingerprint": "ae66f0bb6bda6f312745f7b19a99e613e92dde3d41b1052e16e877b8e4b8210a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "この世から離れるという婉曲表現",
           "gloss": "亡くなる",
           "status": "verified"
@@ -243,7 +230,7 @@
         {
           "key": "mw/2/vi/4/1",
           "fingerprint": "d6c881f49a16d345e1a30b584340c8decfc567c0c98f818bc64fc69f152a9e25",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一本につながっていたものが割れる",
           "gloss": "切れる",
           "status": "verified"
@@ -251,7 +238,7 @@
         {
           "key": "mw/2/vi/5/1",
           "fingerprint": "769c6cd8615f5cb60ee689f5baa5f1f787175021ac90d51e5352f6b343278133",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "手元にある大切な物から離れる",
           "gloss": "手放す",
           "status": "verified"
@@ -259,7 +246,7 @@
         {
           "key": "mw/2/vt/1a/1",
           "fingerprint": "5adf73845617c3780f44c7babd2207f38e2b5b6ad08f3e1818b3636089213d2f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "両側に押し分けて隙間を作る",
           "gloss": "かき分ける",
           "status": "verified"
@@ -267,7 +254,7 @@
         {
           "key": "mw/2/vt/1b/1",
           "fingerprint": "fb4026d3009bf94538234a78c0cbc0319d75dda083b3596c536967b908229223",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "髪を二つの方向に分ける",
           "gloss": "分け目をつける",
           "status": "verified"
@@ -275,7 +262,7 @@
         {
           "key": "mw/2/vt/1c/1",
           "fingerprint": "d7e1e10d98c4e81af613c0cea31ba3a811ed49a56af3ed3ee96239fc402fa891",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一続きの綱を二つに切る",
           "gloss": "断ち切る",
           "status": "verified"
@@ -283,7 +270,7 @@
         {
           "key": "mw/2/vt/2/1",
           "fingerprint": "0a8aba8260157f2cd3f3b4973e81c177d8699c0d93d3dceec236cab3e3562b2e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "全体から各自の取り分を作る",
           "gloss": "分け合う",
           "status": "verified"
@@ -291,7 +278,7 @@
         {
           "key": "mw/2/vt/3a/1",
           "fingerprint": "b26ccccb7446e7fd80f032152e49e336d3b8a0965cea515c2f8978fbdfe2860f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一緒にいた人同士を引き離す",
           "gloss": "離れ離れにする",
           "status": "verified"
@@ -299,7 +286,7 @@
         {
           "key": "mw/2/vt/3b/1",
           "fingerprint": "9b32117231ff36924cb11dca167694e71a6f5c9ccc7dd641775641a15ef7da4e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "境となって二つの区域を隔てる",
           "gloss": "分け隔てる",
           "status": "verified"
@@ -307,7 +294,7 @@
         {
           "key": "mw/2/vt/3c/1",
           "fingerprint": "adf3339e8726f5ccc8b27f46ddc1c4bb9c2c614655e66dd82f3b43d76cfeac1e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "接触している二人を離す",
           "gloss": "引き離す",
           "status": "verified"
@@ -332,7 +319,7 @@
           "key": "extra/take part in",
           "fingerprint": "53e7b8846624f426e12339a09e958f376bcf9f0ddea82ba75d4b466c7486f77b",
           "core": "c1",
-          "interpretation": "活動に自分も加わる",
+          "interpretation": "活動の一部を自分も担う",
           "gloss": "参加する",
           "status": "verified"
         },
@@ -379,7 +366,7 @@
         {
           "key": "extra/part company with",
           "fingerprint": "2967935da637741022a6da67cdddbf947c34a8b9129d5a3b8f7add8509069fbf",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "ここから考えの道筋が分かれる",
           "gloss": "意見を異にする",
           "status": "verified"
@@ -388,7 +375,7 @@
           "key": "extra/want no part of",
           "fingerprint": "4edb60643afd58f69879d942c36aa96fe8aa9168df31d3733cfad64bd8c4318d",
           "core": "c1",
-          "interpretation": "関わりを少しも持ちたくない",
+          "interpretation": "その一部にすら加わりたくない",
           "gloss": "関わりたくない",
           "status": "verified"
         }

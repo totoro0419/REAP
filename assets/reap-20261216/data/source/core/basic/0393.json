@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "命や働きを絶つ",
+          "image": "命を絶つように断ち切る",
           "origin": {
             "parts": [
               {
@@ -22,21 +22,7 @@
             ],
             "meaning": "命を奪う"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "圧倒して決める",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 cwellan（推定）",
-                "meaning": "命を奪う"
-              }
-            ],
-            "meaning": "命を奪う"
-          },
-          "bridge": ""
+          "bridge": "生き物なら命、機械なら働き、勝負なら相手の反撃の余地を断つ。人を圧倒する意味では強い誇張になる。"
         }
       ],
       "examples": [
@@ -123,8 +109,8 @@
         {
           "key": "mw/1/vt/4/1",
           "fingerprint": "f031174a71773651d07b2904655a456d5054f2901d505d190e1f787be4147ec6",
-          "core": "c2",
-          "interpretation": "こらえきれないほど笑わせる",
+          "core": "c1",
+          "interpretation": "息が止まるほど笑わせる",
           "gloss": "大笑いさせる",
           "status": "verified"
         },
@@ -163,7 +149,7 @@
         {
           "key": "mw/1/vt/7/1",
           "fingerprint": "d7c3b00a0b8be417079f0778f6586509baa0a3e593937e9c95501f69e3de21e1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手が返せない一打で終わらせる",
           "gloss": "決める",
           "status": "verified"
@@ -187,7 +173,7 @@
         {
           "key": "mw/1/vi/2/1",
           "fingerprint": "1de535e05a4e704f401bf8263b8d07798c8134293a7d598af3b1154989d3cb40",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "観客を圧倒するほど笑いを取る",
           "gloss": "大受けする",
           "status": "verified"
@@ -203,7 +189,7 @@
         {
           "key": "mw/2/noun/1b/1",
           "fingerprint": "2f6b386cb051f2ef538c09ddc02160f7aabcb695a3a70f6d480f3859a46f2c1c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "反撃の余地を絶つ一手を狙う",
           "gloss": "とどめ",
           "status": "verified"
@@ -227,8 +213,8 @@
         {
           "key": "mw/2/noun/2c/1",
           "fingerprint": "8d014eb78d3d706a9fe38e1c60a3a0e0d33f7fe77532b53c8fcd93cbbfadcdd2",
-          "core": "c2",
-          "interpretation": "相手が拾えず得点になる攻撃",
+          "core": "c1",
+          "interpretation": "相手の反撃を絶ち得点する攻撃",
           "gloss": "決定打",
           "status": "verified"
         },
@@ -252,14 +238,14 @@
           "key": "extra/kill two birds with one stone",
           "fingerprint": "e9d14d68f32a8917479717798bcefa73e57a766aa9f08469c42f05fdcd33df8a",
           "core": "c1",
-          "interpretation": "一度の行動で二つの成果を得る",
+          "interpretation": "一石で二羽を仕留めるほど効率がよい",
           "gloss": "一石二鳥",
           "status": "verified"
         },
         {
           "key": "extra/kill it",
           "fingerprint": "e1261e7165b7e4eead1b186a654fb4ba5c2b74e8ba036d5c7c532c198c891a1b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "見事な出来で人を圧倒する",
           "gloss": "大成功する",
           "status": "verified"
@@ -268,7 +254,7 @@
           "key": "extra/the suspense is killing me",
           "fingerprint": "e32cad56ec9bd262b463af2279048b1c744f5770c9a7850c6399200cbb1e2798",
           "core": "c1",
-          "interpretation": "待つ苦しさが限界に達する",
+          "interpretation": "待つのが耐えられないほど苦しい",
           "gloss": "気が気でない",
           "status": "verified"
         }

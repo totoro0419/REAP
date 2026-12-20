@@ -111,7 +111,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "人の力を超えて定まる運命",
+          "image": "人の理解を超えた不思議さ",
           "origin": {
             "parts": [
               {
@@ -119,38 +119,25 @@
                 "meaning": "運命、宿命"
               }
             ],
-            "meaning": "身に起こると定まったこと"
+            "meaning": "身に起こると定まったこと",
+            "detail": "weird sisters（運命をつかさどる女たち）。"
           },
-          "bridge": "古い名詞では運命やそれを見通す者。"
-        },
-        {
-          "id": "c2",
-          "image": "いつもの感覚から外れる",
-          "origin": {
-            "parts": [
-              {
-                "form": "weird sisters",
-                "meaning": "運命をつかさどる女たち"
-              }
-            ],
-            "meaning": "運命を操る超自然的な存在"
-          },
-          "bridge": "超自然の不思議さから日常の違和感へ。"
+          "bridge": "古い名詞では人の力を超えた運命やそれを見通す人を指す。超自然的な不思議さを、日常の違和感にも重ねる。"
         }
       ],
       "examples": [
         {
           "key": "mw/1/adjective/1/1",
           "fingerprint": "ffcc37298f5cb9a88692a0f66447b4604c9e9f7c06c1d522a9bf409cc65d336e",
-          "core": "c2",
-          "interpretation": "聞き慣れた声と違い戸惑う",
+          "core": "c1",
+          "interpretation": "いつもの声と違って不思議に感じる",
           "gloss": "変な感じがする",
           "status": "verified"
         },
         {
           "key": "mw/1/adjective/2/1",
           "fingerprint": "3d3ae1b644e7333ebab1324a633474cab0ec6cae124f801f154151259e578d06",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "人知を超えた力が働く",
           "gloss": "不思議な",
           "status": "verified"
@@ -182,7 +169,7 @@
         {
           "key": "extra/weird someone out",
           "fingerprint": "7560715fbb9f5ea6c5e191ab15ebbbe0b5b6c52d8fabf93ad2d2fea33a344aab",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "異様な感じで心を落ち着かなくさせる",
           "gloss": "ぞっとさせる",
           "status": "verified"

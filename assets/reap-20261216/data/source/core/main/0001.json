@@ -316,7 +316,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "一方へ傾く・傾ける",
+          "image": "片側へ傾く",
           "origin": {
             "parts": [
               {
@@ -330,7 +330,7 @@
         },
         {
           "id": "c2",
-          "image": "突き出た先",
+          "image": "細く突き出た先",
           "origin": {
             "parts": [
               {
@@ -339,27 +339,13 @@
               }
             ],
             "meaning": "先端（起源に諸説）",
-            "detail": "低地ドイツ語・オランダ語系や北欧系など諸説"
+            "detail": "低地ドイツ語・オランダ語系や北欧系など諸説。古い英語の tip（打つ）。英語 tip（MWの動詞第3項）（つま先で歩く）。"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "ちょんと触れる",
-          "origin": {
-            "parts": [
-              {
-                "form": "古い英語の tip",
-                "meaning": "打つ"
-              }
-            ],
-            "meaning": "軽く打つ（起源不詳）"
-          },
-          "bridge": ""
+          "bridge": "先だけを当てれば軽い接触、つま先を使えば足音を抑えた歩き方になる。"
         },
         {
           "id": "c4",
-          "image": "ちょっと渡す",
+          "image": "そっと手渡す",
           "origin": {
             "parts": [
               {
@@ -370,20 +356,6 @@
             "meaning": "手渡す（古い由来・情報の意の起源は不詳）"
           },
           "bridge": "心付けや合図をそっと渡す"
-        },
-        {
-          "id": "c5",
-          "image": "そっと歩く",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 tip（MWの動詞第3項）",
-                "meaning": "つま先で歩く"
-              }
-            ],
-            "meaning": "つま先で歩く（経緯不詳）"
-          },
-          "bridge": ""
         }
       ],
       "examples": [
@@ -486,15 +458,15 @@
         {
           "key": "mw/5/vt/1/1",
           "fingerprint": "b660e9fcc7c222132e911b6b500104fd3c89e2fd5a8abfcfdf8add5a59dea918",
-          "core": "c3",
-          "interpretation": "表面に一瞬だけ物を当てる",
+          "core": "c2",
+          "interpretation": "先を表面に一瞬だけ当てる",
           "gloss": "軽くたたく",
           "status": "verified"
         },
         {
           "key": "mw/5/vt/2/1",
           "fingerprint": "fe465bdabe59f43e33b6d8a541e214617eb4627613d0a7cbfb5e6b5d7415ff3a",
-          "core": "c3",
+          "core": "c2",
           "interpretation": "わずかに触れて球筋を変える",
           "gloss": "かすめる",
           "status": "verified"
@@ -502,16 +474,16 @@
         {
           "key": "mw/5/vi/—/1",
           "fingerprint": "a4467a06a57833246a8cbe4f3c249105fbb81363765958a0c337ee40e5568647",
-          "core": "c5",
-          "interpretation": "足音を抑えてそっと進む",
+          "core": "c2",
+          "interpretation": "つま先で静かに進む",
           "gloss": "抜き足で歩く",
           "status": "verified"
         },
         {
           "key": "mw/6/noun/—/1",
           "fingerprint": "edd1c9f443fff045d44dd855eed0e6af3d6cb403588468a023873169c4db7e0f",
-          "core": "c3",
-          "interpretation": "一瞬触れて注意を引く",
+          "core": "c2",
+          "interpretation": "先で軽く突いて注意を引く",
           "gloss": "軽いひと突き",
           "status": "verified"
         },
@@ -543,7 +515,7 @@
           "key": "mw/8/vt/2/1",
           "fingerprint": "47be9f45de63a06f6f3066303b591d54480f18b33b219ee6b4488f049232e58f",
           "core": "c4",
-          "interpretation": "候補を挙げる予想が広まる",
+          "interpretation": "有力候補として名が伝わる",
           "gloss": "有力視される",
           "status": "verified"
         },
