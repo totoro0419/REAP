@@ -1,0 +1,792 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:465",
+      "headword": "manager",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/manager",
+        "https://www.merriam-webster.com/dictionary/manager"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "運営を取り仕切る",
+          "origin": {
+            "parts": [
+              {
+                "form": "manage",
+                "meaning": "管理する"
+              },
+              {
+                "form": "-er",
+                "meaning": "〜するもの"
+              }
+            ],
+            "meaning": "管理する人や物"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/a/1",
+          "fingerprint": "7d9868cc6d93180c40385438184284c350cf6589393a7dc78a1de8e5a04ae014",
+          "core": "c1",
+          "interpretation": "店の判断に責任を持つ人",
+          "gloss": "店長",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/b/1",
+          "fingerprint": "9ca1cce2f90a7fa04fe27b38adc3e5a4ea03c1f4c2310c8b4e3c728048dd80da",
+          "core": "c1",
+          "interpretation": "部下に仕事を割り振る立場",
+          "gloss": "管理職",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/c(1)/1",
+          "fingerprint": "7f87049b5798d84c53ab2ca0e73fe0d70674fc69dff71c2792fb4b6df66056d1",
+          "core": "c1",
+          "interpretation": "選手の起用を指揮する人",
+          "gloss": "監督",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/c(2)/1",
+          "fingerprint": "150ce9728fd62c77b5e4ab1c212e95824f30d7f71308d351b20a21b84ee885cc",
+          "core": "c1",
+          "interpretation": "記録や用具を扱い運営を支える人",
+          "gloss": "学生マネージャー",
+          "status": "verified"
+        },
+        {
+          "key": "extra/report to a manager",
+          "fingerprint": "ed1b38b436ae6898b91236344178754c71ebbb1489031a8f8e5ac1d680dbaa7b",
+          "core": "c1",
+          "interpretation": "部下から報告を受けまとめる人",
+          "gloss": "上司",
+          "status": "verified"
+        },
+        {
+          "key": "extra/artist's manager",
+          "fingerprint": "8bb5b2e2a750257aabc3f44b78164fab1b9db84279e79f1ff3786c3fc685f93c",
+          "core": "c1",
+          "interpretation": "本人に代わって仕事を調整する人",
+          "gloss": "マネージャー",
+          "status": "verified"
+        },
+        {
+          "key": "extra/file manager",
+          "fingerprint": "6117e5ae820d19cdebc942ca7c2a04bb0d43dd3632fee360b9bd80a48800cbc4",
+          "core": "c1",
+          "interpretation": "情報の整理や操作を担う機能",
+          "gloss": "管理ソフト",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:466",
+      "headword": "international",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/international",
+        "https://www.merriam-webster.com/dictionary/international"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "国境を越えて結ぶ",
+          "origin": {
+            "parts": [
+              {
+                "form": "inter-",
+                "meaning": "〜の間"
+              },
+              {
+                "form": "nation",
+                "meaning": "国"
+              },
+              {
+                "form": "-al",
+                "meaning": "〜に関する"
+              }
+            ],
+            "meaning": "国と国の間の"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1/1",
+          "fingerprint": "1d8a3c8752b59097f6309551e86d0c5376e1c054dc5a85d4245983b9d5e8adc5",
+          "core": "c1",
+          "interpretation": "別の国どうしが取り決める",
+          "gloss": "国際的な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "0accd5a49b0e8126add21e069bd78b2e9faadf7947bd82677947c07df69017ad",
+          "core": "c1",
+          "interpretation": "複数の国から人が集まる",
+          "gloss": "多国籍の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3/1",
+          "fingerprint": "77e8d95ddd6ebbf62f3a9e52d3de6187ba123719eee0c9a42a5ec2e0e91098ec",
+          "core": "c1",
+          "interpretation": "国を越えて名が知られる",
+          "gloss": "世界的な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/—/1",
+          "fingerprint": "2f4047d6bee34c15d649f7e404c14ace8af8fed2916fc441de2b16e39b65d8a9",
+          "core": "c1",
+          "interpretation": "国どうしの試合に出る代表選手",
+          "gloss": "代表選手",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/—.especially/1",
+          "fingerprint": "cef6580ecb14318770c2684ab84794232be9deaaf475ece72a9aaaa8a8e1c61d",
+          "core": "c1",
+          "interpretation": "各国の組織が手を組んだ団体",
+          "gloss": "国際組織",
+          "status": "verified"
+        },
+        {
+          "key": "extra/international flight",
+          "fingerprint": "1219578e45d687b8e8be98a988067ffd61eb4de238ebefb9c1f6f067d613ee5a",
+          "core": "c1",
+          "interpretation": "国境を越えて運航する",
+          "gloss": "国際線の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/international student",
+          "fingerprint": "b1536a2e52a971bd7d10a0ed170712a8c382762328c37dc7d939069e7a39f075",
+          "core": "c1",
+          "interpretation": "他国から学びに来た",
+          "gloss": "留学中の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/international relations",
+          "fingerprint": "5c83926764d27ee548f04912a9f0983406ebe61956bef74e7f63622b204cffa9",
+          "core": "c1",
+          "interpretation": "国どうしの結びつきを扱う",
+          "gloss": "国際関係",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:467",
+      "headword": "section",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/section",
+        "https://www.merriam-webster.com/dictionary/section"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "切り分けた一部分",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 sect",
+                "meaning": "切る"
+              },
+              {
+                "form": "-ion",
+                "meaning": "行為・結果"
+              }
+            ],
+            "meaning": "切り分けたもの"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "cf233c241e209fc61511b6340e535079509d7f63696361828e1f3948f8abd822",
+          "core": "c1",
+          "interpretation": "全体から範囲を限って取り出す",
+          "gloss": "一部分",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "5bc489d33532c8d8ccd6c60e124e77d54e29b464de68a82d5b77791234343f48",
+          "core": "c1",
+          "interpretation": "文書を内容ごとに区切った単位",
+          "gloss": "節",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "cd57838e1d3be233bfc262fa13e17131b0f0b43bae4a0215c9f879d694884e5b",
+          "core": "c1",
+          "interpretation": "切ったと仮定して内部を見せる",
+          "gloss": "断面で",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/1",
+          "fingerprint": "0b004920cb13d0e8158005a4ae9ef5a3ac0a90280396089563b7ff058b0acb0b",
+          "core": "c1",
+          "interpretation": "立体を平面で切って現れる形",
+          "gloss": "切り口",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5/1",
+          "fingerprint": "97ce88098e1d1bd913e1428aa48ce8b82b1a35fb121a029a5277f4ca159aab63",
+          "core": "c1",
+          "interpretation": "文書の区切りを指し示す記号",
+          "gloss": "節記号",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6/1",
+          "fingerprint": "b10ef7e03b491711ac4d53b68a7195d1875564fbc33058bf16cc7d491ed42c60",
+          "core": "c1",
+          "interpretation": "測量で一平方マイルに区切った土地",
+          "gloss": "区画",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/7/1",
+          "fingerprint": "a2e2f1cd52f53c097915b0a1ff28e1264c3076f520cccf081d1de461ebf23a04",
+          "core": "c1",
+          "interpretation": "街の中で方角により区切る",
+          "gloss": "地区",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/8a/1",
+          "fingerprint": "7a08ec07397e65bbe498a3ba946d695b5930607d9c8cbb6a8a8c4f8f0f702f14",
+          "core": "c1",
+          "interpretation": "道のりを前後に分けた一つ",
+          "gloss": "区間",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/8b/1",
+          "fingerprint": "203417be35257b690e70ac6daa7c1b0157088b5ee25809a917ed8dc1aa28f45d",
+          "core": "c1",
+          "interpretation": "実が自然に分かれる一かたまり",
+          "gloss": "一房",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/9/1",
+          "fingerprint": "7f9d7f6f4e599c84b92bfb6763ec1dcdbfbc55b0dcf5f8b357002624365aa3cc",
+          "core": "c1",
+          "interpretation": "部隊を小さく分けた単位",
+          "gloss": "分隊",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/10/1",
+          "fingerprint": "b1c4765f8d62d2c4ae8c901c133a026725861d475e6f1c4efe1ffc7206ef858c",
+          "core": "c1",
+          "interpretation": "内部を調べるため薄く切ったもの",
+          "gloss": "切片",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/11a/1",
+          "fingerprint": "86da3d6f70eb0bbafc085659d443f2a7dd8fb70a8645ac5b4973f3e4a56ab37f",
+          "core": "c1",
+          "interpretation": "同じ科目を時間帯で分けた組",
+          "gloss": "クラス",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/11b/1",
+          "fingerprint": "183ca3b988442a3a5beaf3b89fec366f8020aee04fe84ab54fad87887d7a1184",
+          "core": "c1",
+          "interpretation": "会議を主題ごとに分けた集まり",
+          "gloss": "分科会",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/13/1",
+          "fingerprint": "d489d0bf28ca65da048b194ef162225353af2596ed939662747e57ffdbda7f44",
+          "core": "c1",
+          "interpretation": "つなぐと一つになる部品",
+          "gloss": "部分",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/14/1",
+          "fingerprint": "22dde96a1e846dbf933feba2e5efb8dd417e73d367fb949c2997acd61eb5aa22",
+          "core": "c1",
+          "interpretation": "楽器の種類で分けた演奏者の集団",
+          "gloss": "金管楽器群",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1/1",
+          "fingerprint": "23ce3965b8e4a49fc333294f9703b7d147f314cb5b4dd31f1fe92ba4cd2cf8cb",
+          "core": "c1",
+          "interpretation": "実を房の単位に分ける",
+          "gloss": "房に分ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "fe74c214c9fc8139b60992ad0320ca29219f2267e6ba68e81ccb43648a98ed11",
+          "core": "c1",
+          "interpretation": "切って見た内部を図にする",
+          "gloss": "断面を描く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/—/1",
+          "fingerprint": "b182ddd435fafbf501e6814e3b3ec15df94f6573655042a2e018cfbbdfb60553",
+          "core": "c1",
+          "interpretation": "自然な切れ目に沿って分かれる",
+          "gloss": "房に分かれる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/section off",
+          "fingerprint": "6a1c415121596c137957bb5d779293098dd93c64e3eadf49be37b6936a75c5a2",
+          "core": "c1",
+          "interpretation": "一部に境を設けて取り分ける",
+          "gloss": "仕切る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in sections",
+          "fingerprint": "d3e2ca202c07381cf2df6fb3d521d7ed3163165cb76a195605d6ea59b21db262",
+          "core": "c1",
+          "interpretation": "範囲を小分けにして順に進める",
+          "gloss": "区間ごとに",
+          "status": "verified"
+        },
+        {
+          "key": "extra/a cross section of",
+          "fingerprint": "21ef486de2c12185d99f56a4bade315113fee2143e8709be646f9fb0af7a81da",
+          "core": "c1",
+          "interpretation": "社会を横切るように各層を含める",
+          "gloss": "幅広い層",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:468",
+      "headword": "myself",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/myself",
+        "https://www.merriam-webster.com/dictionary/myself"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "自分自身に戻す",
+          "origin": {
+            "parts": [
+              {
+                "form": "my",
+                "meaning": "私の"
+              },
+              {
+                "form": "self",
+                "meaning": "自身"
+              }
+            ],
+            "meaning": "私自身"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/pronoun/1/1",
+          "fingerprint": "8b29a11138e5303013fa6f8de616be63c6cbea018c2eb6470b789d9228180b5f",
+          "core": "c1",
+          "interpretation": "見ている相手が自分の姿",
+          "gloss": "自分の姿",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/pronoun/2/1",
+          "fingerprint": "9d6012fb8e25d9f0af6d74ae9514f99646c84d5a9f4522ce196d5f01ecfee007",
+          "core": "c1",
+          "interpretation": "本来の自分の感覚に戻る",
+          "gloss": "いつもの自分",
+          "status": "verified"
+        },
+        {
+          "key": "extra/間接目的語",
+          "fingerprint": "19511c31b6e3b3b96ee2938570b9c565cdf1cef83ef5b4346ad08a0fdda169f9",
+          "core": "c1",
+          "interpretation": "作る相手を自分に向ける",
+          "gloss": "自分のために",
+          "status": "verified"
+        },
+        {
+          "key": "extra/主語の強調",
+          "fingerprint": "8332246643737e1112f998dd83b09413a1cb99b64da4da4a7496e69847c487b1",
+          "core": "c1",
+          "interpretation": "ほかの人と区別して私を強調する",
+          "gloss": "私自身",
+          "status": "verified"
+        },
+        {
+          "key": "extra/文末で強調",
+          "fingerprint": "501e3bb733a66184bb574efd976ee8a271074e657fdd91a6e562292098a0b83a",
+          "core": "c1",
+          "interpretation": "人に任せず自分の手で行う",
+          "gloss": "自分で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/独立した補足",
+          "fingerprint": "826856220f69b27affd374fd5d47d306d0778ffe956b017019298279cd1ac6ad",
+          "core": "c1",
+          "interpretation": "自分も同じ立場だと添える",
+          "gloss": "私自身も",
+          "status": "verified"
+        },
+        {
+          "key": "extra/by myself（単独）",
+          "fingerprint": "bad6844d3354bd6da8aaacd52d1d9170cfecd45a7e60de7213e982632a48e67a",
+          "core": "c1",
+          "interpretation": "一緒にいるのが自分だけ",
+          "gloss": "一人で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/by myself（自力）",
+          "fingerprint": "87e9bdab4e39e4e6315437422c6e454eac89774a2c3eab39c1788958c5c5e744",
+          "core": "c1",
+          "interpretation": "他の人の手を借りずに行う",
+          "gloss": "自力で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/for myself（直接）",
+          "fingerprint": "5642a43eb041a294bbfbe6b1553549d5888c04898c2222e2efeff188268e4615",
+          "core": "c1",
+          "interpretation": "人の報告に頼らず自分で確かめる",
+          "gloss": "自分の目で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/think for myself",
+          "fingerprint": "50299698e40011f01f44ac863fa7fa66b0b14b359459b43b35154c64ad0ba4b9",
+          "core": "c1",
+          "interpretation": "判断を人任せにしない",
+          "gloss": "自分の頭で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/to myself（独占）",
+          "fingerprint": "30373f6044e802fb33ec9c65744ff81d635770fe56e8e2bb9cd3e251b8840ef9",
+          "core": "c1",
+          "interpretation": "使える人が自分一人に限られる",
+          "gloss": "独り占めして",
+          "status": "verified"
+        },
+        {
+          "key": "extra/say to myself",
+          "fingerprint": "7ccd211b84c9d09faf726d0775545888f426787e3d0afb208e30aa78de7b4c65",
+          "core": "c1",
+          "interpretation": "言葉を自分の内側に向ける",
+          "gloss": "心の中で言う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/keep ... to myself",
+          "fingerprint": "ddcd2894154e2f7f7644e2af36a8d95fffca5a4ed10c4ae454eeb55f12b002c9",
+          "core": "c1",
+          "interpretation": "情報を自分の内にとどめる",
+          "gloss": "人に言わない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/find myself doing",
+          "fingerprint": "b5e07a00c554d78f84028f875a3ef5d3f8cbc7961fae26a93d16d2a336eef46a",
+          "core": "c1",
+          "interpretation": "気づくと自分がすでにしている",
+          "gloss": "いつの間にか",
+          "status": "verified"
+        },
+        {
+          "key": "extra/make myself understood",
+          "fingerprint": "c23ba7f1437e09922573b8c20f3384b344ccdcd6f12753563ad4dc97031776f7",
+          "core": "c1",
+          "interpretation": "自分の言いたいことを相手に届かせる",
+          "gloss": "意思を通じさせる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/cannot help myself",
+          "fingerprint": "5b862f445a41af0bfd88206afb15ccdf980fc5909868de7c45a8ac66805a1c37",
+          "core": "c1",
+          "interpretation": "自分の反応を自分で抑えられない",
+          "gloss": "こらえられない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be myself",
+          "fingerprint": "53beffb09a60a6e2801fb5e51c7b5124e6301fcc8e5fccf29bc22df7223feedf",
+          "core": "c1",
+          "interpretation": "取り繕わず本来の自分でいられる",
+          "gloss": "自然体でいる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/like myself",
+          "fingerprint": "9d7b30d0c044ba274028d928ea5d1883917dfe57a371a228cd066f31ccd8183a",
+          "core": "c1",
+          "interpretation": "例として自分自身を取り上げる",
+          "gloss": "私のような",
+          "status": "verified"
+        },
+        {
+          "key": "extra/enjoy myself",
+          "fingerprint": "218c6c5f6646649fdd1bea01e901c99c1b8ea105e8e328262459d731484b5942",
+          "core": "c1",
+          "interpretation": "自分がその場を満喫する",
+          "gloss": "楽しむ",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:469",
+      "headword": "paint",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/paint",
+        "https://www.merriam-webster.com/dictionary/paint"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "面に色をのせる",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 pingere",
+                "meaning": "色を塗る・絵に描く"
+              }
+            ],
+            "meaning": "色を塗る・絵に描く"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a(1)/1",
+          "fingerprint": "ae8a8d8dbf5ea6fd99b3674f2652ee3c7668d64cb8642e2079fcb973d07c2912",
+          "core": "c1",
+          "interpretation": "色を重ねて表面の色を変える",
+          "gloss": "塗る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1a(2)/1",
+          "fingerprint": "42f874a15e80bac908dd52235a484ca85d334ff11493cc5ee87795466b8f8cda",
+          "core": "c1",
+          "interpretation": "体の一部に色をつけて飾る",
+          "gloss": "色を塗る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b(1)/1",
+          "fingerprint": "b98aadfa090b72941399d69d049d34019c349ca1c9684123718310279824a8e8",
+          "core": "c1",
+          "interpretation": "色の代わりに液体を薄く広げる",
+          "gloss": "塗り広げる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b(2)/1",
+          "fingerprint": "9183cc5321648f9ab77d72f2013cd5bf7539090c83c6580a578068bdd65ecdf3",
+          "core": "c1",
+          "interpretation": "表面を覆うように薬液をつける",
+          "gloss": "塗布する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a(1)/1",
+          "fingerprint": "2881ef08f77b83daaa37671958ff3bc45d764bd66bc504760b1562a8d317086f",
+          "core": "c1",
+          "interpretation": "絵の具で風景の形を表す",
+          "gloss": "描く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a(2)/1",
+          "fingerprint": "2ee5c618102331daa7c427bed5ab1d00a58c7167eda60841040fd9d73b2b932d",
+          "core": "c1",
+          "interpretation": "人の姿を絵に写し取る",
+          "gloss": "肖像を描く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "b06fd40bbece450b78904c54c25fe1aa9622f3f2202c1eace7784734744f8ca0",
+          "core": "c1",
+          "interpretation": "物の表面に模様を描き加える",
+          "gloss": "絵付けする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2c/1",
+          "fingerprint": "39bb38afbc2e49ef034bd35e5860ef023771987f5d175872d4e89d623b56be4e",
+          "core": "c1",
+          "interpretation": "言葉で目に浮かぶように描く",
+          "gloss": "描き出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "fbb8ac77b2405b3a3f35e2dd8425cf3b6dfc4db712dd2f07f71449d50aff805a",
+          "core": "c1",
+          "interpretation": "上から塗って元の表示を隠す",
+          "gloss": "塗りつぶす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4/1",
+          "fingerprint": "0e90eb4606b1c7f65b459ae14f6d02b35b150a89a2f75e9efef5e1fb0187f304",
+          "core": "c1",
+          "interpretation": "言葉で特定の人物像を作る",
+          "gloss": "〜として描く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "e97738319b4830c841662c58b47fa2a9506319d5129663ea92eafc040b179eaf",
+          "core": "c1",
+          "interpretation": "絵の具で絵を作る活動をする",
+          "gloss": "絵を描く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "3d547d97666b37c687e6b723091ad6875f058faa68c7d40f735cf22a7a265c8f",
+          "core": "c1",
+          "interpretation": "顔に色をのせて装う",
+          "gloss": "化粧する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "7db6b38eac2bbf873ec008af924f64f1628e16e3ff4888c6dd69fe1ff2468cb3",
+          "core": "c1",
+          "interpretation": "絵の具を表現手段に使う",
+          "gloss": "絵の具で",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "f4b86d2c83ed0f8fa029d76665dac32fe3bad75e5a3ef7eda35ad6243f233585",
+          "core": "c1",
+          "interpretation": "顔に塗って役柄を作るもの",
+          "gloss": "舞台化粧",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2.especially/1",
+          "fingerprint": "f475ce8201437833fc5b79d630299181b1892c5abbf409e736705712eadee601",
+          "core": "c1",
+          "interpretation": "肌にのせて色をつけるもの",
+          "gloss": "顔用の絵の具",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3a(1)/1",
+          "fingerprint": "8ff9e4f78e46720e3a8df29087e4c2c38eb71227a7bbe6a132b499a09370b3c4",
+          "core": "c1",
+          "interpretation": "広い面を覆って着色する材料",
+          "gloss": "ペンキ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3a(2)/1",
+          "fingerprint": "63b3148eea1725ff78076c7a1fee0a74e506a87976fe8f9ac8bb0cd8fd4dd8dd",
+          "core": "c1",
+          "interpretation": "絵を描くための色の材料",
+          "gloss": "絵の具",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3b/1",
+          "fingerprint": "d9eaf98a95010514c7193dbc4e94164de880c2b5d3ff1e849c5246a6e5c147bd",
+          "core": "c1",
+          "interpretation": "乾いて表面に残った色の層",
+          "gloss": "塗膜",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4/1",
+          "fingerprint": "34491921901afaa7a4cf0e51915472d38e0459c9552d35fd13ad1a80f0a3ce5e",
+          "core": "c1",
+          "interpretation": "塗り分けたような毛色を持つ馬",
+          "gloss": "ぶち馬",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/5/1",
+          "fingerprint": "f40c974ae1e50dbe7f02c9012fa5a62a22623d5323c76db6b519f042c8333920",
+          "core": "c1",
+          "interpretation": "床を塗り分けたゴール前の区域",
+          "gloss": "ペイントエリア",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/6/1",
+          "fingerprint": "a427d05c4e3307bae28530e1f169a996a20a46f269dfaaf8bade2822f19498b1",
+          "core": "c1",
+          "interpretation": "画面上に色を置いて描く",
+          "gloss": "描画用の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/a coat of paint",
+          "fingerprint": "f84cae57a11c1c9dafb4acff4d0e49c00fd027c25c99d25dcc7799565122d44d",
+          "core": "c1",
+          "interpretation": "表面を保護するために塗る材料",
+          "gloss": "塗料",
+          "status": "verified"
+        },
+        {
+          "key": "extra/paint oneself into a corner",
+          "fingerprint": "d7d870e3f9f446bc3fe5355b8c015b4312eab9a340e077cf13d58fceb25f427b",
+          "core": "c1",
+          "interpretation": "出口まで塗って自分の逃げ道をなくす",
+          "gloss": "自ら窮地に陥る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/watch paint dry",
+          "fingerprint": "bcb4ac473cd47440435ef7afe4d3e2f36a70236479030f731811b0faa55fecd2",
+          "core": "c1",
+          "interpretation": "乾くのを眺めるほど変化がない",
+          "gloss": "ひどく退屈だ",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}
