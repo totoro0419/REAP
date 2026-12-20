@@ -1,0 +1,896 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:283",
+      "headword": "letter",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/letter",
+        "https://www.merriam-webster.com/dictionary/letter",
+        "https://www.etymonline.com/word/let"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "文字にして伝える",
+          "origin": {
+            "parts": [
+              {
+                "form": "古仏語 letre",
+                "meaning": "文字・書状"
+              }
+            ],
+            "meaning": "文字・書状"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "貸し出す人",
+          "origin": {
+            "parts": [
+              {
+                "form": "let",
+                "meaning": "貸す"
+              },
+              {
+                "form": "-er",
+                "meaning": "人"
+              }
+            ],
+            "meaning": "貸す人"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "d9e287450c0c94c297366dcf884391c4b6bba94065dec70e97882a0d1d08921a",
+          "core": "c1",
+          "interpretation": "音を書き示す一つの記号",
+          "gloss": "文字",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "a4dabaa79a7f1eda8ee690b316cca711241fc7175821033fd9ec37009644052e",
+          "core": "c1",
+          "interpretation": "伝えたいことを書いて送るもの",
+          "gloss": "手紙",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "23f1b787d3dcea2efd2e5972d12ec3eaf08daf29dda906100babbc52272ed1b7",
+          "core": "c1",
+          "interpretation": "権利を公に認める書状",
+          "gloss": "特許状",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "2ab8ae47427ca9c45603bfeeac7f928df35adc4957a30cc81bb4ce73ab253e11",
+          "core": "c1",
+          "interpretation": "文字で生み出す作品の世界",
+          "gloss": "文学",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/1",
+          "fingerprint": "9d5f8681625230dc3d7f21127a80dd0bb88282ea7bf68e38372810136cffbefe",
+          "core": "c1",
+          "interpretation": "文章や学問を仕事とする人",
+          "gloss": "文人",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "3a282543bedf2a3c64782ae22fd80f6bd4fe799583cb6c5d0758f9c8a93fb058",
+          "core": "c1",
+          "interpretation": "書いてある言葉そのもの",
+          "gloss": "条文の文言",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5a/1",
+          "fingerprint": "b1568c29a102ec339d0a98e988fe7e7be861dca7433343aa29a8e6075fca2764",
+          "core": "c1",
+          "interpretation": "印刷に使う一文字分の型",
+          "gloss": "活字",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5b/1",
+          "fingerprint": "e16c8ab35ac63355e08ee33a82b050ad42e00ca7650c48df5d4e2bb7df765228",
+          "core": "c1",
+          "interpretation": "文字に共通する形の特徴",
+          "gloss": "書体",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6/1",
+          "fingerprint": "bd20b24a7b2a62b63e44933830b668e283e59bd183d0ddf8687ac0c59be5bf16",
+          "core": "c1",
+          "interpretation": "学校の頭文字で功績を示す記章",
+          "gloss": "代表選手の記章",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1/1",
+          "fingerprint": "9f7e6660ea8f518630d3890f74f5e2e99e7172b6d1fd28428e87fb3df665cf41",
+          "core": "c1",
+          "interpretation": "文字の形を整えて書き入れる",
+          "gloss": "レタリングする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "1b3053e8204b1e422810d9e3bbec25bafd071223b55ca9e5becdf8ed59a68caa",
+          "core": "c1",
+          "interpretation": "文字を使って列を区別する",
+          "gloss": "文字を振る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/—/1",
+          "fingerprint": "079f3268c133a55ddf8861bf8d26eb5ef569b99f9c80e8c65d8d3c552648cd4b",
+          "core": "c1",
+          "interpretation": "活躍を認められ頭文字の記章を得る",
+          "gloss": "代表記章を得る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/—/1",
+          "fingerprint": "4ebcb655389e255e1e631ca21ffb8da15d93b5d23ae006f6bdb18612a88b51b4",
+          "core": "c2",
+          "interpretation": "契約で家を貸す側",
+          "gloss": "貸主",
+          "status": "verified"
+        },
+        {
+          "key": "extra/to the letter",
+          "fingerprint": "4cf88d46c295c59c5f38bc29d83e3905f191f1246d9bf2b0c528e63444831c6a",
+          "core": "c1",
+          "interpretation": "一文字の違いもないほど忠実に",
+          "gloss": "指示通りに",
+          "status": "verified"
+        },
+        {
+          "key": "extra/capital letter",
+          "fingerprint": "f597f91dd99f08dfb6c8d1e2c957acd9adb455b27674ad7e2207cad073e78ef8",
+          "core": "c1",
+          "interpretation": "文頭に使う大きな字体",
+          "gloss": "大文字",
+          "status": "verified"
+        },
+        {
+          "key": "extra/letter of recommendation",
+          "fingerprint": "3bcc0b0a1f7ab26761665bee0b76db15680f2af6babf3a6163827609e8da7400",
+          "core": "c1",
+          "interpretation": "人を推薦する内容の書状",
+          "gloss": "推薦状",
+          "status": "verified"
+        },
+        {
+          "key": "extra/open letter",
+          "fingerprint": "34b2e06f134c144e8fb426528193be0c48a3b31b48b744ddfadb0dfdaec1c147",
+          "core": "c1",
+          "interpretation": "広く読める形で出す手紙",
+          "gloss": "公開状",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:284",
+      "headword": "language",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/language",
+        "https://www.merriam-webster.com/dictionary/language"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "伝え合う仕組み",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 lingua",
+                "meaning": "舌・言葉"
+              },
+              {
+                "form": "-āticum",
+                "meaning": "関連するもの"
+              }
+            ],
+            "meaning": "言葉による伝達"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "言葉の選び方",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 lingua",
+                "meaning": "舌・言葉"
+              },
+              {
+                "form": "-āticum",
+                "meaning": "関連するもの"
+              }
+            ],
+            "meaning": "言葉による伝達"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a(1)/1",
+          "fingerprint": "fcc784587474b3a2575b47d8af9b783fbca1496d4d67d38870756c7d062f3a7e",
+          "core": "c1",
+          "interpretation": "人々が共有する言葉の体系",
+          "gloss": "言語",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1a(2)/1",
+          "fingerprint": "ea6dee5fad82c78129ec0a9ab37539cdf01b8a7c05a140744e252b4245c87f3d",
+          "core": "c1",
+          "interpretation": "手の動きなどで伝え合う体系",
+          "gloss": "手話",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b(1)/1",
+          "fingerprint": "f9a6e1d5db46f734c78ae8ba7e9f713ae934d644742c6ef80634a2580f9fccd3",
+          "core": "c1",
+          "interpretation": "意味を伝える人間の音声",
+          "gloss": "人の言葉",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b(2)/1",
+          "fingerprint": "3b5c17edcb0c31ad14014548838aa7860cc8cd119f9a7e6d47a4f155889fcb7c",
+          "core": "c1",
+          "interpretation": "身体の動きを表現の手段にする",
+          "gloss": "表現手段",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b(3)/1",
+          "fingerprint": "7aebe4f05b7523eb307a6d3ecc09ee002bf2f7368542e3365b6db8df5160e2f6",
+          "core": "c1",
+          "interpretation": "沈黙から伝わるものを読み取る",
+          "gloss": "無言のメッセージ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b(4)/1",
+          "fingerprint": "bc43530c7771bd85c2260de94b39e383ee2cd9dde3b92988383b573ea2cf07db",
+          "core": "c1",
+          "interpretation": "動物同士で合図を交わす仕組み",
+          "gloss": "伝達体系",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c(1)/1",
+          "fingerprint": "b411c5fc8c443debf938a95c2084580f95e61ca423dfad0ae780468076600c9e",
+          "core": "c1",
+          "interpretation": "機械に処理を指示する記述体系",
+          "gloss": "プログラミング言語",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c(2)/1",
+          "fingerprint": "7a4f8d40e0f94ce199b4841e579f90bdd8a0dd2e8fafdb94fe81e1c8da2c97cd",
+          "core": "c1",
+          "interpretation": "機械が直接実行する命令の体系",
+          "gloss": "機械語",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "c6c34380b3d5d27412915c0193d890360072771cda17bdab24f47b12acf25412",
+          "core": "c2",
+          "interpretation": "理解しやすい表現を選ぶ",
+          "gloss": "平易な言葉",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/2",
+          "fingerprint": "ebf9897d22d0a7194068b57742ea05351a7723fef29374d248ab5377aad59a9a",
+          "core": "c2",
+          "interpretation": "作品に特徴的な言葉の使い方",
+          "gloss": "文体",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "7e7fb86cb4d9496ab426db7961dfb389a46a1a3e895832fae1a8d428d1b796f4",
+          "core": "c2",
+          "interpretation": "特定分野に固有の表現",
+          "gloss": "法律用語",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2c/1",
+          "fingerprint": "637f9b4d650dc04eef014e915ea26551d9825d5b692393c43623f971034525cf",
+          "core": "c2",
+          "interpretation": "強い不快感を与える表現",
+          "gloss": "乱暴な言葉",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "b7e3c296f1034533c6a99640c3306c6aea23a2077a4c5abcd18f559b9db782c2",
+          "core": "c2",
+          "interpretation": "合意内容を記した具体的な表現",
+          "gloss": "文言",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "46a4d5696e8f018956db6d85d78ce628146cea48022fd57d6e0c03bb26624e65",
+          "core": "c1",
+          "interpretation": "言葉の運用を学ぶ教科",
+          "gloss": "国語",
+          "status": "verified"
+        },
+        {
+          "key": "extra/language barrier",
+          "fingerprint": "0184041d3450e90522680b84ee616f71327c0b97051f0cddb7560e188bec2224",
+          "core": "c1",
+          "interpretation": "異なる言葉が意思疎通を妨げる",
+          "gloss": "言葉の壁",
+          "status": "verified"
+        },
+        {
+          "key": "extra/body language",
+          "fingerprint": "9fbc45bf8ac598602d06c554d392f8edac5ebc99e2e88315540f70d15fac25e4",
+          "core": "c1",
+          "interpretation": "身ぶりから意図が伝わる",
+          "gloss": "身ぶり",
+          "status": "verified"
+        },
+        {
+          "key": "extra/first language",
+          "fingerprint": "2bd34496822b48aea0a7fcfd3ce04e944e0858ca4c447f4eca52ef5f4b7a34c2",
+          "core": "c1",
+          "interpretation": "最初に身につけた言葉と後の言葉",
+          "gloss": "第一言語・第二言語",
+          "status": "verified"
+        },
+        {
+          "key": "extra/speak the same language",
+          "fingerprint": "cb93538ce2475a701cdec3bc8448bad9f756bd7588e630ffd93048a5faaaa407",
+          "core": "c1",
+          "interpretation": "考え方を共有し話が通じる",
+          "gloss": "話が合う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/watch your language",
+          "fingerprint": "6e4bcdef143d5891d51278cd3f96b7864364722d8cca41b7396efc2932226ac8",
+          "core": "c2",
+          "interpretation": "口にする語を選ぶよう促す",
+          "gloss": "言葉遣い",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:285",
+      "headword": "class",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/class",
+        "https://www.merriam-webster.com/dictionary/class"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "共通点でまとめた集団",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 classis",
+                "meaning": "区分・集団"
+              }
+            ],
+            "meaning": "区分・集団"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "質の高さ",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 classis",
+                "meaning": "区分・集団"
+              }
+            ],
+            "meaning": "区分・集団"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "05f16814b8fc258e54ae83f175f20cd6750ae4aea21eda06af3c981aecc512ca",
+          "core": "c1",
+          "interpretation": "一緒に授業を受ける集団",
+          "gloss": "学級",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "66076b53ae505c880f08c89de15756920a9d591e1f4ddf256e84fb60bd185df9",
+          "core": "c1",
+          "interpretation": "集団が学ぶ時間",
+          "gloss": "授業",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c/1",
+          "fingerprint": "cbf065e3f4ad3f69f5c66bd164d043e0ddf70fe7d8f08a88856aa8e7abb7502c",
+          "core": "c1",
+          "interpretation": "同じ内容を学ぶまとまり",
+          "gloss": "講座",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1d/1",
+          "fingerprint": "73b54bf6791ff962f995708f06ffb7dbcf0094b82af1f981ccadb0fd13c8f0ae",
+          "core": "c1",
+          "interpretation": "同じ年に卒業した人々",
+          "gloss": "卒業生集団",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "96104f9939aba08e7d3cfae3e7b645c629f22f26442e60b1cc43efbd3ce42d43",
+          "core": "c1",
+          "interpretation": "経済的な位置で分けた層",
+          "gloss": "中流階級",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "a57ba2c769c5230c860582aa525c18a98edf4251f8f62025f80542271e5fa83b",
+          "core": "c1",
+          "interpretation": "社会での所属層による区別",
+          "gloss": "階級",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b.especially/1",
+          "fingerprint": "4247b679c9e495a552a7b12b98877ee9f0d2440ab9a0080da0cf92a906aa56b5",
+          "core": "c1",
+          "interpretation": "大衆と対比した上の層",
+          "gloss": "上流階級",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2c/1",
+          "fingerprint": "76ce36fb508fb3727e21e83f7c6c51c506c8983284c5b14098aebf6f26e74a16",
+          "core": "c2",
+          "interpretation": "振る舞いに表れる洗練",
+          "gloss": "品格",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "32632bbc255943564a936c0bc5ffa4fb004ff2b3aab735410429539a8c56bde7",
+          "core": "c1",
+          "interpretation": "生物の分類で目をまとめる段階",
+          "gloss": "綱",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/1",
+          "fingerprint": "2e749be56215b30c9e0174414385173ef03b550de1dd3071b7693c806d2af4f9",
+          "core": "c1",
+          "interpretation": "数値を区切ってまとめた範囲",
+          "gloss": "階級",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3c/1",
+          "fingerprint": "16a7bfb4fae6e5f95175f75c66e52b1bae57ae7449c1dfe4d2d79372a973b509",
+          "core": "c1",
+          "interpretation": "条件に合う数を集めたもの",
+          "gloss": "集合",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "2525e9be560a6ca3f2b2b662a272784629cf6ff5e4de2aac13ca68e96b64b0a1",
+          "core": "c1",
+          "interpretation": "体重を基準に区切る組",
+          "gloss": "階級",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5/1",
+          "fingerprint": "f4932b67e62436460ae7f7813fde0b2687f3e9d755fdf63837481714f472bc09",
+          "core": "c2",
+          "interpretation": "集団の中で群を抜く存在",
+          "gloss": "最強のチーム",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6/1",
+          "fingerprint": "fecfd87d13ead912e8dd4bc4eee731b0df2cadd8d33898b13836178279c2fd60",
+          "core": "c1",
+          "interpretation": "共通の性質や処理を定めた型",
+          "gloss": "クラス",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/—/1",
+          "fingerprint": "b867c198c8365c04052ff819cb88531dcde0ae9dcb7ee0ce1423d3334a86eaa9",
+          "core": "c1",
+          "interpretation": "ある基準で組に振り分ける",
+          "gloss": "分類する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in class",
+          "fingerprint": "a90a28983cf1e43e33f8b84c3f4dee8d680f26fd9a425938b0597905d080e14a",
+          "core": "c1",
+          "interpretation": "学習集団が授業を受ける間",
+          "gloss": "授業中",
+          "status": "verified"
+        },
+        {
+          "key": "extra/skip class",
+          "fingerprint": "b181c54facb3aa86ec659cb9a7d94a30f96f27291b1138b4b38bbf116d124d8c",
+          "core": "c1",
+          "interpretation": "受けるはずの学習時間",
+          "gloss": "授業",
+          "status": "verified"
+        },
+        {
+          "key": "extra/first class",
+          "fingerprint": "3ea82e9e2dc10a9f859d10be0fd7863705bfbe7ab8ac89566a9d89d7f74cc00b",
+          "core": "c1",
+          "interpretation": "サービス水準で分けた最上位席",
+          "gloss": "ファーストクラス",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in a class of one's own",
+          "fingerprint": "cbd0599fc7505e7438ce74ce6c61e4d811f8954a3669ce08577fdf715733b9d4",
+          "core": "c2",
+          "interpretation": "他と同じ枠に入らないほど優れる",
+          "gloss": "別格",
+          "status": "verified"
+        },
+        {
+          "key": "extra/a class of",
+          "fingerprint": "beac676eff78808a733523d7f218ad91e94095c6361cc5878e0a9846151ce66c",
+          "core": "c1",
+          "interpretation": "同じ特徴を持つ物の集まり",
+          "gloss": "種類",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:286",
+      "headword": "development",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/development",
+        "https://www.merriam-webster.com/dictionary/development",
+        "https://www.etymonline.com/word/develop"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "段階を追って形になる",
+          "origin": {
+            "parts": [
+              {
+                "form": "develop",
+                "meaning": "展開する"
+              },
+              {
+                "form": "-ment",
+                "meaning": "過程・結果"
+              }
+            ],
+            "meaning": "徐々に形になること"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "開発された一帯",
+          "origin": {
+            "parts": [
+              {
+                "form": "develop",
+                "meaning": "展開する"
+              },
+              {
+                "form": "-ment",
+                "meaning": "過程・結果"
+              }
+            ],
+            "meaning": "徐々に形になること"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "0d132c63bd332bbdffb9cec36932f392033899c586c9d5a6731083581a98b824",
+          "core": "c1",
+          "interpretation": "交通網が拡充される過程",
+          "gloss": "発達",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "2709617520f20c88ccc6980aeb55211d4a8e037409bfedafbd8c8db3e7dc43ab",
+          "core": "c1",
+          "interpretation": "製品を形にしている途中",
+          "gloss": "開発中",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "f1be15cb5fa6d1b1012b6792fdbc9c03b3310bfa5d857c3c98d15a895396dd7e",
+          "core": "c2",
+          "interpretation": "工場のために整備した区画",
+          "gloss": "工業団地",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3.especially/1",
+          "fingerprint": "938e9f72f4e3ac0163acb2d5ec2c7af9d82106e2d62786e8a3f4ea9f5ae77cfa",
+          "core": "c2",
+          "interpretation": "住宅をまとめて建てた地域",
+          "gloss": "新興住宅地",
+          "status": "verified"
+        },
+        {
+          "key": "extra/a new development",
+          "fingerprint": "77d7b821617bbf64f7676b16e9696cbb456b9180f31770a91f873c8a4c98222f",
+          "core": "c1",
+          "interpretation": "事態が新しい段階に進む",
+          "gloss": "新展開",
+          "status": "verified"
+        },
+        {
+          "key": "extra/keep up with developments",
+          "fingerprint": "5110f545daf00a1c7a530ae2b352be9e05246906f56c74194dd92b9cda5d6a25",
+          "core": "c1",
+          "interpretation": "技術が次々に進歩すること",
+          "gloss": "進展",
+          "status": "verified"
+        },
+        {
+          "key": "extra/child development",
+          "fingerprint": "bb3fdd61ad6fffe0a104674d01fc81f161c8373a770b2583b105f4363ee5f448",
+          "core": "c1",
+          "interpretation": "子供の能力や体が育つ過程",
+          "gloss": "発達",
+          "status": "verified"
+        },
+        {
+          "key": "extra/research and development",
+          "fingerprint": "53d9745c6c5c7774a1daf49ba658b4055d39479cea78bb8ddcb4c6a8947c1cbc",
+          "core": "c1",
+          "interpretation": "研究の成果を製品にする",
+          "gloss": "開発",
+          "status": "verified"
+        },
+        {
+          "key": "extra/sustainable development",
+          "fingerprint": "df6cc4c21d1d96b6a77f40e88175cdb6356cd28ab76da3e3f92733be946240b3",
+          "core": "c1",
+          "interpretation": "将来も続く形で地域が成長する",
+          "gloss": "発展",
+          "status": "verified"
+        },
+        {
+          "key": "extra/character development",
+          "fingerprint": "26d2027c1780df27c7b9d509cc3e29a1a6240aa7aa2caca13df6df4d31053d8e",
+          "core": "c1",
+          "interpretation": "物語の中で人物像が深まる",
+          "gloss": "人物描写の深まり",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:287",
+      "headword": "town",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/town",
+        "https://www.merriam-webster.com/dictionary/town"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "人が集まり暮らす町",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 tūn",
+                "meaning": "囲い地・集落"
+              }
+            ],
+            "meaning": "囲い地・集落"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "町を成す人々",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 tūn",
+                "meaning": "囲い地・集落"
+              }
+            ],
+            "meaning": "囲い地・集落"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "498a88bc963f8521211afeae3330818e402676939cff8c954a27d03e50bdf8f7",
+          "core": "c1",
+          "interpretation": "漁業を中心に暮らす集落",
+          "gloss": "漁師町",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "1a2178a25c017792bf150bcbfa3bba360f02f5681b9f0f0e9e16f3fe1ff286ef",
+          "core": "c1",
+          "interpretation": "人家の集まる範囲",
+          "gloss": "市街地",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c/1",
+          "fingerprint": "e20b1237a5ec5bab6c3ff82de5bba26c60ed327384d792bbdfdbee7906733c95",
+          "core": "c1",
+          "interpretation": "大都市を生活の場として見る",
+          "gloss": "街",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1d/1",
+          "fingerprint": "8cb4dbc93a4d4f9281777582ee2940e2e84504eeff3a8c31b10ecc52ac9e8aea",
+          "core": "c1",
+          "interpretation": "市場の立つ町として栄えた場所",
+          "gloss": "市場町",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "1556609d6e0ea10eac6a5f42bf793d3b0267450c1c0e56738d1338b400f4b8c7",
+          "core": "c1",
+          "interpretation": "話し手が暮らす土地に来る",
+          "gloss": "町に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "b1df67336aef8ce731421724bc9d38f161b1d40d0ec001b7aacf378f23954541",
+          "core": "c1",
+          "interpretation": "田園と対照的な生活空間",
+          "gloss": "都会",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4a/1",
+          "fingerprint": "12e268234f2bd372f188471af3d016308e85870ff0dcac77d6deae6c733c9643",
+          "core": "c2",
+          "interpretation": "住民全員をひとまとめにする",
+          "gloss": "町の人総出",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4b/1",
+          "fingerprint": "78b7de82ba77dcb5ca04fa2dbc5dc3dab070647b0d494780b53fe79be5a7e387",
+          "core": "c2",
+          "interpretation": "大学関係者と対になる地元の人",
+          "gloss": "地域住民",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5/1",
+          "fingerprint": "7c4d09dc06c8bde1019d35e3608020c92018d6e927d5985525125646669d0916",
+          "core": "c1",
+          "interpretation": "広い区域をまとめた行政単位",
+          "gloss": "町",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5.also/1",
+          "fingerprint": "ec13e85fc88a129b8d0fe9ed06f2ebf1aff02f2b2af713b19f66a34fa59e9983",
+          "core": "c1",
+          "interpretation": "地域の自治を担う単位",
+          "gloss": "町",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/7/1",
+          "fingerprint": "13dca8cf67babbd74de53b4ec6299ce8fd8627fd2dd5b5558bc1f61354d3f78b",
+          "core": "c1",
+          "interpretation": "動物の巣の集まりを町に見立てる",
+          "gloss": "群生地",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in town",
+          "fingerprint": "244c44d06daacff47f9091e6a40f96eab35877b81d7013074a731a8ad1195dbd",
+          "core": "c1",
+          "interpretation": "この町に滞在する",
+          "gloss": "当地に",
+          "status": "verified"
+        },
+        {
+          "key": "extra/out of town",
+          "fingerprint": "bf3a910234a5ffe9da617251a16e571a85202e59feae991b4934fa8b7f1c500d",
+          "core": "c1",
+          "interpretation": "普段暮らす地域を離れている",
+          "gloss": "町を離れている",
+          "status": "verified"
+        },
+        {
+          "key": "extra/go into town",
+          "fingerprint": "122a2fe3e9e894228998818c981bdb956c911545119ea33e21306789147e4c15",
+          "core": "c1",
+          "interpretation": "店の集まる中心部へ行く",
+          "gloss": "街中へ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/on the town",
+          "fingerprint": "31a19dbd931111908f6e1bd27ac4f1b2d725b17822084eb2c6a63115b195e638",
+          "core": "c1",
+          "interpretation": "繁華街に出て夜を楽しむ",
+          "gloss": "街に繰り出して",
+          "status": "verified"
+        },
+        {
+          "key": "extra/go to town on",
+          "fingerprint": "f24f08a41c18e2b124898382c93fec221445de96222fa9b3538eacc6360b5ad0",
+          "core": "c1",
+          "interpretation": "意気込んで取り組む慣用表現",
+          "gloss": "大いに力を入れる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/the talk of the town",
+          "fingerprint": "29cbc61cfdad16a959226e3c5c21d0c979b473ef285f0617f09991cf442c677a",
+          "core": "c2",
+          "interpretation": "町の人々が盛んに話すこと",
+          "gloss": "町中の話題",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}
