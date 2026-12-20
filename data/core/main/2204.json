@@ -1,0 +1,542 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:2204",
+      "headword": "quest",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/quest",
+        "https://www.merriam-webster.com/dictionary/quest"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "求めて追い続ける",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 quaerere",
+                "meaning": "探す、求める"
+              }
+            ],
+            "meaning": "探し求めること"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "cc545ba0160e6df76b8f923c4b30dc78f24538f05f5df1d3c44ea86918e3f4ed",
+          "core": "c1",
+          "interpretation": "真相を求めて調べること",
+          "gloss": "捜査",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "ed4517eadbbfec94c4a44c124534e2945bfac03d9f229a93fc63dc478701f518",
+          "core": "c1",
+          "interpretation": "必要なものを求めて遠くへ行くこと",
+          "gloss": "探索",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "94a80d9a9b8818106cd4b4ed63549882a01d559a2842d28a0d5f575d2de042c7",
+          "core": "c1",
+          "interpretation": "何かを手に入れるため挑む旅",
+          "gloss": "冒険の旅",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1a/1",
+          "fingerprint": "2bd41eb850bcba6a917b20c69a05b9fac23bdccf432d6cf23e4cb1a45c8365e5",
+          "core": "c1",
+          "interpretation": "手がかりを嗅ぎながら探す",
+          "gloss": "においを追う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/2/1",
+          "fingerprint": "05ed0972d416a5bd58172ed129a9abc5f331e86ba3946b2f0eef8883a50056df",
+          "core": "c1",
+          "interpretation": "答えを求めて学び続ける",
+          "gloss": "探究する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1/1",
+          "fingerprint": "dc3ed4c6c4299310bbe2d7ce4b97a2a232449243720bd30729cef7e08f161f99",
+          "core": "c1",
+          "interpretation": "目当ての物を追って旅する",
+          "gloss": "探し求める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "9d6c0cf9ecd1825beddb6544fb6933fb36ddde553158428473ab1eab2bfb7164",
+          "core": "c1",
+          "interpretation": "人から与えてもらおうと頼む",
+          "gloss": "施しを求める",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in quest of",
+          "fingerprint": "109657062748a90de41272d5ae5801ef8db752f32766e350b6fa93287d75ef7b",
+          "core": "c1",
+          "interpretation": "探すことを目的として",
+          "gloss": "～を求めて",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:2205",
+      "headword": "melancholy",
+      "status": "verified",
+      "sources": [
+        "https://bam.sites.uiowa.edu/its-greek-me/melancholy",
+        "https://www.merriam-webster.com/dictionary/melancholy"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "静かに沈む心",
+          "origin": {
+            "parts": [
+              {
+                "form": "ギリシャ語 melas（melan-）",
+                "meaning": "黒い"
+              },
+              {
+                "form": "kholē",
+                "meaning": "胆汁"
+              }
+            ],
+            "meaning": "黒い胆汁"
+          },
+          "bridge": "古代の体液説で心の沈みの原因と考えられたもの。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "a8050d24349924f9bb9983165b843ffbb393369c466dd3a4034881fd3e03c159",
+          "core": "c1",
+          "interpretation": "大切な人を失って残る心の沈み",
+          "gloss": "深い寂しさ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "212a9ece022d9bc085ddb4758eb6e193b399fe6f21c48f5bf352d686ce53defc",
+          "core": "c1",
+          "interpretation": "悲しみを抱えた静かな思い",
+          "gloss": "物思い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1a/1",
+          "fingerprint": "a0b51121b8fc35380d5fd8a9c12fae71dd27c57b30b50eb89dacbbe03c4367b4",
+          "core": "c1",
+          "interpretation": "聞く人の気持ちを静かに沈ませる",
+          "gloss": "もの悲しい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1b/1",
+          "fingerprint": "a6475e265487cf64679877e22376107315efba0f941d504647a360b547d6c82a",
+          "core": "c1",
+          "interpretation": "寂しい思いを呼び起こす",
+          "gloss": "哀れな",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/2a/1",
+          "fingerprint": "9c4f858ff115e8756d101594b6ebc69001290ba8e91a9cca85b0181573a7e0c7",
+          "core": "c1",
+          "interpretation": "心が少し下向きになる",
+          "gloss": "物寂しい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/2b/1",
+          "fingerprint": "db3092a864e5ee50304a08fd62815cf27648bc0f3df44a7982ae5539dbc796df",
+          "core": "c1",
+          "interpretation": "沈んだ心が顔ににじむ",
+          "gloss": "寂しげな",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:2206",
+      "headword": "self-esteem",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/self-esteem",
+        "https://www.merriam-webster.com/dictionary/self-esteem"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "自分をどう評価するか",
+          "origin": {
+            "parts": [
+              {
+                "form": "self",
+                "meaning": "自分"
+              },
+              {
+                "form": "esteem",
+                "meaning": "評価、尊重"
+              }
+            ],
+            "meaning": "自分を高く評価する気持ち"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "0918f1c6dd24c78cd232a2d758d639056444f61b48b3d8a05895e1c5a36b917a",
+          "core": "c1",
+          "interpretation": "自分にもできると認める気持ち",
+          "gloss": "自信",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "17bd353437e5509ea83b81b872623155a16a73109187e2e632bfd36cc095ec41",
+          "core": "c1",
+          "interpretation": "実力以上に自分を高く見る気持ち",
+          "gloss": "うぬぼれ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/low self-esteem",
+          "fingerprint": "bd96dd9e6a68dfd8b8849fe92fcba23f75c95ab3b6a9c458803dda19a047f5b6",
+          "core": "c1",
+          "interpretation": "自分の価値を認める気持ち",
+          "gloss": "自尊感情",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:2207",
+      "headword": "empathy",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/empathy",
+        "https://www.merriam-webster.com/dictionary/empathy"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "相手に気持ちを重ねる",
+          "origin": {
+            "parts": [
+              {
+                "form": "ギリシャ語 em-",
+                "meaning": "中に"
+              },
+              {
+                "form": "pathos",
+                "meaning": "感情"
+              }
+            ],
+            "meaning": "中に入って感じること"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "30b6a08b243bd02e8a4d9ef81ad2fd9755c3f48dceb06353d279bab58c6123f7",
+          "core": "c1",
+          "interpretation": "自分の経験を通して相手の痛みを感じる",
+          "gloss": "共感",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1.also/1",
+          "fingerprint": "afc538586c2b85437b2a2f4925f2bb4c8b87595e7851e0ded5d92a5f2d63443d",
+          "core": "c1",
+          "interpretation": "相手の立場から気持ちを理解する力",
+          "gloss": "共感力",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "b8c3210b06624dc359789daa0d7ad36c1a2df14d5455e59f992542c6cb33d37f",
+          "core": "c1",
+          "interpretation": "自分の感情を作品に移して感じること",
+          "gloss": "感情移入",
+          "status": "verified"
+        },
+        {
+          "key": "extra/show empathy toward",
+          "fingerprint": "855c7adc0f969456a8a0c4004bf5e323583cb186c9afba6dca1586e0b2e22d10",
+          "core": "c1",
+          "interpretation": "相手の不安をその人の側から受け止めること",
+          "gloss": "寄り添う気持ち",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:2208",
+      "headword": "precaution",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/precaution",
+        "https://www.merriam-webster.com/dictionary/precaution"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "先に備えておく",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 prae-",
+                "meaning": "前もって"
+              },
+              {
+                "form": "cautio",
+                "meaning": "用心"
+              }
+            ],
+            "meaning": "前もって用心すること"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "9cfe05c2fb32761b0e1dcaedd4912c3f3bc650a7ecf1c999fd15b65537aec89c",
+          "core": "c1",
+          "interpretation": "問題が起こる前の小さな気配り",
+          "gloss": "事前の注意",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "022ff5b2b7cd77f3e0e16cf3804d114328cbcf607f4c29b8a30c28ee380267e3",
+          "core": "c1",
+          "interpretation": "万一に備える行動",
+          "gloss": "念のための備え",
+          "status": "verified"
+        },
+        {
+          "key": "extra/take precautions against",
+          "fingerprint": "3b5b0a3269cb7dd3205ffbe927f39d9b008a3bd29cbde75c77546b25aeead2a6",
+          "core": "c1",
+          "interpretation": "危険を防ぐため先に取る手段",
+          "gloss": "予防策",
+          "status": "verified"
+        },
+        {
+          "key": "extra/take the precaution of doing",
+          "fingerprint": "4b922eca73aed11e5a58540436c873ed6e43f185daa1d781c6af6b4aeab4b337",
+          "core": "c1",
+          "interpretation": "不都合を避けるための先回り",
+          "gloss": "用心",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:2209",
+      "headword": "distress",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/distress",
+        "https://www.merriam-webster.com/dictionary/distress"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "追い詰められた苦しさ",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 dis-",
+                "meaning": "別々に"
+              },
+              {
+                "form": "stringere",
+                "meaning": "強く引く"
+              }
+            ],
+            "meaning": "両側から引き締める"
+          },
+          "bridge": "強い圧迫を感じる状態から、助けを必要とする危機へ。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "342790dfcafe25a1981c103e6040a5622625e821836c3213010d2755336d1228",
+          "core": "c1",
+          "interpretation": "離別が引き起こす心の痛み",
+          "gloss": "苦痛",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "af30199f153972552d9c4d856847dc83c7d436566e039d6fc5c3f9de87e4b596",
+          "core": "c1",
+          "interpretation": "金銭面で身動きが取れない状態",
+          "gloss": "経済的苦境",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "56877b62919e4e0ddc98a0199177574c11caa5437896851e381dd0ba50eb5d8e",
+          "core": "c1",
+          "interpretation": "自力で安全を保てなくなった状態",
+          "gloss": "遭難",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1/1",
+          "fingerprint": "e1e94ee024819101e8ccc4eca912fff3a5e738a54a611a5600d9ea83e641ef4b",
+          "core": "c1",
+          "interpretation": "生活の基盤を危うくする",
+          "gloss": "苦境に追い込む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3/1",
+          "fingerprint": "c2441ef3abd6214939f29d851b10a0b14a563115fed47808b727c574c00f4a2f",
+          "core": "c1",
+          "interpretation": "見る人の心を締めつける",
+          "gloss": "つらい思いをさせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/4/1",
+          "fingerprint": "02e828b8311fe2bc9be08e21f8543f83110dee205c6e1464b069b10b66b15864",
+          "core": "c1",
+          "interpretation": "長く傷んだように表面を加工する",
+          "gloss": "古びた風合いにする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/1/1",
+          "fingerprint": "f9203448f5df7e87b9c68754c61c7deca98f97780a1b96eb520ce8a7c3d6f44d",
+          "core": "c1",
+          "interpretation": "経営難で売り急ぐ",
+          "gloss": "処分用の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/2/1",
+          "fingerprint": "9a4f0ffae0478a7bbde4b8f6bbe4ae2cd4aa0c5a236535e9410a144d71dd3a7a",
+          "core": "c1",
+          "interpretation": "窮地をしのぐために条件を譲る売却",
+          "gloss": "投げ売り",
+          "status": "verified"
+        },
+        {
+          "key": "extra/distress signal",
+          "fingerprint": "bf8c658d6b5952182778bd758f80cfd45e50fde7db9cebe1758db74757f5d71e",
+          "core": "c1",
+          "interpretation": "助けを求める危機のしるし",
+          "gloss": "救難信号",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be distressed by",
+          "fingerprint": "aff787fbd39a4c8fa8a7fe690692cb4232fc220a3bc8a6d52f15f78d25970657",
+          "core": "c1",
+          "interpretation": "知らせに心が強く揺さぶられる",
+          "gloss": "動揺する",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:2210",
+      "headword": "apprehension",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/apprehension",
+        "https://www.merriam-webster.com/dictionary/apprehension"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "手や心でつかむ",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 ap-",
+                "meaning": "～に向けて"
+              },
+              {
+                "form": "prehendere",
+                "meaning": "つかむ"
+              },
+              {
+                "form": "-ion",
+                "meaning": "こと"
+              }
+            ],
+            "meaning": "つかまえること"
+          },
+          "bridge": "心で先の危険をとらえると不安になる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "4ba876b3175b09411d360499bb2afd97428a4b05e3c538cc2a2e1668deb1b984",
+          "core": "c1",
+          "interpretation": "悪い展開を先に思い描く気持ち",
+          "gloss": "不安",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "c1cbc276e1e682838cd8604e32970d20638c9fd29f897bfead0b7a0f9fdccdcd",
+          "core": "c1",
+          "interpretation": "逃げる人の身柄を押さえること",
+          "gloss": "逮捕",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "a065655bfe8bc991dfd7ed736f8ba7491b31fefa17cadef9b64c24248c7824aa",
+          "core": "c1",
+          "interpretation": "頭で意味をつかむ速さや力",
+          "gloss": "理解力",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/1",
+          "fingerprint": "f678c75ccdcbcbe6ce204e0356b521e06435155968d74657c9d0b9eaf0243ad4",
+          "core": "c1",
+          "interpretation": "心でつかんだ概念の形",
+          "gloss": "捉え方",
+          "status": "verified"
+        },
+        {
+          "key": "extra/apprehension about",
+          "fingerprint": "96971818e2177c56a40cc279c5a65bfdc3ea37b8252c71e430d312111afb62f4",
+          "core": "c1",
+          "interpretation": "計画の先に危険を感じる気持ち",
+          "gloss": "懸念",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}
