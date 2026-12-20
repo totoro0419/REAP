@@ -1,0 +1,837 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:50",
+      "headword": "up",
+      "status": "verified",
+      "sources": [
+        "https://www.michigan.gov/som/about-michigan",
+        "https://www.etymonline.com/word/up",
+        "https://www.merriam-webster.com/dictionary/up"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "上の方へ",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 up",
+                "meaning": "上へ"
+              }
+            ],
+            "meaning": "高い位置へ"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "目標の位置まで",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 up",
+                "meaning": "上へ"
+              }
+            ],
+            "meaning": "上の方へ"
+          },
+          "bridge": "上る向きから、ある地点や水準に届くことへ。"
+        },
+        {
+          "id": "c3",
+          "image": "最後までやり切る",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 up",
+                "meaning": "上へ"
+              }
+            ],
+            "meaning": "上の方へ"
+          },
+          "bridge": "句動詞では、動作が行き着くところまで進むことにも使う。"
+        },
+        {
+          "id": "c4",
+          "image": "表に現れ動き出す",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 up",
+                "meaning": "上へ"
+              }
+            ],
+            "meaning": "上の方へ"
+          },
+          "bridge": "立ち上がる姿や水面に出る姿に重ねると、出現や活動開始をつかみやすい。"
+        },
+        {
+          "id": "c5",
+          "image": "アッパー半島",
+          "origin": {
+            "parts": [
+              {
+                "form": "Upper",
+                "meaning": "上の"
+              },
+              {
+                "form": "Peninsula",
+                "meaning": "半島"
+              }
+            ],
+            "meaning": "地名の頭文字"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adverb/1a(1)/1",
+          "fingerprint": "87293226b7789141fa6d2749043063b08240824cdb89accd4ea7fbd630f1dd27",
+          "core": "c1",
+          "interpretation": "今の場所より高い位置へ移す",
+          "gloss": "上に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/1a(1).especially/1",
+          "fingerprint": "5eddc0ccdf822ec3664d882bb57826a7ee52cd45136264cb49e102f2f54617d2",
+          "core": "c1",
+          "interpretation": "低い所から空の方へ進む",
+          "gloss": "上へ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/1a(2)/1",
+          "fingerprint": "89028beed7564a510768e916dba819543dff29681ffa1834e36e9210a1fcc7b4",
+          "core": "c1",
+          "interpretation": "水中から水面の方へ戻る",
+          "gloss": "浮かび上がる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/1a(3)/1",
+          "fingerprint": "0257427604301541bd289e4c3ff97ec73ce2fe7db5d608d5048d5807667813e3",
+          "core": "c1",
+          "interpretation": "地平線を越えて空に現れる",
+          "gloss": "昇る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/1a(4)/1",
+          "fingerprint": "0dd64a70a1be0983a3ae4c5bf81e8094316ef51284dc289b3f4f09a658c001e7",
+          "core": "c1",
+          "interpretation": "流れてくる高い方へ進む",
+          "gloss": "上流へ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/1a(5)/1",
+          "fingerprint": "13b725be070ac61b2b59dcdb7a778229ad7d4ad871c80af0256277f63e8991ec",
+          "core": "c1",
+          "interpretation": "体を起こして立った姿勢になる",
+          "gloss": "立ち上がる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/1a(5).especially/1",
+          "fingerprint": "f18422dc9862eaff3a80dfac87c3865e194e74be6a4fb09031b896b52c0401e0",
+          "core": "c1",
+          "interpretation": "横になっていた体を起こす",
+          "gloss": "起床する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/1b/1",
+          "fingerprint": "9ebb917c13b92e11eccd8f312e92a93f5889a7652194c8b5822881c00e78f0bc",
+          "core": "c1",
+          "interpretation": "根まで地面から引き上げる",
+          "gloss": "根こそぎにする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/1c/1",
+          "fingerprint": "55e94de366c3ca7efd64141ff92e7efb3acadb346b4a122a1b5f41793e6a30a6",
+          "core": "c1",
+          "interpretation": "表面を高い方へ向ける",
+          "gloss": "上向きに",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2/1",
+          "fingerprint": "d2c7d7139fb426849f4d7d28e92cdb899a4d1411de1521f44cf772f1316d1fa5",
+          "core": "c1",
+          "interpretation": "声の大きさを一段引き上げる",
+          "gloss": "声を張る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/3a/1",
+          "fingerprint": "6ab65a430c343b480e9131c93643c3e00c1b9082662eafd11e79f6dcc1458e55",
+          "core": "c1",
+          "interpretation": "組織の中でより高い地位へ進む",
+          "gloss": "出世する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/3b/1",
+          "fingerprint": "91899ad760d148f61813fa107d588e218ae52be565de9f19a1343a23ace4ff62",
+          "core": "c3",
+          "interpretation": "決められた長さの時間が尽きる",
+          "gloss": "時間切れだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/3c/1",
+          "fingerprint": "a463661c153fc0827f1d039fb51b7032813ad12f4413649392b7c094a5c813e6",
+          "core": "c1",
+          "interpretation": "気持ちの勢いが高まる",
+          "gloss": "熱くなる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/3d/1",
+          "fingerprint": "974ad9b1154b76c6754bfbd3712563bebff7fee7a6373b37f9604b4172ed4e25",
+          "core": "c1",
+          "interpretation": "速さを一段高くする",
+          "gloss": "加速する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/3e/1",
+          "fingerprint": "dc36a74e8567c80cc20ce3b36f069483b0bfc4df923f96e792ac3b2b5b00885e",
+          "core": "c1",
+          "interpretation": "数の基準から上を含める",
+          "gloss": "～以上",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/4a(1)/1",
+          "fingerprint": "4e38aaaea5ea754b97a3ff85813ad747d07d900544001e7fb0a9a3dc63c1b4fc",
+          "core": "c4",
+          "interpretation": "新しいものが次々と姿を見せる",
+          "gloss": "出現する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/4a(2)/1",
+          "fingerprint": "b75913d387c9056a43e95cd0c25c76d9d80f395919951cb39ca96518b3d7a01b",
+          "core": "c4",
+          "interpretation": "仕組みを動かせる状態に整える",
+          "gloss": "立ち上げる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/4b/1",
+          "fingerprint": "0a591409092aba2021cb66ba0fb4a16b7af39916486ed3fe8e96eb3156ee5216",
+          "core": "c4",
+          "interpretation": "話題を皆の前に出す",
+          "gloss": "持ち出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/5/1",
+          "fingerprint": "8b0e094ef5b1e987fecdad28c5cf31d68ca3213ac869a1d17c139ff7e3d849cb",
+          "core": "c3",
+          "interpretation": "逃げ続けるのをやめて身を渡す",
+          "gloss": "自首する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/6a/1",
+          "fingerprint": "71ebf5c90f2230b2b7928b84cd141c880b739d8dc9bf76ac5d56edfb0be74450",
+          "core": "c3",
+          "interpretation": "残りがなくなるまで食べる",
+          "gloss": "食べ尽くす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/6b/1",
+          "fingerprint": "a368eb3588bafa074bb87dba39700ae9cc06513e280e1cac59e7e19b658f6b9f",
+          "core": "c1",
+          "interpretation": "明るさの程度を引き上げる",
+          "gloss": "明るくする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/7/1",
+          "fingerprint": "059ee37540478af74baa1b88e5321e62a35a49463d81385cfdc1112d6dd725cb",
+          "core": "c1",
+          "interpretation": "少しずつ積み重ねて量を増やす",
+          "gloss": "蓄える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/8a/1",
+          "fingerprint": "6b5f5a39c414e2a0dca2376887265995b2253e09f2c683843faa3dcafdac207e",
+          "core": "c2",
+          "interpretation": "相手のすぐ近くまで来る",
+          "gloss": "近寄る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/8b(2)/1",
+          "fingerprint": "53a0672818581a1f6570a50a12093e3ef99f234ad779af05b7f20015936e36fa",
+          "core": "c1",
+          "interpretation": "地図で上に当たる北へ進む",
+          "gloss": "北上して",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/8b(3)/1",
+          "fingerprint": "90bf87ddfa61c25647f8e6206a768f3dbc118786764bc057d30fde24c3958274",
+          "core": "c1",
+          "interpretation": "画面の上の方へ戻る",
+          "gloss": "上へ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/9/1",
+          "fingerprint": "0d0f6527050e901cd691abc45f1dc8b916812b36fc63f3c82f2c3fc5ab32c7b1",
+          "core": "c3",
+          "interpretation": "全体に切る動作が行き渡る",
+          "gloss": "切り分ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/10/1",
+          "fingerprint": "159e376751e1791ac73217da650f2ee70ac3b9efdb9d8ae2aa15d44a0625ca79",
+          "core": "c2",
+          "interpretation": "目指す場所まで来て止まる",
+          "gloss": "車を寄せて止まる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/11/1",
+          "fingerprint": "c8c17f89fc69202fd28c9240001f5035160be1347535422ef9f88c84bf0c76e5",
+          "core": "c2",
+          "interpretation": "両者が同じ得点に達している",
+          "gloss": "～点ずつで同点",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1a/1",
+          "fingerprint": "7061241d7ff4339cd8b00467b1d20c421a4bfcfbed018fbbbd455944284d7b8b",
+          "core": "c1",
+          "interpretation": "地平線より高い位置にある",
+          "gloss": "昇っている",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1b/1",
+          "fingerprint": "80030fc5919843b0cb2f953fac85d063f963071bcb03fa3800e113d298f6e873",
+          "core": "c1",
+          "interpretation": "倒れた状態から立ち直っている",
+          "gloss": "立ち上がっている",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1c/1",
+          "fingerprint": "4ea657e2f2d6212ce9e056b84eaafe61c55f0c6df6717f5173a9700ae2ff15b4",
+          "core": "c1",
+          "interpretation": "寝床を出て活動している",
+          "gloss": "起きている",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1d/1",
+          "fingerprint": "5244cb954f0f3c9a1d05640132ff513687cfd977b8a5375b955484a78e32c534",
+          "core": "c1",
+          "interpretation": "水面が普段より高い",
+          "gloss": "高水位だ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1e/1",
+          "fingerprint": "304e63ceb267a3d76c0e8612b4a03c18a1ae00928fa7097d0afb14597f0bdafa",
+          "core": "c1",
+          "interpretation": "通行面が上に持ち上がっている",
+          "gloss": "上がっている",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1f/1",
+          "fingerprint": "a3bece866857f038e9c420909686f5277bd95346ccb2029f0b7e5351344ff10b",
+          "core": "c1",
+          "interpretation": "地面から立ち上がる部分ができた",
+          "gloss": "立っている",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1g/1",
+          "fingerprint": "884fd90e77d55591150a3c8dc6e622bcaa71109516d15a5d92393592eea6bdf8",
+          "core": "c1",
+          "interpretation": "一方の面が上を向いている",
+          "gloss": "上側だ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1i/1",
+          "fingerprint": "5a23e645c5c3fa26e74a9c4c19d42908dc8fb06aae4045d8a7afd82de0c11c64",
+          "core": "c1",
+          "interpretation": "芽が土の上まで伸びている",
+          "gloss": "芽が出ている",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1j(1)/1",
+          "fingerprint": "e6523b7b2b85cfc1ef19dcc9f553f75e07f67897f19cbd71e14f1996730ef63c",
+          "core": "c1",
+          "interpretation": "高い階へ進む側の",
+          "gloss": "上りの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1j(2)/1",
+          "fingerprint": "5cfed3342561ad4ca0d4991b39788cbe32da75c06242aaceab564c2376ece62d",
+          "core": "c1",
+          "interpretation": "中心都市へ向かう方を上りと呼ぶ",
+          "gloss": "上りの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/2a(1)/1",
+          "fingerprint": "1524f5d07be3a98def205368d20e177c1cc462abe324ab3d66d6f74fd52f17f9",
+          "core": "c1",
+          "interpretation": "気持ちが試合に向けて高まっている",
+          "gloss": "気合が入っている",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/2a(2)/1",
+          "fingerprint": "7abea4cacd911a417e791d09ec6d38883980d96d6c21bca09ef91d79edffb166",
+          "core": "c1",
+          "interpretation": "気分が沈んだ状態から上向く",
+          "gloss": "元気だ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/2b/1",
+          "fingerprint": "c1576580cdad165c885e21f9f21574698cf26826f05c5d1c3fe9ef898ccffb71",
+          "core": "c1",
+          "interpretation": "以前より数値が高い",
+          "gloss": "増えている",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/2c/1",
+          "fingerprint": "eb796a4c75d815c3821a6a4091ffa6f535ffc6089e96ba189ddabbbbf3dd06d0",
+          "core": "c2",
+          "interpretation": "必要な圧力まで高まっている",
+          "gloss": "蒸気が十分にたまった",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/2d/1",
+          "fingerprint": "0a18be813180197017e7b145c33deec0ed0734ebb33a33fd28437c721cf9a03e",
+          "core": "c4",
+          "interpretation": "活動に乗り出す気持ちがある",
+          "gloss": "～する気がある",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/2d/2",
+          "fingerprint": "0d8b00a7b49338327112c0b6a1b3e40c44f15067f07ec5720929a0e08ded2c95",
+          "core": "c1",
+          "interpretation": "大一番を前に士気が高い",
+          "gloss": "張り切っている",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/2e/1",
+          "fingerprint": "ee5d2bcdbdc138971a05a72305a5e42280ce1788ff3b25331b1e91b9117fd15d",
+          "core": "c4",
+          "interpretation": "普段と違う動きが起きている",
+          "gloss": "何かある",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/3a/1",
+          "fingerprint": "57d7f1fd22a95ac887095fc241e70a74d270dd6dd22b89f1fa73f3f13e65e091",
+          "core": "c1",
+          "interpretation": "下の地位から上まで進んできた",
+          "gloss": "たたき上げの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/3b/1",
+          "fingerprint": "d7b59d3c81c113e8d3855e0bd2ab65544b48710395c9ecfa00e404ab5b465569",
+          "core": "c2",
+          "interpretation": "求められる水準まで届かない",
+          "gloss": "～に及ばない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/3c(1)/1",
+          "fingerprint": "1d13102a93618b8c94c8c39bad3fb121d1cc18776866614468150d035ef8a37d",
+          "core": "c2",
+          "interpretation": "知識が最新の情報に追いついている",
+          "gloss": "精通している",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/3c(2)/1",
+          "fingerprint": "056fad65f66a19a4e2c9f92a141c51addbe4fa8c8c73aad119fb7c5123f4394f",
+          "core": "c2",
+          "interpretation": "予定された進み具合に追いついている",
+          "gloss": "遅れがない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/3d/1",
+          "fingerprint": "06b327a8502a48da85dd1a55668a2f3777c435450c677cbfe80a2a0723bfd9be",
+          "core": "c1",
+          "interpretation": "相手より得点が上にある",
+          "gloss": "リードしている",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/4a/1",
+          "fingerprint": "b98f09f40192dc9ee64ee67abdca7023d1233a0f70f9cb2401dacd5ddf510f2d",
+          "core": "c4",
+          "interpretation": "話し合うべきものとして表に出る",
+          "gloss": "議題に上る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/4a.also/1",
+          "fingerprint": "8b56b43a6f0c78f6f6804bd0d631c53afc24b1f9f5cdbea7421290c59b66b6ce",
+          "core": "c4",
+          "interpretation": "裁く人の前に出る",
+          "gloss": "出廷する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/4b/1",
+          "fingerprint": "968f2b8ac3d84140f651c903bba352dfc87e4aa4252c2864bda19465417f8ff4",
+          "core": "c4",
+          "interpretation": "次に前へ出る人を示す",
+          "gloss": "出番だ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/preposition/1a/1",
+          "fingerprint": "b779eee0bde2435142de4d4cbe4c91ed3271d730d817341d3205ffcfd59a4b71",
+          "core": "c1",
+          "interpretation": "木を伝って高い方に進む",
+          "gloss": "～を登って",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/preposition/2a/1",
+          "fingerprint": "4ef5a17a9d293cf0fac4c592c6b35326226a1a5891de571f405c49b9ce900cf6",
+          "core": "c2",
+          "interpretation": "道に沿って先の地点へ進む",
+          "gloss": "通りの先に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/preposition/2b/1",
+          "fingerprint": "9a1f3eb4d61ae308ea173782d5d82784d812b8316a9b5b7ba25d74660ca251e8",
+          "core": "c1",
+          "interpretation": "川を水源に近い方へ進む",
+          "gloss": "～をさかのぼって",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/preposition/3/1",
+          "fingerprint": "8db69646c09c6848c5d291d7223a5872a3b3f68b77543d4ff400ae1f50b4ad23",
+          "core": "c2",
+          "interpretation": "風の吹いてくる方を目指す",
+          "gloss": "風上へ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/1/1",
+          "fingerprint": "d4242c0b82c625c5a40f2685959e7089747d7f58aef05cc9d0ee02fb4fb23a73",
+          "core": "c1",
+          "interpretation": "社会階層の高い所にいる人々",
+          "gloss": "上層の人々",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/2/1",
+          "fingerprint": "fe9872819a31ea5d67de3e1a457d4d31837ee02af4b1160409ee804e8f23809e",
+          "core": "c1",
+          "interpretation": "道の中で高さを増していく区間",
+          "gloss": "上り坂",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/3/1",
+          "fingerprint": "1dc676f3de472f222941df9764b067daa307ace5e865fcd9a8f69d389b945106",
+          "core": "c1",
+          "interpretation": "関係の浮き沈みのうち良い時期",
+          "gloss": "好調な時",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/4/1",
+          "fingerprint": "a781efdfadb1f6261af35b8b6775f9b552ce89eddd1e2b1d489516eb4795e178",
+          "core": "c1",
+          "interpretation": "心身の活動を高める薬の俗称",
+          "gloss": "興奮剤",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/4/2",
+          "fingerprint": "cdd20ab8e9befdeee010e37876f0016a8029831de89a98f6363c87f2c979c604",
+          "core": "c1",
+          "interpretation": "気持ちを明るく引き上げる出来事",
+          "gloss": "励み",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/5/1",
+          "fingerprint": "5a10e155aee6c2827b0b4376650193d5cf77ccb81e16f335765dac3c24d358a8",
+          "core": "c1",
+          "interpretation": "downと対をなす粒子の種類名",
+          "gloss": "アップクォーク",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/vi/1a/1",
+          "fingerprint": "65c68823be167f65b3b66b944d3c480c9d191b1123f174fa00f985974c22bfb7",
+          "core": "c1",
+          "interpretation": "座った姿勢から体を起こす",
+          "gloss": "立ち上がる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/vi/1b/1",
+          "fingerprint": "463ab965ac35fc508ad3de8acdcaff1335efe8cc2a4e5370a4119d2b56222a5a",
+          "core": "c1",
+          "interpretation": "地面から空へ移る",
+          "gloss": "舞い上がる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/vi/2/1",
+          "fingerprint": "0ede5de06698eb3ace4fc8884e19a4467e29ec7a75230cc2cc4bf139ac640a6e",
+          "core": "c4",
+          "interpretation": "前触れもなく行動に移る",
+          "gloss": "突然～する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/vt/1/1",
+          "fingerprint": "f962680f2a399ed8c1e24ee8e53387c5c6b4fcab481654248b5b5b31d5c7d980",
+          "core": "c1",
+          "interpretation": "下にある物を引き上げる",
+          "gloss": "巻き上げる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/vt/2a(1)/1",
+          "fingerprint": "bd175f7e43dfa0421eca503278ed791cc731ab41a4f97bf77e7b998716eddcea",
+          "core": "c1",
+          "interpretation": "設定した数値を高くする",
+          "gloss": "値上げする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/vt/2a(2)/1",
+          "fingerprint": "924db535cc34859133f1901991dc68b558536a273a24714ef25be05bdc640fa9",
+          "core": "c1",
+          "interpretation": "上の役職に引き上げる",
+          "gloss": "昇進させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/6/abbreviation/—/1",
+          "fingerprint": "be0821d503dd64a853bd3f0555d1a43b548fff4a1e742c794d7842fc3077c36a",
+          "core": "c5",
+          "interpretation": "ミシガン州北部の半島を略して呼ぶ",
+          "gloss": "アッパー半島",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be up to 人",
+          "fingerprint": "bc400b00d6f6fe9782591a469d35527282e29c45ab1b8bf7ca6d469fb8a04e2d",
+          "core": "c2",
+          "interpretation": "決定の責任がその人の所にある",
+          "gloss": "～次第だ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be up to 活動",
+          "fingerprint": "7c14ecd309d3bb36a579d5b5be24f9e252a2dbf169fdf632157984805c7d3ff6",
+          "core": "c4",
+          "interpretation": "どんな活動に関わっているかを問う",
+          "gloss": "何をしている",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be up to 能力",
+          "fingerprint": "4e63b351cd6dfc72bafd34b1de5add5b6cae9204ab0ea250db7de457fb853d63",
+          "core": "c2",
+          "interpretation": "力量が課題の水準に届く",
+          "gloss": "～をこなせる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/up to 上限",
+          "fingerprint": "0704987a9d381ff8337da4a5fe5b6e0c44c0fab6bcd522b93f932ae2fe2f69d1",
+          "core": "c2",
+          "interpretation": "入れられる数の上限を示す",
+          "gloss": "最大～まで",
+          "status": "verified"
+        },
+        {
+          "key": "extra/up to now",
+          "fingerprint": "09b6cdad98c0eb71e821d8a0dd86579224a92537b453d5cba7f25030976c5f88",
+          "core": "c2",
+          "interpretation": "時間を今の時点までたどる",
+          "gloss": "今まで",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be up against",
+          "fingerprint": "8ecd9e79b626576bcdcf44d186234175f7fa3dda52e59a1d2ef057c2a73d44bd",
+          "core": "c2",
+          "interpretation": "障害にぶつかる位置まで来ている",
+          "gloss": "直面している",
+          "status": "verified"
+        },
+        {
+          "key": "extra/look up 調べる",
+          "fingerprint": "90f4802e708ac9f49443b1cb98041785d948c2c59261f12b7a41616f3670c188",
+          "core": "c4",
+          "interpretation": "埋もれた情報を探し出す",
+          "gloss": "調べる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/look up to",
+          "fingerprint": "2b012bcc22285f9098f3d79ffab38740e16a2c6efaa20b7ebb76bc5002eaec84",
+          "core": "c1",
+          "interpretation": "見上げるほど相手を高く評価する",
+          "gloss": "尊敬する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/give up doing",
+          "fingerprint": "21ccc5fb697588be8f14fd1ac348a9b80daab68d20d004ffe75c17f087a5c274",
+          "core": "c3",
+          "interpretation": "続けてきたことに区切りをつける",
+          "gloss": "諦める",
+          "status": "verified"
+        },
+        {
+          "key": "extra/pick up 迎え",
+          "fingerprint": "69785b6e4f853b36ed03a0a171f266ed5bcdd31c3dbe3f8388888d74783fe130",
+          "core": "c2",
+          "interpretation": "相手の所まで行って乗せる",
+          "gloss": "迎えに行く",
+          "status": "verified"
+        },
+        {
+          "key": "extra/pick up 習得",
+          "fingerprint": "4ca573986681318ae7e7208cacc55a75aae5d93b23092290bb06fbcbae756210",
+          "core": "c4",
+          "interpretation": "触れるうちに知識を拾い集める",
+          "gloss": "自然に身につける",
+          "status": "verified"
+        },
+        {
+          "key": "extra/put up 掲示",
+          "fingerprint": "cff31a5b252e6a71f1bd9d54e6cf638c952391bc95bcd3b24e084cd9bd5be89b",
+          "core": "c1",
+          "interpretation": "掲示物を人目に触れる高さに出す",
+          "gloss": "掲示する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/put up 宿泊",
+          "fingerprint": "4beaab22082e92ee65aa4525675d0a67a95a2f55a5be55f2b4fd3d8be56e13cd",
+          "core": "c1",
+          "interpretation": "人に一時的な寝場所を提供する",
+          "gloss": "泊める",
+          "status": "verified"
+        },
+        {
+          "key": "extra/show up",
+          "fingerprint": "ed8a57dcd61ece774220b358f80ff8f3a690bd9187eb164c4ba267c57eaa711e",
+          "core": "c4",
+          "interpretation": "人の目に入る所へ来る",
+          "gloss": "姿を見せる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/end up doing",
+          "fingerprint": "4d86d8719679a3f592321d13e0553d59658ebf47284e212f3d284ceb123e4dc0",
+          "core": "c3",
+          "interpretation": "成り行きの末にある結果に至る",
+          "gloss": "結局～する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/keep up with",
+          "fingerprint": "d28c0662a89998662904fbe1d969aa91b058b8d2a2f9437b215c56b9ecf9406f",
+          "core": "c2",
+          "interpretation": "相手の進む位置から遅れずにいる",
+          "gloss": "ついていく",
+          "status": "verified"
+        },
+        {
+          "key": "extra/take up",
+          "fingerprint": "4607f371541360c186f0f89517e45c9346ab28d386af6e88b0c16582d51eda5e",
+          "core": "c4",
+          "interpretation": "新しい活動を生活に取り入れる",
+          "gloss": "始める",
+          "status": "verified"
+        },
+        {
+          "key": "extra/turn up",
+          "fingerprint": "1cb2cb42c9d0e2155bdfad0b9d22b68096fae25cb0405f4927d60a4b7a081bc7",
+          "core": "c4",
+          "interpretation": "見当たらなかった物が姿を現す",
+          "gloss": "見つかる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/grow up",
+          "fingerprint": "12b5cce8b78dc90e5c9b0157779310f90ad066c0c0bec7ca46678f9130e26d28",
+          "core": "c2",
+          "interpretation": "幼い時から大人へと成長する",
+          "gloss": "育つ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/stay up",
+          "fingerprint": "7af3842b2ba658870d9c6f9d44d4b6d36a905fee8d8a18ebe2b05fcaa305e958",
+          "core": "c1",
+          "interpretation": "横にならず起きたままでいる",
+          "gloss": "夜更かしする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/sign up for",
+          "fingerprint": "a2e7929b7dde178719ccb5a4186cb149b65f04ef93403577940020c775d7d53a",
+          "core": "c4",
+          "interpretation": "名前を登録して参加者になる",
+          "gloss": "申し込む",
+          "status": "verified"
+        },
+        {
+          "key": "extra/bring up 育てる",
+          "fingerprint": "2a0c3f844663cd1e5842f02e14536d9ab13f77568ba471b8ccd3d691a9a9f332",
+          "core": "c2",
+          "interpretation": "子どもが成長するまで世話をする",
+          "gloss": "育てる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/up and running",
+          "fingerprint": "472c7a70c621af30e4465a757d5e01e9a9c37ccd6ca37e8c95bbe43adad7f297",
+          "core": "c4",
+          "interpretation": "停止していた機能が再び動き出す",
+          "gloss": "復旧している",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

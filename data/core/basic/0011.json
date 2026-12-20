@@ -1,0 +1,836 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:11",
+      "headword": "he",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/he",
+        "https://www.merriam-webster.com/dictionary/he"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "話題の男性を指す",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 hē",
+                "meaning": "三人称男性単数"
+              }
+            ],
+            "meaning": "彼は"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "ヘブライ文字の名",
+          "origin": {
+            "parts": [
+              {
+                "form": "ヘブライ語 hē",
+                "meaning": "ヘー"
+              }
+            ],
+            "meaning": "文字הの名"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c3",
+          "image": "名前や語句の略記",
+          "origin": {
+            "parts": [
+              {
+                "form": "He／HE",
+                "meaning": "冒頭の文字や頭文字"
+              }
+            ],
+            "meaning": "名称を縮めた表記"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/pronoun/1/1",
+          "fingerprint": "0851f2b08e55f3b9515f9d29f4b448e12c5a80b66d90f54a4086a3e5a491a165",
+          "core": "c1",
+          "interpretation": "すでに話に出た男性を受ける",
+          "gloss": "彼は",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/pronoun/2/1",
+          "fingerprint": "6ce03a3bb7400fb11e97de6c768970cff2fda0ca557b66c69c6ea08cd1106b15",
+          "core": "c1",
+          "interpretation": "古い文章で性別を問わず一人を受ける",
+          "gloss": "その人は",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "11066cfd1f1971f9b35dbc932ef16990f331b1edc02c127f819cdbd35427aba3",
+          "core": "c1",
+          "interpretation": "動物の性別を代名詞で言い分ける",
+          "gloss": "雄",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "b23f6956a498e1715a1845b53741205af5f5bea854c552e4bf84481ea0b99cc7",
+          "core": "c1",
+          "interpretation": "男性らしさを語の前で強調する",
+          "gloss": "男らしい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/—/1",
+          "fingerprint": "bd8c440b63382c872aefb3f71a2cd034e21c20436c630e638bcc406f7485ae60",
+          "core": "c2",
+          "interpretation": "文字そのものを名前で呼ぶ",
+          "gloss": "ヘー",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/symbol/—/1",
+          "fingerprint": "b1ee808b81f8d7438ab755564b62e5a09e94eaf1a7be4ee8a7491b30f7e1fe31",
+          "core": "c3",
+          "interpretation": "heliumの冒頭二文字を取る",
+          "gloss": "ヘリウム",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/abbreviation/1/1",
+          "fingerprint": "0a56f844f2a5045bc97f6a7098500f3c4578000bec44122ae26b7c9d092635d3",
+          "core": "c3",
+          "interpretation": "HerとExcellencyの頭文字",
+          "gloss": "閣下",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/abbreviation/2/1",
+          "fingerprint": "f84a8905cdf4ee61b55ab94b69105fd99a5e34a8490485ab3951906af9f00a00",
+          "core": "c3",
+          "interpretation": "highとefficiencyの頭文字",
+          "gloss": "高効率の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/he who",
+          "fingerprint": "510a417354038863f3f37cbaecdae86c8cc6666a44cf9bee9d0871dc6861c158",
+          "core": "c1",
+          "interpretation": "後に続く条件に当てはまる者を指す",
+          "gloss": "～する者",
+          "status": "verified"
+        },
+        {
+          "key": "extra/強調構文",
+          "fingerprint": "31520b572de2d97b7163f8306ac743bbb58cca111b67c6a131c7e16250da9ef6",
+          "core": "c1",
+          "interpretation": "行為をした男性を特に取り出す",
+          "gloss": "彼こそが",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:12",
+      "headword": "for",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/for-",
+        "https://www.etymonline.com/word/for",
+        "https://www.merriam-webster.com/dictionary/for"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "向けられた先",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 for",
+                "meaning": "～のために、～に代わって"
+              }
+            ],
+            "meaning": "～の前に、～のために"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "対応づける",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 for",
+                "meaning": "～に代わって"
+              }
+            ],
+            "meaning": "～の代わりに、～として"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c3",
+          "image": "理由を添える",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 for",
+                "meaning": "～が理由で"
+              }
+            ],
+            "meaning": "～のために、～ゆえに"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c4",
+          "image": "続く幅を取る",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 for",
+                "meaning": "～の間"
+              }
+            ],
+            "meaning": "～にわたって"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c5",
+          "image": "行動の主体を置く",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 for",
+                "meaning": "～に関して"
+              }
+            ],
+            "meaning": "～のために"
+          },
+          "bridge": "forの後の人や物が、続く不定詞の動作・状態の主体になる。"
+        },
+        {
+          "id": "c6",
+          "image": "反対の働きを添える",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 for-",
+                "meaning": "否定や打ち消し"
+              }
+            ],
+            "meaning": "逆に、離れて"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/preposition/1a/1",
+          "fingerprint": "ac7a474abfa7aa5ca5ec581cb0c8df8656c9daf0c030c7f8372cc6477542d5a6",
+          "core": "c1",
+          "interpretation": "道具をどの作業に向けるか示す",
+          "gloss": "～用の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/1b/1",
+          "fingerprint": "57156c8e4e27e2d6bb85737e29a8fe17e06bf39cf584c9e012cd97905ae1eee9",
+          "core": "c1",
+          "interpretation": "出発時に目指す行き先",
+          "gloss": "～行きの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/1c/1",
+          "fingerprint": "558a5b75437be746633ab7489f5548beede51a5c44bcee36522bcf743122e0b4",
+          "core": "c1",
+          "interpretation": "恩恵を受ける人を示す",
+          "gloss": "～のために",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/2a/1",
+          "fingerprint": "8afc7365a460f833b1c634814bcd112b44093c6ed09fe9b9259bb3138de1eddd",
+          "core": "c2",
+          "interpretation": "一方を別のものと見なす",
+          "gloss": "～だと",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/2b/1",
+          "fingerprint": "1d1177ce86e1d464ebc7e3790a7fbb420963897f8bd4bdc1103fccc87a0598ca",
+          "core": "c2",
+          "interpretation": "集団の中で自分の立場に限る",
+          "gloss": "私としては",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/3/1",
+          "fingerprint": "058fdb98a3586a8fb00acb3d7f3f2c39cd2bfd9fa3b21c69ff5e567b3bd09ffa",
+          "core": "c3",
+          "interpretation": "思うようにできない理由を示す",
+          "gloss": "～のあまり",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/4/1",
+          "fingerprint": "70d1e84256e9e19e327815ed21f0ab981cd0fe92cfd3d123bb4e33399b4bfa50",
+          "core": "c1",
+          "interpretation": "誰に向いたものかを示す",
+          "gloss": "～に適した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/5a/1",
+          "fingerprint": "b3845b07823830fdd71dc44825fe90ecf47a537f497503af3b6a22a72f2ea44b",
+          "core": "c2",
+          "interpretation": "本来の担当者の役を引き受ける",
+          "gloss": "～の代わりに",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/5b(1)/1",
+          "fingerprint": "47a08f6e04cc51be35bd4012775d7e702721b32ec67e65a2b57596b0ccfad988",
+          "core": "c2",
+          "interpretation": "皆の立場に立って意見を述べる",
+          "gloss": "～を代表して",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/5b(2)/1",
+          "fingerprint": "a849a6a975e6df4fbdfe747e67e844b752bbaeeacbc4a9015f39ba1c0eedf232",
+          "core": "c1",
+          "interpretation": "支持する対象に票を向ける",
+          "gloss": "～に賛成して",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/6/1",
+          "fingerprint": "e454f27eb7bc6a3b004473ec6146881cffb65f3f78e94d3273e4ffb1dc77971d",
+          "core": "c2",
+          "interpretation": "有利な条件をすべて考慮しても",
+          "gloss": "～にもかかわらず",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/7/1",
+          "fingerprint": "4770fa3d99c0f537f5d5b9bfdad526c47003d7e0e13d45ddf62e2948d1ea542e",
+          "core": "c2",
+          "interpretation": "ある基準から普通予想する値と比べる",
+          "gloss": "～の割に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/8a/1",
+          "fingerprint": "74569b954290cf096fe2b2b206ef0cc0190890c31db573b64ff521402af4bb44",
+          "core": "c2",
+          "interpretation": "手放す物に対して得る物",
+          "gloss": "～と引き換えに",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/8a/2",
+          "fingerprint": "6078c306d3539324dfd686cfc16561fb4b5e86146b4e2e089cf33ab96ab265a6",
+          "core": "c2",
+          "interpretation": "一つずつ同じだけ応じる",
+          "gloss": "～のたびに同じだけ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/8a/3",
+          "fingerprint": "49123cb06a4e2195e000463dcc749529530c349b42000b4209d1c6bebcd928d8",
+          "core": "c2",
+          "interpretation": "一定数ごとに必要な数を割り当てる",
+          "gloss": "～につき",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/8b/1",
+          "fingerprint": "2653dab2204baea87f26519fb08618def4344371258270f423dd70100cc1cb2b",
+          "core": "c2",
+          "interpretation": "成功した数を試行数と対応させる",
+          "gloss": "五打数中",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/9/1",
+          "fingerprint": "57a2dc363854343d6a3dc05d796b4f9a82102c5b2ff788188092252a2cdcb9ae",
+          "core": "c4",
+          "interpretation": "状態が続く時間の長さを測る",
+          "gloss": "～の間",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/9/2",
+          "fingerprint": "8b05ce8c78cd44677afc39a1d33ab1e2449a78b866d7fc4274adf0d8f66d2ea1",
+          "core": "c4",
+          "interpretation": "道のりが続く距離を測る",
+          "gloss": "～にわたって",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/10/1",
+          "fingerprint": "e9e53392db699f7a8546896b646106421251fd0229b213744e6dc19508ed202a",
+          "core": "c1",
+          "interpretation": "名前を借りて敬意を向ける",
+          "gloss": "～にちなんで",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/conjunction/—/1",
+          "fingerprint": "a5345847af21a6a3c8918b2fd68f91a18ea8f5807ab7b50541caa6db5e933b9b",
+          "core": "c3",
+          "interpretation": "前に述べた判断の根拠を後から添える",
+          "gloss": "というのも",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/prefix/1/1",
+          "fingerprint": "0441f68caeb888574989f79b44a85aa34aa2a2086103086f3490b05bd5b50355",
+          "core": "c6",
+          "interpretation": "命令で行動をさせない",
+          "gloss": "禁じる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/for A to do",
+          "fingerprint": "45b32e2e935ac02106bc8d899ca71e8d0f27e5ff82ee327f9bfacb5dd1718bbe",
+          "core": "c5",
+          "interpretation": "時間をかけて変化するものを示す",
+          "gloss": "～が…するのに",
+          "status": "verified"
+        },
+        {
+          "key": "extra/名詞＋for A to do",
+          "fingerprint": "f8783db0d797db0ddde7f3b547ad27e33ba5b2b422eec6eec200418d3de0840a",
+          "core": "c5",
+          "interpretation": "残り時間で行動できる人を示す",
+          "gloss": "私たちが～する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/wait for A to do",
+          "fingerprint": "0cb22212712c20d009a3ebe7dc3040dd8b41e4382f4f85bef296ca75a41217ab",
+          "core": "c5",
+          "interpretation": "その主体が動くまで待つ",
+          "gloss": "～が…するのを",
+          "status": "verified"
+        },
+        {
+          "key": "extra/too ... for A to do",
+          "fingerprint": "5f994391521fc08457588d472a22a41d0dda398e49d853a97aa3c7006a699755",
+          "core": "c5",
+          "interpretation": "誰にとって限度を超えるかを示す",
+          "gloss": "私が～するには",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have been doing for",
+          "fingerprint": "031a85402d984584bbecb8d12710602a407138dd2bbde19f0eb77af3201eb602",
+          "core": "c4",
+          "interpretation": "過去から今まで探し続けた長さ",
+          "gloss": "～の間",
+          "status": "verified"
+        },
+        {
+          "key": "extra/予定の日時",
+          "fingerprint": "c114868e3ec85636ba6dff58b5f5bf5cc56a7e1a9cf36280ed7a657fe790afd4",
+          "core": "c1",
+          "interpretation": "予定を特定の時刻に合わせる",
+          "gloss": "～時に",
+          "status": "verified"
+        },
+        {
+          "key": "extra/for sale",
+          "fingerprint": "295a681bd6b895a110fe2c679ca28f92cb37ead9005ac58be82f9d598b822ded",
+          "core": "c1",
+          "interpretation": "売る目的で用意されている",
+          "gloss": "売り物の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/for good",
+          "fingerprint": "ee55406060aee37e985f568c71d857899d8092cf67a4a23c90ba298d17c4a423",
+          "core": "c4",
+          "interpretation": "終わりを設けず以後ずっと",
+          "gloss": "永久に",
+          "status": "verified"
+        },
+        {
+          "key": "extra/for now",
+          "fingerprint": "1904da333708e3068cf9cd49525d05402b33b7e84898fae3b167b41b344d585a",
+          "core": "c4",
+          "interpretation": "今の範囲だけに限る",
+          "gloss": "さしあたり",
+          "status": "verified"
+        },
+        {
+          "key": "extra/for the first time",
+          "fingerprint": "d2590faa5ffeec394528de12d8c58a8bea8f5f780a64dbc1e125bc2ddbe92a8c",
+          "core": "c2",
+          "interpretation": "経験を回数の一つに位置づける",
+          "gloss": "初めて",
+          "status": "verified"
+        },
+        {
+          "key": "extra/for example",
+          "fingerprint": "34f9f4d7030dbcd13e4e0cdab76ec9b3b1298a7fabae9863ada23a9f328c42ff",
+          "core": "c2",
+          "interpretation": "具体例の役を担わせる",
+          "gloss": "例えば",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as for",
+          "fingerprint": "01287fb07622069529e7a28693b0285358231deef3f98e9d658fa354af50d7e5",
+          "core": "c1",
+          "interpretation": "扱う話題に注意を向け直す",
+          "gloss": "～については",
+          "status": "verified"
+        },
+        {
+          "key": "extra/but for",
+          "fingerprint": "7afde389e9c7a1b1db1ec64606edb067da1252df74a12eb9235ac0cae41db72d",
+          "core": "c3",
+          "interpretation": "結果を変えた条件を取り除いて考える",
+          "gloss": "～がなければ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/if it weren't for",
+          "fingerprint": "51cd30ea6a1e1c91dbeea93ed7a10e3c7586f985b78c820b11a8e45fea198518",
+          "core": "c3",
+          "interpretation": "妨げとなる条件を仮に取り除く",
+          "gloss": "～さえなければ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/except for",
+          "fingerprint": "4c335fdd678b80aa48dfb62af806371afff52dad8b4f3fd6807508c7bf118528",
+          "core": "c2",
+          "interpretation": "全体の中で例外に当たるものを示す",
+          "gloss": "～を除けば",
+          "status": "verified"
+        },
+        {
+          "key": "extra/for fear of",
+          "fingerprint": "554ba508da86b463c6690cc6b9a0b12af6bc894edfb5ad451a03afbd4593324e",
+          "core": "c3",
+          "interpretation": "避けたい事態が行動の理由になる",
+          "gloss": "～を恐れて",
+          "status": "verified"
+        },
+        {
+          "key": "extra/what ... for",
+          "fingerprint": "85d9f1014f2e283538e5539d8ccc562a6dc8583a4d825f84ebc58989d862e286",
+          "core": "c1",
+          "interpretation": "行為の目的を問い返す",
+          "gloss": "何のために",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be responsible for",
+          "fingerprint": "c2f00cdf65eb61c1bcfdaf443ab0fb3e04f830c966846ed8ff34094938c5aa72",
+          "core": "c1",
+          "interpretation": "責任が及ぶ仕事を示す",
+          "gloss": "～を担当する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/thank A for doing",
+          "fingerprint": "14c255be427b91a033c661157537a3db4ed54f94f173533ce09fe520bae84373",
+          "core": "c3",
+          "interpretation": "感謝するきっかけを示す",
+          "gloss": "～してくれて",
+          "status": "verified"
+        },
+        {
+          "key": "extra/take ... for granted",
+          "fingerprint": "cc5b9ce40ecb65cf676e4fac19077b89fb9355a9cebaffa6c9b1335c58de914f",
+          "core": "c2",
+          "interpretation": "当然のこととして扱う",
+          "gloss": "当然と見なす",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:13",
+      "headword": "they",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/they",
+        "https://www.merriam-webster.com/dictionary/they"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "話題の人や物を受ける",
+          "origin": {
+            "parts": [
+              {
+                "form": "古ノルド語 þeir",
+                "meaning": "あれらの人々"
+              }
+            ],
+            "meaning": "あの人たち"
+          },
+          "bridge": "複数だけでなく、性別を限定せず一人を指すこともできる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/pronoun/1/1",
+          "fingerprint": "caf7e06b9913ba55ca49c27c7b719154711705a694edfdc4f951b500b26701a2",
+          "core": "c1",
+          "interpretation": "話に出た複数の物をまとめて受ける",
+          "gloss": "それらは",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/pronoun/2/1",
+          "fingerprint": "a61a4734814ff880949d3b04315a68364793c2ceb6b0ec89f7ce354375f82640",
+          "core": "c1",
+          "interpretation": "誰と特定せず世間をひとまとめにする",
+          "gloss": "世間では",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/pronoun/3a/1",
+          "fingerprint": "97c72bef6aa858b739ae103c50df996290455d44b400e5ec94da3cfa7eec921c",
+          "core": "c1",
+          "interpretation": "誰か一人を性別を決めずに受ける",
+          "gloss": "その人が",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/pronoun/3b/1",
+          "fingerprint": "db66778bccbd1a24d2d3af60d03684a8b2227ba2ce6817c6313b2a8a5886637c",
+          "core": "c1",
+          "interpretation": "性別のわからない一人を受け直す",
+          "gloss": "その客は",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/pronoun/3c/1",
+          "fingerprint": "231a3eccbbedef4422b300228a26f406bfc8a09331202ceab87548ccdef3833d",
+          "core": "c1",
+          "interpretation": "性別を明かさず特定の一人を指す",
+          "gloss": "その人が",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/pronoun/3d/1",
+          "fingerprint": "04a188822a28524258349041d10e510b512e3c91acbea2ea4aacc904a318e740",
+          "core": "c1",
+          "interpretation": "本人が使う代名詞で一人を指す",
+          "gloss": "その人は",
+          "status": "verified"
+        },
+        {
+          "key": "extra/単数先行詞の付加疑問",
+          "fingerprint": "fd5f63d147f8d2e587d508bf13c862ed7b65456dc67024d72edf95c50d2a5f9a",
+          "core": "c1",
+          "interpretation": "一人ずつを含む全員をまとめて受ける",
+          "gloss": "みんなは",
+          "status": "verified"
+        },
+        {
+          "key": "extra/単数の they と be",
+          "fingerprint": "65ce7a676fd08336073695838c0e39188eefd873f5662d94e2266e05e1e6a47a",
+          "core": "c1",
+          "interpretation": "性別を示さずその場の一人を受ける",
+          "gloss": "その人は",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:14",
+      "headword": "not",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/not",
+        "https://www.merriam-webster.com/dictionary/not"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "成り立たないとする",
+          "origin": {
+            "parts": [
+              {
+                "form": "中英語 noht",
+                "meaning": "少しも～ない"
+              }
+            ],
+            "meaning": "決して～ない"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adverb/1/1",
+          "fingerprint": "ca35df3cd1eb4d385e9343490d395f74b7e1ed2bedde2ad668282eaac6838afe",
+          "core": "c1",
+          "interpretation": "候補の片方だけを打ち消す",
+          "gloss": "～ではなく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2/1",
+          "fingerprint": "305ee6601196824c41bb91446e2685142ade984d35376235b0644f031f24fbaa",
+          "core": "c1",
+          "interpretation": "前の問いの中身をまとめて否定する",
+          "gloss": "そうでないと",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/—/1",
+          "fingerprint": "32f2ccef43246d617be34f1f66489901151c3cc973c9ab3d8b3755b1d7799b1c",
+          "core": "c1",
+          "interpretation": "入力の真偽を逆にする",
+          "gloss": "否定",
+          "status": "verified"
+        },
+        {
+          "key": "extra/not all",
+          "fingerprint": "fa3526da6fc21aa79defbbaf4ca55d2b2b773393ab548aa6e3863c59d005a50e",
+          "core": "c1",
+          "interpretation": "全部という範囲を打ち消す",
+          "gloss": "全部が～とは限らない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/not always",
+          "fingerprint": "7675c1b4e4eb3dd8cc307b77ac505e210cfb64cd37c5a1a83698342116c267e2",
+          "core": "c1",
+          "interpretation": "いつも成立するわけではない",
+          "gloss": "必ずしも～ない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/not necessarily",
+          "fingerprint": "28943b6ca56db7bed6930fab1a082998e2418b9f65126c664b459550a8f66b5e",
+          "core": "c1",
+          "interpretation": "必然的な結びつきを否定する",
+          "gloss": "～とは限らない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/not ... at all",
+          "fingerprint": "c0e5cbf2f63728026157a32c74bef2c840a48c5f0b12fd790f30236e9296d82f",
+          "core": "c1",
+          "interpretation": "わずかな程度まで否定を広げる",
+          "gloss": "全く～ない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/not ... until",
+          "fingerprint": "ca49da28415c6ef641df7bb93b0e0f1b28d6e24775abb9c2383fdd86c782366c",
+          "core": "c1",
+          "interpretation": "ある時点まで成立しなかった",
+          "gloss": "～して初めて",
+          "status": "verified"
+        },
+        {
+          "key": "extra/not until 倒置",
+          "fingerprint": "f2d0d22b0565f7a95bbf8489344213a7d9a7a4768aa4bf342e528384339c5a61",
+          "core": "c1",
+          "interpretation": "成立し始めた時点を文頭で強調する",
+          "gloss": "～まで…なかった",
+          "status": "verified"
+        },
+        {
+          "key": "extra/not only ... but also",
+          "fingerprint": "d166500fb4d68f103f85f79613b8c2544280d63b555f55620e8ebe46e6ab634e",
+          "core": "c1",
+          "interpretation": "一つだけに限ることを否定する",
+          "gloss": "～だけでなく",
+          "status": "verified"
+        },
+        {
+          "key": "extra/not to do",
+          "fingerprint": "65e5cc62b111885df14db0e8038e6ea6748324b332b31bb4d936889e8a330400",
+          "core": "c1",
+          "interpretation": "これからしない行動を決める",
+          "gloss": "～しないこと",
+          "status": "verified"
+        },
+        {
+          "key": "extra/not doing",
+          "fingerprint": "e00a45ee97c5cf9e60725e3b83b45defda695b6e29503250a89708a5e7c91df9",
+          "core": "c1",
+          "interpretation": "しなかった過去の行為を振り返る",
+          "gloss": "～しなかったこと",
+          "status": "verified"
+        },
+        {
+          "key": "extra/not that",
+          "fingerprint": "14e74d38c6406079c0e723e6c93517eac26f23bb6d8ad77323eb14e34d9ea8d9",
+          "core": "c1",
+          "interpretation": "前の話から生じそうな誤解を打ち消す",
+          "gloss": "～というわけではない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/whether or not",
+          "fingerprint": "3dda708ffd032fc95cda8d35b538285bf7807e8f0ce34b3411e5b24019a679d2",
+          "core": "c1",
+          "interpretation": "肯定と否定のどちらも含める",
+          "gloss": "～してもしなくても",
+          "status": "verified"
+        },
+        {
+          "key": "extra/if not",
+          "fingerprint": "f74f580fa07561677e66e27e9e95fbedfc63734ad3fa1a72674657991e99dded",
+          "core": "c1",
+          "interpretation": "さらに早い可能性を残して期限を示す",
+          "gloss": "もっと早くなければ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/why not",
+          "fingerprint": "6392b0452e97bf80c7e87e4e83a4c2c8994613cc9dc2c3523943220a3297acec",
+          "core": "c1",
+          "interpretation": "しない理由を問いかけて勧める",
+          "gloss": "～してはどうか",
+          "status": "verified"
+        },
+        {
+          "key": "extra/否定の移動",
+          "fingerprint": "1f90a66ee234080b888ab187adf1185c7ae24f2ade245f8d6d35763a530c7271",
+          "core": "c1",
+          "interpretation": "判断を否定する形で反対の見方を伝える",
+          "gloss": "～でないと思う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/not so much A as B",
+          "fingerprint": "604326ac2561f9cb397b94e0a1ce2ce915fa8ea06f48df5475a8ca9387e13fa6",
+          "core": "c1",
+          "interpretation": "前の説明を退け後の方に重点を置く",
+          "gloss": "～というより",
+          "status": "verified"
+        },
+        {
+          "key": "extra/cannot ... too",
+          "fingerprint": "600d313b3ff689e3c72345837213c43914b5f323243af4fe6d0f0024b27dc31f",
+          "core": "c1",
+          "interpretation": "用心が過剰になる可能性を否定する",
+          "gloss": "いくら～してもしすぎない",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}
