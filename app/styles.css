@@ -55,7 +55,6 @@ details[open]>summary svg{transform:rotate(180deg)}
 .sub{padding:15px 0 7px;border-bottom:1px solid var(--line)}
 h3{font-size:18px}
 h3 small{color:var(--green);font-size:14px;margin-left:4px}
-#translate{font-size:13px}
 .example{border-bottom:1px solid var(--line);padding:21px 0 23px}
 .meaning,.ja,.note{font-size:15px;line-height:1.75}
 .meaning{margin:10px 0 0}
@@ -104,10 +103,7 @@ form button{padding:0 20px}
 #bar button{flex:none}
 .title:has(+ #body>.sub:first-child){padding-bottom:0}
 
-.core details.history{margin-top:8px;border:0}
-.core details.history summary{font-size:13px;justify-content:flex-start;margin:0;padding:5px 0;gap:5px}
-.core .history summary svg{width:16px;margin:0}
-.core .history div{padding:4px 0 10px}
+.core .history{font-size:13px;line-height:1.65;color:#345646;margin:8px 0 0}
 .multi>details[open]{padding-bottom:10px}
 .context{color:var(--green);font-weight:600;font-size:14px}
 .example>.meaning:first-child,.draft .meaning{margin-top:0}

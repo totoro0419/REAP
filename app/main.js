@@ -16,7 +16,7 @@ const name=b=>b==='basic'?'Basic':'Standard';
 const sound=t=>'<button class="sound" data-say="'+esc(t)+'" aria-label="読み上げ '+esc(t)+'">'+icon('sound')+'</button>';
 const storage={get(k){try{return localStorage.getItem('reap-'+k)}catch{}},set(k,v){try{localStorage.setItem('reap-'+k,v)}catch{}}};
 const books={main:[],basic:[]},views={main:{q:'',y:0},basic:{q:'',y:0}};
-let book,number,index,current,filtered=[],epoch=0,translations=storage.get('ja')==='on',timer;
+let book,number,index,current,filtered=[],epoch=0,timer;
 const words=()=>books[book];
 const last=()=>Number(storage.get('last-'+book))||1;
 function toast(t){clearTimeout(timer);$('#toast').textContent=t;$('#toast').hidden=false;timer=setTimeout(()=>$('#toast').hidden=true,2100)}
@@ -84,7 +84,7 @@ function marked(text,head,e){
 function coreHTML(c,i){
  const parts=c.origin.parts.map(p=>'<b>'+esc(p.form)+'</b>（'+esc(p.meaning)+'）').join(' ＋ ');
  const origin='<div>'+parts+'<br>→ '+esc(c.origin.meaning)+'</div>';
- const detail=c.origin.detail?'<details class="history"><summary>語源の補足'+icon('down')+'</summary><div>'+esc(c.origin.detail)+'</div></details>':'';
+ const detail=c.origin.detail?'<p class="history">'+esc(c.origin.detail)+'</p>':'';
  return '<section class="core"><div class="origin">'+origin+(c.bridge?'<p>'+esc(c.bridge)+'</p>':'')+'</div>'+detail+'<h2>'+esc(c.image)+'</h2></section>';
 }
 function example(e,i){
@@ -96,10 +96,6 @@ function example(e,i){
  (e.gloss?'<div class="meaning">'+esc(e.interpretation)+' <strong>→ '+esc(e.gloss)+'</strong></div>':'')+
  note+'<details class="translation"><summary>和訳'+icon('down')+'</summary><div class="ja">'+esc(e.ja)+'</div></details>';
  return '<section id="ex'+i+'" class="example">'+content+'</section>';
-}
-function toggleText(){
- article.querySelectorAll('.translation').forEach(el=>el.open=translations);
- $('#translate').textContent=translations?'全訳を閉じる':'全訳を開く';
 }
 async function show(w,id){
  current=null;article.scrollTop=0;
@@ -117,9 +113,9 @@ async function show(w,id){
   if(epoch!==id)return;
   current=data;storage.set('last-'+book,number);resume();
   $('#body').innerHTML=current.cores.map(coreHTML).join('')+
-   '<div class="sub"><h3>'+(data.cores.length?'意味と例文':'例文')+' <small>'+data.examples.length+'</small></h3><button id="translate"></button></div>'+
+   '<div class="sub"><h3>'+(data.cores.length?'意味と例文':'例文')+' <small>'+data.examples.length+'</small></h3></div>'+
    data.examples.map(example).join('');
-  toggleText();$('#jumpIndex').disabled=false;
+  $('#jumpIndex').disabled=false;
  }catch(err){
   if(epoch===id)$('#body').innerHTML='教材を読み込めませんでした。<button id="retry">再読み込み</button>';
   console.error(err);
@@ -144,7 +140,7 @@ function speak(t){
  u.onerror=e=>{if(!['interrupted','canceled'].includes(e.error))toast('英語の音声を再生できませんでした')};
  speechSynthesis.speak(u);
 }
-const actions={resume:()=>openWord(last()),prev:()=>openWord(number-1),next:()=>openWord(number+1),back,jump:()=>sheet(true),jumpIndex:()=>sheet(false),close:()=>dialog.close(),retry:()=>openWord(number),translate:()=>{translations=!translations;storage.set('ja',translations?'on':'off');toggleText()}};
+const actions={resume:()=>openWord(last()),prev:()=>openWord(number-1),next:()=>openWord(number+1),back,jump:()=>sheet(true),jumpIndex:()=>sheet(false),close:()=>dialog.close(),retry:()=>openWord(number)};
 document.onclick=e=>{
  const b=e.target.closest('button');
  if(!b){if(e.target===dialog)dialog.close();return}
