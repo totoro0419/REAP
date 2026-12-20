@@ -1,0 +1,914 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:329",
+      "headword": "human",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/human",
+        "https://www.merriam-webster.com/dictionary/human"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "人間に備わる",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 hūmānus",
+                "meaning": "人に属する"
+              }
+            ],
+            "meaning": "人に属する"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1/1",
+          "fingerprint": "d626f08b0249db6ec92bcbc3c806c2b26b328a20fe08340c48fafc406c0168f7",
+          "core": "c1",
+          "interpretation": "生物としての人の一部",
+          "gloss": "人間の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "1d0f51e4ff72a77f31d93acaaffbfbeddcc066d442e2d71528e110d8b1e89664",
+          "core": "c1",
+          "interpretation": "物の代わりに人がつながって作る",
+          "gloss": "人の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3a/1",
+          "fingerprint": "734e6b12eab66add069fc7c18e096666c028cea20a7b56f0bb7a0b0651e345bb",
+          "core": "c1",
+          "interpretation": "人に特有の見た目を備える",
+          "gloss": "人間らしい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3b/1",
+          "fingerprint": "cd619be1af5d9f9efbd496a4f63428fd2bbf9eb25d570bf47a17f4b3687a262a",
+          "core": "c1",
+          "interpretation": "感情を人として自然と認める",
+          "gloss": "人情だ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/—/1",
+          "fingerprint": "967eb4dea062cd6dc9cd06646eeb0798e2539f92d47696f4e9d74beafd328ce1",
+          "core": "c1",
+          "interpretation": "他の動物と区別して人を指す",
+          "gloss": "人間",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/—.broadly/1",
+          "fingerprint": "56a268524b4d3fdd6bf834f40b1ac4954c7e203c1a1d176ebf854e04ff2a5008",
+          "core": "c1",
+          "interpretation": "進化の過程にいる人の仲間",
+          "gloss": "人類",
+          "status": "verified"
+        },
+        {
+          "key": "extra/human being",
+          "fingerprint": "d15f7e2fa01a720cffbc5e7805e303757ce2939b8f7ba41a3a82cd20b45b4018",
+          "core": "c1",
+          "interpretation": "一人ずつを人として捉える",
+          "gloss": "人間",
+          "status": "verified"
+        },
+        {
+          "key": "extra/human nature",
+          "fingerprint": "527371d51b5c1c6df89d8f0999d7770bf696ac9d8873ca3cabca0128a23bb36b",
+          "core": "c1",
+          "interpretation": "人に共通する生来の傾向",
+          "gloss": "人間の本性",
+          "status": "verified"
+        },
+        {
+          "key": "extra/human rights",
+          "fingerprint": "34ac185dd51c371ffe409ba21ed025a9c6ffbb98bc3248813a2ce5a2e2940c75",
+          "core": "c1",
+          "interpretation": "人であることに基づく権利",
+          "gloss": "人権",
+          "status": "verified"
+        },
+        {
+          "key": "extra/human error",
+          "fingerprint": "4c4f71389842f5ed614f63134be54fa366d733e539ceb68c97db23d9ab8db03e",
+          "core": "c1",
+          "interpretation": "機械ではなく人の操作に由来する",
+          "gloss": "人為的な",
+          "status": "verified"
+        },
+        {
+          "key": "extra/human resources",
+          "fingerprint": "aae3dca7ef9148a719cf27f960d1e8a2e6049541379304b5bbd0228682129a9f",
+          "core": "c1",
+          "interpretation": "働く人を扱う組織の部門",
+          "gloss": "人事部",
+          "status": "verified"
+        },
+        {
+          "key": "extra/the human cost",
+          "fingerprint": "16fe483a881ea34fb7a4e564784b6d491476217d63b72dff0a81940b1f383211",
+          "core": "c1",
+          "interpretation": "人の暮らしや命に及ぶ損失",
+          "gloss": "人的被害",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:330",
+      "headword": "computer",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/computer",
+        "https://www.merriam-webster.com/dictionary/computer"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "計算を担うもの",
+          "origin": {
+            "parts": [
+              {
+                "form": "compute",
+                "meaning": "計算する"
+              },
+              {
+                "form": "-er",
+                "meaning": "担うもの"
+              }
+            ],
+            "meaning": "計算を担う人"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/—/1",
+          "fingerprint": "c161c5c28e4d10607fdfdcbb045f66017c43115cb08aad3ea9d4e888be5b3fd2",
+          "core": "c1",
+          "interpretation": "人の手で数値を処理する職業",
+          "gloss": "計算手",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/—/2",
+          "fingerprint": "6e51d547a4dd69856c04972989bf966b5bc1b7f61de47070c683fe9667575711",
+          "core": "c1",
+          "interpretation": "計算や情報の保存を行う機械",
+          "gloss": "コンピューター",
+          "status": "verified"
+        },
+        {
+          "key": "extra/by computer",
+          "fingerprint": "b2c21dc14450b754ef0d28fdf3e13c219334a350008afa7b554d2e6d59309b60",
+          "core": "c1",
+          "interpretation": "情報処理の手段として使う",
+          "gloss": "コンピューターで",
+          "status": "verified"
+        },
+        {
+          "key": "extra/computer science",
+          "fingerprint": "2064aab9ef38ab49c776e158af20cb3e838a89ceb36692a48f8c4dab00c3b5fb",
+          "core": "c1",
+          "interpretation": "計算や情報処理の原理を研究する学問",
+          "gloss": "計算機科学",
+          "status": "verified"
+        },
+        {
+          "key": "extra/computer skills",
+          "fingerprint": "fd1b72868588e382af6c4eaff4e4de24da4ad43804e5e5ca527b7a67aebe1281",
+          "core": "c1",
+          "interpretation": "情報機器を扱うための技能",
+          "gloss": "パソコン操作能力",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:331",
+      "headword": "situation",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/situation",
+        "https://www.merriam-webster.com/dictionary/situation"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "何かが置かれた所",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 situāre",
+                "meaning": "位置を定める"
+              },
+              {
+                "form": "-tion",
+                "meaning": "こと"
+              }
+            ],
+            "meaning": "位置づけ"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "周りを含めた状態",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 situāre",
+                "meaning": "位置を定める"
+              },
+              {
+                "form": "-tion",
+                "meaning": "こと"
+              }
+            ],
+            "meaning": "位置づけ"
+          },
+          "bridge": "場所からそこに伴う条件へ。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "b55f5a18d791590310a1d7862364ba6a7b62737473773accd01038346d5427c0",
+          "core": "c1",
+          "interpretation": "周囲との位置関係が生む条件",
+          "gloss": "立地",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "950f645d6b2af957aa74e5f3e822674b59e2bbef0d068378365b21921b8a0c50",
+          "core": "c1",
+          "interpretation": "目的に合う地形や条件を持つ場所",
+          "gloss": "用地",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "cf3d467e1e8584226e39cec5d798f561e778f2b8600771dfd7fb1561ae82e1a1",
+          "core": "c1",
+          "interpretation": "人が仕事を得て収まる場所",
+          "gloss": "勤め口",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/1",
+          "fingerprint": "f4b3116123dc3c150d7044e92ae66c107ca74b328967818428a61f9f9f964985",
+          "core": "c1",
+          "interpretation": "社会の中で占める位置",
+          "gloss": "地位",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "76e1c15b2d1f3968d6865f0f7846813b8c052b14a8a0653138e5d92cb73f400f",
+          "core": "c2",
+          "interpretation": "お金に関わる条件をまとめる",
+          "gloss": "経済状態",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5a/1",
+          "fingerprint": "218111355fef3156fab72c8cb94a1bd36cdbbbd28512e02b2dae95890f868651",
+          "core": "c2",
+          "interpretation": "その時点で何が起きているか",
+          "gloss": "状況",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5b/1",
+          "fingerprint": "96ed9a599afb29abd2008f141ef84d8f4fd1382c03f4d379923194a03dc0e34d",
+          "core": "c2",
+          "interpretation": "対処を要する事態を控えめに示す",
+          "gloss": "厄介なこと",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5c/1",
+          "fingerprint": "261eb8e62ddf6df1493c160097cecdf0ae4ba80fb88de6f08e52c03b56999739",
+          "core": "c2",
+          "interpretation": "登場人物の組み合わせで生じる場面",
+          "gloss": "場面設定",
+          "status": "verified"
+        },
+        {
+          "key": "extra/find oneself in a situation",
+          "fingerprint": "6cccbf01d09568e6b67aa0d84bb6656c6c76255a25b3b6f2a0e3656732057b5e",
+          "core": "c2",
+          "interpretation": "選択を迫る条件の中にいる",
+          "gloss": "立場",
+          "status": "verified"
+        },
+        {
+          "key": "extra/deal with a situation",
+          "fingerprint": "d122e82904bba2d661bd18f78a863f99a2ba0d44a8779c37846fc727dd64bf14",
+          "core": "c2",
+          "interpretation": "目の前で対処すべき事柄",
+          "gloss": "事態",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in this situation",
+          "fingerprint": "123e9577016f119a90d9eba711f4256128a98b7d70894387f6202872e83f04ae",
+          "core": "c2",
+          "interpretation": "判断の前提となる周囲の条件",
+          "gloss": "こういう場合",
+          "status": "verified"
+        },
+        {
+          "key": "extra/make the best of a bad situation",
+          "fingerprint": "b27ae81e6acb8eef3bba7337cc7da32da23dd2de9025ac52b4b05e8f4194e59a",
+          "core": "c2",
+          "interpretation": "不利な条件の中で最善を探す",
+          "gloss": "苦境",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:332",
+      "headword": "activity",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/activity",
+        "https://www.merriam-webster.com/dictionary/activity"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "実際に動き働くこと",
+          "origin": {
+            "parts": [
+              {
+                "form": "active",
+                "meaning": "活動的な"
+              },
+              {
+                "form": "-ity",
+                "meaning": "状態"
+              }
+            ],
+            "meaning": "動いている状態"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "f08ff95366a68c4f9ca2832737ec3d75ccde1cdc1876df188f9424b349cc7b79",
+          "core": "c1",
+          "interpretation": "売買や生産など経済の動き",
+          "gloss": "経済活動",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "1f993f08f371c7383f5680b9145a09e77611dc858d3d14f616a3a271b7b6207e",
+          "core": "c1",
+          "interpretation": "大勢が動き回る活発さ",
+          "gloss": "活気",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "e90d072b6a1151e8cedd2ea5904bc70dc700588736fa093a628084254d171af1",
+          "core": "c1",
+          "interpretation": "体の一部が働く様子",
+          "gloss": "筋活動",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/1",
+          "fingerprint": "08f5633d8d1303906b0c6084a197d68364f76d541ebed042b5803342a9acc366",
+          "core": "c1",
+          "interpretation": "頭の中で情報を処理する働き",
+          "gloss": "知的活動",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/2",
+          "fingerprint": "d4605c294337c7d1394d8202b802fa23964c349e5f0a24fe4033e381fa37b4cc",
+          "core": "c1",
+          "interpretation": "手を動かして学ぶひとまとまりの課題",
+          "gloss": "学習活動",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "1e0de360abbafe98d828d3aedf952b4ea7986053bb3be14a677d4ba9e5c6e1ef",
+          "core": "c1",
+          "interpretation": "自然の力が地形に働きかけること",
+          "gloss": "火山活動",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5a/1",
+          "fingerprint": "bfa61450b4913a2ec89b8d89c9a5a7e12b0c7c1b916279169638881ea59beac9",
+          "core": "c1",
+          "interpretation": "余暇に取り組むことの一つ",
+          "gloss": "楽しみ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5b/1",
+          "fingerprint": "fd53d0e491398c20e757fb416a5ebc06571457ece3e663539c395e8524fe5ec2",
+          "core": "c1",
+          "interpretation": "授業の後に参加できる取り組み",
+          "gloss": "放課後活動",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6/1",
+          "fingerprint": "54ede1a76b70575650de54e8f82b5ac228651dcf2e96f134452fd801ae6ed404",
+          "core": "c1",
+          "interpretation": "一定の任務を担う組織を指す",
+          "gloss": "部隊",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6.also/1",
+          "fingerprint": "cdb71e60397aa061d3d4064572ae4a7e4920fcdf635dcc5a439ac338327e66e8",
+          "core": "c1",
+          "interpretation": "担当する仕事のまとまり",
+          "gloss": "業務",
+          "status": "verified"
+        },
+        {
+          "key": "extra/physical activity",
+          "fingerprint": "e1f7b92197bf84a9a654b038a9bd386725dbef7458531acfdf24af4b4d1d6152",
+          "core": "c1",
+          "interpretation": "体を動かす行為全般",
+          "gloss": "身体活動",
+          "status": "verified"
+        },
+        {
+          "key": "extra/extracurricular activities",
+          "fingerprint": "7a867a47bc2f5c97fe56cf5930a9879ad132674d3c008448bdfcaf560cdafcfc",
+          "core": "c1",
+          "interpretation": "正規の授業の外での取り組み",
+          "gloss": "課外活動",
+          "status": "verified"
+        },
+        {
+          "key": "extra/human activity",
+          "fingerprint": "bd67a84ec11761f5ee190ec7db30fa450b830a5c7e78befb48f219097030b7f2",
+          "core": "c1",
+          "interpretation": "人が暮らし働いた形跡",
+          "gloss": "人間の活動",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:333",
+      "headword": "film",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/film",
+        "https://www.merriam-webster.com/dictionary/film"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "表面を覆う薄い層",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 filmen",
+                "meaning": "薄い皮膜"
+              }
+            ],
+            "meaning": "薄い皮膜"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "像を記録する",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 filmen",
+                "meaning": "薄い皮膜"
+              }
+            ],
+            "meaning": "薄い皮膜"
+          },
+          "bridge": "感光する薄膜から映像や作品へ。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "bcd8c8daae642aa032003980ba4cdc1174150610ad38fa5b73242d763b4a7457",
+          "core": "c1",
+          "interpretation": "液面を覆う薄い層",
+          "gloss": "膜",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "23e4762c79ab3c62f1a3e31d186367bde9904322014a61bb1d96719858cf89cc",
+          "core": "c1",
+          "interpretation": "目の表面を覆って視界を曇らせる",
+          "gloss": "薄膜",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "4da15452ecf9c4f6b1120e8ac7a0f958a904debe3c474a1de074e2a9da5c6652",
+          "core": "c1",
+          "interpretation": "細かな粒が薄く積もる",
+          "gloss": "薄い層",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "54fdf838dfbe15c0d16610e217395779a45c4d99b6888ad9cbcc8e7eef8a3121",
+          "core": "c1",
+          "interpretation": "材料の表面に薄く重ねた物質",
+          "gloss": "金属膜",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b(1)/1",
+          "fingerprint": "6296ed26137e3685b55ea4215080d5d9a3b4b5535c859bd257ed3153928669d9",
+          "core": "c1",
+          "interpretation": "薄く広がり物を包める素材",
+          "gloss": "ラップ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b(2)/1",
+          "fingerprint": "cd6a932f30b3341d56cddaa2fcec08dd5ccb3bf8cb0b4a1ce0d1dac32755e47a",
+          "core": "c2",
+          "interpretation": "光に反応して像を残す材料",
+          "gloss": "フィルム",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4a/1",
+          "fingerprint": "283e35c113012142ca7168d524d4f0257be0edbce08af82c75035c109412f5b5",
+          "core": "c2",
+          "interpretation": "映像で物語を伝える作品",
+          "gloss": "映画",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4b/1",
+          "fingerprint": "a31897afd5c2b238726d67d6414c18da8642eb9adc227915a95547a9a3e46fa2",
+          "core": "c2",
+          "interpretation": "作品を制作する分野全体",
+          "gloss": "映画業界",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1/1",
+          "fingerprint": "0ac0d82393b5156eebfe86070e12b0c6b63df1d8b622a023ea625150b98e14c7",
+          "core": "c1",
+          "interpretation": "水滴が薄く覆って見えにくくする",
+          "gloss": "曇らせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "3ae80e2e2d246764e382815ca17ff449656611442768ca7d13e7c6807da207c8",
+          "core": "c2",
+          "interpretation": "動きを映像として残す",
+          "gloss": "撮影する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1/1",
+          "fingerprint": "28ded047871f326f3970d79977808301996e80b6228e624ae2f473bd397928ff",
+          "core": "c1",
+          "interpretation": "水の層で視界がかすむ",
+          "gloss": "涙でかすむ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/2/1",
+          "fingerprint": "b235b5b98e97e002c9dcec471d6cb80a25828fce14c3f2fc53d05346c1503afa",
+          "core": "c2",
+          "interpretation": "映像を撮る仕事を進める",
+          "gloss": "撮影する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/on film",
+          "fingerprint": "4c1ee156277affbefc7f3bfb966e585c1748b5da559970535bba56d1722aaf4b",
+          "core": "c2",
+          "interpretation": "出来事が映像に残る",
+          "gloss": "映像に収めて",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be filmed on location",
+          "fingerprint": "7220049b34f67444f4c7e33b3dcd1af17170c5782f77a04e130576f4a651afa0",
+          "core": "c2",
+          "interpretation": "舞台となる場所で映像を撮る",
+          "gloss": "ロケ撮影する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/develop film",
+          "fingerprint": "e413032b3ee0c71b4bc45ff47561c5f8c8c2e63c8d225b4ae4b8f7c5e8d453c7",
+          "core": "c2",
+          "interpretation": "像を現像するための感光材料",
+          "gloss": "写真フィルム",
+          "status": "verified"
+        },
+        {
+          "key": "extra/film adaptation",
+          "fingerprint": "49cfc91d73bfbd0d46731911794c036790fae9bb74385a3cc7cc24ce81710bf7",
+          "core": "c2",
+          "interpretation": "別の表現を映像作品に移す",
+          "gloss": "映画化作品",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:334",
+      "headword": "morning",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/morning",
+        "https://www.merriam-webster.com/dictionary/morning"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "一日の始まり",
+          "origin": {
+            "parts": [
+              {
+                "form": "morn",
+                "meaning": "朝"
+              },
+              {
+                "form": "-ing",
+                "meaning": "時間帯の名詞語尾"
+              }
+            ],
+            "meaning": "一日の初め"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "9d5b5ce3301d1016eed3c83677383a4618058822a89c3da784a4491c8e4bbb6f",
+          "core": "c1",
+          "interpretation": "夜が終わり明るくなる時",
+          "gloss": "朝",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "142bac582a03cd605c92b70173b1edf45b2fd33ddf865dbd92000f32639cdeee",
+          "core": "c1",
+          "interpretation": "正午までの時間をまとめる",
+          "gloss": "午前中",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c/1",
+          "fingerprint": "a5f5857b333a5fa9e2d1d3fbc193941938d858a5c657cf56ea5b13d369c78dd0",
+          "core": "c1",
+          "interpretation": "深夜零時から正午までの側",
+          "gloss": "午前",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "1f6317fe877acb09c421269970072753126cb42014dfda9c12f077174d4fc14b",
+          "core": "c1",
+          "interpretation": "仕事の始まりを朝に重ねる",
+          "gloss": "初期",
+          "status": "verified"
+        },
+        {
+          "key": "extra/this morning",
+          "fingerprint": "bc615ce7d733cc5cfb15655f60d69b26915f917003316880296134cb9ff9b5ea",
+          "core": "c1",
+          "interpretation": "今日の早い時間帯",
+          "gloss": "今朝",
+          "status": "verified"
+        },
+        {
+          "key": "extra/on the morning of",
+          "fingerprint": "552491e262b61e7c0dafe9a59c1b222f5143195f6f86b58dbe6c3079fbac01bf",
+          "core": "c1",
+          "interpretation": "特定の日の早い時間",
+          "gloss": "〜の日の朝",
+          "status": "verified"
+        },
+        {
+          "key": "extra/on Monday mornings",
+          "fingerprint": "e3f59ca90bd15cd97727be117e25c08b8d08f614ed80408b41ebfb66379c8285",
+          "core": "c1",
+          "interpretation": "毎週巡る曜日の始まり",
+          "gloss": "毎週月曜の朝",
+          "status": "verified"
+        },
+        {
+          "key": "extra/first thing in the morning",
+          "fingerprint": "0f447024cfe992f7bb0b9971ace90fbececeec05daa429c2c2d72b5213657d29",
+          "core": "c1",
+          "interpretation": "朝の行動の一番初めに",
+          "gloss": "朝一番に",
+          "status": "verified"
+        },
+        {
+          "key": "extra/the following morning",
+          "fingerprint": "6ea4155ae930742af737e043b7636b6c34d1cdbb7d3bfde8d4919f912181bb00",
+          "core": "c1",
+          "interpretation": "基準の日から一晩明けた時",
+          "gloss": "翌朝",
+          "status": "verified"
+        },
+        {
+          "key": "extra/a morning person",
+          "fingerprint": "ee0e148c12e8b92ea6cb869e59bd28c63756299da45a6178df9a0fd08c538749",
+          "core": "c1",
+          "interpretation": "一日の早い時間に調子が出る人",
+          "gloss": "朝型の人",
+          "status": "verified"
+        },
+        {
+          "key": "extra/good morning",
+          "fingerprint": "ba4d6c3882f02cfbf19122a0fa3591974b113584fd58a27c73404194659d544e",
+          "core": "c1",
+          "interpretation": "朝に相手を迎える挨拶",
+          "gloss": "おはよう",
+          "status": "verified"
+        },
+        {
+          "key": "extra/morning, noon and night",
+          "fingerprint": "02435ec70bcd5fde7fc7bd0e9d08899fdc3508ae0f41b2b2d814de0cd5286381",
+          "core": "c1",
+          "interpretation": "朝から夜まで全ての時間帯を挙げる",
+          "gloss": "一日中",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:335",
+      "headword": "war",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/war",
+        "https://www.merriam-webster.com/dictionary/war"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "相手と激しく争う",
+          "origin": {
+            "parts": [
+              {
+                "form": "古北仏語 werre",
+                "meaning": "戦争"
+              }
+            ],
+            "meaning": "戦争"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a(1)/1",
+          "fingerprint": "349a16d57ac72ad746e124235a74ff8967af2da496479a175005dd4e09590112",
+          "core": "c1",
+          "interpretation": "国同士の武力衝突",
+          "gloss": "戦争",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1a(2)/1",
+          "fingerprint": "f461d87a1f636a3fe4b4793c88df019e3680582d48e29e71dd19382e968a6693",
+          "core": "c1",
+          "interpretation": "武力衝突が続いた期間",
+          "gloss": "戦時中",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1a(3)/1",
+          "fingerprint": "27b376040287f298f56201d80204f97a907af89f8ea40152e1b90b76126ac10c",
+          "core": "c1",
+          "interpretation": "国同士が正式に敵対する状態",
+          "gloss": "交戦中",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "1a8cccec300c9c097462f5880e6acc77c82b61bb14cdb46332187ea3f1d3c72e",
+          "core": "c1",
+          "interpretation": "戦いを進める技術や方法",
+          "gloss": "兵法",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "ec8a856e8173f19186d7d25c64e7a608e5584818435d17c2146a9c565e58f34d",
+          "core": "c1",
+          "interpretation": "身近な集団同士が敵対する",
+          "gloss": "対立する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "52443e596f03182511a70af448a366b4ed54306fa5d51bc7b5f95506e3e6aafe",
+          "core": "c1",
+          "interpretation": "価格を武器に競い合う",
+          "gloss": "価格競争",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2c/1",
+          "fingerprint": "243f2a69e736002cabefa71c6d9acd540598a219d6ef52af1ad9a0b0820701d2",
+          "core": "c1",
+          "interpretation": "両立できないほど食い違う",
+          "gloss": "矛盾する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1/1",
+          "fingerprint": "fa54fce3b660d83c1994addbb7ae26c9f218d18a980d48fb1386e68891ee37ab",
+          "core": "c1",
+          "interpretation": "相反する感情が心で争う",
+          "gloss": "せめぎ合う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/2/1",
+          "fingerprint": "7c1bf1dc9db15f231d68903e03a3e0644df64d7d15c9241980f1447a8861f8c5",
+          "core": "c1",
+          "interpretation": "支配を巡り武力で争う",
+          "gloss": "戦う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/declare war on",
+          "fingerprint": "0bef20500f4e335432f73098ff6130619de91607097509c064e052af0aef11d3",
+          "core": "c1",
+          "interpretation": "問題を敵に見立てて撲滅を目指す",
+          "gloss": "徹底対策を宣言する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/civil war",
+          "fingerprint": "311296cfe480643c9ea04052606e20d2971f88f42629d421009dfa0613ca9a18",
+          "core": "c1",
+          "interpretation": "同じ国の内部で武力が衝突する",
+          "gloss": "内戦",
+          "status": "verified"
+        },
+        {
+          "key": "extra/go to war",
+          "fingerprint": "a980a251a834a2bd63e6431e75dbab543cc630745057de31c22639387e963aaf",
+          "core": "c1",
+          "interpretation": "話し合いから武力行使に移る",
+          "gloss": "開戦する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/war of words",
+          "fingerprint": "cca4d32231f01a157660d67ac4d615a784596ae1b8d519ed8788731ba5ce68f0",
+          "core": "c1",
+          "interpretation": "言葉を武器に相手を攻撃する",
+          "gloss": "舌戦",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in the wake of the war",
+          "fingerprint": "62ef383f44617135ef002163612edd7ff1113b0a8e8310c9c45bef5c59e81fdb",
+          "core": "c1",
+          "interpretation": "戦闘の終結後に残る影響を示す",
+          "gloss": "戦争の後",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}
