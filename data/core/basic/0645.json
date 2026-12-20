@@ -1,0 +1,927 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:645",
+      "headword": "pound",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/pound",
+        "https://www.merriam-webster.com/dictionary/pound"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "重さや通貨の単位",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 pund",
+                "meaning": "重さや貨幣の単位"
+              }
+            ],
+            "meaning": "重さや貨幣の単位"
+          },
+          "bridge": "銀の重さを金額の基準にもした。"
+        },
+        {
+          "id": "c2",
+          "image": "囲って留める場所",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 pund-（pundfaldなど）",
+                "meaning": "囲い"
+              }
+            ],
+            "meaning": "囲い"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c3",
+          "image": "強く打ち続ける",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 punian",
+                "meaning": "たたき砕く"
+              }
+            ],
+            "meaning": "たたき砕く"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "a1911fd8bf9e6facd4d74ba73cbdd5e9aab59aab203a4e8dd6989a7e6cc4ee69",
+          "core": "c1",
+          "interpretation": "一定の重さをひとまとまりにする",
+          "gloss": "ポンド",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "baacde8e7eea9c4be5d1f55af13248ce7d724a16c42de6b07f36211ff3af47b5",
+          "core": "c1",
+          "interpretation": "英国で金額を数える基準",
+          "gloss": "英ポンド",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "6362a513bd20be0039bcd47780d4c7aa679f33fbc15a3d592f3d58369fad7374",
+          "core": "c1",
+          "interpretation": "エジプトで価格を刻む単位",
+          "gloss": "エジプトポンド",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2c/1",
+          "fingerprint": "c57aa47edf7d4a25d6effd91ae7585e94a10acb3ad4d4316758f95becb62babe",
+          "core": "c1",
+          "interpretation": "旧通貨の一単位に当たる硬貨",
+          "gloss": "アイルランドポンド",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2d/1",
+          "fingerprint": "e68a13a92d46a4e80c531c84752a16767033980f572238837478201bc5c35cd4",
+          "core": "c1",
+          "interpretation": "トルコの貨幣単位を英語で呼ぶ",
+          "gloss": "トルコポンド",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2e/1",
+          "fingerprint": "da71f204f137d0a732bc8b06925cda48b79339b1d0748b5b9ce299b53e538794",
+          "core": "c1",
+          "interpretation": "かつてのキプロスでの金額の基準",
+          "gloss": "キプロスポンド",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1a/1",
+          "fingerprint": "ffbbd9f8f9a39d86a83c7bb05029a47dc54ab018f240fe946cc3b22bbb8e3f28",
+          "core": "c2",
+          "interpretation": "迷った家畜を逃がさず留める",
+          "gloss": "家畜の収容所",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1a.especially/1",
+          "fingerprint": "c9c5cb9eef59593eafdd83df548c18dd8c8065a88e397e937810ff6c5555a2fb",
+          "core": "c2",
+          "interpretation": "保護した動物を一時預かる",
+          "gloss": "動物収容所",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b/1",
+          "fingerprint": "40b29c9c253d50cb8ee9ec7befd6af8a32726175bd828c27413c6b690cd17ac9",
+          "core": "c2",
+          "interpretation": "押収した車を管理下に置く",
+          "gloss": "車両保管所",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "0fb355e05358f44dc6d358208df081b181ccee058e51458ce3c72ac7261f2db4",
+          "core": "c2",
+          "interpretation": "囲いの中のように身動きが取れない",
+          "gloss": "おり",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3/1",
+          "fingerprint": "c22424fa1f15f6ed7c2ade6e65427067bd8abe7849d14a317da1f7c1f08a7645",
+          "core": "c2",
+          "interpretation": "水中に囲いを設け魚を留める",
+          "gloss": "いけす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/1/1",
+          "fingerprint": "9389379370f615001f03265e2b9f594a0130fdcdbdba74f8b39ab83d273b7fa8",
+          "core": "c3",
+          "interpretation": "繰り返し打って形を崩す",
+          "gloss": "たたきつぶす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/2a/1",
+          "fingerprint": "1820c0561a13031a7376c3c051b45968a95b5f3c1450690061b6b4a8ba181b7a",
+          "core": "c3",
+          "interpretation": "雨粒が続けざまにぶつかる",
+          "gloss": "激しく打つ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/2b/1",
+          "fingerprint": "73048f146dc2358cf8bfb59b726665427ce97b6d1362799c6b058421464a7222",
+          "core": "c3",
+          "interpretation": "鍵盤を強く打って曲を響かせる",
+          "gloss": "威勢よく弾く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/2c/1",
+          "fingerprint": "f68b723b2c5d50e19f0dd5e4ece36911cb9544a1541dbb8867c2ef900140ae32",
+          "core": "c3",
+          "interpretation": "同じ教えを何度も心に刻む",
+          "gloss": "たたき込む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/2d/1",
+          "fingerprint": "16f9abd75b87a9126cb1297973f7696fc3c1d2a996ad986501b5b78d9ea50501",
+          "core": "c3",
+          "interpretation": "強い一撃で狙った先へ送る",
+          "gloss": "打ち込む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/3/1",
+          "fingerprint": "1768ffbd837a4b879c42d0f9a79a3f364df21c992e63925397ba7407b123e7be",
+          "core": "c3",
+          "interpretation": "足で地面を何度も強く踏む",
+          "gloss": "歩き回る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/4/1",
+          "fingerprint": "f153f25f480f17c3307cefa85b4633e1b13dc73861c49f5ee394bd0e8ab51f36",
+          "core": "c3",
+          "interpretation": "勢いを緩めず喉に流し込む",
+          "gloss": "一気に飲む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vi/1/1",
+          "fingerprint": "2dac212f7758ed714d292f5d534aa43a6450048482d2892111ccb667c7d79af9",
+          "core": "c3",
+          "interpretation": "音が響くほど強く何度も打つ",
+          "gloss": "たたく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vi/2/1",
+          "fingerprint": "6ff2d4f42b2ec72e73aa55f63e5402097f1f12285f3602838f31724ba9f64147",
+          "core": "c3",
+          "interpretation": "内側から胸を繰り返し打つ",
+          "gloss": "激しく鼓動する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vi/3a/1",
+          "fingerprint": "f213c0421895f3e85e14263c6da147d28d1af82d7a4c9d277df8bb1815b7ff17",
+          "core": "c3",
+          "interpretation": "足音を響かせ勢いよく進む",
+          "gloss": "どたどた下りる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vi/3b/1",
+          "fingerprint": "0fcfe8adc03454fbcea6d2f2d3ae89acff4cbdc6aa2fcea15dcb6f091299da5a",
+          "core": "c3",
+          "interpretation": "同じ対象に粘り強く働きかける",
+          "gloss": "取り組み続ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/—/1",
+          "fingerprint": "b40fbbd0b289cfc5b0a26b119d96a7472e3ce7b506cf32072ef43e0c35fed3df",
+          "core": "c3",
+          "interpretation": "波が繰り返し打ちつける響き",
+          "gloss": "打ち寄せる音",
+          "status": "verified"
+        },
+        {
+          "key": "extra/by the pound",
+          "fingerprint": "07d8a8c7c3f8a81d991d12893c2295e2dc0524075a5ef6771413eccb587c0d12",
+          "core": "c1",
+          "interpretation": "一単位の重さごとに値をつける",
+          "gloss": "ポンド単位で",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:646",
+      "headword": "magazine",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/magazine",
+        "https://www.merriam-webster.com/dictionary/magazine"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "多くを集めて収める場",
+          "origin": {
+            "parts": [
+              {
+                "form": "アラビア語 makhāzin",
+                "meaning": "倉庫の複数形"
+              }
+            ],
+            "meaning": "倉庫の複数形"
+          },
+          "bridge": "物資を蓄える倉庫から、記事を集める媒体にも。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "368177e544656787b88b690fc4e65825c65ddc3da9cfb05d204daa37e7c17478",
+          "core": "c1",
+          "interpretation": "多様な記事を一冊に収める",
+          "gloss": "雑誌",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1a.also/1",
+          "fingerprint": "ee23cc2f9b7c74a7b3429ec2ec3f5a487ef43c187efe6686a2678364c096a55c",
+          "core": "c1",
+          "interpretation": "記事をネット上で定期的にまとめる",
+          "gloss": "電子雑誌",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "1fb2ea547d8972f0818c3b79f5dbde7bc729652982b2ef46781c205e34cdc6d8",
+          "core": "c1",
+          "interpretation": "新聞に読み物をまとめて添える",
+          "gloss": "別冊",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c/1",
+          "fingerprint": "6134c76fe6d979a90e41994c8ba4e06da1ecb3a3aac1d4da1ddafe059186a37b",
+          "core": "c1",
+          "interpretation": "特集や取材を一本にまとめる",
+          "gloss": "情報番組",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "6042f603ea81998953e04642517138a993b7b0d8911c72fb4591968933d71a5e",
+          "core": "c1",
+          "interpretation": "補給用の物資をまとめて蓄える",
+          "gloss": "物資庫",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "1c99d0dd2c6ccd7d15732313c7789bbf8dee388e02f0ae5743ef58eba1d5410b",
+          "core": "c1",
+          "interpretation": "火薬をまとめて保管する",
+          "gloss": "火薬庫",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4b/1",
+          "fingerprint": "406b5fcd1d7f76009d7b5ba24bb9d2f24cca0b50ed048105d03032ec057a9763",
+          "core": "c1",
+          "interpretation": "一か所に蓄えておいた物資",
+          "gloss": "備蓄品",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5a/1",
+          "fingerprint": "a8c122f030bbf356e600e262e70b7933f382155b0aa03fa0596a0b4ca8af69b2",
+          "core": "c1",
+          "interpretation": "弾をまとめて収め順次送り出す",
+          "gloss": "弾倉",
+          "status": "verified"
+        },
+        {
+          "key": "extra/subscribe to a magazine",
+          "fingerprint": "b1768cee4735ce0d04b5bb559bf9c7e5315c844af23fe576b524da4d92074167",
+          "core": "c1",
+          "interpretation": "月ごとに記事を集めて刊行する",
+          "gloss": "月刊誌",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:647",
+      "headword": "shape",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/shape",
+        "https://www.merriam-webster.com/dictionary/shape"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "形が定まる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 scieppan",
+                "meaning": "材料から形を作る"
+              }
+            ],
+            "meaning": "材料から形を作る"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "a59358ebeb21136790cccc6897c3f1dcfd3b5675747518dc49ac8990ed121e71",
+          "core": "c1",
+          "interpretation": "漠然とした構想に輪郭を与える",
+          "gloss": "練り上げる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1.especially/1",
+          "fingerprint": "23b2cf0696d3ac8d3834015f2c6c4f5b1192f4924abea728200c85ffeeaf2d0d",
+          "core": "c1",
+          "interpretation": "材料に狙った外形を与える",
+          "gloss": "丸める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "82b04938a3b83922efe901116db7865b05940ca2081597e37fca75bccccfd75b",
+          "core": "c1",
+          "interpretation": "体の線に沿って形を整える",
+          "gloss": "仕立てる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4a/1",
+          "fingerprint": "5b07936150a389816841a9d6f2ef7942ffb7ac134d2c1082f371c4e4cbdf9c7b",
+          "core": "c1",
+          "interpretation": "決まりの中身を方向づける",
+          "gloss": "策定に関わる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4b/1",
+          "fingerprint": "3887b09a8c8a3fe160fddfd7426e5f72a664c7fd6827aa7aa59a95c791fa9192",
+          "core": "c1",
+          "interpretation": "素材を一つの作品に組み上げる",
+          "gloss": "まとめ上げる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5a/1",
+          "fingerprint": "76f146a6d2745d756ad3e06c3b758b3fce0eac69b034e410761528372af1188a",
+          "core": "c1",
+          "interpretation": "目的に合わせて内容を組む",
+          "gloss": "構成する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5b/1",
+          "fingerprint": "967c9974b58db59276f321abccc43e8f43080c5fa430f5ea0740c7b6fda1b8f7",
+          "core": "c1",
+          "interpretation": "経験が考え方の土台を作る",
+          "gloss": "形作る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5c/1",
+          "fingerprint": "2a7957c7349c3b76431a987189796bcb3d45a73e70dec29b8d3490bea6b7c741",
+          "core": "c1",
+          "interpretation": "反応を引き出し行動の型を作る",
+          "gloss": "形成する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "eca16c336f59465a8d71e8fcd4309798e29c2b7cfd41dda633c3b1a34f256f5e",
+          "core": "c1",
+          "interpretation": "事態の成り行きが定まってくる",
+          "gloss": "事が運ぶ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "f3d51720d35467965ca2a8b43328fdf858f42ae5368f156d1dfcfadab31261d5",
+          "core": "c1",
+          "interpretation": "先の展開が見えてくる",
+          "gloss": "なりそうだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1a/1",
+          "fingerprint": "c713223b126b89a5cf0d4fd380c40ece0ea16ebd6a6ee9e5599e9ddaca56b7bb",
+          "core": "c1",
+          "interpretation": "見分ける手がかりになる輪郭",
+          "gloss": "形",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b(1)/1",
+          "fingerprint": "1dbc9911e8f6820fc18ed164aefb85282ccc1535bf603adeeda230f319f4885b",
+          "core": "c1",
+          "interpretation": "保っていた元の姿",
+          "gloss": "形",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b(2)/1",
+          "fingerprint": "3c79ab5087dd5d887dc436783f34ea7ae05294c0228f67b5c52aea2f7aaaf6f7",
+          "core": "c1",
+          "interpretation": "組み合わさった線で決まる形",
+          "gloss": "図形",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "8d29b3a73c77439c0b3247539783dcbbd133949c64bbed15050308ef7d7ca743",
+          "core": "c1",
+          "interpretation": "体の外側をなぞる線",
+          "gloss": "体形",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3a/1",
+          "fingerprint": "cdc0522f7313fa929696370964d305c6867f0a7c41bfa4d2adbedbcb1928879d",
+          "core": "c1",
+          "interpretation": "輪郭だけがぼんやり見えるもの",
+          "gloss": "人影",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3b/1",
+          "fingerprint": "2a5e8005884ae2c13b790524ae26c6586ad495efbdb7d7cc431f45c8d57454d4",
+          "core": "c1",
+          "interpretation": "目に見える姿を借りて現れる",
+          "gloss": "姿",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4/1",
+          "fingerprint": "b56a7f2c296a33dc78640192d386ecb08f260332fe022c6f32f425f088561c9b",
+          "core": "c1",
+          "interpretation": "思いつきが具体的な作品になる",
+          "gloss": "形になる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/5/1",
+          "fingerprint": "25023b523e7a9714fe6b12c0ed5e214f6de8722eba01237ef44d9fb175104250",
+          "core": "c1",
+          "interpretation": "各部分の関係が作る全体像",
+          "gloss": "構図",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/6/1",
+          "fingerprint": "322803268e60b3fd5b36865c8110a02348c0b812615b6d5b96103290579eda92",
+          "core": "c1",
+          "interpretation": "型から出しても形を保つもの",
+          "gloss": "型抜きゼリー",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/6.especially/1",
+          "fingerprint": "070bcbd62f18c46359c0cc58a658912234a3787e16073f2443b1ee8674bbe1d2",
+          "core": "c1",
+          "interpretation": "型に流して固めた菓子",
+          "gloss": "ミルクプリン",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/7/1",
+          "fingerprint": "7e3fa4cc433be131b284c3532aa60eef214268a93e57b65919d278b20cfa0e2c",
+          "core": "c1",
+          "interpretation": "本来の働きを保てる状態",
+          "gloss": "良好な状態",
+          "status": "verified"
+        },
+        {
+          "key": "extra/get in shape",
+          "fingerprint": "e85dcbbee6162b1619f0480504650ce1756375dc1bccc38b0868cfd138256c2a",
+          "core": "c1",
+          "interpretation": "運動に適した体に整える",
+          "gloss": "体を鍛える",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in any shape or form",
+          "fingerprint": "130c770ed243bd9698879b83cc1b0a2342afbb4559c7f00355f61dc23b0d61aa",
+          "core": "c1",
+          "interpretation": "どんな現れ方も例外にしない",
+          "gloss": "いかなる形でも",
+          "status": "verified"
+        },
+        {
+          "key": "extra/shape up",
+          "fingerprint": "6762f1be8436e589d402f937b222341aa1a185b33664c96d4818cfc9da67f9f3",
+          "core": "c1",
+          "interpretation": "行いを望ましい水準に整える",
+          "gloss": "しっかりする",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:648",
+      "headword": "sea",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/sea",
+        "https://www.merriam-webster.com/dictionary/sea"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "広がる水面",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 sæ",
+                "meaning": "海や湖などの水面"
+              }
+            ],
+            "meaning": "海や湖などの水面"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "c1b4325a7664fbcbbf3877a1677de97f6a7935ae9ce98c91a6598a2645f95508",
+          "core": "c1",
+          "interpretation": "陸を取り巻く広大な塩水域",
+          "gloss": "海",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1a.broadly/1",
+          "fingerprint": "42e1ef19af0de3826f8a13eba1cc6f40061342341ecc8ccb9ba5fb17ca85c6df",
+          "core": "c1",
+          "interpretation": "水の広がりを移動経路にする",
+          "gloss": "海路",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "0378c6752ae17a097964dcd7795722acc9480f1e91c7677bf5a85c92ae5a4adf",
+          "core": "c1",
+          "interpretation": "地形で区切られた海の一区域",
+          "gloss": "海",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c/1",
+          "fingerprint": "94a31cb5e80bfb89289e4de04e068578d750bd41d87c011ee14468c06f58981d",
+          "core": "c1",
+          "interpretation": "陸を離れて水面が続く所",
+          "gloss": "外海",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1d/1",
+          "fingerprint": "bbbbae8fb8feb6948daa25d115c28c18c6d8fae12fa53b705ec83c35cac9c026",
+          "core": "c1",
+          "interpretation": "海にも見える大きな内陸の水域",
+          "gloss": "湖",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "0f59d2f894861a93a8cb677ff5c07e8331a31719914a8dd60754c62190c8ac25",
+          "core": "c1",
+          "interpretation": "船と同じ向きに進む水面のうねり",
+          "gloss": "追い波",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a.also/1",
+          "fingerprint": "c6e3d052696d4fa2eaffc43d3b795a31be1940db5cfa1a889dcecbbd89034144",
+          "core": "c1",
+          "interpretation": "盛り上がった水の一つ一つ",
+          "gloss": "大波",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "f1b74dea194a1c77892dc91665d5cd99d8f990764654ea5b97e3d5494a88db18",
+          "core": "c1",
+          "interpretation": "波立ち方から見た海面の状態",
+          "gloss": "荒海",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "c4848e748fa522c90dbcf5cb851bf9a7355cd29bd6ae040e40abbf5a4028bb24",
+          "core": "c1",
+          "interpretation": "一面を埋め尽くすほどの数",
+          "gloss": "一面の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "19621b9e1a2ad2e2d352878122ac1421152770424e9bb5841532bf9c62aee09d",
+          "core": "c1",
+          "interpretation": "陸を離れて営む仕事",
+          "gloss": "船乗り稼業",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5/1",
+          "fingerprint": "9fdd45cdff8141923ea3d68d4c70f867b3b47f16aeeee4705cf0a61e7fa7ac55",
+          "core": "c1",
+          "interpretation": "海のように広く暗い月面の平地",
+          "gloss": "海",
+          "status": "verified"
+        },
+        {
+          "key": "extra/at sea",
+          "fingerprint": "aaef2fb26cfaca1bcb3cfc7259290e64771a23ba1dda93ef62176ad1c2c2ba66",
+          "core": "c1",
+          "interpretation": "陸を離れ海上で過ごす",
+          "gloss": "航海中で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/all at sea",
+          "fingerprint": "f17b85448e6546a705561b5b1df5d06709c981c00ad865a070f3e5e1e1440095",
+          "core": "c1",
+          "interpretation": "目印のない海のように見当がつかない",
+          "gloss": "途方に暮れて",
+          "status": "verified"
+        },
+        {
+          "key": "extra/go to sea",
+          "fingerprint": "6071f362abe3a2b5960b7ec27362fc702dab91f1e2bd443e3439165e2ab843e8",
+          "core": "c1",
+          "interpretation": "海を仕事の場に選ぶ",
+          "gloss": "船乗りになる",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:649",
+      "headword": "welcome",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/welcome",
+        "https://www.merriam-webster.com/dictionary/welcome"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "喜んで受け入れる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 willa",
+                "meaning": "望み"
+              },
+              {
+                "form": "cuma",
+                "meaning": "来客"
+              }
+            ],
+            "meaning": "来てほしい客"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "88e8c98d630be2d17d94e7fe1bd77b53accb9703ec05f7683bfe23a3ff3407bc",
+          "core": "c1",
+          "interpretation": "もてなしで来訪を喜ぶ",
+          "gloss": "歓迎する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "07d6a25cfdd264d0593827fea8e36168c3d84b713597468842933192b4b14cc1",
+          "core": "c1",
+          "interpretation": "意見が寄せられるのを喜ぶ",
+          "gloss": "歓迎する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/interjection/—/1",
+          "fingerprint": "24d7084cb71793d6ac99e5540e85cfbbfe8303e9cef416f277c459f91162ceca",
+          "core": "c1",
+          "interpretation": "来てくれた喜びを直接伝える",
+          "gloss": "ようこそ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/1/1",
+          "fingerprint": "5f13abea0e27e35929e975705831a7c61ff599bc807ecc41f9ac150e02f2b472",
+          "core": "c1",
+          "interpretation": "いつ来ても喜ばれる立場にある",
+          "gloss": "大歓迎だ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/2/1",
+          "fingerprint": "63fac4d1e4fb41b22c6091ed239057267070ef7e7affb527c48fd17c98142399",
+          "core": "c1",
+          "interpretation": "待ち望んだ変化で喜ばしい",
+          "gloss": "ありがたい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/3/1",
+          "fingerprint": "d8bac1046ec6ca08dd7c463c883f214aad910b24dbe7c9d72c96a1ca41cb1584",
+          "core": "c1",
+          "interpretation": "相手の行為を快く認める",
+          "gloss": "自由にどうぞ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/4/1",
+          "fingerprint": "417328f476c1d75e884c0716de4d15ff9bfac00682cdbcf47e93d06226787081",
+          "core": "c1",
+          "interpretation": "感謝に応じて好意でしたと伝える",
+          "gloss": "どういたしまして",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/1/1",
+          "fingerprint": "269e23d044d9995f2c2aef4c6cb57b164d5971157f6a76a7c19410a7c5444717",
+          "core": "c1",
+          "interpretation": "到着を喜ぶ気持ちを形にする",
+          "gloss": "出迎え",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/2/1",
+          "fingerprint": "dcf11af696164912d92547d81dc75437da0aa04ff6fcb01dcb25cb897d816d31",
+          "core": "c1",
+          "interpretation": "喜んで迎えてもらえる限度",
+          "gloss": "歓迎",
+          "status": "verified"
+        },
+        {
+          "key": "extra/make someone feel welcome",
+          "fingerprint": "7727227c5101206407fb640f5a4970d229a56c32cb3544b57ce1dbb50237913b",
+          "core": "c1",
+          "interpretation": "温かく受け入れられたと感じさせる",
+          "gloss": "仲間に迎える",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:650",
+      "headword": "smile",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/smile",
+        "https://www.merriam-webster.com/dictionary/smile"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "表情がほころぶ",
+          "origin": {
+            "parts": [
+              {
+                "form": "中英語 smilen",
+                "meaning": "喜びを顔に出す"
+              }
+            ],
+            "meaning": "喜びを顔に出す"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "8d0d6301e99119ba7cdad83e57c01a459a48e137fcf742c458b355c1ef2b14d1",
+          "core": "c1",
+          "interpretation": "うれしさが自然に顔に出る",
+          "gloss": "ほほ笑む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2a/1",
+          "fingerprint": "57b379225af907bfee0c7d7f5c515ff99010b9c65840094c6588539947dc37c9",
+          "core": "c1",
+          "interpretation": "おかしさに思わず口元が緩む",
+          "gloss": "苦笑する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2b/1",
+          "fingerprint": "2daf179bd87c12ff228ccab666b7e7404385f176b267c7e8e109c20c8cd90f4b",
+          "core": "c1",
+          "interpretation": "運が好意的な顔を向ける",
+          "gloss": "味方する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2c/1",
+          "fingerprint": "a855552531442647677d26625db3a0258e729e41a5386d78058a2a0f277551ec",
+          "core": "c1",
+          "interpretation": "景色が笑顔のように明るくなる",
+          "gloss": "明るく輝く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "047d0648a2ecd52cc53a80acc84135584ca8a2ed643d34d9f416f8ed9f5110cf",
+          "core": "c1",
+          "interpretation": "笑顔で相手の気分を変える",
+          "gloss": "ほほ笑みかける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "b0ae369e9ed6e4f0bc0caccc82779bccf106b3a444c7a1c4cbcc64ef86d70073",
+          "core": "c1",
+          "interpretation": "言葉の代わりに笑顔で伝える",
+          "gloss": "笑顔で示す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "b809cb70de6c457b6724aa7aed054a386aee78e5ae2cc4dba5d1b7ed0449d00a",
+          "core": "c1",
+          "interpretation": "喜びが口元に浮かんだ表情",
+          "gloss": "ほほ笑み",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "a501e4ecd29d4e529a9c19cae6fcc91678b5562874d8c0e994647a630919650d",
+          "core": "c1",
+          "interpretation": "景色にのぞく春の明るさ",
+          "gloss": "春の兆し",
+          "status": "verified"
+        },
+        {
+          "key": "extra/smile at",
+          "fingerprint": "d005f8e4456bcf02b7ba1b0fb8737eb171c63ddbc2409722d32f2350e6b4f667",
+          "core": "c1",
+          "interpretation": "相手に向けて表情を緩める",
+          "gloss": "ほほ笑みかける",
+          "status": "verified"
+        },
+        {
+          "key": "extra/all smiles",
+          "fingerprint": "263a93800ecb28f5e18506d694b3abfc905946334a27ca9286aea0959c868741",
+          "core": "c1",
+          "interpretation": "顔いっぱいに喜びがあふれる",
+          "gloss": "満面の笑みだ",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}
