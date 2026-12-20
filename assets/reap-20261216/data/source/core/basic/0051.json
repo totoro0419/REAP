@@ -1,0 +1,510 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:51",
+      "headword": "some",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/-some",
+        "https://www.etymonline.com/word/some",
+        "https://www.merriam-webster.com/dictionary/some"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "特定しないがある",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 sum",
+                "meaning": "ある、いくらかの"
+              }
+            ],
+            "meaning": "ある人、ある量"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "性質を添える語尾",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 -sum",
+                "meaning": "その性質のある"
+              }
+            ],
+            "meaning": "その傾向を持つ"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c3",
+          "image": "人数で組を作る語尾",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 sum",
+                "meaning": "ある数の人"
+              }
+            ],
+            "meaning": "その数から成る集団"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c4",
+          "image": "体を指す語尾",
+          "origin": {
+            "parts": [
+              {
+                "form": "ギリシャ語 soma",
+                "meaning": "体"
+              }
+            ],
+            "meaning": "体"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1/1",
+          "fingerprint": "e3988e05f868861e6baa7e2945e7a8040fb9f4e40e5f371ef6b5d4c2fa32cf0b",
+          "core": "c1",
+          "interpretation": "一人いるが誰とは定めない",
+          "gloss": "どこかの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a/1",
+          "fingerprint": "ec91984a888786f0b269d27f02728827e2a29f0b3173a8e470a221b0ad8d6b4e",
+          "core": "c1",
+          "interpretation": "集団の中に当てはまるものがいる",
+          "gloss": "中には～もいる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2b/1",
+          "fingerprint": "2c34d1d84a6abd945ef03ff7b7452554d4d79cf3f1e712f3019193a159f00e23",
+          "core": "c1",
+          "interpretation": "量を測らず一部分を確保する",
+          "gloss": "少しの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2b/2",
+          "fingerprint": "97981f4b3268a6be1a3c8f2349f84cad1bbecfc9606113eaddf48dab195d24b8",
+          "core": "c1",
+          "interpretation": "数を定めず複数を指す",
+          "gloss": "何本かの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3/1",
+          "fingerprint": "625d545bfe6d1a0d50122acbdce58f262256ddeb9636e45e56e141dae68faf40",
+          "core": "c1",
+          "interpretation": "普通とは言えないほどだと強調する",
+          "gloss": "すごい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4/1",
+          "fingerprint": "ccb786ff08f077909640320c69fab65bb6a228384cf7fd0387a316583c71175e",
+          "core": "c1",
+          "interpretation": "少なくとも一つは条件を満たす",
+          "gloss": "～が存在する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/pronoun/1/1",
+          "fingerprint": "7b59972887c4e2c6d5e5e3ef585a1c7df8bb2bf806e4d78a757080a5df5bf752",
+          "core": "c1",
+          "interpretation": "一つの全体から量を取り出す",
+          "gloss": "一部",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/pronoun/1/2",
+          "fingerprint": "e327306e8283937176db3848ae4c8c077469dd10c6f1bd5371326539a36d663c",
+          "core": "c1",
+          "interpretation": "特定の集団から人数を取り出す",
+          "gloss": "何人か",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/pronoun/2/1",
+          "fingerprint": "b7a174fde4730fb8da9e398b7d92b5f3139238edfafc4cdedc3b6601339b26da",
+          "core": "c1",
+          "interpretation": "必要量を超えてなお余りがある",
+          "gloss": "さらにいくらか",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/1/1",
+          "fingerprint": "f58100c18bda03c0c14835ca08517ebc039d5be4652a2010589e3f16bb335cc9",
+          "core": "c1",
+          "interpretation": "数字に幅を持たせる",
+          "gloss": "およそ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/2a/1",
+          "fingerprint": "3d262228196514673404aff1eaa568e8b07442f734254de04581d1e10f7c3cf9",
+          "core": "c1",
+          "interpretation": "比較したときの差をぼかす",
+          "gloss": "少し",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/2b/1",
+          "fingerprint": "2ef7cfdf4ae6f85166610165806726bc8b4008890b466f6e18704250a504e58a",
+          "core": "c1",
+          "interpretation": "動作にいくらかの分量がある",
+          "gloss": "少しは",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/2c/1",
+          "fingerprint": "b68875590d2b36b9fa2cf6744392333726ec1af0224778d7d5001e4a7e2a2440",
+          "core": "c1",
+          "interpretation": "並ではないほどの進み具合をたたえる",
+          "gloss": "大したものだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective suffix/—/1",
+          "fingerprint": "75f1feefb5cddb442af9c5d1b476442e11365a1b874f013e3694d14363019a3e",
+          "core": "c2",
+          "interpretation": "人を疲れさせる性質を添える",
+          "gloss": "退屈な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/noun suffix/—/1",
+          "fingerprint": "d217028c25137995191eb6e522c4e90be74ff026bc9393f3bf43d731ed1bedfb",
+          "core": "c3",
+          "interpretation": "四人をまとめて一組とする",
+          "gloss": "四人組",
+          "status": "verified"
+        },
+        {
+          "key": "mw/6/noun combining form/1/1",
+          "fingerprint": "fad28473cf1b08f70dfa2a26179616c7be2011cde11f7cbbdf6357046eb163df",
+          "core": "c4",
+          "interpretation": "染まりやすい小体に付けた名",
+          "gloss": "染色体",
+          "status": "verified"
+        },
+        {
+          "key": "mw/6/noun combining form/2/1",
+          "fingerprint": "8c876a5fc0dbf95451f4b67f13cdcbdf362f271c088544d4b58312ea7a859fe1",
+          "core": "c4",
+          "interpretation": "性染色体以外の染色体を指す",
+          "gloss": "常染色体",
+          "status": "verified"
+        },
+        {
+          "key": "extra/勧誘の some",
+          "fingerprint": "3b803f02e95a97e34c180e0a4998c7aae76880f952c356046c13babf3470c653",
+          "core": "c1",
+          "interpretation": "差し出せる物がある前提で勧める",
+          "gloss": "いかがですか",
+          "status": "verified"
+        },
+        {
+          "key": "extra/依頼の some",
+          "fingerprint": "e1a0cdd1d0f0138f5efed45f92628a65aa4e6be0acc796d84b1f1878c088ec63",
+          "core": "c1",
+          "interpretation": "分けてもらえる量を想定して頼む",
+          "gloss": "いくらか",
+          "status": "verified"
+        },
+        {
+          "key": "extra/some ... others ...",
+          "fingerprint": "849911d0a95eec88af74b7ce9d5dc35cdd633fb0fe5fcece7ba56468bbf34447",
+          "core": "c1",
+          "interpretation": "全員のうち一方の人々を取り出す",
+          "gloss": "～する人もいる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/for some reason",
+          "fingerprint": "f0ca761604eb87957d96338ffa5998725e0ea279298a914e598da2e58a0ec28d",
+          "core": "c1",
+          "interpretation": "理由はあるが中身がわからない",
+          "gloss": "なぜか",
+          "status": "verified"
+        },
+        {
+          "key": "extra/to some extent",
+          "fingerprint": "2052c03461b5acdd14a00ba31bde7bab05d1e0af8c8e83d9cf56abbf1a951b92",
+          "core": "c1",
+          "interpretation": "同意が及ぶ範囲を限定する",
+          "gloss": "ある程度",
+          "status": "verified"
+        },
+        {
+          "key": "extra/some time",
+          "fingerprint": "7fee63c5556eab282b137977c73d2ba41c413151b7ecab611354e0e0508affdc",
+          "core": "c1",
+          "interpretation": "短くはない長さをぼかして示す",
+          "gloss": "しばらく",
+          "status": "verified"
+        },
+        {
+          "key": "extra/some day",
+          "fingerprint": "9bded3f899a2383f058682c0a9553b5463c70dab849343f6b9f792a36557ce03",
+          "core": "c1",
+          "interpretation": "日にちを決めず未来の一点を指す",
+          "gloss": "いつか",
+          "status": "verified"
+        },
+        {
+          "key": "extra/some kind of",
+          "fingerprint": "844135fe4906d8041209bd7cb05de4da73de9a81b25d9a861a94dc122ac884a9",
+          "core": "c1",
+          "interpretation": "種類を特定できずに指す",
+          "gloss": "何かの",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:52",
+      "headword": "other",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/other",
+        "https://www.merriam-webster.com/dictionary/other"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "今のものとは別の側",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 oþer",
+                "meaning": "もう一方の、別の"
+              }
+            ],
+            "meaning": "二つ目の、異なる"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "18ea22f4ba1189e9ea938fbcc2580a90e819471baa095f639e4b497498fcfc8f",
+          "core": "c1",
+          "interpretation": "対のうち残った一つ",
+          "gloss": "もう片方の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "89e07d2bb0fba430d80e2bfba59ca9a4ef0a448d6baf875ff0b8100d2ca1609a",
+          "core": "c1",
+          "interpretation": "今の一つを除いて比べる",
+          "gloss": "ほかの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1c/1",
+          "fingerprint": "d1f41cc5242105f2c9bb912a5a6e0c050c34c90f060c829b5e58cb06f4c6e058",
+          "core": "c1",
+          "interpretation": "一つごとに次を飛ばす",
+          "gloss": "一つおきの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "beebfddf9db896c8a8aab63ab13588315224f0717872e0598b5d089139f7ddbc",
+          "core": "c1",
+          "interpretation": "今示されたものとは違う種類",
+          "gloss": "別の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3/1",
+          "fingerprint": "f883df4296496199530abbb5485d0bafd870dbcde7c89610dd00cfc334a708b3",
+          "core": "c1",
+          "interpretation": "すでにいる人とは別に加わる",
+          "gloss": "ほかに～人",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4a/1",
+          "fingerprint": "79486a1b51dd8bd5addb95c518d67b0c6235eb2930acc3cb92b23f51e6feb3ea",
+          "core": "c1",
+          "interpretation": "今日とは別の近い過去の日",
+          "gloss": "先日",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4b/1",
+          "fingerprint": "e4d00ba0ca51d2708b18822357871ebf48799a6c5a29d2e188428528ab167c5f",
+          "core": "c1",
+          "interpretation": "今とは事情の違った時代",
+          "gloss": "昔",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5/1",
+          "fingerprint": "d1d12c302afacb897f03efcb680405d6f671d601d168af50900f03ca9dc60ee7",
+          "core": "c1",
+          "interpretation": "なじみの姿とは違って見える",
+          "gloss": "異質な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "1a66e9400579d7c56e09c4e85fbc9c4cc7640a12dd6757001e99c6a9da7450ef",
+          "core": "c1",
+          "interpretation": "先の一部を除いた全員",
+          "gloss": "残りの人たち",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2a/1",
+          "fingerprint": "7ddea42a6964f1a77c1349a67a207c24370e11bac9ca6ee122d5ed5e3ecefae0",
+          "core": "c1",
+          "interpretation": "二つのうち使っていない側",
+          "gloss": "もう一方",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2b/1",
+          "fingerprint": "563c7007c195b556b50eb5d9d40ab9c36a3bca6a7b0b01908d13f18cb9a50a02",
+          "core": "c1",
+          "interpretation": "ある概念と対をなす反対側",
+          "gloss": "対極",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3a/1",
+          "fingerprint": "121c63df8874071c3965cae221b309d380d93b399f586314ac06def36235f191",
+          "core": "c1",
+          "interpretation": "自分を基準に外側の人を指す",
+          "gloss": "他者",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3b/1",
+          "fingerprint": "5ff066e7094dd270d4a6e093787536d28be1e1afb82854b9a8d28686562aaa72",
+          "core": "c1",
+          "interpretation": "自分たちと異質だと線引きされた人々",
+          "gloss": "他者",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/pronoun/1/1",
+          "fingerprint": "719b043c24000b231bf3e7cc896389b19309c7d2caa0d7148348bc83533cf70e",
+          "core": "c1",
+          "interpretation": "別の候補も残して具体名をぼかす",
+          "gloss": "何かしら",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adverb/—/1",
+          "fingerprint": "0cb1becfdeb22db2726af211c90460a4bb35a1f7f6fc7df8df99f0f700a162b6",
+          "core": "c1",
+          "interpretation": "挙げた方法以外を排除する",
+          "gloss": "～以外では",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/vt/—/1",
+          "fingerprint": "8ac7221db4c435c96fd95676e76cf30348cc95ed4572b52ed95fc72f0265d0e3",
+          "core": "c1",
+          "interpretation": "自分たちと違う存在として扱う",
+          "gloss": "よそ者扱いする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/others 不特定",
+          "fingerprint": "1e483dabb16491437dabc7174008237953b3fc2b1183b92933cd004180a7de56",
+          "core": "c1",
+          "interpretation": "先の人々と違う選択をする人もいる",
+          "gloss": "一方で～する人もいる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/each other",
+          "fingerprint": "4fde0e086eb71a3febc4fb652f99120e000560ef7c5483367518c6d6fad7320b",
+          "core": "c1",
+          "interpretation": "それぞれが相手を指し合う",
+          "gloss": "互いに",
+          "status": "verified"
+        },
+        {
+          "key": "extra/one ... the other 複数候補",
+          "fingerprint": "29d99eef603b5fb5d921f5dca1e4bad53355f0d7cbdcdf512968983c5a039110",
+          "core": "c1",
+          "interpretation": "一つを除いた残りを数え上げる",
+          "gloss": "残りの",
+          "status": "verified"
+        },
+        {
+          "key": "extra/other than 除外",
+          "fingerprint": "98d2c638c57354e976d70e4731cabe265d1a9ca17054df05e87327185bd04a28",
+          "core": "c1",
+          "interpretation": "特定した一人以外を認めない",
+          "gloss": "～のほかに",
+          "status": "verified"
+        },
+        {
+          "key": "extra/none other than",
+          "fingerprint": "665d7ed5430db72e405cba9401faf95b882524cb38bd5eb2df1ea875bed100e3",
+          "core": "c1",
+          "interpretation": "別人の余地を消して本人を強調する",
+          "gloss": "ほかならぬ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in other words",
+          "fingerprint": "43be2ed481e4a480d436705bd87cf5ea39e5d34c486b53af2ba3b7c0ff1bd523",
+          "core": "c1",
+          "interpretation": "同じ内容を別の言葉に置き換える",
+          "gloss": "言い換えれば",
+          "status": "verified"
+        },
+        {
+          "key": "extra/on the other hand",
+          "fingerprint": "c91f3097ed777f83a18c1386090d70431a82731f83d35a27b566df511769f17d",
+          "core": "c1",
+          "interpretation": "今とは別の観点に移る",
+          "gloss": "一方で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/the other way around",
+          "fingerprint": "2cc2f20edf4ba52d1e8bcd18433871152b7cd47f10c7c6bff4a046246e914837",
+          "core": "c1",
+          "interpretation": "二者の役割を入れ替える",
+          "gloss": "逆",
+          "status": "verified"
+        },
+        {
+          "key": "extra/among other things",
+          "fingerprint": "7ab81a3d49ba67fb443b428a3cd2fd058f12de4e67f8c516325571a9f83e77ff",
+          "core": "c1",
+          "interpretation": "挙げたもの以外にもある",
+          "gloss": "ほかにもいろいろ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/no other",
+          "fingerprint": "def7618815caf5d5914ce0e9d9c5e0cfaf9d860eedc01ac2ac30f00ca1e4cfc9",
+          "core": "c1",
+          "interpretation": "比較相手を本人以外の全員に広げる",
+          "gloss": "ほかの誰も～ない",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

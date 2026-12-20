@@ -17,7 +17,8 @@ async function word(index,id,n){
  return w;
 }
 export async function lesson(index,{book,id,number:n}){
- const [w,d]=await Promise.all([word(index[book],id,n),book==='main'&&n<=100?word(index.core,id,n):null]);
+ const [w,d]=await Promise.all([word(index[book],id,n),word(index.core[book],id,n)]);
+ if(d.headword!==w.headword||!d.cores.length)throw Error(id);
  const refs=new Map(d?.examples.map(e=>[e.key,e]));
  const examples=[...w.senses,...w.extra].filter(e=>e.en).map(e=>{
   const key=e.usage?'extra/'+e.usage:'mw/'+[e.entry,e.pos,e.sense,e.definitionIndex??1].join('/');

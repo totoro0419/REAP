@@ -1,0 +1,837 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:1157",
+      "headword": "address",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/address",
+        "https://www.merriam-webster.com/dictionary/address"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "対象を定めてまっすぐ向ける",
+          "origin": {
+            "parts": [
+              {
+                "form": "ad-",
+                "meaning": "〜へ"
+              },
+              {
+                "form": "ラテン語 directus",
+                "meaning": "まっすぐな"
+              }
+            ],
+            "meaning": "まっすぐ向ける"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "f0657738c3711c0e598b82aa672d6650a9188a72ce54d318e8437dd061b3a486",
+          "core": "c1",
+          "interpretation": "問題に正面から目を向ける",
+          "gloss": "取り上げる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "422ad521358649fc4fb2169887822eb6ddc1865f264d7d92b38b19ecd20235f1",
+          "core": "c1",
+          "interpretation": "自分の力を課題に向ける",
+          "gloss": "取り組む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "9adeaabe9488d35c98d8c1e29f21ae2701efc8b8205c15c748949c495f130bf7",
+          "core": "c1",
+          "interpretation": "封筒に送り先を指定する",
+          "gloss": "宛先を書く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3a/1",
+          "fingerprint": "5345a44c4a9d8eb49087c18456b3fc83a08a9b6595f987e84b745ac6680032ff",
+          "core": "c1",
+          "interpretation": "苦情の伝え先をtoで示す",
+          "gloss": "〜に申し出る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3b/1",
+          "fingerprint": "7cea7becbe772907e5661828a44b5e84fe5be5961b877b5fa7cb64c0fb7acedf",
+          "core": "c1",
+          "interpretation": "聴衆に向けて言葉を発する",
+          "gloss": "演説する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4/1",
+          "fingerprint": "74ac5cad2d202ce46cceeb4ff7262f6ab20dc95322289d98be62a44efe3d92f2",
+          "core": "c1",
+          "interpretation": "相手に向ける呼び名を選ぶ",
+          "gloss": "呼びかける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5/1",
+          "fingerprint": "0ada750b68f68e084b9bc5f3145dd9ed3c716eda376c7dadc323eb1d140b3301",
+          "core": "c1",
+          "interpretation": "ボールに体を向けて構える",
+          "gloss": "打つ構えを取る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6/1",
+          "fingerprint": "227fb56e3f12492130d1c3e92c1d988c5807263fb65e5d62dd3583be7cac8aad",
+          "core": "c1",
+          "interpretation": "番地を指定してデータを選ぶ",
+          "gloss": "番地で指定する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1a/1",
+          "fingerprint": "46f1a3f8494d19836241ba66390fb401064317a7e60415cc155f0dd35cd690fa",
+          "core": "c1",
+          "interpretation": "訪ねる先を特定する情報",
+          "gloss": "所在地",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b/1",
+          "fingerprint": "98e5a910347e06d35b90c93801c57375a0e4f147549567ff2948377ddef6827a",
+          "core": "c1",
+          "interpretation": "荷物の行き先を示す文字",
+          "gloss": "宛名",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1c/1",
+          "fingerprint": "6574d92b3c78bdf4d0017951c5c8285aa2a53f941d0ff71a8071d006865342db",
+          "core": "c1",
+          "interpretation": "手紙の中に記す相手の情報",
+          "gloss": "受取人の住所氏名",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1d/1",
+          "fingerprint": "6dda1b0be65aacfe2ec19f83251a594944a3abff8d9d06d90ef826e8a2584c5b",
+          "core": "c1",
+          "interpretation": "メールの届け先を特定する記号",
+          "gloss": "メールアドレス",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2a/1",
+          "fingerprint": "9e008b6dfca8761ade062cee9c699274f77d07abe564149383a002099e63ddbf",
+          "core": "c1",
+          "interpretation": "データを置く位置の番号",
+          "gloss": "メモリーアドレス",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2b/1",
+          "fingerprint": "6ff633b48eae95ac0d55fd7524a4592719258d32dadaf96489498318d913cb23",
+          "core": "c1",
+          "interpretation": "ページの場所を指定する文字列",
+          "gloss": "ウェブアドレス",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3/1",
+          "fingerprint": "455f8778c5643c8505c53291ab842e1c329f01afd5f745fae1222e27615b5e58",
+          "core": "c1",
+          "interpretation": "開会時に皆に向ける言葉",
+          "gloss": "あいさつの言葉",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4/1",
+          "fingerprint": "78c1b3879fcd29a80aac4c6c1baf5bdb99caa7e80b2fa83e4da447adb99dd08a",
+          "core": "c1",
+          "interpretation": "好意を向けて交際を求める働きかけ",
+          "gloss": "求愛",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/5a/1",
+          "fingerprint": "7710093655ec23c3eee76bf649a6de6029a8f02b7479119599b1de3b9e70c2bf",
+          "core": "c1",
+          "interpretation": "相手に応じて巧みに対処する力",
+          "gloss": "手腕",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/6a/1",
+          "fingerprint": "05832f34eb34eaa7cf181e198fcc1bb5b7619d7a0ce14cbc62b47ea056e7afe8",
+          "core": "c1",
+          "interpretation": "人に接するときの態度",
+          "gloss": "物腰",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/6b/1",
+          "fingerprint": "8d42b4ad67b9ac744ba189c25fc89a5520db27213f13476f9820b6c7f87ee40a",
+          "core": "c1",
+          "interpretation": "聞き手一人ひとりに言葉を向ける",
+          "gloss": "直接の語りかけ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/7/1",
+          "fingerprint": "3e31b5ce4e9eda8a8484e5516189a2af81195494e0a16ee53b036d91c9d92264",
+          "core": "c1",
+          "interpretation": "球に向かって構えた姿勢",
+          "gloss": "アドレスの姿勢",
+          "status": "verified"
+        },
+        {
+          "key": "extra/address someone as",
+          "fingerprint": "441f6a79e6f36c58e38226cc31e32897d2183217fd63f56720ce48ce1593dd74",
+          "core": "c1",
+          "interpretation": "asの呼び名で相手に語りかける",
+          "gloss": "〜と呼ぶ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be addressed to",
+          "fingerprint": "9eefcce7df62367b7858bfb4b14e0bd77b2601d6ab04b52180e563151afdd272",
+          "core": "c1",
+          "interpretation": "警告の受け手をtoで指定する",
+          "gloss": "〜に向けられた",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1158",
+      "headword": "approach",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/approach",
+        "https://www.merriam-webster.com/dictionary/approach"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "目標との距離を縮める",
+          "origin": {
+            "parts": [
+              {
+                "form": "ap-（ad-）",
+                "meaning": "〜へ"
+              },
+              {
+                "form": "後期ラテン語 propiare",
+                "meaning": "近づく"
+              }
+            ],
+            "meaning": "〜へ近づく"
+          },
+          "bridge": "距離を詰める動きから問題への取りかかり方へ。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "6e614b8d31b40fdb74bbba7c8ec759a89568e4c644b873a36868829ebec35c13",
+          "core": "c1",
+          "interpretation": "海岸との距離が縮まる",
+          "gloss": "〜に近づく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "fae60b089a536072798a00d8b7dd49fafb59c6a064f744fd10878dadc258462f",
+          "core": "c1",
+          "interpretation": "金額の差が小さくなる",
+          "gloss": "〜に迫る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "69199d7b198444848db95cad514fe671d80ff15751489b60e8cdd233d25c6834",
+          "core": "c1",
+          "interpretation": "提案を携えて相手に接する",
+          "gloss": "話を持ちかける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "71167f748c9f5e6d9873f92411cc357eb61d788cbc1a94219054f44ad9f543fc",
+          "core": "c1",
+          "interpretation": "解決への道筋を探る",
+          "gloss": "取り組む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "9b90660abce6eea774a9b45c7a656e68fbb5178a2cec08e13bfe67a652a2f50c",
+          "core": "c1",
+          "interpretation": "冬までの時間が短くなる",
+          "gloss": "近づく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "f0782b309ec2775d0db47e0b418beb738ac8f10fffbc00d1780ee27290eb5691",
+          "core": "c1",
+          "interpretation": "ボールを穴の近くまで運ぶ",
+          "gloss": "寄せる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1a/1",
+          "fingerprint": "dd17d80f98fa0bf0b58f088dd75ef258d0df19fd71b139e9337965f3198f301c",
+          "core": "c1",
+          "interpretation": "列車との距離が縮まること",
+          "gloss": "接近",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b/1",
+          "fingerprint": "b27ece15021e0a7e6919aa581234136c9f84c3fbc9da6d9c5e135d8fab296e2d",
+          "core": "c1",
+          "interpretation": "肖像と呼べるものに最も近い",
+          "gloss": "〜に最も近いもの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2a/1",
+          "fingerprint": "a1015a4c5d979deee9cf968626b17aa79d5668b5c09df2ac8334e65bad879e03",
+          "core": "c1",
+          "interpretation": "購入の意向を伝え反応を探る",
+          "gloss": "打診",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2b/1",
+          "fingerprint": "59daacd132ceb6cd355195331d1e949d2c455121ed5c67b080da36c225317ee1",
+          "core": "c1",
+          "interpretation": "理解へ導くための道筋",
+          "gloss": "教え方",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3/1",
+          "fingerprint": "a7bb5d01041dde9524410891594450dc0be09ea88b1dc8e22df6c140eb77b867",
+          "core": "c1",
+          "interpretation": "村へたどり着くための道",
+          "gloss": "進入路",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4a/1",
+          "fingerprint": "a7df6da5e0b63ac630a0c491066598d571b3d7e59e14120de9db04bdc838032e",
+          "core": "c1",
+          "interpretation": "球を穴に近づける一打",
+          "gloss": "寄せの一打",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4b/1",
+          "fingerprint": "d1d4043f48ccb415c90b24d40f0ef5691746481deab2530aded499e8ea8621e9",
+          "core": "c1",
+          "interpretation": "投げる位置まで歩を進める動作",
+          "gloss": "助走",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4b.also/1",
+          "fingerprint": "ce7e78eb5d914f84b021f49f48b997fabd9306fbd6bbfa3b8a79148afbd6d225",
+          "core": "c1",
+          "interpretation": "投げる前に歩くための場所",
+          "gloss": "助走路",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/5/1",
+          "fingerprint": "26552d21fa2e030b88382de63d3ac3c69a8047f5667b723acbd8e39fd9dc326f",
+          "core": "c1",
+          "interpretation": "着陸に向け滑走路へ近づく段階",
+          "gloss": "最終進入",
+          "status": "verified"
+        },
+        {
+          "key": "extra/with the approach of",
+          "fingerprint": "4033e53944f6152df38fd516438cbcbe8c232882969e1d2476180f9bb3d7f3fb",
+          "core": "c1",
+          "interpretation": "試験までの時間が短くなる",
+          "gloss": "試験が迫ること",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1159",
+      "headword": "resolve",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/resolve",
+        "https://www.merriam-webster.com/dictionary/resolve"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "もつれを解いてはっきりさせる",
+          "origin": {
+            "parts": [
+              {
+                "form": "re-",
+                "meaning": "元に、または強意"
+              },
+              {
+                "form": "ラテン語 solvere",
+                "meaning": "ほどく"
+              }
+            ],
+            "meaning": "結びつきを解く"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "2e39b97a62cecd6d7fe70de63028c24b3cc80a4c36c1dfb7266206feecea6538",
+          "core": "c1",
+          "interpretation": "食い違った理解をほぐす",
+          "gloss": "解消する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "86535e5d61b3fc9f481badae00119f7626fd46e0c64cf2fcda0a4fbebb4981fe",
+          "core": "c1",
+          "interpretation": "実験で疑問に答えを出す",
+          "gloss": "解明する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1c/1",
+          "fingerprint": "3f226984ac9b1898b07cc2044b3cb1e0fdc48bd2623c408d0df64fc3879f34f5",
+          "core": "c1",
+          "interpretation": "二通りに読める点をなくす",
+          "gloss": "取り除く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1d/1",
+          "fingerprint": "ba08710ecad6c7f7a7c868617e563e2c293f085ff7d080294e5ef752a1aba12b",
+          "core": "c1",
+          "interpretation": "未知の値を明らかにする",
+          "gloss": "解く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1e/1",
+          "fingerprint": "20c6e16a4aa3376e5eef9dbc8118ced1ebdeb6278d32d7b2bac2efb955a7eef5",
+          "core": "c1",
+          "interpretation": "力を向きの違う成分に分ける",
+          "gloss": "分解する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "45982ce644fb38593b450e9d1c9d505a99135871bd982eec63168b812f1561b5",
+          "core": "c1",
+          "interpretation": "迷いを断ち行動を決める",
+          "gloss": "決心する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3a/1",
+          "fingerprint": "1e266b5b7b0b0027faa1ea3b208dceb2d0c434ffc77ac4431e7e4a1c0a9b540d",
+          "core": "c1",
+          "interpretation": "話し合いで一つの結論を出す",
+          "gloss": "決議する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3b/1",
+          "fingerprint": "1357ddf4a8d8f48bc3d24d75c34c5b3d61ff9880ea32551765b0217033da8587",
+          "core": "c1",
+          "interpretation": "議会が自ら審議の形を変える",
+          "gloss": "〜に移行する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4a/1",
+          "fingerprint": "f71c59f1f021300396c6de684deb9c96e090deca31f54d1aaeeee5f9ebbf24e2",
+          "core": "c1",
+          "interpretation": "光の塊を個々の星に分ける",
+          "gloss": "分けて見せる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4a.also/1",
+          "fingerprint": "c0bb03e4b6b5f0ace24527c73dc6f00ff52d5b03ee3b642bf5001e34eda9fb38",
+          "core": "c1",
+          "interpretation": "葉の形を崩し細かくする",
+          "gloss": "分解する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4b/1",
+          "fingerprint": "4a08c94c180294cfec9fc5c203bb33354e4953d14ffd69a73a996ca266c118b2",
+          "core": "c1",
+          "interpretation": "争点を二つの問いに分ける",
+          "gloss": "整理する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4c/1",
+          "fingerprint": "e9b145132fdaa09e56ee418171333a3ffafbbf78154b6e74f910dfc6ef582972",
+          "core": "c1",
+          "interpretation": "二つの星を別々に捉える",
+          "gloss": "見分ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5/1",
+          "fingerprint": "1246485191ea4d6ca12322c0e87caaa8708a69245f2552a560bd7de4530c1dd2",
+          "core": "c1",
+          "interpretation": "音の緊張を安定に導く",
+          "gloss": "解決する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6/1",
+          "fingerprint": "2792903710bf5daaea698ba75922a6822d1345c4c8d71f453c4bc4a66056c3c8",
+          "core": "c1",
+          "interpretation": "物語のもつれを一気に解く",
+          "gloss": "決着させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/7/1",
+          "fingerprint": "6e45ef2424bf015fe137c9bc60dbccc825ea44aeb865734750b7646344bf9ac2",
+          "core": "c1",
+          "interpretation": "炎症を鎮めて解消する",
+          "gloss": "治める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "aa5387d36dbce6814a95c9e667a3dcdd39f26efc7faf9ef22bc3ef0321872d7d",
+          "core": "c1",
+          "interpretation": "ぼやけた像が二人に分かれる",
+          "gloss": "はっきり見えるようになる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1.also/1",
+          "fingerprint": "006d6ec00fae1ca8866d1abb11b55abcbbedb3527ecde9af83a0df0a57530310",
+          "core": "c1",
+          "interpretation": "複雑な問題が一点に絞られる",
+          "gloss": "帰着する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "88e43777681a7334cf3ac85cece1a2b8517ca77696bd6f78d72562c55b3e2ab5",
+          "core": "c1",
+          "interpretation": "迷いの末に日取りを絞る",
+          "gloss": "〜に決める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3/1",
+          "fingerprint": "0a3ab1f3cc7ec099316373abf2acdbe6370dd93bab969a20794d93c8c9cfb652",
+          "core": "c1",
+          "interpretation": "腫れが自然に収まる",
+          "gloss": "引く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/4/1",
+          "fingerprint": "63554a433e79c4043d169b49834ee8a9aacdb2728778268bdfa0e18d837235e6",
+          "core": "c1",
+          "interpretation": "相談して取るべき道を決める",
+          "gloss": "方針を決定する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/5/1",
+          "fingerprint": "2fd8887eb91aaa1ca21bf060a42df8f72be79afad8fc185170fcd2e00b9ada7f",
+          "core": "c1",
+          "interpretation": "響きが主音に落ち着く",
+          "gloss": "解決する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "cfc18e4016e33f8aa0a4485005c42ecd0851d8a0441c6ceb28bc22832824821f",
+          "core": "c1",
+          "interpretation": "やり遂げると心を固めた意志",
+          "gloss": "決意",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "9dafda2d301b9018771d2a52fa1f66239f2f211b25a585be641af68f49035d1c",
+          "core": "c1",
+          "interpretation": "年の初めに心に決めたこと",
+          "gloss": "誓い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3/1",
+          "fingerprint": "138fe4a7b505ab1115816b44c551a0eabd9f783ec016fd8b593fae7d27bd4377",
+          "core": "c1",
+          "interpretation": "議会の総意を正式に示したもの",
+          "gloss": "決議",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1160",
+      "headword": "settle",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/settle",
+        "https://www.merriam-webster.com/dictionary/settle"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "収まるところに落ち着く",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 setl",
+                "meaning": "座る所"
+              }
+            ],
+            "meaning": "座らせる（setlan）"
+          },
+          "bridge": "動きが収まる姿から心の安定や問題の決着へ。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "d593975776d5453f2140515897e89b3ac00f2a0ca6e6bd75dc1fae643ddc5abf",
+          "core": "c1",
+          "interpretation": "寝床に収めて安心させる",
+          "gloss": "寝かせて落ち着かせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "354731cb39764266b3fa1afe51185840828d6f09a337f6f8a5174e914945e281",
+          "core": "c1",
+          "interpretation": "新生活の場に落ち着かせる",
+          "gloss": "入居させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "ecf6542119151aa53adc9fff3d5afe582fc6dc830cbb62c13acd40ed050f8a60",
+          "core": "c1",
+          "interpretation": "土地に暮らしの基盤を築く",
+          "gloss": "入植する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3a/1",
+          "fingerprint": "6d8900fa72fa0871fa09029ae04f5b46b7e2131f25e4b6c055e5795a9101d9a7",
+          "core": "c1",
+          "interpretation": "浮いた土を根の周りに固める",
+          "gloss": "落ち着かせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3b/1",
+          "fingerprint": "9f7a56053b33ab82489bfd2ab5939a5c0de33d60c03b0ba7bed689394497b184",
+          "core": "c1",
+          "interpretation": "泥を底に落として水を澄ませる",
+          "gloss": "沈殿させて澄ませる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4/1",
+          "fingerprint": "72c8b244b5d8952e5b0371e1eb43f5a36cf7659afb1d212f30e5ec3f3a474980",
+          "core": "c1",
+          "interpretation": "おびえた気持ちを静める",
+          "gloss": "なだめる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5a/1",
+          "fingerprint": "4175336bb4a142bcfa57f7f2b8553d9ec1435c3fe6e5f3a6656d1875136ded10",
+          "core": "c1",
+          "interpretation": "証拠で言い争いを終わらせる",
+          "gloss": "決着をつける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5b/1",
+          "fingerprint": "d6c935cfc2034bb1c4f03d63d7baf51139a34b7bb3d1c66ed98c638354837d59",
+          "core": "c1",
+          "interpretation": "境界の位置を決めて動かなくする",
+          "gloss": "確定する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5c/1",
+          "fingerprint": "01b5b61ea72a4c8f93c4abac63fe7daa8d03f2df1aa567be5e11ba873a26ba9a",
+          "core": "c1",
+          "interpretation": "譲り合って争いを収める",
+          "gloss": "和解で解決する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5d/1",
+          "fingerprint": "c1d834c9ffbb34cd1f8a27bd21dde835aadd13c7eff7013d51fabb93e27d05f3",
+          "core": "c1",
+          "interpretation": "代金を払い未払いをなくす",
+          "gloss": "精算する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6/1",
+          "fingerprint": "1317c5403e34303d28105fe32888cbbf8269624876759022ceccc4580ae81375",
+          "core": "c1",
+          "interpretation": "眼鏡を収まりのよい位置に置く",
+          "gloss": "据える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/7/1",
+          "fingerprint": "e9239646e4e464c63ab95acdd698352d540b4689f6383119bf107a5d3613bb83",
+          "core": "c1",
+          "interpretation": "遺産の行き先を決めて処理する",
+          "gloss": "整理する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "845d5d7ae9880a094d991e916921ad1bbe16047520bc03b35188ab033840b3a4",
+          "core": "c1",
+          "interpretation": "鳥が舞い降りて休む",
+          "gloss": "止まる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2a/1",
+          "fingerprint": "c64a732eb9b3634e6fe07035a35e7a0e463c3202c9d3d4f50f0b9054edbcb651",
+          "core": "c1",
+          "interpretation": "砂が底に落ち着く",
+          "gloss": "沈む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2b/1",
+          "fingerprint": "578e203a46466753c0459bbd780e55cbb8d7f2bc9db1af1716e1435c02f88694",
+          "core": "c1",
+          "interpretation": "濁りのもとが底にたまる",
+          "gloss": "おりが沈む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2c/1",
+          "fingerprint": "15d7d938521624e966ca3f88532ec8b9094f7818dd6d26e0e602081f05035898",
+          "core": "c1",
+          "interpretation": "重みで路面が沈んで固まる",
+          "gloss": "締まる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3a/1",
+          "fingerprint": "2b122f40f0f4075a5adca3273a10fa2d38439d51041b5114426ed9f0515c73fc",
+          "core": "c1",
+          "interpretation": "天候の変化が穏やかになる",
+          "gloss": "安定する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3b/1",
+          "fingerprint": "417d7c408621181705396dc54e8af599d5d728d8a499f5f89e5a683d72e25591",
+          "core": "c1",
+          "interpretation": "生活の場を一か所に定める",
+          "gloss": "定住する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/4a/1",
+          "fingerprint": "aacdcc2feb9e609270a7288e603275a741efb3461987c7eb8a812b5bd12896a9",
+          "core": "c1",
+          "interpretation": "騒ぎが収まり落ち着く",
+          "gloss": "静かになる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/4b/1",
+          "fingerprint": "84417027dcc5b24e51a6e4a71db884fec457c2a146891e17ba3034686272cfd2",
+          "core": "c1",
+          "interpretation": "移動生活を終え拠点を持つ",
+          "gloss": "腰を落ち着ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/5a/1",
+          "fingerprint": "01d5c64e229c853a178b3c6491c5e370101a67bb7b5e227b6d898a9f1df9ccde",
+          "core": "c1",
+          "interpretation": "upで金銭の貸し借りを清算する",
+          "gloss": "精算する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/5b/1",
+          "fingerprint": "3de68abe33bd874868e6b74f01654971e056c04788f73368542c3a73bd4cceaa",
+          "core": "c1",
+          "interpretation": "候補から一つの名前に落ち着く",
+          "gloss": "〜に決める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/5c/1",
+          "fingerprint": "801f03dfc1eb2190f4054dffd0ab79c20b3d475e7c5e36e2c245c8bddadb5a23",
+          "core": "c1",
+          "interpretation": "裁判によらず争いを収める",
+          "gloss": "示談にする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/—/1",
+          "fingerprint": "e1a0b700068cdf2f2b7ed933208042fad62b2a730cb3de673a8f6a4668d6bd2d",
+          "core": "c1",
+          "interpretation": "腰を据えて座れる長い家具",
+          "gloss": "背もたれ付きの長椅子",
+          "status": "verified"
+        },
+        {
+          "key": "extra/settle for",
+          "fingerprint": "1aa0c937108bfa6516c1e47f06191a67d44765e994436b37ab74b9c411e637c5",
+          "core": "c1",
+          "interpretation": "第一希望を諦め別の色で折り合う",
+          "gloss": "〜で手を打つ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/settle in",
+          "fingerprint": "b3c925a82dd9a7bc6197ea048e02f296b432b3a8ad9b2f59f07a714ee72ebad9",
+          "core": "c1",
+          "interpretation": "新しい環境に落ち着く",
+          "gloss": "なじむ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/settle down to doing",
+          "fingerprint": "8e3a77a5ab10b2510d56eb4049d686004e3861210b5b57b3b7cd1d9960bc8d65",
+          "core": "c1",
+          "interpretation": "気持ちを落ち着け執筆に集中する",
+          "gloss": "腰を据えて取りかかる",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

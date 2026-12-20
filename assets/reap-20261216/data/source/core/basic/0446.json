@@ -1,0 +1,723 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:446",
+      "headword": "bank",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/bank",
+        "https://www.merriam-webster.com/dictionary/bank"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "土手状の高まり",
+          "origin": {
+            "parts": [
+              {
+                "form": "古デンマーク語 banke",
+                "meaning": "砂州"
+              }
+            ],
+            "meaning": "砂州"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "預けて蓄える所",
+          "origin": {
+            "parts": [
+              {
+                "form": "古イタリア語 banca",
+                "meaning": "両替商の台"
+              }
+            ],
+            "meaning": "両替商の台"
+          },
+          "bridge": "両替商の台から金融機関へ。"
+        },
+        {
+          "id": "c3",
+          "image": "ひと並びの設備",
+          "origin": {
+            "parts": [
+              {
+                "form": "bank",
+                "meaning": "こぎ手の列・腰掛け"
+              }
+            ],
+            "meaning": "こぎ手の列・腰掛け"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "534bdaba81aaac287a752c6828eb47825e9e8567ae86e9e286729ffaafdf4554",
+          "core": "c1",
+          "interpretation": "雪が土手のように積もったもの",
+          "gloss": "雪の吹きだまり",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "11ab78a6e9da150dd8bc2438aedb8b2a8faa07837f9f4dd5683ffb9ce0f6f8bd",
+          "core": "c1",
+          "interpretation": "霧が厚みのある帯になってたまる",
+          "gloss": "霧の層",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "62cfe821bdba1e4f48f7f0c45f3be15dc3ecb989a4adf228ec425780d67f20fb",
+          "core": "c1",
+          "interpretation": "海底が周囲より盛り上がった所",
+          "gloss": "浅瀬",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "decc47ca62069e271acfa5e0ce134f22814da7ee6f72608ffb5a1045f87e52d8",
+          "core": "c1",
+          "interpretation": "川の両側で水を区切る陸地",
+          "gloss": "岸",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "8b2e5bc887b206bdfac88bc4ed6b7ef488e0b0115340acfe31c56239566e2d3a",
+          "core": "c1",
+          "interpretation": "地面が斜めに盛り上がった所",
+          "gloss": "土手",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/1",
+          "fingerprint": "fad6a82b06f3be184dc8c722d65a1f424e175c2692a0467874804da0347e15a8",
+          "core": "c1",
+          "interpretation": "曲がりやすいよう外側を高くした傾き",
+          "gloss": "傾斜",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/2",
+          "fingerprint": "96e72513e91fecb99d4a89a59b6b9432b66c1b92c11135506d3d9f087e3a92fe",
+          "core": "c1",
+          "interpretation": "一方の翼を上げて機体を傾ける動き",
+          "gloss": "横傾斜",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "2f34aba086eab28722cd4db7dca50544525817ee355bbd2bd2566d521ac02e56",
+          "core": "c1",
+          "interpretation": "縁に沿って盛った保護材",
+          "gloss": "緩衝材の壁",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1a/1",
+          "fingerprint": "c25296a8506a5c1ed76979a21023af7ecc80bf7de860c33f0be3fab1f03bd872",
+          "core": "c1",
+          "interpretation": "土を盛って水を囲う",
+          "gloss": "堤を築く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1b/1",
+          "fingerprint": "5bf6346e7b030dd59bce2db572b4e52362b2e33ac066016e56639802d8370c56",
+          "core": "c1",
+          "interpretation": "灰などをかぶせ火を長持ちさせる",
+          "gloss": "火を埋める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1c/1",
+          "fingerprint": "d07fb7bc7b72a118ca870762f3d3db3d2bdc8365c4fd6cbe38b995db1aa4f02b",
+          "core": "c1",
+          "interpretation": "カーブの外側に高さをつける",
+          "gloss": "傾斜をつける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "c3cd87203b5424d75db2f9c66cb584dc5986342f8f7972b25a682bfb71e3cc15",
+          "core": "c1",
+          "interpretation": "周囲に土を寄せて高く積む",
+          "gloss": "盛り上げる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3a/1",
+          "fingerprint": "815736b9502ee8eb31894173cea3b81c38dd1baaa9e0534cc63453aef1551ab7",
+          "core": "c1",
+          "interpretation": "土手のような縁に当てて向きを変える",
+          "gloss": "反射させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3b/1",
+          "fingerprint": "972f897b3e8a5d91a47631a3a7cb186b94b8bd903de12d734f49356418188024",
+          "core": "c1",
+          "interpretation": "板で跳ね返して中に入れる",
+          "gloss": "板に当てて決める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/4/1",
+          "fingerprint": "fcc6ba8d0942d2bed1e40aee2b83aa7c81bfc5839ffdb4097bfaee1ce1f090cc",
+          "core": "c1",
+          "interpretation": "後ろほど高くなるよう並べる",
+          "gloss": "段状に配置する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1/1",
+          "fingerprint": "c0710663bb9757124b543f63aa24c975f2c3bd740101616ea856252358f05d9a",
+          "core": "c1",
+          "interpretation": "遮る物に沿って高く積もる",
+          "gloss": "吹きだまる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/2a/1",
+          "fingerprint": "6e2bbee180ead042c39eb012666b4f3719c96e1387c01f3b03867b20687993e4",
+          "core": "c1",
+          "interpretation": "機体を片側に傾けて進路を変える",
+          "gloss": "左に機体を傾ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/2b(1)/1",
+          "fingerprint": "efdc44306c20e1bf5f6a6e03be7b39159daaed1ac5048c30af4b17f6868661ee",
+          "core": "c1",
+          "interpretation": "翼の高さを変えて旋回する",
+          "gloss": "機体を傾ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/2b(2)/1",
+          "fingerprint": "933c5b44d229e8e7aa35ad3b185027615fee423dfef0ff09a17d95223fac91b3",
+          "core": "c1",
+          "interpretation": "体を内側に傾けて曲がる",
+          "gloss": "傾いて回る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/1a/1",
+          "fingerprint": "38354eb8c65739d0855a27a05500598e85b669e8dc7a7b2a7ded3c13a65813d2",
+          "core": "c2",
+          "interpretation": "お金を預かり貸し出す機関",
+          "gloss": "銀行",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/2/1",
+          "fingerprint": "d344cec8efc48d30c694306ee682458090938a9c14846c05cd4243733f6c3a48",
+          "core": "c2",
+          "interpretation": "場の資金を取り仕切る人",
+          "gloss": "胴元",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/2/2",
+          "fingerprint": "6192edc9510fea55344f8ad835dd921c77ab6f9a5a84d8fea4701c659c8327cc",
+          "core": "c2",
+          "interpretation": "支払いを引き受ける側の呼び名",
+          "gloss": "親",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/3/1",
+          "fingerprint": "95c2eaaa791907938a7587d50fdbdc76307ba9f9fced59139450907229bafaf6",
+          "core": "c2",
+          "interpretation": "後で使えるようためた問題",
+          "gloss": "問題集",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/3a/1",
+          "fingerprint": "046cb0109bab21914abbc635efb05fce78dbdb4c0d2746888cc3374d6ee4b2d6",
+          "core": "c2",
+          "interpretation": "遊びで共通のお金を管理する所",
+          "gloss": "銀行役",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/3b/1",
+          "fingerprint": "1c46952879c1d0b6c407943a63cf1a678714e1d3b0c7b783312d7a1bdb1ff181",
+          "core": "c2",
+          "interpretation": "まだ配らずにためてある分",
+          "gloss": "山",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/4/1",
+          "fingerprint": "4a3beb1f8efae0354cd9c426b4e265a3cc63107859f6a4d95c72784fdb0c6a09",
+          "core": "c2",
+          "interpretation": "情報を集めて利用できるようにした所",
+          "gloss": "画像庫",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/4.especially/1",
+          "fingerprint": "f2acde0aa2129d8b52df378673202d9b6fe990ae7bd768f5a98ed7d7b2d7152b",
+          "core": "c2",
+          "interpretation": "必要な時のため血液を保管する所",
+          "gloss": "血液銀行",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/vi/1/1",
+          "fingerprint": "11c843a5e542cde1e06141a3a151b0eb683b3123e050a75bd5ed88b23369d7ad",
+          "core": "c2",
+          "interpretation": "お金を預かる事業を営む",
+          "gloss": "銀行業を営む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/vi/2/1",
+          "fingerprint": "231ae50367b676ee2bd6f168b3060bfc9ccbce5e890df0d5bb7fa067b1bed3ed",
+          "core": "c2",
+          "interpretation": "お金の預け先として取引する",
+          "gloss": "銀行を利用する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/vt/—/1",
+          "fingerprint": "14a59ed16f2d5cd1ecd357a83c3a354a8dc6b6d3a65e0b9d8a7dc1328febb2b7",
+          "core": "c2",
+          "interpretation": "手元の金を金融機関に移す",
+          "gloss": "預け入れる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/noun/1/1",
+          "fingerprint": "61ef2064fb61a5b4f4e62ffd70ca8c3fca381c59f5d341766d89839821b3a5f6",
+          "core": "c3",
+          "interpretation": "同じ機器をまとめて配置したもの",
+          "gloss": "モニター群",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/noun/1a/1",
+          "fingerprint": "da08fdca25bb3b8d83dcdcad9e972ef1884eb7e1b218c1eb35a7786ea989023b",
+          "core": "c3",
+          "interpretation": "並んで一組をなす設備",
+          "gloss": "一群",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/noun/1b/1",
+          "fingerprint": "79a3b804b41d779cb9949b9f84945b661a42aa2ad44ebcbcc7b0f0cec6ee7891",
+          "core": "c3",
+          "interpretation": "壁に沿い同じ物が並んだ列",
+          "gloss": "一列",
+          "status": "verified"
+        },
+        {
+          "key": "extra/bank on someone to do",
+          "fingerprint": "913ae8bc5ba089d4cea33e6a72e029007e4d3ced06d7e9d86df978d929a34c54",
+          "core": "c2",
+          "interpretation": "結果を人に託して期待する",
+          "gloss": "当てにする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/bank on doing",
+          "fingerprint": "2d78740bcd2472bf6c4f27190451a5bd6e635430efc5de409f3cd5da23852faf",
+          "core": "c2",
+          "interpretation": "確かなこととして期待を置く",
+          "gloss": "当てにする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/break the bank",
+          "fingerprint": "2d327f5598b48f6e990081e269fc11834533b7b39322bcb6c399a1da67be991d",
+          "core": "c2",
+          "interpretation": "蓄えを使い切るほどの出費をする",
+          "gloss": "大金がかかる",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:447",
+      "headword": "fast",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/fast",
+        "https://www.merriam-webster.com/dictionary/fast"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "勢いよく進む",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 fæste",
+                "meaning": "しっかりと・力強く"
+              }
+            ],
+            "meaning": "しっかりと・力強く"
+          },
+          "bridge": "力強い動きから速さへ広がったとされる。"
+        },
+        {
+          "id": "c2",
+          "image": "固く動かない",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 fæst",
+                "meaning": "固く固定された"
+              }
+            ],
+            "meaning": "固く固定された"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c3",
+          "image": "食を慎む",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 fæstan",
+                "meaning": "戒めを守る・断食する"
+              }
+            ],
+            "meaning": "戒めを守る・断食する"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a(1)/1",
+          "fingerprint": "3158d04da9497a6a3ddcaecaef12acda0fef2880b400764c47f0138e20905d09",
+          "core": "c1",
+          "interpretation": "同じ時間に長い距離を進む",
+          "gloss": "速い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1a(2)/1",
+          "fingerprint": "e0aaff50fa5ab77ce72e6d7199561dfd61d5d84a779f79f7213389a3089fbfc6",
+          "core": "c1",
+          "interpretation": "移動にかかる時間が短い",
+          "gloss": "短時間の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1a(3)/1",
+          "fingerprint": "884c45ebaa6dfe8d58fa2b3072bd8640f7c5402b444fca9256edf23b29811659",
+          "core": "c1",
+          "interpretation": "投げる球に勢いがある",
+          "gloss": "速球を投げる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1a(4)/1",
+          "fingerprint": "d41f7e437bae3cb0e62c24ea33b5d814328e27c698409c93777ca9e289f91428",
+          "core": "c1",
+          "interpretation": "仕事を短い時間で終える",
+          "gloss": "手早い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1a(5)/1",
+          "fingerprint": "4d4df2cd590d6e1494ee51b9e910e1e85c0a423d091dd5fa46d40fe653cee52b",
+          "core": "c1",
+          "interpretation": "考えがすばやく次へ進む",
+          "gloss": "頭の回転が速い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1a(5).especially/1",
+          "fingerprint": "a6bc416e14900b787906782d64e25251825e2e5feed26450488fb92d5c20c396",
+          "core": "c1",
+          "interpretation": "身につくまでの時間が短い",
+          "gloss": "覚えが早い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "92037cfde8898574a5cc985c4b49c8be4956957558593645054527a7616a5128",
+          "core": "c1",
+          "interpretation": "球の勢いを落としにくい",
+          "gloss": "球足の速い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1c(1)/1",
+          "fingerprint": "fa5c518343b2759d657660cf68b4002ba156eab47d275379fc85662f5ad30744",
+          "core": "c1",
+          "interpretation": "針が正しい時刻より先にある",
+          "gloss": "進んでいる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1c(2)/1",
+          "fingerprint": "fe7bc4a66fe978c53bf9bb0b96ae2ee4127120c35c727d53e5d8343dadff614d",
+          "core": "c1",
+          "interpretation": "時計を通常より先へずらした",
+          "gloss": "夏時間の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1d/1",
+          "fingerprint": "b075227b8bff32cbd8b0f540707205c3ee103b06ef67de4f931ddb8edc15add6",
+          "core": "c1",
+          "interpretation": "短い露光でも光を多く取り込める",
+          "gloss": "明るい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1e/1",
+          "fingerprint": "60e266316b2bfa7edb047256296eb689868458049cad6a8103343f36b25256b2",
+          "core": "c1",
+          "interpretation": "時間をかけずに利益を得る",
+          "gloss": "手っ取り早い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a/1",
+          "fingerprint": "d7dec217cd96a9d60c14cbe032802c4cc8190f524836e081c4d29fbd36ff62f4",
+          "core": "c2",
+          "interpretation": "土台にしっかり固定されている",
+          "gloss": "ぐらつかない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2b/1",
+          "fingerprint": "1cb7492b9563668f8c726e13ff840e75c6bc9d15a42c09503638aa185bb28b91",
+          "core": "c2",
+          "interpretation": "外から力を受けても開かない",
+          "gloss": "固く閉まった",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2c/1",
+          "fingerprint": "4ba0a1124548532638a998af6bd25ab56274c9ae88d9ebea736aba954642d072",
+          "core": "c2",
+          "interpretation": "表面に密着して離れない",
+          "gloss": "ぴったり付いた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2d/1",
+          "fingerprint": "8170ecb3c70a9cc94873dc5de0a6d9b8d9ee6fc97e1f758c938bc57f3975435b",
+          "core": "c2",
+          "interpretation": "はまり込んで動かせない",
+          "gloss": "抜けない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2e/1",
+          "fingerprint": "49d42be4577588af6c332e56cb13068c248257d611a0bde71e213a969e70b90b",
+          "core": "c2",
+          "interpretation": "動かない状態にしておく",
+          "gloss": "固定する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3/1",
+          "fingerprint": "41e861606d26de3aa75e30566c9f5108032f78031832f0501e0bc1866505334a",
+          "core": "c2",
+          "interpretation": "結びつきが揺らがない",
+          "gloss": "固い友情で結ばれた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4a/1",
+          "fingerprint": "04b81333c0ddeb52c6df0755da0f72b82126d3f04a943509432cf203288ed73c",
+          "core": "c2",
+          "interpretation": "動かないよう岸につないだ",
+          "gloss": "係留された",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4b/1",
+          "fingerprint": "e3b4743d2f6d4ee14015b1a77ca7b9b679516903bdbf9d148a11cdad46cdbbe7",
+          "core": "c2",
+          "interpretation": "しっかり握って離さない",
+          "gloss": "固い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5b/1",
+          "fingerprint": "03755c5db89f6e8067e5c44dac873d39120212bb8fa4fd89aa956f77e1a73080",
+          "core": "c2",
+          "interpretation": "少しのことでは目が覚めない",
+          "gloss": "深い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/6/1",
+          "fingerprint": "57986ca7367915f449cfa822b0a393699c7683d8c941c6c3bf3aa92eceb46b12",
+          "core": "c2",
+          "interpretation": "洗っても色が動かず残る",
+          "gloss": "色落ちしない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/7a/1",
+          "fingerprint": "11bd308fb957f9581359f7fa4a5c97f8f35ecc5f037a0554e550b96eceaa7fdf",
+          "core": "c1",
+          "interpretation": "刺激を追い求めて暮らす",
+          "gloss": "派手な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/7b/1",
+          "fingerprint": "0203904bc9a2043eb3f67833909a6d5890b5deb45551332078e95873d9956b74",
+          "core": "c1",
+          "interpretation": "当時の規範に反すると決めつける語",
+          "gloss": "ふしだらな",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/8/1",
+          "fingerprint": "4eedf1b4ffb021997e8ebdf813c4f2d5aa3f6881adbce6129d1e4f037c2e4fb5",
+          "core": "c2",
+          "interpretation": "日光を浴びても色が変わりにくい",
+          "gloss": "日光で色あせない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/1/1",
+          "fingerprint": "f816c63f6f4463258134c39777107faa6d789dc7f5509e3b6a0c44eaa239882c",
+          "core": "c2",
+          "interpretation": "力を緩めず握り続ける",
+          "gloss": "しっかりと",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/2/1",
+          "fingerprint": "649a21aa77f7e81ab9e3b9037f8b58200e6530cb2d94781e17383115bdf33461",
+          "core": "c2",
+          "interpretation": "眠りが深く揺るがない",
+          "gloss": "ぐっすり",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/3a/1",
+          "fingerprint": "d201bd65284bad12f34b3a1c370e21a093e1ff32bdc46b0c2a4e2ff6cd412bde",
+          "core": "c1",
+          "interpretation": "進む速さの程度を尋ねる",
+          "gloss": "どれくらい速く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/3b/1",
+          "fingerprint": "0336a7897b7bb80051c1eea7676606ed541f4013a10fbf57287b0288c8d26ca0",
+          "core": "c1",
+          "interpretation": "間を置かず続けざまに来る",
+          "gloss": "次々と",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/4/1",
+          "fingerprint": "bc5a430c25450ca529b666b7ef4eeddfe4b78255432b9a4742ecd819b67787de",
+          "core": "c1",
+          "interpretation": "勢い任せに享楽を追う",
+          "gloss": "派手に暮らす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/5/1",
+          "fingerprint": "e57e5e697d5da7b3d3f5b8c4e0f5f13e6e0ee1b2b48554c0b9d51b9096c1c195",
+          "core": "c1",
+          "interpretation": "正しい時刻より先へ進む",
+          "gloss": "進む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vi/1/1",
+          "fingerprint": "5ae3c9fbdefa6ee7007902106bd50dade5fbf2308adf2a62a2aac481e9c6ff07",
+          "core": "c3",
+          "interpretation": "信仰上の戒めとして食を断つ",
+          "gloss": "断食する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vi/2/1",
+          "fingerprint": "05bdf08dfa2c8662e965f9ad9b09ad913982a49d94ef5697b14c84a8d75adc62",
+          "core": "c3",
+          "interpretation": "食べる物を決めて節制する",
+          "gloss": "食を慎む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/1/1",
+          "fingerprint": "40b5b68c93f1434052811d9c2bba5240d8fee70bc8d5a4377e35c1cf45090d31",
+          "core": "c3",
+          "interpretation": "食事を控えて守る行事",
+          "gloss": "断食",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/2/1",
+          "fingerprint": "ff9597aeee9c4d68bd689c89ee782b1bfcfe8ce338ed147d6f9838a58a945130",
+          "core": "c3",
+          "interpretation": "食を慎む定められた期間",
+          "gloss": "断食期間",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as fast as",
+          "fingerprint": "0c853d6f79de94961531cc1e2708835afb2e65c84810311e56724f46469732be",
+          "core": "c1",
+          "interpretation": "出せる速さの限りを尽くす",
+          "gloss": "できるだけ速く",
+          "status": "verified"
+        },
+        {
+          "key": "extra/fast approaching",
+          "fingerprint": "c2785aa13db57874a272789d1aa03974979395b48551d648ed91a169cee9ed4c",
+          "core": "c1",
+          "interpretation": "間に残る時間が急速に縮まる",
+          "gloss": "急速に",
+          "status": "verified"
+        },
+        {
+          "key": "extra/stand fast",
+          "fingerprint": "bc791b5f0f92a8f829837c0dab8058836315de1d6a2c174121a6bc913f511822",
+          "core": "c2",
+          "interpretation": "押されても立場を動かさない",
+          "gloss": "譲らない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/hard and fast",
+          "fingerprint": "7d3b9c071025da1dae6ec542411d49d95b512f54dc029ef3cf5db1af141d37b4",
+          "core": "c2",
+          "interpretation": "事情で変わらないほど厳格な",
+          "gloss": "絶対的な",
+          "status": "verified"
+        },
+        {
+          "key": "extra/fast food",
+          "fingerprint": "9605eb02f39eba50671bb95fd5d0ca59890aba30d8c2813d7fa2b797a2fde630",
+          "core": "c1",
+          "interpretation": "注文後すぐに食べられる",
+          "gloss": "手早く出せる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/play fast and loose with",
+          "fingerprint": "3ac661d4aec85c4aa9ff45dee0d8da0692b21c05f187a1c899a66c1509e4846b",
+          "core": "c1",
+          "interpretation": "都合よく扱い一貫性を欠く慣用句",
+          "gloss": "勝手に扱う",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,620 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:726",
+      "headword": "solar",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/solar",
+        "https://www.merriam-webster.com/dictionary/solar"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "太陽をもとにする",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 sol",
+                "meaning": "太陽"
+              },
+              {
+                "form": "-aris",
+                "meaning": "〜の"
+              }
+            ],
+            "meaning": "太陽の"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1/1",
+          "fingerprint": "7456bfbd58034176950e507c85f1805d13af4ef9709a38c7237b064aeca4f067",
+          "core": "c1",
+          "interpretation": "月が太陽を覆い隠す現象",
+          "gloss": "日食の（solar eclipse で日食）",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "c45ecd0653ee74ad806d4ab1420251db03f5dd8619d25153a42a127aad3638f4",
+          "core": "c1",
+          "interpretation": "太陽の見かけの動きで測る一年",
+          "gloss": "太陽年の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2.also/1",
+          "fingerprint": "82f0c3d307c565f08c96929dac29a8971920547898cd0feec89fb6a85dc4503c",
+          "core": "c1",
+          "interpretation": "太陽が南中または北中する時",
+          "gloss": "太陽の位置で決まる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3a/1",
+          "fingerprint": "a4028e582832ff45b5346b82a525b530448eb787eeffce96664848e2240c77d5",
+          "core": "c1",
+          "interpretation": "太陽の光を電力に変えて動く",
+          "gloss": "太陽電池式の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3b/1",
+          "fingerprint": "0fa1fc13283c8896f9100cf36fc83a12ae5ca330b492f8719848fd9a9adf84e6",
+          "core": "c1",
+          "interpretation": "太陽からの熱で水を温める",
+          "gloss": "太陽熱を使う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3b.also/1",
+          "fingerprint": "beea15588b28d2f63da5c8bfdb54a71ed6e5c8b1c3fc7f2441e2e12326924a5b",
+          "core": "c1",
+          "interpretation": "日差しを建物の造りで生かす",
+          "gloss": "太陽エネルギーを活用する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/the solar system",
+          "fingerprint": "f4f5e27cf760755f3d97f2a0d11c538eb02bfff7e2b6c8710bd16e85cc77a018",
+          "core": "c1",
+          "interpretation": "太陽を中心に巡る天体の集まり",
+          "gloss": "太陽系の（solar system で太陽系）",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:727",
+      "headword": "species",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/species",
+        "https://www.merriam-webster.com/dictionary/species"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "共通の特徴で見分ける一群",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 specere",
+                "meaning": "見る"
+              }
+            ],
+            "meaning": "目に映る姿から種類へ（species）"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "0bb584e6f4ddbdc42047b6e206a81f49b5a11f53fa64ee101f9de9babc1185fd",
+          "core": "c1",
+          "interpretation": "特徴が重なるので同類と見る",
+          "gloss": "一種",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "a60949dd93e60bf06adfaded87a179856d7cf9ea3c6a87afb21da0735e666698",
+          "core": "c1",
+          "interpretation": "大きな分類を特徴で分けた一群",
+          "gloss": "下位区分",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c/1",
+          "fingerprint": "b00a125d7925ef2376385516c29f6b662f55dc0f29380027b37640f3b206be13",
+          "core": "c1",
+          "interpretation": "人間を一つの生物種として見る",
+          "gloss": "人類",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1d(1)/1",
+          "fingerprint": "0a09a337144e09b7643aa608d1e1519d31c15762162f30c900230f0d92453d1b",
+          "core": "c1",
+          "interpretation": "同じ属の中でさらに分かれる群れ",
+          "gloss": "種",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1d(2)/1",
+          "fingerprint": "e73c1cc3d771f9df01220f1a7d54ef196cc42ffe583e2c91be7cb9812c1b98c4",
+          "core": "c1",
+          "interpretation": "共通の特徴で区別する生物の単位",
+          "gloss": "種類（種）",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1e/1",
+          "fingerprint": "532b43402b4bd8abedde539e6f2abece9e9c71fba735b4b9b04e2c02f0423e56",
+          "core": "c1",
+          "interpretation": "構造などの違いで分けた粒子の集団",
+          "gloss": "化学種",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/—/1",
+          "fingerprint": "6e6f6442b6386aae6dc440f0237a03cd14851321de0e83f03ac67cc0121bf667",
+          "core": "c1",
+          "interpretation": "交配品種と区別した野生の種",
+          "gloss": "原種の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/endangered species",
+          "fingerprint": "47749e10f9f1f0fc5326ab6f52c410c0f98704fbdd2957e3f15e665a1688c9f2",
+          "core": "c1",
+          "interpretation": "種全体の存続が危うい",
+          "gloss": "絶滅危惧種",
+          "status": "verified"
+        },
+        {
+          "key": "extra/invasive species",
+          "fingerprint": "9d7fbb0a2f022ab2d2ada6b5efbe046c2641ad342aeb71737fad606c70ac93de",
+          "core": "c1",
+          "interpretation": "外から来て在来の種を圧迫する",
+          "gloss": "侵略的外来種",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:728",
+      "headword": "pesticide",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/pesticide",
+        "https://www.merriam-webster.com/dictionary/pesticide"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "害を及ぼす生物を駆除する薬剤",
+          "origin": {
+            "parts": [
+              {
+                "form": "pest",
+                "meaning": "有害な生物"
+              },
+              {
+                "form": "-cide",
+                "meaning": "殺すもの"
+              }
+            ],
+            "meaning": "有害生物を退治するもの"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/—/1",
+          "fingerprint": "6d3f029303195e6b7435e3d1d9c7ca486059e10cc6d3a25d7fab671eecbb282d",
+          "core": "c1",
+          "interpretation": "作物を害する生物を抑える薬",
+          "gloss": "農薬",
+          "status": "verified"
+        },
+        {
+          "key": "extra/pesticide residues",
+          "fingerprint": "6dab6e0dd6273979ced118d849ea421cd668d4c5ffb178577d76d6f90cf7d8c5",
+          "core": "c1",
+          "interpretation": "作物を守る薬が残った分",
+          "gloss": "農薬",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:729",
+      "headword": "extinct",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/extinct",
+        "https://www.merriam-webster.com/dictionary/extinct"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "火が消えるように途絶えた",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 extinctus",
+                "meaning": "消された、消えた"
+              }
+            ],
+            "meaning": "火が消えた"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "acaba7a0cd5f6788204f3e6fbd79b7fcb0e70dd03ab6c3dca9af3ec6c24c1c76",
+          "core": "c1",
+          "interpretation": "燃えていた火が消え切った",
+          "gloss": "消えた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "4207ccde976b97ae00284e1b64cc0186a4fbffe7bff2934a6ca31280c105ad72",
+          "core": "c1",
+          "interpretation": "火山が噴火する力を失った",
+          "gloss": "活動を終えた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "453541a69a951a4723a5dcfe55803c88257bf2b742fa56302cb29bb8e9514356",
+          "core": "c1",
+          "interpretation": "生き残る個体がいなくなった",
+          "gloss": "絶滅した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3a/1",
+          "fingerprint": "5b3bc5c5ed2189365c4374c9463cc8e7d7f14fb057b8fc73be6a2768ac6df8cf",
+          "core": "c1",
+          "interpretation": "仕事を担う人がいなくなった",
+          "gloss": "消滅した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3b/1",
+          "fingerprint": "03cef97dd27d2c7a048578c7913f165670f7b051d36ad10d09c4c613f4afc76e",
+          "core": "c1",
+          "interpretation": "継ぐ人がなく爵位が途絶えた",
+          "gloss": "断絶した",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in the wild",
+          "fingerprint": "17e1cfd72f4df1929901075f1edbaf0ce536d0fc5f67016902b6933bed7f19f2",
+          "core": "c1",
+          "interpretation": "自然界に限ると生き残りがいない",
+          "gloss": "野生では絶滅した",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:730",
+      "headword": "feed",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/feed",
+        "https://www.merriam-webster.com/dictionary/feed"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "必要なものを送り込む",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 fedan",
+                "meaning": "食べ物を与える、養う"
+              }
+            ],
+            "meaning": "食べ物を与えて支える"
+          },
+          "bridge": "受け手が主語なら自ら取り込む。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "6cd48a685a7c0447c9f492f874bf8a1f2f9b23076d1896a3010d8e29766e342e",
+          "core": "c1",
+          "interpretation": "動物に食べ物を与える",
+          "gloss": "餌をやる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "166d5a397a6e7b664af8faca6fe0fdd1737823e4b2c7041ef530e42b8ec81ab9",
+          "core": "c1",
+          "interpretation": "食べる物を動物の口に届ける",
+          "gloss": "食べさせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "e054f4ed76a790ba8000dd8ebdecd6b4826b16d525f5826d79f810b9fe04a3d3",
+          "core": "c1",
+          "interpretation": "川が湖に水を供給し続ける",
+          "gloss": "水を注ぎ込む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "c345d41b3d7ae56b0ff8fc8bc737a601379faa3c0ec0df885761237e911463a6",
+          "core": "c1",
+          "interpretation": "紙を機械の中へ送り込む",
+          "gloss": "差し込む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2c(1)/1",
+          "fingerprint": "4af6f4fa9e991c2e137d5bdbafd9b2d988b270ef1165a9c6fe732e25855b241a",
+          "core": "c1",
+          "interpretation": "硬貨を一枚ずつ機械に入れる",
+          "gloss": "次々に投入する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2c(2)/1",
+          "fingerprint": "236ecd2e997fa49ae1e42ce2b0b8dcf0c4c6ff978001c21759137d51211d02be",
+          "core": "c1",
+          "interpretation": "時間を延ばす料金を機械に足す",
+          "gloss": "追加料金を入れる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "244357ba5ddb3e50fe779236e05bfb61511f82d25a42ca3b1745438e220d628a",
+          "core": "c1",
+          "interpretation": "村全体の食べ物を供給する",
+          "gloss": "食料を賄う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4a/1",
+          "fingerprint": "840bb27e3442b6089b7b297bf0824bbe6c14ccffe147ca52a92c3d50e71c5526",
+          "core": "c1",
+          "interpretation": "経験を好奇心の栄養にする",
+          "gloss": "育む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4b/1",
+          "fingerprint": "9b3da83491a5758a2ef8057fdde8dcd005f07fffd982874d98167d78bfc1edaa",
+          "core": "c1",
+          "interpretation": "沈黙が噂の勢いを強める",
+          "gloss": "あおる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5a(1)/1",
+          "fingerprint": "6aaa4949ec06f926580deb13ab71a57b0f174057cc9b6e581984d4ecb4a690d4",
+          "core": "c1",
+          "interpretation": "電気を送電網へ流し込む",
+          "gloss": "供給する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5a(2)/1",
+          "fingerprint": "dbd9b61c76cfcb1308f638ea71234c5884c2758bf57c953d261bb3dcea30cf1c",
+          "core": "c1",
+          "interpretation": "車の流れを本道へ送り出す",
+          "gloss": "流し入れる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5b(1)/1",
+          "fingerprint": "d60e8d0e813ef6cc6187339dc0f833ac4831dbd30f93c2999cfe53ec08981a1f",
+          "core": "c1",
+          "interpretation": "信号が機器の中へ送られる",
+          "gloss": "入力される",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5b(2)/1",
+          "fingerprint": "55b75030f3aefe956bb96c44d44a22d9a29c61ae9747dde97fa8fcd4803d8a92",
+          "core": "c1",
+          "interpretation": "映像をその場から放送局へ送る",
+          "gloss": "生中継で送る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6/1",
+          "fingerprint": "7850fd6dddc743acbe592c2e16a4f5f4514011bcf7cbf5270edcc41ef2e18813",
+          "core": "c1",
+          "interpretation": "次のせりふを引き出す一言を渡す",
+          "gloss": "きっかけのせりふを振る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/7/1",
+          "fingerprint": "007ecba534fa92a9b105bf1f316a1014d4ff1fdc66f76437824ea45986bb9eb9",
+          "core": "c1",
+          "interpretation": "得点しやすい所へ球を送る",
+          "gloss": "パスを出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1a/1",
+          "fingerprint": "e8dbcbf965908c71d6c995a354736b0ae02776fa3e2a4a73fcfa9f5410b44890",
+          "core": "c1",
+          "interpretation": "赤ちゃんが栄養を取り込む",
+          "gloss": "乳を飲む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1b/1",
+          "fingerprint": "4a63ab70f7c8eecfa9edf93a058eee339c079d4002de6f688d84e36ca836e43f",
+          "core": "c1",
+          "interpretation": "onの後に栄養源を置く",
+          "gloss": "常食とする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "4d245a98fbfb8f0fc3bd10094c6769f4ab9a8ea86b552ddb62d00b797f9c8080",
+          "core": "c1",
+          "interpretation": "支えを栄養にして自信が育つ",
+          "gloss": "支えにして育つ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3a/1",
+          "fingerprint": "e3856497a2927c39d10aef09a38ccda657b5d82a873afd46bc073e6a6a90cc43",
+          "core": "c1",
+          "interpretation": "道が人や車を広場へ導く",
+          "gloss": "通じる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3b/1",
+          "fingerprint": "90fc455b180ab78afa20eb64cbf916fa922deee39caa9677f925ba7bc84818ca",
+          "core": "c1",
+          "interpretation": "紙が機械の奥へ進まない",
+          "gloss": "送り込まれる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1a/1",
+          "fingerprint": "6e3d63e4f7d31c817d24a722d9373cd744ccac09c2ad154b6bd85ddba16cc2e3",
+          "core": "c1",
+          "interpretation": "赤ちゃんに一度乳を与えること",
+          "gloss": "一回の授乳",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b/1",
+          "fingerprint": "c14537ab7af5c0f882181b83fca5f9fcb9dba5fa6a7f21673caaf55845ccef4e",
+          "core": "c1",
+          "interpretation": "空腹を十分に満たす一食",
+          "gloss": "たっぷりの食事",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2a/1",
+          "fingerprint": "3a7597d95863a1ccde595bbccd83d3d2fa5419f31818549fbc8ee96c7acb1141",
+          "core": "c1",
+          "interpretation": "家畜に与えて育てる食べ物",
+          "gloss": "飼料",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2b/1",
+          "fingerprint": "1d1ac9b368e151b1600eadc97e4563e0a59a1b8e6ab7e863392bfc229d77f2d2",
+          "core": "c1",
+          "interpretation": "動物に一度に与える量",
+          "gloss": "一回分の餌",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3a/1",
+          "fingerprint": "b75a0296f1ac11996246b9c77506f3378d9c312b6bb0afa9d5e11d153797858e",
+          "core": "c1",
+          "interpretation": "炉を動かすためにくべるもの",
+          "gloss": "燃料",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3b/1",
+          "fingerprint": "cdac5fde3f2f741ed12cb739dc441f4144af322f02b81522c6563ba0fad2df58",
+          "core": "c1",
+          "interpretation": "紙を機械に差し入れる仕組み",
+          "gloss": "給紙装置",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3c/1",
+          "fingerprint": "b523f801718eef1737e4778d23337197d4a9627ed3d5670962ede9cc41acc754",
+          "core": "c1",
+          "interpretation": "機械の中で紙を進める動き",
+          "gloss": "紙送り",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3d/1",
+          "fingerprint": "8c8eef465dcb46c215e04c430a777fa64474fed95c8965055b66ea81371f54b7",
+          "core": "c1",
+          "interpretation": "映像を絶えず送り届けること",
+          "gloss": "送信",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3d.also/1",
+          "fingerprint": "547b132b4d1a5049093ea9bb27a95934da5f2d8f28b520e30e56a84483ab382e",
+          "core": "c1",
+          "interpretation": "送り続けられる映像データ",
+          "gloss": "映像信号",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3e/1",
+          "fingerprint": "d4ab4ea68d96228984f2f96b8f1a1b88e6c3580f595f3f225187e6f533339100",
+          "core": "c1",
+          "interpretation": "更新のたびに届くニュース",
+          "gloss": "ニュース配信",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3e.also/1",
+          "fingerprint": "7e7ff85cb40e4f14180e1ab00d7015044f4843ab2026d587fd2bd4b5b51ebd8e",
+          "core": "c1",
+          "interpretation": "次々に届く投稿の流れ",
+          "gloss": "投稿一覧",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4/1",
+          "fingerprint": "4b4ed70ee02cab1d1084172c14ddd290ca7fc08203bfe3100ade9c405bf67563",
+          "core": "c1",
+          "interpretation": "得点につながる仲間への配球",
+          "gloss": "パス",
+          "status": "verified"
+        },
+        {
+          "key": "extra/feed someone something",
+          "fingerprint": "aa4c90756c94f1415039f633f4882dc2161c3cbb9dd645c2978d95eb8d8e11fe",
+          "core": "c1",
+          "interpretation": "食べ手に温かい料理を出す",
+          "gloss": "食べさせる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/feed off each other",
+          "fingerprint": "ffa7615bf7cf8944cbd3e73b2480488ab4ec50cac37df3e3677d2043939b04c2",
+          "core": "c1",
+          "interpretation": "互いの熱気を演奏の力にする",
+          "gloss": "刺激を受け合う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/feed back into",
+          "fingerprint": "40c3976af943942be56b769b1f3f0cd02cc6edc340a4d7032932253200575050",
+          "core": "c1",
+          "interpretation": "backで成果が設計に戻る",
+          "gloss": "還元される",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

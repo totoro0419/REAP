@@ -1,0 +1,650 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:1791",
+      "headword": "grave",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/grave",
+        "https://www.treccani.it/vocabolario/grave/",
+        "https://www.merriam-webster.com/dictionary/grave"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "土に葬る場所",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 græf",
+                "meaning": "墓、穴"
+              }
+            ],
+            "meaning": "地面に掘った穴"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "ずしりと重い",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 gravis",
+                "meaning": "重い"
+              }
+            ],
+            "meaning": "重い、重大な"
+          },
+          "bridge": "問題なら軽視できず、声や表情なら軽やかさがない。"
+        },
+        {
+          "id": "c3",
+          "image": "深く彫り込む",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 grafan",
+                "meaning": "掘る、彫る"
+              }
+            ],
+            "meaning": "掘る、刻む"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "bb790e44e7719c5f3342b6d83a6438e38e05e4958686c02d92f72cf502e2cfc3",
+          "core": "c1",
+          "interpretation": "遺体を納めるため地面を掘る",
+          "gloss": "墓穴",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1.broadly/1",
+          "fingerprint": "52756a402f3b9b841a1dc4f63374840379dabc255370d1c69e10de91f12b36e1",
+          "core": "c1",
+          "interpretation": "亡くなった人を葬った所",
+          "gloss": "墓",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "42e5be9daf2a95cc20c65c8c031d7dd368443d1b70e2a7e6e80f83b7d982fc74",
+          "core": "c1",
+          "interpretation": "墓に入るまで信念を持ち続ける",
+          "gloss": "死ぬまで",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "ee6ce02ceb8127d1720f9b3759b19e77424233e0fc5e3ff56b2d83999c84e2a5",
+          "core": "c1",
+          "interpretation": "墓の向こうを死後の世界に見立てる",
+          "gloss": "あの世から",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1a/1",
+          "fingerprint": "6e0ca3a8f5e30381587dc3a4e1c94a9b448dacfe86522a700f27278398a1a227",
+          "core": "c2",
+          "interpretation": "軽く扱えない影響を含む",
+          "gloss": "重大な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1b/1",
+          "fingerprint": "70ce0898363f9a908a56e3f2274b6fad5fd892c0561863394c9864d35f544787",
+          "core": "c2",
+          "interpretation": "結果の重さが取り返しを難しくする",
+          "gloss": "深刻な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1c/1",
+          "fingerprint": "568c33d92e80c93536700e6fd3f7076dfe846455c5d1a88ed456f40dc426f324",
+          "core": "c2",
+          "interpretation": "判断を揺るがすほど疑いが強い",
+          "gloss": "大きな",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/2/1",
+          "fingerprint": "e9bb814739b6782dab70051eb3473ca3666496536b02b214aefbdb0baac11492",
+          "core": "c2",
+          "interpretation": "事の重さが顔に出る",
+          "gloss": "真剣な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/3a/1",
+          "fingerprint": "7dcec9d24c7ae40881f2ed25bc8c474876b95e3930562228edde4d14e7b453b7",
+          "core": "c2",
+          "interpretation": "重アクセントを示す右下がりの記号",
+          "gloss": "グレーブアクセント",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/3b/1",
+          "fingerprint": "08cf8dc08e5b483c9a4dd25445fd86cdebb7b8993e3b9eb4eb102490dc3cdfea",
+          "core": "c2",
+          "interpretation": "重アクセント記号を伴う文字",
+          "gloss": "è",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/4/1",
+          "fingerprint": "7a356ed093276914bb27fe41aff12373b82d8679569a52141e32642266a3b193",
+          "core": "c2",
+          "interpretation": "軽やかさのない低い響きの",
+          "gloss": "重々しい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/5/1",
+          "fingerprint": "cab8335799c67825229c380c116222291a7e38ad1ad3af14a466cd749f0e4dae",
+          "core": "c2",
+          "interpretation": "明るさを抑え重量感のある",
+          "gloss": "沈んだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/—/1",
+          "fingerprint": "58a17d8e28e94b63fd82b9ded5ac081a11f0c222fbc14725c871852d9b9a3fef",
+          "core": "c2",
+          "interpretation": "母音の上の右下がりの符号",
+          "gloss": "重アクセント記号",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adverb or adjective/—/1",
+          "fingerprint": "59eaae881f1e97dafeca0f2d9425baddb4b067c15e2608f25121a7bdf8e5dced",
+          "core": "c2",
+          "interpretation": "音楽で重々しくゆっくりと",
+          "gloss": "荘重に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/vt/1a/1",
+          "fingerprint": "101c31ce671f600bb9c0daca201dd941da9d25020e27325c8095c2e1f6d8f253",
+          "core": "c3",
+          "interpretation": "硬い表面に文字を彫り残す",
+          "gloss": "刻む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/vt/1b/1",
+          "fingerprint": "40735af3e98c9ab5a441af09fe9ac63dcef5250e91e4be5a39eee3fc6a97dfa8",
+          "core": "c3",
+          "interpretation": "素材を削って形を浮かび上がらせる",
+          "gloss": "彫り出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/vt/2/1",
+          "fingerprint": "f8db7920ee7439ed07066bfdc0f10a6eaa40b859c28a5efe1cae1f1ab2be4b87",
+          "core": "c3",
+          "interpretation": "彫った跡のように心に残る",
+          "gloss": "刻み込まれる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/turn in one's grave",
+          "fingerprint": "ea621b75ea30b8048c74cdcb844461ace20efc0ec28cc1cc7341ea6f666fa705",
+          "core": "c1",
+          "interpretation": "死者も墓の中で身をよじるほどだ",
+          "gloss": "草葉の陰で嘆く",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1792",
+      "headword": "primary",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/primary",
+        "https://www.merriam-webster.com/dictionary/primary"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "第一に位置する",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 primus",
+                "meaning": "第一の"
+              },
+              {
+                "form": "-arius",
+                "meaning": "～に関する"
+              }
+            ],
+            "meaning": "一番初めの、首位の"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1/1",
+          "fingerprint": "08a5f637fe08ac059da709b0da5416610d8833de4d5768f90adaf36702e171f2",
+          "core": "c1",
+          "interpretation": "生え替わる前の最初の歯",
+          "gloss": "乳歯",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a/1",
+          "fingerprint": "4a5adb2c1cd463ade4a4ed8adc71ac9a261f8b8f2e734dd7c54e7c5642888591",
+          "core": "c1",
+          "interpretation": "優先順位の一番上にある",
+          "gloss": "最優先の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2b/1",
+          "fingerprint": "7587f7af86e1ce2b7b2fe9323689e199fd3806e84c1b710b183bae06c2d310ff",
+          "core": "c1",
+          "interpretation": "他の活動の土台となる",
+          "gloss": "基本的な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2c/1",
+          "fingerprint": "9a72729dea3f21b6ba40fa29ae256c3412f4d69d4ec58e3967419ae6a35bacc5",
+          "core": "c1",
+          "interpretation": "翼の先で飛行を主に担う羽",
+          "gloss": "初列風切羽",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2d/1",
+          "fingerprint": "0186b381e59bc23694aec27e420f35fa97e546a152e253061b9b91d63c0d921c",
+          "core": "c1",
+          "interpretation": "資源を直接得る生産の第一段階",
+          "gloss": "第一次の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2f/1",
+          "fingerprint": "7234fc2ecd25d5e94b7517f36d0d68e68fb8cc4978b3068eeef4f61f31f63423",
+          "core": "c1",
+          "interpretation": "音節のうち最も強い強勢",
+          "gloss": "第一強勢",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3a/1",
+          "fingerprint": "867a15c22d17991f0479fce2ca94221b834d2996a5378df009e1a1855646ec52",
+          "core": "c1",
+          "interpretation": "後の解釈を経ず直接伝える",
+          "gloss": "一次の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3b/1",
+          "fingerprint": "bd755aec22891c99aabf3cd24f289fae1c77f1c30f65970177ca75fdbc462df7",
+          "core": "c1",
+          "interpretation": "他の色を作る土台の色",
+          "gloss": "原色",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3c/1",
+          "fingerprint": "f1500bc7768fdf85fb9266deeb2e2c31485459e1939a8120d2758897b02bd1df",
+          "core": "c1",
+          "interpretation": "最初の段階で施す",
+          "gloss": "一次の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3d/1",
+          "fingerprint": "b54ede07468f7f9e5455dbdc3b5f56238173e60bc9107692c7c5898ec80f7084",
+          "core": "c1",
+          "interpretation": "学校教育の初めの段階を担う",
+          "gloss": "初等の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3e/1",
+          "fingerprint": "13c55691b5052f15dcf88e5329ea848af05b2a574f429027b4ce0313a84d540a",
+          "core": "c1",
+          "interpretation": "本選に先立ち候補を選ぶ",
+          "gloss": "予備選の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3f/1",
+          "fingerprint": "0db49c3b84ed58b5b76f9d61cd1d10fd5925d15df5097e471fc1e25b62ca3901",
+          "core": "c1",
+          "interpretation": "幹から直接分かれる最初の枝",
+          "gloss": "一次枝",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3g/1",
+          "fingerprint": "d82272379f6558b9c05d360c978ce0d914768f3673a093377094b220564251c3",
+          "core": "c1",
+          "interpretation": "再利用ではなく鉱石から直接作る",
+          "gloss": "鉱石から作った",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3h/1",
+          "fingerprint": "2b1904c77fd20dba71293dd195595a5042393cf0c093e285d97ea226687d6fa1",
+          "core": "c1",
+          "interpretation": "立体的に折り畳まれる基礎の並び",
+          "gloss": "一次構造",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5/1",
+          "fingerprint": "14784eb35600153b8adc7d9be9e48a1bd1c1b01a572c3f3f2860ae1da4ae85b3",
+          "core": "c1",
+          "interpretation": "根や茎をまず長く伸ばす成長",
+          "gloss": "一次成長",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/6/1",
+          "fingerprint": "3b9161e07ed7b0723169ad66c98fa20284b6105a8dd1b4f784a2b34f1f29775d",
+          "core": "c1",
+          "interpretation": "食物連鎖の出発点を担う",
+          "gloss": "一次の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/7/1",
+          "fingerprint": "39f2ffe2b9bd205dc49731b0ad7191b4a78f0e802529344c174f622169caa926",
+          "core": "c1",
+          "interpretation": "最初に相談を受ける医療の窓口",
+          "gloss": "かかりつけの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "96933564b3efd8fdd867d649be646525444b31a331d4802815b0b537e7d20c09",
+          "core": "c1",
+          "interpretation": "組み立ての出発点となる要素",
+          "gloss": "基本要素",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "9b1c476ed61b804cd02e4f541fe85ac180b1473e7d3da1c06fa8be6d8d8867ac",
+          "core": "c1",
+          "interpretation": "周回する天体に対する中心の天体",
+          "gloss": "主星",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2.especially/1",
+          "fingerprint": "d9f063f92fedf291e4a37e3b60c239b25a22c5dea7f00301119a79f09c281429",
+          "core": "c1",
+          "interpretation": "対になる星のうち主となる方",
+          "gloss": "主星",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3/1",
+          "fingerprint": "fc1a54717436ca274ed7e473ee900aab25c83547deedc2d83a51a5feb25488f6",
+          "core": "c1",
+          "interpretation": "翼の先端側の主要な羽",
+          "gloss": "初列風切羽",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4a/1",
+          "fingerprint": "bfb89f06fcccd4c6ab55ac58098ac266397267c3311c61dce308c5b6a88cb4b9",
+          "core": "c1",
+          "interpretation": "混ぜ合わせる色の出発点",
+          "gloss": "三原色",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/5a/1",
+          "fingerprint": "690d68d53f0beaff47c449a7be1fe52609359b93d712af99fbe0967707d447cd",
+          "core": "c1",
+          "interpretation": "本選の前に党内で代表を選ぶ場",
+          "gloss": "党員集会",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/5b/1",
+          "fingerprint": "88bea9f4472d6e1d3512b4a4664bca0fd7dad0c009f8da52ca3271f1773992cc",
+          "core": "c1",
+          "interpretation": "本選に送り出す人を決める選挙",
+          "gloss": "予備選",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/6/1",
+          "fingerprint": "e7e73018c593b78276dd3df55df946527cc259d961f6822e0fc5999e40263a01",
+          "core": "c1",
+          "interpretation": "電源から最初に電力を受ける側",
+          "gloss": "一次コイル",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/—/1",
+          "fingerprint": "32d9b76c30ab56ba4702f10ec908ee3335ed4403a47850a9d55684230c1f666d",
+          "core": "c1",
+          "interpretation": "本選の前に党内で対抗馬を立てられる",
+          "gloss": "予備選で挑まれる",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1793",
+      "headword": "vital",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/vital",
+        "https://www.merriam-webster.com/dictionary/vital"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "命を支える",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 vita",
+                "meaning": "生命"
+              },
+              {
+                "form": "-al",
+                "meaning": "～に関する"
+              }
+            ],
+            "meaning": "生命に関わる"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "c81b5271fcd8531998a2ddb19830c9a930766a0fca901596754853b682abf983",
+          "core": "c1",
+          "interpretation": "解決を左右するほど欠かせない",
+          "gloss": "重要な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b(1)/1",
+          "fingerprint": "cad2850118f0ea35f87a8a2a3e314df89fa62deace1cc9488e472a856b8b041f",
+          "core": "c1",
+          "interpretation": "弱った体に生きる力を与える",
+          "gloss": "活力を与える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b(2)/1",
+          "fingerprint": "95f5cf9d0ba9b3a3811efefdea4106b256f2102ad4f7906823b3218552823feb",
+          "core": "c1",
+          "interpretation": "生命を脅かすほど深い",
+          "gloss": "致命的な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a/1",
+          "fingerprint": "827fb293e664aa68f7dd3dd7d4d86f461790bebe6a7bdbe94b1a043492a61d15",
+          "core": "c1",
+          "interpretation": "生存に欠かせない働きを担う",
+          "gloss": "生命維持に必要な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2b/1",
+          "fingerprint": "4b98536f2a1b6da6f6051c47ed46605017757bc52edddeeaa19bae94458e15a0",
+          "core": "c1",
+          "interpretation": "生命活動が外に現れる指標",
+          "gloss": "バイタルサイン",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3/1",
+          "fingerprint": "4b29db43b954e020fbc3be79700e69a3d4522de091b0ac1577337f6ee633b0fa",
+          "core": "c1",
+          "interpretation": "生きる力があふれている",
+          "gloss": "生き生きとした",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4/1",
+          "fingerprint": "a15792dd14404af8ec41efd424ec3c81671c9cb948409206a1e6256ff7c6f134",
+          "core": "c1",
+          "interpretation": "生物の営みそのものに関わる",
+          "gloss": "生命活動の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5/1",
+          "fingerprint": "1dd6b1b5a2454f3898e4290effc0c46a24b31150579d02bd6dda1c17bd27c1aa",
+          "core": "c1",
+          "interpretation": "人の生と死の動きを記した",
+          "gloss": "人口動態の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be vital to",
+          "fingerprint": "ae887272cb0f783f635cfc8056d4308e0f3a2390574e147be6b3ec8849fe98c2",
+          "core": "c1",
+          "interpretation": "なくては全体が機能しない",
+          "gloss": "不可欠な",
+          "status": "verified"
+        },
+        {
+          "key": "extra/it is vital that",
+          "fingerprint": "a60470ecebea87ffce80e0836240175d57dbeeed19bf0575af525b6a2df7693d",
+          "core": "c1",
+          "interpretation": "成否を左右するほど大切だ",
+          "gloss": "極めて重要だ",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1794",
+      "headword": "integral",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/integral",
+        "https://www.merriam-webster.com/dictionary/integral"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "欠けずに一つをなす",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 integer",
+                "meaning": "欠けていない"
+              },
+              {
+                "form": "-al",
+                "meaning": "～に関する"
+              }
+            ],
+            "meaning": "全体を成す"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "289d851a23415f53ef3e3c9417cecd0d38af4e49839c2e5a56759aac833dfcfe",
+          "core": "c1",
+          "interpretation": "取り除けば全体が成り立たない",
+          "gloss": "欠かせない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b(1)/1",
+          "fingerprint": "caaf9d082930e3b770898f1d6f67fd1dc6b0c04bb21c91a3d574fb019facabeb",
+          "core": "c1",
+          "interpretation": "端数を含まず整数で表せる",
+          "gloss": "整数の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b(2)/1",
+          "fingerprint": "8c062715f64443eb3960fe7eab09d3d3921d2b55d5699174c88c19bc2af2b1d8",
+          "core": "c1",
+          "interpretation": "微小な寄与を合わせて全体を求める",
+          "gloss": "積分の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1c/1",
+          "fingerprint": "e08a197ebb75489ece0a74d8918bf00aef20789f9c96b7697239bca97928dd65",
+          "core": "c1",
+          "interpretation": "別々に付けず一つに作られた",
+          "gloss": "一体型の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "ab98d4199ea9446dd332a6cfe9a62868e6c477304495984a13fbcc393216b60e",
+          "core": "c1",
+          "interpretation": "複数の要素が一つにまとまった",
+          "gloss": "統一された",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3/1",
+          "fingerprint": "41c390c29e2d22a5f5ea116a358b01495bc86b839888c1c714089c2bdcba7896",
+          "core": "c1",
+          "interpretation": "どの部分も取り除かれていない",
+          "gloss": "完全な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/—/1",
+          "fingerprint": "d4eff2ba3ec8df580e59b044cc45aa2320b11f8e71becd420d2c0f2aac995b58",
+          "core": "c1",
+          "interpretation": "区間内の小さな変化を符号込みで積み上げる",
+          "gloss": "定積分",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be integral to",
+          "fingerprint": "362900c42999a5237776dcffd31f9f35c7bb11a77f484cbb4f80c81c009ed732",
+          "core": "c1",
+          "interpretation": "全体の成功に組み込まれた欠かせない要素",
+          "gloss": "不可欠な",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,871 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:27",
+      "headword": "by",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/bye",
+        "https://www.etymonline.com/word/by",
+        "https://www.merriam-webster.com/dictionary/by"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "すぐそばを通る",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 bī",
+                "meaning": "そばに"
+              }
+            ],
+            "meaning": "そばに、近くで"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "基準に沿う",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 bī",
+                "meaning": "そばに、～によって"
+              }
+            ],
+            "meaning": "そばに、～によって"
+          },
+          "bridge": "何かのそばに沿うように、基準・単位・手段を示す。"
+        },
+        {
+          "id": "c3",
+          "image": "別れのあいさつ",
+          "origin": {
+            "parts": [
+              {
+                "form": "bye",
+                "meaning": "別れの言葉"
+              }
+            ],
+            "meaning": "goodbyeの短縮"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/preposition/1/1",
+          "fingerprint": "ed692dccd6df142afecde9b0a94c36a856a553be2608d59ba4e159fd76922f5e",
+          "core": "c1",
+          "interpretation": "目印に近い位置を示す",
+          "gloss": "～のそばに",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/2a/1",
+          "fingerprint": "042a86db83b2f81f16f8452716bf846212fc49aeeb2efff18451b4141fac47a1",
+          "core": "c1",
+          "interpretation": "そばを通って向こうへ進む",
+          "gloss": "～を通過して",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/2b/1",
+          "fingerprint": "686519793cf6ca2bb07d80b52a272eb4ba0afa82063ee33d99b1707fe8a413aa",
+          "core": "c1",
+          "interpretation": "通り道に選んだ場所を示す",
+          "gloss": "～を通って",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/2c/1",
+          "fingerprint": "c0850b7b9d16c4fb8ff167968cbb633a37fe8b3c54163f8cbdb42f69cc60b71f",
+          "core": "c1",
+          "interpretation": "基準方位から隣の方位へ一刻み寄る",
+          "gloss": "～寄り",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/3a/1",
+          "fingerprint": "a8d80aae6b82e6cc2fdde1be4c507ab155558227e2ed811c4a358929d2e16796",
+          "core": "c2",
+          "interpretation": "明るい時間帯を背景にする",
+          "gloss": "昼間に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/3b/1",
+          "fingerprint": "1c4686cfb7bd9715a1040da5cf869c70acfe0bb00af049cbbc23fe9ab27a452d",
+          "core": "c2",
+          "interpretation": "その日を越えない期限にする",
+          "gloss": "～までに",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/4a/1",
+          "fingerprint": "b8cb803c0494940b779f5f1be9688fd08f6aca925c23f55e15a2b2f7c31a7348",
+          "core": "c2",
+          "interpretation": "行為の結果を実際の担い手に結ぶ",
+          "gloss": "～によって",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/4a/2",
+          "fingerprint": "0a2e82ebf1f2582599e4c5f6c7c5a76eaf897257f4537e2a6730b32ad757178f",
+          "core": "c2",
+          "interpretation": "目的のために使った手段を示す",
+          "gloss": "～で",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/4b/1",
+          "fingerprint": "d09f8c6ba8b06fd26dce8904c09b14a5d2e6cfaf1d7b35017e50801cb94d5ce2",
+          "core": "c2",
+          "interpretation": "子のもう一方の親を示す",
+          "gloss": "～との間に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/4c/1",
+          "fingerprint": "39366db1205936928d91d432bfe870a3835c0058b3869d1a7e55d970867222a5",
+          "core": "c2",
+          "interpretation": "血統を父親にたどる",
+          "gloss": "～を父とする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/5/1",
+          "fingerprint": "8dd4ab15a1e1c14b0829adb8ab7ebf9c8d23d0b8a80c5d9e48330a967e00c557",
+          "core": "c2",
+          "interpretation": "誓いのよりどころを示す",
+          "gloss": "～にかけて",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/6a/1",
+          "fingerprint": "075a28f771938d575125f8e4a97b6332a4fdc5a04cff71413af6ca76d5512319",
+          "core": "c2",
+          "interpretation": "決まりから外れず行動する",
+          "gloss": "～に従って",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/6b/1",
+          "fingerprint": "f010f716f54dd9e88fbc0b9afa302fd7d61974d47e21816ca57e22b2cfcc1b59",
+          "core": "c2",
+          "interpretation": "分類の基準を示す",
+          "gloss": "～別に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/6b/2",
+          "fingerprint": "4aaf6bcaae4c117350ee7db467e01943530aa1d198fecdb9bb2a9f6ea544de01",
+          "core": "c2",
+          "interpretation": "売る量の単位を定める",
+          "gloss": "～単位で",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/7/1",
+          "fingerprint": "e73f1565e92f226b81f0e9672c8076692bfc001ef799d01b489664bd70c4f65a",
+          "core": "c2",
+          "interpretation": "何倍にするか倍率を示す",
+          "gloss": "～を掛けて",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/7/2",
+          "fingerprint": "b4bc97b62d1cf5040fceb9a262506cb6aff657956d0f98b6562c2f5aca9d2417",
+          "core": "c2",
+          "interpretation": "いくつに分けるかを示す",
+          "gloss": "～で割って",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/7/3",
+          "fingerprint": "41650e20e41f84829311c9f47df7c3bc7cd21bc58fedc483599b0dd1b1184318",
+          "core": "c2",
+          "interpretation": "縦と横の寸法を並べる",
+          "gloss": "～掛ける…",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/8a/1",
+          "fingerprint": "24ed5585cb1500e855a0b218253499884de5f22304e5081fc337e825896a7eee",
+          "core": "c2",
+          "interpretation": "受けた訓練に照らして位置づける",
+          "gloss": "教育上は",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/8b/1",
+          "fingerprint": "74c155616dc96b22b27ebf84505c048967c536ced816682f4122525938943eeb",
+          "core": "c2",
+          "interpretation": "相手を扱う際の態度を示す",
+          "gloss": "～に対して",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/9a/1",
+          "fingerprint": "d93293a1186cfb8df450b53df2935cc92a18038635aea00eb3e6f18f29fbfb64",
+          "core": "c2",
+          "interpretation": "基準に届かなかった差を測る",
+          "gloss": "～の差で",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/10/1",
+          "fingerprint": "b4bce263b3de74a0ffdf47337462580d182890c1f1f17c9a0a2841ee4e702b5c",
+          "core": "c2",
+          "interpretation": "同じ単位を一つずつたどる",
+          "gloss": "一行ずつ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/11/1",
+          "fingerprint": "5065f6bc4e79a5a136fa8efecde8dd30d51811c9ac3776c8846969b27afe3fae",
+          "core": "c2",
+          "interpretation": "受け入れる人の判断に照らす",
+          "gloss": "～としては",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/1/1",
+          "fingerprint": "dbe190d2b4a7373b184d4547a6cb75f4cb4a0a43f6e0103510c85e3a4b666623",
+          "core": "c1",
+          "interpretation": "時間が自分のそばを過ぎていく",
+          "gloss": "経過する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/2a/1",
+          "fingerprint": "be9b8abb9767afd39cfc8024dd425c8eb640d3051611bd72a3e90c67431a1fa7",
+          "core": "c1",
+          "interpretation": "通りがけに少し立ち寄る",
+          "gloss": "立ち寄る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/2b/1",
+          "fingerprint": "f2fdbd6125224ab4f96117f9915c5f9f0f96c72c3ba4167378bf4921b5187112",
+          "core": "c1",
+          "interpretation": "すぐ近くの場所にある",
+          "gloss": "近くに",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/3/1",
+          "fingerprint": "cacd056517c5080bfa5a4dbc1ce188e02e5e95de2925936bf01d3299a9499a17",
+          "core": "c1",
+          "interpretation": "使わず脇に取っておく",
+          "gloss": "蓄える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/—/1",
+          "fingerprint": "3a6d8ba77e29452a1b32de01f1e9ece6d72262d10b1fe497d5bbb6764de9ee3f",
+          "core": "c1",
+          "interpretation": "本題の脇に話を移す",
+          "gloss": "ところで",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/1/1",
+          "fingerprint": "a0ee36b696c04d50472e89a907818fff1fefc9ccfc4b94f6fbe70414520b0383",
+          "core": "c1",
+          "interpretation": "主な道筋の脇にある",
+          "gloss": "脇の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/2/1",
+          "fingerprint": "31fc921aff5a6aa4a2eea4c30b6a57cd66531df89f1c8c944cc9328bc9969991",
+          "core": "c1",
+          "interpretation": "主要な作用に付け加わる",
+          "gloss": "副次的な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/interjection/—/1",
+          "fingerprint": "dd5cfeee7b9abdd9085d5e83005734ea6646d7865ede99f4bfa7ecea85b1818a",
+          "core": "c3",
+          "interpretation": "別れるときに短く声をかける",
+          "gloss": "じゃあね",
+          "status": "verified"
+        },
+        {
+          "key": "extra/by doing",
+          "fingerprint": "4e0839046539a922a567720dd3d5be2788c3c596d713dc7135d62ad9975dc61f",
+          "core": "c2",
+          "interpretation": "動作を目的達成の手段にする",
+          "gloss": "～することで",
+          "status": "verified"
+        },
+        {
+          "key": "extra/by the time 現在形",
+          "fingerprint": "b85cdb6b3edcf115c26a4d56eb37b97d67bb2834d94d110742a8644d0bfe13d5",
+          "core": "c2",
+          "interpretation": "未来の基準時までに完了する",
+          "gloss": "～する時までに",
+          "status": "verified"
+        },
+        {
+          "key": "extra/by the time 過去形",
+          "fingerprint": "d93f2fa9d2faf5ea680ea8fc94f5f0b7c4382ecd758be1ea63f5d19a6b8cc550",
+          "core": "c2",
+          "interpretation": "過去の基準時より前に済んでいた",
+          "gloss": "～した時には",
+          "status": "verified"
+        },
+        {
+          "key": "extra/by oneself 一人で",
+          "fingerprint": "cea03cf8c078e09a70fed680702bce1e253a70d2035404da0fdcc8d51ee47f90",
+          "core": "c1",
+          "interpretation": "ほかにそばにいる人がいない",
+          "gloss": "一人で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/by oneself 自力で",
+          "fingerprint": "63060ab3657da9a6e5add415009091f83389eeddc2544ba73fc5f4fc8e7c0ce1",
+          "core": "c2",
+          "interpretation": "頼れるのが自分だけ",
+          "gloss": "自力で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/by accident",
+          "fingerprint": "ab7b5b3a0b0520d16ffda79d010f35bf0b7ff9d47821321a7ffdcfacc89cec77",
+          "core": "c2",
+          "interpretation": "意図せず偶然の成り行きで",
+          "gloss": "うっかり",
+          "status": "verified"
+        },
+        {
+          "key": "extra/by no means",
+          "fingerprint": "34f360035449a229d94e83bdbc7ad2d93ee37c91bbb56ced0bac30df5ace90df",
+          "core": "c2",
+          "interpretation": "どのような手段でも成立しない",
+          "gloss": "決して～ない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/by all means",
+          "fingerprint": "e95c19d4bbe2455fb9e4e224a506428b6412d09e05ebc6ca840a7878ae637879",
+          "core": "c2",
+          "interpretation": "制限をつけずに許可する",
+          "gloss": "もちろん",
+          "status": "verified"
+        },
+        {
+          "key": "extra/by far",
+          "fingerprint": "49e9c03f1384c0b54a414326ed3856be472ffa2d5f1aeed6c08d17adae33b2c4",
+          "core": "c2",
+          "interpretation": "比較したときの差が大きい",
+          "gloss": "断然",
+          "status": "verified"
+        },
+        {
+          "key": "extra/by way of",
+          "fingerprint": "7eab4956efb456fb8730b1d6d1a5c2ab10cd15c8e9c2047f33ad9276f1f4b422",
+          "core": "c1",
+          "interpretation": "途中でその場所を通る",
+          "gloss": "～経由で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/by and large",
+          "fingerprint": "a6aad1d6bd05f32962e50e69d9ec5cf4cf8d464614268b6121c12b087c3e6ba7",
+          "core": "c2",
+          "interpretation": "細かな違いをまとめて判断する",
+          "gloss": "概して",
+          "status": "verified"
+        },
+        {
+          "key": "extra/take A by the ...",
+          "fingerprint": "b15693c325b8ca1a17028a8b36fd743358cf034a71d65226f6b4069f598a67b5",
+          "core": "c1",
+          "interpretation": "手を接触点にして連れていく",
+          "gloss": "手を取って",
+          "status": "verified"
+        },
+        {
+          "key": "extra/stand by",
+          "fingerprint": "da3a55dfcb9cd2fabfd2cd80ce6c1340d362a518cd7bf86a579f408cb0542afa",
+          "core": "c1",
+          "interpretation": "人のそばを離れず支える",
+          "gloss": "味方でいる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/get by",
+          "fingerprint": "729ae64af94339ac2ad823057c265a3db12f68bd8820be6848b26be2f1c2ab7d",
+          "core": "c1",
+          "interpretation": "難しい所を何とか通り抜ける",
+          "gloss": "何とかやっていく",
+          "status": "verified"
+        },
+        {
+          "key": "extra/come by",
+          "fingerprint": "2a46b308af02222fdf9ad82a036f57d20d21c89489d6b61ebccda5a485986fd9",
+          "core": "c1",
+          "interpretation": "必要な物に出会い手に入れる",
+          "gloss": "入手する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/by the way",
+          "fingerprint": "61c84578a0869f3fe8071ae6143ab8411d88ee84432468c5d7149ffe0ba06155",
+          "core": "c1",
+          "interpretation": "本筋から少し話をそらす",
+          "gloss": "ところで",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:28",
+      "headword": "or",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/demeanor",
+        "https://www.etymonline.com/word/conductor",
+        "https://www.etymonline.com/word/or",
+        "https://www.merriam-webster.com/dictionary/or"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "別の可能性を並べる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 oþþe",
+                "meaning": "または"
+              }
+            ],
+            "meaning": "または、さもなければ"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "頭文字の略記",
+          "origin": {
+            "parts": [
+              {
+                "form": "OR",
+                "meaning": "語頭の文字"
+              }
+            ],
+            "meaning": "部屋や州の略称"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c3",
+          "image": "動作の担い手",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 -or",
+                "meaning": "動作主"
+              }
+            ],
+            "meaning": "～する人"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c4",
+          "image": "様子を名詞にする",
+          "origin": {
+            "parts": [
+              {
+                "form": "古仏語 -our",
+                "meaning": "性質・状態の名詞語尾"
+              }
+            ],
+            "meaning": "性質や状態"
+          },
+          "bridge": "demeanor はかつてdemenureとも綴られた。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/conjunction/1/1",
+          "fingerprint": "0ff49a0af8567ceaf239f214bb0b341a9b51f03fe5814b57c75ff3fb259bb3a3",
+          "core": "c1",
+          "interpretation": "二つの行動から一方を選ぶ",
+          "gloss": "それとも",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/conjunction/1/2",
+          "fingerprint": "5123149b97714155fdfae6f053ade918a0df2ee9869ddd06b6ccdab1f43739c7",
+          "core": "c1",
+          "interpretation": "同じものの別名を添える",
+          "gloss": "別名",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/conjunction/1/3",
+          "fingerprint": "d41eaa91b3cfe69ae6ed367cd9e73d464fd8edca79a8260d879320c9230836c9",
+          "core": "c1",
+          "interpretation": "おおよその幅を二つの数で示す",
+          "gloss": "～か…くらい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/conjunction/4/1",
+          "fingerprint": "20dccc7237236b3d39f5f28c63ddd040f52d6ee0e2c0e7b49f37dd9816e9dcb9",
+          "core": "c1",
+          "interpretation": "少なくとも一条件を満たせばよい",
+          "gloss": "または",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/noun/—/1",
+          "fingerprint": "fcace784280c271e32cbaff7f83e93b34bfa2a8c47bb9b9c7c97a97d97837e90",
+          "core": "c1",
+          "interpretation": "一方でも両方でも成立する",
+          "gloss": "論理和",
+          "status": "verified"
+        },
+        {
+          "key": "mw/6/abbreviation/1/1",
+          "fingerprint": "c6389622eb9840e5a51594df1afe9b7c531c933c398b49e8ed4a8d6ac6c6d0f9",
+          "core": "c2",
+          "interpretation": "operatingとroomの頭文字",
+          "gloss": "手術室",
+          "status": "verified"
+        },
+        {
+          "key": "mw/6/abbreviation/3/1",
+          "fingerprint": "89af358383f67af30d35d152c87bf4e9ebb5de74296b9b1551ea14d70e1c853e",
+          "core": "c2",
+          "interpretation": "州名Oregonの冒頭二文字",
+          "gloss": "オレゴン州",
+          "status": "verified"
+        },
+        {
+          "key": "mw/7/noun suffix/—/1",
+          "fingerprint": "91891c01bdddc0dfedbc932cc5a7e7d1e695f0c2d50be45895d1ff26be6fc1ac",
+          "core": "c3",
+          "interpretation": "指揮という動作を行う人",
+          "gloss": "指揮者の語尾",
+          "status": "verified"
+        },
+        {
+          "key": "mw/8/noun suffix/—/1",
+          "fingerprint": "65a0228b62adc4557416f9496e5035a3402bab3f428e22e4cc56022ace09c0b8",
+          "core": "c4",
+          "interpretation": "人の振る舞いを名詞として捉える",
+          "gloss": "物腰の語尾",
+          "status": "verified"
+        },
+        {
+          "key": "extra/命令文＋or",
+          "fingerprint": "cb0725250aa4eeed31d378e48e736e5f8a5073653f446a5b69b897f3aa007929",
+          "core": "c1",
+          "interpretation": "指示に従わない場合の結果を示す",
+          "gloss": "さもないと",
+          "status": "verified"
+        },
+        {
+          "key": "extra/either ... or",
+          "fingerprint": "aed222c29bf59288e79bbe7238393d24fbfc12b4898398b94bd749a5c432edde",
+          "core": "c1",
+          "interpretation": "候補のどちらかに絞る",
+          "gloss": "～か…のどちらか",
+          "status": "verified"
+        },
+        {
+          "key": "extra/否定文の or",
+          "fingerprint": "63fe219384e20e6c81f47b0dd3571b04d21a07cb5b34c256d3609e65aab56f3a",
+          "core": "c1",
+          "interpretation": "否定が両方の候補に及ぶ",
+          "gloss": "～も…もない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/whether ... or",
+          "fingerprint": "2b8e86ef9f0dd8d3fb84ce47162a6252234760cd9ce851080463d3d65cf68578",
+          "core": "c1",
+          "interpretation": "どちらにするかを未決のまま示す",
+          "gloss": "～するか…するか",
+          "status": "verified"
+        },
+        {
+          "key": "extra/or rather",
+          "fingerprint": "547c303de0ab9dafb901be86bb8500476f655b494f24fe61ae5c8849cb072388",
+          "core": "c1",
+          "interpretation": "より正確な表現に置き換える",
+          "gloss": "というより",
+          "status": "verified"
+        },
+        {
+          "key": "extra/or so",
+          "fingerprint": "5e89b13b5bd3060a20e2227c7648e58a51bf80838aed38c5fcc73fe4d5a1dde6",
+          "core": "c1",
+          "interpretation": "その数か近い値かに幅を持たせる",
+          "gloss": "～ほど",
+          "status": "verified"
+        },
+        {
+          "key": "extra/or else",
+          "fingerprint": "87819323e32c21cf43bf1706071b68f6c384e5d8658e379700217f8619030e77",
+          "core": "c1",
+          "interpretation": "そうでない場合を仮に考える",
+          "gloss": "そうでなければ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/one way or another",
+          "fingerprint": "2f10419d8276024938ce0fdac5b66252e01a50ff9cc32ab1f75d76961a79239c",
+          "core": "c1",
+          "interpretation": "別の方法も含め手段を問わない",
+          "gloss": "何とかして",
+          "status": "verified"
+        },
+        {
+          "key": "extra/sooner or later",
+          "fingerprint": "0094f38ccef46096e1174f1ea56cd5bbb46d47f9f1f8ccc2f466126cbf4cc9d2",
+          "core": "c1",
+          "interpretation": "早い場合も遅い場合も含める",
+          "gloss": "遅かれ早かれ",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:29",
+      "headword": "say",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/say",
+        "https://www.merriam-webster.com/dictionary/say"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "内容を言葉に出す",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 secgan",
+                "meaning": "言葉にして告げる"
+              }
+            ],
+            "meaning": "話す、伝える"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "395aba8e6caf9a2c10f328006d665fe64f7a26bcc2797ef1684b832f12088dc2",
+          "core": "c1",
+          "interpretation": "伝えた中身を文で示す",
+          "gloss": "～と言う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "d5adcbe958581835954503ad6133136d63994f2737e37287f2f0904d8fc6748d",
+          "core": "c1",
+          "interpretation": "自分ならこう述べると判断を和らげる",
+          "gloss": "～だと思う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "ce02de7ee0d7a713c8df1653e6b9b40289df4ce27ddec24d8197c8e8d5ef6432",
+          "core": "c1",
+          "interpretation": "名前をどう音に出すかを問う",
+          "gloss": "発音する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "4ed0e2d0c69ec5d4bd3d8ad6f3cfae91a5c934d9bdc1b4a8bcbf24032d2ced58",
+          "core": "c1",
+          "interpretation": "覚えた言葉を声に出して再現する",
+          "gloss": "暗唱する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3a/1",
+          "fingerprint": "a72a6e9259fc68568d2c2056bb0e03e390c665f91f4fbc120df1add6763b3c21",
+          "core": "c1",
+          "interpretation": "書かれた言葉が情報を伝える",
+          "gloss": "～と書いてある",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3b/1",
+          "fingerprint": "fb37bbce2f20f0ff53b626f5290f24ed24516fd1b1a2333a5cf1ab7a5db6ea89",
+          "core": "c1",
+          "interpretation": "表情が言葉に代わって伝える",
+          "gloss": "物語る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4/1",
+          "fingerprint": "1acde9895164be638c7a9a7eed7ac96a0e5271a7344ec88c98c8965762cf2af3",
+          "core": "c1",
+          "interpretation": "仮の状況を言葉にして置く",
+          "gloss": "～としよう",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/—/1",
+          "fingerprint": "600e76d52673cdcc186a649c6c4ac01645b7704597c370adb4e838b96195a07f",
+          "core": "c1",
+          "interpretation": "確かな判断を言葉にできるかを示す",
+          "gloss": "断言する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "6e450d48c6c01d23c93e26ccef237cd5c924c651322b2eb4bd14d62a00fcaf3c",
+          "core": "c1",
+          "interpretation": "自分の考えを話す機会",
+          "gloss": "言い分",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "a41726ca9d662cef643da16754d0d4c32c66e40c6747251ee79ea1f985edb8d9",
+          "core": "c1",
+          "interpretation": "意見を述べ決定に関われる権利",
+          "gloss": "発言権",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2.especially/1",
+          "fingerprint": "9fe7f6d2bbc6e9b58c391ae7c2984b8a306b2eb7dc84fa88cebc163aaff7e37f",
+          "core": "c1",
+          "interpretation": "最後に結論を出す権限",
+          "gloss": "最終決定権",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/1/1",
+          "fingerprint": "cf33352a31dc2dae81b1a8287af2d34f4912545f25ac87f991317aaad1742d46",
+          "core": "c1",
+          "interpretation": "仮の数値を口にして提案する",
+          "gloss": "例えば",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/2/1",
+          "fingerprint": "167fc61a53dbc2eeefd366da40014b0cd0907e96f752262ebbfa3832a949482a",
+          "core": "c1",
+          "interpretation": "一例を選んで名前を挙げる",
+          "gloss": "例えば",
+          "status": "verified"
+        },
+        {
+          "key": "extra/say to 人",
+          "fingerprint": "dfcdb8199f209ce7721ba6d36595915d7a7435ae86447e87424d589595cd55dd",
+          "core": "c1",
+          "interpretation": "伝えた内容と聞き手を分けて示す",
+          "gloss": "～に言う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be said to have done",
+          "fingerprint": "0b2c0d354a72ed717fc00c82522f38f4c6d60379c237272fb937012d1caff683",
+          "core": "c1",
+          "interpretation": "人について伝わる見方を示す",
+          "gloss": "～と言われている",
+          "status": "verified"
+        },
+        {
+          "key": "extra/it is said that",
+          "fingerprint": "b85840a54d58b1528071e086bc3ac46db6a0eb2c4b5cca804a3eb7bda85e95b5",
+          "core": "c1",
+          "interpretation": "誰の発言かを限定せず内容を示す",
+          "gloss": "～だそうだ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/say whether",
+          "fingerprint": "559bc5150051850dbc2843d4ec6cfa17d7d29b5d436af70066794026f4dd0479",
+          "core": "c1",
+          "interpretation": "どちらなのかを言葉で明かす",
+          "gloss": "～かどうかを言う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/say no to",
+          "fingerprint": "1b2a348caa0f17976ad8ec2b9887a1dae31386b331d11be07a8a713c4e9b4567",
+          "core": "c1",
+          "interpretation": "断る意思を口に出す",
+          "gloss": "断る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/go without saying",
+          "fingerprint": "f10d5901a82743a815c888eba43d1ca4f6655c89ebd4301c3e072e9d95d7185b",
+          "core": "c1",
+          "interpretation": "言葉にする必要がないほど明白だ",
+          "gloss": "言うまでもない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/needless to say",
+          "fingerprint": "05a8f371a8300462b723d2b827e7470258571657c86cc3511f9c5003b776a338",
+          "core": "c1",
+          "interpretation": "当然だと前置きしてから述べる",
+          "gloss": "もちろん",
+          "status": "verified"
+        },
+        {
+          "key": "extra/that is to say",
+          "fingerprint": "2fc3372230203ecca4ef102084cdd88311ad938bac0315675130fb18ddb54fd4",
+          "core": "c1",
+          "interpretation": "同じ内容を別の言葉で述べ直す",
+          "gloss": "つまり",
+          "status": "verified"
+        },
+        {
+          "key": "extra/to say nothing of",
+          "fingerprint": "65356e561ca145c5b1d9c7a538e01296288256a6a3ed752db2c4b10746763f33",
+          "core": "c1",
+          "interpretation": "さらに難しい点は口に出すまでもない",
+          "gloss": "～はなおさら",
+          "status": "verified"
+        },
+        {
+          "key": "extra/what do you say to doing",
+          "fingerprint": "b9fccfaf6375abd2db1606b5f5d0b284ceb73e77daa634c1632b1a0c511f0581",
+          "core": "c1",
+          "interpretation": "提案に対する相手の意見を聞く",
+          "gloss": "～はどうですか",
+          "status": "verified"
+        },
+        {
+          "key": "extra/you can say that again",
+          "fingerprint": "d636f19b4cde3f8ae93c2165b9aeaaef9f8fcd9963fd3401ab9fdf711fcf4e5c",
+          "core": "c1",
+          "interpretation": "繰り返してもいいほど強く同意する",
+          "gloss": "全くそのとおり",
+          "status": "verified"
+        },
+        {
+          "key": "extra/easier said than done",
+          "fingerprint": "c6169d6bea566944e25b597432df87609fc8158585fcc936b08cd2974cc16dfd",
+          "core": "c1",
+          "interpretation": "口に出す容易さと実行の難しさを比べる",
+          "gloss": "言うは易し",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

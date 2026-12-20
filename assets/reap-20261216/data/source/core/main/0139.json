@@ -1,0 +1,587 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:139",
+      "headword": "check",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/check",
+        "https://www.merriam-webster.com/dictionary/check"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "照らし合わせて確かめる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古仏語 eschec",
+                "meaning": "チェスの王手"
+              }
+            ],
+            "meaning": "王手で動きを封じる"
+          },
+          "bridge": "誤りを防ぐため記録と照らす。"
+        },
+        {
+          "id": "c2",
+          "image": "動きに待ったをかける",
+          "origin": {
+            "parts": [
+              {
+                "form": "ペルシア語 shāh",
+                "meaning": "王"
+              }
+            ],
+            "meaning": "チェスの王手"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c3",
+          "image": "盤のように並ぶます目",
+          "origin": {
+            "parts": [
+              {
+                "form": "古仏語 eschequier",
+                "meaning": "チェス盤"
+              }
+            ],
+            "meaning": "チェス盤のように区切る"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c4",
+          "image": "木の表面の細い割れ目",
+          "origin": {
+            "parts": [
+              {
+                "form": "中英語 chek",
+                "meaning": "王手・妨げ"
+              }
+            ],
+            "meaning": "王手・妨げ",
+            "detail": "王手・妨げ。木材の裂け目を指すまでの経緯は未確認"
+          },
+          "bridge": "裂け目を指す経緯は未確認。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "cce428e487088dc24ed2e40d6eccc48c4f45df6e7d0be19a4994a2eecfa7a2e7",
+          "core": "c1",
+          "interpretation": "正常な状態と比べて異常を探す",
+          "gloss": "点検する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "31b37c2afd6d7efb3d3f58af9ef67ddfabc785881969fd97d425d1e7913282e8",
+          "core": "c1",
+          "interpretation": "正解と見比べて違いを探す",
+          "gloss": "照合する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1c/1",
+          "fingerprint": "3c2f193075c1ee0794a5c41fd5d7d2a9910c5b0cbfd349be2bd05f7a40a55c0f",
+          "core": "c1",
+          "interpretation": "文字盤の表示で今の時刻を知る",
+          "gloss": "時刻を見る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1d/1",
+          "fingerprint": "06f75b69ad9aebd8f6522966667f7b56043242f9bb58f3e97d81abb8fa9b08cc",
+          "core": "c1",
+          "interpretation": "中に目当ての物があるか探る",
+          "gloss": "探る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1e/1",
+          "fingerprint": "1e294413119706d4807974c352cad8f2a67024b8ed2a2e5ae7765d1045d6dc74",
+          "core": "c1",
+          "interpretation": "届いた内容に目を通す",
+          "gloss": "確認する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1f/1",
+          "fingerprint": "04125af998ceb986a6ad6128011adbd94e86753983965410931cf21984f55383",
+          "core": "c1",
+          "interpretation": "該当すると確かめた印を付ける",
+          "gloss": "チェックを入れる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "0b727bcb3a74f493e0ebac44d5d8b65f5b91cbad7dec79ca390e9544e5d12b23",
+          "core": "c2",
+          "interpretation": "進む先をふさいで止める",
+          "gloss": "足止めする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "6e42876d36e63fc71d5760eda874dc75d464f1099c033163fee317c2f8840f4e",
+          "core": "c2",
+          "interpretation": "体をぶつけて相手の動きを止める",
+          "gloss": "体を当てて止める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "9bc231d07947fe860ea950c2a1b9f4c5101678fb8971b7767fbbaf8ed02c9f4f",
+          "core": "c1",
+          "interpretation": "引換札で受け取れるよう預ける",
+          "gloss": "預ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4a/1",
+          "fingerprint": "10610107e0d0e298112463aae3f7b70547c9958156f0be12795e90070ab9fa9b",
+          "core": "c1",
+          "interpretation": "荷札を付けて運送を任せる",
+          "gloss": "預け荷物にする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4b/1",
+          "fingerprint": "768ba43a62bcb48cc474e9ad504bcfc664446d9829c50b9018ed89342d2b7daa",
+          "core": "c1",
+          "interpretation": "行き先を記して乗り継ぎ先まで運ぶ",
+          "gloss": "通しで預かる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5a/1",
+          "fingerprint": "7e932489cbe0009ce56453fcb21d763238f38240f264e027e4d662264345f20c",
+          "core": "c2",
+          "interpretation": "湧き上がる感情に待ったをかける",
+          "gloss": "抑える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6/1",
+          "fingerprint": "519de21b0239e904044e2da89faa931f4fde77479046c4bdc7e211142335ba55",
+          "core": "c3",
+          "interpretation": "色を交互に配して格子を作る",
+          "gloss": "格子柄にする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/7/1",
+          "fingerprint": "8ba96b93f57f557aee896a65c8f507879045858050232383f001693d70fc8f45",
+          "core": "c2",
+          "interpretation": "王を攻めて次の動きを制限する",
+          "gloss": "王手をかける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/8/1",
+          "fingerprint": "979961505712e38bc0c4302b1bf597c99159767cf6eedcfa65288dfc6db31414",
+          "core": "c4",
+          "interpretation": "表面に細い裂け目を作る",
+          "gloss": "ひびを入れる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1a/1",
+          "fingerprint": "8708ffa09f0e0af9999fd0b84ff8342c76df18ee5e4c55b0ffa037d8eb973df8",
+          "core": "c1",
+          "interpretation": "事情を知る人に聞いて確かめる",
+          "gloss": "問い合わせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1b/1",
+          "fingerprint": "2d49b28e1fee10ea798a7ed6c7ded49695f308a7b8a80b0663b75619746bd74d",
+          "core": "c1",
+          "interpretation": "両方の記録を比べて食い違いがない",
+          "gloss": "一致する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1c/1",
+          "fingerprint": "8f291295a00c434103d7a2f4ad678048036aef6d53a9ce4a3c988a2d5cfdd00a",
+          "core": "c1",
+          "interpretation": "見落としがないか場所を探る",
+          "gloss": "調べる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2b/1",
+          "fingerprint": "aa01263378fb4148ba1748d764aa83e90917ab7f2ef8cf243f0e207e8e84038b",
+          "core": "c2",
+          "interpretation": "目の前の障害に足を止める",
+          "gloss": "立ち止まる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/5/1",
+          "fingerprint": "df5f35fa56ac998466dd360380f249e1152d09b14eb3a39c82864ee47ea2cfaa",
+          "core": "c4",
+          "interpretation": "表面が細く裂ける",
+          "gloss": "ひび割れる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1a/1",
+          "fingerprint": "7d9421a24acb45a340c1021d66a57d2c30dbaab007477a8dc0da597684bb56a8",
+          "core": "c1",
+          "interpretation": "正常かどうかを見極める作業",
+          "gloss": "点検",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b/1",
+          "fingerprint": "a233b84145533b3ff7098748a488a9cff725f7929f657147ad85ce62618f611d",
+          "core": "c1",
+          "interpretation": "誤りがないか重ねて調べること",
+          "gloss": "再確認",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b.also/1",
+          "fingerprint": "0f5378e342eb86edbf1285b690269c1075a1052e2968afd533956d53fe27a02d",
+          "core": "c1",
+          "interpretation": "効果を比べる基準になるもの",
+          "gloss": "対照",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1c/1",
+          "fingerprint": "f4f20ab354df14994e52bfb4e71a534c64817f574859e7f2921993c02240bddc",
+          "core": "c1",
+          "interpretation": "経歴を調べて素性を確かめること",
+          "gloss": "身元調査",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1d/1",
+          "fingerprint": "518ee298587293196ffe8c23371006442663e4556789f71134fca0de4cd22ea3",
+          "core": "c1",
+          "interpretation": "正しさを判断するための比較対象",
+          "gloss": "照合の基準",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "92e0b55ebc19ee3d02768e3fa53c9d5db11205ff3a7182a1557b374625e78f36",
+          "core": "c1",
+          "interpretation": "金額などを記して支払いを指示する紙",
+          "gloss": "小切手",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3/1",
+          "fingerprint": "7049d0fdbd14ea1e54d3c08c9bde4a4f8eaf3de5cb05f10a5bb9f739efd925ce",
+          "core": "c2",
+          "interpretation": "行き過ぎに待ったをかける力",
+          "gloss": "歯止め",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4a/1",
+          "fingerprint": "963dd7a6f24237235c4e263b31273351b56651a4ebe3a991e03cc1bc01b863eb",
+          "core": "c2",
+          "interpretation": "進んでいたものを止める妨げ",
+          "gloss": "足止め",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4b/1",
+          "fingerprint": "d2325fb25b701ff692e280b16783c6e16c7e6a1e42b49b0490c1692e3708b5d5",
+          "core": "c2",
+          "interpretation": "相手の動きを止める体当たり",
+          "gloss": "ボディーチェック",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/5/1",
+          "fingerprint": "9992da21fe8c5944822f21466fce265711cc94c19bbc63b83ccec030456eee20",
+          "core": "c2",
+          "interpretation": "続いていた流れが一時止まること",
+          "gloss": "途切れ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/6a/1",
+          "fingerprint": "aed55dc1891e8bae927529283c5727de2717e6b0112692bde1afe27b6561e7dc",
+          "core": "c1",
+          "interpretation": "注文と金額を照合する伝票",
+          "gloss": "勘定",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/6b/1",
+          "fingerprint": "f93c8aa784b75ab027e8a1a6a6157278e5755881cd9b7122c68949ad9bf7a245",
+          "core": "c1",
+          "interpretation": "預けた品と照合するための札",
+          "gloss": "引換札",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/7/1",
+          "fingerprint": "dc3bfce2b73129bd6c0d78ca9a437379af1027ae1930bdb2614fefedc494f336",
+          "core": "c1",
+          "interpretation": "確認が済んだことを示す印",
+          "gloss": "チェックマーク",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/8/1",
+          "fingerprint": "f9104ea281f31625abc2c2ab7d2ab5bbb7a7919c03fd38803527ed4162cfad20",
+          "core": "c2",
+          "interpretation": "王が攻撃を受けている状態",
+          "gloss": "王手",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/9a/1",
+          "fingerprint": "29614775bc0d84546e7ee2702dfcf6aaea51d38e0b78f82cc9910e5dbe02bea0",
+          "core": "c3",
+          "interpretation": "ます目を繰り返し並べた柄",
+          "gloss": "格子模様",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/9b/1",
+          "fingerprint": "c5427bac8e3bacc01913ac418706493f0ead900d927bf59ebecf26ead2fe768d",
+          "core": "c3",
+          "interpretation": "ます目の柄を織り込んだ布",
+          "gloss": "格子柄の生地",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/10/1",
+          "fingerprint": "9bbfc6b47f940f9534e1e2dc95f9605a5670a7cdf8ad98e029e046b7a5945765",
+          "core": "c4",
+          "interpretation": "表面に細く入った裂け目",
+          "gloss": "細いひび",
+          "status": "verified"
+        },
+        {
+          "key": "extra/check in",
+          "fingerprint": "53f7bd361203f7a5ae7121dda2108fb159bfd6401a4c6d05adbbf13f961086fb",
+          "core": "c1",
+          "interpretation": "到着を知らせて本人情報を照合する",
+          "gloss": "宿泊手続きをする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/check out of",
+          "fingerprint": "b159ddba49867a3d5773de793881fe990aed103362da52eae6984e39c5ecb62d",
+          "core": "c1",
+          "interpretation": "出発時に利用内容や料金を確かめる",
+          "gloss": "退館手続きをする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/check out",
+          "fingerprint": "9285830555ec49f82e26fbf3472c802abfc129859e9963471155506ab72a4a9b",
+          "core": "c1",
+          "interpretation": "自分の目で確かめに行く",
+          "gloss": "見てみる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/check on",
+          "fingerprint": "fa9965e757af9a3f0976ee0b847c84b78e20a8f8e4a3405751a1f5ead76992e5",
+          "core": "c1",
+          "interpretation": "問題がないか実際に見届ける",
+          "gloss": "様子を見に行く",
+          "status": "verified"
+        },
+        {
+          "key": "extra/keep in check",
+          "fingerprint": "77abdd41b8daa8f5e04c8fe2e80bf7e57d1aadeff85e55a5ce0a03e20289436d",
+          "core": "c2",
+          "interpretation": "勢いが過ぎない範囲にとどめる",
+          "gloss": "抑えておく",
+          "status": "verified"
+        },
+        {
+          "key": "extra/check whether",
+          "fingerprint": "f374ccae16d92e66d12853da2c61b473ab07480bc9cd6718614f0e9ab5b9ed48",
+          "core": "c1",
+          "interpretation": "事実かどうか調べてはっきりさせる",
+          "gloss": "確かめる",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:140",
+      "headword": "hide",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/hide",
+        "https://www.merriam-webster.com/dictionary/hide"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "見えないところに置く",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 hydan",
+                "meaning": "隠す・身を隠す"
+              }
+            ],
+            "meaning": "目に触れないようにする"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "体を覆う皮",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 hyd",
+                "meaning": "動物の皮"
+              }
+            ],
+            "meaning": "大型の動物の皮"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c3",
+          "image": "一家を基準にした土地の単位",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 hiw-",
+                "meaning": "家族"
+              }
+            ],
+            "meaning": "一家を基準にした土地",
+            "detail": "一家に関わる土地の単位（古英語 hid）"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "c5645903d25447e6e016339711ed2a381b7fd95c33d542b81aa5205c8ecb5681",
+          "core": "c1",
+          "interpretation": "物陰に置いて目に触れなくする",
+          "gloss": "隠す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "6ff726e76eef474d9162bae2629d473a93cef198829596793794ce08b9466858",
+          "core": "c1",
+          "interpretation": "人目に触れない所で保護する",
+          "gloss": "かくまう",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "51db13c307f83cbefdf2ec60fda16dfc9873a9cefdb48ddb5dda8e4a7e56ce6c",
+          "core": "c1",
+          "interpretation": "人に知られないよう胸にしまう",
+          "gloss": "秘密にする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "d4dde7c1dd4dacb70f11a6add3086bf9149ae150044ae64edbe1e3f41e1918e6",
+          "core": "c1",
+          "interpretation": "間に立ちはだかって視界から消す",
+          "gloss": "覆い隠す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4/1",
+          "fingerprint": "fda1e9fa7ce53e213eddd9777da213b5badfc4dddb67a9586abd17399676c33b",
+          "core": "c1",
+          "interpretation": "見せたくない部分を覆う",
+          "gloss": "覆う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "a88fdd62f94b9f10c59418127837c1663f8257a9b92899022fc342aea580c248",
+          "core": "c1",
+          "interpretation": "自分の姿が見えない所に入る",
+          "gloss": "隠れる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "e7239f0a7a6b115c7e4d80fb7ca29a4ae3d59c46b53ca50906d762ca515126b0",
+          "core": "c1",
+          "interpretation": "雨の届かない所に身を寄せる",
+          "gloss": "雨宿りする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "457b3849360e681ef258ded44f11dd34b6f76add9b450902b287c4268bde9a57",
+          "core": "c2",
+          "interpretation": "体を覆う皮を材料に使う",
+          "gloss": "牛革",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "4a5021a3d845af82209ce92b467b1ffb2097b30d4877f239741144b70a8a4660",
+          "core": "c2",
+          "interpretation": "体の表を包む皮で身全体を指す",
+          "gloss": "自分の身",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/—/1",
+          "fingerprint": "395e22393af3182d64f490a78f2774d34f28c20b3d153397fe77c83c6e4b2026",
+          "core": "c2",
+          "interpretation": "皮膚を打って罰する",
+          "gloss": "むち打つ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/—/1",
+          "fingerprint": "7f51e205136d422fc5daa34991465f2e6063b7d6681e37087e733bdaa31ef3c5",
+          "core": "c1",
+          "interpretation": "身を隠して外を見られる場所",
+          "gloss": "観察小屋",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/noun/—/1",
+          "fingerprint": "25c1ea6f27fac942c35b7d1f7d1dc1edc2114a51f41991a4a68b1ccd1513e3e5",
+          "core": "c3",
+          "interpretation": "一家を養える広さを基準にした単位",
+          "gloss": "ハイド",
+          "status": "verified"
+        },
+        {
+          "key": "extra/hide behind",
+          "fingerprint": "80e54077e7808c93389eaa7bc3a438b5cc118d6ef8bb1ab42317ee535f92b388",
+          "core": "c1",
+          "interpretation": "口実の陰に隠れて責任を逃れる",
+          "gloss": "言い訳を盾にする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have nothing to hide",
+          "fingerprint": "79d3617ca44190ea24dfeeb593c051fe27baa5fee6bc875afa5b2d5c56e6ae10",
+          "core": "c1",
+          "interpretation": "人に知られたくないことを秘める",
+          "gloss": "隠し事をする",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

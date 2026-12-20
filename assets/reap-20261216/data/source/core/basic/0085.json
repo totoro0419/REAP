@@ -1,0 +1,630 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:85",
+      "headword": "need",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/need",
+        "https://www.merriam-webster.com/dictionary/need"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "欠けていて求められる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 nied",
+                "meaning": "必要、困窮"
+              }
+            ],
+            "meaning": "必要、避けられない事情"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "161140ac3b9a8ec9ceafc87c3390fdd16ac196e991fba2ab6846b28cfe69a3be",
+          "core": "c1",
+          "interpretation": "しなくても支障がない",
+          "gloss": "必要はない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "5daefd9860b2d0c7ded63c21b1301d4342b73314276c4eab07342d81216f8ee3",
+          "core": "c1",
+          "interpretation": "満たされずにいる具体的な要求",
+          "gloss": "ニーズ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "db142b497f1d26e4f3adbbbe2dd0188566089f75f33a55bd67724e8a2b58039a",
+          "core": "c1",
+          "interpretation": "生きるため欠かせないもの",
+          "gloss": "必要なもの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "82f2b5b9174ea1b10d272c250a2f3913a09ea9f474cf9770107df6f06a031635",
+          "core": "c1",
+          "interpretation": "手入れが欠けている状態",
+          "gloss": "～を必要として",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "4e01096049e6a11a83ba859e93126b0464c561c6b10ce66a6484fe1d07e86526",
+          "core": "c1",
+          "interpretation": "生活に要る物が足りない",
+          "gloss": "困窮して",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1/1",
+          "fingerprint": "84c203996bf1c7bac7bf5a58599fb793fd56e9a6c1ffaeb8f4d7fa872f16da33",
+          "core": "c1",
+          "interpretation": "補わなくても十分成り立つ",
+          "gloss": "これ以上要らない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/2/1",
+          "fingerprint": "4c7997e09ee0bf01426e392a4846df03f1ec8ecd755f1b6e9aff39fdd770528d",
+          "core": "c1",
+          "interpretation": "必要な物を持ち合わせない",
+          "gloss": "困っている",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/—/1",
+          "fingerprint": "144e739cd5fc9aa473b6861075add360d75a9ba0d090dca333de4073c28cfe51",
+          "core": "c1",
+          "interpretation": "完成までに足りない分を求める",
+          "gloss": "必要とする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/auxiliary verb/—/1",
+          "fingerprint": "64894892c826589f1d057c7cf46750b59e5e6d117ac508bdb68774f5f29c0ec6",
+          "core": "c1",
+          "interpretation": "その行動を求める事情がない",
+          "gloss": "～しなくてよい",
+          "status": "verified"
+        },
+        {
+          "key": "extra/need to do",
+          "fingerprint": "832ed760d042f0e89b9b6b7ea9a14b1ac1ed698f09e604800a2af3e84e7e0c95",
+          "core": "c1",
+          "interpretation": "期限が行動を欠かせなくする",
+          "gloss": "～する必要がある",
+          "status": "verified"
+        },
+        {
+          "key": "extra/need A to do",
+          "fingerprint": "646b1a7e1337e97a87e7d69d0b2baa6a927bd1b7813a8902046b74b00010ee26",
+          "core": "c1",
+          "interpretation": "相手の行動を条件として求める",
+          "gloss": "～してほしい",
+          "status": "verified"
+        },
+        {
+          "key": "extra/need doing",
+          "fingerprint": "cc7742b7ddcd53466d10ecc6c8eb4c133743044135fa36481fa4393ee918d6b9",
+          "core": "c1",
+          "interpretation": "物を主語に必要な手入れを示す",
+          "gloss": "～される必要がある",
+          "status": "verified"
+        },
+        {
+          "key": "extra/need to be done",
+          "fingerprint": "1cdf402e9fb5dfa69472b7666563a3adbf4615b6d69b73362c70615157ade21f",
+          "core": "c1",
+          "interpretation": "その物に施すべき処置を示す",
+          "gloss": "交換が必要だ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/need A done",
+          "fingerprint": "500a4d1ffd9e3f434219e9507ef359ba9f5709a5b79e5e27d3e9bc52e87ab6ed",
+          "core": "c1",
+          "interpretation": "指定時点までに結果が整うことを求める",
+          "gloss": "～しておいてほしい",
+          "status": "verified"
+        },
+        {
+          "key": "extra/needn't have done",
+          "fingerprint": "cc093abc1739f22220567be980946ffaa92472e3e48bcd1e315a9eefb9ac188b",
+          "core": "c1",
+          "interpretation": "必要がないのに実際にはした",
+          "gloss": "～しなくてもよかった",
+          "status": "verified"
+        },
+        {
+          "key": "extra/didn't need to do",
+          "fingerprint": "aac912acd1a93aad315261251e65f1427b26890ec05b6495d425a249a6f92749",
+          "core": "c1",
+          "interpretation": "過去にその行動を求める事情がなかった",
+          "gloss": "～する必要がなかった",
+          "status": "verified"
+        },
+        {
+          "key": "extra/Need I ...",
+          "fingerprint": "82a5faa8a67d2208dcc1b3dbc76ad000771c613da785ef81e90d8df956d262e2",
+          "core": "c1",
+          "interpretation": "本当にその行動が必要かと問い返す",
+          "gloss": "～する必要があるか",
+          "status": "verified"
+        },
+        {
+          "key": "extra/need only do",
+          "fingerprint": "037363f1c33fa68e826350676bb3c7a17db3f15fa45c448cc55b1b62246f539e",
+          "core": "c1",
+          "interpretation": "要求されるのは一つの操作だけ",
+          "gloss": "～さえすればよい",
+          "status": "verified"
+        },
+        {
+          "key": "extra/need for",
+          "fingerprint": "4796f7f573ce5a958708c4c1bb1e4766f39228f6249935157ef6dafbc5dfc969",
+          "core": "c1",
+          "interpretation": "不足を補いたい人が増えている",
+          "gloss": "需要",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as needed",
+          "fingerprint": "f0880bcda73c40ee7fe8d0cf4c855000e38678608028b84b337098b372683220",
+          "core": "c1",
+          "interpretation": "足りなくなるたびに補う",
+          "gloss": "必要に応じて",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:86",
+      "headword": "much",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/much",
+        "https://www.merriam-webster.com/dictionary/much"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "量や程度が大きい",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 micel",
+                "meaning": "大きい、多い"
+              }
+            ],
+            "meaning": "大きさや量が大きい"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "80c0b2dfab39e1d194d867095710efec9b68e0afaeefba7876319bb585836f72",
+          "core": "c1",
+          "interpretation": "量が大きいことを否定する",
+          "gloss": "あまり多くの～ない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "a2011902a51bcaf5a110278cbca5e75e9931b607d3f106a2eea2932a7e653313",
+          "core": "c1",
+          "interpretation": "取り立てるほど大きな事柄",
+          "gloss": "たいしたこと",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3/1",
+          "fingerprint": "7a6a0973f4913341527ae7ed5fa8463f49487afa6f30d9b8686691de8d66d0ff",
+          "core": "c1",
+          "interpretation": "受け止められる量を超える",
+          "gloss": "少しきつい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/1a(1)/1",
+          "fingerprint": "3abee5dac3621ab70631f70f4d914cdac00c77311abab98bfeffca1f84b43042",
+          "core": "c1",
+          "interpretation": "比べたときの差が大きい",
+          "gloss": "ずっと",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/1a(2)/1",
+          "fingerprint": "d22fd5d0d37a233c2bf6fd0e29a3d5dab9ba6a19a633c0cedc9d8e0765f512f3",
+          "core": "c1",
+          "interpretation": "感謝の程度を強める",
+          "gloss": "大いに",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/1b(1)/1",
+          "fingerprint": "1512cf56d25a9bad724e237fc1e57641b88c265b201a0aa6227efd9c0eb8f9b3",
+          "core": "c1",
+          "interpretation": "繰り返す頻度が高いかを問う",
+          "gloss": "よく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/1b(2)/1",
+          "fingerprint": "d2f76dde94f323ab65d28f8e8c43290117402ef830e353715a73b8593d777e02",
+          "core": "c1",
+          "interpretation": "基準時刻までの隔たりが小さい",
+          "gloss": "それほど前には～ない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/1c/1",
+          "fingerprint": "3e145e14493fed449e3bebbee1b49e2f45694b1c78b3cdd7a09af3ff16d5b714",
+          "core": "c1",
+          "interpretation": "他との差が大きい第一位",
+          "gloss": "断然",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/2/1",
+          "fingerprint": "037970ed24e441eb2f2e375ae97564f6ca51b60bcfacb1cbc0234bacc65b9b4b",
+          "core": "c1",
+          "interpretation": "一致する度合いが大きい",
+          "gloss": "ほぼ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/1/1",
+          "fingerprint": "c0b8d31112da7f6bfdf8a61efc86c645e98696264033c0797a3acb842bb8a73e",
+          "core": "c1",
+          "interpretation": "全体に占める面積が大きい",
+          "gloss": "大部分",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/2/1",
+          "fingerprint": "2c9eeaeaa0606bcfe4900e08e141340a5513ddab453d89ec4797cc4c92080d5b",
+          "core": "c1",
+          "interpretation": "注目するほどの価値がない",
+          "gloss": "大したものではない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/how much 価格",
+          "fingerprint": "602d625eee069c94cc7c7295d43f66beb999550eccac8ed599bb20332f315940",
+          "core": "c1",
+          "interpretation": "支払った金額の大きさを尋ねる",
+          "gloss": "いくら",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as much ... as",
+          "fingerprint": "322a91d5afdaf9f3d13bd3689c4aed1895047eefc895a525c2f33ffcf008dae6",
+          "core": "c1",
+          "interpretation": "必要な量と同じだけ確保する",
+          "gloss": "必要なだけ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/twice as much",
+          "fingerprint": "31f4fd37a8254386da538ad11a88c9759027d5120ee60454479ce60a491f39e0",
+          "core": "c1",
+          "interpretation": "基準とする量を倍にする",
+          "gloss": "同じ量",
+          "status": "verified"
+        },
+        {
+          "key": "extra/too much",
+          "fingerprint": "6b1d0527a9aee7066761e08b501dc7d2ac84ba5ad1363cf3ff0173f0871041a8",
+          "core": "c1",
+          "interpretation": "適量の上限を超えている",
+          "gloss": "多すぎる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/much too",
+          "fingerprint": "b7154632cecdda9e6bac27cb54e3c30eb158c41f839391afba498699e95a194a",
+          "core": "c1",
+          "interpretation": "限度からのはみ出しが大きい",
+          "gloss": "あまりにも",
+          "status": "verified"
+        },
+        {
+          "key": "extra/so much ... that",
+          "fingerprint": "fabd66c0ac1e13d0505e0738c336f785b089908657b73a38002775a75df80cf6",
+          "core": "c1",
+          "interpretation": "結果を引き起こすほど量が大きい",
+          "gloss": "それほど多くの",
+          "status": "verified"
+        },
+        {
+          "key": "extra/much as 譲歩",
+          "fingerprint": "801840ce3e9faa6e3814af48b8e22ebc7803e2ec4d0790f832c0cfbe10b5e0b3",
+          "core": "c1",
+          "interpretation": "程度の大きさを認めた上で譲る",
+          "gloss": "いくら～でも",
+          "status": "verified"
+        },
+        {
+          "key": "extra/much less",
+          "fingerprint": "e7895efae2b99bd33c0ea84dd7a50c399227ff28d364d1672fcd014b6d7e65fc",
+          "core": "c1",
+          "interpretation": "さらに難しい方は当然無理だ",
+          "gloss": "まして～ない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/not much of a",
+          "fingerprint": "a4aa4def3f14d3a5256b00eb7ccf174a25e2d45a09d32339074837bf16809a39",
+          "core": "c1",
+          "interpretation": "その名に値する腕前には及ばない",
+          "gloss": "たいした～ではない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/without so much as",
+          "fingerprint": "409ca71e9063f4ebbaf5c8bea52db673a7c4fdb554726e43ecb315bdbded27f5",
+          "core": "c1",
+          "interpretation": "最低限と考える一言さえない",
+          "gloss": "～さえせずに",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as much",
+          "fingerprint": "98602b56a6971ad87dbe8d45f182c85c528e4c02959777af3ed846a0b21472dc",
+          "core": "c1",
+          "interpretation": "それと同じ内容を予想していた",
+          "gloss": "そうだと思った",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:87",
+      "headword": "how",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/how",
+        "https://www.merriam-webster.com/dictionary/how"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "様子や程度を取り出す",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 hū",
+                "meaning": "どのように"
+              }
+            ],
+            "meaning": "どのように"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adverb/1a/1",
+          "fingerprint": "7ed9e80c55e3e6de230d5308b2280eb949500c41ebee4c97bd04c303d32bd8ac",
+          "core": "c1",
+          "interpretation": "結果に至った手段を尋ねる",
+          "gloss": "どうやって",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/1b/1",
+          "fingerprint": "5ee664050dd98ac967a27264bdd6ea3a1ff8d92ce8ce3de40c9c5c8b674b6980",
+          "core": "c1",
+          "interpretation": "知る手段などないと問い返す",
+          "gloss": "どうして～できよう",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/1c/1",
+          "fingerprint": "aa57e2785be747089ce3f268c5c905a51d32d6472f0f61c348ceacff4a03b44e",
+          "core": "c1",
+          "interpretation": "受け止めるべき意味を問う",
+          "gloss": "どう",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/1d/1",
+          "fingerprint": "374811263273e03d000428783049d3a5e2ebe73a113a9c9460897a09189909b6",
+          "core": "c1",
+          "interpretation": "適切な呼び方を問う",
+          "gloss": "何と",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2/1",
+          "fingerprint": "0182e54b48b4043d1b925883917b022bf047d00e066ade9ebc5b7095ee463cda",
+          "core": "c1",
+          "interpretation": "距離の大きさを問う",
+          "gloss": "どれくらい遠く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/3/1",
+          "fingerprint": "c2b7bd9aaae07b6d96e6bda7710c4d29c33b07143de7656a0659e3dddf14f7e9",
+          "core": "c1",
+          "interpretation": "体の状態を尋ねる",
+          "gloss": "具合はどう",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/4/1",
+          "fingerprint": "eb689aa24e2893ac1231c38c99f2ca6bd84d078278fe955f6afd12c261b881c1",
+          "core": "c1",
+          "interpretation": "値段を直接聞く古い言い方",
+          "gloss": "いくら",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/conjunction/1a/1",
+          "fingerprint": "d3b3af6bce7830823f54494a426b24e385cd9caaff03e4110f3bd3cf1fff0b34",
+          "core": "c1",
+          "interpretation": "動作の手順を取り出す",
+          "gloss": "～した方法",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/conjunction/1a.also/1",
+          "fingerprint": "b8ed306cdb23afef3797184536088343d9a63c6491e23aed09998a96c836714b",
+          "core": "c1",
+          "interpretation": "当時どんな姿だったかを示す",
+          "gloss": "～の様子",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/conjunction/1b/1",
+          "fingerprint": "eed1a5af0acd24afcbfb9b30f83f7364a89cb8bf339230b49bb4d7ae18c74461",
+          "core": "c1",
+          "interpretation": "起こったことの中身を伝える",
+          "gloss": "～ということ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/conjunction/2/1",
+          "fingerprint": "c917404fbfeff7499906c1988b8d4e328d75066e856fdd6940c774a3f8389d1c",
+          "core": "c1",
+          "interpretation": "望みどおりのやり方で",
+          "gloss": "好きなように",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/1/1",
+          "fingerprint": "c5b3a7bb527bb6bcdc900e74565feb8cdc4a3b503669258480640019682dbd56",
+          "core": "c1",
+          "interpretation": "仕組みや手順に関する疑問",
+          "gloss": "どうやってという問い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/2/1",
+          "fingerprint": "35d15b58e660020a72ad3981107020e65ae6dffcba3a8536c340f57360197556",
+          "core": "c1",
+          "interpretation": "目的に対する具体的な手段",
+          "gloss": "方法",
+          "status": "verified"
+        },
+        {
+          "key": "extra/how to do",
+          "fingerprint": "d4b68137c9b1c3df68bfd28d404b8203bea528870870850db6498b3d55644a4f",
+          "core": "c1",
+          "interpretation": "これから行う動作の手順",
+          "gloss": "～の仕方",
+          "status": "verified"
+        },
+        {
+          "key": "extra/how＋形容詞 感嘆",
+          "fingerprint": "4f14674dc3dc05eb604c95bb64f8776e094a87dbc774b490fe0f62c9ae335fe4",
+          "core": "c1",
+          "interpretation": "程度の大きさを感動とともに示す",
+          "gloss": "なんて～だろう",
+          "status": "verified"
+        },
+        {
+          "key": "extra/how＋副詞 感嘆",
+          "fingerprint": "981032bc9e1ed124a7ef0b5d992dddabb0c27a4d9aec1d0bf6bb641f7387063a",
+          "core": "c1",
+          "interpretation": "速さの際立ちに驚く",
+          "gloss": "なんと速く",
+          "status": "verified"
+        },
+        {
+          "key": "extra/how long 期間",
+          "fingerprint": "2c1e5e8881b648eec19dfbda985ab91c66f29c0fc1fcaf274c8a7612179ae785",
+          "core": "c1",
+          "interpretation": "続いてきた期間の長さを問う",
+          "gloss": "どのくらいの間",
+          "status": "verified"
+        },
+        {
+          "key": "extra/how soon",
+          "fingerprint": "dd6b7dbbba8fcb3856633662bf37dc6d3ccb88cb964630e653411d53c8f3cbf2",
+          "core": "c1",
+          "interpretation": "実現までの待ち時間を聞く",
+          "gloss": "あとどのくらいで",
+          "status": "verified"
+        },
+        {
+          "key": "extra/how often",
+          "fingerprint": "4f99d6db1583402a586726f9eed875ef5ac90754fc5fc23c0498692bad8a32e8",
+          "core": "c1",
+          "interpretation": "繰り返しの頻度を測る",
+          "gloss": "どのくらいの頻度で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/how many",
+          "fingerprint": "32ffb7b8a7ed3ec3d99022f7e76a325fe1cac6251dade61f829c28bb8e133997",
+          "core": "c1",
+          "interpretation": "数えられるものの総数を尋ねる",
+          "gloss": "いくつ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/how much 比較",
+          "fingerprint": "eaadae2012af7b2bde7f4fa8b112c93822303a271cb781ddb45909e0a60b7e32",
+          "core": "c1",
+          "interpretation": "比較で生じる差の量を問う",
+          "gloss": "どれだけ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/how about",
+          "fingerprint": "6c415e35483f5eaf33ce35f3edb3a0f11d2d2a3a7544eed8a03f897a18a08a3c",
+          "core": "c1",
+          "interpretation": "案を出し相手の受け止め方を聞く",
+          "gloss": "～はどう",
+          "status": "verified"
+        },
+        {
+          "key": "extra/how come",
+          "fingerprint": "13ccb2be1d4ef0a4202899231415ece2d1c01a3f547602ed0606e3cbd454ef7d",
+          "core": "c1",
+          "interpretation": "その事態になった理由を問う",
+          "gloss": "どうして",
+          "status": "verified"
+        },
+        {
+          "key": "extra/no matter how",
+          "fingerprint": "275544afd1bb97a948475c1488b266d53ef7bda4be8ceb116451ad8c883bccf6",
+          "core": "c1",
+          "interpretation": "程度がどれほど高くても同じ",
+          "gloss": "どんなに～でも",
+          "status": "verified"
+        },
+        {
+          "key": "extra/how ... a 名詞",
+          "fingerprint": "5a9303b65b9e7beeb0861caf9ae3ca32741173513d9790c61c3514eb039b35d3",
+          "core": "c1",
+          "interpretation": "難しさの度合いを振り返る",
+          "gloss": "どれほど～か",
+          "status": "verified"
+        },
+        {
+          "key": "extra/How much ...?（現在の一般的な値段の尋ね方）",
+          "fingerprint": "3c8daa8b66b7997af62d4c060d243489112bb484f978c42eea185ad6dc123bf8",
+          "core": "c1",
+          "interpretation": "単位当たりの値段を問う",
+          "gloss": "いくら",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

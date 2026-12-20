@@ -1,0 +1,842 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:161",
+      "headword": "base",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/base",
+        "https://www.merriam-webster.com/dictionary/base"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "全体を支える足場",
+          "origin": {
+            "parts": [
+              {
+                "form": "ギリシャ語 basis",
+                "meaning": "一歩・足を置く所"
+              }
+            ],
+            "meaning": "立つための土台"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "価値や品位が低い",
+          "origin": {
+            "parts": [
+              {
+                "form": "後期ラテン語 bassus",
+                "meaning": "背が低い"
+              }
+            ],
+            "meaning": "低い・卑しい",
+            "detail": "低い・卑しい（古仏語 bas）"
+          },
+          "bridge": "高さを品位や価値に重ねる。"
+        },
+        {
+          "id": "c3",
+          "image": "化学でいう塩基",
+          "origin": {
+            "parts": [
+              {
+                "form": "フランス語 base",
+                "meaning": "塩基"
+              }
+            ],
+            "meaning": "酸と反応して塩を作る物質"
+          },
+          "bridge": "核酸を構成する塩基も指す。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "66244bdf3e250401d37dc3c7afd9d70ffbc540b58b432c5573ba983177e07ec0",
+          "core": "c1",
+          "interpretation": "丘が地面とつながる下の部分",
+          "gloss": "ふもと",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "08d5f9d4a453635c1511232ffe35a7dd08897260fefc2af616b6c8c860d7d91b",
+          "core": "c1",
+          "interpretation": "体につながって全体を支える部分",
+          "gloss": "付け根",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c(1)/1",
+          "fingerprint": "b6296743a55689bed2a5ce2d9f3db4a3d35a320011f1a8f0ca217c1d23da9bc6",
+          "core": "c1",
+          "interpretation": "柱の重さを下で受け止める台",
+          "gloss": "台座",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c(2)/1",
+          "fingerprint": "87bc8c00af3a75e9f2a8e28710b2e03e6cae8440910696262253d2ab4598aa4c",
+          "core": "c1",
+          "interpretation": "上の構造を支える最下部",
+          "gloss": "土台",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1d(1)/1",
+          "fingerprint": "61aeddbcee479782ddf83009de71b88b8f5d4f22de5496d216b5efa65738cf5d",
+          "core": "c1",
+          "interpretation": "立体を置くとき下にする面",
+          "gloss": "底面",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1d(2)/1",
+          "fingerprint": "a205f568754251287755cd83c1e6ad15d7f6d6de0ecbc06c136e0e6930b8f50b",
+          "core": "c1",
+          "interpretation": "図形の土台に見立てる一辺",
+          "gloss": "底辺",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "d8ca62be7d453daf57942e7b43d8b5b1b764b7614f4828b819e97b468f44c727",
+          "core": "c1",
+          "interpretation": "味の土台となる中心的な材料",
+          "gloss": "主材料",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "a2b272cb306393e7e336bcce254c04d5404b1aa2fc73f0888379e69241179366",
+          "core": "c1",
+          "interpretation": "他の成分を混ぜ込むもと",
+          "gloss": "基剤",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2c/1",
+          "fingerprint": "d1a9319f8640a3378b85d98ff029a5ac7a42b93a74affadbce5b2d64fbef19a1",
+          "core": "c1",
+          "interpretation": "上にのせる具を支える部分",
+          "gloss": "台",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "7f2568ed28c1fd0076f8487f354a170c99e870ac9ceca028afaf7b6f6836bcf1",
+          "core": "c1",
+          "interpretation": "次の学びを支える知識や力",
+          "gloss": "基礎",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/1",
+          "fingerprint": "f09b0d41bad24ddb979147cbc06d2e7192050d4a92e83940d7dec0c51f27d875",
+          "core": "c1",
+          "interpretation": "商売を継続的に支える客の集まり",
+          "gloss": "顧客層",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4a/1",
+          "fingerprint": "4d9fe4fcc5c38f984fa74d4100fc3a6cd7cccd0d62276a424ae09d0fee2eaf7d",
+          "core": "c1",
+          "interpretation": "違いを測るときの出発点",
+          "gloss": "比較の基準",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4c/1",
+          "fingerprint": "94b1f74306319359060cc53217417ed7e4ad657ac5bab76f0feac4416df7b4b6",
+          "core": "c1",
+          "interpretation": "各地に出かけて戻る場所",
+          "gloss": "拠点",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4c(1)/1",
+          "fingerprint": "97cab00a6f5a5bd504cd2bcd255ab04a3c61c0d419b5d5968d7353d358b23ee4",
+          "core": "c1",
+          "interpretation": "航空部隊の活動を支える施設",
+          "gloss": "航空基地",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4c(2)/1",
+          "fingerprint": "de61f69af3cb579ebb1ff0fc6aeb98aaf09859f6b32e663b7baa639cbc241e67",
+          "core": "c1",
+          "interpretation": "物資を各地へ送り出す場所",
+          "gloss": "補給基地",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4c(3)/1",
+          "fingerprint": "2b354bb9ca94dbe08ea3fb75e99972923b46d91f49e0231afa6d69f463da79ca",
+          "core": "c1",
+          "interpretation": "現場へ向かう活動の足場",
+          "gloss": "活動拠点",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4d/1",
+          "fingerprint": "5ff35164c6b05f0ab26a06d06f128332058c689fa81dc7cd94bc20857c367933",
+          "core": "c1",
+          "interpretation": "接辞をつけるもととなる部分",
+          "gloss": "語基",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4e(1)/1",
+          "fingerprint": "b58bd54a85c3b6aa1fd2f8d70e046d1a82b92da5f3b09e365cf04f64c7760b3e",
+          "core": "c1",
+          "interpretation": "繰り返しかけ合わせるもとの数",
+          "gloss": "累乗の底",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4e(2)/1",
+          "fingerprint": "271c7fd7a964b355d74835faf3fca92f0fd90750bb4a16127081dd1e21e52be8",
+          "core": "c1",
+          "interpretation": "桁が一つ上がる基準となる数",
+          "gloss": "記数法の基数",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4e(2).also/1",
+          "fingerprint": "19f50bfa688f9c10fcad04a479eab8e00d4bc3a7786ac90022a8335b7ecdf3df",
+          "core": "c1",
+          "interpretation": "二つずつまとめて桁を上げる基準",
+          "gloss": "二進法の基数",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4e(3)/1",
+          "fingerprint": "5e9951612cb5f249e37dee195782b81b66197f4a63853e73b12f6021401047ef",
+          "core": "c1",
+          "interpretation": "割合を掛けるもとの金額",
+          "gloss": "計算のもと",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5a/1",
+          "fingerprint": "908652c193156ad0c34d205119e98c77e2bc560804b5a972f898e9da79b3dfb1",
+          "core": "c1",
+          "interpretation": "走者が順に踏む足場",
+          "gloss": "塁",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5b/1",
+          "fingerprint": "a49ea8727a00190cac82b146755cc593f9604fa776e776f4077b12cd4ec5fa16",
+          "core": "c1",
+          "interpretation": "走者が触れれば安全な場所",
+          "gloss": "塁",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5c/1",
+          "fingerprint": "8e49781a355264685e138c6575daa4d1555166867e20d9e1611c9eb0a54dab8e",
+          "core": "c1",
+          "interpretation": "各塁のように漏れなく押さえる点",
+          "gloss": "必要な点",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6a/1",
+          "fingerprint": "3ba78900227cf7abcbd4f40648945c35a520e496ef3dc39ec712f1f00f30effc",
+          "core": "c3",
+          "interpretation": "酸を中和する相手となる物質",
+          "gloss": "塩基",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6b/1",
+          "fingerprint": "cb55a5d86133945ff04e25ecc04ad3d956d01c12610fc5f8b22b45fbe07964bb",
+          "core": "c3",
+          "interpretation": "核酸の中で対を作る部分",
+          "gloss": "塩基",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1/1",
+          "fingerprint": "8c7800d7fba317ae025ad986399df789c77f07b10ebc2cb39c3100493813cf20",
+          "core": "c1",
+          "interpretation": "判断を支える根拠に据える",
+          "gloss": "根拠にする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "d8ae5865b0966c02da0608a76558126024e65f557a83a8dfaf8c16d4135f94b2",
+          "core": "c1",
+          "interpretation": "活動の中心になる場所を定める",
+          "gloss": "拠点を置く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/1a/1",
+          "fingerprint": "c1f2a421a1455e1949f687eec2fae579a84d50d533c9e97a143c0c3d8eaf307b",
+          "core": "c2",
+          "interpretation": "人としての品位に欠ける",
+          "gloss": "卑しい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/1b/1",
+          "fingerprint": "99cba9eb480a5709e67da951f430bea9baeec7b3b75c942ef032ee1f4156ae91",
+          "core": "c2",
+          "interpretation": "本能の中でも品位が劣る",
+          "gloss": "低俗な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/2a/1",
+          "fingerprint": "e56ca48ade10dfd0f96e1c4b92b5b6636dc5e56c58484887070a428d8c18e0e0",
+          "core": "c2",
+          "interpretation": "貴金属より価値が低い",
+          "gloss": "貴金属でない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/2b/1",
+          "fingerprint": "5d6854990fe91e8108cfced481dd0b0ef0c0c805033e987f5174021e7328b192",
+          "core": "c2",
+          "interpretation": "不純物が多く質が劣る",
+          "gloss": "純度の低い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/1/1",
+          "fingerprint": "8d2864c8c45a2fc514b43c4815c117ca406d6e84bbebe7677eacbc661d0d5499",
+          "core": "c1",
+          "interpretation": "重ね着のいちばん下になる",
+          "gloss": "肌に接する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/2/1",
+          "fingerprint": "4fac156467f6f559013f038d3e460fea8c5f7dcf0f4ebcc40a27a9bf8d376eaa",
+          "core": "c1",
+          "interpretation": "機能を加えるもとになる",
+          "gloss": "基本の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/touch base with",
+          "fingerprint": "81164bd08fbfcabc24102b40cadfae79c5e95720644fc61c2d6b500d88c864eb",
+          "core": "c1",
+          "interpretation": "塁にちょっと触れる感覚で連絡する",
+          "gloss": "軽く連絡を取る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be based on",
+          "fingerprint": "ab07ec11f031f177a1ee832531557a274c1cd4b6adb61bee5add12450ba68722",
+          "core": "c1",
+          "interpretation": "作品の土台となる素材がある",
+          "gloss": "〜に基づく",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:162",
+      "headword": "include",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/include",
+        "https://www.merriam-webster.com/dictionary/include"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "範囲の内に入れる",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 in-",
+                "meaning": "中に"
+              },
+              {
+                "form": "claudere",
+                "meaning": "閉じる"
+              }
+            ],
+            "meaning": "内に囲い込む",
+            "detail": "内に囲い込む（includere）"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "ef76ab4d9e2586bd41bbad94b015482cad057f16acf4919a551c434f732f1622",
+          "core": "c1",
+          "interpretation": "代金で受けられる範囲に入れる",
+          "gloss": "含む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "95caebac443debf4f3b6850174095d2a248745bcd801c0fd08858f824ac1cb38",
+          "core": "c1",
+          "interpretation": "二辺が内側に角を作る",
+          "gloss": "挟む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "f492b1bebb86a0dafb6e7c78e9084e47c1954d1da5ab8c80f81a703fb845410f",
+          "core": "c1",
+          "interpretation": "境を作り全体を内に収める",
+          "gloss": "囲む",
+          "status": "verified"
+        },
+        {
+          "key": "extra/include doing",
+          "fingerprint": "667d0f8952e46cd05ad78853ae18c3b03560b8340886dc0de8ab3989a5c24fa2",
+          "core": "c1",
+          "interpretation": "仕事の範囲にその作業も入る",
+          "gloss": "〜も仕事の一つだ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be included in",
+          "fingerprint": "ba4a8f9acb062431ee101e202e4c6c5679d70fdb9002a595322e39c68138a747",
+          "core": "c1",
+          "interpretation": "合計の内訳に入っている",
+          "gloss": "含まれている",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:163",
+      "headword": "contain",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/contain",
+        "https://www.merriam-webster.com/dictionary/contain"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "内側に保つ",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 con-",
+                "meaning": "一緒に"
+              },
+              {
+                "form": "tenere",
+                "meaning": "保つ"
+              }
+            ],
+            "meaning": "ひとまとめに保つ",
+            "detail": "ひとまとめにして収める（continere）"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "d2697472fda27098fd2c164d3c19df2727f3c3d4500fb91ed45802bc7e8abdd1",
+          "core": "c1",
+          "interpretation": "容器の内側に中身を収める",
+          "gloss": "入っている",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "cf54856fd681d730efe1b41386a0e3f35fc96bd4c24a84e4da9d3dc5c9145494",
+          "core": "c1",
+          "interpretation": "一冊の中に資料を収める",
+          "gloss": "収録している",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "4839d0d3c8aebc418c951454db8bf656d01bf3884b51d1ad3ffb9664d44a2ae3",
+          "core": "c1",
+          "interpretation": "感情を表に出さず胸に収める",
+          "gloss": "抑える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "f760261ae839c06c9d8d9595dbc13ce4cff4ced9065c7e1b82cad3242a9655f3",
+          "core": "c1",
+          "interpretation": "火を一定の範囲内にとどめる",
+          "gloss": "封じ込める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2c/1",
+          "fingerprint": "c9d88aec160a4c5ee9232670e36544b8820063c56d8090d7f0b546962d7196a1",
+          "core": "c1",
+          "interpretation": "勢力が及ぶ範囲を限る",
+          "gloss": "拡大を抑える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2d/1",
+          "fingerprint": "67c16fd0261b3becbe0aed4ec79606b992950109bffd53d646ed2a3aa6d17ca0",
+          "core": "c1",
+          "interpretation": "相手の動ける範囲を狭める",
+          "gloss": "封じる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3a/1",
+          "fingerprint": "e2abb145517b665e6af65f423bf5b9d85f991aae8c8f3167a284e650dbfbf46f",
+          "core": "c1",
+          "interpretation": "同じ数が全体に一定回数収まる",
+          "gloss": "四つ分含む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3b/1",
+          "fingerprint": "cbd036e052cb3ad3e956ade0793f68ca60923d4196f2e19d82bc981638d8f94b",
+          "core": "c1",
+          "interpretation": "三本の線で内側を区切る",
+          "gloss": "囲む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/—/1",
+          "fingerprint": "4642faf47ad9e0cd1e536c9294a184b0d71edba27e95367d0f967271c8cbd200",
+          "core": "c1",
+          "interpretation": "感情があふれ出ないようにする",
+          "gloss": "こらえる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/contain oneself",
+          "fingerprint": "f33d44f8fd26a0eeeb65c94479a7c4eb6f8c408aa69ac68e088eb78f01279ce0",
+          "core": "c1",
+          "interpretation": "自分の衝動を内側にとどめる",
+          "gloss": "自分を抑える",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:164",
+      "headword": "own",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/own",
+        "https://www.merriam-webster.com/dictionary/own"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "自分のものとして持つ",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 agan",
+                "meaning": "持つ"
+              }
+            ],
+            "meaning": "所有している",
+            "detail": "所有している（過去分詞 agen）"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "f36f9b1d58b352d04f9f8bfa5c9d1f0fc45d65a1281277277273faca04f9d891",
+          "core": "c1",
+          "interpretation": "一人ずつに別の物が割り当てられる",
+          "gloss": "各自専用の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "dcb0e7fcb256e002e64528124fc13b1424a3ff423f8f522cfebfd27378507061",
+          "core": "c1",
+          "interpretation": "行為が本人のものに向かう",
+          "gloss": "自分の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "a18b0505b6aeea78ad9f909b38297d5815437e1631b24d57f3864ce3a4ee2700",
+          "core": "c1",
+          "interpretation": "自分と直接つながる身内の",
+          "gloss": "実の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1a/1",
+          "fingerprint": "25226fe5e1499bbc870dbc80a19605043db5b2fc1b08506881757c58e543a778",
+          "core": "c1",
+          "interpretation": "自分の物として権利を持つ",
+          "gloss": "所有する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1b/1",
+          "fingerprint": "f7c18ba6114f3985ecb460888c697db8c4fcee9658b162597bdbd1ff3180018b",
+          "core": "c1",
+          "interpretation": "自分の場にして観客を引きつける",
+          "gloss": "舞台を支配する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1c/1",
+          "fingerprint": "d52e512908589207f193ecd52dde8198ac4b9d410ec86ad194e8594821cc4e0b",
+          "core": "c1",
+          "interpretation": "相手を圧倒して主導権を握る",
+          "gloss": "完全にやり込める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/vi/2a/1",
+          "fingerprint": "1800d40aff5d28d62a2463fee9f4813bb0e00fd5d03422c61ec9b2bbacfe8a79",
+          "core": "c1",
+          "interpretation": "過ちを自分のものと認める",
+          "gloss": "認める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2b/1",
+          "fingerprint": "3a676dc6c717182df2db5bf320be7e7848eb25a9bf3d17dbdf28b37a31e63bcd",
+          "core": "c1",
+          "interpretation": "自分の選択の結果まで担う",
+          "gloss": "責任を引き受ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/pronoun/—/1",
+          "fingerprint": "1fd96b074855040378dc7861eb66603cf4b13311113f72052bf16e5926ef3a5d",
+          "core": "c1",
+          "interpretation": "他の人と分けず自分だけで持つ",
+          "gloss": "自分だけの",
+          "status": "verified"
+        },
+        {
+          "key": "extra/on one's own",
+          "fingerprint": "2b5657bd2e0194f09f0e7e22d1a29e6372a629874898d425d6b3001d40b9650a",
+          "core": "c1",
+          "interpretation": "自分の力だけを頼りに",
+          "gloss": "一人で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/own up to",
+          "fingerprint": "8c201cd03dc6b651862787ffcfe5af749f2fb956b9922863da5967e200064268",
+          "core": "c1",
+          "interpretation": "自分がしたことだと打ち明ける",
+          "gloss": "白状する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/hold one's own",
+          "fingerprint": "d8f90669929fc448f18e23a8e9e053699191de356c5ca7b8f116445f548f32fa",
+          "core": "c1",
+          "interpretation": "相手に押されず自分の立場を保つ",
+          "gloss": "互角に渡り合う",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:165",
+      "headword": "share",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/share",
+        "https://www.merriam-webster.com/dictionary/share"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "一つのものを分かち合う",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 scearu",
+                "meaning": "切り分けた一部分"
+              }
+            ],
+            "meaning": "切り離してできた取り分"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "土を切る刃",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 scear",
+                "meaning": "すきの刃"
+              }
+            ],
+            "meaning": "地面を切る農具の先端"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "1162f8f266decfba30f8201a1b0c5b0bf394559f3a55c842d03c733e40d5471a",
+          "core": "c1",
+          "interpretation": "一台の乗り物を一緒に使う",
+          "gloss": "相乗りする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "eda1479da91fd2c52285fd88940eee5698f0710603f90cc8972f646243c5e231",
+          "core": "c1",
+          "interpretation": "同じ思いをそれぞれが持つ",
+          "gloss": "共通して持つ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1c(1)/1",
+          "fingerprint": "60be1ee3b88b234a6bcec543c94407ad148afa6ab77da5d04022bc039e35f6b8",
+          "core": "c1",
+          "interpretation": "仲間も同じ物を使えるようにする",
+          "gloss": "共有する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1c(2)/1",
+          "fingerprint": "393a8e079d0b9599fecaca02c125ad637d1e6abcf52068cd201b228e9bb93a31",
+          "core": "c1",
+          "interpretation": "他の人も見られるように公開する",
+          "gloss": "投稿する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "6ab22cd3a4114c72a58744aa371532504c375265e33a682dc5fce7f03bfcabcf",
+          "core": "c1",
+          "interpretation": "自分の持ち分から相手に渡す",
+          "gloss": "分けてあげる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "baa9b1aa7cc037016b8df0594fba969c187221982b9390a8bf94b3f5905f564f",
+          "core": "c1",
+          "interpretation": "自分の経験を人にも伝える",
+          "gloss": "話す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4/1",
+          "fingerprint": "2945666bb2a3bd6c2acc1e1e114fc751190c88fb503333ef9cef02c1f441fe5e",
+          "core": "c1",
+          "interpretation": "全体を各人の取り分に分ける",
+          "gloss": "分配する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "e81314a4d8c9dd392e22b47f045478ce09df52657cb1d50869f336c4eeda7390",
+          "core": "c1",
+          "interpretation": "よい結果を自分の喜びとしても味わう",
+          "gloss": "喜びを分かち合う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "c7c542c5f255bfe41858e0cc2c38d659b02d718ea5c2f835c4ec7f82aa8e38ed",
+          "core": "c1",
+          "interpretation": "一つの物を交代や共同で使う",
+          "gloss": "一緒に使う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3/1",
+          "fingerprint": "e8db42a3af6ad91ee6dc4260babbab3f1413238c36b572aff992eb52b6f1fac6",
+          "core": "c1",
+          "interpretation": "胸の内を周りの人に伝える",
+          "gloss": "自分のことを話す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1a/1",
+          "fingerprint": "68832f3f189de71f5e2b95bfc6e3b5c990bdfe367d1ffe0625a855abcac68080",
+          "core": "c1",
+          "interpretation": "全体の費用から自分に回った額",
+          "gloss": "負担分",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b/1",
+          "fingerprint": "cb22e11dfc609dca6f901461b86de96ff2b2430d33e411d72594934a1f7333ab",
+          "core": "c1",
+          "interpretation": "仕事のうち自分が受け持つ部分",
+          "gloss": "分担",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2a/1",
+          "fingerprint": "ba021424b4d0ce9f70478252cc153492bba5f0ab12e3c63f57b3a3f589eb03f4",
+          "core": "c1",
+          "interpretation": "事業全体のうち自分が所有する部分",
+          "gloss": "持ち分",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2b/1",
+          "fingerprint": "8900983904f99d317b312eb2525df815d65f29c2990030275b6818af8f6b56f6",
+          "core": "c1",
+          "interpretation": "会社の持ち分を分けた一単位",
+          "gloss": "一株",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2c/1",
+          "fingerprint": "593fe4d1e23c75000ba7010ca82bd1632a6b14808379670a82f372ae7afd6e67",
+          "core": "c1",
+          "interpretation": "持ち分が市場で売買される値段",
+          "gloss": "株価",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/—/1",
+          "fingerprint": "f95358b4cd1f09e4c0cba084425132038032c675291ffc9d82192a317ba66c69",
+          "core": "c2",
+          "interpretation": "地中に入って土を切り分ける部分",
+          "gloss": "すきの刃",
+          "status": "verified"
+        },
+        {
+          "key": "extra/a fair share of",
+          "fingerprint": "4476bad50270604e434d0f2ace95fff22da48dbe43dcc414ca7fd74683927973",
+          "core": "c1",
+          "interpretation": "割り当てとして十分すぎるほどの量",
+          "gloss": "相当な数",
+          "status": "verified"
+        },
+        {
+          "key": "extra/market share",
+          "fingerprint": "0ce39a6d50d16d9c81a9c89816f489d5063d2d1bd3904d4bad577bda82dd2557",
+          "core": "c1",
+          "interpretation": "市場全体で自社が占める割合",
+          "gloss": "市場占有率",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

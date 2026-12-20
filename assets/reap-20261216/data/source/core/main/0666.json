@@ -1,0 +1,580 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:666",
+      "headword": "advent",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/advent",
+        "https://www.merriam-webster.com/dictionary/advent"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "待たれていたものがやって来る",
+          "origin": {
+            "parts": [
+              {
+                "form": "ad-",
+                "meaning": "〜へ"
+              },
+              {
+                "form": "vent（venire）",
+                "meaning": "来る"
+              }
+            ],
+            "meaning": "こちらへ到来する"
+          },
+          "bridge": "キリストの到来から、時代を変えるものの登場へ。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "37a7e4731e05d9fdccfd3e779899ce34a9fe13dab20bce25d274d8c2cfcb4b3e",
+          "core": "c1",
+          "interpretation": "降誕を待って迎える期間",
+          "gloss": "待降節",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "50b36c41d17c593f360a5bedb5866bf485e32342e987e85f0a3ee2a9042695e8",
+          "core": "c1",
+          "interpretation": "キリストが世に来る",
+          "gloss": "降誕",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "667df5cb5ffa4126f10649e624bdcf3648d2b74515be4a877786471b3ed25086",
+          "core": "c1",
+          "interpretation": "再び世に来るという約束",
+          "gloss": "再臨",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "0e2eec47ea53c95dfdfea6aed747d1978fdb520d1aa61f9079246a8e8067721c",
+          "core": "c1",
+          "interpretation": "新技術が世に姿を現す",
+          "gloss": "登場",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:667",
+      "headword": "maintain",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/maintain",
+        "https://www.merriam-webster.com/dictionary/maintain"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "手で支えて保ち続ける",
+          "origin": {
+            "parts": [
+              {
+                "form": "main（manus）",
+                "meaning": "手"
+              },
+              {
+                "form": "tain（tenere）",
+                "meaning": "保つ"
+              }
+            ],
+            "meaning": "手に持って支える"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "4c53a9fd4cfd62dd7a0c9060d41f077bbc92bf0b53ee0eb7c674e7f4111cf82d",
+          "core": "c1",
+          "interpretation": "手入れして使える状態を保つ",
+          "gloss": "維持管理する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "5c35139195c4d5270da120ecdb3162402861072026eec2332cb40cd2b49df4a8",
+          "core": "c1",
+          "interpretation": "攻撃にも拠点を手放さない",
+          "gloss": "支配を保った",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "fdb85995d17184e165ede1e8835eea0eba3571f3850b2ff26de12f7426bed5db",
+          "core": "c1",
+          "interpretation": "同じ速さを崩さず進む",
+          "gloss": "維持する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4a/1",
+          "fingerprint": "1dfd3dc094cb8ea163c7a7507e3a1a47e7e93ec5e6256a2aede65d0da1a66320",
+          "core": "c1",
+          "interpretation": "収入で家族の暮らしを支える",
+          "gloss": "養った",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4b/1",
+          "fingerprint": "a49c752852b2b0eb887bdd1542f41f6595d66dc86f043f6d6bb68605a3490595",
+          "core": "c1",
+          "interpretation": "魚が生き続ける条件を保つ",
+          "gloss": "生息を支える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5/1",
+          "fingerprint": "79a4e407c3d234a8d36cc26c7ea5a20ab65a88dbe4db62ca77d41dd651152616",
+          "core": "c1",
+          "interpretation": "自分の言い分を曲げない",
+          "gloss": "〜だと主張する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/maintain contact with",
+          "fingerprint": "1a40455d1dbc873081046274a4edefdca4901c601a60a32e6aae39bb439521ff",
+          "core": "c1",
+          "interpretation": "遠くてもつながりを絶やさない",
+          "gloss": "連絡を保った",
+          "status": "verified"
+        },
+        {
+          "key": "extra/maintain one's innocence",
+          "fingerprint": "51aee84319b08f6ec8c6296dbe360e99f47776899eb944aa2e78dd0f3588dd92",
+          "core": "c1",
+          "interpretation": "無実という立場を崩さない",
+          "gloss": "無実を主張し続けた",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:668",
+      "headword": "last",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/last",
+        "https://www.merriam-webster.com/dictionary/last"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "途切れずにもつ",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 læstan",
+                "meaning": "後を追う・続く・耐える"
+              }
+            ],
+            "meaning": "続いていく"
+          },
+          "bridge": "足跡をたどり続ける姿から、どこまでもつかへ。"
+        },
+        {
+          "id": "c2",
+          "image": "並びのいちばん後ろ",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 læt",
+                "meaning": "遅い"
+              },
+              {
+                "form": "-ost",
+                "meaning": "最も"
+              }
+            ],
+            "meaning": "最も遅い・最後の"
+          },
+          "bridge": "古英語の最上級 latost の短縮。"
+        },
+        {
+          "id": "c3",
+          "image": "靴を作る足の型",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 læste",
+                "meaning": "靴の型"
+              }
+            ],
+            "meaning": "足の形を写した型"
+          },
+          "bridge": "足跡を表す古い語に由来。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "fac7359f172652d9d50ac4fa5491c5c2d588505f784a6328aeba9dbda4ef7938",
+          "core": "c1",
+          "interpretation": "拍手の音が途切れない",
+          "gloss": "続いた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2a/1",
+          "fingerprint": "4442baeb51d0e50670a08447f131342d541c93d435ce2f76bda4f9cc0022fa95",
+          "core": "c1",
+          "interpretation": "長く使っても傷まずにもつ",
+          "gloss": "十冬もった",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2b/1",
+          "fingerprint": "cc20644a60c8cf6fcc454c88332a22453a5b00393609277c2c80e708fa2a7b23",
+          "core": "c1",
+          "interpretation": "仕事に耐えて踏みとどまる",
+          "gloss": "一週間しかもたなかった",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2c/1",
+          "fingerprint": "e072a32a1938a877b6a604e2636a4b3d984e7d415658827caa14f2111e2e9e57",
+          "core": "c1",
+          "interpretation": "朝まで命がもたなかった",
+          "gloss": "生き延びる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "20d09e1a01ba9296bc604dc94bc332e793aa9fd68100445c0a56531b67c90ce2",
+          "core": "c1",
+          "interpretation": "使っても途中で尽きない",
+          "gloss": "旅行中ずっと足りる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "65f288a0d60e369aaab72370923b712e4bf8d96a658bc2e7ad7cd52861b883bc",
+          "core": "c1",
+          "interpretation": "終点まで力がもたなかった",
+          "gloss": "最後まで走り切る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1a/1",
+          "fingerprint": "4ba35af80b9c59a10fb034cc1b11254eb78991e3fd414c257c497b020212088f",
+          "core": "c2",
+          "interpretation": "出た後に誰も残らない",
+          "gloss": "最後に出る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1b/1",
+          "fingerprint": "62c401a45e6b7d7e06f878ab856121ccff3934259ff08a0199f25ff198294713",
+          "core": "c2",
+          "interpretation": "使い切る前に残る一個",
+          "gloss": "最後の一個",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/2/1",
+          "fingerprint": "e65589f8fed252208083c0afb0684c785805054b54397f317c1d85888d0582c3",
+          "core": "c2",
+          "interpretation": "人生の終わりに近い年月",
+          "gloss": "晩年",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/3a/1",
+          "fingerprint": "8156850e21b61287ecd0555c26fb0ce284c8664c299b13436e824400baee2627",
+          "core": "c2",
+          "interpretation": "今から一番近い過去の四月",
+          "gloss": "この前の四月",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/3b/1",
+          "fingerprint": "233ce3364e87adba4b256bdc663a00a7d3256135e4dbd9a2e8b42e47726dad25",
+          "core": "c2",
+          "interpretation": "進歩の先端に位置する",
+          "gloss": "最先端",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/4a/1",
+          "fingerprint": "1933cf77c0b695e14ff046d03f873c6e6d8c0cd2a8350d94c1c25ecce3e12fbd",
+          "core": "c2",
+          "interpretation": "予想の順で一番後に来る",
+          "gloss": "最も〜しそうにない人",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/4b/1",
+          "fingerprint": "d0360d1ac69c00d56e82ab3ff45121bfdd5704b2c0f7bb98df10b21b7f01b39c",
+          "core": "c2",
+          "interpretation": "順位のいちばん下にいる",
+          "gloss": "最下位",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/4b.also/1",
+          "fingerprint": "04c652e07daba7455c6a545b47d49452a1ab9cc50c8fd717acf81b36decde398",
+          "core": "c2",
+          "interpretation": "ほかの候補が尽きて選ぶ",
+          "gloss": "最も選びたくないもの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/5a/1",
+          "fingerprint": "3bbd5ba507974a48bdeaeca3d33266dc1bcdba9670afdc7fd2100e220f69cb50",
+          "core": "c2",
+          "interpretation": "末端の一つまで含める",
+          "gloss": "一つ残らず",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/5b/1",
+          "fingerprint": "f227e7465dea892e51122c64ddc8628f4ae0442941eeba62bc57c4e297ec9fd1",
+          "core": "c2",
+          "interpretation": "後から覆せない判断を下す",
+          "gloss": "最終決定権",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/5c/1",
+          "fingerprint": "094b407fb9a8399c52fb2f11fdee5bef44a6372f9ca9d08f256a0acaf260648e",
+          "core": "c2",
+          "interpretation": "これ以上ない水準に達する",
+          "gloss": "極み",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/1/1",
+          "fingerprint": "4aa67d331c593f747315efdfc58b667a7edc11dca11694ea30ae34bcd9cd247b",
+          "core": "c2",
+          "interpretation": "ほかの物を入れ終えて加える",
+          "gloss": "最後に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/2/1",
+          "fingerprint": "4a645e7324b2de23cc505166f021519c1d347de228a7cdfb9a93ac8ba23865b4",
+          "core": "c2",
+          "interpretation": "直近の連絡にさかのぼる",
+          "gloss": "最後に連絡を受けたのは",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/3/1",
+          "fingerprint": "4f491c57c57be37792cfa4747d4e8d89f0d475fb40e33292985efabadc41d492",
+          "core": "c2",
+          "interpretation": "話の締めくくりに置く",
+          "gloss": "最後に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/—/1",
+          "fingerprint": "40ebdc5dcbe8925d713a2a99f0cafc1dc52fbe23af0b89db6a008e723b8a1b2b",
+          "core": "c2",
+          "interpretation": "使った後に残る分すべて",
+          "gloss": "残り全部",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/noun/—/1",
+          "fingerprint": "d7e55e58843a51f2e31e2e4997ff91efa087b5bec2c6a2cef7ef16bc33bc9dcf",
+          "core": "c3",
+          "interpretation": "足の形に革を沿わせる型",
+          "gloss": "靴の木型",
+          "status": "verified"
+        },
+        {
+          "key": "extra/at last",
+          "fingerprint": "a14a5d7d14a4f204c216342b1935647a0ec940b34aab52dc2eb178d35a1f9806",
+          "core": "c2",
+          "interpretation": "長く待った末に実現する",
+          "gloss": "ようやく",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as a last resort",
+          "fingerprint": "d9bdfdebb6baac9ba3ae803b57525513094ab62706bd637deb8b5db2c172ebcd",
+          "core": "c2",
+          "interpretation": "ほかの手段が尽きて頼る",
+          "gloss": "最後の手段",
+          "status": "verified"
+        },
+        {
+          "key": "extra/at the last minute",
+          "fingerprint": "8bd0afd0875f9a8666e6b228ae2393bc38fbbf095e8f063d86ca6e80dc20c23c",
+          "core": "c2",
+          "interpretation": "残り時間が尽きる寸前",
+          "gloss": "直前に",
+          "status": "verified"
+        },
+        {
+          "key": "extra/last but not least",
+          "fingerprint": "62540bed401097e7839d1cb16632ffb66cebd3a907ff3bdc38b0967f365233b8",
+          "core": "c2",
+          "interpretation": "順は最後でも重みは劣らない",
+          "gloss": "最後になりましたが",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:669",
+      "headword": "persist",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/persist",
+        "https://www.merriam-webster.com/dictionary/persist"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "抵抗があっても続く",
+          "origin": {
+            "parts": [
+              {
+                "form": "per-",
+                "meaning": "徹底して"
+              },
+              {
+                "form": "sist",
+                "meaning": "立つ"
+              }
+            ],
+            "meaning": "揺るがず立ち続ける"
+          },
+          "bridge": "人の粘り強さにも現象のしぶとさにも使う。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "27dbacecb7d0c2cfe57709cc43fcf9fe35a199fa2619459fcc0e80dc0d29d836",
+          "core": "c1",
+          "interpretation": "反対にも要求を引っ込めない",
+          "gloss": "求め続けた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3/1",
+          "fingerprint": "14ddb718d952282d547c9d4fcb2703e026723253af99c9480cc94358aba90e2c",
+          "core": "c1",
+          "interpretation": "答えを得るまで食い下がる",
+          "gloss": "しつこく尋ねた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/4/1",
+          "fingerprint": "0aa0c0e029334b49ad6e88cadb3ad2374450c03bb1bf90f7064b90314de8d7fe",
+          "core": "c1",
+          "interpretation": "換気してもにおいが消えない",
+          "gloss": "残り続けた",
+          "status": "verified"
+        },
+        {
+          "key": "extra/persist with",
+          "fingerprint": "49b2a59304a0cdd00c7c55a0fc141cd4ee32c04942033dbf2815591b4b9f2de8",
+          "core": "c1",
+          "interpretation": "難しくても練習を投げ出さない",
+          "gloss": "粘り強く続けた",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:670",
+      "headword": "examine",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/examine",
+        "https://www.merriam-webster.com/dictionary/examine"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "細かく確かめて見極める",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 examen",
+                "meaning": "重さや能力を量る手段"
+              },
+              {
+                "form": "-are",
+                "meaning": "動詞にする"
+              }
+            ],
+            "meaning": "重さを量る・吟味する"
+          },
+          "bridge": "量りにかけるように観察や質問で見極める。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "3212cdae211c86dcd9e585173490f0cbec0d250e27721233f8bb798edd0e562a",
+          "core": "c1",
+          "interpretation": "拡大して細部まで見る",
+          "gloss": "詳しく調べた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "48777b5dd25cb4b9ac489bf46e35036b8ff0f2cfbd4314fe8f41fbd7a57cad5e",
+          "core": "c1",
+          "interpretation": "傷の具合を見定める",
+          "gloss": "診察した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1c/1",
+          "fingerprint": "43d989f17af632053a1b848f5deca019c19d045a4b8ba40c145157e45eab8e10",
+          "core": "c1",
+          "interpretation": "遅れの原因を掘り下げる",
+          "gloss": "検討する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "4be75e742a48bea77718964f6804e0010d8ae6842b3f5e85b09d53e3cbd40442",
+          "core": "c1",
+          "interpretation": "質問で証言を確かめる",
+          "gloss": "尋問した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "889f62c6457ca5d1d51b4eb911c146645f3374fc793b5f8daffdabfe2699d92f",
+          "core": "c1",
+          "interpretation": "指定範囲の理解を測られる",
+          "gloss": "試験を受ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/—/1",
+          "fingerprint": "d4af4cbe4e31ef3acf32eaed0d47e390c919c5ede8159d1d1c47503cc3ba9a58",
+          "core": "c1",
+          "interpretation": "問いを出して力を測る",
+          "gloss": "試験官を務める",
+          "status": "verified"
+        },
+        {
+          "key": "extra/examine whether",
+          "fingerprint": "a380a6a9c6dcfa7b86aa1fc84d81241706719a43cc1cc2ff22dca305823c2b6e",
+          "core": "c1",
+          "interpretation": "効果の有無を確かめる",
+          "gloss": "検証する",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

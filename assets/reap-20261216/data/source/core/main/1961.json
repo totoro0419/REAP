@@ -1,0 +1,463 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:1961",
+      "headword": "long",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/longitude",
+        "https://www.etymonline.com/word/long",
+        "https://www.merriam-webster.com/dictionary/long"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "端から端まで長く伸びる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 lang",
+                "meaning": "長い、高い"
+              }
+            ],
+            "meaning": "距離や時間が長い"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "心が切実に向かう",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 langian",
+                "meaning": "切望する"
+              }
+            ],
+            "meaning": "恋しく思う"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c3",
+          "image": "買い持ちの立場",
+          "origin": {
+            "parts": [
+              {
+                "form": "英語 long",
+                "meaning": "長い"
+              }
+            ],
+            "meaning": "長い"
+          },
+          "bridge": "売り持ちのshortと対になる取引用語。時間の長さは問わない。"
+        },
+        {
+          "id": "c4",
+          "image": "東西の位置",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 longus",
+                "meaning": "長い"
+              },
+              {
+                "form": "-tudo",
+                "meaning": "性質"
+              }
+            ],
+            "meaning": "長さ"
+          },
+          "bridge": "緯度lat.と対になる経度longitudeの略。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "763a0f694d428253f019dd9a474db89f085537b6e873637d1b50070680ab3fb9",
+          "core": "c1",
+          "interpretation": "歩いて進む距離が大きい",
+          "gloss": "道のりが長い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "5fd612d2b9fa6f9a861dd8e8bdcdd32228e5a0cc2546e773865f2feeb53ea869",
+          "core": "c1",
+          "interpretation": "付け根から先までよく伸びた",
+          "gloss": "長い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1c/1",
+          "fingerprint": "5373520b7034b68943a8bb5a23c270a8ae179e03d52218f4b72cb549015706fb",
+          "core": "c1",
+          "interpretation": "体が縦にすらりと伸びた",
+          "gloss": "背の高い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1d/1",
+          "fingerprint": "59f484ced2dd05cb97fd1b3e68709ed1171795063d58ef277fd0873f0d987945",
+          "core": "c1",
+          "interpretation": "幅に比べて一方向に伸びた",
+          "gloss": "細長い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1e/1",
+          "fingerprint": "983f29c1e6d31d8f85913f1fa2745d03302c20e5a3e4a05385b521e50d3ad9f7",
+          "core": "c1",
+          "interpretation": "必要な所を越えて先まで届く",
+          "gloss": "丈が長い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1f/1",
+          "fingerprint": "d7bd7d126fd349329a19122f7c71d14479b61fb12676f2a30c394708c9d6940a",
+          "core": "c1",
+          "interpretation": "脚を足首近くまで覆う",
+          "gloss": "長ズボンの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a/1",
+          "fingerprint": "bf7a2cc1805795e19f24a09e4c25685cad341d0c60e90799046e818e6493a520",
+          "core": "c1",
+          "interpretation": "端から端までの距離を数値で示す",
+          "gloss": "全長が～ある",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2b/1",
+          "fingerprint": "ee12034ea20acd7a3131180cc817338c7ec48734d627273edff9592ddeaf2b0e",
+          "core": "c1",
+          "interpretation": "二つの寸法のうち大きい方の",
+          "gloss": "長い方の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3a/1",
+          "fingerprint": "b82a2ae5f2a423a70128f70b135ba559910471eb107b65c134901034a488493a",
+          "core": "c1",
+          "interpretation": "例年より遅くまで続く",
+          "gloss": "長引く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3b/1",
+          "fingerprint": "786467f54d87dfb8d5ae10965fdbc8770654bc4e852af7323fbb62721b4e9d5f",
+          "core": "c1",
+          "interpretation": "始まりから終わりまでの時間を示す",
+          "gloss": "～分間の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3c/1",
+          "fingerprint": "aa7d233984110b50e1c45d1f8b5f08eb147e8cd7e25cbe227fe81016e3f78d48",
+          "core": "c1",
+          "interpretation": "次の言葉まで間が空く",
+          "gloss": "長い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3d/1",
+          "fingerprint": "b0624f137703d12394870d8c8bce166d418e5abf87b500ebc8bacd4c2285544b",
+          "core": "c1",
+          "interpretation": "終わりが来ないように感じる",
+          "gloss": "退屈で長い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4a/1",
+          "fingerprint": "ffbdb35506bfde187162f2631f5d13824d3560143ace63971634c59c5557deab",
+          "core": "c1",
+          "interpretation": "項目が次々と続く",
+          "gloss": "項目の多い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4b/1",
+          "fingerprint": "6b0fdf42aab81e0e86de8e54a1d6bb270df0a3ad7ad83db879b69ce0cb721e9e",
+          "core": "c1",
+          "interpretation": "最初から最後までの文字数を示す",
+          "gloss": "～文字の長さの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4c/1",
+          "fingerprint": "5e5474beffc7fbdd2fcf40e7aebddb587b3678a693494f672fbcf62bb1810178",
+          "core": "c1",
+          "interpretation": "休日が前後に一日以上伸びた",
+          "gloss": "連休の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5a/1",
+          "fingerprint": "eaccff420445462921bfbf14a833f0a8ec9be356a50c46a8e567f03554726940",
+          "core": "c1",
+          "interpretation": "発音する時間を長く取る",
+          "gloss": "長母音の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5b/1",
+          "fingerprint": "4d1ef71539ec7c2aa402ff78c77b93c9f02298a85e41f326579b204e4d2040ef",
+          "core": "c1",
+          "interpretation": "英語のつづりで文字名と同じ母音の音を持つ",
+          "gloss": "長音の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5c(1)/1",
+          "fingerprint": "472a7d1015ff94500edd94e7bdaaac7a9e6ed0a22e3dab04689a4f88982b7fb8",
+          "core": "c1",
+          "interpretation": "韻律上二拍分の重みを持つ",
+          "gloss": "長音節の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/6/1",
+          "fingerprint": "71cd5b25fbf2b111ca9c1bbd7b587647231bfd395c93515e1cfc6d1363cb4553",
+          "core": "c1",
+          "interpretation": "ボールが遠くまで届く",
+          "gloss": "遠投の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/7/1",
+          "fingerprint": "f70ccbef9356ed7d16680df94b57b15e08c9d404b4f38ab6fcea8420145e1d39",
+          "core": "c1",
+          "interpretation": "数え終わるまで余計に時間がかかる",
+          "gloss": "遅い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/8a/1",
+          "fingerprint": "a85093e536d4b75e6d0e7ceb3c17417ee163cd16bd5eb46f5c8eff861758a92a",
+          "core": "c1",
+          "interpretation": "視野を遠い将来まで伸ばす",
+          "gloss": "長期的な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/8b/1",
+          "fingerprint": "a4b5a715f119394cf6b71e4d289f15d33fb37bf2eaff98dd135ae42afd0b0ed5",
+          "core": "c1",
+          "interpretation": "根拠から結論までに隔たりのある",
+          "gloss": "大胆な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/9/1",
+          "fingerprint": "8ae5c5d49647949163b854d2bebeb0130214fda79dcc451083ffd4e278491e88",
+          "core": "c1",
+          "interpretation": "onの後の物があり余る",
+          "gloss": "～ばかり多い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/11/1",
+          "fingerprint": "5ae207f4c6b0ef0b223cfbb2f058c08f4817e88717b722901037fc51f66fe279",
+          "core": "c1",
+          "interpretation": "的が遠いように成功の見込みが低い",
+          "gloss": "望み薄の試み",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/12/1",
+          "fingerprint": "924322778e6cc270d58348864f88edd825304176d1f95363e923fb90f41a79f0",
+          "core": "c3",
+          "interpretation": "商品を買った側の立場にある",
+          "gloss": "買い持ちの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/1/1",
+          "fingerprint": "13ffb7db8abc16af3d6c76bf1f300c028b9bcfd6794983a1d8236b48d3b5a4ad",
+          "core": "c1",
+          "interpretation": "待ち始めてから多くの時間がたって",
+          "gloss": "長い間",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/2/1",
+          "fingerprint": "9e73e49a9e180df2fe6b2b863b8f9fbe34ef582bef11227017cc6986d7900823",
+          "core": "c1",
+          "interpretation": "届く地点まで大きな距離を取って",
+          "gloss": "遠くまで",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/3/1",
+          "fingerprint": "3e879753b22d94e56cb05e6ea0f7f278d36ac0bd26ea618e2764ff1ca90cc8d3",
+          "core": "c1",
+          "interpretation": "ある時間の始めから終わりまで",
+          "gloss": "～じゅうずっと",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/4/1",
+          "fingerprint": "d1d910c31fa29e4eca5d4a3cf504d7312290b9e4e5f027331dfb9aa96389e5da",
+          "core": "c1",
+          "interpretation": "基準の時点から大きく離れて",
+          "gloss": "ずっと後に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/5/1",
+          "fingerprint": "0dad2a7c47c7b962f4a766f908266425430d1a83759c6f4cfb2ab8a0f4e99876",
+          "core": "c1",
+          "interpretation": "今の時点よりさらに先まで",
+          "gloss": "これ以上長く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/6/1",
+          "fingerprint": "891895a93890b83b7ed50e98ae84427de96f548f258ee4c50fdefd0bb426498b",
+          "core": "c1",
+          "interpretation": "狙う範囲を越えるほど遠くへ",
+          "gloss": "ラインを越えて",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/7/1",
+          "fingerprint": "5abb803718ae04ac1db107911c1edef07f01a88b2246c9b1ef38d568904df35c",
+          "core": "c3",
+          "interpretation": "取引で買った側の立場になる",
+          "gloss": "買い持ちに転じる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/1/1",
+          "fingerprint": "f9c99737097757ccb51c940a4b2c271b9b333b8d6471a6d48def36f17cbbf2c6",
+          "core": "c1",
+          "interpretation": "次の出来事までの時間が短い",
+          "gloss": "もうすぐ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/3/1",
+          "fingerprint": "62197b86afd0b0ca872aa0d13c827334ee4354f3b5f7854aef0cedf0f66e03ad",
+          "core": "c3",
+          "interpretation": "買い持ちの立場にある人々",
+          "gloss": "買い持ちの投資家",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/4a/1",
+          "fingerprint": "b311fcdfc99abc9f1e1a09ab56914af1936a6ca05a360daa0c8e122891169ae4",
+          "core": "c1",
+          "interpretation": "脚を長く覆うほうのズボン",
+          "gloss": "長ズボン",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/4b/1",
+          "fingerprint": "d25c2de22bb2692505e688e54305b4d4bfc69424579f186cd25c0b6c150999b4",
+          "core": "c1",
+          "interpretation": "同じサイズの中で着丈が長い型",
+          "gloss": "ロング丈",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/vi/—/1",
+          "fingerprint": "394c257fdc163fb61abf6233772c77c6918a1a2e57122eed54272b417f282449",
+          "core": "c2",
+          "interpretation": "手に入らないものを切なく求める",
+          "gloss": "恋しく思う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/6/abbreviation/—/1",
+          "fingerprint": "5ccfb3ce1aeb1847bc8bd4eb513ae926e41db9e2556a55767f812ab145171730",
+          "core": "c4",
+          "interpretation": "地点が基準の子午線から東西に隔たる角度",
+          "gloss": "経度",
+          "status": "verified"
+        },
+        {
+          "key": "extra/long to do",
+          "fingerprint": "76c4911a896a6b2b6d8c9d2221d88ced15e00d0ff43b8ce892df50b9bb7c27ee",
+          "core": "c2",
+          "interpretation": "実現したい思いが強く募る",
+          "gloss": "～したくてたまらない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/long for someone to do",
+          "fingerprint": "ab6b42a713f0369688711d7f16c26fd27795332e577996232880317526afb18f",
+          "core": "c2",
+          "interpretation": "誰かの行為を切実に望む",
+          "gloss": "～してほしいと願う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as long as（条件）",
+          "fingerprint": "25129b9a2ed9c14ff3fa12059951664ca4ac12a3591b5b0dd78fd2c0e79ddc9b",
+          "core": "c1",
+          "interpretation": "成り立つ範囲を条件で区切る",
+          "gloss": "～しさえすれば",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as long as（期間）",
+          "fingerprint": "ce1b6a7fd9cdc884b4afc8a888b772741dd754742f1e44960dbd07ec01912759",
+          "core": "c1",
+          "interpretation": "必要な時間の長さに合わせて",
+          "gloss": "～する限りずっと",
+          "status": "verified"
+        },
+        {
+          "key": "extra/no longer",
+          "fingerprint": "c0a49904114f655960600c428728b7906274508a2c02811b1391cf94a1bb310c",
+          "core": "c1",
+          "interpretation": "続いていたことが今は途切れた",
+          "gloss": "もはや～ない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/before long",
+          "fingerprint": "ac7cf8b37e498d0cca9abc699577d62967aa25e33954399aa799a70d06a2151c",
+          "core": "c1",
+          "interpretation": "長い時間がたつ前に",
+          "gloss": "ほどなく",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in the long run",
+          "fingerprint": "253f7048e60257ccaf68c406892f4e98d88d0680ae84df2f25d1d74db573a3c8",
+          "core": "c1",
+          "interpretation": "遠い先まで結果を見通すと",
+          "gloss": "長い目で見れば",
+          "status": "verified"
+        },
+        {
+          "key": "extra/how long",
+          "fingerprint": "c83820d28494a1850d7d2f09e23c9fa231ce7f8cfb47c27750fcc15a1a3e896c",
+          "core": "c1",
+          "interpretation": "開始から終了までの時間を問う",
+          "gloss": "どのくらいの時間",
+          "status": "verified"
+        },
+        {
+          "key": "extra/a long way from",
+          "fingerprint": "3206604eeba392d306ec544d443458a7a0bbe50cd543f6fd659a19055dddfc8a",
+          "core": "c1",
+          "interpretation": "目標に届くまで大きな隔たりがある",
+          "gloss": "まだまだ先",
+          "status": "verified"
+        },
+        {
+          "key": "extra/the long and short of it",
+          "fingerprint": "0fb4b30b8940f4313797e44b8d2593f29e507667eb7ffafdc880258937ff7c83",
+          "core": "c1",
+          "interpretation": "長短をひっくるめ要点を取り出すと",
+          "gloss": "要するに",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

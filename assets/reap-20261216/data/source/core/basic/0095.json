@@ -1,0 +1,900 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:95",
+      "headword": "really",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/really",
+        "https://www.merriam-webster.com/dictionary/really"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "実際のところ",
+          "origin": {
+            "parts": [
+              {
+                "form": "real",
+                "meaning": "実際の"
+              },
+              {
+                "form": "-ly",
+                "meaning": "様子を示す"
+              }
+            ],
+            "meaning": "現実に"
+          },
+          "bridge": "事実だと念を押す強さが、そのまま程度の強調にもなる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adverb/1a/1",
+          "fingerprint": "e90e5b1c133314c12cef2fd9d17cda736e2b7b633ea5053dc66c24339b06a2fd",
+          "core": "c1",
+          "interpretation": "見かけと事実が一致するか確かめる",
+          "gloss": "本当に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/1b/1",
+          "fingerprint": "c97b8ef8ef03696eb9295b0438864c44b71165833bf0d437becacde3347eaf87",
+          "core": "c1",
+          "interpretation": "評価に偽りがないと強調する",
+          "gloss": "実に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/1c/1",
+          "fingerprint": "76e0a1aeff9eb3b7ae34ca4b402b4d08c9a3f364fe9bed8cb93d688bbd294ff4",
+          "core": "c1",
+          "interpretation": "速さの際立ちを強く伝える",
+          "gloss": "とても",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2/1",
+          "fingerprint": "5535ac39328d6c7d5ebdc813bf92fe11c294dbe631f7086a2c6f7b48da54dc1f",
+          "core": "c1",
+          "interpretation": "本気でそうすべきだと念を押す",
+          "gloss": "本当に",
+          "status": "verified"
+        },
+        {
+          "key": "extra/not really",
+          "fingerprint": "f9a5cb925f4a9f46320db1ff2761e13790b9e1c663e92b8f9f2366a7d676213b",
+          "core": "c1",
+          "interpretation": "はっきり肯定するほどではない",
+          "gloss": "それほどでもない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/really don't",
+          "fingerprint": "01bebf8398d3612138291329022a7b734c002874323fca298bcc5d26eacde276",
+          "core": "c1",
+          "interpretation": "否定する気持ち全体を強める",
+          "gloss": "本当に～したくない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/don't really",
+          "fingerprint": "033aeaf06eae9373438ca712b3f3c31323d85f4047f11fe6f797ee002e858d90",
+          "core": "c1",
+          "interpretation": "強い希望があることを否定する",
+          "gloss": "あまり～したくない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/Really?",
+          "fingerprint": "cdb110238b0fecbca2e2698575a6198957c40d1a9991124c01385ac4555f26b1",
+          "core": "c1",
+          "interpretation": "意外な事実を聞き返す",
+          "gloss": "本当？",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:96",
+      "headword": "call",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/call",
+        "https://www.merriam-webster.com/dictionary/call"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "声を届けて応答を求める",
+          "origin": {
+            "parts": [
+              {
+                "form": "古ノルド語 kalla",
+                "meaning": "叫ぶ、呼び寄せる"
+              }
+            ],
+            "meaning": "大声で呼ぶ"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "名や判断を言い表す",
+          "origin": {
+            "parts": [
+              {
+                "form": "古ノルド語 kalla",
+                "meaning": "名づける、呼ぶ"
+              }
+            ],
+            "meaning": "名を呼ぶ"
+          },
+          "bridge": "何と呼ぶかに、話し手の評価や決定が表れる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vi/1a/1",
+          "fingerprint": "32183debf6d56744f15a75f3a7b86bb7d478148ea55cbb339af964da73ff35e7",
+          "core": "c1",
+          "interpretation": "助けが届くよう声を上げる",
+          "gloss": "叫んで求める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1b/1",
+          "fingerprint": "9184e28b51d9b6f71b1f526554a3846750543920433866c861850e2dd22e3371",
+          "core": "c1",
+          "interpretation": "必要な改善を公に訴える",
+          "gloss": "要求する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1c/1",
+          "fingerprint": "cce0308c6586747826d44ce42e94df5772fb05f54754475b2bcbd5780690f92f",
+          "core": "c1",
+          "interpretation": "仲間に届く声を発する",
+          "gloss": "鳴く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1d/1",
+          "fingerprint": "a50ef4b9d85505671f196025918cbcba8e3893a781ee235ba9a3bd95f3984441",
+          "core": "c1",
+          "interpretation": "離れた相手に回線で呼びかける",
+          "gloss": "電話する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1f/1",
+          "fingerprint": "fe7147a7e24645ea3e783f1438caf9cfcb65dce57e837d741f0a3c03bf16ef8d",
+          "core": "c1",
+          "interpretation": "踊り手に次の動きを告げる",
+          "gloss": "掛け声をかける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "0a085afd16d68b3c56d226fa0bb986bb52b838306ad00a485fa69ca06e86eb30",
+          "core": "c1",
+          "interpretation": "相手に会いに立ち寄る",
+          "gloss": "訪ねる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1a(1)/1",
+          "fingerprint": "2373e37724f4b36003f88c94143b204836bb163ab1be36caffd5d2824ccb1348",
+          "core": "c1",
+          "interpretation": "名を声にして注意を引く",
+          "gloss": "名前を呼ぶ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1a(2)/1",
+          "fingerprint": "c3e6e23214a6dc41bdfcaa9e3b5e28efc253efca898c74a1e9169836733654dd",
+          "core": "c1",
+          "interpretation": "名簿の順に声に出す",
+          "gloss": "読み上げる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1a(3)/1",
+          "fingerprint": "b8751ff32f05debb86a5ebc0d86fca9fe8ea497d458eb28e533e07b300e1b09b",
+          "core": "c1",
+          "interpretation": "試合の動きを声で届ける",
+          "gloss": "実況する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b(1)/1",
+          "fingerprint": "3494d9082b5b23b339299c7083c660e7502ed7fd6b06057fd26654be93aa0c83",
+          "core": "c1",
+          "interpretation": "用事のために来てもらう",
+          "gloss": "呼び出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b(2)/1",
+          "fingerprint": "f8afc91306fdc9be25d59d6400af94a0d3d203307ddc439df9a57ab8375669cf",
+          "core": "c1",
+          "interpretation": "眠っていた記憶を意識に呼ぶ",
+          "gloss": "思い出させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1c/1",
+          "fingerprint": "6c5ac70129c9a5c76104a18c65158e0c3b0e17c5d14e98e43836cddab82884fa",
+          "core": "c1",
+          "interpretation": "自分の進む道へ招かれる感覚",
+          "gloss": "使命を感じる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1d/1",
+          "fingerprint": "5117cc0d6fe1814926d5a9bddb82eb636bfa3338487baf085146a69912e094a1",
+          "core": "c1",
+          "interpretation": "会議のため人を集める",
+          "gloss": "招集する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1e/1",
+          "fingerprint": "f62c0da2ce603b27c1600fb9b7c8bb256a78c26e29bdb3e8b5b9cbb3397dfef8",
+          "core": "c1",
+          "interpretation": "声をかけて眠りから戻す",
+          "gloss": "起こす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1f(1)/1",
+          "fingerprint": "9f122f42b5609a6ec5fd9efe6d3f29ab23073bb5224eb2eb92dcc1c3131f2a40",
+          "core": "c1",
+          "interpretation": "中断を求める合図を出す",
+          "gloss": "タイムアウトを取る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1f(2)/1",
+          "fingerprint": "ff4eef04d5e92afb773a8e70ac8c48d95f4f0816ce3c0006b6fb2a2876c44c21",
+          "core": "c1",
+          "interpretation": "次の球を選んで合図する",
+          "gloss": "配球を指示する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1g(3)/1",
+          "fingerprint": "d9771981fe9462ed127720091083a37920539095f3b343a6b748546e6eeadf53",
+          "core": "c1",
+          "interpretation": "相手の強がりに実行で応じるよう迫る",
+          "gloss": "本気か試す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1g(4)/1",
+          "fingerprint": "00ae5e08f35425ad67ac5d550bc594a852b7fb0fa60f261b5fce7e2a2f90f1ef",
+          "core": "c1",
+          "interpretation": "問題点について説明を迫る",
+          "gloss": "指摘する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1h/1",
+          "fingerprint": "35792c22a1bcfa4d5c5816306ed5c3ddbabc53d4ba0d24e72aead79bde28854c",
+          "core": "c1",
+          "interpretation": "鳴き声で近くに誘う",
+          "gloss": "呼び寄せる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1i/1",
+          "fingerprint": "b88e8c8d6be07a86f1d07444a9a704206ca452255f0c0077129ba4c450276895",
+          "core": "c2",
+          "interpretation": "試合を終える決定を告げる",
+          "gloss": "打ち切る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1j/1",
+          "fingerprint": "5e4804fbb107e34fc9099294ceb88d7f837a4b28b18f9b824bff494274bd65b3",
+          "core": "c2",
+          "interpretation": "プレーに規則上の判断を下す",
+          "gloss": "判定する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1k/1",
+          "fingerprint": "38e3f3bb3cb0a139db79393649399db855f8fa0c7c58e1b56bb377b7067c641f",
+          "core": "c1",
+          "interpretation": "声で踊りの進行を導く",
+          "gloss": "動きを指示する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1l(1)/1",
+          "fingerprint": "df14a3be1a84df61f27e3c2d768266239192bb6fe2fa1bf4d00f88a8b71ecf4a",
+          "core": "c1",
+          "interpretation": "貸した金を戻すよう求める",
+          "gloss": "返済を求める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1m(1)/1",
+          "fingerprint": "a844faa8ebfcab2cf1b217d535d3691f3a825b95f6d66d3811cce52a20edc439",
+          "core": "c1",
+          "interpretation": "相手を指定して通話を試みる",
+          "gloss": "電話をかける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1m(2)/1",
+          "fingerprint": "b0eb7608df6cf103b821adc5bb9bf89755f936dd039de6819cada498e8ba0997",
+          "core": "c1",
+          "interpretation": "番号を宛先にして発信する",
+          "gloss": "～番にかける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1m(3)/1",
+          "fingerprint": "880f9cd70132630721a059c326c721ebc8434aa2cbde31f0d486a6cfd2595771",
+          "core": "c1",
+          "interpretation": "通信機で応答を求める",
+          "gloss": "連絡する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "dea5e16371b468010cc49c236444d5d452a64f24d562d0231a797ed7e6a1a42b",
+          "core": "c2",
+          "interpretation": "普段使う呼び名を当てる",
+          "gloss": "～と呼ぶ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b(1)/1",
+          "fingerprint": "ee8418f501459792736a849cfe184287a5bd85373acdd076714d1c1f509b3652",
+          "core": "c2",
+          "interpretation": "その評価に値するか判断する",
+          "gloss": "～とみなす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b(2)/1",
+          "fingerprint": "0b1815c22d89b9b03e5509be25107be78d6e6b02fe71c360ac9ac1f0c1a06d35",
+          "core": "c2",
+          "interpretation": "ひとまずその数字として扱う",
+          "gloss": "～ということにする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2c(1)/1",
+          "fingerprint": "7868c8569559cecba3e72331fb0a25bf17ff4d813263f562a047e35280f58e6b",
+          "core": "c2",
+          "interpretation": "結果が出る前に正しく判断する",
+          "gloss": "言い当てる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2c(2)/1",
+          "fingerprint": "a75d587f51613385375db8cfef8e812b4eb7ed4ab6bcd8c82bfe80e93491be24",
+          "core": "c2",
+          "interpretation": "結果が決まる前に選択を告げる",
+          "gloss": "宣言する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "f68d69b76a42fcdd4bbad79a67e682d2bedd5d605dd8bce015ff123f1e63df8e",
+          "core": "c1",
+          "interpretation": "必要な処理を指定して動かす",
+          "gloss": "呼び出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1a/1",
+          "fingerprint": "d375d3fe9da81ecad8b2e0b0649936c9efa1be3be4331124f2e320c672c8849a",
+          "core": "c1",
+          "interpretation": "救いを求めて発する声",
+          "gloss": "叫び声",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b/1",
+          "fingerprint": "c386ab97e8c4161bb045bec13142105e2c3276be56960a70737bb47b2987235f",
+          "core": "c1",
+          "interpretation": "動物の反応を引き出すまね声",
+          "gloss": "鳴きまね",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1c/1",
+          "fingerprint": "c5c3c7f9554c66149e04e6d2e8bce39f318d22d88050c0274ebf6ca7f8934422",
+          "core": "c1",
+          "interpretation": "動物を誘う音を出す道具",
+          "gloss": "鳥笛",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1d/1",
+          "fingerprint": "f3266a500e762d9cc61856dbb3b92bdca08eadf484bb633ad60c98f302cb4b68",
+          "core": "c1",
+          "interpretation": "鳥が遠くに届かせる声",
+          "gloss": "鳴き声",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2a/1",
+          "fingerprint": "831377fbee964118975f9bbd2289aedd48de62869ec4ad7722903b1e3a7f7430",
+          "core": "c1",
+          "interpretation": "現場へ来てほしいという連絡",
+          "gloss": "出動要請",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2b/1",
+          "fingerprint": "5c573cfe731cbe54982bb8de945617ac336d04fb2234c2453d10a61054749ba8",
+          "core": "c1",
+          "interpretation": "行動を促す音の知らせ",
+          "gloss": "合図",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2d/1",
+          "fingerprint": "b8b86f7e99e9f1fc70d4c1c6d8dc2caea7df8cb8db63c42f98f63f276252cefd",
+          "core": "c1",
+          "interpretation": "役職に就くよう求める招き",
+          "gloss": "招聘",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2e/1",
+          "fingerprint": "7702d2f4ea0dd01d2fe8d2981d746ff43151dc721c13c3b31535c645892dd9c0",
+          "core": "c1",
+          "interpretation": "内から自分を仕事へ導く声",
+          "gloss": "使命感",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2f/1",
+          "fingerprint": "9752418a79300bbeb8ae334c65b760366b5216c33fbbfa1017a680a351675504",
+          "core": "c1",
+          "interpretation": "指定の時刻に集まる指示",
+          "gloss": "集合",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2g/1",
+          "fingerprint": "d31abccee8fce01138c6924831a7780a71057c77726027458c8168f4dc931442",
+          "core": "c1",
+          "interpretation": "遠くから自分を引きつける魅力",
+          "gloss": "誘い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2i/1",
+          "fingerprint": "390aab49cfb8517197978e37a9b0c3e3eae0436f7b217ceafaf59ee1528b23d4",
+          "core": "c2",
+          "interpretation": "次に何をするか決めた指示",
+          "gloss": "作戦の選択",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3a/1",
+          "fingerprint": "3521d4ba51da5c0180c7006ab8d0c84c66ec4b7c75f535d44eb4652b46a5555c",
+          "core": "c1",
+          "interpretation": "他に先んじて時間を求める権利",
+          "gloss": "優先権",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3b/1",
+          "fingerprint": "bd5063c65a7d01b19d35323b1291e3be61f1cbef5d777a27e2a82f7d5e68339b",
+          "core": "c1",
+          "interpretation": "行動を求めるだけの理由",
+          "gloss": "必要",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3c/1",
+          "fingerprint": "7352ffecb58c9652480471018c6533373e5f8f3fc719277f2f1640e2c994c122",
+          "core": "c1",
+          "interpretation": "支払いを促す正式な知らせ",
+          "gloss": "請求",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3e/1",
+          "fingerprint": "398a78f7aa4de5819d680248aab38f5d84334aa8b63045e00f00098579f549a1",
+          "core": "c1",
+          "interpretation": "変化を求めて届く声",
+          "gloss": "要望",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4/1",
+          "fingerprint": "a07ec61b17d566468729fd3daf4a3ef4d38d1992198f77e8bdc6f72309ce45f5",
+          "core": "c1",
+          "interpretation": "名前を順に呼んで応答を確かめる",
+          "gloss": "点呼",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/5/1",
+          "fingerprint": "08baa4e786a4aa3873eac8f915863d09b40496ac5f3f0dc40895d5d7f3c273bb",
+          "core": "c1",
+          "interpretation": "相手を訪ねる短い機会",
+          "gloss": "訪問",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/6/1",
+          "fingerprint": "f415487a5a277f37d8cf55e1b2d8b60c1ae1ce1f90db9a1ba1cf968d485dd230",
+          "core": "c2",
+          "interpretation": "結果を前もって言葉にしたもの",
+          "gloss": "予想",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/8/1",
+          "fingerprint": "4e1a01cb6afb8f17a58db5342e0e39b6df5403142e1d1e5fdc12b3a5d937c054",
+          "core": "c1",
+          "interpretation": "電話で相手から届く呼びかけ",
+          "gloss": "着信",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/9/1",
+          "fingerprint": "429779ef30b4c67206b1b82e768a03b33de1f973256008da08213814bd9b2192",
+          "core": "c1",
+          "interpretation": "次の動きを促す声",
+          "gloss": "掛け声",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/10/1",
+          "fingerprint": "3c8b55a957f620d9182c8f98421e96754da4147eb99973bded0809120f52583f",
+          "core": "c2",
+          "interpretation": "審判が示した判断",
+          "gloss": "判定",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/10.also/1",
+          "fingerprint": "720642674e66f37302cbb6ac4f63cf34889fe35358913b1836719de8538507d3",
+          "core": "c2",
+          "interpretation": "どちらにするか決める権限",
+          "gloss": "判断",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/11/1",
+          "fingerprint": "694ccde7eaca05a83f37b734426a8ec6febb3047c7939eed6b975dcc9e2f37b4",
+          "core": "c1",
+          "interpretation": "指定の処理を動かす命令",
+          "gloss": "関数呼び出し",
+          "status": "verified"
+        },
+        {
+          "key": "extra/call off",
+          "fingerprint": "0405aefc2203d492ec20c67ee11b600646bb9c11b9d1686ef4de73988c8f7358",
+          "core": "c2",
+          "interpretation": "予定を取りやめると決める",
+          "gloss": "中止する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/call for 必要",
+          "fingerprint": "492bdc285b11bfb627fa9a878278765f662e3de1047b8118508ad652dc6ec5ee",
+          "core": "c1",
+          "interpretation": "仕事の側から条件を求める",
+          "gloss": "必要とする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/call for 迎え",
+          "fingerprint": "8fe24403eb77475ea65c41bd1c94f07be405df1fc61c09cf06ffc17d9de533ca",
+          "core": "c1",
+          "interpretation": "一緒に出るため相手を訪ねる",
+          "gloss": "迎えに行く",
+          "status": "verified"
+        },
+        {
+          "key": "extra/call on A to do",
+          "fingerprint": "b5e487a5095511c03ee3862bda6d1a5c4e9f586e366cdcc6fa66a60417decd27",
+          "core": "c1",
+          "interpretation": "行動すべき相手を名指しで求める",
+          "gloss": "要請する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/call on 指名",
+          "fingerprint": "a8cc626434219a186612d8a6114f4f0380cdcabff21e37b5d1e775f381439ecc",
+          "core": "c1",
+          "interpretation": "答える人を選んで声をかける",
+          "gloss": "指名する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/call back",
+          "fingerprint": "7d4f9348dccf57a9ec43d9ab9f9e9b0d96214cdd477508b290a09861a12796af",
+          "core": "c1",
+          "interpretation": "受けた連絡に電話で応じる",
+          "gloss": "かけ直す",
+          "status": "verified"
+        },
+        {
+          "key": "extra/call in",
+          "fingerprint": "1de413009e58a58304cab1413625f99a32ef8c27efb5f473690eb290d82c8fa0",
+          "core": "c1",
+          "interpretation": "外部の力を中に呼び入れる",
+          "gloss": "招く",
+          "status": "verified"
+        },
+        {
+          "key": "extra/call up",
+          "fingerprint": "8de12d29d52d2a77f915333e8374e578b48c456274bad36d0101923461e965ba",
+          "core": "c1",
+          "interpretation": "奥にあった記憶を呼び出す",
+          "gloss": "よみがえらせる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/call into question",
+          "fingerprint": "5aa0a7691a959130198ec668700143b0528aa878b68af946e986b2ba7c4edb33",
+          "core": "c2",
+          "interpretation": "確かとした判断を再び問い直す",
+          "gloss": "疑問を投げかける",
+          "status": "verified"
+        },
+        {
+          "key": "extra/close call",
+          "fingerprint": "db369bd8f00281a605df716f1c0e5b31319dc09b655287e4a1a4c1d5df03d41f",
+          "core": "c2",
+          "interpretation": "無事と危険が紙一重の局面",
+          "gloss": "危機一髪",
+          "status": "verified"
+        },
+        {
+          "key": "extra/on call",
+          "fingerprint": "5c8405a7adad2ce02ff8469dbf2b6665ff1b9cafc0d86fc099f611e828b4ec65",
+          "core": "c1",
+          "interpretation": "呼ばれればすぐ応じる状態",
+          "gloss": "待機中で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/call it quits",
+          "fingerprint": "308f56856e59c8ac112188b77310f583f1d988d6ad8eab452aa18690e83c2808",
+          "core": "c2",
+          "interpretation": "ここで終わりと宣言する",
+          "gloss": "切り上げる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/call A names",
+          "fingerprint": "97ad48cdbbd20fd827003044791c8ec0111e85ff93021eff370598121c48e033",
+          "core": "c2",
+          "interpretation": "相手を侮辱的な名で呼ぶ",
+          "gloss": "悪口を言う",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:97",
+      "headword": "before",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/before",
+        "https://www.merriam-webster.com/dictionary/before"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "基準より前に",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 be-",
+                "meaning": "そばに"
+              },
+              {
+                "form": "foran",
+                "meaning": "前方に"
+              }
+            ],
+            "meaning": "前方に、時が先に"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adverb or adjective/1/1",
+          "fingerprint": "63ea5300432d997e97363325cf44bea43e7347404dfa0af38d6511c3cf279615",
+          "core": "c1",
+          "interpretation": "進む列の前に立つ",
+          "gloss": "先に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb or adjective/2/1",
+          "fingerprint": "f9caa5d5a2f33bd0bd2dc4d627fc7e1c27393d8838241699f95c76711bfa3c62",
+          "core": "c1",
+          "interpretation": "今より前のどこかで",
+          "gloss": "以前に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb or adjective/2/2",
+          "fingerprint": "872424b4959b363e05bc603b9ed784813ba28f8281406f346ddf3605954ade20",
+          "core": "c1",
+          "interpretation": "基準の日に先立つ夜",
+          "gloss": "前夜",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/preposition/1a(1)/1",
+          "fingerprint": "6f4a02803eb2b76edd79424f361970f5d3d5e9318bbc407a3f337e4997514406",
+          "core": "c1",
+          "interpretation": "視線の先に広がる",
+          "gloss": "～の目の前に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/preposition/1a(2)/1",
+          "fingerprint": "2cd13daa9bbddefe91fc16ad20962b260e7f502108eab3f795a92ba2e8c34b6a",
+          "core": "c1",
+          "interpretation": "見ている人の正面で",
+          "gloss": "～を前に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/preposition/1b/1",
+          "fingerprint": "835a8cf84838501de5ce2734258aae5d62f5be86cc838c992b09e6975378ff81",
+          "core": "c1",
+          "interpretation": "判断する人の前に差し出される",
+          "gloss": "審議にかかって",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/preposition/1c(1)/1",
+          "fingerprint": "d1f9a994d08a93176c6416a5d1c34c67d51c0f6e1adc8cf3f607d4f89d7ca9f2",
+          "core": "c1",
+          "interpretation": "今選べるものが目の前にある",
+          "gloss": "目の前の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/preposition/1c(2)/1",
+          "fingerprint": "c651928d1aaec5bed50496e5b04802857b31f4f6a64d98be96cb4bea411cb37d",
+          "core": "c1",
+          "interpretation": "進む先で待ち受けている",
+          "gloss": "～の先に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/preposition/2/1",
+          "fingerprint": "c1bf0c63fc2fe0a3f408d81c2a3315543271eba894009c03ebbbe8a9fd0f7d5d",
+          "core": "c1",
+          "interpretation": "出来事より早い時点で",
+          "gloss": "～より前に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/preposition/3/1",
+          "fingerprint": "0c97c5ed5d81082ee0ed1e0c846d5e4e3a4d8e457ef66ebec18712bfbbb4f089",
+          "core": "c1",
+          "interpretation": "優先順位で先に置く",
+          "gloss": "～に優先して",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/conjunction/1a(1)/1",
+          "fingerprint": "2a1d38c586b632d7b19666173e2304acba2f83270ea0c3fd5c87c248167d50a8",
+          "core": "c1",
+          "interpretation": "次の行動を始めるより先に",
+          "gloss": "～する前に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/conjunction/1a(2)/1",
+          "fingerprint": "a6df19f022145c1ee2f6e9345d3b4775b40b4ca283c1fb9f8b75a5a210ee6243",
+          "core": "c1",
+          "interpretation": "行動が間に合うより早く",
+          "gloss": "～する間もなく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/conjunction/1a(3)/1",
+          "fingerprint": "11ce71b9cae756837ac22972c6346d685a23f0d78b9d8355fb49e582e3cf1341",
+          "core": "c1",
+          "interpretation": "悪い結果が起こる先に手を打つ",
+          "gloss": "～しないうちに",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/conjunction/1b/1",
+          "fingerprint": "725ec4f86b3408a8b254ef814600b5840e09236cde104145e0e46076ae633e6b",
+          "core": "c1",
+          "interpretation": "後の出来事まで時間を要した",
+          "gloss": "～するまでに",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/conjunction/1c(1)/1",
+          "fingerprint": "7b69f5a307fc70a98c835c2aa0db6abf9e5a079f83d0314063e10adbc38cc404",
+          "core": "c1",
+          "interpretation": "先に満たすべき条件を示す",
+          "gloss": "～するにはまず",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/conjunction/1c(2)/1",
+          "fingerprint": "1409788fb57850c973c3f02b5a28bb2867cf265af55bf1c9c6866400e95c2e0c",
+          "core": "c1",
+          "interpretation": "望ましくない事態より先に防ぐ",
+          "gloss": "～する前に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/conjunction/2/1",
+          "fingerprint": "adb769f23fc2996027279cf19f795314a0f73cc14040002f584666a45befbc12",
+          "core": "c1",
+          "interpretation": "二択で一方を断然優先する",
+          "gloss": "～するくらいなら",
+          "status": "verified"
+        },
+        {
+          "key": "extra/before doing",
+          "fingerprint": "3dba4d53910148a7a94a520735df17287fec58dea3746057da1202420890f2d8",
+          "core": "c1",
+          "interpretation": "作業に入る前の確認を示す",
+          "gloss": "～する前に",
+          "status": "verified"
+        },
+        {
+          "key": "extra/it won't be long before",
+          "fingerprint": "cac403fa27e49412dca6ea41f77feb128dbce4e5c0dd6c0f24da19aef27f38b1",
+          "core": "c1",
+          "interpretation": "長く待たずその時が来る",
+          "gloss": "間もなく～する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/long before",
+          "fingerprint": "c59fbf02db76e75d9e5ea9fd853b0e25eb4e6903b8d4f2f4bad687798e483eb3",
+          "core": "c1",
+          "interpretation": "二つの時点を大きく隔てて先行する",
+          "gloss": "ずっと前に",
+          "status": "verified"
+        },
+        {
+          "key": "extra/before long",
+          "fingerprint": "81d8e0c1bff642a7f0824c0d6563b5f0e8f73b77cb05d8464adedec779254708",
+          "core": "c1",
+          "interpretation": "長い時間がたつ前に",
+          "gloss": "間もなく",
+          "status": "verified"
+        },
+        {
+          "key": "extra/never before 倒置",
+          "fingerprint": "c84054a21a90c6fec6539dbaac59144478a56b45bf810f649c72c01c0a6874a7",
+          "core": "c1",
+          "interpretation": "今に至る過去をすべて否定する",
+          "gloss": "これまで一度も～ない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/the day before yesterday",
+          "fingerprint": "91d332839a518f087543f0727eafa9e359f4de4bf908f596c6439df0b0e85815",
+          "core": "c1",
+          "interpretation": "昨日よりさらに一日前",
+          "gloss": "おととい",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

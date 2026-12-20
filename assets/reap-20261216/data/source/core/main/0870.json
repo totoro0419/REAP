@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:870",
+      "headword": "trick",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/trick",
+        "https://www.merriam-webster.com/dictionary/trick"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "予想を裏切る仕掛けや技",
+          "origin": {
+            "parts": [
+              {
+                "form": "古北フランス語 trique",
+                "meaning": "欺き、計略"
+              }
+            ],
+            "meaning": "相手を欺く仕掛け"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "特有の振る舞い",
+          "origin": {
+            "parts": [
+              {
+                "form": "英語 trick",
+                "meaning": "行い、癖"
+              }
+            ],
+            "meaning": "ふと現れるその人らしい動き"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c3",
+          "image": "ひと回りの単位",
+          "origin": {
+            "parts": [
+              {
+                "form": "英語 trick",
+                "meaning": "カードの一巡、ひと当番"
+              }
+            ],
+            "meaning": "一巡して区切れるまとまり"
+          },
+          "bridge": "カードの一巡も仕事の交代も一区切り。先後は不明。"
+        },
+        {
+          "id": "c4",
+          "image": "売春の行為やその客",
+          "origin": {
+            "parts": [
+              {
+                "form": "米俗語 trick",
+                "meaning": "売春の客"
+              }
+            ],
+            "meaning": "売春に関わる俗称"
+          },
+          "bridge": "行為や客を指す俗語。"
+        },
+        {
+          "id": "c5",
+          "image": "人を軽く品定めする呼び名",
+          "origin": {
+            "parts": [
+              {
+                "form": "英語 trick",
+                "meaning": "小物、玩具などを指した古い用法もある"
+              }
+            ],
+            "meaning": "人を指す古いくだけた呼び名"
+          },
+          "bridge": "人を物のように評する古い表現。由来は不確か。"
+        },
+        {
+          "id": "c6",
+          "image": "身なりが小ぎれいな",
+          "origin": {
+            "parts": [
+              {
+                "form": "英語 trick",
+                "meaning": "着飾らせる"
+              }
+            ],
+            "meaning": "装いを整える"
+          },
+          "bridge": "装う古義は欺く語とは別の由来とも。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "afae035398ea084bec82b53b727419e42356bd66162f8fb6162fa1d6ebcbd4b0",
+          "core": "c1",
+          "interpretation": "本物らしく見せて人を誘う",
+          "gloss": "わな",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "19eadb0f75c9a33811a3a855064a5b3141a07f94524336579da5a403bf9d95c1",
+          "core": "c1",
+          "interpretation": "相手を戸惑わせて面白がる",
+          "gloss": "いたずら",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c/1",
+          "fingerprint": "2e99b449a1af082aeb1402ee271d4256b6d914ffee6317943c9237df464b4a09",
+          "core": "c1",
+          "interpretation": "客の予想を裏切る一芸",
+          "gloss": "手品",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1d/1",
+          "fingerprint": "247c6b7b71194817fd62e909e7884879624abec241b9fe63a33ec840289d2b1e",
+          "core": "c2",
+          "interpretation": "うかつにやってしまった行動",
+          "gloss": "ばかなまね",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a(1)/1",
+          "fingerprint": "14a92885409b76f1f7f14dff30d36953d08ae109addf4756fb036ee374147289",
+          "core": "c1",
+          "interpretation": "うまくいく決め手となる一手",
+          "gloss": "こつ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a(2)/1",
+          "fingerprint": "86908458136ee2ab4be1ed071a1ed7ccb3d26d25ff4d8a74828776a24d86ec90",
+          "core": "c1",
+          "interpretation": "狙った効果を引き出す",
+          "gloss": "うまくいく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "197339dd4c1be8e6d07082d0154ad38b08a54426af9559ce2f9aeb79bbeacf47",
+          "core": "c1",
+          "interpretation": "仕事に通じた人ならではの工夫",
+          "gloss": "仕事のこつ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "39b898806b13593af4f407b897e948f2783d27225ee589fbef2f4763dae055b9",
+          "core": "c1",
+          "interpretation": "光の加減が錯覚を起こす",
+          "gloss": "光のいたずら",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/1",
+          "fingerprint": "3882aec6bc83817bccb5a6c87a2ce83d506d360dd08b8393783145100ca8bce8",
+          "core": "c2",
+          "interpretation": "考えるたびに出る独特の動作",
+          "gloss": "癖",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3c/1",
+          "fingerprint": "eeab19e87206769836e6f0cae32a2acaed160b82a82702d08c7eeb56c9eccea3",
+          "core": "c2",
+          "interpretation": "本人を見分けられる声の癖",
+          "gloss": "独特の調子",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "0e53dfbca3970f2a85870df46e19381b9d4e80c13d9c60dba52ad6731820c5a1",
+          "core": "c3",
+          "interpretation": "一巡で全員が出した札のまとまり",
+          "gloss": "一巡の札",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5a/1",
+          "fingerprint": "efde48213646cb65d0f55c26dede018851d28d862d543300a3a7eba5cf21411e",
+          "core": "c4",
+          "interpretation": "性的な行為で金を得る",
+          "gloss": "売春をする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5a.also/1",
+          "fingerprint": "7ee59be079e3c451e3dbd626c20fcc4bf413d637c0d97964d6f00769009b20a0",
+          "core": "c4",
+          "interpretation": "性的な行為に金を払う人",
+          "gloss": "売春の客",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5b/1",
+          "fingerprint": "67736af8c7070d33d985f62d7384072dd754ad58068cfb288da18d2f11a53c15",
+          "core": "c3",
+          "interpretation": "交代までのひと続きの勤務",
+          "gloss": "一勤務",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5c/1",
+          "fingerprint": "7d721c2db9c7f4dc806c25dd6f7fbaae6eeb53f0f4e07f0da7289cc2ddc65bc1",
+          "core": "c3",
+          "interpretation": "一度の乗車で受け持つ仕事",
+          "gloss": "乗務",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5d/1",
+          "fingerprint": "b6c72bb957156c2236c493219be1c2226402c1ce848ef359f175aff2133ef7f5",
+          "core": "c3",
+          "interpretation": "自分に回ってきた操舵の時間",
+          "gloss": "当番",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6/1",
+          "fingerprint": "322c04e20023c12a76a0aecefa837cd9fa840aafd115285a0cbe25e4ae67c472",
+          "core": "c5",
+          "interpretation": "外見を軽く評する古い呼び方",
+          "gloss": "かわい子ちゃん",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/—/1",
+          "fingerprint": "efe73453a7582401a381b5c166038ace222caea0637e76c1ab5c46a51329a3cc",
+          "core": "c1",
+          "interpretation": "だましてinto以下の行為に誘う",
+          "gloss": "だまして〜させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/1a/1",
+          "fingerprint": "416b76842068c6420eecbf14cc62efb71bcb631835c17c7922f938ae737b29ec",
+          "core": "c1",
+          "interpretation": "答えを誤らせる仕掛けがある",
+          "gloss": "引っかけの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/1b/1",
+          "fingerprint": "24c14565f048345a7c698e0e41768e7f9d6db02bcdf167c35e8223aa76fceced",
+          "core": "c1",
+          "interpretation": "仕込まれた技を披露できる",
+          "gloss": "芸のできる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/2a/1",
+          "fingerprint": "3a67110c1a9d7b61bccef3687236154773029898d688bf4e72c72e2176c38700",
+          "core": "c2",
+          "interpretation": "ときどき動かなくなる癖がある",
+          "gloss": "時々不調になる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/2b/1",
+          "fingerprint": "17fb6580569494732763f0be2367d8a76f700d891c1f25c752bccc854be989d2",
+          "core": "c2",
+          "interpretation": "突然力が抜ける癖がある",
+          "gloss": "時々がくっとなる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/3/1",
+          "fingerprint": "9d1806888f327692869e0ee9482b6ff90fcc12b9fb1829697e1ff1932f3db369",
+          "core": "c6",
+          "interpretation": "服装の整い方をほめる古い用法",
+          "gloss": "こざっぱりした",
+          "status": "verified"
+        },
+        {
+          "key": "extra/trick someone out of",
+          "fingerprint": "3feb43b58490c0c47461828c3796116c8c83dc85694afb5d412def77c68a1939",
+          "core": "c1",
+          "interpretation": "out ofで手元から奪い去る",
+          "gloss": "だまして奪う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/up one's sleeve",
+          "fingerprint": "d8e410aa5b5d50c57475643255d4f294b0767829690ade07d994cec00804b2d8",
+          "core": "c1",
+          "interpretation": "袖の中のように技を隠し持つ",
+          "gloss": "隠し玉",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:871",
+      "headword": "load",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/load",
+        "https://www.merriam-webster.com/dictionary/load"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "受け手に載せるひとまとまりの重み",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 lad",
+                "meaning": "道、運搬"
+              }
+            ],
+            "meaning": "運んでいくもの、荷"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "773f88e026ccf07d5ab1a78742abbfe374bc9d4c1da6bc76ecaa9643f823eab3",
+          "core": "c1",
+          "interpretation": "満載で運ぶ回数を数える",
+          "gloss": "三回分の荷",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "aa96643af55c87fbea50e48b775ed5adc16b0d5d986ceb351cd4a721786d51b4",
+          "core": "c1",
+          "interpretation": "動物の背に載る重み",
+          "gloss": "積み荷",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c/1",
+          "fingerprint": "2e3ef9d782fe6dfdb011a55196182401f8358f90a51a7b79b3bcdc256ad0cb36",
+          "core": "c1",
+          "interpretation": "車が一度に運ぶ物",
+          "gloss": "積み荷",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "c06fec5aea10bb69abb72e65cd11c25f1c20f53446d8b1499e1eed32809dfcc5",
+          "core": "c1",
+          "interpretation": "棚にかかる本の力",
+          "gloss": "重み",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "a0dd5662505819c72cc5073e443b193d9f77c6c3fe9e013c286332b35ba01d0c",
+          "core": "c1",
+          "interpretation": "風が構造物にかける力",
+          "gloss": "風荷重",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b.broadly/1",
+          "fingerprint": "32d5b90897e8b30f0474783dee3262e8e70484ff29e9d0300d302ba82535106b",
+          "core": "c1",
+          "interpretation": "支える側が受ける重さ",
+          "gloss": "荷重",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "7913c06bca21d04d36c64e7297e860fb5602c55400c2271d8db659f6081985c0",
+          "core": "c1",
+          "interpretation": "心にのしかかる不安",
+          "gloss": "心の重荷",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/1",
+          "fingerprint": "dfa80cbea9213d4953cfaf7b10d32f3ec4c287be4c288727482f8a21ff3e927a",
+          "core": "c1",
+          "interpretation": "分け合って引き受ける仕事",
+          "gloss": "負担",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "6596dee44a2f11a011a73f2bf03d36daee412822e862b4c4f6afafad95f1579d",
+          "core": "c1",
+          "interpretation": "酒を大量に体に入れた状態",
+          "gloss": "ひどく酔っている",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5/1",
+          "fingerprint": "f32e9385312281be99af39ef4f188a0d493ea4337164741d55c440fbf030cb98",
+          "core": "c1",
+          "interpretation": "荷物ほどの量を時間に重ねる",
+          "gloss": "たっぷりの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6a/1",
+          "fingerprint": "6b2d3ad23f10aabf995e476a1b46b10922c9a9af1d5ae81a64881c227ec39e2e",
+          "core": "c1",
+          "interpretation": "一度に銃に込める分",
+          "gloss": "装薬などの一回分",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6b/1",
+          "fingerprint": "15985e9db96d6429beacead3cec4b80cd1c1ccd20c52d819e8fce9ea49591bcc",
+          "core": "c1",
+          "interpretation": "一度に洗濯機に入れる量",
+          "gloss": "洗濯一回分",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/7/1",
+          "fingerprint": "0cc27c5da0a0561858bcf4c7bef7fc3f4ff4cfebc446157d91e8724cb1328134",
+          "core": "c1",
+          "interpretation": "機械が引き受ける仕事の重さ",
+          "gloss": "負荷",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/8a/1",
+          "fingerprint": "191965135799d7b646ddfdd367ed07650d1a51e375ee70b14ba28f7e06b4d446",
+          "core": "c1",
+          "interpretation": "都市全体が必要とする電力",
+          "gloss": "電力負荷",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/8b/1",
+          "fingerprint": "c9ca88849160b569a1f0c9340d88d51a5e4f95b0ea16b3acde1a0b3255cb38da",
+          "core": "c1",
+          "interpretation": "回路の中で電力を使う部分",
+          "gloss": "負荷",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/9a(1)/1",
+          "fingerprint": "455cc7d2e86a7ffbb247952cbb5f34cd120032a15a0503a5189b39e558f3f551",
+          "core": "c1",
+          "interpretation": "一度に抱える授業の量",
+          "gloss": "履修量",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/9a(2)/1",
+          "fingerprint": "2583f16ee154afff008ca9de5d251fdcf07855c35ba2ec6e2d5ff6af4d715c7f",
+          "core": "c1",
+          "interpretation": "工場が引き受ける生産量",
+          "gloss": "生産ノルマ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/9b/1",
+          "fingerprint": "8d0d080d8f5ec2b50fab28ea23638d629ebaccb449519f51f44ba2d8a082b686",
+          "core": "c1",
+          "interpretation": "通信網が処理する仕事の量",
+          "gloss": "負荷",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/10/1",
+          "fingerprint": "8504c17d5a25b890668c4fd0d55fd3375ebd45cdb5a34c43245d0b1b6b202bb5",
+          "core": "c1",
+          "interpretation": "驚くような物に注意を引く口語",
+          "gloss": "ちょっと見て",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/11/1",
+          "fingerprint": "c5f36e8f49ea2cb4e6c4006fb6d0fabbcfd6c32e4f7a2ce7d5ccc616be4e660f",
+          "core": "c1",
+          "interpretation": "体内に存在するウイルスの量",
+          "gloss": "ウイルス量",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/12/1",
+          "fingerprint": "74c83c84e8f9dcfcc247cec01b846fdec050ef164039cf0f815df2f1c7bf7120",
+          "core": "c1",
+          "interpretation": "購入時の代金にかかる費用",
+          "gloss": "販売手数料",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1a/1",
+          "fingerprint": "413ae9548ac0f3a4c1789a60350c42c6dd04c832bf8847407ab3f0aa422d2218",
+          "core": "c1",
+          "interpretation": "車にwith以下の荷を載せる",
+          "gloss": "積み込む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1b/1",
+          "fingerprint": "cb8c754281bdc620f6ac96b9da06db754841f6c1de888d9ec1242fa366e267af",
+          "core": "c1",
+          "interpretation": "intoが積み込む先を示す",
+          "gloss": "運び入れる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2a/1",
+          "fingerprint": "9a4b20d01d3e8751ad80996f38dce0a193f8d4be07ae96a53b78ea37e0a557e5",
+          "core": "c1",
+          "interpretation": "downで負債が重くのしかかる",
+          "gloss": "借金を背負わせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2b/1",
+          "fingerprint": "05ea909499467a16de1f7007d124fb93cb71d901ad1b464d62268c694f449542",
+          "core": "c1",
+          "interpretation": "ontoの相手に仕事を集中させる",
+          "gloss": "押しつける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3a(1)/1",
+          "fingerprint": "2dc6d2884d6a5226e1657b37d1a80ff19c3d2c7a2fb9c90cbe0a4a6e413eb35f",
+          "core": "c1",
+          "interpretation": "積もった重みで枝をたわませる",
+          "gloss": "重みで押し下げる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3a(2)/1",
+          "fingerprint": "25c84e999689d7ce2709e0fa8fac84663c015f4db2f4a0006d4d610801730af8",
+          "core": "c1",
+          "interpretation": "重みを加えて土台を安定させる",
+          "gloss": "重しを入れる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3c/1",
+          "fingerprint": "c779c9119334fe72813876797dd923112159bf8e5c646f0fd7394b0810950cab",
+          "core": "c1",
+          "interpretation": "重心を偏らせ出る目を操る",
+          "gloss": "不正な細工をする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3d/1",
+          "fingerprint": "94a4dffa5c6ebd791b224c9d7aab470cebf1a7463c16daadf710de1becba283a",
+          "core": "c1",
+          "interpretation": "条件に重みを付け一方に有利にする",
+          "gloss": "有利に偏らせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3e/1",
+          "fingerprint": "407c53798b84110e37d5bd04779d6069e4d553b0d0c1869fdca8fc40673ac0af",
+          "core": "c1",
+          "interpretation": "言葉に重い記憶がのしかかる",
+          "gloss": "背負わせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3f/1",
+          "fingerprint": "a7e7ed03e4cd281bf8973d0dd16f124f39eca07404364a89c3359323111cb921",
+          "core": "c1",
+          "interpretation": "中を誘導的な質問で満たす",
+          "gloss": "ぎっしり含む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/4a/1",
+          "fingerprint": "559c2e73db6a4146625664f2ecc2a50b9467e36b55c31a024e219299c569a4cf",
+          "core": "c1",
+          "interpretation": "upで持てるだけ積んでやる",
+          "gloss": "たっぷり持たせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/4b/1",
+          "fingerprint": "3ae389e115b6bf640691c29b268c85784db850769cd4d14f0479068415fd5a5d",
+          "core": "c1",
+          "interpretation": "すべての塁を走者で埋める",
+          "gloss": "満塁にする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/5a/1",
+          "fingerprint": "a4904a441aa0edc0ce8a12243f7fbb5bf811ffec93afb6446212347edfe2afd6",
+          "core": "c1",
+          "interpretation": "機械の中を食器で満たす",
+          "gloss": "食器を入れる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/5b/1",
+          "fingerprint": "8b0b91ee03d0558b453fa8a4c9b06a5bb3c4855ca66d6efceae8d228bc46b590",
+          "core": "c1",
+          "interpretation": "使う紙を機械に入れる",
+          "gloss": "補充する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/5c/1",
+          "fingerprint": "62c1b882bd096d316c97a9eef76162121384ef4edd2aa6606f4350c806de3dc2",
+          "core": "c1",
+          "interpretation": "データを記憶領域に移す",
+          "gloss": "読み込む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/5d/1",
+          "fingerprint": "45d3d628bc4ec676be06e463cfe9d8c2788f0cb90758ec55ddb6fad4b5da566f",
+          "core": "c1",
+          "interpretation": "カードに使える金額を加える",
+          "gloss": "チャージする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/6/1",
+          "fingerprint": "792a30460e522d749d5aae351dc9c5e5cc02f8d7d4b0e24096a619460ece8aed",
+          "core": "c1",
+          "interpretation": "飲み物に薬をたっぷり入れる",
+          "gloss": "大量に混ぜる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1/1",
+          "fingerprint": "335ffa707e1f1ac395cc6418f71018f9e4d939fc488fd8ef9ae0877bdf903b10",
+          "core": "c1",
+          "interpretation": "船が人や車を受け入れる",
+          "gloss": "積み込み中である",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/2/1",
+          "fingerprint": "e514f39fcc17c078c460c6d3c8cd6655f3b88ffc4797fa5d614a169ec2f74471",
+          "core": "c1",
+          "interpretation": "荷下ろしと逆に荷を載せる",
+          "gloss": "荷を積む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/3/1",
+          "fingerprint": "9d2c5e9d253ee23d372d03a4dd3355475cd5ac799feb84cf8b344e90ceb5964b",
+          "core": "c1",
+          "interpretation": "人が次々と車内に入る",
+          "gloss": "乗り込む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/4/1",
+          "fingerprint": "ef3042f81bca8258c80994bfa60abb1fc06b28c2d534cef8639eedd94da6c3b6",
+          "core": "c1",
+          "interpretation": "データが表示できる状態になる",
+          "gloss": "読み込まれる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/load up on",
+          "fingerprint": "8e25b8d2330b8370b966258b98ee2d6ab92aab35b47ee178009a1cd67f3db8c9",
+          "core": "c1",
+          "interpretation": "up onで必要な物を買いためる",
+          "gloss": "まとめて買い込む",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

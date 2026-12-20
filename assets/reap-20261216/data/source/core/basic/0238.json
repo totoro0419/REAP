@@ -1,0 +1,851 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:238",
+      "headword": "often",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/often",
+        "https://www.merriam-webster.com/dictionary/often"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "何度も繰り返す",
+          "origin": {
+            "parts": [
+              {
+                "form": "中英語 oft",
+                "meaning": "しばしば"
+              },
+              {
+                "form": "-en",
+                "meaning": "語尾の拡張"
+              }
+            ],
+            "meaning": "何度も"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adverb/—/1",
+          "fingerprint": "459f11dd515583051e9430f3c983ddcd15b23d8972e4385a580d8dc17cafdd33",
+          "core": "c1",
+          "interpretation": "同じことが何度も起こる",
+          "gloss": "よく",
+          "status": "verified"
+        },
+        {
+          "key": "extra/how often",
+          "fingerprint": "9f4445c09b50ea8c6780ae124cce44152bb022d866d0a2da635a9cea50a22cf1",
+          "core": "c1",
+          "interpretation": "繰り返す頻度を問う",
+          "gloss": "どのくらいの頻度で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/more often than not",
+          "fingerprint": "c23bd68b53d7ba6a30afa78bb25cdb82de985f3e2602c9ddea3a76943b269015",
+          "core": "c1",
+          "interpretation": "起こらない時より起こる時が多い",
+          "gloss": "たいてい",
+          "status": "verified"
+        },
+        {
+          "key": "extra/every so often",
+          "fingerprint": "8c2b45d68b6c904ea838177b9e18caaf59f763f1648630989ae46ca4f0551e82",
+          "core": "c1",
+          "interpretation": "間を置いて繰り返し起こる",
+          "gloss": "時折",
+          "status": "verified"
+        },
+        {
+          "key": "extra/not very often",
+          "fingerprint": "abcb84fd9f3d17fd33258139e59297c64716cb72d1a26bebf4fcab26647cbfa9",
+          "core": "c1",
+          "interpretation": "頻度の高さを否定する",
+          "gloss": "あまり〜ない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as often as",
+          "fingerprint": "218287ca8035fb5462e1f8005c0bfdb15a6c8bacea4ac321d91c12476b653726",
+          "core": "c1",
+          "interpretation": "望む回数だけ繰り返せる",
+          "gloss": "何度でも",
+          "status": "verified"
+        },
+        {
+          "key": "extra/all too often",
+          "fingerprint": "c7b4d4a8d3ff4c73ebfa6cbe05552ed1176aa59e4520642d4b19268dc2d19d16",
+          "core": "c1",
+          "interpretation": "望ましくない事態が多すぎる",
+          "gloss": "あまりにもしばしば",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:239",
+      "headword": "train",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/train",
+        "https://www.merriam-webster.com/dictionary/train"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "後ろに連なる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古仏語 train",
+                "meaning": "引きずる裾・行列"
+              }
+            ],
+            "meaning": "引きずる裾・行列"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "一定方向へ導く",
+          "origin": {
+            "parts": [
+              {
+                "form": "古仏語 trainer",
+                "meaning": "引っ張る"
+              }
+            ],
+            "meaning": "引っ張る"
+          },
+          "bridge": "繰り返し導けば動きが身につく。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "312fef9f55ab2cbc3eadc4c66a65a36c6dff1907ea89a4e0aa9c4b118c4a68e3",
+          "core": "c1",
+          "interpretation": "車両が連結して進む",
+          "gloss": "列車",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "ee6689fe4c117641a21f6b84dcd415ac470b5e72df4bd454634af6f1e2b94df7",
+          "core": "c1",
+          "interpretation": "荷物を載せた車がつながる",
+          "gloss": "運搬車列",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "61eb87cd2a0cd7d955f056a373ac4ac7428f6dbd4933fa70afebb6e2598e9a8b",
+          "core": "c1",
+          "interpretation": "主人の後に人々が従う",
+          "gloss": "従者の一行",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "60d1537d3bec078d5102d55e93a891e04a612f7ddfdedf1b231feb07911ef1f6",
+          "core": "c1",
+          "interpretation": "人が前後に連なって進む",
+          "gloss": "行列",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2c/1",
+          "fingerprint": "62875bba5b9cd3663d948616e1ea80d9d5928ab0f68ae83b60532e6e1e55de2b",
+          "core": "c1",
+          "interpretation": "通った跡に光が長く続く",
+          "gloss": "光の尾",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "ec1883bd546549d95550de78a0d7d1d1b47157c1b366a627b25773abafd0900c",
+          "core": "c1",
+          "interpretation": "考えが次々につながる",
+          "gloss": "思考の流れ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/1",
+          "fingerprint": "a9884290b891e480d0dc6847b5418b6420e86f90ebdc64ae4c224a80a9e99179",
+          "core": "c1",
+          "interpretation": "連続した変化を始動させる",
+          "gloss": "引き起こす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3c/1",
+          "fingerprint": "2bc0fd5fd5c443fd6d1114711c6f71a9f9f376a4159e9a96558b013df4bc9dc7",
+          "core": "c1",
+          "interpretation": "出来事の後に結果が続く",
+          "gloss": "〜に伴って",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "eab9641475143688e394f74262c816df9682f5fadbedb867f96606b34fabafb2",
+          "core": "c1",
+          "interpretation": "歯車が順にかみ合ってつながる",
+          "gloss": "歯車列",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5/1",
+          "fingerprint": "9f97969f3cabf6bdfd14eacbed04a7fca1409a5a0f5df66802f560747de3e902",
+          "core": "c1",
+          "interpretation": "衣装の後ろに長く続く部分",
+          "gloss": "引き裾",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6/1",
+          "fingerprint": "a59a52cf800d45bbdc6420d6a4dcca0a805e715d5a39be3623bf5e6cd6c57679",
+          "core": "c1",
+          "interpretation": "軍の後ろから物資を運ぶ隊列",
+          "gloss": "補給部隊",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1a/1",
+          "fingerprint": "d70298201de8c6e17934ed65fd83f3fcdc76bd8a0538c3b6beb392b4a01da41e",
+          "core": "c2",
+          "interpretation": "必要な動作を身につけさせる",
+          "gloss": "訓練する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1b/1",
+          "fingerprint": "bfca9fd500a984015161b6ebb42a179e90eea71e914160d85bffc38521dc6773",
+          "core": "c2",
+          "interpretation": "練習で感覚を鋭くする",
+          "gloss": "鍛える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "802f785b0b91e49e93a516638d98f5d33db31354c7581a2532d745cb54ed41ec",
+          "core": "c2",
+          "interpretation": "競走に向けて馬を仕上げる",
+          "gloss": "調教する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3/1",
+          "fingerprint": "f5cf567a711f3fff82119ca85f6d3cfa72fb34b9f14d4cc086efaae314916abb",
+          "core": "c2",
+          "interpretation": "つるを伸ばす方向を整える",
+          "gloss": "誘引する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/4/1",
+          "fingerprint": "ac59f02fabd67789bdbcdb4411130db61b6249e1432ba331129db125cde8a5cd",
+          "core": "c2",
+          "interpretation": "機器の先を目標に合わせる",
+          "gloss": "向ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/5/1",
+          "fingerprint": "8090c5c748241d017b4470f7b3c082f67a98e15fb0fc23546aa96f394cf908d8",
+          "core": "c1",
+          "interpretation": "布を後ろに長く垂らして歩く",
+          "gloss": "引きずる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1/1",
+          "fingerprint": "6388478e71d770fa36f05b3c6fd029451bf0cc6abcd28b3b634611e1629382ef",
+          "core": "c2",
+          "interpretation": "目標に向け体を鍛える",
+          "gloss": "練習する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/2/1",
+          "fingerprint": "1e6fe88aec59457afaa9a047cf773a4c12e66f0ee0b7556e058f0994e981e448",
+          "core": "c1",
+          "interpretation": "列車を移動手段にする",
+          "gloss": "列車で行く",
+          "status": "verified"
+        },
+        {
+          "key": "extra/train as",
+          "fingerprint": "946e58c327869cccb881c10af8151ed8639a0589916a25debf6110eb86e71a97",
+          "core": "c2",
+          "interpretation": "職業に必要な技能を習う",
+          "gloss": "養成課程を受ける",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be trained in",
+          "fingerprint": "deab7449352b9be5ebd711999639eb968e63fd40d1bc4ae677f0e24318a21cc3",
+          "core": "c2",
+          "interpretation": "特定分野の技能を身につける",
+          "gloss": "訓練を受ける",
+          "status": "verified"
+        },
+        {
+          "key": "extra/train oneself to",
+          "fingerprint": "c73b3883aa5b2a5bd2f1785277da270b8c552c5dd33df4c074abb286ffd83437",
+          "core": "c2",
+          "interpretation": "自分に習慣を定着させる",
+          "gloss": "習慣づける",
+          "status": "verified"
+        },
+        {
+          "key": "extra/change trains",
+          "fingerprint": "876bedc66a38800da25666b21d9e8f646eacfb3a51f988ec8f794db0f7a95440",
+          "core": "c1",
+          "interpretation": "乗っている列車を替える",
+          "gloss": "乗り換える",
+          "status": "verified"
+        },
+        {
+          "key": "extra/by train",
+          "fingerprint": "b6ef107a5dd9cb55593b49758174fa5229bd5603730034c8c29f875ac035a2c8",
+          "core": "c1",
+          "interpretation": "車両の連なりで移動する",
+          "gloss": "列車で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/catch a train",
+          "fingerprint": "35cd9fe31cf28450e36a4a898a97eebf4a3b6826335bed6662e8514904e48645",
+          "core": "c1",
+          "interpretation": "出発に間に合って乗る",
+          "gloss": "列車に乗る",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:240",
+      "headword": "possible",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/possible",
+        "https://www.merriam-webster.com/dictionary/possible"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "実現の余地がある",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 posse",
+                "meaning": "できる"
+              },
+              {
+                "form": "-ibilis",
+                "meaning": "〜し得る"
+              }
+            ],
+            "meaning": "実行できる"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "f7191be97dedd997ded48edaa9d08b0b3f509a2ceae5f20bb6ee5e50011b457b",
+          "core": "c1",
+          "interpretation": "条件が許すかどうかを問う",
+          "gloss": "可能な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "3f0d60a440e67fd1c1b892aa53c73eed292a21cee435ea74d6e1c660112e219a",
+          "core": "c1",
+          "interpretation": "成立し得るものを全て含める",
+          "gloss": "考えられる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a/1",
+          "fingerprint": "2969ee868c017454cd285f79b1168467153c3cffd601c1e5655b5c2c567d2c07",
+          "core": "c1",
+          "interpretation": "将来起こる恐れがある",
+          "gloss": "起こり得る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2b/1",
+          "fingerprint": "6ee8d3ccce8fa058cdcef50957505d434b7e27267b41d300b0374dfc5dacd2e3",
+          "core": "c1",
+          "interpretation": "成り立つ説明の一つを示す",
+          "gloss": "あり得る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3/1",
+          "fingerprint": "b203f680fe67ca05a10dc71c53ea988467579ecafa79a9f31c9e39aaa4f68f16",
+          "core": "c1",
+          "interpretation": "選べる対象として残っている",
+          "gloss": "候補の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/it is possible that",
+          "fingerprint": "f985429902acbe944c9f9bf0bc8ed9745b68c12d1e2e159f4976ce8250eafa7b",
+          "core": "c1",
+          "interpretation": "事実である可能性を残す",
+          "gloss": "〜かもしれない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/make it possible for A to do",
+          "fingerprint": "2cf3b6beef87c2cad15ccbbac4555811ad740a425376b51bfc5faa6cd911507f",
+          "core": "c1",
+          "interpretation": "障害が除かれて実現できる",
+          "gloss": "可能にする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as ... as possible",
+          "fingerprint": "67e351097e5fa0d4e5b6b4bfbe8944b9d5218231f2106eed96fd8db0246114e7",
+          "core": "c1",
+          "interpretation": "実現できる最短の限度まで",
+          "gloss": "できるだけ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/if possible",
+          "fingerprint": "b0afafbffc316b60049bfca3695e1c337eab034442f90fe3b3c7efe86436a8b1",
+          "core": "c1",
+          "interpretation": "条件が許す場合だけ",
+          "gloss": "可能なら",
+          "status": "verified"
+        },
+        {
+          "key": "extra/best possible",
+          "fingerprint": "7368c958f2a1c31e38d6fbacedfb08b7fff688bc53b32fa53cd1c524d769eb26",
+          "core": "c1",
+          "interpretation": "実現できる最高の水準を求める",
+          "gloss": "可能な限りの",
+          "status": "verified"
+        },
+        {
+          "key": "extra/whenever possible",
+          "fingerprint": "fbc2f9999bc4983e60a25d9f382c7c2ff996520dff3b52314c6d723276998812",
+          "core": "c1",
+          "interpretation": "条件が許す機会を逃さない",
+          "gloss": "できる限りいつも",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:241",
+      "headword": "actually",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/actually",
+        "https://www.merriam-webster.com/dictionary/actually"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "事実に目を向ける",
+          "origin": {
+            "parts": [
+              {
+                "form": "actual",
+                "meaning": "現実の"
+              },
+              {
+                "form": "-ly",
+                "meaning": "副詞を作る"
+              }
+            ],
+            "meaning": "現実には"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adverb/1/1",
+          "fingerprint": "889d969363e0afb76b7a505d1d329d954d9ad1a767b0deced9f6730fe0629ac1",
+          "core": "c1",
+          "interpretation": "図と現実の位置を区別する",
+          "gloss": "実際に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2/1",
+          "fingerprint": "dc7cf0ff290b3c24f818476714a957c10925758347ae1e97f3e8f45906483675",
+          "core": "c1",
+          "interpretation": "予想を裏切る事実を強調する",
+          "gloss": "本当に",
+          "status": "verified"
+        },
+        {
+          "key": "extra/文頭での訂正",
+          "fingerprint": "7fe782774a65824620f4c5d3981315489ec313465afde05baa85c42075288407",
+          "core": "c1",
+          "interpretation": "相手の思い違いをやわらかく正す",
+          "gloss": "実は",
+          "status": "verified"
+        },
+        {
+          "key": "extra/not actually",
+          "fingerprint": "ee17c6799077badfebd4b47eded3cd17d68dd8e9efc5c68a6cb02ff800c31418",
+          "core": "c1",
+          "interpretation": "連絡と直接会った事実を区別する",
+          "gloss": "実際に",
+          "status": "verified"
+        },
+        {
+          "key": "extra/文末での打ち明け",
+          "fingerprint": "684b97204fd729d7b07ff74203fbf6e3cea50332153673362d853985cf393e5e",
+          "core": "c1",
+          "interpretation": "本音を後から付け足す",
+          "gloss": "実を言うと",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:242",
+      "headword": "rather",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/rather",
+        "https://www.merriam-webster.com/dictionary/rather"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "一方を優先する",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 hraþe",
+                "meaning": "速く"
+              },
+              {
+                "form": "-or",
+                "meaning": "より"
+              }
+            ],
+            "meaning": "より早く・より進んで"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "予想より程度が高い",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 hraþe",
+                "meaning": "速く"
+              },
+              {
+                "form": "-or",
+                "meaning": "より"
+              }
+            ],
+            "meaning": "より早く・より進んで"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adverb/1/1",
+          "fingerprint": "4929dfbff3e129327b582780d4758bee772aede821b640a9de34ce596b55db6b",
+          "core": "c1",
+          "interpretation": "二つを比べてふさわしい方を選ぶ",
+          "gloss": "〜よりむしろ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2/1",
+          "fingerprint": "51a8ad0e64c70f7ca83781124c5350e9efbfda118d1fe129aa9d3875e664aa53",
+          "core": "c1",
+          "interpretation": "待つより歩く方を選ぶ",
+          "gloss": "むしろ〜したい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/3/1",
+          "fingerprint": "0d3567f2e9a14163feedd1aeb693f06c49a5ec577af683206243ae9b565fc2e7",
+          "core": "c1",
+          "interpretation": "より正確な言葉に置き換える",
+          "gloss": "正確には",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/4/1",
+          "fingerprint": "b17722c793a10ce5660afa3530c5b7532dc5309bed440e3e4a429a378ea4dbce",
+          "core": "c1",
+          "interpretation": "実際は反対の結果だったと示す",
+          "gloss": "むしろ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/5/1",
+          "fingerprint": "f23aa4fe5dcfb9e7f4406802e50c4e36416d75a18eb697e1dd785d41d229a011",
+          "core": "c2",
+          "interpretation": "期待した明るさを下回る",
+          "gloss": "かなり",
+          "status": "verified"
+        },
+        {
+          "key": "extra/would rather not",
+          "fingerprint": "94d7d15da2ebaf8a1811aeafd1387a6fdd1cc5ee371ed8391abaf3846d7b40d3",
+          "core": "c1",
+          "interpretation": "話さずに済む方を望む",
+          "gloss": "できれば〜したくない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/would rather + 過去形",
+          "fingerprint": "e4ae69e21066ce493a026dd29eef2730990ca545128b260fafbc54bb37d9a856",
+          "core": "c1",
+          "interpretation": "相手の行動について希望を示す",
+          "gloss": "〜してほしい",
+          "status": "verified"
+        },
+        {
+          "key": "extra/would rather + 過去完了",
+          "fingerprint": "020f265ef8ef57d8c172ca1e133d119351d91c295e1026bb8e8caaef8482e9dd",
+          "core": "c1",
+          "interpretation": "起きなかった方がよかったと望む",
+          "gloss": "〜しないでほしかった",
+          "status": "verified"
+        },
+        {
+          "key": "extra/would rather have done",
+          "fingerprint": "139757f27a91b4b3bd2f0bf5317a6b100542e3aa28d4671f36577df0bdbcdb11",
+          "core": "c1",
+          "interpretation": "実現しなかった選択を惜しむ",
+          "gloss": "〜したかった",
+          "status": "verified"
+        },
+        {
+          "key": "extra/rather than + 動詞原形",
+          "fingerprint": "2c1021d9570ce47b45a48faa4012179fb748aef1aa357878a718306f11d7e076",
+          "core": "c1",
+          "interpretation": "推測を避けて別の行動を選ぶ",
+          "gloss": "〜する代わりに",
+          "status": "verified"
+        },
+        {
+          "key": "extra/rather a",
+          "fingerprint": "67b09e4129e61bd1dd9a8714e008d8c6164159bfa9307d8f8932d9f8cba26368",
+          "core": "c2",
+          "interpretation": "驚きの大きさが予想を超える",
+          "gloss": "相当な",
+          "status": "verified"
+        },
+        {
+          "key": "extra/強い肯定の応答（英）",
+          "fingerprint": "2f17ee092862212cb7ec2dc0dbe5ea1cf90da721317252e2bc8405d66aab4a43",
+          "core": "c1",
+          "interpretation": "進んで応じる強い肯定",
+          "gloss": "もちろん",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:243",
+      "headword": "together",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/together",
+        "https://www.merriam-webster.com/dictionary/together"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "一つにまとまる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 tō",
+                "meaning": "〜へ"
+              },
+              {
+                "form": "gædere",
+                "meaning": "一緒に"
+              }
+            ],
+            "meaning": "一か所へ"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adverb/1a/1",
+          "fingerprint": "a7ae0b8d40be2b045cbac5fa4256509f19088ae7cb6adca340b44afe7d404024",
+          "core": "c1",
+          "interpretation": "ばらばらの物を一か所へ集める",
+          "gloss": "まとめて",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/1b/1",
+          "fingerprint": "e1af68685ea17cea6673052cbffc4dad43cc2735f830bfe6a29310b7dcb8bd04",
+          "core": "c1",
+          "interpretation": "集団が行動を共にする",
+          "gloss": "一緒に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2a/1",
+          "fingerprint": "fc88ba836c757fc0eaeca1a7eb47847c5c9d9d0a350234add02b0c2b34d8e171",
+          "core": "c1",
+          "interpretation": "二つの面を密着させる",
+          "gloss": "くっつけて",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2b/1",
+          "fingerprint": "a52507ba9548067bf0545825d77118388c8ea67998c04a2580983d55a50da5e7",
+          "core": "c1",
+          "interpretation": "二人が関係を保っている",
+          "gloss": "付き合っている",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/3a/1",
+          "fingerprint": "57214dabad4fcf96809fe2d174dbfa019f9101e7116e9566f097f2592157fa94",
+          "core": "c1",
+          "interpretation": "二つの時点が重なる",
+          "gloss": "同時に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/3b/1",
+          "fingerprint": "cca14be097a35210753b34710bb02cec667a99319d809c36d45e662654c67630",
+          "core": "c1",
+          "interpretation": "間を空けず期間が連なる",
+          "gloss": "続けて",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/4a/1",
+          "fingerprint": "2faed0b7d0e40e5ea1f094780a6cc085dd36a03377fdd687ee6aa034fcbfb7a6",
+          "core": "c1",
+          "interpretation": "人が力を一つに合わせる",
+          "gloss": "力を合わせて",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/4b/1",
+          "fingerprint": "d27a0ea5381c3f62050583c5ee1c7f3ffb7011b660d8f293a1e525556b99ef70",
+          "core": "c1",
+          "interpretation": "動きのタイミングがそろう",
+          "gloss": "息が合う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/4c/1",
+          "fingerprint": "627d69f12ef28ba8ff5052033cb640ebd86882d5136d56f844ec23bc83eaf981",
+          "core": "c1",
+          "interpretation": "別々の情報が一つの筋になる",
+          "gloss": "つじつまが合う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/5a/1",
+          "fingerprint": "88db4838c73e77343fadd2a226dd79f6aa31048c469d3373b131ec03b5dc03c0",
+          "core": "c1",
+          "interpretation": "同じ目的で集団が結びつく",
+          "gloss": "協力して",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/5b/1",
+          "fingerprint": "d65e7b77f2e4b2479ad7cc23e654c4c7d1592c2a6bfd8ec3845b3ebc3f475cb1",
+          "core": "c1",
+          "interpretation": "複数の結果を一つとして見る",
+          "gloss": "総合すると",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/5c/1",
+          "fingerprint": "87662a7f8f906f8e7d0717ed6d6c9662f751a3b44cf2190b6c5d0960519e8591",
+          "core": "c1",
+          "interpretation": "個々の重さを足し合わせる",
+          "gloss": "合計で",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1/1",
+          "fingerprint": "d3bee4ceee1d6a6031632eba589749a4551d1bb62bf297cf3dfbfb3c20d11a46",
+          "core": "c1",
+          "interpretation": "考えや行動が整理されている",
+          "gloss": "しっかりした",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/2/1",
+          "fingerprint": "31dc5cca87fbd4d8b48368b0fddafa515db24ef5e90ef78cb983624c91752166",
+          "core": "c1",
+          "interpretation": "動揺せず自分を保っている",
+          "gloss": "落ち着いた",
+          "status": "verified"
+        },
+        {
+          "key": "extra/together with",
+          "fingerprint": "b3ee192bdf713695f8bc2703eb9a70c68bcd70caf4768b499423a72e0380ec5f",
+          "core": "c1",
+          "interpretation": "付随するものも同じ場所に含める",
+          "gloss": "〜と一緒に",
+          "status": "verified"
+        },
+        {
+          "key": "extra/get together",
+          "fingerprint": "08584ca230d6270d774852b0487868b4018b7639f090d4ff8cad72888cf4927e",
+          "core": "c1",
+          "interpretation": "別々の人が同じ場所に集う",
+          "gloss": "集まる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/put together",
+          "fingerprint": "8a512a6f07c4ac6c064a22b63382d32ddb641ec3e334a3159ca5760d3a847f8d",
+          "core": "c1",
+          "interpretation": "材料を組み合わせて一つにする",
+          "gloss": "まとめ上げる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/pull yourself together",
+          "fingerprint": "d1d3efe59357181a5d819ca379d7627e8c3d734eb91522339dcb9b9549d87ebc",
+          "core": "c1",
+          "interpretation": "乱れた気持ちを一つに戻す",
+          "gloss": "気を取り直す",
+          "status": "verified"
+        },
+        {
+          "key": "extra/hold together",
+          "fingerprint": "d60627ea06afffc5ab8f16273a503f3c68583a196e87065f2e27eff22121c29e",
+          "core": "c1",
+          "interpretation": "ばらばらにならないよう支える",
+          "gloss": "つなぎ止める",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

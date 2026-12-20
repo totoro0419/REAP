@@ -1,0 +1,438 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:1296",
+      "headword": "given",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/given",
+        "https://www.merriam-webster.com/dictionary/given"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "すでに与えられている",
+          "origin": {
+            "parts": [
+              {
+                "form": "give",
+                "meaning": "与える"
+              },
+              {
+                "form": "-en",
+                "meaning": "過去分詞を作る"
+              }
+            ],
+            "meaning": "与えられた"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "ある行動に傾きがち",
+          "origin": {
+            "parts": [
+              {
+                "form": "英語 given",
+                "meaning": "ある傾向を持つ（give の過去分詞形）"
+              }
+            ],
+            "meaning": "〜に傾いている"
+          },
+          "bridge": "be given toは身を任せがちな習慣や性向。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "4b364d43a1441e59add06c06753488f8517d3f8f684c32d6ad57984512828078",
+          "core": "c1",
+          "interpretation": "どの日を一日取っても",
+          "gloss": "任意の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "f4ae7b5c714abfe2b5eb1e350a9fa6c38cdfc0a3b7e89b3449e29a7cfcd5e492",
+          "core": "c1",
+          "interpretation": "初めから出発点として定まった",
+          "gloss": "与えられた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "8de23f5391cb3b3517deb425ed0a2bceb7cdf6fadfc54020947baf980a69f855",
+          "core": "c2",
+          "interpretation": "愚痴に気持ちが傾く習慣はない",
+          "gloss": "〜しがちだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3/1",
+          "fingerprint": "2e90a1f5a102802b23e3cd94f873e6131cf799164f3fe8df5de09a836c127125",
+          "core": "c1",
+          "interpretation": "対価を求めず差し出された",
+          "gloss": "寄贈された",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4/1",
+          "fingerprint": "448d1bb3b57f354f7f662bc72ddc4339e8fc3a89fc076fa592b66783dda22d1b",
+          "core": "c1",
+          "interpretation": "公式の文書として出された",
+          "gloss": "発布された",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5/1",
+          "fingerprint": "b1dbc09e334dd05636ab16158287e16bc91b70f8683b499c872246684b74e0c0",
+          "core": "c1",
+          "interpretation": "推論を介さず経験から得られる",
+          "gloss": "直接与えられる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/—/1",
+          "fingerprint": "1200b451ed032106d7b4ffcc21140e1fa5ae03fa571ed0cc7b9ab00d94742b59",
+          "core": "c1",
+          "interpretation": "問題で初めから分かっている値",
+          "gloss": "既知の条件",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/—/2",
+          "fingerprint": "5bebecf7ca1dd3e0311bbe6f532c91e2ab08ac2a2307412f17ae7f3e6fe0b12c",
+          "core": "c1",
+          "interpretation": "疑う前から認めていること",
+          "gloss": "当然の前提",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/preposition/—/1",
+          "fingerprint": "126521cd9ac1dfd56532d0b2c8aa80d8b0669cfd4f6c0255ea3add45d3c1c6a9",
+          "core": "c1",
+          "interpretation": "天気を判断の前提に置く",
+          "gloss": "〜を考慮すると",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/past participle of give/—/1",
+          "fingerprint": "c88bb433e67c306decdf10de937d60881ceaa3079be28aa1d33f8273bc7afa4e",
+          "core": "c1",
+          "interpretation": "各組に色を一つずつ与える",
+          "gloss": "割り当てた",
+          "status": "verified"
+        },
+        {
+          "key": "extra/given that",
+          "fingerprint": "32a90fbdd9b9c86067f13aaaa787818c2a880a8c6fdf2f17bd285f7b4d7c7256",
+          "core": "c1",
+          "interpretation": "that以下を前提に評価する",
+          "gloss": "〜ということを考えれば",
+          "status": "verified"
+        },
+        {
+          "key": "extra/given the chance",
+          "fingerprint": "456d4ff2238e4b96da331e34ff8c98240303187fe6c28b9676a50b1ac129f460",
+          "core": "c1",
+          "interpretation": "機会が手元に来るなら",
+          "gloss": "〜を与えられれば",
+          "status": "verified"
+        },
+        {
+          "key": "extra/given name",
+          "fingerprint": "98901764f03658973085a07c07c56a75244d1fbc0d68dd0e6fe47acb188563ea",
+          "core": "c1",
+          "interpretation": "姓とは別に本人に授けた名",
+          "gloss": "個人名",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1297",
+      "headword": "peculiar",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/peculiar",
+        "https://www.merriam-webster.com/dictionary/peculiar"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "それだけに見られる特徴",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 peculium",
+                "meaning": "私有財産"
+              },
+              {
+                "form": "-aris",
+                "meaning": "〜に属する"
+              }
+            ],
+            "meaning": "その人だけのもの"
+          },
+          "bridge": "そのもの特有だからこそ妙にも見える。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1/1",
+          "fingerprint": "053d0d08587ca5f82ab634d52bf01eaf3cedf45587e2939e50914492c460215b",
+          "core": "c1",
+          "interpretation": "この方言に限って現れる特徴",
+          "gloss": "〜に特有の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a/1",
+          "fingerprint": "f38b04a8c55fef601569a0697a7810c7048b8d663677e3d2cc9b1125df172ac9",
+          "core": "c1",
+          "interpretation": "他にはない性質の組み合わせ",
+          "gloss": "独特の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2b/1",
+          "fingerprint": "91977d567d8d3563e397ea04f0fba682164b89c4aeddf7a701505d76567eae92",
+          "core": "c1",
+          "interpretation": "いつものにおいと違う",
+          "gloss": "妙な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2c/1",
+          "fingerprint": "344f44eb25f7353ef3a768107ddc205cd75c9e9d882cb4878a699b6ac5a6d33e",
+          "core": "c1",
+          "interpretation": "普通と違う行動が目に付く",
+          "gloss": "変わった",
+          "status": "verified"
+        },
+        {
+          "key": "extra/feel peculiar",
+          "fingerprint": "b2e7177cb6f2494e932162c9e911e3b5c515a304ac6ea321d0e23ab194a24262",
+          "core": "c1",
+          "interpretation": "体にいつもと違う感じがする",
+          "gloss": "具合がおかしい",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1298",
+      "headword": "sufficient",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/sufficient",
+        "https://www.merriam-webster.com/dictionary/sufficient"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "必要なところまで届く",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 sub-",
+                "meaning": "〜まで"
+              },
+              {
+                "form": "facere",
+                "meaning": "する・作る"
+              }
+            ],
+            "meaning": "不足を補って用を足す"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "135c1162d829075e9820a2bfb9d3584038bd35fb01c6e967c64844a7e1c039d2",
+          "core": "c1",
+          "interpretation": "必要な人数が収まる広さ",
+          "gloss": "十分な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "bc9c4131cf34770b81f9e74fc5e6bc6364a73c9e19ec107153e9f4c0bfa36ff0",
+          "core": "c1",
+          "interpretation": "条件を満たせば結論が必ず成り立つ",
+          "gloss": "十分条件である",
+          "status": "verified"
+        },
+        {
+          "key": "extra/sufficient to do",
+          "fingerprint": "8e25f85deaf759935244464626669bb82042cc7b94298bf95a87662fe4690463",
+          "core": "c1",
+          "interpretation": "陪審員の納得に届く強さ",
+          "gloss": "〜するのに十分な",
+          "status": "verified"
+        },
+        {
+          "key": "extra/it is sufficient for someone to do",
+          "fingerprint": "ba883de357a4e0a600e3b77af3c72e35e9100cb51ba5cd9e3dc5a4dc93b96fb9",
+          "core": "c1",
+          "interpretation": "一人の手続きで条件を満たす",
+          "gloss": "〜だけで足りる",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1299",
+      "headword": "numerous",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/numerous",
+        "https://www.merriam-webster.com/dictionary/numerous"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "数えればたくさんある",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 numerus",
+                "meaning": "数"
+              },
+              {
+                "form": "-osus",
+                "meaning": "〜に富む"
+              }
+            ],
+            "meaning": "数の多い"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/—/1",
+          "fingerprint": "67243659507c933c139a59a7e7d7e9038132046305b45c2a65534af3fcabbd18",
+          "core": "c1",
+          "interpretation": "群れをなす鳥が非常に多い",
+          "gloss": "個体数が多い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/—.also/1",
+          "fingerprint": "6d32e7d9630b4166c65c82643a7cb4a7565d64eef5d23ad704d6547ea69d9c28",
+          "core": "c1",
+          "interpretation": "記事の本数が多く積み上がる",
+          "gloss": "数多くの",
+          "status": "verified"
+        },
+        {
+          "key": "extra/too numerous to mention",
+          "fingerprint": "27acc4377f3177bd2c34e5d3f63ff854702a6d0c61fad3bc18e992da90abf92f",
+          "core": "c1",
+          "interpretation": "一人ずつ挙げきれない人数",
+          "gloss": "多すぎる",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1300",
+      "headword": "substantial",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/substantial",
+        "https://www.merriam-webster.com/dictionary/substantial"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "しっかりした中身がある",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 substantia",
+                "meaning": "実体・本質"
+              },
+              {
+                "form": "-alis",
+                "meaning": "〜に関する"
+              }
+            ],
+            "meaning": "実体を備えた"
+          },
+          "bridge": "実体の重みから根拠の強さや量の大きさへ。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "bb51c03167400fd4547097ede577cf92e033ef97834565a95f0c1ad923b2576a",
+          "core": "c1",
+          "interpretation": "手で触れられそうな形を持つ",
+          "gloss": "実体のある",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "a4640b080965a1263f1ccee99c64dbbc659dedfcdbf0fb48d70a8f4e24d6bb8b",
+          "core": "c1",
+          "interpretation": "主張の裏付けになる重みがある",
+          "gloss": "確かな",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1c/1",
+          "fingerprint": "1257623f2c5e4b9ae6bde07eff8f4277c316601a7acfd66b2b3a5aa9b3d23271",
+          "core": "c1",
+          "interpretation": "表面を越えて中身に関わる",
+          "gloss": "本質的な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "4fd1aa3b21731193e15d2182f9888d48107299abc000468c1883ae4f7557f846",
+          "core": "c1",
+          "interpretation": "腹を満たすだけの量がある",
+          "gloss": "ボリュームのある",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3a/1",
+          "fingerprint": "36da1e673d34a8c3dfacc18c4489e8729b6bba089d2559e7ddc5897b8c9ed129",
+          "core": "c1",
+          "interpretation": "事業を支える資産がある",
+          "gloss": "裕福な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3b/1",
+          "fingerprint": "2b5ecfe1c8611c80ff32ee2cbd988d551414d10554e331f490ec11d7973cdb6b",
+          "core": "c1",
+          "interpretation": "無視できないほど減る幅が大きい",
+          "gloss": "大幅な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4/1",
+          "fingerprint": "2cb7f313fda0e7f6ecfc2de3d030f13fe1e14c80c1b7cf9faf370e11fee71396",
+          "core": "c1",
+          "interpretation": "造りがしっかりしている",
+          "gloss": "頑丈な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5/1",
+          "fingerprint": "c11bd2205e37b336dcf92f376f1d5962168ab5670616ad7a24f6d4ad70aefe43",
+          "core": "c1",
+          "interpretation": "重要な中身では一致する",
+          "gloss": "大筋での",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

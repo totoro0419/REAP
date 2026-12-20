@@ -1,0 +1,812 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:228",
+      "headword": "able",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/able",
+        "https://www.merriam-webster.com/dictionary/able",
+        "https://www.etymonline.com/word/-able"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "実現する力がある",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 habēre",
+                "meaning": "持つ"
+              },
+              {
+                "form": "-ilis",
+                "meaning": "〜に適した"
+              }
+            ],
+            "meaning": "habilis（扱いやすい・適した）"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "可能性を備える",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 -ābilis",
+                "meaning": "〜できる・しやすい"
+              }
+            ],
+            "meaning": "〜できる・しやすい"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "2cb7339029aa54216b54c08054eac94ba2a34f360041b8cae18573cbd2f6807f",
+          "core": "c1",
+          "interpretation": "身体の能力が今もある",
+          "gloss": "〜できる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "5bd27c0c1abe3b1b3694aee3e71dd420d8058eefcb67ba36e719b95ec22e05e4",
+          "core": "c1",
+          "interpretation": "都合がついて参加できる",
+          "gloss": "〜できる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1c/1",
+          "fingerprint": "a2f8df73bcbf94c2732c0247211f191ed31f50611bbf90545e6bdf6d9bda80c6",
+          "core": "c1",
+          "interpretation": "力に耐える性能を備える",
+          "gloss": "耐えられる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1c/2",
+          "fingerprint": "30a008d7c001a9372a2b6a49245c7a25cb503893b71fae0749789cc8f80fa4db",
+          "core": "c1",
+          "interpretation": "編集を受けられる条件を満たす",
+          "gloss": "編集可能な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "f35f879d3de921f362f1d1bf1076fb7a9df5a84cd26c8bdd22b2cd4d89c15a47",
+          "core": "c1",
+          "interpretation": "役割を果たす力に優れる",
+          "gloss": "有能な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective suffix/1/1",
+          "fingerprint": "d2406a8e9dff5b0853185e93a00353ef4a94c148e19553c729f2b0b4484c332e",
+          "core": "c2",
+          "interpretation": "取り外す操作が可能な",
+          "gloss": "取り外せる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective suffix/2/1",
+          "fingerprint": "34704f7231f2315d58f7037df75172a0ea54429cecd387a18f34d38c3325d4c3",
+          "core": "c2",
+          "interpretation": "傷む変化が起きやすい",
+          "gloss": "傷みやすい",
+          "status": "verified"
+        },
+        {
+          "key": "extra/was able to as achievement",
+          "fingerprint": "d18f762c8ddfd4893ff9a60b910b1f9dd4b200d80b7c6c8bdb34a06165196372",
+          "core": "c1",
+          "interpretation": "条件を乗り越え実際に成功した",
+          "gloss": "〜できた",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have been able to",
+          "fingerprint": "70eabae33dbf3d9030f69e9cda83fc1bcf855876695874dcd591f06c3bc1c381",
+          "core": "c1",
+          "interpretation": "実現しない状態が今まで続く",
+          "gloss": "〜できずにいる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/hope to be able to",
+          "fingerprint": "4c4d6253011859667875cb3c952c7ee0cee7079ec84f86e38d6691612dc530c2",
+          "core": "c1",
+          "interpretation": "将来その能力を得ることを望む",
+          "gloss": "〜できるようになる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/may be able to",
+          "fingerprint": "ac0269645ab9218afe2e6cc3faa085f5cfda1c796baebbe7c32c9509d745f025",
+          "core": "c1",
+          "interpretation": "能力を発揮できる可能性がある",
+          "gloss": "できるかもしれない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/one of the ablest",
+          "fingerprint": "fde3b9b0ea113d5a63d4fac1df8d99f4ae7671e75204ce33c8da5efe20c4fad7",
+          "core": "c1",
+          "interpretation": "能力の高さが集団で際立つ",
+          "gloss": "最も優れた",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:229",
+      "headword": "whether",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/whether",
+        "https://www.merriam-webster.com/dictionary/whether"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "二つの可能性を並べる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 hwæðer",
+                "meaning": "二つのうちどちら"
+              }
+            ],
+            "meaning": "二つのうちどちら"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/conjunction/1a/1",
+          "fingerprint": "b74c2a4ccf0f8e79958a404eee3eca97e14d71b33e1c50688ed15753c5622bf4",
+          "core": "c1",
+          "interpretation": "到着したか否かを未確定にする",
+          "gloss": "〜かどうか",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/conjunction/1b/1",
+          "fingerprint": "c3e93ec2ed03496a32147d755ce9dea1ff04248d4f152082fd6d71f5d9ba16cd",
+          "core": "c1",
+          "interpretation": "二つの対処法を比べる",
+          "gloss": "〜かそれとも",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/conjunction/2/1",
+          "fingerprint": "d1e1342efe82eb50849992cc01a55977d0c5906656f3104503bfe1c8621aca76",
+          "core": "c1",
+          "interpretation": "勝敗のどちらでも結論は同じ",
+          "gloss": "〜しても〜しても",
+          "status": "verified"
+        },
+        {
+          "key": "extra/whether as subject",
+          "fingerprint": "e9362e9cbbdea7c9409b8fef39958979b118ecfc9de48bc0517612afe64ccd26",
+          "core": "c1",
+          "interpretation": "真偽の定まらない問いを主題にする",
+          "gloss": "〜かどうか",
+          "status": "verified"
+        },
+        {
+          "key": "extra/whether after a preposition",
+          "fingerprint": "59af1afa74f7ab458b3d2d64605ecbf9ce0e66d4fa7a2e29d0ddc34a8e4069df",
+          "core": "c1",
+          "interpretation": "判断を左右する分岐点を示す",
+          "gloss": "〜かどうか",
+          "status": "verified"
+        },
+        {
+          "key": "extra/whether to do",
+          "fingerprint": "2527c180551673daac956a78f95135984066cebbab95c247bbd94a0ea488e0b9",
+          "core": "c1",
+          "interpretation": "行動の選択肢を二つ示す",
+          "gloss": "〜するか〜するか",
+          "status": "verified"
+        },
+        {
+          "key": "extra/whether or not in a noun clause",
+          "fingerprint": "a1a1ae46c80cd491002111056b56817c21ea8eedd0aeee1a1855b3766940c26a",
+          "core": "c1",
+          "interpretation": "必要か不要かを明示する",
+          "gloss": "〜かどうか",
+          "status": "verified"
+        },
+        {
+          "key": "extra/whether or not in a concessive clause",
+          "fingerprint": "b472044c46c656c26216c9257f24356c71555d58bf1abc578d587d779d59f08e",
+          "core": "c1",
+          "interpretation": "賛否で扱いを変えない",
+          "gloss": "賛成でも反対でも",
+          "status": "verified"
+        },
+        {
+          "key": "extra/whether ... or not",
+          "fingerprint": "7ef4fa38f955236bb00f3c522edef1197f01778cea8b5d0c1191610d2bf2c433",
+          "core": "c1",
+          "interpretation": "天候がどちらでも行動は同じ",
+          "gloss": "〜しようとしまいと",
+          "status": "verified"
+        },
+        {
+          "key": "extra/whether ... or ... without a verb",
+          "fingerprint": "d9ede1cf40a3d9dfbe1d6068e83c9b69fba432f4eeabea7ca058287ddca11840",
+          "core": "c1",
+          "interpretation": "両極を挙げて全員を含める",
+          "gloss": "〜でも〜でも",
+          "status": "verified"
+        },
+        {
+          "key": "extra/the question is whether",
+          "fingerprint": "69c1c2c23266df8f8e3e9fdb3d267f9dc4d333dd3c8995c97de0c721cdf8c194",
+          "core": "c1",
+          "interpretation": "可否そのものを論点にする",
+          "gloss": "〜できるかどうか",
+          "status": "verified"
+        },
+        {
+          "key": "extra/the question of whether",
+          "fingerprint": "c856a8ec1f0714855330261afccd3fde75f548d8fdfbbbe081365348ea446515",
+          "core": "c1",
+          "interpretation": "行動に移すかを検討の対象にする",
+          "gloss": "〜するかどうか",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:230",
+      "headword": "side",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/side",
+        "https://www.merriam-webster.com/dictionary/side"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "中心から見た片側",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 sīde",
+                "meaning": "脇腹・側面"
+              }
+            ],
+            "meaning": "脇腹・側面"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "対立する一方",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 sīde",
+                "meaning": "脇腹・側面"
+              }
+            ],
+            "meaning": "脇腹・側面"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c3",
+          "image": "主なものに添う",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 sīde",
+                "meaning": "脇腹・側面"
+              }
+            ],
+            "meaning": "脇腹・側面"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c4",
+          "image": "物事の一面",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 sīde",
+                "meaning": "脇腹・側面"
+              }
+            ],
+            "meaning": "脇腹・側面"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c5",
+          "image": "気取った態度",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 sīde",
+                "meaning": "脇腹・側面"
+              }
+            ],
+            "meaning": "脇腹・側面"
+          },
+          "bridge": "由来の詳しい経緯は不明。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "9e48dc3dfa25466917ab02fda5b0586e548504df0ec453da92cf4cf10db0a9a2",
+          "core": "c1",
+          "interpretation": "胴の横にある部分",
+          "gloss": "脇腹",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b(1)/1",
+          "fingerprint": "bb9fd88e489e21e50085a567a44428670ca904d8f451a579d032107b0abae1a7",
+          "core": "c1",
+          "interpretation": "体の左右どちらかの面",
+          "gloss": "片側",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b(2)/1",
+          "fingerprint": "8cf8847569e82a176cf2ffb3856ad5d3ad99f15de2ecec6761b2d083caea3f60",
+          "core": "c1",
+          "interpretation": "胴を縦に二分した一方",
+          "gloss": "半身",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "4f87cb5da19291891008fe6a744649057209263d2e241e4f7992ff499a66d104",
+          "core": "c1",
+          "interpretation": "川を隔てて反対にある岸",
+          "gloss": "対岸",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "ac4915b2a8d92aa1671e2b7e3eb23f1cba90fb73098f7a24fcb3606ceb676f37",
+          "core": "c1",
+          "interpretation": "建物の横をなす面",
+          "gloss": "側壁",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/1",
+          "fingerprint": "ea35c1926cf2ca1872b80349d23c2f4a6a40bdd0a88ef8a1d777fad16e85ce0b",
+          "core": "c1",
+          "interpretation": "立体を囲む平面の一つ",
+          "gloss": "面",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3c/1",
+          "fingerprint": "5e98a941ecfef867bab1bd711044a58ff6d87148faf72c1ea345d55449764568",
+          "core": "c1",
+          "interpretation": "薄い物の表と裏",
+          "gloss": "両面",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3d/1",
+          "fingerprint": "6103634ebfdd04b4e0e6ebc4c8c5dff6cbb5d0b9438721bc95138445b9ed5059",
+          "core": "c1",
+          "interpretation": "図形の輪郭を作る直線部分",
+          "gloss": "辺",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4a/1",
+          "fingerprint": "4ef4ba63e4b1401185f1375e48084fa6c9731ada41c81c92ff442c8e665a1b0d",
+          "core": "c1",
+          "interpretation": "人のすぐ横に寄り添う",
+          "gloss": "そば",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4b/1",
+          "fingerprint": "be22ed1062a65f59ec279db6c041e33ed3b4367d18a73d6db96865ea27b64096",
+          "core": "c1",
+          "interpretation": "道の端に接した所",
+          "gloss": "道端",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5/1",
+          "fingerprint": "517bd27b98eabef95fdf4435e1a733ca326247aaeda90283a3738de6e0f36301",
+          "core": "c1",
+          "interpretation": "山の一方向を向く斜面",
+          "gloss": "山腹",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6a/1",
+          "fingerprint": "a4da9950a523d5dc0c1f2b9a6ae612e12968956844c7c4898847ab5a1486bb44",
+          "core": "c2",
+          "interpretation": "自分たちが属する方",
+          "gloss": "こちら側",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6b/1",
+          "fingerprint": "34b21148e56d9540327e3ff5c752044df17724b463ca224f0824b698b3b0bfcb",
+          "core": "c2",
+          "interpretation": "一方の立場から見た経緯",
+          "gloss": "言い分",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6c/1",
+          "fingerprint": "91455cc0df77c7741fafde3310887c0829897abc8ff778e9786650a7019a2cbe",
+          "core": "c2",
+          "interpretation": "交渉で向き合う当事者",
+          "gloss": "双方",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6d/1",
+          "fingerprint": "23ed7b7a2194cfb4dfd4fa69069049196fb370f81ea2e400404c96a7b17a8964",
+          "core": "c2",
+          "interpretation": "対戦する一方の集団",
+          "gloss": "チーム",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6d.also/1",
+          "fingerprint": "653412c5182d7ca1faf386222ee62a9b7c7d95cf92bdd3ed0c0d108bc0b6e8c2",
+          "core": "c2",
+          "interpretation": "その回に攻撃する打者全員",
+          "gloss": "打者三人",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/7/1",
+          "fingerprint": "fe9c8b200c9b5e05ace3d89312c0f42e37be3accdadeeee2368757b812a729c4",
+          "core": "c1",
+          "interpretation": "家系を親の一方からたどる",
+          "gloss": "父方",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/8/1",
+          "fingerprint": "92aa43914a588a4bf3aa63338da5fc5014c33b8300f50c45bd8209edcc1ddf85",
+          "core": "c4",
+          "interpretation": "性格のうち表に出た部分",
+          "gloss": "一面",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/10/1",
+          "fingerprint": "b1324dbde323d9f402b84bbc47d2a295e27e785d099fc28574a8b2a56c9fa084",
+          "core": "c4",
+          "interpretation": "役に必要な部分を抜いた台本",
+          "gloss": "抜粋台本",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/11/1",
+          "fingerprint": "986eca5da0873bec620dcafbf4219350c2298cd9abb6be0bdde80117305cd433",
+          "core": "c1",
+          "interpretation": "レコードの片面に収める曲",
+          "gloss": "録音曲",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/12/1",
+          "fingerprint": "78e7996cdb0ae5e484e2e42357368dcf566ee6f17b182c465bbce60eb464a1c1",
+          "core": "c3",
+          "interpretation": "主菜に付けて出す小皿",
+          "gloss": "付け合わせ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1a/1",
+          "fingerprint": "35b78842977adeb5b98dd61a48a7cb0dd3685506dddd1ebafd8be8250186b887",
+          "core": "c1",
+          "interpretation": "正面を外れた横の入口",
+          "gloss": "脇の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1b/1",
+          "fingerprint": "92ff7c374117cbac36e72a3ace2243156fb4dd55a1ba4962da822cd461c249e6",
+          "core": "c1",
+          "interpretation": "横から見た形を示す",
+          "gloss": "側面の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/2a/1",
+          "fingerprint": "f6300321f6870e620915b083dd8f0b008bcabec0a5aa45b9fedcb975024913ff",
+          "core": "c1",
+          "interpretation": "進行方向の横から当たる",
+          "gloss": "横からの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/2b/1",
+          "fingerprint": "77083e3b2fa8ad134000d93f4d1ab484e2f15ae977d249d1b41ab114be9360d8",
+          "core": "c3",
+          "interpretation": "本題から外れた論点",
+          "gloss": "副次的な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/2c/1",
+          "fingerprint": "d74061e369c868e3e788d7af4936d8eb03528a0eeafb6971fc0640fc2bc21520",
+          "core": "c3",
+          "interpretation": "本契約に別途添える取り決め",
+          "gloss": "付随する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/2d/1",
+          "fingerprint": "8a14961e977b1acd0321166e9f2c03ce113abc205c14052a9b840b6a3938cd4c",
+          "core": "c3",
+          "interpretation": "主食に添える小さな一品",
+          "gloss": "付け合わせの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/1/1",
+          "fingerprint": "d22adf4fc4ceab833516644dca89894bab0f02afdfda6121807209c9a2c1ef12",
+          "core": "c2",
+          "interpretation": "当事者の一方を支持する",
+          "gloss": "支持する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/2/1",
+          "fingerprint": "bcde5ce2cf64374bde66160756f9ab0c9df21607f14cc77c9fac164f6f900f0f",
+          "core": "c1",
+          "interpretation": "道の両脇に沿って並ぶ",
+          "gloss": "縁取る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/3/1",
+          "fingerprint": "4f3f98c073c3058bdf1f9115d237c4c74fe7adc14fde03b9ffed6eb1dcf6710c",
+          "core": "c1",
+          "interpretation": "食後の皿を脇へ片づける",
+          "gloss": "片づける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/4/1",
+          "fingerprint": "e31f73b632801e9eb90f084a013bc2aa71c5cb10850868e31a70f47b1bf2b70a",
+          "core": "c1",
+          "interpretation": "建物の側面に板を張る",
+          "gloss": "外壁を張る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vi/—/1",
+          "fingerprint": "3ecace901e7774001050420476403f26de07e675e820e5b8229c189a5a623233",
+          "core": "c2",
+          "interpretation": "意見の一致する側に立つ",
+          "gloss": "味方する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/—/1",
+          "fingerprint": "8eb0ff6a044f3b347635dce3cea0aa6d22f494a0e5200cabddeb47e7d6c83e2f",
+          "core": "c5",
+          "interpretation": "人を見下すような気取り",
+          "gloss": "尊大さ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/side by side",
+          "fingerprint": "e67358e0349694cebf8523d676fa63a30327f9a45e5c7d750b5d5523c17ec4d4",
+          "core": "c1",
+          "interpretation": "互いの横に位置する",
+          "gloss": "並んで",
+          "status": "verified"
+        },
+        {
+          "key": "extra/take sides",
+          "fingerprint": "1a60d0f44a683dbdb8ee21c5819fa68d8945aa3d1eb78cd4eb8a9ba860eb6356",
+          "core": "c2",
+          "interpretation": "争う一方の肩を持つ",
+          "gloss": "一方に味方する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/on one's side",
+          "fingerprint": "6d9fbeb748758cc68fc64a1eb9f14035909c932e5ba23754cad02aa504ae35ab",
+          "core": "c2",
+          "interpretation": "事情が自分たちに有利に働く",
+          "gloss": "味方だ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/on the side",
+          "fingerprint": "bbc03da4545fe2080b6f06f0f1e87d7015b4c91290e427dfa74f73be05c6d52a",
+          "core": "c3",
+          "interpretation": "本業のほかにも行う",
+          "gloss": "副業で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/on the side with food",
+          "fingerprint": "7fc8d0407682088302a8835cc1c8694ad1a63c5a5e2667b1a7149e6c069dc933",
+          "core": "c3",
+          "interpretation": "主な料理と分けて添える",
+          "gloss": "別添えで",
+          "status": "verified"
+        },
+        {
+          "key": "extra/on the ... side",
+          "fingerprint": "39458cbe9945e5b847522f549df0663cfb4e91953e1d438c1b5b32adc1c9b90e",
+          "core": "c1",
+          "interpretation": "程度が一方に少し偏る",
+          "gloss": "やや〜気味",
+          "status": "verified"
+        },
+        {
+          "key": "extra/on the safe side",
+          "fingerprint": "c45e5be7ac805239c6cc479d30978c02957ceb571658716593da976b5de07fca",
+          "core": "c1",
+          "interpretation": "危険の少ない方を選ぶ",
+          "gloss": "念のため",
+          "status": "verified"
+        },
+        {
+          "key": "extra/from side to side",
+          "fingerprint": "8a2ca58a39034cefc4a443c819e09ce16f95147f7e10a4f07a93fd0e9181c75f",
+          "core": "c1",
+          "interpretation": "左右の端へ交互に動く",
+          "gloss": "左右に",
+          "status": "verified"
+        },
+        {
+          "key": "extra/look on the bright side",
+          "fingerprint": "3e057a8e8ebf18086c0644a5bc57f83822a6ef195d32b738a639ed37b685c3ed",
+          "core": "c4",
+          "interpretation": "よい点に目を向ける",
+          "gloss": "明るい面",
+          "status": "verified"
+        },
+        {
+          "key": "extra/side with（支持する一般的な形）",
+          "fingerprint": "8e509c28fd5bf8c10a79b761b5d873d345f4e8555cceef5c7cfbe111a7280128",
+          "core": "c2",
+          "interpretation": "争いで支持する側を選ぶ",
+          "gloss": "味方する",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:231",
+      "headword": "quite",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/quite",
+        "https://www.merriam-webster.com/dictionary/quite"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "十分な程度に達する",
+          "origin": {
+            "parts": [
+              {
+                "form": "中英語 quite",
+                "meaning": "すっかり"
+              }
+            ],
+            "meaning": "すっかり"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adverb/1/1",
+          "fingerprint": "348f4d3dbf7ce51c83439d9ae94768db261265da50ed033dca19c453d0262307",
+          "core": "c1",
+          "interpretation": "違いがはっきり際立つ",
+          "gloss": "まるで",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2/1",
+          "fingerprint": "4126f337c9b3ca681092748b35f400a33e37ce0864c5a039374a8e9ae1d8d7b1",
+          "core": "c1",
+          "interpretation": "確信に疑いの余地がない",
+          "gloss": "完全に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/3/1",
+          "fingerprint": "b1bd800b0912fc9ffa2cdf04e9902a81196932593db0f66fddc02f727ad50c8e",
+          "core": "c1",
+          "interpretation": "普通の予想を上回る暖かさ",
+          "gloss": "かなり",
+          "status": "verified"
+        },
+        {
+          "key": "extra/quite a few",
+          "fingerprint": "f854ce29d5bbd67419fd8c73a4e6944bde684220599bdcb322d034ca9662332c",
+          "core": "c1",
+          "interpretation": "少数との予想を大きく超える",
+          "gloss": "かなり多くの",
+          "status": "verified"
+        },
+        {
+          "key": "extra/quite a bit of",
+          "fingerprint": "9bca40434be23de9e81f7e6d84852071bac6bb3fe838e5b43ae12123048cac57",
+          "core": "c1",
+          "interpretation": "少量では済まない量がある",
+          "gloss": "かなりの",
+          "status": "verified"
+        },
+        {
+          "key": "extra/quite a + noun",
+          "fingerprint": "4538df077889d26d9418b4245b829c6dc8ce12f063d0a92312e6b440e7f68696",
+          "core": "c1",
+          "interpretation": "苦労の大きさが際立つ",
+          "gloss": "相当な",
+          "status": "verified"
+        },
+        {
+          "key": "extra/not quite",
+          "fingerprint": "1f2356a8f3ca93649d085a0d5a4ea509a0c9c0786470071442215e44c85ef9a7",
+          "core": "c1",
+          "interpretation": "基準の時刻にわずかに届かない",
+          "gloss": "まだ〜ではない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/can't quite",
+          "fingerprint": "65a678b40acd7e3635b78c88fb16232904dbdd93af5efb58ff6f9e83d3aeffbe",
+          "core": "c1",
+          "interpretation": "記憶が完全には戻らない",
+          "gloss": "はっきりとは",
+          "status": "verified"
+        },
+        {
+          "key": "extra/quite the opposite",
+          "fingerprint": "2a1243de53abc35d8433da5f65b9428bdfd462aa147c6c473b853ea0470c705a",
+          "core": "c1",
+          "interpretation": "正反対の端まで振り切れる",
+          "gloss": "まったく",
+          "status": "verified"
+        },
+        {
+          "key": "extra/quite as ... as",
+          "fingerprint": "49b0553d304bae530158e45e31c91aee723f6bd1ee6426852ed413ac971667e4",
+          "core": "c1",
+          "interpretation": "比較の基準までは届かない",
+          "gloss": "それほど〜ない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/quite a while",
+          "fingerprint": "5c3d0a4096d4cbca91008c8c737de713ed6a1b612cc6e3347ec6a2412844650a",
+          "core": "c1",
+          "interpretation": "短いとは言えない時間が続く",
+          "gloss": "かなり長い間",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

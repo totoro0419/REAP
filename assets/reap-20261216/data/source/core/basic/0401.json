@@ -1,0 +1,685 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:401",
+      "headword": "risk",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/risk",
+        "https://www.merriam-webster.com/dictionary/risk"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "損なうおそれ",
+          "origin": {
+            "parts": [
+              {
+                "form": "イタリア語 riscare",
+                "meaning": "危険に身をさらす（それ以前は不詳）"
+              }
+            ],
+            "meaning": "危険に身をさらす（それ以前は不詳）"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "d687799f9b55dba37895be39a850dd1300dddd73e345d34422669e6515af49cc",
+          "core": "c1",
+          "interpretation": "望まない事態が起きる可能性",
+          "gloss": "おそれ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "2165ae11966b495b17217071c3647cb073fcae2348da21d41519fe26a13312d6",
+          "core": "c1",
+          "interpretation": "害を及ぼしかねない物",
+          "gloss": "危険物",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "072ec7aa50de8f0e2d41df8a16df6987890c83aa16e4b2ffbfe40ec90c5b4f2a",
+          "core": "c1",
+          "interpretation": "保険で損失に備える対象",
+          "gloss": "危険",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a.also/1",
+          "fingerprint": "41dfd657e61d74c3e0b0cb90008d880cfcabb8e3946e7e90b1a2fbde656367cb",
+          "core": "c1",
+          "interpretation": "損害の起きやすさを見積もる",
+          "gloss": "危険度",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/1",
+          "fingerprint": "f2eab616b2cffb1c38c3dcd0ed0d5562f4e4cd0bde67c2a2d27eeb384f2ef181",
+          "core": "c1",
+          "interpretation": "損失の見込みで見た引受対象",
+          "gloss": "保険契約の対象",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3c/1",
+          "fingerprint": "310093acda49040f6e35dcd45845f56fd32c6c8ba72460c394bb82c09047f810",
+          "core": "c1",
+          "interpretation": "補償の対象となりうる損害の原因",
+          "gloss": "戦争危険",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "288c7e10fb10708c0c4300e6bb12e9c7b778007b4d350b79ceac3e80a2aef93b",
+          "core": "c1",
+          "interpretation": "利益に対して損失もあり得る幅",
+          "gloss": "リスク",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1/1",
+          "fingerprint": "20be397dd4a1fdac574d035c382c7af4b7cfbe6d915269145fb10edd96b5d546",
+          "core": "c1",
+          "interpretation": "失うかもしれないものを差し出す",
+          "gloss": "命を懸ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "d0beee08f9dd6b90044f95e1a8d529f3c5b0101292a4fac119b06e14f8c6f737",
+          "core": "c1",
+          "interpretation": "行動が招きかねない結果に目を向ける",
+          "gloss": "〜しかねない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/at risk of",
+          "fingerprint": "1f3ab58a2ec03f9f297e981b9a5cee35bd9bba9545da414437243bc50be9922d",
+          "core": "c1",
+          "interpretation": "害を受けうる位置にある",
+          "gloss": "危険にさらされて",
+          "status": "verified"
+        },
+        {
+          "key": "extra/put at risk",
+          "fingerprint": "101fc8c741f99a76c4724b8b38ed2e275f1caa477b3197cf3a34a1611bdd38a4",
+          "core": "c1",
+          "interpretation": "危うい状態に追い込む",
+          "gloss": "危険にさらす",
+          "status": "verified"
+        },
+        {
+          "key": "extra/at the risk of",
+          "fingerprint": "3f6d7b3d3698e3d9c05f1bb8be3d1f4c5bae4048a5d2b5e5f85a8e9ee3f26a76",
+          "core": "c1",
+          "interpretation": "悪く取られる可能性も承知で言う",
+          "gloss": "〜を承知で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/run the risk of",
+          "fingerprint": "46b13c900636f25ab869f3f5949abb4c346c5f47f6eef8d418939ad17cd9beae",
+          "core": "c1",
+          "interpretation": "損失につながる可能性を抱える",
+          "gloss": "危険を冒す",
+          "status": "verified"
+        },
+        {
+          "key": "extra/take a risk",
+          "fingerprint": "3b68af80af02dff9a7362e9023efae8d075d09afa9378bfe96fab69052a7d133",
+          "core": "c1",
+          "interpretation": "結果が読めない中で踏み出す",
+          "gloss": "思い切ってやる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/at one's own risk",
+          "fingerprint": "761e4f6fbdd659b1a08f1b9dbf0dfc03d8b34f6b01e71c42d99fb9b66f3420eb",
+          "core": "c1",
+          "interpretation": "損害の責任を本人が引き受ける",
+          "gloss": "自己責任で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/risk it",
+          "fingerprint": "ad89d556cd97a4ba9e53d69b3353d5f0a33c83270d13a9d12db900b4b5b642aa",
+          "core": "c1",
+          "interpretation": "不都合があり得てもやってみる",
+          "gloss": "一か八かやる",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:402",
+      "headword": "news",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/news",
+        "https://www.merriam-webster.com/dictionary/news"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "新たに届く知らせ",
+          "origin": {
+            "parts": [
+              {
+                "form": "new",
+                "meaning": "新しいもの"
+              },
+              {
+                "form": "-s",
+                "meaning": "複数"
+              }
+            ],
+            "meaning": "新しい事柄"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "b3ba39e9d932c44bbe16565f5f6080ed6eeb32b81cc6c49b67d5b8ca09d19df8",
+          "core": "c1",
+          "interpretation": "起きた出来事が人に伝わる",
+          "gloss": "知らせ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "e84a8e606c345886d615d8279de2738d263303fb719ea711af517a4983a7d4e0",
+          "core": "c1",
+          "interpretation": "自分には初めて届いた情報",
+          "gloss": "初耳",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c/1",
+          "fingerprint": "a2e9c6ff745c82a42e18747b19b67cef2c63710d0fa2893321c916909bff39ff",
+          "core": "c1",
+          "interpretation": "聞き手にとって喜ばしい変化",
+          "gloss": "朗報",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "4730a7679ff8de6132de1b8c0cf0141e814ec4697ecf1f1a5e27dc195fb69df8",
+          "core": "c1",
+          "interpretation": "取材して人々に届ける情報",
+          "gloss": "報道",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "29cc21fd833da40352b554cb9e9176efa436373a7bf4a8b4b4c0a2da4b2f2862",
+          "core": "c1",
+          "interpretation": "広く伝える価値のある出来事",
+          "gloss": "話題",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "e3472236f6b1fe4956283288e44b0404a64347d2b54cd9df62e09a47c3a1e1a8",
+          "core": "c1",
+          "interpretation": "新しい出来事を伝える番組",
+          "gloss": "ニュース番組",
+          "status": "verified"
+        },
+        {
+          "key": "extra/a piece of news",
+          "fingerprint": "9f75cd7c06b027edb50f36070c274c6b6a0f7220be0d1ade315d25ed042bd693",
+          "core": "c1",
+          "interpretation": "まとまった情報から一件を取り出す",
+          "gloss": "一つの知らせ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/news that",
+          "fingerprint": "20eb3d577948569d3d147d9a390462acc02886e75f7362340ee03338c00c5ec7",
+          "core": "c1",
+          "interpretation": "伝わった知らせの中身を明かす",
+          "gloss": "〜という知らせ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/break the news to",
+          "fingerprint": "eb261ccc59adc4ffa2844287f8efc4b982c61f9457dfc005154da24b56aa3ced",
+          "core": "c1",
+          "interpretation": "言いにくい知らせを初めて伝える",
+          "gloss": "切り出す",
+          "status": "verified"
+        },
+        {
+          "key": "extra/make the news",
+          "fingerprint": "fe0db23d2943bce48963497cfb3d2df988b92450b137db33743c05541f53c265",
+          "core": "c1",
+          "interpretation": "出来事が報道の対象になる",
+          "gloss": "ニュースになる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/no news is good news",
+          "fingerprint": "aa96600994a1a7d9f3d5a9b8e6a310dc842e63287eec6bd5ca0793e4f64319c5",
+          "core": "c1",
+          "interpretation": "悪い知らせがないことを安心材料にする",
+          "gloss": "便りのないのはよい便り",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:403",
+      "headword": "percent",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/percent",
+        "https://www.merriam-webster.com/dictionary/percent"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "全体を百とする",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 per",
+                "meaning": "〜につき"
+              },
+              {
+                "form": "centum",
+                "meaning": "百"
+              }
+            ],
+            "meaning": "百につき"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "002a0475096b1acde06c5685cd2c967c20e7452acd9dcdc37245caf19f57b2ba",
+          "core": "c1",
+          "interpretation": "百に換算したうちの一部分",
+          "gloss": "パーセント",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "086f55c40d677e168e12ab4f26ad19a954e078837587be4e24333885081f2345",
+          "core": "c1",
+          "interpretation": "百のうちいくつかを尋ねる",
+          "gloss": "何パーセント",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1/1",
+          "fingerprint": "dacfb94d264b946cfc47ca132da785d4cf517c987f53ed60b3b9e1d59aa283b1",
+          "core": "c1",
+          "interpretation": "元の価格を百として引く割合",
+          "gloss": "パーセント引き",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/2/1",
+          "fingerprint": "d6c3dee7e0688855d2d9db4bf753cd5b781271f00cf8ae48215f7876b2db6c1c",
+          "core": "c1",
+          "interpretation": "額面百に対する利息の割合",
+          "gloss": "利率〜パーセント",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/—/1",
+          "fingerprint": "884a5a004ff431a0061d700353e35d7838b45bb1fa8da937dc35f79dbc134be0",
+          "core": "c1",
+          "interpretation": "満杯を百として量を測る",
+          "gloss": "パーセント",
+          "status": "verified"
+        },
+        {
+          "key": "extra/percent of + 不可算名詞",
+          "fingerprint": "b4eeb58d27b4dfa186599ea202cc87e9cb596165d134ddd3a2c40611b9b2c633",
+          "core": "c1",
+          "interpretation": "総量を百として割合で取り出す",
+          "gloss": "パーセント",
+          "status": "verified"
+        },
+        {
+          "key": "extra/by ... percent",
+          "fingerprint": "a8e9f3fd1e905c78520c5e67ce35e3eea9e92c6eae603e665905fa7d449e5761",
+          "core": "c1",
+          "interpretation": "変化前を百として増加分を測る",
+          "gloss": "パーセント",
+          "status": "verified"
+        },
+        {
+          "key": "extra/from ... to ... percent",
+          "fingerprint": "154cb8218b2bc15ac781a8386baabe0df55cdb6fc9440c41f4d49467ab1e3ba2",
+          "core": "c1",
+          "interpretation": "百分率どうしの差を数える",
+          "gloss": "パーセントポイント",
+          "status": "verified"
+        },
+        {
+          "key": "extra/a hundred percent（強調）",
+          "fingerprint": "688d603317be9338abdac6e4096ffa14ab2b18ea0025a8389d395bf2b6cc5375",
+          "core": "c1",
+          "interpretation": "確信の上限を百に見立てる",
+          "gloss": "完全に",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:404",
+      "headword": "stage",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/stage",
+        "https://www.merriam-webster.com/dictionary/stage"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "人や物がのる台",
+          "origin": {
+            "parts": [
+              {
+                "form": "古フランス語 estage",
+                "meaning": "階・舞台"
+              }
+            ],
+            "meaning": "階・舞台"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "進み具合の一区切り",
+          "origin": {
+            "parts": [
+              {
+                "form": "古フランス語 estage",
+                "meaning": "旅の中継点・段階"
+              }
+            ],
+            "meaning": "旅の中継点・段階"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c3",
+          "image": "現場での研修",
+          "origin": {
+            "parts": [
+              {
+                "form": "フランス語 stage",
+                "meaning": "実地研修"
+              }
+            ],
+            "meaning": "実地研修"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "33690e2d8ecd4d5400b739d4d060ee0b3b73fb0041dcda3f67395b9d0270a852",
+          "core": "c1",
+          "interpretation": "高さで区切られた建物の一層",
+          "gloss": "階",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "5bf9b0af2eda2bbcea4a05cbed0b02f57ae523d33a7cadd562c6da36441e2b24",
+          "core": "c2",
+          "interpretation": "水の高さが危険の目安に達する",
+          "gloss": "洪水位",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a(1)/1",
+          "fingerprint": "5d2b4134928f2b8371d587cbe48dbf20ce6a84256f20865d46f706e525e5e090",
+          "core": "c1",
+          "interpretation": "人前に立つため高くした床",
+          "gloss": "壇",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a(2)/1",
+          "fingerprint": "d78726e46b81392532671c11fd974d8a742de11ef2d2a5604cf8cbaf5ddf4afc",
+          "core": "c1",
+          "interpretation": "観客に向かって演じる場所",
+          "gloss": "舞台",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a(3)/1",
+          "fingerprint": "aa74297d09c31c1b1db86f2e5f6f7348ef1d038986bece427c5306253b4be8b7",
+          "core": "c1",
+          "interpretation": "舞台で演じる仕事全体",
+          "gloss": "演劇界",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a(4)/1",
+          "fingerprint": "40e7fa3876177cde9f3c35ca66080497a22a26a5d4e20c7e9a90187088ee0448",
+          "core": "c1",
+          "interpretation": "撮影のために場面を作る空間",
+          "gloss": "撮影ステージ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "45a49a61afd40bfd0a24801d12d63e6898f6d55b61269de44271fb26009e4778",
+          "core": "c1",
+          "interpretation": "広く活躍を見せる場",
+          "gloss": "舞台",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "e3b7533debf551b67c11c8275f88c658600fd76c19a73e3789db009d908b780c",
+          "core": "c1",
+          "interpretation": "高所で人が乗って作業する台",
+          "gloss": "足場",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/1",
+          "fingerprint": "220011bf3c34b4af4a89f910b9f29a30fff6a9d7cb1bccbf6d8c7b2f603e4cff",
+          "core": "c1",
+          "interpretation": "観察する物を置く台",
+          "gloss": "載物台",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4a/1",
+          "fingerprint": "82123daa78fa2f5aa8f4b2c920b18a50ef094f65d7a6cdc92b5446f697ffa290",
+          "core": "c2",
+          "interpretation": "馬を替えて旅を区切る所",
+          "gloss": "宿駅",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4b/1",
+          "fingerprint": "3a721a9ab368cb364732ca876ca9073bc187bd38ea9e9857ff63b21206189d7f",
+          "core": "c2",
+          "interpretation": "行程を分けた一つ分",
+          "gloss": "区間",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4c/1",
+          "fingerprint": "a64bf4b56596abeb2c57415afaf4a964cc38455245e5c9917a6acc6b98d41226",
+          "core": "c2",
+          "interpretation": "宿駅ごとに馬を替えて走る車",
+          "gloss": "駅馬車",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5a/1",
+          "fingerprint": "6b5d87abb381d348ca274faa8538b4f665686f0fbaea9c2a74343a50dd023305",
+          "core": "c2",
+          "interpretation": "完成までの工程の一部",
+          "gloss": "段階",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5a(1)/1",
+          "fingerprint": "59cf15e4974e9201ec29f03a1fae0168ba277bacc797974bc0274e5e9543bd0e",
+          "core": "c2",
+          "interpretation": "成長に伴って形が変わる区切り",
+          "gloss": "段階",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5a(2)/1",
+          "fingerprint": "75e098142960e7257face3fc067aaeed2fac5d7daf69913c793e2f93f0a2af76",
+          "core": "c2",
+          "interpretation": "発症からの進み具合で分ける",
+          "gloss": "時期",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5a(2).also/1",
+          "fingerprint": "599b0be3d880aeeeecb479d909ed64f5ebcd404ce46d32c702dfaf176774e9cd",
+          "core": "c2",
+          "interpretation": "病気がどこまで進んだかを区分する",
+          "gloss": "病期",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/7/1",
+          "fingerprint": "37831dfa8ff078c82ab5b8008fd225e3833e29fd9d1aa2ac3a8f1138c19ec769",
+          "core": "c2",
+          "interpretation": "順に役目を終えて離れる部分",
+          "gloss": "段",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1/1",
+          "fingerprint": "0a06d06ef43adc8fd7da0e2f160968c189877869180c4a9b2a6f3d9ed67c92e3",
+          "core": "c1",
+          "interpretation": "舞台に作品をのせて見せる",
+          "gloss": "上演する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "c330088424e9394400a416a82ab70a778c503f223b591f32827ccd16d625f5ac",
+          "core": "c1",
+          "interpretation": "人に訴える行動を企画して見せる",
+          "gloss": "実施する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3/1",
+          "fingerprint": "4387d884f308c87b80349863a2cbcafec1b244ec08af7f21c0991f760307119b",
+          "core": "c1",
+          "interpretation": "見る人に訴えるよう空間を整える",
+          "gloss": "演出する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/4/1",
+          "fingerprint": "ea1574886c3e6016a17df185ea89f367a23143a31589ea0a81227602374d0531",
+          "core": "c2",
+          "interpretation": "進行の程度を調べて分類する",
+          "gloss": "病期を判定する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/—/1",
+          "fingerprint": "630e8012bfb41fb1684d7aa43386f8a417d84eddd01a0e4fbeb6724d4d29f8b0",
+          "core": "c1",
+          "interpretation": "舞台で際立つよう誇張した",
+          "gloss": "芝居がかった",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/1/1",
+          "fingerprint": "51cb49cb17aa3f3b6e56339f904740e384aaf64a1c7019af20ef37afe9cd36f8",
+          "core": "c3",
+          "interpretation": "厨房に入って技術を学ぶ期間",
+          "gloss": "実地研修",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/2/1",
+          "fingerprint": "167cf7f9f30ba89a714dce1d8f75f7db50c4f05e3c56bb8310d0eee581798d3c",
+          "core": "c3",
+          "interpretation": "現場で修業している人",
+          "gloss": "研修生",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/vi/—/1",
+          "fingerprint": "0f9f9a86199178c462feb4a03e0f1b800ae72d3f78a76373aed5796aed37275f",
+          "core": "c3",
+          "interpretation": "実際の厨房で経験を積む",
+          "gloss": "研修を受ける",
+          "status": "verified"
+        },
+        {
+          "key": "extra/set the stage for",
+          "fingerprint": "eb961ede1b7ae83a0f7c78344ebb0cd4c48bbff98816dde96d00a8d5b1027e26",
+          "core": "c1",
+          "interpretation": "次の展開が起こる舞台を整える",
+          "gloss": "下地を作る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/take center stage",
+          "fingerprint": "a936a325832ba90742cc88ba68bbc9ae78e6a5b3beeb0b3e0a23d126026983ee",
+          "core": "c1",
+          "interpretation": "舞台の中央のように注目を集める",
+          "gloss": "中心になる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in stages",
+          "fingerprint": "9d1d59db06f1f6dae739701d1a03d22548681294198185d84fc5d76aeb1867ff",
+          "core": "c2",
+          "interpretation": "進め方をいくつかに区切る",
+          "gloss": "段階的に",
+          "status": "verified"
+        },
+        {
+          "key": "extra/at this stage",
+          "fingerprint": "a830817ae7e55dbf48ffdff50769a35c154b030bf836777b3698230f737a222e",
+          "core": "c2",
+          "interpretation": "経過の中で今いる位置に絞る",
+          "gloss": "現段階では",
+          "status": "verified"
+        },
+        {
+          "key": "extra/stage a comeback",
+          "fingerprint": "19e91e1951a60c8ee8bd84f2a034502303e55a1e6d3149a00759628a625dddfa",
+          "core": "c1",
+          "interpretation": "劇的な展開を実際にやってのける",
+          "gloss": "逆転を演じる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/stage fright",
+          "fingerprint": "6d27c166d6df7e8ebef28af9b13265cd51616cdedb3283d1b904e77eec010045",
+          "core": "c1",
+          "interpretation": "人前に立つことへの恐れ",
+          "gloss": "舞台での緊張",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

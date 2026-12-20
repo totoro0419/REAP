@@ -1,0 +1,1032 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:683",
+      "headword": "tape",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/tape",
+        "https://www.merriam-webster.com/dictionary/tape",
+        "https://www.etymonline.com/word/red%20tape"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "細長い帯",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 tæppe",
+                "meaning": "細長い布"
+              }
+            ],
+            "meaning": "細長い布"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "音や映像を記録する",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 tæppe",
+                "meaning": "細長い布"
+              }
+            ],
+            "meaning": "細長い布"
+          },
+          "bridge": "記録用の磁気テープから、媒体を問わず記録する行為へ。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "fce5b68743ccbad057d23d933e873f0a34f97264723e0852d1d9a5b3c28c27c6",
+          "core": "c1",
+          "interpretation": "粘着性のある帯で口を閉じる",
+          "gloss": "粘着テープ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "7a94738094122b28686918fa0e921ca77a4fcc369922c6e24e191ea42ba11ac9",
+          "core": "c2",
+          "interpretation": "磁性体を塗った帯に音を残す",
+          "gloss": "磁気テープ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b.also/1",
+          "fingerprint": "939e753cc9b02fb01d9971fb3db455d8ea4141f369444820a70c6c4420b002da",
+          "core": "c2",
+          "interpretation": "記録用の帯をケースに収めたもの",
+          "gloss": "カセットテープ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "e37d431c214d61a987b21e59787bc660c0ca66cae1a92d268f2396342158b5df",
+          "core": "c2",
+          "interpretation": "媒体からそこに残った音声を指す",
+          "gloss": "録音",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "8527aa1a3268d70c56163fd5acaa37942715bec7fac3ff15b92cd2d6d7dd9518",
+          "core": "c1",
+          "interpretation": "終着線を横切るように張る帯",
+          "gloss": "ゴールテープ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "e23067e5865f4869b8266e6032582dee36b9fc9757d48187e4debdad2dc63143",
+          "core": "c1",
+          "interpretation": "縫い付けて布を補強する細い帯",
+          "gloss": "布テープ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1/1",
+          "fingerprint": "b173fee059602f6607f5be9388bfd47d7b3def4b53552fd9669dc7dda957423e",
+          "core": "c1",
+          "interpretation": "粘着性の帯で動かないよう留める",
+          "gloss": "テープで貼る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "6ee7b5a53c97db2087309495ca034b96b2430119c00a119a49a3027910d084bd",
+          "core": "c2",
+          "interpretation": "磁気テープに映像を残す",
+          "gloss": "録画する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2.broadly/1",
+          "fingerprint": "c225904da06f3bb433756e8796f0fd30dad0b184334988da864cb4b0dce89bfd",
+          "core": "c2",
+          "interpretation": "機器に音声を保存する",
+          "gloss": "録音する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/—/1",
+          "fingerprint": "81a28c15eeed8e9b52b9ac1b44986163459999c5c2be38de2e63e4dfe43a2849",
+          "core": "c2",
+          "interpretation": "テープに音を刻んでいる最中",
+          "gloss": "録音中だ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/—.broadly/1",
+          "fingerprint": "e09f1d0841a9bf0dce6884769dc319c11a057002f2259c09f92d260c73887189",
+          "core": "c2",
+          "interpretation": "手元の機器で映像などを残す",
+          "gloss": "撮る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/1/1",
+          "fingerprint": "7380ccb8a8b136caa797ce01434ef09b6d9ef7d89a5c6683a3682217524e072f",
+          "core": "c2",
+          "interpretation": "あらかじめ音を記録しておく",
+          "gloss": "録音した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/2/1",
+          "fingerprint": "9bd93e9162e1f03b46cab201fb0600600e8936e55ce08c070d6d04e97907f943",
+          "core": "c2",
+          "interpretation": "音をテープに残すための機器",
+          "gloss": "テープ式の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/red tape",
+          "fingerprint": "fa35d5d18c2bb2869beb88750e9f136d498dbf19ad2ec1777b6e6ef7976d15f8",
+          "core": "c1",
+          "interpretation": "公文書を束ねる赤いひもから役所の繁雑さへ",
+          "gloss": "煩雑な手続き",
+          "status": "verified"
+        },
+        {
+          "key": "extra/tape off",
+          "fingerprint": "d08758d627aa9edc0a01e51bee52d4f59dfd654e1047bea46db7006d5fd516e9",
+          "core": "c1",
+          "interpretation": "帯で区切って出入りを断つ",
+          "gloss": "テープで封鎖する",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:684",
+      "headword": "somewhere",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/somewhere",
+        "https://www.merriam-webster.com/dictionary/somewhere"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "特定しない一点",
+          "origin": {
+            "parts": [
+              {
+                "form": "some",
+                "meaning": "ある"
+              },
+              {
+                "form": "where",
+                "meaning": "場所"
+              }
+            ],
+            "meaning": "ある場所"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adverb/1/1",
+          "fingerprint": "bb0fd4288f963a5a02c74952e66979c7d547b3a0035946368d3d930f6b6eac71",
+          "core": "c1",
+          "interpretation": "記憶の中で場所を絞り切れない",
+          "gloss": "どこかで",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2/1",
+          "fingerprint": "a442d3682326eb5097266ee2ee188586465e705d2454853956dc5a9382f31f57",
+          "core": "c1",
+          "interpretation": "目標に近づく地点まで来る",
+          "gloss": "進展する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/3/1",
+          "fingerprint": "d090a0d9e6935aa62d687f2a5b2a35eb74661e080f6b13e88ebfe3683c24a325",
+          "core": "c1",
+          "interpretation": "金額をある値の近くに置く",
+          "gloss": "およそ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/—/1",
+          "fingerprint": "2320478539f34597ea2d170fc8fcba6de136f53c42cc8a902a422f390482c550",
+          "core": "c1",
+          "interpretation": "名前がなくても一つの地点と捉える",
+          "gloss": "ある場所",
+          "status": "verified"
+        },
+        {
+          "key": "extra/somewhere else",
+          "fingerprint": "1e75a68c2e8d556f687b8975d3ec976111e8fc968338468f77bdcffbca84ae78",
+          "core": "c1",
+          "interpretation": "今の場所以外に候補を求める",
+          "gloss": "ほかの場所で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/somewhere between",
+          "fingerprint": "ee78fb4fdd462add1c800b63d8a60a10b796dcdb90d37bc0fbc0e3a67e16e368",
+          "core": "c1",
+          "interpretation": "幅の中のどこかに値を置く",
+          "gloss": "間のどこか",
+          "status": "verified"
+        },
+        {
+          "key": "extra/somewhere to stay",
+          "fingerprint": "5af7164362a91129d448371c9e3e909a505e745228949096c84dfa8b2430fef6",
+          "core": "c1",
+          "interpretation": "条件を満たす場所を一つ求める",
+          "gloss": "どこか",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:685",
+      "headword": "eighty",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/eighty",
+        "https://www.merriam-webster.com/dictionary/eighty"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "八十を基準にする",
+          "origin": {
+            "parts": [
+              {
+                "form": "eight",
+                "meaning": "八"
+              },
+              {
+                "form": "-ty",
+                "meaning": "十のまとまり"
+              }
+            ],
+            "meaning": "十が八組"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "7e50d7bbc46b1a4f6b8e72c94111bc1c3547b0f961da7c338e9669051b66a9c6",
+          "core": "c1",
+          "interpretation": "四十が二組でできる数",
+          "gloss": "八十",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "d07060695b84906d0703a69de162adcf8163d98a56219ea625f1f38bb84d1172",
+          "core": "c1",
+          "interpretation": "八十から八十九までの得点",
+          "gloss": "八十点台",
+          "status": "verified"
+        },
+        {
+          "key": "extra/the eighties",
+          "fingerprint": "ebd434694000948ec4528abff0479d3adba4c2796336b6663fc0011d0094f75c",
+          "core": "c1",
+          "interpretation": "西暦の下二桁が八十から八十九",
+          "gloss": "八十年代",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in one's eighties",
+          "fingerprint": "becde0dca6dc8bb1c3d54d38a4deaa7792bcdcf2f607f28a38c00bd4a60ce47a",
+          "core": "c1",
+          "interpretation": "八十歳からの十年間",
+          "gloss": "八十代",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:686",
+      "headword": "bloody",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/bloody",
+        "https://www.merriam-webster.com/dictionary/bloody"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "血を帯びる",
+          "origin": {
+            "parts": [
+              {
+                "form": "blood",
+                "meaning": "血"
+              },
+              {
+                "form": "-y",
+                "meaning": "性質を持つ"
+              }
+            ],
+            "meaning": "血を帯びた"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "感情を強く乗せる",
+          "origin": {
+            "parts": [
+              {
+                "form": "blood",
+                "meaning": "血"
+              },
+              {
+                "form": "-y",
+                "meaning": "性質を持つ"
+              }
+            ],
+            "meaning": "血を帯びた"
+          },
+          "bridge": "強調用法の由来には諸説がある。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "0381cbc205a76eedc55bc50902c45862f6e88951bc05ccc77f26136af7768316",
+          "core": "c1",
+          "interpretation": "液体の中に血が混じる",
+          "gloss": "血の混じった",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "436c88c5376bec06f56035e72d428874e9fa40e24633cfd022f9ea2e082c9274",
+          "core": "c1",
+          "interpretation": "血液の性質を持つとされる",
+          "gloss": "血液に属する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "dc5916b76d6eb531baad91ae14aa3adbc912e36759c661179b8cddc3b2f8cbae",
+          "core": "c1",
+          "interpretation": "表面に血が付着している",
+          "gloss": "血のついた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3a/1",
+          "fingerprint": "e3141aaa86caf58a265aad850721c52a9de405c513d183bed7fb4456858bf727",
+          "core": "c1",
+          "interpretation": "傷つけ合い血が流れる",
+          "gloss": "流血の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3a.especially/1",
+          "fingerprint": "083164c347da28844f6a52c7843e702479b254f95f3e4d55b8a1685be7ae5ec9",
+          "core": "c1",
+          "interpretation": "多くの犠牲者を出す",
+          "gloss": "流血の多い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3b/1",
+          "fingerprint": "7b53d6a017c558f15c949b663b85186b10b7270b9fdf2773dfc23b15417f0bc8",
+          "core": "c1",
+          "interpretation": "互いに深手を負わせるほど争う",
+          "gloss": "激しい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4a/1",
+          "fingerprint": "47e266ddecaa4ddc92ff0c665b0ed87252a7b29c0380cb582a4e05fbe199a10f",
+          "core": "c1",
+          "interpretation": "他人の血を流すことをいとわない",
+          "gloss": "残虐な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4b/1",
+          "fingerprint": "26ccfbef14ae734693bd0f7f91ac80b7bcc0bcd8497813791f5c1d9b1f83d056",
+          "core": "c1",
+          "interpretation": "人を容赦なく傷つける",
+          "gloss": "残酷な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5/1",
+          "fingerprint": "dbb55962675311345c82c1c0a4ebb905ebc2198a69a3d587429dad693c6b29eb",
+          "core": "c1",
+          "interpretation": "血を思わせる濃い赤を帯びる",
+          "gloss": "真っ赤な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/6/1",
+          "fingerprint": "0bd9f9d5f881ae0f1735811d65a2852474089108fb51192a99bc279ffdd85f3a",
+          "core": "c2",
+          "interpretation": "探し物へのいら立ちをぶつける",
+          "gloss": "まったく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1/1",
+          "fingerprint": "d7c796379c9c7f5b4d55723cba2098c3ee0a6a8148b46f19b2e8f15ba09ab5e6",
+          "core": "c1",
+          "interpretation": "傷を負わせ血が出る状態にする",
+          "gloss": "出血させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "fe725b22984d8bd7994efe3f4aefa6976162d5cf5c44ea29479f83b54e01279d",
+          "core": "c1",
+          "interpretation": "血が出るような打撃を与える",
+          "gloss": "傷つける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/—/1",
+          "fingerprint": "e63ae29e25c13ec2954606d9b06bf7c01b6801a20d94eb6cd578686a04b602bc",
+          "core": "c2",
+          "interpretation": "不快なほどの程度を強調する",
+          "gloss": "めちゃくちゃ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/bloody well",
+          "fingerprint": "eaace9d09188f3b990a712f3218e5f7d9c88dfd4d9b99472958afcd7b360099f",
+          "core": "c2",
+          "interpretation": "当然だという気持ちをぶつける",
+          "gloss": "十分に",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:687",
+      "headword": "sixty",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/sixty",
+        "https://www.merriam-webster.com/dictionary/sixty"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "六十を基準にする",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 siex",
+                "meaning": "六"
+              },
+              {
+                "form": "-tig",
+                "meaning": "十のまとまり"
+              }
+            ],
+            "meaning": "十が六組"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "522021538e07765617cb4fde4b2b229c374f8b93ac497c922045a31191b2714a",
+          "core": "c1",
+          "interpretation": "十が六組集まった数",
+          "gloss": "六十",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "403ae7488fd124be3dc8e84cfda42c31a69cf352cdcf410dcb89153bacbef7a7",
+          "core": "c1",
+          "interpretation": "六十から六十九までの番号",
+          "gloss": "六十番台",
+          "status": "verified"
+        },
+        {
+          "key": "extra/the sixties",
+          "fingerprint": "1e7c16755ea8b5cb825d71ed126e1ca723d174755742e51b07ed3c6dbf38c3bb",
+          "core": "c1",
+          "interpretation": "西暦の下二桁が六十から六十九",
+          "gloss": "六十年代",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in one's sixties",
+          "fingerprint": "c15f5c613a072268d38596533ea1a6bd4f95cfeec31fa68665e0bfd9c791d4df",
+          "core": "c1",
+          "interpretation": "六十歳からの十年間",
+          "gloss": "六十代",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:688",
+      "headword": "fifteen",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/fifteen",
+        "https://www.merriam-webster.com/dictionary/fifteen"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "十を五つ越える",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 fīf",
+                "meaning": "五"
+              },
+              {
+                "form": "tyne",
+                "meaning": "十"
+              }
+            ],
+            "meaning": "十に五を加えた数"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "cda247a66776e5102332a9e24321b80394e723528397189fcaa1bdefba2f571a",
+          "core": "c1",
+          "interpretation": "五を三組合わせた数",
+          "gloss": "十五",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "8b322c7658a2bad1345119cc939d004ec911b7bf36a9edf8520ecc32a1a3ca09",
+          "core": "c1",
+          "interpretation": "テニスで一点目に付く点数",
+          "gloss": "十五点",
+          "status": "verified"
+        },
+        {
+          "key": "extra/fifteen minutes",
+          "fingerprint": "2534e2f78f5a6fc364beafb2faeec109cc162e65aa811ecffff5e18bd49dd14b",
+          "core": "c1",
+          "interpretation": "一時間の四分の一を分で数える",
+          "gloss": "十五分",
+          "status": "verified"
+        },
+        {
+          "key": "extra/at fifteen",
+          "fingerprint": "7098c011717b9bac8c1bcb1ac14e5b0a2ba6602ed2cd11bc88de1ac5dcaeeb2b",
+          "core": "c1",
+          "interpretation": "生まれてから十五年が経った時",
+          "gloss": "十五歳",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:689",
+      "headword": "lovely",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/lovely",
+        "https://www.merriam-webster.com/dictionary/lovely"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "心が引かれる",
+          "origin": {
+            "parts": [
+              {
+                "form": "love",
+                "meaning": "愛"
+              },
+              {
+                "form": "-ly",
+                "meaning": "性質を持つ"
+              }
+            ],
+            "meaning": "愛らしい"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1/1",
+          "fingerprint": "23ac66ad0d3a0dd682de56aec0931dc0121e5529d4fa267cd77ebc6ab58b18ca",
+          "core": "c1",
+          "interpretation": "耳に心地よく響く",
+          "gloss": "美しい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "e0b93f95c59b03ef965ec1d9f9dfeee48d304fd1190a34f7734f3f814b8001d7",
+          "core": "c1",
+          "interpretation": "振り返ってうれしくなるほど心地よい",
+          "gloss": "楽しい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3/1",
+          "fingerprint": "552d5670d4b2f9b22991c7cca61c8e87dcb1851631ddc1e8e8f9dc534c58f6bd",
+          "core": "c1",
+          "interpretation": "行為に相手への思いやりを感じる",
+          "gloss": "優しい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "725647a4a44a0aa5510b61d0beaac2428ae33ed0bd8963c6c6353c1c183355bd",
+          "core": "c1",
+          "interpretation": "美しさで人の目を引く女性",
+          "gloss": "美女",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "7a006e766b227af2859780652688ce9ded9aa772d5d24db8d48bb79eca523ef7",
+          "core": "c1",
+          "interpretation": "思わず愛着を覚える品",
+          "gloss": "かわいらしい品",
+          "status": "verified"
+        },
+        {
+          "key": "extra/it would be lovely to",
+          "fingerprint": "dd454141c82186fac7d7b3c89a3819619e003a57334d4517f9e1fa827283651e",
+          "core": "c1",
+          "interpretation": "想像するだけで心が弾む",
+          "gloss": "うれしい",
+          "status": "verified"
+        },
+        {
+          "key": "extra/lovely to meet you",
+          "fingerprint": "b6e333305fb1b845498aa5f033560e96837ef5cdeb3a11b43bf8589287719650",
+          "core": "c1",
+          "interpretation": "出会いを喜ぶ気持ちを伝える",
+          "gloss": "よかった",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:690",
+      "headword": "mathematics",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/mathematics",
+        "https://www.merriam-webster.com/dictionary/mathematics",
+        "https://www.etymonline.com/word/mathematic"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "数や形の関係を探る",
+          "origin": {
+            "parts": [
+              {
+                "form": "ギリシャ語 mathēmat-",
+                "meaning": "学んだ事柄・数学の知識"
+              },
+              {
+                "form": "-ics",
+                "meaning": "学問"
+              }
+            ],
+            "meaning": "数や形に関する学問"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "877a2c90eea2045655dfe4d9fa2e5a9876fe15dd98f346a5293df3d101549709",
+          "core": "c1",
+          "interpretation": "数や図形の規則を学ぶ科目",
+          "gloss": "数学",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "8c046a4966517b25e302917f6794d9e18fb687cbbcbc9ca9b32a2cff6048abd1",
+          "core": "c1",
+          "interpretation": "仕組みを支える数式や理論",
+          "gloss": "数学的な仕組み",
+          "status": "verified"
+        },
+        {
+          "key": "extra/applied mathematics",
+          "fingerprint": "6306b6c171904ed1776c3356599e091c4a43969088a7ec4d71e52d9c4e3363f1",
+          "core": "c1",
+          "interpretation": "数理を現実の問題に生かす分野",
+          "gloss": "応用数学",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:691",
+      "headword": "dear",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/dear",
+        "https://www.merriam-webster.com/dictionary/dear"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "大きな価値を置く",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 dēore",
+                "meaning": "貴重な・愛される・高価な"
+              }
+            ],
+            "meaning": "貴重な・愛される・高価な"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "思わず漏れる感情",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 dēore",
+                "meaning": "貴重な・愛される・高価な"
+              }
+            ],
+            "meaning": "貴重な・愛される・高価な"
+          },
+          "bridge": "感嘆詞になった経緯ははっきりしない。"
+        },
+        {
+          "id": "c3",
+          "image": "重くのしかかる危険",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 dēore",
+                "meaning": "貴重な・愛される・高価な"
+              }
+            ],
+            "meaning": "貴重な・愛される・高価な"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1/1",
+          "fingerprint": "42f80b8ce122d2daad1b4fae0d2004b9543b7ba9d1b4bc2a5eab13c2371c7172",
+          "core": "c1",
+          "interpretation": "個人的な思い入れが強い",
+          "gloss": "大切な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "a2e49c6b61633382def91985d7ad03b5a65bd95bd5dea7da4975c6d4bb66482a",
+          "core": "c1",
+          "interpretation": "愛情が表情ににじむ",
+          "gloss": "優しい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3/1",
+          "fingerprint": "b92a7a76a21b694f9c405751ab1ea3700c1de52d9553c36dc8444c08cebb0142",
+          "core": "c1",
+          "interpretation": "手に入れるのに大金が要る",
+          "gloss": "値が高い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4/1",
+          "fingerprint": "d08503f014dede9fc86ae07c1d9723bc3b6074027b089bd696b61eddcf0e5658",
+          "core": "c1",
+          "interpretation": "何よりも大切に思い続ける",
+          "gloss": "切なる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/1/1",
+          "fingerprint": "da4db24b701fe9e90a4b58e6cf8d04d02dbab1efc1f583a10824fdadfa5edbcd",
+          "core": "c1",
+          "interpretation": "失うものの価値が大きい",
+          "gloss": "高くついて",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/2/1",
+          "fingerprint": "c9582c7c5a89dc0525fb7c64db8b8e019eff6dfa7f9b0b65acd7b4b45592527c",
+          "core": "c1",
+          "interpretation": "心の底から大切に思う",
+          "gloss": "深く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/1/1",
+          "fingerprint": "886deccdbbadf72adc159bf5326970710838d497f448067131b3df8a4873276c",
+          "core": "c1",
+          "interpretation": "愛情を注ぐ相手を親しく呼ぶ",
+          "gloss": "いとしい人",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/2/1",
+          "fingerprint": "221d14ae82fe968a8688d8e662b0ed595881c35aa8de7a91cca8f16a05b861e6",
+          "core": "c1",
+          "interpretation": "思いやりがあり好かれる人",
+          "gloss": "優しい人",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/interjection/—/1",
+          "fingerprint": "d735dad71c4e7c73774c6f449eecf2828684ede7044f86ca9868b1cdaf438473",
+          "core": "c2",
+          "interpretation": "失敗に気づき声が漏れる",
+          "gloss": "しまった",
+          "status": "verified"
+        },
+        {
+          "key": "mw/5/adjective/—/1",
+          "fingerprint": "4e5fe1ddae728bc609901d92e6b70870bb027bea1369403b628a198ffdf1c49c",
+          "core": "c3",
+          "interpretation": "受けかねない害が大きい",
+          "gloss": "甚大な",
+          "status": "verified"
+        },
+        {
+          "key": "extra/dear in letters",
+          "fingerprint": "1372cbd06bcd0c9f164e1e06d890674bc6ad03a311674418c5a6571b47db9bac",
+          "core": "c1",
+          "interpretation": "手紙の冒頭で相手に敬意を示す",
+          "gloss": "〜様",
+          "status": "verified"
+        },
+        {
+          "key": "extra/for dear life",
+          "fingerprint": "0827b8bf524085ed533fb46e0445349f209ab512c73742291aa6a9eb9fd9a691",
+          "core": "c1",
+          "interpretation": "かけがえのない命を守ろうとする",
+          "gloss": "必死に",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:692",
+      "headword": "nobody",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/nobody",
+        "https://www.merriam-webster.com/dictionary/nobody"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "誰も当てはまらない",
+          "origin": {
+            "parts": [
+              {
+                "form": "no",
+                "meaning": "一人もない"
+              },
+              {
+                "form": "body",
+                "meaning": "人"
+              }
+            ],
+            "meaning": "一人もいない"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/pronoun/—/1",
+          "fingerprint": "6bfffba0f3c4231287e17d9b3f52b8e72cef65cf88a49960930f24fc41839108",
+          "core": "c1",
+          "interpretation": "知っている人を一人も見いだせない",
+          "gloss": "誰も〜ない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/—/1",
+          "fingerprint": "ffc4847a19dd773905d64061600ba362d088fcfeee1be562c22b472f79a245cf",
+          "core": "c1",
+          "interpretation": "世間から注目されない存在",
+          "gloss": "無名の人",
+          "status": "verified"
+        },
+        {
+          "key": "extra/nobody else",
+          "fingerprint": "3090f1fed29a7dc090ac047da7c95f755754c9fdac703be674fc5d9876b2ac19",
+          "core": "c1",
+          "interpretation": "当人以外に該当者がいない",
+          "gloss": "ほかの誰も〜ない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/nobody but",
+          "fingerprint": "f0331de070e9aa65c140dda712054c8a5ba018d1fdf2bb9ef2a4d099f8a7aa07",
+          "core": "c1",
+          "interpretation": "一人を例外にして残りを全否定する",
+          "gloss": "〜以外誰も〜ない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/nobody their",
+          "fingerprint": "1a4a0e2fc04b244aaf4d682b5d77dff5651ca9485e1d9e6a65818643d83a81d1",
+          "core": "c1",
+          "interpretation": "集団の一人にもその気がない",
+          "gloss": "誰も〜ない",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:693",
+      "headword": "tonight",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/tonight",
+        "https://www.merriam-webster.com/dictionary/tonight"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "今日に続く夜",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 tō",
+                "meaning": "に"
+              },
+              {
+                "form": "niht",
+                "meaning": "夜"
+              }
+            ],
+            "meaning": "この夜に"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adverb/—/1",
+          "fingerprint": "f91843ad6898711eecee956fcd32c06f873b712217ada5ef470fb5bd93571d68",
+          "core": "c1",
+          "interpretation": "行動する時を今日の夜に置く",
+          "gloss": "今夜",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/—/1",
+          "fingerprint": "a48e725327c2fce6aaa64a0cf98e3a31725d31350210e3ff52bf00b041e098ba",
+          "core": "c1",
+          "interpretation": "今過ごす夜を一晩として数える",
+          "gloss": "今夜",
+          "status": "verified"
+        },
+        {
+          "key": "extra/tonight's",
+          "fingerprint": "579134bc0afc4c02c73f4be86388cb87f5c795d9f105519d71b5c89efc6d6ad1",
+          "core": "c1",
+          "interpretation": "催しを今日の夜に結びつける",
+          "gloss": "今夜の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/later tonight",
+          "fingerprint": "f642d11e8f247bedb0b4cacfc146ec10ff124b7e042ad496a9f69d6260e1278b",
+          "core": "c1",
+          "interpretation": "この夜のうちで少し先を指す",
+          "gloss": "今夜",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,768 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:456",
+      "headword": "everyone",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/everyone",
+        "https://www.merriam-webster.com/dictionary/everyone"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "一人ずつ漏れなく",
+          "origin": {
+            "parts": [
+              {
+                "form": "every",
+                "meaning": "どの〜も"
+              },
+              {
+                "form": "one",
+                "meaning": "一人"
+              }
+            ],
+            "meaning": "どの人も"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/pronoun/—/1",
+          "fingerprint": "2cf0ced40b17cdd204e96d4ea390bd2285d9c7acbd3a22491a75c80912aff69f",
+          "core": "c1",
+          "interpretation": "場にいる人を一人も除かない",
+          "gloss": "全員",
+          "status": "verified"
+        },
+        {
+          "key": "extra/everyone ... their",
+          "fingerprint": "5b13f0cde6866d566fd9097ff9020fd33457cec9b188ee30c3836610789ad850",
+          "core": "c1",
+          "interpretation": "各人がそれぞれ責任を負う",
+          "gloss": "各自",
+          "status": "verified"
+        },
+        {
+          "key": "extra/not everyone（部分否定）",
+          "fingerprint": "ddcf329a3167868f6caee79a21e29332e8b2009833c03a46206e44deb089225c",
+          "core": "c1",
+          "interpretation": "全員に当てはまることだけを否定する",
+          "gloss": "全員が〜とは限らない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/everyone else",
+          "fingerprint": "33d2b8c4c6ce9ad37f5ebcf15305fd4c870152252e1d0bb07b14792df38e1b9d",
+          "core": "c1",
+          "interpretation": "注目する人以外をすべて含める",
+          "gloss": "ほかの全員",
+          "status": "verified"
+        },
+        {
+          "key": "extra/everyone who",
+          "fingerprint": "5fe839423d68de73aa72d986bef06ff89f8f736d3333aadf92b3a4f743418622",
+          "core": "c1",
+          "interpretation": "条件を満たす人を一人ずつ含める",
+          "gloss": "〜する人は皆",
+          "status": "verified"
+        },
+        {
+          "key": "extra/everyone ... they（付加疑問）",
+          "fingerprint": "402d968b01bd1904fa91e0c1e18b2cfa287ae1a5a93282d9e7f2a740f9abee01",
+          "core": "c1",
+          "interpretation": "一人残らずそうかを確かめる",
+          "gloss": "みんな",
+          "status": "verified"
+        },
+        {
+          "key": "extra/everyone's",
+          "fingerprint": "c1a4739404537590b2e7f248f6cf5f9c217876b5a543bb03af4159f1fce7740d",
+          "core": "c1",
+          "interpretation": "一人ごとに異なるものをまとめる",
+          "gloss": "全員の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/everyone but",
+          "fingerprint": "ac857323c2d29daa285913a29fd7c6a017621bbf3257ec31338ee142dc9bc0e6",
+          "core": "c1",
+          "interpretation": "一人だけ例外として取り除く",
+          "gloss": "〜以外は全員",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:457",
+      "headword": "forget",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/forget",
+        "https://www.merriam-webster.com/dictionary/forget"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "意識から抜ける",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 for-",
+                "meaning": "離れて"
+              },
+              {
+                "form": "gietan",
+                "meaning": "つかむ"
+              }
+            ],
+            "meaning": "心でつかんだものを失う"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "cc542d922242c472909e02924ea92c8a054f501bd38bfc45d3b09f3ebc24d92c",
+          "core": "c1",
+          "interpretation": "記憶にあるはずの名が出てこない",
+          "gloss": "思い出せない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "68c9d1a32e1d1483df0be72d33dd169553c7e9cb3e72d2609d1e2310775c6d5f",
+          "core": "c1",
+          "interpretation": "持つべき物が念頭から抜ける",
+          "gloss": "持ってくるのを忘れる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "e256a9f6f947257ed9f53ca3e96819d0b712c74ae2e883ba9bed75beded5e3ab",
+          "core": "c1",
+          "interpretation": "他に集中して気がかりが消える",
+          "gloss": "忘れる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3a/1",
+          "fingerprint": "de4881f5aa4a253423ee2287e81f75326d1c8b4fb6151d3a1c08243950e5c5d9",
+          "core": "c1",
+          "interpretation": "前の言葉を気にしないよう促す",
+          "gloss": "忘れてくれ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3b/1",
+          "fingerprint": "1cfd56c896b870778d52d26cfbb6f5d8de588c73cf2bf47da26903bf6546d4c7",
+          "core": "c1",
+          "interpretation": "期待を頭から消すよう告げる",
+          "gloss": "あきらめろ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "18646a3763d9b93debccc5e9d4883e410c421276840b4bc64d067e688a6afbce",
+          "core": "c1",
+          "interpretation": "受けた仕打ちが記憶から消えない",
+          "gloss": "忘れない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "e7d3d019a37ef26a477155ac37dbf0f70bee1887d7f0cb122b132c7f89e487d8",
+          "core": "c1",
+          "interpretation": "するつもりだったことが頭から抜ける",
+          "gloss": "忘れる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/forget to do",
+          "fingerprint": "7b172f6f0d0df862bd64b4273ec9db96e8338ebb57dd23887941c4c172dddf51",
+          "core": "c1",
+          "interpretation": "行動の前に意識から抜け実行し損なう",
+          "gloss": "〜し忘れる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/forget doing",
+          "fingerprint": "dea4bfa2e258f455881ddd221eabf92b9f059633ebf6123924e25ef4c5b0fc9e",
+          "core": "c1",
+          "interpretation": "実際にした経験が記憶に残り続ける",
+          "gloss": "〜したことを忘れない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/forget that",
+          "fingerprint": "c3375029b8b448e698bdbd04b914a4964d7e10bccf28593b8f791cb27e955fec",
+          "core": "c1",
+          "interpretation": "知っていた事実を念頭に置き損ねる",
+          "gloss": "〜を忘れる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/forget where",
+          "fingerprint": "c227c242b94b54eebb8666fbb459c969f7af73449793b6d9cce9314c4e7fb4c3",
+          "core": "c1",
+          "interpretation": "場所の記憶を呼び戻せない",
+          "gloss": "思い出せない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/forget how to",
+          "fingerprint": "7fed9f0c305ce3b03dc7755b0fcea42467f9fd69c13db82dd72a974e7722a6ef",
+          "core": "c1",
+          "interpretation": "身につけた動きが今も残る",
+          "gloss": "やり方を覚えている",
+          "status": "verified"
+        },
+        {
+          "key": "extra/forget about",
+          "fingerprint": "5c1218825a49abfa1b6f5ff1f0096b3b9ace8fec2e165c6f635e434794078912",
+          "core": "c1",
+          "interpretation": "予定そのものが意識から消える",
+          "gloss": "すっかり忘れる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/forget oneself",
+          "fingerprint": "a2cd33516865ad8c91e7d21c2edabbe4c1a1ec54287c134c75591365ae3fb693",
+          "core": "c1",
+          "interpretation": "我を忘れて礼儀への注意を失う",
+          "gloss": "つい我を忘れる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/not forgetting",
+          "fingerprint": "f7d67c780a504cd9bbd18ea0e74d32dc6d52bc109a63d15c53698d083d50cb0a",
+          "core": "c1",
+          "interpretation": "念頭から漏れそうな人も含める",
+          "gloss": "〜も忘れずに",
+          "status": "verified"
+        },
+        {
+          "key": "extra/Forget it（断り）",
+          "fingerprint": "e83c7fec24053d7e017b9e79926c20126dac5a026b792f72a279eda239ee7e26",
+          "core": "c1",
+          "interpretation": "要求を取り下げるよう強く拒む",
+          "gloss": "お断りだ",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:458",
+      "headword": "page",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/page",
+        "https://www.merriam-webster.com/dictionary/page"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "一枚ずつの区切り",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 pagina",
+                "meaning": "紙の一面"
+              }
+            ],
+            "meaning": "紙の一面"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "人に仕える少年",
+          "origin": {
+            "parts": [
+              {
+                "form": "古フランス語 page",
+                "meaning": "従者の少年"
+              }
+            ],
+            "meaning": "従者の少年"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c3",
+          "image": "人を呼び出す",
+          "origin": {
+            "parts": [
+              {
+                "form": "page",
+                "meaning": "使い走りの少年"
+              }
+            ],
+            "meaning": "使い走りの少年"
+          },
+          "bridge": "使いの者が名前を呼んで人を探したことから。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "1f215108bb474e1eec3db6a29bcf5d1c01f6ebe0d4913e5733f6b1edb66cae5d",
+          "core": "c1",
+          "interpretation": "綴じた紙のうちの一枚",
+          "gloss": "紙一枚",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1a.also/1",
+          "fingerprint": "905a71914d1ba7c182c284771939d465b0d270cce8a2a191ba226126c1ab3f6b",
+          "core": "c1",
+          "interpretation": "見開きの片側の面",
+          "gloss": "ページ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "37fdd48a5c1fea1eef51af9ca73a6faae9b6df2a3c356c25356a44ce3d358184",
+          "core": "c1",
+          "interpretation": "一面に収まった文章",
+          "gloss": "ページ分の文章",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "ed834d6ab281d6fa3f8a94b1f0964addf765eebd5c493e877ca729473dbeafd8",
+          "core": "c1",
+          "interpretation": "画面上でひとまとまりの情報",
+          "gloss": "ウェブページ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "fc49b790f93319dcbcd3533d073731a16da4f11bcef19e41a3fb5db1c7d105dc",
+          "core": "c1",
+          "interpretation": "歴史を本に見立てて新しい部分を開く",
+          "gloss": "一章",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/1",
+          "fingerprint": "5fea4cd0cb4ed027f5be3d40888c575fd70c11e4384a37590fb5cc3cebab22a6",
+          "core": "c1",
+          "interpretation": "歴史全体のうちの一時期",
+          "gloss": "一こま",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/—/1",
+          "fingerprint": "98c6813ab7f21e311bf4073572e1d5b8edb448ea9a4018fad0529311acc44660",
+          "core": "c1",
+          "interpretation": "紙面を順にめくって目を通す",
+          "gloss": "ぱらぱらめくる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/—/1",
+          "fingerprint": "6c381268d4d69b67daa9d1e82f65d42a122d1e143015a4e67484d535139ca9eb",
+          "core": "c1",
+          "interpretation": "紙面の順を番号で示す",
+          "gloss": "ページ番号を振る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/1/1",
+          "fingerprint": "ca324999f76d1d8d223dd28e50b3426486dcb750ce95a3dafdd152a6faa49405",
+          "core": "c3",
+          "interpretation": "場内の人に名前を伝えて探す",
+          "gloss": "放送で呼び出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/2/1",
+          "fingerprint": "b967be18e5cbd5c3f17e43442193e4e01fc947c8509a3d90b67775b5bda3c8ac",
+          "core": "c3",
+          "interpretation": "離れた人に機器で呼びかける",
+          "gloss": "呼び出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/3/1",
+          "fingerprint": "a5bd7575fea120ed625b1df44ac8115d14be15b5e5ef76f7b0730f89d6e510eb",
+          "core": "c2",
+          "interpretation": "身分の高い人のそばで働く",
+          "gloss": "小姓を務める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/1a(1)/1",
+          "fingerprint": "51dba2fa27961d518509c1142ca7845528393863d412c56152d9ab175e392d00",
+          "core": "c2",
+          "interpretation": "騎士になる前に身の回りを世話する少年",
+          "gloss": "小姓",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/1a(2)/1",
+          "fingerprint": "7da66642709c4afa8c2d4167aaa6bb8269b21888e35c534f049c45bec5ad28ab",
+          "core": "c2",
+          "interpretation": "式典で身辺の手伝いをする少年",
+          "gloss": "従者",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/1b/1",
+          "fingerprint": "16822abe08c5f8f05b34731566d42665179c36456a2e66121391b48667714292",
+          "core": "c2",
+          "interpretation": "結婚式の進行を手伝う男の子",
+          "gloss": "付き添いの少年",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/2/1",
+          "fingerprint": "f67e5522cb79197e23d542c99478ded84ba104f0053d8fa12017831cdee1c5f4",
+          "core": "c2",
+          "interpretation": "客の用事を伝える係",
+          "gloss": "ボーイ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/3/1",
+          "fingerprint": "140a20491fd48252dae11b5eaf3c4fcf01bea82357f2710b4b4233b93c4f19ca",
+          "core": "c3",
+          "interpretation": "探す人に向けた呼びかけ",
+          "gloss": "呼び出し放送",
+          "status": "verified"
+        },
+        {
+          "key": "extra/turn to page",
+          "fingerprint": "3bb53bbb72d0deaad57cfb3b9f809d3d1dae341fdd09a1e8f45dfed5a43523b1",
+          "core": "c1",
+          "interpretation": "番号を目印に紙面を開く",
+          "gloss": "ページ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/on the same page",
+          "fingerprint": "a99a159340bdc4897a8c582d38ffd2eb7fd2929d9ce8c713f9192109596ae68c",
+          "core": "c1",
+          "interpretation": "同じ箇所を読むように認識をそろえる",
+          "gloss": "同じ認識でいる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/turn the page on",
+          "fingerprint": "0d7004535cfe813be16e391837bc76256bc026c0e4dd2a448cfe1db78ff3433c",
+          "core": "c1",
+          "interpretation": "読み終えた頁をめくるように先へ進む",
+          "gloss": "区切りをつける",
+          "status": "verified"
+        },
+        {
+          "key": "extra/take a page out of someone's book",
+          "fingerprint": "e03b2296c98d7ebfd33f7f31ffa7d16258c87da7f34777ef258427df9101a678",
+          "core": "c1",
+          "interpretation": "人の本から一頁借りるように行動をまねる",
+          "gloss": "手本にする",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:459",
+      "headword": "summer",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/summer",
+        "https://www.merriam-webster.com/dictionary/summer"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "暑さの盛り",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 sumor",
+                "meaning": "暑い季節"
+              }
+            ],
+            "meaning": "暑い季節"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "6994f5e184265cf6d9f6227c48f6a6a475d9c6261dc4bc4b28c0b40e60038f00",
+          "core": "c1",
+          "interpretation": "一年で気温が最も上がる季節",
+          "gloss": "夏",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "096716035bf1ab017abfccad3988b944a659652191dea9364484641db4279b56",
+          "core": "c1",
+          "interpretation": "一年を二分した暖かい側",
+          "gloss": "夏季",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "809704407adddc8dc082735228727c1d54918698ec846be70c01874556703389",
+          "core": "c1",
+          "interpretation": "夏を迎えた回数で年を数える",
+          "gloss": "歳",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "355667c8afa3cccc66720bebdaecd3b2162b7c17e6bd0489a91a70a6ea0114a9",
+          "core": "c1",
+          "interpretation": "人の一生を季節に重ねた盛り",
+          "gloss": "最盛期",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1/1",
+          "fingerprint": "1404536ab2dda3d1fc0e4690397f737ac5526b5828013a5a381fc78de0b415b6",
+          "core": "c1",
+          "interpretation": "暑い季節に設けた休み",
+          "gloss": "夏の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vi/—/1",
+          "fingerprint": "ed0b829ce1d7f71a2615ab19b157fe02e3ff1c1df2518b5432eee175a46ffa1d",
+          "core": "c1",
+          "interpretation": "特定の場所で夏を暮らす",
+          "gloss": "夏を過ごす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/—/1",
+          "fingerprint": "88299fc5c1d04a74b4a4db91a784564046f6f38c11b09f94f508808bed7db861",
+          "core": "c1",
+          "interpretation": "夏の間その場所で育てる",
+          "gloss": "夏を越させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/—.especially/1",
+          "fingerprint": "1269f7cd6cef15b3c607b6064e7483c2bfe5837fbf42cf3eb03b5e2de4a5bdda",
+          "core": "c1",
+          "interpretation": "夏の間牧草地に家畜を置く",
+          "gloss": "夏場に放牧する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/last summer",
+          "fingerprint": "bb3e0a6175d943ff8c647304689878c3147a13a6bd6f2726fb3195e44f6be6b9",
+          "core": "c1",
+          "interpretation": "今から一つ前の夏を指す",
+          "gloss": "去年の夏",
+          "status": "verified"
+        },
+        {
+          "key": "extra/all summer long",
+          "fingerprint": "937e751860b6899a12a6b6ac98abfb7c7b4cd92816e2ef9b0cd08db9f8d46806",
+          "core": "c1",
+          "interpretation": "暑い季節の初めから終わりまで",
+          "gloss": "夏の間ずっと",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in the summer of",
+          "fingerprint": "4adf9913bf45953e7682391d19efff1070672b85c1bf79578e2bd1da6eb58817",
+          "core": "c1",
+          "interpretation": "特定の年の暑い時期を切り出す",
+          "gloss": "夏",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:460",
+      "headword": "drink",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/drink",
+        "https://www.merriam-webster.com/dictionary/drink"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "液体を中に取り込む",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 drincan",
+                "meaning": "液体をのみ込む"
+              }
+            ],
+            "meaning": "液体をのみ込む"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "a6ee7ff20d552a0cfbff1f20d8067ab93a8d0387a33d246b0d1623ad7985f282",
+          "core": "c1",
+          "interpretation": "液体を口から体内に入れる",
+          "gloss": "飲む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "48420e9b72526fe40bce43a5ea465781565105d1b4dca4f52192512c96829e17",
+          "core": "c1",
+          "interpretation": "土が水を残さず取り込む",
+          "gloss": "吸い込む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1c/1",
+          "fingerprint": "94ec439f5804623fdce2aa882efcde623204c0dd370b811275b48132aaf26274",
+          "core": "c1",
+          "interpretation": "景色を心いっぱいに取り込む",
+          "gloss": "見入る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "54f44c0a027546613bb3adf98a444202c919bf85df1c518a40411a49e5f75d6d",
+          "core": "c1",
+          "interpretation": "願いを込めて杯を上げる",
+          "gloss": "健康を祝して乾杯する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "0e2cec7dfc64922b425baaa0118186cc801289f4903278e85dd42138f230f66e",
+          "core": "c1",
+          "interpretation": "飲み続けた結果ある状態に陥る",
+          "gloss": "飲んで意識がもうろうとする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1a/1",
+          "fingerprint": "42db2c96387645696028852e9f8785dc5b83da60f37487e85580bb2f0a18e742",
+          "core": "c1",
+          "interpretation": "渇きを癒やすため水を口にする",
+          "gloss": "水を飲む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1b/1",
+          "fingerprint": "83bb49996cdb86aa785c2849dd38c996d7e780755048a7207cc667278cdf9f19",
+          "core": "c1",
+          "interpretation": "文化をたっぷり自分に吸収する",
+          "gloss": "深く味わう",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "3dc50b7d8c1a89776f676ea51dc34b2b6cacc7d14ec4ae040e90e136304cddaf",
+          "core": "c1",
+          "interpretation": "飲む対象を酒に絞り習慣をいう",
+          "gloss": "酒を飲む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3/1",
+          "fingerprint": "265c9b1115086fd398a0628c6c1e4a06b9d02618306de48fd49eac61cb22d88f",
+          "core": "c1",
+          "interpretation": "願うことに向けて杯を上げる",
+          "gloss": "〜を祝して乾杯する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1a/1",
+          "fingerprint": "f8e3a7e5f0e3ecb919f9dd37fe10a691e1dd081076881c0597131060ca41038f",
+          "core": "c1",
+          "interpretation": "食べ物に対して液体でとるもの",
+          "gloss": "飲み物",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b/1",
+          "fingerprint": "433800c103019343dc4aeea19c1b4426bcd80562b274cad9e35a5f7a014c47b8",
+          "core": "c1",
+          "interpretation": "アルコールを含む飲み物",
+          "gloss": "酒類",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "9abe35539c5024d17cfe402126142f7bad9c0b9c45c4fd7ac3109dd4482b8338",
+          "core": "c1",
+          "interpretation": "一度に口にする分の液体",
+          "gloss": "一杯",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3/1",
+          "fingerprint": "62b7df8cdfd66f0a4b1420a08b0d716bdc13eb124c1d26407c4723dd8a67cedd",
+          "core": "c1",
+          "interpretation": "習慣的な飲酒が及ぼす影響",
+          "gloss": "酒",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4/1",
+          "fingerprint": "8867bcd4e7e46e12a898823cddf433569945a9a857a09573cfab2c4f9f544c03",
+          "core": "c1",
+          "interpretation": "大量の水がある水中をくだけて呼ぶ",
+          "gloss": "水の中",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have drunk（過去分詞）",
+          "fingerprint": "6f01c80fdd3c03da702ae96375c359221ff52d58bbff7bd01c614c0a24ece714",
+          "core": "c1",
+          "interpretation": "体に取り込んだ水を杯で数える",
+          "gloss": "飲む",
+          "status": "verified"
+        },
+        {
+          "key": "extra/something to drink",
+          "fingerprint": "e5589e25427269c6514b58c78c295516a4abf004442b7cde11ab9f2446e7514e",
+          "core": "c1",
+          "interpretation": "液体を口にする目的に合うもの",
+          "gloss": "飲み物",
+          "status": "verified"
+        },
+        {
+          "key": "extra/drink from",
+          "fingerprint": "5e30d338b7717889497d2e7dc4680535891094e3320c133139685008bc8998f1",
+          "core": "c1",
+          "interpretation": "液体を取り込む元を示す",
+          "gloss": "〜から飲む",
+          "status": "verified"
+        },
+        {
+          "key": "extra/drink up",
+          "fingerprint": "8866039d44920123afcba098da57346cd9d4481512d25c680d84d763574caf83",
+          "core": "c1",
+          "interpretation": "残りの液体をすべて取り込む",
+          "gloss": "飲み干す",
+          "status": "verified"
+        },
+        {
+          "key": "extra/drinking water",
+          "fingerprint": "35f307f0583e110df88332cdedb49d0f1956a2c394108eebd5e0fc9b155ec8ac",
+          "core": "c1",
+          "interpretation": "人が口に入れる用途に適した",
+          "gloss": "飲用の",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,941 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:122",
+      "headword": "meet",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/meet",
+        "https://www.merriam-webster.com/dictionary/meet"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "別々のものが出会う",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 mētan",
+                "meaning": "出会う、見つける"
+              }
+            ],
+            "meaning": "同じ場所で出会う"
+          },
+          "bridge": "人や物が接するように、実績が要求の水準に達することにも使う。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "59ac0f3193cfe0caa4a6b6cf0f062b301e70575f5850c4e3fa482513fffc28fb",
+          "core": "c1",
+          "interpretation": "まだ知らない人と初めて顔を合わせる",
+          "gloss": "知り合う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "65b181808b7f56d6995f15a6fe224fc73703953bb749e8263aa4d080befe66ac",
+          "core": "c1",
+          "interpretation": "同じ時刻と場所に集まる",
+          "gloss": "待ち合わせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1c/1",
+          "fingerprint": "dc4a999489574cb4a360620e1b53dd8c19c2f7c507e1be0f5f4b240ca0fce9a3",
+          "core": "c1",
+          "interpretation": "思いがけず相手と行き合う",
+          "gloss": "ばったり会う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1d/1",
+          "fingerprint": "e0f938a76cf549d22ae218cb28639db308bac983f037f5521e9439ed02f36b2e",
+          "core": "c1",
+          "interpretation": "二つの水域が一つにつながる",
+          "gloss": "～と合流する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1e/1",
+          "fingerprint": "5766641405170158612c467e3b44acb0b993b9473bc21998bd15e4a0669d8b52",
+          "core": "c1",
+          "interpretation": "音が待ち受けるように迫る",
+          "gloss": "出迎える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "240647562988ce73855673361cab2a0c2f039dbf75f09370772d716db5543861",
+          "core": "c1",
+          "interpretation": "勝負の場で相手と向かい合う",
+          "gloss": "対戦する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "04ac17141d129c97254d4d86c16a980bb4cb135368fc8fa7994579cc9febd9f8",
+          "core": "c1",
+          "interpretation": "逆向きに進むものと行き合う",
+          "gloss": "出くわす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "6ff7eddc2cbc6ce9b0ae8747c67cc3d33d77e790f81162b77c69e421e1426ae0",
+          "core": "c1",
+          "interpretation": "直接顔を合わせて話す",
+          "gloss": "会談する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4a/1",
+          "fingerprint": "e5950a89d3d5ba0094e78b757633d8f7b0dff5d553cae627db6773c7e98a1c15",
+          "core": "c1",
+          "interpretation": "求められた水準に達する",
+          "gloss": "満たす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4b/1",
+          "fingerprint": "41a3dee546e93c88f0def0c3608cc8316cae0a9b2f144afd28be1fd5c13f47b2",
+          "core": "c1",
+          "interpretation": "定めた日までに作業が追いつく",
+          "gloss": "期限を守る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5/1",
+          "fingerprint": "54add2f2c91588bb74425428af0c67360a4e34112604b82c5435a582b376733c",
+          "core": "c1",
+          "interpretation": "支払うべき額を全て用意する",
+          "gloss": "返済する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6/1",
+          "fingerprint": "cd2665f59cd8e0604f77b0be93b16ccf2858a871b0ea490f060c61c8eaa861cd",
+          "core": "c1",
+          "interpretation": "困難に向き合って応じる",
+          "gloss": "対処する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/7/1",
+          "fingerprint": "279b41748e588b82b4fafc696823dfe55a91b8739de339007e87085352ba944e",
+          "core": "c1",
+          "interpretation": "供給が必要な量に達する",
+          "gloss": "賄う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/8/1",
+          "fingerprint": "c6297eceaa1843e96a8b59d507b8dcfd36acd021e078773ca5126b7c2d01e934",
+          "core": "c1",
+          "interpretation": "初めて紹介を受けて顔を合わせる",
+          "gloss": "初対面の挨拶をする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/9/1",
+          "fingerprint": "7f22e570e3f1bb4bd2e6b650b77bd5b20634bf0b006d55584d7bd1fc2286e919",
+          "core": "c1",
+          "interpretation": "進めた先で反発にぶつかる",
+          "gloss": "遭う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/10/1",
+          "fingerprint": "26873f007aba2ac66a38d405320794a4bad45e61e435a62b31218197ff269191",
+          "core": "c1",
+          "interpretation": "到着する相手の所へ出向く",
+          "gloss": "出迎える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1a/1",
+          "fingerprint": "53e609834fa4c2803e89de4e0f4c9f70c40c06ee744d5bbbd63e1f2b15f58db0",
+          "core": "c1",
+          "interpretation": "互いの視線が交わる",
+          "gloss": "目が合う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1b/1",
+          "fingerprint": "db43e9d9c6586755f058ae57859bc71bbfc9692253ee5b555793b7987d15cea4",
+          "core": "c1",
+          "interpretation": "目的のため一堂に集まる",
+          "gloss": "会合を開く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1c/1",
+          "fingerprint": "4fee0e4aa38245213f42cf70f0e50726ad083ff1fd6ba1d0070440726e3dd173",
+          "core": "c1",
+          "interpretation": "同じ試合の両側に立つ",
+          "gloss": "対決する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "a0482c34e5929b5501e1ed20c3c4d3b59409431b574ae12d222ff4cd1cd37319",
+          "core": "c1",
+          "interpretation": "別々の道が再びつながる",
+          "gloss": "合流する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3/1",
+          "fingerprint": "b8c33d66e1cf878cf665a0b0b17c86ade27e7c0eb52f3396c377f1a77f9f2d02",
+          "core": "c1",
+          "interpretation": "異なる分野が接点を持つ",
+          "gloss": "融合する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "c87250e310035191271675e3e98100f17db31353ea1af61c012a079a1e7c106c",
+          "core": "c1",
+          "interpretation": "競技者が一か所に集まる催し",
+          "gloss": "競技会",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "6b6df1cb2a46d5766f1e31d9eb53a5ac3abd9a51c54702836cbfcb1753495d3b",
+          "core": "c1",
+          "interpretation": "狩りに出る一行の集合",
+          "gloss": "狩猟の集まり",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3/1",
+          "fingerprint": "2b6f2b672ef9ce2dde3f13b7baf4e20dccdd80e864862d2d2893458d30a01017",
+          "core": "c1",
+          "interpretation": "目的を決めて会う約束",
+          "gloss": "待ち合わせ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/meet with someone",
+          "fingerprint": "6beade9c4bacefa66c160cc635cceaf392dece2ddaca853199b761957239ddc3",
+          "core": "c1",
+          "interpretation": "話し合うため相手と席を共にする",
+          "gloss": "面談する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/meet with something",
+          "fingerprint": "7f402b0919b34ac2ab35e99b7cc73ded2d1f6224ea9c350c9bb3caf484e6561a",
+          "core": "c1",
+          "interpretation": "投げかけた案に反応が返る",
+          "gloss": "反応を得る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/meet up with",
+          "fingerprint": "e0a2edaa74a44fff805f4fe8f34407d696743b824da71ad5a6087fdd7e348eae",
+          "core": "c1",
+          "interpretation": "別々の所から一か所に集まる",
+          "gloss": "落ち合う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/meet someone halfway",
+          "fingerprint": "b905a947dbf95aa84e79b1a68d427d282e0bcda8d0afb02abe45d92b9c918bd5",
+          "core": "c1",
+          "interpretation": "双方が中間地点まで歩み寄る",
+          "gloss": "妥協する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/make ends meet",
+          "fingerprint": "e5ec0504bc2afc46a670c17cf349c765273eba0f6e8a6a4e6f7d3fb362d031a6",
+          "core": "c1",
+          "interpretation": "収入が支出にようやく届く",
+          "gloss": "収支を合わせる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/more than meets the eye",
+          "fingerprint": "8559d4d056ae835c075084c6f75f96e3c6262e3968c349bc1e8aa4d2f5973c0d",
+          "core": "c1",
+          "interpretation": "視界に入る表面だけでは尽くせない",
+          "gloss": "見た目以上のものがある",
+          "status": "verified"
+        },
+        {
+          "key": "extra/nice to meet you",
+          "fingerprint": "feaa589f1e5f0f401bfccb6b92325db32487a5290b6499111a2f741f84635044",
+          "core": "c1",
+          "interpretation": "間に何も挟まず本人に会う",
+          "gloss": "直接会う",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:123",
+      "headword": "start",
+      "status": "verified",
+      "sources": [
+        "https://www.oxfordlearnersdictionaries.com/us/definition/english/the-strategic-arms-reduction-talks",
+        "https://www.etymonline.com/word/start",
+        "https://www.merriam-webster.com/dictionary/start"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "ぱっと動き出す",
+          "origin": {
+            "parts": [
+              {
+                "form": "中英語 sterten",
+                "meaning": "跳ぶ、飛び出す"
+              }
+            ],
+            "meaning": "跳び上がる"
+          },
+          "bridge": "静止が動きに変わる瞬間から、物事の始まりへ。"
+        },
+        {
+          "id": "c2",
+          "image": "戦略兵器削減交渉",
+          "origin": {
+            "parts": [
+              {
+                "form": "Strategic Arms",
+                "meaning": "戦略兵器"
+              },
+              {
+                "form": "Reduction",
+                "meaning": "削減"
+              },
+              {
+                "form": "Talks",
+                "meaning": "交渉"
+              }
+            ],
+            "meaning": "交渉名の略称"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vi/1a/1",
+          "fingerprint": "004e46694de8970140d79d63f42a98805431cbddc036d1fa62b987b18132a909",
+          "core": "c1",
+          "interpretation": "出来事が初めて表に現れる",
+          "gloss": "起こり始める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1b/1",
+          "fingerprint": "f71b706934097abbd6c56002a36384ad3e5cd623a36a43a3afc28d273bb479bb",
+          "core": "c1",
+          "interpretation": "文字の並びの先頭を示す",
+          "gloss": "～で始まる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1c/1",
+          "fingerprint": "19ea8f2b0dfb484d258b44622a6e43bb9f7d873294ae44763800d4c96d2f4cab",
+          "core": "c1",
+          "interpretation": "内から急に外へ出る",
+          "gloss": "あふれ出る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "350500efb44248ff1249c55080c5ec1476966c73eed37eea99dc612231b6d3ba",
+          "core": "c1",
+          "interpretation": "準備から行動に移る",
+          "gloss": "始める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2.especially/1",
+          "fingerprint": "3e485749f67b1d8fb1e0ba1201bd0ea192d413e5ca20b06bf6871fc1a302089e",
+          "core": "c1",
+          "interpretation": "勤務に入る時刻を示す",
+          "gloss": "仕事を始める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3/1",
+          "fingerprint": "845de3618c0d958bab0d29ef6f6cd7979cf1150bdbf1c1059141161ad4817f81",
+          "core": "c1",
+          "interpretation": "競技の出発線から動き出す",
+          "gloss": "出走する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3.especially/1",
+          "fingerprint": "bed418899181b36bf971feb83777deeee462b02160b003d86f4529c535e07dd3",
+          "core": "c1",
+          "interpretation": "試合の初めから出場する",
+          "gloss": "先発する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/4a/1",
+          "fingerprint": "6b6eb56249f62cfaba7af9ab815c19dcb445fdff9beb342747eb36a642d98553",
+          "core": "c1",
+          "interpretation": "目的地へ向かって動き出す",
+          "gloss": "出発する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/4b/1",
+          "fingerprint": "761e261d925cd25e21133d97660d7068466a535c7b9292918e4ff9afaac49a30",
+          "core": "c1",
+          "interpretation": "価格の幅の下端を示す",
+          "gloss": "～からだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/5a/1",
+          "fingerprint": "9163b3b2b29ddf9f08b321e46c4d64df3d2ea7ba2b2e00324d35d2d2a5431504",
+          "core": "c1",
+          "interpretation": "座った状態から急に立つ",
+          "gloss": "ぱっと立ち上がる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/5b/1",
+          "fingerprint": "7e003edce5fd101490667e0a72de98df5bc76de6af89afe3747cee48dd68c3db",
+          "core": "c1",
+          "interpretation": "驚きで体が思わず動く",
+          "gloss": "びくっとする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/6/1",
+          "fingerprint": "3535d31834cb8724e4fc5d2b2e6469504239480a43f96327275cd27fe6661076",
+          "core": "c1",
+          "interpretation": "元の位置から勢いよく出る",
+          "gloss": "飛び出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/7/1",
+          "fingerprint": "ad9d8d95a930a3e416719778b8a69198be887773a4aa578ae3b0c94a68506856",
+          "core": "c1",
+          "interpretation": "固定されていた所からずれ出る",
+          "gloss": "浮き出る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "981d679f90893ef02b2b4b95414665e7f4c2bca34b3dfd633f3c59fae9d75ba0",
+          "core": "c1",
+          "interpretation": "初めてその活動に入る",
+          "gloss": "～し始める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "856b29c4ce5beb32169e88be56dde650a872e194cad52a890a751867ceb68f29",
+          "core": "c1",
+          "interpretation": "止まっていた機械を動かす",
+          "gloss": "始動させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "ad8f3e089300349120fd940c508086029e0e10ae1d1fef2bd53b3d3a5e03a8ad",
+          "core": "c1",
+          "interpretation": "最初の内容を選んで進める",
+          "gloss": "～で始める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2c/1",
+          "fingerprint": "79ee6ea1911b8cd1d908e64df148509640154134d601ddeaae4a7845f5b3ffe7",
+          "core": "c1",
+          "interpretation": "競技の出発線に立たせる",
+          "gloss": "出走させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2c.especially/1",
+          "fingerprint": "dfcfc8dfcb608c1e259f8fa17c7cd9f4e703e269f96e88d6b2d487979717ef7b",
+          "core": "c1",
+          "interpretation": "最初の布陣に入れて試合に出す",
+          "gloss": "先発させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2d/1",
+          "fingerprint": "1b583df47d1799d5158eb6f37fb43db0759a6f242a005f6b72c9b890397c695b",
+          "core": "c1",
+          "interpretation": "植物の成長の最初を手がける",
+          "gloss": "苗を育てる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "4f6b49619809e154ecfc828382ccbbc57aa0c3b0a8762f54cd1bbb45290fdcac",
+          "core": "c1",
+          "interpretation": "新たな活動を動き出させる",
+          "gloss": "発足させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4/1",
+          "fingerprint": "11002b8ae61bbbe65b1192f64927e0234df85029a2939cccdb9964fc4c8cff63",
+          "core": "c1",
+          "interpretation": "新しい容器の中身を使い始める",
+          "gloss": "開ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5/1",
+          "fingerprint": "de3321529c37db2f007fa3cd9a5b24e61021236944c9bf1e5de2d94a10de07d6",
+          "core": "c1",
+          "interpretation": "最初の発言で話を動かす",
+          "gloss": "切り出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6/1",
+          "fingerprint": "eb875216a0b487c6c9366190585f9192552ac99b6525381d6cd007ea8f3ab5a0",
+          "core": "c1",
+          "interpretation": "驚かせて隠れ場所から出す",
+          "gloss": "飛び出させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/8/1",
+          "fingerprint": "e71a46b57668dea543a72a20373117790ab795dfb451cb2ee69b3e87a7367f25",
+          "core": "c1",
+          "interpretation": "衝撃で固定した物を動かす",
+          "gloss": "浮かせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1a/1",
+          "fingerprint": "d595c0c786306a475cd5b84555ff658410ae3cde1bc0afd20a09e0829ae2bb3f",
+          "core": "c1",
+          "interpretation": "驚いて体が跳ねる反応",
+          "gloss": "びっくりすること",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b/1",
+          "fingerprint": "26e0de3da2c97de386d1a502c5c3230e9e0bb5a66fe830eae0fef975be288359",
+          "core": "c1",
+          "interpretation": "止まっては急に進む短い動き",
+          "gloss": "断続的な動き",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1c/1",
+          "fingerprint": "1413ea666d21559ba096107b26128336fc3c4e32aba70fecfb1ddb9aaa007035",
+          "core": "c1",
+          "interpretation": "感情が急に噴き出す瞬間",
+          "gloss": "発作的な怒り",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2a/1",
+          "fingerprint": "bed246963d37c361e2beabb2b01bd9fa2be5fe4df91d4a343f272a12467d3ffa",
+          "core": "c1",
+          "interpretation": "競争が動き始める時点",
+          "gloss": "開始",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2b/1",
+          "fingerprint": "0ee6a2d843b10d844c0ec9b4403b219797e5640268feff425a6652c439f259ad",
+          "core": "c1",
+          "interpretation": "動き始めたばかりの調子",
+          "gloss": "出だし",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3/1",
+          "fingerprint": "d1e2c0b36361f7270244ad6ff70d052097ffdd2b39edb8f35f58355d0255cc70",
+          "core": "c1",
+          "interpretation": "先に動くことで生まれる差",
+          "gloss": "先行時間",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4/1",
+          "fingerprint": "0799266657ff1634abd517f3cf722697450bfd710e46f2274e23df154f26a065",
+          "core": "c1",
+          "interpretation": "歩き始める場所",
+          "gloss": "起点",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/5/1",
+          "fingerprint": "310e0974df41b9f8d5143be9c09862f7434a2616cf79d58a53c45f8bbe883411",
+          "core": "c1",
+          "interpretation": "初めから登板する一試合",
+          "gloss": "先発登板",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/6/1",
+          "fingerprint": "65f52f7bf3a1666ccf648e3e8811cd53005ba1fecbc93926772f924faebad81e",
+          "core": "c1",
+          "interpretation": "新しい道へ進む最初の機会",
+          "gloss": "きっかけ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/abbreviation/—/1",
+          "fingerprint": "543a63504802ce154fdcff9130cc50f02bad50d4fb1bbf7c4b33f7af9a0e48b7",
+          "core": "c2",
+          "interpretation": "戦略兵器を減らすための話し合い",
+          "gloss": "戦略兵器削減交渉",
+          "status": "verified"
+        },
+        {
+          "key": "extra/start to do",
+          "fingerprint": "1a8c50f82b6f207c9bb4955fc7310a859798fe41b2b31802807ab218b8dd4c7b",
+          "core": "c1",
+          "interpretation": "変化が始まったばかりの段階",
+          "gloss": "～しかける",
+          "status": "verified"
+        },
+        {
+          "key": "extra/start out as",
+          "fingerprint": "0fa59fead75542aea900118a2f83c1968816f8bcf81d259de8820aa45f766f65",
+          "core": "c1",
+          "interpretation": "後に発展するものの最初の姿",
+          "gloss": "～として出発する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/start off by",
+          "fingerprint": "5529f2a923868222fc954928ca6123761259b9dc1c34cacc883da9951fcae6cc",
+          "core": "c1",
+          "interpretation": "一連の行動の初めに行う",
+          "gloss": "まず～する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/start over",
+          "fingerprint": "b20b14294f9ea6b92c3dc21dc21e3802eea887dc0ec80d5e1dab3493070668b3",
+          "core": "c1",
+          "interpretation": "始点まで戻って再び取りかかる",
+          "gloss": "やり直す",
+          "status": "verified"
+        },
+        {
+          "key": "extra/start up",
+          "fingerprint": "2dcfc3e001ed725f4d0f51440377e578410ff2709a69ac3b46fd39941d984afd",
+          "core": "c1",
+          "interpretation": "事業を一から動かす",
+          "gloss": "立ち上げる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/to start with",
+          "fingerprint": "76a21159df23d53e34210b5339e14560b1a3932e37a1869540eb6bd1ec2bd9d2",
+          "core": "c1",
+          "interpretation": "理由を並べる最初の一つ",
+          "gloss": "第一に",
+          "status": "verified"
+        },
+        {
+          "key": "extra/get started on",
+          "fingerprint": "9f3713e46d8d9a7b164c99384d35dff5384c40483b64ffd4815c8ac9ae5d9d72",
+          "core": "c1",
+          "interpretation": "作業に実際に手をつける",
+          "gloss": "取りかかる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in fits and starts",
+          "fingerprint": "73b2ac3e9c39c1b49f68a19ccffac8b21ce4d1a3b2b65e79f27ab80d09f0e978",
+          "core": "c1",
+          "interpretation": "動き出しては止まることを繰り返す",
+          "gloss": "断続的に",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:124",
+      "headword": "talk",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/talk",
+        "https://www.merriam-webster.com/dictionary/talk"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "言葉でやり取りする",
+          "origin": {
+            "parts": [
+              {
+                "form": "中英語 talken",
+                "meaning": "話をする"
+              }
+            ],
+            "meaning": "話す、語る"
+          },
+          "bridge": "物語を指すtaleと同系とみられる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vi/1a/1",
+          "fingerprint": "903dfc834466af33e8e03e7f5659ebfb427172360a93ce7499c748800d26f263",
+          "core": "c1",
+          "interpretation": "手の動きを言葉として交わす",
+          "gloss": "手話で話す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1b/1",
+          "fingerprint": "966389e70b8bf7d2493b669ec51de7e4199d3aac980f0c5bb4b7d4bad56c20ec",
+          "core": "c1",
+          "interpretation": "情報の送受信を会話に見立てる",
+          "gloss": "通信し合う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "2657b80b3eef5afb28deaf55a1f203f14aa0b801d6b22a0d07cb1cb26b492065",
+          "core": "c1",
+          "interpretation": "会話に使う言語を示す",
+          "gloss": "～語で話す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3a/1",
+          "fingerprint": "46e19b71bb9ca65ebdc83a80ca267eb3beb66d60c36428f86d912900b8ca8abd",
+          "core": "c1",
+          "interpretation": "行動を伴わず言葉だけを出す",
+          "gloss": "口で言う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3b/1",
+          "fingerprint": "7f77d1763bc4479dde57b1727b018d83e0cf63ce47a4f8662195e35f1ee84d7f",
+          "core": "c1",
+          "interpretation": "人の行動を話の種にする",
+          "gloss": "うわさする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3c/1",
+          "fingerprint": "f39d1081cd50bf89b9ff46def8e5d24917b452353cfdfffde30b98253067a3aa",
+          "core": "c1",
+          "interpretation": "内輪の情報を外に話す",
+          "gloss": "口を割る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/4/1",
+          "fingerprint": "7557b94904a3160e83b1308633559adf596e5ece06dcb773b11ff394eebfa44d",
+          "core": "c1",
+          "interpretation": "一つの主題を聴衆に語る",
+          "gloss": "講演する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "94fa9384ab5b5354c0af078ef15c14d5d32c904db23b8a352bf3787eee2e1575",
+          "core": "c1",
+          "interpretation": "発する言葉の内容を評価する",
+          "gloss": "でたらめを言う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "cfcd564c14e68a294e606659a8f70c0b80f3fdac8c48b50c05e332a3d750029b",
+          "core": "c1",
+          "interpretation": "条件を話題として取り上げる",
+          "gloss": "交渉する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "d871f65ee2c81df9d663a50c62f818673589f0b5aa342f911334139e160b7377",
+          "core": "c1",
+          "interpretation": "言葉の力で行動に導く",
+          "gloss": "説得して～させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4/1",
+          "fingerprint": "d9ba29c1f734be13ef73906dbe82b94b327b6e6aa40ec4d7ba0bf0f0a682b1ab",
+          "core": "c1",
+          "interpretation": "ある言語を会話に用いる",
+          "gloss": "～語を話す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "0b7384ff2d7936ad3a04e83bc98e5d1d655d6cd9c6fd274b631f718a458f175b",
+          "core": "c1",
+          "interpretation": "二人で意見を交わすひととき",
+          "gloss": "話し合い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "83e1999059b835c4b6935cb2db91d09b7d0239a8a19cd4085b7fb28f9df6e34a",
+          "core": "c1",
+          "interpretation": "特定の分野で交わす言葉",
+          "gloss": "専門的な話",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3/1",
+          "fingerprint": "0cbf058921c84a47a68e5aeb4f33f94e9803adab6440bc6b01aa9de4100c933a",
+          "core": "c1",
+          "interpretation": "実行に移らず言葉で終わる",
+          "gloss": "口先だけ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4/1",
+          "fingerprint": "959d26c8c4160172dc3bdc14c0df436763355e8e22673fd1500220f345715192",
+          "core": "c1",
+          "interpretation": "合意を求める公式のやり取り",
+          "gloss": "交渉",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/5a/1",
+          "fingerprint": "33a507dcd69c43c126d1b7aaa8f37d45a05d4b7c6a784fab53d584492190ac60",
+          "core": "c1",
+          "interpretation": "実現前の案が人の口に上る",
+          "gloss": "話が出る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/5b/1",
+          "fingerprint": "e0d3a8372151e61fa7c81babfdd718454dab21b2a1d26a113552d15021bd0274",
+          "core": "c1",
+          "interpretation": "確かめないまま人から人へ伝わる話",
+          "gloss": "うわさ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/6/1",
+          "fingerprint": "f5d11efc789d8cd5ce51654ab21ea536e27fabe87889e957992065ac89e9bc81",
+          "core": "c1",
+          "interpretation": "皆の会話が集中する対象",
+          "gloss": "もっぱらの話題",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/7a/1",
+          "fingerprint": "ef9eb0df6fd7c66c47c74e4b9137831e1b1789ed6d1b6f7efed0d1773f34195e",
+          "core": "c1",
+          "interpretation": "聴衆に向けた短い話",
+          "gloss": "講話",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/7b/1",
+          "fingerprint": "f1633b3e99e4902e9a76d5f2bc898dbab6e7f004bdfc4d24c70b3c802de3fe3a",
+          "core": "c1",
+          "interpretation": "読者に語りかける形の文章",
+          "gloss": "語り",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/8/1",
+          "fingerprint": "652453068b3eb7003465a89a1b5ff153504b1401d63ba6fadc48820fcf70a664",
+          "core": "c1",
+          "interpretation": "鳥の鳴き交わしを会話に見立てる",
+          "gloss": "さえずり",
+          "status": "verified"
+        },
+        {
+          "key": "extra/talk to someone about",
+          "fingerprint": "1cdeb36e477105d7ca7f583597c2f976ffe3857c8dee3a3f8890a27e6c2ad9ed",
+          "core": "c1",
+          "interpretation": "身近な人に話を持ちかける",
+          "gloss": "相談する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/talk with",
+          "fingerprint": "a78adf4b4292375d8610c47c3cf954b883411c655ecb4621fd98524551980f98",
+          "core": "c1",
+          "interpretation": "相手と直接言葉を交わす",
+          "gloss": "語り合う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/talk someone out of",
+          "fingerprint": "2d6325e8da2248cc6449d953a2505e7792b29f4c2bb2f51ab012c92530d80ba0",
+          "core": "c1",
+          "interpretation": "言葉で行動から遠ざける",
+          "gloss": "説得してやめさせる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/talk over",
+          "fingerprint": "373590361b7798d643fc22674521ba5b4f2d81c04d7ddb54fe9b818959169e80",
+          "core": "c1",
+          "interpretation": "話しながらいろいろな面を検討する",
+          "gloss": "話し合う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/talk someone through",
+          "fingerprint": "c5fa6c7d773ad456850f898e7878c0652d010aae640da95566999f4fcf9306b7",
+          "core": "c1",
+          "interpretation": "言葉で手順の先まで導く",
+          "gloss": "順を追って説明する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/talk down to",
+          "fingerprint": "874dfcdd45385912df9b64b5d2ea7e1949a16577681abde247e16300d57a3f43",
+          "core": "c1",
+          "interpretation": "相手を下に見て言葉をかける",
+          "gloss": "見下して話す",
+          "status": "verified"
+        },
+        {
+          "key": "extra/talk back to",
+          "fingerprint": "3f95afffc21e486fc2b9275f2b66b28c457feb68dd68f2b7d47c67eef0cc5cf8",
+          "core": "c1",
+          "interpretation": "目上の言葉に反発して返す",
+          "gloss": "口答えする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/talk about doing",
+          "fingerprint": "655388c9379b0b91928c645d0958a66dcc3dc0ded958152a29f88d958f669235",
+          "core": "c1",
+          "interpretation": "話題に上げて可能性を考える",
+          "gloss": "～を検討している",
+          "status": "verified"
+        },
+        {
+          "key": "extra/talk past each other",
+          "fingerprint": "78eac231387971fe158ce0448a6cb128a0262d673d27fe008fe9b4f4141221d5",
+          "core": "c1",
+          "interpretation": "互いの言葉が届かず通り過ぎる",
+          "gloss": "話がかみ合わない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/talk sense into",
+          "fingerprint": "d86ccc66aa26b8026b4a686202723293d9b3649af07c8fb5cdd52004a3439567",
+          "core": "c1",
+          "interpretation": "言い聞かせて分別を取り戻させる",
+          "gloss": "考え直させる",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

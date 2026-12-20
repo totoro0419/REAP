@@ -1,4 +1,4 @@
-import {catalog,lesson} from './catalog.js?v=b03847132e3c';
+import {catalog,lesson} from './catalog.js?v=5b696352e298';
 const $=s=>document.querySelector(s);
 const list=$('#list'),article=$('article'),search=$('#search'),range=$('#range'),dialog=$('dialog');
 const wide=matchMedia('(min-width: 860px)');
@@ -85,8 +85,12 @@ function marked(text,head,e){
 }
 function coreHTML(c,i){
  const parts=c.origin.parts.map(p=>'<b>'+esc(p.form)+'</b>（'+esc(p.meaning)+'）').join(' ＋ ');
- if(current.cores.length>1)return '<details><summary><span>'+(i+1)+'</span>'+esc(c.image)+icon('down')+'</summary><div>語源　'+parts+'<br>→ '+esc(c.origin.meaning)+'</div><p>'+esc(c.bridge)+'</p></details>';
- return '<section class="core"><div class="kicker">コアイメージ'+(current.cores.length>1?'　'+(i+1):'')+'</div><h2>'+esc(c.image)+'</h2><details '+(current.cores.length===1?'open':'')+'><summary>語源とつながり'+icon('down')+'</summary><div>'+parts+'<br>→ '+esc(c.origin.meaning)+'</div><p>'+esc(c.bridge)+'</p></details></section>';
+ const multi=current.cores.length>1;
+ const summary=multi?'<span>'+(i+1)+'</span>'+esc(c.image):(c.bridge?'語源とつながり':'語源');
+ const origin='<div>'+parts+'<br>→ '+esc(c.origin.meaning)+'</div>';
+ const detail=c.origin.detail?'<details class="history"><summary>語源の補足'+icon('down')+'</summary><div>'+esc(c.origin.detail)+'</div></details>':'';
+ const content='<details'+(multi?'':' open')+'><summary>'+summary+icon('down')+'</summary>'+origin+(c.bridge?'<p>'+esc(c.bridge)+'</p>':'')+detail+'</details>';
+ return multi?content:'<section class="core"><div class="kicker">コアイメージ</div><h2>'+esc(c.image)+'</h2>'+content+'</section>';
 }
 function example(e,i){
  const c=current.cores.find(c=>c.id===e.core);
@@ -178,7 +182,7 @@ $('#next').insertAdjacentHTML('beforeend',icon('right'));
 async function init(){
  try{
   const [all,pack]=await catalog();
-  if(pack.build!=='b03847132e3c')throw Error('version');
+  if(pack.build!=='5b696352e298')throw Error('version');
   index=pack.index;
   for(const w of all)books[w.book].push(w);
   parse();window.onpopstate=parse;wide.onchange=parse;

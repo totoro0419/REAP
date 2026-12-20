@@ -1,0 +1,1001 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:146",
+      "headword": "sew",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/sew",
+        "https://www.merriam-webster.com/dictionary/sew"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "糸を通してつなぐ",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 siwian",
+                "meaning": "縫う・繕う"
+              }
+            ],
+            "meaning": "縫い目で留める"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "62882c1d1234f096ee183b473a75a717639ad2791ccc285b05081b6d237374fb",
+          "core": "c1",
+          "interpretation": "糸を通して布の上に留める",
+          "gloss": "縫い付ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "f23cde34bc0ceede9a4defbef412619d9d0f7ead642578e78d7b5c730fb2f956",
+          "core": "c1",
+          "interpretation": "両端を糸で寄せて隙間をなくす",
+          "gloss": "縫い閉じる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/—/1",
+          "fingerprint": "dd6ea11fb06e441c566034e992c2c9f6c8eb00cc6787f30c74b8105feac709b8",
+          "core": "c1",
+          "interpretation": "針と糸で布をつなぎ合わせる",
+          "gloss": "裁縫をする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/sew up",
+          "fingerprint": "8c688fb565cc0b51f75120f47347146926ebebdf2fa21b0c224e8e1c3f868731",
+          "core": "c1",
+          "interpretation": "縫い閉じるように交渉を決着させる",
+          "gloss": "まとめ上げる",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:147",
+      "headword": "raise",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/raise",
+        "https://www.merriam-webster.com/dictionary/raise"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "持ち上げて新しい状態にする",
+          "origin": {
+            "parts": [
+              {
+                "form": "古ノルド語 reisa",
+                "meaning": "起こす・立てる"
+              }
+            ],
+            "meaning": "起こす・立てる"
+          },
+          "bridge": "riseは上がる、raiseは上げる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "d7121eeec82ca582f5c73dbff8508afb09466a6f386cec19ff8c5de80c379be8",
+          "core": "c1",
+          "interpretation": "自分の体を支えて上に起こす",
+          "gloss": "立ち上がる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "7514636003a72b3108cfc0d20f2e4950aff87062046bad26c1772a9328619f7e",
+          "core": "c1",
+          "interpretation": "眠りから意識を呼び起こす",
+          "gloss": "起こす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "5e33cedf72056b567b24eeaeb9c35f79fb683138b02399cb0d0d3b66123a627f",
+          "core": "c1",
+          "interpretation": "気持ちを高めて行動に移らせる",
+          "gloss": "奮い立たせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2c/1",
+          "fingerprint": "3393fc8e3df37cf258ca87030f37800e0f4c8348998b1e6a8a3746d189a53494",
+          "core": "c1",
+          "interpretation": "潜んでいた所から空へ追い立てる",
+          "gloss": "飛び立たせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2d/1",
+          "fingerprint": "a2f5d7aa3e7b8c5cfdac98d941e475d89ec6d604899c9ee96d1abebb37b6fc4b",
+          "core": "c1",
+          "interpretation": "死の状態から再び起き上がらせる",
+          "gloss": "よみがえらせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3a/1",
+          "fingerprint": "ef6bd9893884cf0a652c9286d25e6efbab75c883ffd8f1714913a06ceb65628b",
+          "core": "c1",
+          "interpretation": "横になった物を立て直す",
+          "gloss": "起こす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3b/1",
+          "fingerprint": "26ac343dabb27eff8dcb7604c4d6d3ce3247b866a44309faf9836ea165e273ef",
+          "core": "c1",
+          "interpretation": "下にあるものを高い位置へ移す",
+          "gloss": "挙げる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3c/1",
+          "fingerprint": "c08ccc4e70dabf9e1f57955653b6d9a6bb9dc535cd23f4d0ffa1c7a8f545150d",
+          "core": "c1",
+          "interpretation": "より高い地位へ引き上げる",
+          "gloss": "昇格させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3d/1",
+          "fingerprint": "085f83164755cea0ac32b91054f8ee61b5b31090b931b90d4cad6dd7aa7abd29",
+          "core": "c1",
+          "interpretation": "沈んだ気持ちを上向かせる",
+          "gloss": "元気づける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3e/1",
+          "fingerprint": "58be5d1e3b3cb7b8034e9368af20b2e5024140a08747d4f17c997b0389baccd1",
+          "core": "c1",
+          "interpretation": "囲んでいた力を取り払う",
+          "gloss": "包囲を解く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4/1",
+          "fingerprint": "a7074219f994645732d434289ae6c58b85c24f80f858cee71c84a21ae5bc99c0",
+          "core": "c1",
+          "interpretation": "必要な額まで資金を積み上げる",
+          "gloss": "集める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5a/1",
+          "fingerprint": "73c8d73343370a0e891e74db11402e4d07d21418c9f07bb817a982c0b26c51f2",
+          "core": "c1",
+          "interpretation": "芽を出させ収穫まで育てる",
+          "gloss": "栽培する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5b/1",
+          "fingerprint": "ee375206c22a8495aae504d2281eedf2b6f9c37cb01be33af4d8e95033c180ff",
+          "core": "c1",
+          "interpretation": "幼い人の成長を助ける",
+          "gloss": "育てる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5c/1",
+          "fingerprint": "b82a160f879482ef2d607524547723d0ef54c9cf72efefd69e15c3806d93d54d",
+          "core": "c1",
+          "interpretation": "世話をして動物を成長させる",
+          "gloss": "飼育する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6a/1",
+          "fingerprint": "6974a320442c5e76602e01613a1dc44917ab04f82d9190d1e7c1b679bfb33fdc",
+          "core": "c1",
+          "interpretation": "意識になかった疑いを浮かばせる",
+          "gloss": "生じさせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6b/1",
+          "fingerprint": "0ec379e27f1ecbe831fc92f2f1ec927a742dad64dedf5a72226a42da35f5539b",
+          "core": "c1",
+          "interpretation": "声を高く響かせる",
+          "gloss": "声を上げる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/7/1",
+          "fingerprint": "75cda893808c223dd67bda7b0d43c4314aa54323f943f61865551f57814bf23e",
+          "core": "c1",
+          "interpretation": "話題を皆の意識に上らせる",
+          "gloss": "提起する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/8a/1",
+          "fingerprint": "d391e7ca0183369b88695b77e3731035a074011279db42d7197ec216f6a42282",
+          "core": "c1",
+          "interpretation": "声の強さを一段上げる",
+          "gloss": "声を大きくする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/8b/1",
+          "fingerprint": "16232723ec72cd43d6b6347af65ac119c27e7ac5a8bdfa6753ab31b452e8d66c",
+          "core": "c1",
+          "interpretation": "人々の理解や関心の水準を上げる",
+          "gloss": "高める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/8c/1",
+          "fingerprint": "486138b14a2bc36d2906315c86d939d4ad0a6cf9a017bd9fcd47fc7eb6346fa0",
+          "core": "c1",
+          "interpretation": "表面をより高い位置へ押し上げる",
+          "gloss": "上昇させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/9/1",
+          "fingerprint": "4871405bd3e962c5f59a3b49fb75042e6aa9df2bec045bc2a0521fa550c5fbb3",
+          "core": "c1",
+          "interpretation": "内側から生地を盛り上げる",
+          "gloss": "膨らませる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/10/1",
+          "fingerprint": "1f03f8d79bc69c8cf66cdd936153d09d4b3f5bf6f5525330cee03f0987f95a15",
+          "core": "c1",
+          "interpretation": "地面から空中に舞い上がらせる",
+          "gloss": "巻き上げる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/11/1",
+          "fingerprint": "9a1cebc19447ae8f045739977d2ef6ff6fa972d74fd5d4a49e8d17707806449d",
+          "core": "c1",
+          "interpretation": "同じ数を重ねて指定のべきにする",
+          "gloss": "累乗する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/12/1",
+          "fingerprint": "f347bc40b7f419cb089d9e31e2a79dcd9c9fd3929a47938d6305dbf941b90fa9",
+          "core": "c1",
+          "interpretation": "水平線の上に姿が現れるまで近づく",
+          "gloss": "陸地が見えるところまで来る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/13b/1",
+          "fingerprint": "47fb630d231399ba84bd464e7835cbad0770f8d6b492511f6e664ee567b19518",
+          "core": "c1",
+          "interpretation": "皮膚の一部を盛り上がらせる",
+          "gloss": "生じさせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/14/1",
+          "fingerprint": "f4dd63cbd1a90a9e2614c1b2dfe52a3656b4ec75947bb58fe02bb79a61fb0e14",
+          "core": "c1",
+          "interpretation": "書き換えて金額を不正に増やした",
+          "gloss": "額面を水増しした",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/16/1",
+          "fingerprint": "7c5a0a25b164e0d6b12a92a2444f2aa020bdd5faf128e9464f9242f13803105e",
+          "core": "c1",
+          "interpretation": "呼びかけて相手の応答を引き出す",
+          "gloss": "無線で連絡を取る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "1a2a7a8f9b7e9085886d37ddb1437c09de9dbf80db1c79ac438f28da031baf9a",
+          "core": "c1",
+          "interpretation": "体の一部を上に動かすこと",
+          "gloss": "上げる動き",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "59770544ce8c0e67d63f6df315ec7e85d2cb12c2c34869c93c567b05b7d118ac",
+          "core": "c1",
+          "interpretation": "周りより高くなった道の部分",
+          "gloss": "上り坂",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3b/1",
+          "fingerprint": "63e171c733df878b0bacad3817a604ad848f96628335f9e14903fde66019cd64",
+          "core": "c1",
+          "interpretation": "給料が一段上がること",
+          "gloss": "昇給",
+          "status": "verified"
+        },
+        {
+          "key": "extra/raise prices",
+          "fingerprint": "836ec8e5411b1dfa9d482cde1e1667ab8ae3aadb17ef55089f19c35346364038",
+          "core": "c1",
+          "interpretation": "売値を今より高く設定する",
+          "gloss": "値上げする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/raise an objection",
+          "fingerprint": "e9dbd26d49e27dabf1856780807348e7317a51c92c20f06b6af9b0f97ea24846",
+          "core": "c1",
+          "interpretation": "反対の声を公の場に出す",
+          "gloss": "異議を唱える",
+          "status": "verified"
+        },
+        {
+          "key": "extra/raise the alarm",
+          "fingerprint": "26507a2652405035834a8419b5d2eb86b08415a585ed176a23dbef826d66024b",
+          "core": "c1",
+          "interpretation": "危険を知らせる声を上げる",
+          "gloss": "警報を発する",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:148",
+      "headword": "serve",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/serve",
+        "https://www.merriam-webster.com/dictionary/serve"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "求められた役目を果たす",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 servire",
+                "meaning": "人に仕える"
+              }
+            ],
+            "meaning": "主人のために働く"
+          },
+          "bridge": "人に仕えることから広く役立つことへ。"
+        },
+        {
+          "id": "c2",
+          "image": "相手に差し出す",
+          "origin": {
+            "parts": [
+              {
+                "form": "古仏語 servir",
+                "meaning": "仕える・給仕する"
+              }
+            ],
+            "meaning": "食卓で人に食べ物を出す"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vi/1a/1",
+          "fingerprint": "018ebaeb5998530ff80efea6f95a59dc2a14cdbbedb65fc9e01d172470b67d1b",
+          "core": "c1",
+          "interpretation": "雇われた家で用を務める",
+          "gloss": "奉公する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1b/1",
+          "fingerprint": "6e236bc8bb41b22211d8745e59cfbbb84a1522371fab187b6c82bd4199c5fdf1",
+          "core": "c1",
+          "interpretation": "軍の一員として任務を果たす",
+          "gloss": "軍務に就く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "b46237ab44c1af91b7e1adc483e15b252a69c2b4ef86122256f7b0d8434edd2d",
+          "core": "c1",
+          "interpretation": "儀式で進行を助ける役につく",
+          "gloss": "侍者を務める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3a/1",
+          "fingerprint": "c3a1409ef00da0b4d58f592c0554ac0c51e8c4a57e90efc1c84ac138ac9cfb26",
+          "core": "c1",
+          "interpretation": "本来とは別の用途を果たす",
+          "gloss": "〜の代わりになる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3b/1",
+          "fingerprint": "e9533fd08a4da702eb9338fc67252352c20be983120be11f904141cb6a145258",
+          "core": "c1",
+          "interpretation": "目的に合った条件が整う",
+          "gloss": "都合がよい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3c/1",
+          "fingerprint": "f2a3762ce277fd1951c034068bc2c6a552717dd20d9ee56accf4ad68ca3f2055",
+          "core": "c1",
+          "interpretation": "記憶が当てになるならば",
+          "gloss": "記憶が正しければ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3d/1",
+          "fingerprint": "1ce89941f33dfdcb79e02fc9a9995b01b382644f13fd535c02fa703c3b33fa29",
+          "core": "c1",
+          "interpretation": "ある立場で責任を果たす",
+          "gloss": "務める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/4/1",
+          "fingerprint": "56f4bda51a3711c804b918e670022bae6e8623e31772403865be49fe9567a9ba",
+          "core": "c1",
+          "interpretation": "ひとまず必要を満たせる",
+          "gloss": "間に合う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/5a/1",
+          "fingerprint": "d5b4e0c995f16f94f58a8210a9b9d1544b525b21ee2c4858dd76807aa9b91e9a",
+          "core": "c2",
+          "interpretation": "食卓で客に料理を届ける",
+          "gloss": "給仕する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/5b/1",
+          "fingerprint": "01c4c0ff11cbc6feefa05c3a5f7f3b396a80a2ff1af3bbe7a5408e214443194b",
+          "core": "c2",
+          "interpretation": "分けた料理を一人ずつに渡す",
+          "gloss": "取り分けて出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/6/1",
+          "fingerprint": "85e2f5cb8e3d704a1733d40c2d92aaceaec056163008dc139dbb6f126de7ec2f",
+          "core": "c2",
+          "interpretation": "店の人が客の求めに応じる",
+          "gloss": "応対する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/7/1",
+          "fingerprint": "e21092316a4d223feed4aba6f83df0eade2ab391940b0f8a1e4208605e742d5f",
+          "core": "c2",
+          "interpretation": "相手に最初の一球を送る",
+          "gloss": "サーブする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "8911ee04b7055eb8ed168a529da94dd7aefae3731c67ae9ed728ff6738015cc1",
+          "core": "c1",
+          "interpretation": "主人のそばで日々の用を足す",
+          "gloss": "身の回りの世話をする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "c780d6fb1c1455f3610a9916b5a8532faafc5d3b6a1bac6bb614ef2e68b9997e",
+          "core": "c1",
+          "interpretation": "主君のため忠実に働く",
+          "gloss": "仕える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1c/1",
+          "fingerprint": "2094471011958cb7f5d250c6a10cc4040ba683180fb1327be3f70dddc0633f55",
+          "core": "c1",
+          "interpretation": "自分の望みをかなえるため働く",
+          "gloss": "欲望を満たす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1d/1",
+          "fingerprint": "7c220c1843c1445525c82abef5eee8026e193e660b09074874404c746b9a664b",
+          "core": "c1",
+          "interpretation": "国のために役目を果たす",
+          "gloss": "国に尽くす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1e/1",
+          "fingerprint": "eb248fb79c1ded019748ebdc46c26a9110a132ffae466d4112a6730de1d7b308",
+          "core": "c1",
+          "interpretation": "公職に伴う任務を果たす",
+          "gloss": "職を務める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "852c57dce2a2cf847854aeab477be1ee4c5e25a276b4e6408fc791a113ebfe09",
+          "core": "c1",
+          "interpretation": "儀式を助ける役を引き受ける",
+          "gloss": "ミサの侍者をする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4a/1",
+          "fingerprint": "edcd959047e8d36a976a0fa313ba88d575fea48062790885175e3af02c3fd5e8",
+          "core": "c1",
+          "interpretation": "決められた修業の期間を全うする",
+          "gloss": "修業期間を務める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4b/1",
+          "fingerprint": "3fd4964730dc62a81b0fde6796446dff2f518bffbed650e19964bd8a400eebfb",
+          "core": "c1",
+          "interpretation": "刑として課された期間を過ごす",
+          "gloss": "服役する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5a/1",
+          "fingerprint": "3ae7469968780dc1c135a10ccc3efd510fe6680279f224e349a11995d329d0fc",
+          "core": "c2",
+          "interpretation": "客の所に飲食物を運ぶ",
+          "gloss": "給仕する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5b/1",
+          "fingerprint": "89380ace26cbe999c772707f2387621e246451c01bf7f545ae56081b5f95a1e7",
+          "core": "c2",
+          "interpretation": "器に分けて食卓に出す",
+          "gloss": "よそう",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5c/1",
+          "fingerprint": "d95cf2f103a2c56e6bd6aea3fe26b14af816bdc437abdcbd4cef4982e935ac23",
+          "core": "c2",
+          "interpretation": "決まった食事を客に出す",
+          "gloss": "提供する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6a/1",
+          "fingerprint": "f929492e8d7d06652b049ff1a1f5dc6577caa0c1202bf75d9db9ac051ab02277",
+          "core": "c2",
+          "interpretation": "必要な物を地域に送り届ける",
+          "gloss": "供給する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6b/1",
+          "fingerprint": "6a68c01443d19e1828fa38924376070503b4b9329ada9bc4c1e9f07cba2e00b4",
+          "core": "c2",
+          "interpretation": "目の前の客の求めに応じる",
+          "gloss": "接客する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6c/1",
+          "fingerprint": "f37fd5d4a9e7613bf7ef2774ed46204905c8cea4a28c69d13e29b92e95a6d844",
+          "core": "c1",
+          "interpretation": "地域に必要な医療を提供する",
+          "gloss": "診療を担う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/7a/1",
+          "fingerprint": "f5cd65d3c0196ab6b983724907d6795311d18ba9a80a93aaa89977646c3f640c",
+          "core": "c1",
+          "interpretation": "それぞれの都合にうまく合う",
+          "gloss": "双方の役に立つ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/7b/1",
+          "fingerprint": "edd979756bda4287314123ed77b7a49ee7b90b4a1f91f0404b291d596316fef5",
+          "core": "c2",
+          "interpretation": "取り分けてその人数に行き渡る",
+          "gloss": "六人分ある",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/7c/1",
+          "fingerprint": "896a0c6d025cad4128722eaab37f0515295ede89d891161a79b846be09a7ab7c",
+          "core": "c1",
+          "interpretation": "何かの役に立つ結果を生む",
+          "gloss": "目的にかなう",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/8/1",
+          "fingerprint": "ee330e02b34e6e89a11ff1ac0bdc17ff5c44d5661d061bc0ffd4a350250392a6",
+          "core": "c1",
+          "interpretation": "使う人の期待に十分に応える",
+          "gloss": "役に立つ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/9a/1",
+          "fingerprint": "50da81cfc095389cddef97f9f1a42bc0817c851ccbaae87869741ac308399e17",
+          "core": "c2",
+          "interpretation": "正式な書面を相手に届ける",
+          "gloss": "通知を送達する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/9b/1",
+          "fingerprint": "d729f165e4a15a6c33c96858d57a4a186e848a87d94c86b0eb9d8e6a7e5f4991",
+          "core": "c2",
+          "interpretation": "公的な書類を本人に届けられる",
+          "gloss": "召喚状を送達される",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/12/1",
+          "fingerprint": "0bb4705b74dc020e56803abaf22ec8906114c124ca38c6e7e187014f7f5b02d3",
+          "core": "c1",
+          "interpretation": "助けを必要とする人のために働く",
+          "gloss": "支援する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/13/1",
+          "fingerprint": "73266c43f03f02fa490f3fba2a2149c2a00c307e697fe897b9b75771ada41364",
+          "core": "c2",
+          "interpretation": "プレーを始める球を相手に送る",
+          "gloss": "サーブを打つ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/—/1",
+          "fingerprint": "2a3fb2f5a946925f953729c28bf1e6c62e3d8332885666ad2c7b8af82065294a",
+          "core": "c2",
+          "interpretation": "最初に相手へ打ち出した球",
+          "gloss": "サーブの球",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/—.also/1",
+          "fingerprint": "3c86c6fc45a1664e4737a10febc086cb0605d91d97c36b3c8ad02d91d4eb26be",
+          "core": "c2",
+          "interpretation": "最初の球を相手に送る権利",
+          "gloss": "サーブの番",
+          "status": "verified"
+        },
+        {
+          "key": "extra/serve to",
+          "fingerprint": "2baa82610cbfdfc904a47e67423b0ec9ab1e4ddf532fbb3637be0373dbea71d0",
+          "core": "c1",
+          "interpretation": "役割を結果から見るとそうなった",
+          "gloss": "〜するだけの結果になる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/serve someone right",
+          "fingerprint": "409a194d2e7f648aa8ff715e3326e4f96e380fa6fce0def94eee44f5de50d260",
+          "core": "c1",
+          "interpretation": "行いに見合った報いが返る",
+          "gloss": "自業自得だ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/serve a term as",
+          "fingerprint": "ec7c26f97d3041a49e08efe18a732db0e4c6a9bf567626b8d227a118d6c19f4d",
+          "core": "c1",
+          "interpretation": "決められた任期を繰り返し全うする",
+          "gloss": "二期務める",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:149",
+      "headword": "pour",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/pour",
+        "https://www.merriam-webster.com/dictionary/pour"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "まとまった流れとなって移る",
+          "origin": {
+            "parts": [
+              {
+                "form": "中英語 pour（現代の綴り）",
+                "meaning": "注ぐ"
+              }
+            ],
+            "meaning": "注ぐ（それ以前は不詳）",
+            "detail": "液体などを流し出す。さらに古い由来は不詳"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "2d70ff13d95915d6f62be8868fcf8350cdd3c45a1e48743bbf355bf7294fe58d",
+          "core": "c1",
+          "interpretation": "容器から別の器へ流し移す",
+          "gloss": "注ぐ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "64b7db205a327c4aab5f21204e071a53336811eb17d73bd883a2acf8cc4882df",
+          "core": "c1",
+          "interpretation": "相手のために飲み物を器に移す",
+          "gloss": "注いであげる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "af08d2d296299ad986e10d4bc0981bf664b4d8ebe45166a255a2409b7b499657",
+          "core": "c1",
+          "interpretation": "一つの目的に大量の資金を流し込む",
+          "gloss": "つぎ込む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "6705ee2523cc9b83cb95c698cdd1857d05d3ee76353a3d3a7e7e51b40485641d",
+          "core": "c1",
+          "interpretation": "胸にためた思いを一気に外に出す",
+          "gloss": "打ち明ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "93ce66b46705408f88b993b4ad817a55757d12487afaffa7220b2d2cb50bbc71",
+          "core": "c1",
+          "interpretation": "隙間から勢いよく中へ流れる",
+          "gloss": "流れ込む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "b125a876a5f4d86ae785188c43a0af17347794dfb84da91bb8a20183c43633be",
+          "core": "c1",
+          "interpretation": "水を流すように激しく降る",
+          "gloss": "土砂降りになる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3/1",
+          "fingerprint": "f940dfaccba4ba77be4882bcbb91b864de4664f6f69f05205d4b98255559077a",
+          "core": "c1",
+          "interpretation": "人の群れが流れとなって外へ出る",
+          "gloss": "どっと出る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/4/1",
+          "fingerprint": "f6151d34f0a2f02925c96696d04cbadce4022383d1b96ad5a4381e77bdcfc8b0",
+          "core": "c1",
+          "interpretation": "流れ込むように次々と点を取る",
+          "gloss": "大量得点する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "7fd13f779f7c5bdf71a739f9a915d5431566aca9bae72c2311d4d440c7ea25e2",
+          "core": "c1",
+          "interpretation": "液体を移すときの流れ具合",
+          "gloss": "注ぎ方",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2a/1",
+          "fingerprint": "41079bd1c4fbe6d08472326e93e1b077cb664a2766330c610553d0cf73e4b192",
+          "core": "c1",
+          "interpretation": "ひと続きに流し入れる動作",
+          "gloss": "一回の注入",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2b/1",
+          "fingerprint": "a87fb2abad17b0bb9785d0a78350e629412e9088720ab0168f98840398dd7612",
+          "core": "c1",
+          "interpretation": "勢いよく一気に降ってくる雨",
+          "gloss": "急な大雨",
+          "status": "verified"
+        },
+        {
+          "key": "extra/pour in",
+          "fingerprint": "f0180644e738f78e093c0454aeccd20a7834926e53d82fbe5ffafd146b6c5d59",
+          "core": "c1",
+          "interpretation": "各方面から一か所に集まる",
+          "gloss": "殺到する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/pour down",
+          "fingerprint": "e2265baae3e52b20df039972d713713f54a97619bdd0580fd8cc77e5d13ea4b2",
+          "core": "c1",
+          "interpretation": "途切れない流れのように降る",
+          "gloss": "降りしきる",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:150",
+      "headword": "spill",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/spill",
+        "https://www.merriam-webster.com/dictionary/spill"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "収まる範囲からこぼれ出る",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 spillan",
+                "meaning": "損なう・無駄にする"
+              }
+            ],
+            "meaning": "物を損なって失う"
+          },
+          "bridge": "容器からあふれた分は失われる"
+        },
+        {
+          "id": "c2",
+          "image": "火を移す細片",
+          "origin": {
+            "parts": [
+              {
+                "form": "中英語 spille",
+                "meaning": "細い木片"
+              }
+            ],
+            "meaning": "火を移す細い木片"
+          },
+          "bridge": "「こぼす」とは別系統。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "824235a6c167ba69192b3f514909277e04da9da2e8dff859ca30c0496cda24b8",
+          "core": "c1",
+          "interpretation": "器の外へ誤って流し出す",
+          "gloss": "こぼす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "2993299cd92d49ecb7028fc30ed27658d376cc9584941359a9b2188cf7a4c7ee",
+          "core": "c1",
+          "interpretation": "人を傷つけて血を体外に出す",
+          "gloss": "血を流す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "0adeee5d54fd19e2f742e582a682396b84458d30e4bdea2f17d8ed802d439a8c",
+          "core": "c1",
+          "interpretation": "内に留める話を外に出す",
+          "gloss": "秘密を漏らす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5/1",
+          "fingerprint": "c4d023521fa8c577f4be9c964181fe46ab4c4ab7683387bd56d4d96b5d16fd6f",
+          "core": "c1",
+          "interpretation": "乗り物が傾き中の人を外に出す",
+          "gloss": "投げ出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1a/1",
+          "fingerprint": "61cea4a221dfd4844264235b925647a05d33968d3f8eecb183b543f662c06cd3",
+          "core": "c1",
+          "interpretation": "容器の縁を越えて流れ出す",
+          "gloss": "あふれる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1b/1",
+          "fingerprint": "516ac27b7d73b5d30990c3d73daa644f96f27b122d8e0146048a9c213581b14e",
+          "core": "c1",
+          "interpretation": "運んでいる物を容器の外に出す",
+          "gloss": "こぼす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "dcd768a5f9a01ffccafa2dc41073458ba6c777822e3f6ad5a7b69365578d23bc",
+          "core": "c1",
+          "interpretation": "光が境を越えて広がる",
+          "gloss": "差し込む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3/1",
+          "fingerprint": "ce5cd64a2d2738c2514c3c8039ebda9f4fe951d00feed5211c801fd828a0730a",
+          "core": "c1",
+          "interpretation": "支えを失い中からばらばらに落ちる",
+          "gloss": "こぼれ落ちる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "6c01f8b97366c374a182e904e173bf00bcd51e1065aa346bdad3156e2d3605b3",
+          "core": "c1",
+          "interpretation": "体勢が崩れて地面に転がる",
+          "gloss": "転倒する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "acc168d0ab8dc6fb5b46f5526df18d5525db9b55a76069057ea803e68130270c",
+          "core": "c1",
+          "interpretation": "容器から外に出た中身",
+          "gloss": "こぼれたもの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/1/1",
+          "fingerprint": "472185bd8e7806c94a3294bbf6da0fc91dc1c759cfd304332cac9752830d80fb",
+          "core": "c2",
+          "interpretation": "火を運ぶための細い木片",
+          "gloss": "付け木",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/2/1",
+          "fingerprint": "051f3787003c901de64dc40f585afae00af86c0fc0c689b65242e9fc8782e358",
+          "core": "c2",
+          "interpretation": "紙を細くより火を移す道具にする",
+          "gloss": "火移し用のこより",
+          "status": "verified"
+        },
+        {
+          "key": "extra/spill over into",
+          "fingerprint": "1f4436a513470ff42eb835375caf5f9dc6d4c5c33c4901791710c74f3cbe4610",
+          "core": "c1",
+          "interpretation": "その場に収まらず次に及ぶ",
+          "gloss": "持ち越される",
+          "status": "verified"
+        },
+        {
+          "key": "extra/spill the beans",
+          "fingerprint": "450b7f9d15dac88985f1d259ccfeccf9f67c4620a45eb21a39df72f7efef7312",
+          "core": "c1",
+          "interpretation": "隠していた話をうっかり外に出す",
+          "gloss": "秘密をばらす",
+          "status": "verified"
+        },
+        {
+          "key": "extra/oil spill",
+          "fingerprint": "0f176a2abeb032a6f019c41d233903bf0778c03ad1a8414ade50edfd4080aa23",
+          "core": "c1",
+          "interpretation": "留めておくべき油が外に広がること",
+          "gloss": "流出",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

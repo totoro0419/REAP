@@ -1,0 +1,779 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:1701",
+      "headword": "foresee",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/foresee",
+        "https://www.merriam-webster.com/dictionary/foresee"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "先のことを見通す",
+          "origin": {
+            "parts": [
+              {
+                "form": "fore-",
+                "meaning": "前もって"
+              },
+              {
+                "form": "see",
+                "meaning": "見る"
+              }
+            ],
+            "meaning": "前もって見る"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/—/1",
+          "fingerprint": "a14a1f87ed04e864462dbaafa5d29791237daae960866f08985512e2568fd47f",
+          "core": "c1",
+          "interpretation": "変化が起こる前にその姿を思い描く",
+          "gloss": "予見する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/foresee doing",
+          "fingerprint": "d4636a3114f8e517e4b99a8f430b765c7bded9ad5c61d97c01f9c1514e2ec253",
+          "core": "c1",
+          "interpretation": "今の状態から将来の必要を見積もる",
+          "gloss": "見込む",
+          "status": "verified"
+        },
+        {
+          "key": "extra/foresee that",
+          "fingerprint": "db28813ad09ddcc8834b9a10d58c80b734045b315a8769429e58c477c1114b67",
+          "core": "c1",
+          "interpretation": "計画が招く結果を前もって捉える",
+          "gloss": "予見する",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1702",
+      "headword": "infer",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/infer",
+        "https://www.merriam-webster.com/dictionary/infer"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "手掛かりから結論へ進む",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 in-",
+                "meaning": "中へ"
+              },
+              {
+                "form": "ferre",
+                "meaning": "運ぶ"
+              }
+            ],
+            "meaning": "中へ運ぶ"
+          },
+          "bridge": "根拠を考えに取り込み、明言されていない結論を出す。"
+        },
+        {
+          "id": "c2",
+          "image": "結論をにおわせる",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 in-",
+                "meaning": "中へ"
+              },
+              {
+                "form": "ferre",
+                "meaning": "運ぶ"
+              }
+            ],
+            "meaning": "中へ運ぶ"
+          },
+          "bridge": "根拠や話し手の側から結論を示す用法。英作文では imply が無難。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "410c4d3612e6750e8adb3c6dbd7a010a3e459ac1e9a6b4cd3b9057b185c120fc",
+          "core": "c1",
+          "interpretation": "残された跡から直前の出来事を読む",
+          "gloss": "推測する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "23ce54d597ba6b0791d41098c1bc5762e3ae37e796c5295b6a90b77e9f49b188",
+          "core": "c1",
+          "interpretation": "直接知れない心の中を推し量る",
+          "gloss": "推察する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3a/1",
+          "fingerprint": "2f15d42003aba616137ceb6f629e74869c0ba083b9dde5e7d0989db39d735560",
+          "core": "c2",
+          "interpretation": "前提に含まれる帰結を伴う",
+          "gloss": "必然的に伴う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3b/1",
+          "fingerprint": "04e04de80968af45e1a2475708a270513eb1c5abdad955e0ac54b360b6d02e30",
+          "core": "c2",
+          "interpretation": "数値がある変化を読み取らせる",
+          "gloss": "示唆する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4/1",
+          "fingerprint": "92118816b08bf386257f91c772cca76e2d1b777c332784ab1134a7f0843134dc",
+          "core": "c2",
+          "interpretation": "言葉の裏に別の主張を込める",
+          "gloss": "ほのめかす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/—/1",
+          "fingerprint": "87c005f97c04b303b7134bc0aa45d1e697f00a214bcca4427b41448385d910b9",
+          "core": "c1",
+          "interpretation": "書かれたことから行間を補う",
+          "gloss": "推論する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/infer A from B（BからAを推論する。示唆する側には通常 imply を使う）",
+          "fingerprint": "16a1ec2b5a561327ca18c1a482d4fe63d11d57890358e73530eda6b98e175ca2",
+          "core": "c1",
+          "interpretation": "言葉を手掛かりに事情を判断する",
+          "gloss": "推測する",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1703",
+      "headword": "deduce",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/deduce",
+        "https://www.merriam-webster.com/dictionary/deduce"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "筋道をたどって導く",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 de-",
+                "meaning": "～から"
+              },
+              {
+                "form": "ducere",
+                "meaning": "導く"
+              }
+            ],
+            "meaning": "ある所から導き出す"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "914ac3d907855b1b27c623ac41e1c2fc8f62121c145f6a1fb692214103aeca62",
+          "core": "c1",
+          "interpretation": "観察できる事実から条件を絞る",
+          "gloss": "推論する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1/2",
+          "fingerprint": "0d250e2dcc4b9cb84c2e41c3e8f4cc4ef4eae282cdfe9b79bb6db27e317e4b3d",
+          "core": "c1",
+          "interpretation": "一般則から必然的な結論に進む",
+          "gloss": "演繹する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "df4426a375c52074e960e82a37379e4fa7dd5188777e665bfec2fa914f2364d5",
+          "core": "c1",
+          "interpretation": "起点から世代のつながりを追う",
+          "gloss": "系譜をたどる",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1704",
+      "headword": "deem",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/deem",
+        "https://www.merriam-webster.com/dictionary/deem"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "判断を下す",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 deman",
+                "meaning": "裁く、判断する"
+              }
+            ],
+            "meaning": "考えて決める"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/—/1",
+          "fingerprint": "28f8459d3fe732c8d8d05145992a1b0c882f94c32f06c060dc0571bf7ef60c47",
+          "core": "c1",
+          "interpretation": "対象がある評価に値すると決める",
+          "gloss": "判断する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/—/1",
+          "fingerprint": "dbcdbe7dd6602ee7648926aca8fe9c6bd273ca7b2fc9a911b1a8d1fab4f6f5e3",
+          "core": "c1",
+          "interpretation": "自分の基準で価値を認める",
+          "gloss": "考える",
+          "status": "verified"
+        },
+        {
+          "key": "extra/deem it necessary to",
+          "fingerprint": "9f4c5b8a0d6c29e92abd7055282117b5f80c4604388d1e0c33f21766205bcf20",
+          "core": "c1",
+          "interpretation": "行動が必要だと結論づける",
+          "gloss": "必要と判断する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be deemed to have done",
+          "fingerprint": "a6c2bb4e7be09539e99b14ddbc81958b96eb59581e45b0f8cc8abb3608603ae4",
+          "core": "c1",
+          "interpretation": "規則に従い一定の扱いに決める",
+          "gloss": "みなす",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1705",
+      "headword": "ponder",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/ponder",
+        "https://www.merriam-webster.com/dictionary/ponder"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "重みを量って考える",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 ponderare",
+                "meaning": "重さを量る"
+              }
+            ],
+            "meaning": "重さを量る"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "c4dd8e68739e38951e4ca78b3e0e973efa6569bae0ee30fa0f5bd94765294646",
+          "core": "c1",
+          "interpretation": "別の可能性を心の中で検討する",
+          "gloss": "思い巡らす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "794004dadfa36b56e93524cf0450c6708bc3da7a5740b5f47b273169fc663254",
+          "core": "c1",
+          "interpretation": "利点をてんびんにかけて比べる",
+          "gloss": "熟考する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/—/1",
+          "fingerprint": "56da6785a14d02b6f84a14742fe22aae5560fa32f802919855ab6fdf6a2b959b",
+          "core": "c1",
+          "interpretation": "結論を急がず心の中で吟味する",
+          "gloss": "考え込む",
+          "status": "verified"
+        },
+        {
+          "key": "extra/ponder over",
+          "fingerprint": "751ff8102c6eacfd7f341484037415f4e1d8e0e8dbde1ff17f7bfa6c285a1e51",
+          "core": "c1",
+          "interpretation": "難しい点に時間をかけて向き合う",
+          "gloss": "じっくり考える",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1706",
+      "headword": "assure",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/assure",
+        "https://www.merriam-webster.com/dictionary/assure"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "確かだと思えるようにする",
+          "origin": {
+            "parts": [
+              {
+                "form": "古仏語 a-",
+                "meaning": "～に"
+              },
+              {
+                "form": "seur",
+                "meaning": "確かな"
+              }
+            ],
+            "meaning": "確実にする"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "a6a332cdcedb00128d4d5e4aaeab56210163820ce2def442ffe21dfb33a4f121",
+          "core": "c1",
+          "interpretation": "確認して自分の疑いを取り除く",
+          "gloss": "確かめる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "d3c858e1d38a2ecc2c9bd0eeb89d5b0396b23ef2ed852372464af29e26e638c4",
+          "core": "c1",
+          "interpretation": "確かだと言って相手の不安を除く",
+          "gloss": "請け合う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "3a523bed2e20072fe81ca2a68498d282f184401f0805c21bc26bd5bc7e44ff98",
+          "core": "c1",
+          "interpretation": "条件を満たして結果を確実にする",
+          "gloss": "確定させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4/1",
+          "fingerprint": "bd6f9d125f53947c60d3050603c1aa6e6675551cb57dc581c644e49743face9c",
+          "core": "c1",
+          "interpretation": "脅かされない状態を確保する",
+          "gloss": "保障する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5/1",
+          "fingerprint": "760a45b17641a312fc20bed2cf4570428fc3c1ac3826a420781835313c16219e",
+          "core": "c1",
+          "interpretation": "不安を取り除き自信を持たせる",
+          "gloss": "安心させる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/assure someone of",
+          "fingerprint": "e35ba17b5acf6ab1abefe1e382af0eb25c3d6828fbd418af25d3785f4083d868",
+          "core": "c1",
+          "interpretation": "相手が支援を当てにできるよう約束する",
+          "gloss": "確約する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/rest assured",
+          "fingerprint": "9e1b61441beaa0c6866f5a53b3dcbc793732e5cbc979a1ce0b6011d6a4c71f64",
+          "core": "c1",
+          "interpretation": "restで心配のない状態にとどまる",
+          "gloss": "安心する",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1707",
+      "headword": "assess",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/assess",
+        "https://www.merriam-webster.com/dictionary/assess"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "基準に照らして決める",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 as-（ad-）",
+                "meaning": "そばに"
+              },
+              {
+                "form": "sedere",
+                "meaning": "座る"
+              }
+            ],
+            "meaning": "税額を決める"
+          },
+          "bridge": "裁判官のそばで判断を助けることから、金額や価値を定める働きへ。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "99b54d7d432bd7556f2d70122bb717a3aef26e07560d3a2bdd8fdd13461b0265",
+          "core": "c1",
+          "interpretation": "結果の大きさを資料から見積もる",
+          "gloss": "評価する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "762c484e19c97998cb3bb8d5cecc33c87af38dc53b2b38b569f41a5cdab29834",
+          "core": "c1",
+          "interpretation": "負担すべき額を基準から割り出す",
+          "gloss": "算定する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3a/1",
+          "fingerprint": "bb49b089a2b3d8052cc008677f57baf5bf8cc1d23faebf3b1be5936b9926d9e9",
+          "core": "c1",
+          "interpretation": "支払いの負担を正式に割り当てる",
+          "gloss": "課す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3b/1",
+          "fingerprint": "bb95aaf65747010ad7e3786edbf9a8fc6b1b83d2165c970e5b29b8d37d4ac804",
+          "core": "c1",
+          "interpretation": "誰がいくら負うか決める",
+          "gloss": "賦課する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4/1",
+          "fingerprint": "e77f05968cdb74741b978985aa2dc6f5dad054576810ce30cc1286b28f400071",
+          "core": "c1",
+          "interpretation": "課税の基準になる価値を決める",
+          "gloss": "査定する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5/1",
+          "fingerprint": "ae3036c3afb6f1b2956fa2cba48494d07ad4b1d361a8a1f9bcfb2b0af7ac54f8",
+          "core": "c1",
+          "interpretation": "規則に従って罰の重さを決める",
+          "gloss": "罰を科す",
+          "status": "verified"
+        },
+        {
+          "key": "extra/assess whether",
+          "fingerprint": "261bfd3fe879e789fec6d6ff85060c3ef14b5a7ca806d083b44a6378c46296e7",
+          "core": "c1",
+          "interpretation": "条件を調べて可否を判断する",
+          "gloss": "見極める",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1708",
+      "headword": "concede",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/concede",
+        "https://www.merriam-webster.com/dictionary/concede"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "一歩引いて譲る",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 con-",
+                "meaning": "強調"
+              },
+              {
+                "form": "cedere",
+                "meaning": "退く"
+              }
+            ],
+            "meaning": "道を譲る"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a(1)/1",
+          "fingerprint": "4d2c21e91b63b1ac590f10429b125e726998dfd56ebcb9702614a019c644572c",
+          "core": "c1",
+          "interpretation": "自説を引っ込めて誤りを受け入れる",
+          "gloss": "認める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1a(2)/1",
+          "fingerprint": "ba81d11a1d7d85ced3846a78e77a28b6e1b1cfc20204c111b83f50aa75447427",
+          "core": "c1",
+          "interpretation": "勝利を争う立場から退く",
+          "gloss": "敗北を認める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "dd59af0a12c4b7772fe589689e6c8820223a41df5c832f651e6b52fca6e9a541",
+          "core": "c1",
+          "interpretation": "反論の前に相手の一理を認める",
+          "gloss": "もっともだと認める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "7e49ec09e741def40867151635bee69a19320a054bcb0655ce3a5d6df7c94a98",
+          "core": "c1",
+          "interpretation": "相手の要求に応じて権利を与える",
+          "gloss": "認める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/—/1",
+          "fingerprint": "c1e1f4359cc8b7676baffca6e9a861a5983c765305c5d1c34b967aefce9f291b",
+          "core": "c1",
+          "interpretation": "自分の要求を一部引っ込める",
+          "gloss": "譲歩する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/concede a goal",
+          "fingerprint": "71fa6d89998ec6ca52e44c2f36eef53f40bdc135ace77e8b6e4c716d04c70790",
+          "core": "c1",
+          "interpretation": "相手に得点を許す",
+          "gloss": "失点する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/concede defeat",
+          "fingerprint": "0a43cafb5c140e2b82b7d54cae2b4aad10f2fdd752187471ad76cc062d6bb2d1",
+          "core": "c1",
+          "interpretation": "勝負が決したと公に認める",
+          "gloss": "負けを認める",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1709",
+      "headword": "compromise",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/compromise",
+        "https://www.merriam-webster.com/dictionary/compromise"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "互いに一部を譲る",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 com-",
+                "meaning": "共に"
+              },
+              {
+                "form": "promittere",
+                "meaning": "約束する"
+              }
+            ],
+            "meaning": "共に約束する"
+          },
+          "bridge": "第三者の裁定に共に従う約束から、譲り合って折り合うことへ。"
+        },
+        {
+          "id": "c2",
+          "image": "守るべきものを危うくする",
+          "origin": {
+            "parts": [
+              {
+                "form": "仏語 compromis",
+                "meaning": "双方の合意"
+              }
+            ],
+            "meaning": "互いに譲る"
+          },
+          "bridge": "譲った結果、保つべき基準や信用が揺らぐことに注目。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "8d40f1a6c319b796456f71af5b312d98d0748406d3fdae676161eaedd0e2a398",
+          "core": "c1",
+          "interpretation": "双方が少しずつ譲って合う所",
+          "gloss": "妥協点",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "7aa4edd4cfb19a314cabb5e8f939a7fd9e2626d68388c7b4b8aa9934845ea611",
+          "core": "c1",
+          "interpretation": "二つの条件をともに生かす配分",
+          "gloss": "折り合い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "2b013a70350986086756c7445a636fe547e80cb645b76f5224409e74f92e98e4",
+          "core": "c2",
+          "interpretation": "大事な原則を一部手放す",
+          "gloss": "信念を曲げる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1a/1",
+          "fingerprint": "030ae5632f211b3be7734d1d84d9c3f73922e1ad9d54c0c4ccb3a5d0fc4090b2",
+          "core": "c1",
+          "interpretation": "それぞれが要求の一部を下げる",
+          "gloss": "歩み寄る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1b/1",
+          "fingerprint": "98389d44577f73e0dcdcefbddad1c6e4299cd1f0b057e2b58f7c82be1e61aaf8",
+          "core": "c1",
+          "interpretation": "両案の中間に別の解決策を見つける",
+          "gloss": "間を取る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/2/1",
+          "fingerprint": "7c4df212b1400b147b93b743188c978d0511f523957cc6a216d69ff580ccce2f",
+          "core": "c2",
+          "interpretation": "守ってきた水準を下げる",
+          "gloss": "妥協する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1a/1",
+          "fingerprint": "b0bc373ae1de0277c45f8bee6fd43655deef656c05b9388c01973292e90b433b",
+          "core": "c2",
+          "interpretation": "秘密が漏れて人の安全が揺らぐ",
+          "gloss": "身元を露呈させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1b/1",
+          "fingerprint": "8d3ef77365f40d5c49433d8fc802556c45e55b0810bff1c42dc96a92f11fc294",
+          "core": "c2",
+          "interpretation": "安全を支える条件を弱める",
+          "gloss": "損なう",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1c/1",
+          "fingerprint": "e6e54d7ad5bfaa5d7a0a38e10bdb1aced8d489d69c6037f0ec2914941a52d773",
+          "core": "c2",
+          "interpretation": "信頼される立場に疑いを招く",
+          "gloss": "公正さを危うくする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "45405f09b599ed35c1e38dfe347f485a23f09916b6074d8e9ba07565139cd86f",
+          "core": "c1",
+          "interpretation": "要求を譲り合って決着させる",
+          "gloss": "和解する",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1710",
+      "headword": "comprehend",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/comprehend",
+        "https://www.merriam-webster.com/dictionary/comprehend"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "まとめてつかむ",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 com-",
+                "meaning": "一緒に"
+              },
+              {
+                "form": "prehendere",
+                "meaning": "つかむ"
+              }
+            ],
+            "meaning": "一緒に捉える"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "cee1f57caa5b843b2b73e5560700a6329a3cf767c2a0db2c25532db089708f2d",
+          "core": "c1",
+          "interpretation": "事情を一つのまとまりとして捉える",
+          "gloss": "理解する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "d1d30fdf8b7792d06895c32b849e5328522be59cb95da1c128dc61ea7793fdc5",
+          "core": "c1",
+          "interpretation": "広い範囲をひとまとめに収める",
+          "gloss": "網羅する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "c6afc33a4c66f6202e4e1ec6c1d6435834499824766a39b8ed368c7b7a1da231",
+          "core": "c1",
+          "interpretation": "大きな枠の中に一部として収める",
+          "gloss": "含む",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

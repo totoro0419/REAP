@@ -1,0 +1,734 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:194",
+      "headword": "hold",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/hold",
+        "https://www.merriam-webster.com/dictionary/hold"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "つかんで離さない",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 healdan",
+                "meaning": "しっかり保つ"
+              }
+            ],
+            "meaning": "しっかり保つ"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "動きを抑える",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 healdan",
+                "meaning": "動きを止める"
+              }
+            ],
+            "meaning": "動きを止める"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c3",
+          "image": "内に収める",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 healdan",
+                "meaning": "保つ"
+              }
+            ],
+            "meaning": "保つ"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c4",
+          "image": "状態を保つ",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 healdan",
+                "meaning": "保つ"
+              }
+            ],
+            "meaning": "保つ"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c5",
+          "image": "集まりの場を設ける",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 healdan",
+                "meaning": "保つ"
+              }
+            ],
+            "meaning": "保つ"
+          },
+          "bridge": "会議や行事を目的語に取る用法。"
+        },
+        {
+          "id": "c6",
+          "image": "貨物を積む空間",
+          "origin": {
+            "parts": [
+              {
+                "form": "中英語 holl",
+                "meaning": "船体・船倉"
+              }
+            ],
+            "meaning": "船体・船倉"
+          },
+          "bridge": "動詞holdとは別系統。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "6be1d17932ca52513a698d1e16608e4703d9f22c8d88922ea680887dd35f7544",
+          "core": "c1",
+          "interpretation": "財産を手元に保ち続ける",
+          "gloss": "保有する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "66df771ddd9397d3718e6d121ea26962b563817eebd8486b348541d5afc07cd5",
+          "core": "c1",
+          "interpretation": "地位を一定期間占める",
+          "gloss": "務める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1c/1",
+          "fingerprint": "3ed0554dd087029230347a4c8b1296557de3af4195744450afa84eed22b4573b",
+          "core": "c1",
+          "interpretation": "最高の記録を自分のものとして保つ",
+          "gloss": "保持する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "8311805d26ac3d1ac0cf32989415b38ebf7b43060e817219db79c067ff685d49",
+          "core": "c2",
+          "interpretation": "支出が上限を超えないようにする",
+          "gloss": "抑える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "7bc944bc5d12e90c7deefca7895f4ea49258e777556ac37a4e72b401d4c085f6",
+          "core": "c2",
+          "interpretation": "出かかった笑いを内にとどめる",
+          "gloss": "こらえる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "0b8473f2917e7c7c0511b6a8697154fb87fed60a768c17a53a56f67940704e7c",
+          "core": "c2",
+          "interpretation": "反応を出す時を先へ延ばす",
+          "gloss": "控える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2c/1",
+          "fingerprint": "63eff952951b7bf6fdc7d9c3c0bde9a4f294109165e968c5ba29afff34492f7c",
+          "core": "c1",
+          "interpretation": "他人に渡さず確保しておく",
+          "gloss": "取り置く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2d/1",
+          "fingerprint": "d2acab4a6e99970de96e9323fc0d118280ab0acc715039714ca10ee96b344254",
+          "core": "c2",
+          "interpretation": "発送を一時的に止めておく",
+          "gloss": "保留する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "efd1867389d10a46cfc82caaa56d6154a15e4d2f540e67549847e65e87c24d69",
+          "core": "c2",
+          "interpretation": "相手を約束の内容に縛る",
+          "gloss": "守らせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4a/1",
+          "fingerprint": "12815cc47fa0a4d6e88b7e3d549e413fa038745d842504045bb1db28cffd3205",
+          "core": "c1",
+          "interpretation": "手の中に道具を固定する",
+          "gloss": "握る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4a.also/1",
+          "fingerprint": "991debdf57341ad3770c14d2957a4107c768b12d8e7593309cd305eb24348a59",
+          "core": "c1",
+          "interpretation": "光の向きを一点に保つ",
+          "gloss": "当て続ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4b/1",
+          "fingerprint": "bc853b334974dcc84861bd9dde5e2beac1b2363e66c420540addf94ec9fc9046",
+          "core": "c1",
+          "interpretation": "位置がずれないよう押さえる",
+          "gloss": "固定する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4c/1",
+          "fingerprint": "a9ce07d42edf01cf3e822484e8b9cec57a892addae5e2cc394c521b273001680",
+          "core": "c1",
+          "interpretation": "荷重を受けても崩れずにいる",
+          "gloss": "支える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5/1",
+          "fingerprint": "2adc3673d13a70edeb41ef6776df662292d5a1aac2308430302d864580b0a318",
+          "core": "c2",
+          "interpretation": "次の人が乗るまで発車を止める",
+          "gloss": "待たせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5a/1",
+          "fingerprint": "44a38fb0e9571f54fa7dcf3d4e27b5f91960f31930b135c053db187c782901c2",
+          "core": "c2",
+          "interpretation": "息の出入りを一時止める",
+          "gloss": "息を止める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5b/1",
+          "fingerprint": "d5c4e8602f7566f7db8aedc550d91a2d3fe4fc3d088075c0c246dd386c889e32",
+          "core": "c2",
+          "interpretation": "自由に立ち去れないようにする",
+          "gloss": "拘束する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5b.also/1",
+          "fingerprint": "d5a93641cb19ffc2928f29e4b5dd97daaa0cb9725395bf8d7719f84f3a206e25",
+          "core": "c1",
+          "interpretation": "意識が他へ移るのを防ぐ",
+          "gloss": "引きつけておく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6a/1",
+          "fingerprint": "e3a93bf0db4111b20b6b36feb663eb3e988d4f3320fb75949282a8a5dc8955d0",
+          "core": "c3",
+          "interpretation": "一定量の液体を中に収められる",
+          "gloss": "容量がある",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6b/1",
+          "fingerprint": "1782e4a7973d61bb2b147d183682abc9200f426e20759ace4aea51cf406db612",
+          "core": "c3",
+          "interpretation": "胃の中にさらに食べ物を収める",
+          "gloss": "食べられる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6b.especially/1",
+          "fingerprint": "2d58fcf3e8bcecca1d72ac731a9f46bbee2e7904d4c4446bc1b1f5515df75263",
+          "core": "c3",
+          "interpretation": "飲酒の影響が表に出にくい",
+          "gloss": "酒に強い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6c/1",
+          "fingerprint": "e7739cfd8eb2aee85e029b45d52e8ba76bb72785b179dcd198a0b3279e184042",
+          "core": "c3",
+          "interpretation": "一定の人数が中に入れる",
+          "gloss": "収容できる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6d/1",
+          "fingerprint": "af5b69332e12a7ab3700447e9bf962d679a20d95b8394365e0a16d2a9238c14f",
+          "core": "c3",
+          "interpretation": "情報の手掛かりを内に含む",
+          "gloss": "秘めている",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6d.also/1",
+          "fingerprint": "9aaa0153ccf96979c469add07fa7f3acaaa8ecc6281b034fa08c4f04f9f7a3c7",
+          "core": "c3",
+          "interpretation": "未来にまだ見えない出来事が潜む",
+          "gloss": "待ち受けている",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/7a/1",
+          "fingerprint": "97166b2bf03351cb8990cc51d4be0b3ab41b33f0a4ad55129a7d995fbf576eda",
+          "core": "c4",
+          "interpretation": "考えを自分の立場として保つ",
+          "gloss": "〜と考える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/7b/1",
+          "fingerprint": "085941ac878f57ffc7bc9601d3b4ed1ce57c3429c839b69d8afcb925ae1eda27",
+          "core": "c4",
+          "interpretation": "心の中で相手を高く位置付ける",
+          "gloss": "高く評価する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/8a/1",
+          "fingerprint": "48131f3a0a3de1190349abffa4e8d05db153c5496d580df57bd8d95fd88fb4f5",
+          "core": "c5",
+          "interpretation": "人が話し合う場を設ける",
+          "gloss": "会議を開く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/8b/1",
+          "fingerprint": "2719c8fb14691b0fe9d051056ec5037013c5fe1716d0c7013fff3cac9708f3fb",
+          "core": "c5",
+          "interpretation": "広く意見を聞く機会を設ける",
+          "gloss": "開催する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/8c/1",
+          "fingerprint": "45c3157dcda8713dfe13993db4ff920fcc0f14d7f9226b98b1ab7f44cc75c44a",
+          "core": "c5",
+          "interpretation": "作品を見せる場を一定期間設ける",
+          "gloss": "開催する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/9a/1",
+          "fingerprint": "2cf92f81193c8c064a6f9cb56df79c4600b1849718cb3fc44990695310ccd15e",
+          "core": "c4",
+          "interpretation": "先頭の位置を譲らずにいる",
+          "gloss": "リードを保つ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/9a.also/1",
+          "fingerprint": "a7ffabfd58c7a6e87310bf02ea8f6f837f9cbc99ec02c10edcbb5e29d4c07ce1",
+          "core": "c4",
+          "interpretation": "相手が取れる点を制限する",
+          "gloss": "〜に抑える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/9b/1",
+          "fingerprint": "82bd303bdb7a084fc9c0c522482cb30cb48dcf09233b6c74f79ed613b0a333a8",
+          "core": "c4",
+          "interpretation": "進む方向を変えずに保つ",
+          "gloss": "維持する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/10/1",
+          "fingerprint": "062f7c69dc82e5fbbf4a9e0017e0fee397e5256630d220c45b3f416a1617666a",
+          "core": "c1",
+          "interpretation": "痛む場所に手を当て続ける",
+          "gloss": "押さえる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/10.especially/1",
+          "fingerprint": "54090c003b62d45ecd1f116abef70e737c9ab4ff3f20956d5f33592f9bc8b0ba",
+          "core": "c2",
+          "interpretation": "手で覆って音の侵入を防ぐ",
+          "gloss": "ふさぐ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1a/1",
+          "fingerprint": "40836d7f4154f0dc8c197cdcd2c1fd38ddec9ae475ebcef8c9e05093fcadaebf",
+          "core": "c4",
+          "interpretation": "押されても持ち場を譲らない",
+          "gloss": "踏みとどまる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1b/1",
+          "fingerprint": "aab1cee3cf09734b53af8e7c95823c7e082487cfbc64c4661f19c4675069e3ac",
+          "core": "c4",
+          "interpretation": "同じ天候が崩れずに続く",
+          "gloss": "持つ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3/1",
+          "fingerprint": "215514a9f5483458a4b6ba977b165d221d995a990e57d3f9a89bf04cc5ba9189",
+          "core": "c4",
+          "interpretation": "条件が変わっても有効である",
+          "gloss": "当てはまる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/4/1",
+          "fingerprint": "8e41e3864d8753005fb66bb6af1964719afbad4e3ad2f84ea8847ae1c3ed16f8",
+          "core": "c4",
+          "interpretation": "力を受けても結び目が緩まない",
+          "gloss": "持ちこたえる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/5/1",
+          "fingerprint": "e9b233cb876a774e52196672bb898ea5f91c3c27ffcc2db9242812069fcbaf20",
+          "core": "c4",
+          "interpretation": "進む方角を変えない",
+          "gloss": "北へ進み続ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/6/1",
+          "fingerprint": "3e172c23c40e361b2d8f5f09e08d7cf294022a0adfe7f97bd1d2549633ebb49f",
+          "core": "c4",
+          "interpretation": "体を静止したままにする",
+          "gloss": "じっとしている",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/7/1",
+          "fingerprint": "61dd67d9503c457bd5716d51c061b67e86ca22b25bf2447372b069fc1ec652cf",
+          "core": "c2",
+          "interpretation": "今の動きをその場で止めさせる",
+          "gloss": "ちょっと待て",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/8/1",
+          "fingerprint": "231c0f862c15762e86b37c719101979aeaded51e8534c72a20f6a0265acc4702",
+          "core": "c2",
+          "interpretation": "進行を一定の時点で止める",
+          "gloss": "一時停止する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/9/1",
+          "fingerprint": "d9bf684657c5ddd4333cbbdb4da2a6451ed84b582baf5b04b7f1c05824a83582",
+          "core": "c1",
+          "interpretation": "問題の物を身につけている",
+          "gloss": "所持する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "b1abe45997725336cdc77682fc1e44e3d52d9338be76056e7be869d042ec9fa8",
+          "core": "c1",
+          "interpretation": "攻撃を防いで守りを固める場所",
+          "gloss": "砦",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2a/1",
+          "fingerprint": "45d42e5368bc77ae99b4ac42e1f4833b278f9ecc46f4eaeb5aaf040da6b162d5",
+          "core": "c2",
+          "interpretation": "決定まで人や物の動きを止める",
+          "gloss": "一時拘束",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2b/1",
+          "fingerprint": "6ad2ead3c1b8b61d5cb0e3b71768cdc209189912d3d4aefe61d9baca5c1dc853",
+          "core": "c2",
+          "interpretation": "人を閉じ込めて逃がさない場所",
+          "gloss": "牢獄",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3a(1)/1",
+          "fingerprint": "473196e92831139a2e9cd274d786672524d865830fc1debb8c835fce3b1387e4",
+          "core": "c1",
+          "interpretation": "手でつかんで離さない力",
+          "gloss": "握る力",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3a(2)/1",
+          "fingerprint": "15ecee98428931090f4460a64806efaba4c6b33d2e06c083fd015c0026d581a9",
+          "core": "c2",
+          "interpretation": "相手の動きを封じる組み方",
+          "gloss": "抑え技",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3b/1",
+          "fingerprint": "48b5fff9f2e10b5ac9c79f463f82953c3fe706fd7eecc16c51fc6a42bbcbbb61",
+          "core": "c1",
+          "interpretation": "心をつかんで離さない力",
+          "gloss": "影響力",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3c/1",
+          "fingerprint": "138654cdbc2129478650da3781bb747daef0ae5335e58e17880f8bdf0796245f",
+          "core": "c1",
+          "interpretation": "考えをしっかりつかむこと",
+          "gloss": "理解",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3d/1",
+          "fingerprint": "b52b403aaeb921f9de2cd2635d6cb11fcf6a4b59cc8e1f5704e3cfdfa4eeb151",
+          "core": "c1",
+          "interpretation": "自分の手元に確保する",
+          "gloss": "手に入れる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3e/1",
+          "fingerprint": "4c4682c73c8a9b341d9d37e5a148f5a42862952148c9e6e33abd58d7fc78c039",
+          "core": "c1",
+          "interpretation": "相手をつかまえて話せるようになる",
+          "gloss": "連絡がつく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4/1",
+          "fingerprint": "e1752a3355d48eeebc019365c170c4222888ae15a6247dd7dade619dbffba1f0",
+          "core": "c1",
+          "interpretation": "体を支えるためにつかむ所",
+          "gloss": "手掛かり",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/5a/1",
+          "fingerprint": "4ac42648be3103114abad0659ef33abc7aa9f82e73048b8b84812bad2e09485c",
+          "core": "c4",
+          "interpretation": "音を通常より長く保つ箇所",
+          "gloss": "フェルマータ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/6/1",
+          "fingerprint": "e089507e9a84888bee54b3d809b8858600049327d263939d19fbed04c23529e3",
+          "core": "c4",
+          "interpretation": "一つの姿勢を保つ演出",
+          "gloss": "静止",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/7a/1",
+          "fingerprint": "9bb882ba094123cfb2918e9fd49ac63f79c302e44d0ea917f2702eef04d09c23",
+          "core": "c2",
+          "interpretation": "資金の移動を一時止めること",
+          "gloss": "支払い保留",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/7b/1",
+          "fingerprint": "a32161322fcca7e46fe74463f627ea097d810e50efcf41f75966b0a2cb4d3044",
+          "core": "c2",
+          "interpretation": "進行をしばらく止めること",
+          "gloss": "中断",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/1/1",
+          "fingerprint": "522f0548e871a78ebb53c504b04b3c39b6a7449fe999f08869160dee8f46c19a",
+          "core": "c6",
+          "interpretation": "甲板の下にある積み荷の空間",
+          "gloss": "船倉",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/1.especially/1",
+          "fingerprint": "029e4a4123711274b4ed5ffc43f5bdf5fe93346040eb2433e823526020d59706",
+          "core": "c6",
+          "interpretation": "船の内部で貨物を収める場所",
+          "gloss": "船倉",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/2/1",
+          "fingerprint": "d11c1a3ef98937a528a98c962de803447876cd327f45ee71c2eba39d5f3b3445",
+          "core": "c6",
+          "interpretation": "船倉に当たる機内の収納部分",
+          "gloss": "貨物室",
+          "status": "verified"
+        },
+        {
+          "key": "extra/hold on by phone",
+          "fingerprint": "04eee8bf7480663c8c5ba0da862530af193d084daf9c9a05c101d489e77420d9",
+          "core": "c2",
+          "interpretation": "電話を切らずそのまま待つ",
+          "gloss": "少し待つ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/hold on to",
+          "fingerprint": "f1a8e9f71bed63fc7ec39b52148c663b63fc228259eff54b18a44de54b0c159b",
+          "core": "c1",
+          "interpretation": "手放さずに持ち続ける",
+          "gloss": "保管する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/put on hold",
+          "fingerprint": "993c899c21f8e790fd6ffe0d749f8227458f859fca3676f5fa1cffbd5ac0c049",
+          "core": "c2",
+          "interpretation": "通話をつないだまま待機させる",
+          "gloss": "保留にする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/put plans on hold",
+          "fingerprint": "e03502a6e81c8514f72c4e021a1e4f7c4840434cbd9fc84ba0ecbb8cf100e22c",
+          "core": "c2",
+          "interpretation": "計画を進めずにとどめておく",
+          "gloss": "棚上げする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/hold back from",
+          "fingerprint": "9dde9994f0c8f732dd0c2bf2b6e300a0f330b7b230af209bf179093fdf0aa9d3",
+          "core": "c2",
+          "interpretation": "前に進もうとする気持ちを抑える",
+          "gloss": "思いとどまらせる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/hold up delay",
+          "fingerprint": "b6e5bb3e1347d5ccdc1c331fc4e79cba6c30b94fd3c03415490234bc905f3503",
+          "core": "c2",
+          "interpretation": "進行を妨げて時間を取る",
+          "gloss": "足止めする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/hold up under",
+          "fingerprint": "c3339b461a96a7db90e0e6cf5a7f3725dd4539fbeef024f2594ddded211313bf",
+          "core": "c4",
+          "interpretation": "吟味を受けても論理が崩れない",
+          "gloss": "成り立つ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/hold out an object",
+          "fingerprint": "f94c8db67b9a9360f3f7e9b1cdc08a1f38bf6f4fdd119aa847dbcc008aedf387",
+          "core": "c1",
+          "interpretation": "相手の方へ伸ばして見せる",
+          "gloss": "差し出す",
+          "status": "verified"
+        },
+        {
+          "key": "extra/hold out for",
+          "fingerprint": "5eb49777b8073a187c389b6d91c69b5ed0b52df23b6a5acb933497950735673d",
+          "core": "c4",
+          "interpretation": "条件が改善するまで譲らない",
+          "gloss": "粘る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/hold out last",
+          "fingerprint": "ef878aa35a215ac76cff9d7e7b9ba9028111de81acf0042f0f4fa0def2be07c5",
+          "core": "c4",
+          "interpretation": "尽きずに必要な量が続く",
+          "gloss": "持つ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/hold off doing",
+          "fingerprint": "6253c0ec195d118cdb2fa183cbc9a26cee69609fd705950b339edfb85b94b0bb",
+          "core": "c2",
+          "interpretation": "実行を先に延ばして待つ",
+          "gloss": "見合わせる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/hold down a job",
+          "fingerprint": "a0524ef9823882cbc34d1b074f93dee18d3ac16644dbf775b5adb0f8fb902340",
+          "core": "c4",
+          "interpretation": "仕事を手放さず続ける",
+          "gloss": "勤め続ける",
+          "status": "verified"
+        },
+        {
+          "key": "extra/hold against",
+          "fingerprint": "09047535104edc327eb4fe8c36b4a79b79784f241b37e0738a66e13c9678c29e",
+          "core": "c4",
+          "interpretation": "過ちを不利な評価の材料として残す",
+          "gloss": "根に持つ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/hold responsible for",
+          "fingerprint": "0359f0650237c09e0fe974583dfc114e8375c28d6dd45a9ebda14d543bd723e7",
+          "core": "c4",
+          "interpretation": "責任がその人にあると判断する",
+          "gloss": "責任を負うとみなす",
+          "status": "verified"
+        },
+        {
+          "key": "extra/hold one's own",
+          "fingerprint": "ff6382090db7832acae99bfd7141c9214f26abd5806bb2c510140e1fb1e5b51f",
+          "core": "c4",
+          "interpretation": "強い相手にも自分の立場を保つ",
+          "gloss": "互角に渡り合う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/hold water",
+          "fingerprint": "0454240fcd08e7f930d1fc268bc5891852a3d2de1721d2579d66a91e5199aa4c",
+          "core": "c4",
+          "interpretation": "水を漏らさないほど論理に穴がない",
+          "gloss": "筋が通る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/take hold",
+          "fingerprint": "252b02c8e72dce616239c67771308fd61e20ac406c0ca0313cef1356e1da113a",
+          "core": "c1",
+          "interpretation": "周囲に強く作用し始める",
+          "gloss": "本格化する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/hold true",
+          "fingerprint": "f64418979849b16bdf4b25dfc00011c01e36811b9d786e44475778347cfb244b",
+          "core": "c4",
+          "interpretation": "対象が変わっても正しさを保つ",
+          "gloss": "当てはまる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/hold one's tongue",
+          "fingerprint": "56a13dfbbd5138fd650f637bedf4617cc3912d229cfe16694c1ac56e3706df7c",
+          "core": "c2",
+          "interpretation": "出かかった言葉を口にとどめる",
+          "gloss": "黙っている",
+          "status": "verified"
+        },
+        {
+          "key": "extra/hold hands",
+          "fingerprint": "6bae6850d5aa57086357e3bc3322b0f0715edfe1be3701a1d984b2f6fd2bee01",
+          "core": "c1",
+          "interpretation": "互いの手を握って離さない",
+          "gloss": "手をつなぐ",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

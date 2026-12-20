@@ -1,0 +1,802 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:166",
+      "headword": "collect",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/collect",
+        "https://www.merriam-webster.com/dictionary/collect"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "一か所に取り集める",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 col-（com-）",
+                "meaning": "一緒に"
+              },
+              {
+                "form": "legere",
+                "meaning": "集める"
+              }
+            ],
+            "meaning": "一つに集める",
+            "detail": "一つに集める（colligere、過去分詞 collectus）"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "集まったときの祈り",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 oratio",
+                "meaning": "祈り"
+              },
+              {
+                "form": "ad collectam",
+                "meaning": "集会に際して"
+              }
+            ],
+            "meaning": "集会での祈り",
+            "detail": "集会に際しての祈りを短くした collecta"
+          },
+          "bridge": "集まるのは祈りを唱える人々。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "79f5b01166fb6f778bf6a853326b50572f0474caee9109458e27c7b8b896cc13",
+          "core": "c2",
+          "interpretation": "礼拝に集まった人々のための祈り",
+          "gloss": "集祷文",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "dd9e55610b77df1f7b5244216b1b8e2370457e74822a0722e44a37785237375f",
+          "core": "c1",
+          "interpretation": "複数の作品を一冊に収めたもの",
+          "gloss": "詩集",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1a/1",
+          "fingerprint": "4801f6c423054615abbfc3a5169c9eb95c33a87287714bdfb2f1164113479ed3",
+          "core": "c1",
+          "interpretation": "散らばった物を一山にする",
+          "gloss": "まとめる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1b/1",
+          "fingerprint": "9b2909a34536e1a6b582d046552e627431ace946c0ecff0c6cff08ff38d50860",
+          "core": "c1",
+          "interpretation": "一人ずつから受け取り数をそろえる",
+          "gloss": "集める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1c/1",
+          "fingerprint": "69acb526a04c56f1595deec666524a1d81e867d30c981c0b502b58e994c226d9",
+          "core": "c1",
+          "interpretation": "表面に少しずつたまる",
+          "gloss": "ほこりが積もる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "6f1fc57b10caf0c5d09ff935af37d4aeac1e633c7b681ad72c8c977d9bca3ae1",
+          "core": "c1",
+          "interpretation": "断片的な情報から結論を得る",
+          "gloss": "察する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3/1",
+          "fingerprint": "fd15b7b58dde6a3c9c33eafe12017c9c3c5d3c075e854048126fd0e7964acec5",
+          "core": "c1",
+          "interpretation": "散らばった考えを一つにまとめる",
+          "gloss": "整理する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/4/1",
+          "fingerprint": "59c42594407507305d11d62943e36904802f01f94fe465d667018173c89dea22",
+          "core": "c1",
+          "interpretation": "支払う人の所から金を受け取る",
+          "gloss": "集金する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/5/1",
+          "fingerprint": "020b75a1dbddf1b207baa280867024bcf622b9ffed6dcb02a448b69cde28833b",
+          "core": "c1",
+          "interpretation": "待っている人を引き取りに行く",
+          "gloss": "迎えに行く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1/1",
+          "fingerprint": "c614c28e0982eef945689e405c984ecd388bf435d8fcf6979fefd624f2c84ae8",
+          "core": "c1",
+          "interpretation": "周囲から一か所に流れ込む",
+          "gloss": "たまる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/2a/1",
+          "fingerprint": "ac6d8cec4d8f298f9026e188b35980956c82a40acea9b240db30f64549176497",
+          "core": "c1",
+          "interpretation": "同種の物を少しずつ手元に集める",
+          "gloss": "収集する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/2b/1",
+          "fingerprint": "1b8c86a2d5c0a9221f6812db5647d97027f8f8e2007a38023a6cd7d7e4b921a5",
+          "core": "c1",
+          "interpretation": "届けた品の代金を回収する",
+          "gloss": "代金を受け取る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb or adjective/—/1",
+          "fingerprint": "99c7fd3459345b0442ab2ca66a952ff8bf87c8cccda929485275343e39a57a09",
+          "core": "c1",
+          "interpretation": "受け手から料金を徴収する形で",
+          "gloss": "料金着払いで",
+          "status": "verified"
+        },
+        {
+          "key": "extra/collect oneself",
+          "fingerprint": "8ad138492450c69c7a6585b0d2479279347178b32f9097ac851e748ce863222e",
+          "core": "c1",
+          "interpretation": "乱れた心をまとめ直す",
+          "gloss": "気持ちを落ち着ける",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:167",
+      "headword": "gather",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/gather",
+        "https://www.merriam-webster.com/dictionary/gather"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "寄り集まってまとまる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 gadrian",
+                "meaning": "集める・一つにする"
+              }
+            ],
+            "meaning": "別々のものを寄せ合わせる"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "50f7298f01cfe993a483d0908dacc2fae4b27cd27f9be20601f6b153056627fb",
+          "core": "c1",
+          "interpretation": "別々の物を一つの形に並べる",
+          "gloss": "寄せ集める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "db710f1ee9ee1dc561650140f530fc18401ef104c34c9e7ea467c826a894e70b",
+          "core": "c1",
+          "interpretation": "実ったものを取り集める",
+          "gloss": "収穫する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "02b184a908a80b9d449918b9f9ef77dcda29128ea6fa9b04829ed2e16bd68842",
+          "core": "c1",
+          "interpretation": "複数の人から話を聞き集める",
+          "gloss": "収集する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2c/1",
+          "fingerprint": "83cf5c3a048a4d03ae18ae99dc81229c3d5a0a5ecb5ba73c5b13e1bdb450deaa",
+          "core": "c1",
+          "interpretation": "腕の中に引き寄せて包む",
+          "gloss": "抱き寄せる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "1843f0eca096e5c9915f6823f1fc7c4adce52a085148b16b23d6da70dfb8fa33",
+          "core": "c1",
+          "interpretation": "人の関心を引き一か所に集める",
+          "gloss": "人だかりを作る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4/1",
+          "fingerprint": "958b64ccd6840c7ada2a358a3df5d57f8ea216ed0a9e841c03fa51194f92b30c",
+          "core": "c1",
+          "interpretation": "各所から少しずつ持ち帰る",
+          "gloss": "集める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5a/1",
+          "fingerprint": "3e2e4859e136c99b669c1f46e6f86fcefd1d64655106f26a8236664c1cc607ae",
+          "core": "c1",
+          "interpretation": "心の中にある力をかき集める",
+          "gloss": "勇気を振り絞る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5b/1",
+          "fingerprint": "5e4ca81ea734b8951c0c2d1e1cc7bd5e8d3e7cb1930c2a383e6c4dc709691d59",
+          "core": "c1",
+          "interpretation": "動く勢いを次第に増す",
+          "gloss": "速度を増す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5c/1",
+          "fingerprint": "fac457e0c5af9f415224ae8c1f5dd89e4db5a2efc879089e199ac8d168ea0e52",
+          "core": "c1",
+          "interpretation": "飛び出す前に体を小さくまとめる",
+          "gloss": "身を縮める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5d/1",
+          "fingerprint": "593d1248ff638c399dd260207e21921f41420d5d769e19a2452006b3a001f9f0",
+          "core": "c1",
+          "interpretation": "頭に浮かぶことを一つに整理する",
+          "gloss": "考えをまとめる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6/1",
+          "fingerprint": "5b44ca057f38e292ce34105f1c532d5841b21e918a3c167744de801cf53d6c2e",
+          "core": "c1",
+          "interpretation": "得た情報を合わせて結論を出す",
+          "gloss": "〜らしいと察する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/7a/1",
+          "fingerprint": "3765adeab0b0a419b28a1b1324c42affa88905ebd1b7c6558e9679fc33201a11",
+          "core": "c1",
+          "interpretation": "布を寄せて細かなひだを作る",
+          "gloss": "ギャザーを寄せる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/7b/1",
+          "fingerprint": "2610b2a0cf855d10f90ca76fa47767b1bee95037c636f9c8b9438da0f15afd3f",
+          "core": "c1",
+          "interpretation": "衣服の両端を体の前に寄せる",
+          "gloss": "かき合わせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/7c/1",
+          "fingerprint": "faf68d5c4db4294d71538a8df1c18185264f3ec469524e7e66a089c0fa5dc56b",
+          "core": "c1",
+          "interpretation": "ばらばらの物を一つに重ねる",
+          "gloss": "ひとまとめにする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/7e/1",
+          "fingerprint": "1cbc02c7d3dacb2b042bbd191b38c3602646f8656937a95dddb45facd5268c66",
+          "core": "c1",
+          "interpretation": "広がったものを手元に引き寄せる",
+          "gloss": "たぐり寄せる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1a/1",
+          "fingerprint": "6ed2b40e9065343356e68cadf727343617dd0ec183488441ce41f63c4533fb39",
+          "core": "c1",
+          "interpretation": "別々の人が同じ場所に来る",
+          "gloss": "集まる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1b/1",
+          "fingerprint": "123867a34fe47d6817fd672e8dada1c1305a0172b8d85fc7aaa705e85cd8f5b5",
+          "core": "c1",
+          "interpretation": "中心の人の周りに集まる",
+          "gloss": "取り囲むように集まる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2b/1",
+          "fingerprint": "646b495127b7f76b441e5a598f54fa3d8cd5496f2b595f40d7171339d80d708b",
+          "core": "c1",
+          "interpretation": "暗さが積み重なるように増す",
+          "gloss": "濃くなる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1a/1",
+          "fingerprint": "b67cf9c253dcd6f4d82280fd5782a89f8669af7e6d7c77845a4dc8e86c202870",
+          "core": "c1",
+          "interpretation": "布を細かく寄せてできる折り目",
+          "gloss": "ひだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "10fef1f175206183e18f53c2ea84cc03f27743870433d8401bc6c600cad844fb",
+          "core": "c1",
+          "interpretation": "散らばった家畜を一群にする作業",
+          "gloss": "牛の追い集め",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as far as I can gather",
+          "fingerprint": "8c633bd59e01f92305451624c36d32ebec35edb3cd0cd822e624d0d608d2bf17",
+          "core": "c1",
+          "interpretation": "手掛かりを合わせて言える限りでは",
+          "gloss": "分かる範囲では",
+          "status": "verified"
+        },
+        {
+          "key": "extra/gather momentum",
+          "fingerprint": "5554d1907078b92559c25c48bb7cabd4e1a4fb0a0a62eda9f2beaabf62cc8581",
+          "core": "c1",
+          "interpretation": "力が積み重なって動きが増す",
+          "gloss": "勢いがつく",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:168",
+      "headword": "history",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/history",
+        "https://www.merriam-webster.com/dictionary/history"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "過去の出来事をたどる",
+          "origin": {
+            "parts": [
+              {
+                "form": "ギリシャ語 historia",
+                "meaning": "調べて知ること・その記録"
+              }
+            ],
+            "meaning": "調べて分かったことの記録"
+          },
+          "bridge": "過去の記録から時代の歩みへ。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "58580bc69277c2d3fd3076d853345097ea0eb62ed25a2d65258d4d884eb1d560",
+          "core": "c1",
+          "interpretation": "そこに至った出来事のつながり",
+          "gloss": "いきさつ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "433326327a8d837c726ea0c3f6d91fa719f7d46622b2cfde18e5fc8b61884121",
+          "core": "c1",
+          "interpretation": "組織が年を追って変わった道筋",
+          "gloss": "沿革",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "7d8640f629a461bbadccd5b756440c7994b81e2ec8879017a1acbcc9ebae0635",
+          "core": "c1",
+          "interpretation": "過去の歩みをたどって書いた本",
+          "gloss": "歴史書",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2c/1",
+          "fingerprint": "3657abbd67c8152b01d1d5a52d0e67fdf389bbac10830efb2a03470bedad4d70",
+          "core": "c1",
+          "interpretation": "これまでに経験した病気の記録",
+          "gloss": "病歴",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2d/1",
+          "fingerprint": "c4d0b9fa7b6db83f1a3db05dbbc29d1634e8f2159ca3e75c4ec05e15005822b7",
+          "core": "c1",
+          "interpretation": "過去に同じことが起きてきた経緯",
+          "gloss": "繰り返してきた過去",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "e64c1b5d19e772ec5503f7a72727db9cbee9d41af2962f1a62491015700926ec",
+          "core": "c1",
+          "interpretation": "過去を資料から探る学問",
+          "gloss": "歴史学",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4a/1",
+          "fingerprint": "90d787f2f68ad13f735bd9fb1b84d20506c4a036de2ec489b65cd8533a9bd4d6",
+          "core": "c1",
+          "interpretation": "出来事が連なって社会が進む方向",
+          "gloss": "歴史の流れ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4b/1",
+          "fingerprint": "e0cc50e738690a8798eaf9c978468c80baa40a0a43f0a6cd11eeed41e2118381",
+          "core": "c1",
+          "interpretation": "既に起きてしまった出来事",
+          "gloss": "過去の事実",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4c/1",
+          "fingerprint": "f3b205f69970170460c8144a8c442dc19684d77183fc653a3336a8a073a68e26",
+          "core": "c1",
+          "interpretation": "今はもう存在しないもの",
+          "gloss": "過去のもの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4d/1",
+          "fingerprint": "73ef861b471c10152457f848bea59dd4d04e006bf5caf4af35d090741fdea9e1",
+          "core": "c1",
+          "interpretation": "過去に行った作業の記録",
+          "gloss": "整備履歴",
+          "status": "verified"
+        },
+        {
+          "key": "extra/make history",
+          "fingerprint": "934f73305e89550c45d35e302a3d69dc63146f72cefe8b21e5f6902df41ea45e",
+          "core": "c1",
+          "interpretation": "後世が振り返る出来事を作る",
+          "gloss": "歴史に残る快挙を成し遂げる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/go down in history",
+          "fingerprint": "8b632fbc1484d3b92431d3a3be4e1aa701d71712d25f3f0dda264cbb655b0021",
+          "core": "c1",
+          "interpretation": "後の時代まで語り継がれる",
+          "gloss": "歴史に刻まれる",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:169",
+      "headword": "subject",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/subject",
+        "https://www.merriam-webster.com/dictionary/subject"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "力の及ぶ下に置かれる",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 sub-",
+                "meaning": "下に"
+              },
+              {
+                "form": "iacere",
+                "meaning": "投げる"
+              }
+            ],
+            "meaning": "下に置く",
+            "detail": "下に置く（subicere、過去分詞 subiectus）"
+          },
+          "bridge": "支配や規則の力が及ぶ。"
+        },
+        {
+          "id": "c2",
+          "image": "取り上げて考えるもの",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 subiectum",
+                "meaning": "下に置かれたもの・命題の土台"
+              }
+            ],
+            "meaning": "判断のよりどころ"
+          },
+          "bridge": "話や調査の中心に据える。"
+        },
+        {
+          "id": "c3",
+          "image": "認識や叙述の土台",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 subiectum",
+                "meaning": "基礎・命題の主語"
+              }
+            ],
+            "meaning": "判断の土台"
+          },
+          "bridge": "認識する側や述語のよりどころ。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "e350185e582b9954cba354272d92c783dd9ed6120ad1e8dec8d1fafc079e8ded",
+          "core": "c1",
+          "interpretation": "領主の支配が及ぶ人々",
+          "gloss": "領民",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b(1)/1",
+          "fingerprint": "678d28c509231858ec959d5d99f1eafee4d9f3cac2664caf51830e6fb9f83350",
+          "core": "c1",
+          "interpretation": "君主の統治を受ける人々",
+          "gloss": "臣民",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b(2)/1",
+          "fingerprint": "0f336e457bf3c0ef008f45f4d95d60835e6f749de2f01960f4d012ffff69f669",
+          "core": "c1",
+          "interpretation": "英国の君主に帰属する人々",
+          "gloss": "英国臣民",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2c/1",
+          "fingerprint": "939f5cc292221aee42b626af89b840235e8064251470d4891a3ca384ef8c176b",
+          "core": "c3",
+          "interpretation": "物事を認識する側の存在",
+          "gloss": "主体",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "1bd8ff8396940857a0406f12a4d85b7ef04b3d4a4f38051e70aeb827bede7434",
+          "core": "c2",
+          "interpretation": "授業で取り上げる学問の分野",
+          "gloss": "教科",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/1",
+          "fingerprint": "2a57a9b045ab6243db4f58c4de6654108360b2cf8ba43f4d05c673d05da55515",
+          "core": "c2",
+          "interpretation": "喜びを向ける出来事",
+          "gloss": "祝うべきこと",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3c(1)/1",
+          "fingerprint": "35b6903f70170706e44c67baa48542b106a73794004e8c1129b67e5fa964bfa3",
+          "core": "c2",
+          "interpretation": "調べる中心に据えられた人",
+          "gloss": "調査対象",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3c(2)/1",
+          "fingerprint": "35c02fbd849d98c8157ab9902924efd67acecd9db76bb914e3b4a1fca77235c5",
+          "core": "c2",
+          "interpretation": "実験で反応を調べられる人",
+          "gloss": "被験者",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3d(1)/1",
+          "fingerprint": "06f64804286f4fe80ffc7dd272ff7944b8b7710aca04fb33af70f00207110d8d",
+          "core": "c2",
+          "interpretation": "会話の中心に据える事柄",
+          "gloss": "話題",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3d(2)/1",
+          "fingerprint": "741bf025d1144c6d21cddeaa2c72934af286458b34cba19ff5d47808672e1d66",
+          "core": "c2",
+          "interpretation": "作品で描こうと選んだもの",
+          "gloss": "題材",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3e(2)/1",
+          "fingerprint": "505c30a46a60076f4e50c31ca2767aab0cf1fb05ecd46d7142e81829905b4cb8",
+          "core": "c3",
+          "interpretation": "述語が何かを述べる相手",
+          "gloss": "主語",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3f/1",
+          "fingerprint": "f51298b028f69bee638671655884459d07659d8bdf13e9aea6f74532b7158565",
+          "core": "c2",
+          "interpretation": "楽曲の展開の中心になる旋律",
+          "gloss": "主題",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1/1",
+          "fingerprint": "95e1b499cf83ef617a127bc09ee96d01cb87b6fa01b12177736e5b8afd9cb6be",
+          "core": "c1",
+          "interpretation": "他の勢力の統治を受ける",
+          "gloss": "支配下の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/2a/1",
+          "fingerprint": "cad5849ddc93eb6140d83a8911a01a2deca6d1cf3ec58bec4ec7418411cb64e5",
+          "core": "c1",
+          "interpretation": "規則が及び検査され得る",
+          "gloss": "検査の対象となる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/2b/1",
+          "fingerprint": "b003709509da8ec5129e305be0b91602336c556d549caa5d4f5bdb1757cb5947",
+          "core": "c1",
+          "interpretation": "自然の力が及びやすい",
+          "gloss": "見舞われやすい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/3/1",
+          "fingerprint": "b713515b1147fa2581732e37dfba4d6e5b52d4896bd253e5a15251df03ed070c",
+          "core": "c1",
+          "interpretation": "実行できるかが許可に左右される",
+          "gloss": "承認が条件となる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/1a/1",
+          "fingerprint": "de9213027bab04d0311dfe3fffdacf80edfe09c7d5ec22a0c79974e453cc722e",
+          "core": "c1",
+          "interpretation": "自分の支配下に置く",
+          "gloss": "服従させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/1b/1",
+          "fingerprint": "9981bbfee23416edb83eb1ee159ef533dce3cfdf410241796f42aad3cad09d61",
+          "core": "c1",
+          "interpretation": "自分を規律が及ぶ下に置く",
+          "gloss": "自らに課す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/2/1",
+          "fingerprint": "24d9c600e2f8f3daf4c3ed357346d6f9f39d97131c3a1ebbac78adeb4c61db36",
+          "core": "c1",
+          "interpretation": "罰則が適用され得る状態にする",
+          "gloss": "罰金を科される立場に置く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/vt/3/1",
+          "fingerprint": "df974c56f762ceddfac65fe4d0553047ac5821c84e351e42c922149e9382e2f3",
+          "core": "c1",
+          "interpretation": "外からの力が及ぶ状態に置く",
+          "gloss": "さらす",
+          "status": "verified"
+        },
+        {
+          "key": "extra/subject to change",
+          "fingerprint": "dd6f0e7cb7922103c6131b75e56cc36834733a4cd0482dcba1cfd54e3b0ffee8",
+          "core": "c1",
+          "interpretation": "後から変えられる可能性がある",
+          "gloss": "変更されることがある",
+          "status": "verified"
+        },
+        {
+          "key": "extra/on the subject of",
+          "fingerprint": "840f892f9ebe1d4b438bc3b6d807643ea04a7c8faa2e4f42eca157225e1d1530",
+          "core": "c2",
+          "interpretation": "話の中心にその事柄を据えて",
+          "gloss": "〜をテーマに",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:170",
+      "headword": "education",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/education",
+        "https://www.merriam-webster.com/dictionary/education"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "学びを通して人を育てる",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 educare",
+                "meaning": "育てる・訓練する"
+              },
+              {
+                "form": "-tio",
+                "meaning": "行為を表す名詞語尾"
+              }
+            ],
+            "meaning": "養育・訓練",
+            "detail": "養育・訓練（educatio）"
+          },
+          "bridge": "育てる過程から育った力へ。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "eedba4fa724605efaedb6b5125d8805ad1e7811d212d22d8b0c71a283e7aa8da",
+          "core": "c1",
+          "interpretation": "人が学び育つ機会",
+          "gloss": "教育",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1a.also/1",
+          "fingerprint": "c66e24d2edf441f6da383ba3542f5e043f199607f37b167a3f8bf25b84e57c39",
+          "core": "c1",
+          "interpretation": "学びの土台を育てる最初の段階",
+          "gloss": "初等教育",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "5c95bcc0d5b66e2ac297c2f237f4397027d8f3cbbda56dfcce92ae913e700155",
+          "core": "c1",
+          "interpretation": "育てられた結果として身につく力",
+          "gloss": "教育を受けて身につけた力",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "b18ef4b325d0d5d9fa26f700b7760fb9b57360a89b519e60fe13d11196149f5a",
+          "core": "c1",
+          "interpretation": "人の育て方を研究する学問",
+          "gloss": "教育学",
+          "status": "verified"
+        },
+        {
+          "key": "extra/an education in",
+          "fingerprint": "a87a0df05b74ca1b42b771a4ea69e3788973fbd569cb9a973ff159e18a23c9bc",
+          "core": "c1",
+          "interpretation": "経験を通じて力が育つ機会",
+          "gloss": "よい勉強",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

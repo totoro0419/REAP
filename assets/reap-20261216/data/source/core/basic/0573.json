@@ -1,0 +1,776 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:573",
+      "headword": "style",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/style",
+        "https://www.merriam-webster.com/dictionary/style"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "特徴の出るやり方",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 stilus",
+                "meaning": "筆記用の尖筆・書き方"
+              }
+            ],
+            "meaning": "筆記用の尖筆・書き方"
+          },
+          "bridge": "書く道具から筆づかい、さらに表現や行動の仕方へ。"
+        },
+        {
+          "id": "c2",
+          "image": "細長くとがった物",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 stilus",
+                "meaning": "杭・尖筆"
+              }
+            ],
+            "meaning": "杭・尖筆"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "a80ee433ee9bfeb5f6a208ce7c521765874282622e59bff67e6f8a0e955276f1",
+          "core": "c1",
+          "interpretation": "人によって異なる動作の仕方",
+          "gloss": "呼吸法",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "79b0da558b267e36870dc22f92eb1a0735a4fcb78fadc6b9c991cf86732d5f23",
+          "core": "c1",
+          "interpretation": "文章に表れる書き手らしさ",
+          "gloss": "文体",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c/1",
+          "fingerprint": "b486ef06002140fbcb5bbe5d8b734af6756f9e488458774ab3015d3028996148",
+          "core": "c1",
+          "interpretation": "本人らしい振る舞いの型",
+          "gloss": "やり方",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c.also/1",
+          "fingerprint": "b00ebc9f3ba172c4d30c12794dcbd6fd42559acb81c157d313463fc89a0c82e5",
+          "core": "c1",
+          "interpretation": "暮らしぶりに華やかさがある",
+          "gloss": "優雅に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "475404b828f0a0730502ec610ecffefa6194c19dcb03d0562a465a51accbbb61",
+          "core": "c1",
+          "interpretation": "同じ時代の建物に共通する造り",
+          "gloss": "様式",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3a/1",
+          "fingerprint": "76a3435c0ba02a9482bc7911810f9e0459fbcd89f253de53aab8df162be12928",
+          "core": "c1",
+          "interpretation": "今好まれる装いに合っている",
+          "gloss": "流行している",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3b/1",
+          "fingerprint": "65a6f5e47c04e0136c47b6e42ad3e9fffa40a95bd301245f7c7417057732dbb1",
+          "core": "c1",
+          "interpretation": "身のこなしに独自の魅力がある",
+          "gloss": "洗練されたセンス",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3c/1",
+          "fingerprint": "316b27dd48042f1adbf8efcce144fcbb5ca15236a8319d956920e8e6bfdafe4f",
+          "core": "c1",
+          "interpretation": "振る舞いに品格が表れる",
+          "gloss": "潔く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "eac93c9b76479bbb429505442bfcef5f22c1bf7c24aa281a8d7ce05a6d669eb5",
+          "core": "c1",
+          "interpretation": "出版元がそろえる文章の書き方",
+          "gloss": "表記規則",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5a/1",
+          "fingerprint": "db819a53a7474cda5e9cf3293cdb67f329060dc5c72e8cb45b07e05faa4e5d35",
+          "core": "c2",
+          "interpretation": "板に文字を刻む細い道具",
+          "gloss": "尖筆",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5c/1",
+          "fingerprint": "479f3cf06c1c1e1d022a5df087b971443aca3c077ea4c8f7db7f6c7043f04c3d",
+          "core": "c2",
+          "interpretation": "雌しべの柱のように細い部分",
+          "gloss": "花柱",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6/1",
+          "fingerprint": "537f2b0775f646ef72ce2c6a4d3d5ad374bf7e55478ebb54693bf52e9ce6a454",
+          "core": "c1",
+          "interpretation": "身分に合わせた呼び方",
+          "gloss": "敬称",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1a/1",
+          "fingerprint": "f98bc411aa761fc81d73ef019e436d08a9aebfbf3671e5b55f5391800c8d29de",
+          "core": "c1",
+          "interpretation": "髪に意図した形をつける",
+          "gloss": "髪を整える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1b/1",
+          "fingerprint": "172eb75866a85fc2473ef26a26d499b4fe598390d0941a1a29b93ee44412e0e3",
+          "core": "c1",
+          "interpretation": "見本の特徴を取り入れて作る",
+          "gloss": "デザインする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1c/1",
+          "fingerprint": "f0fb211d14f9179373999f4fde2617db2a99da2854bddb42c9fd095f783d6068",
+          "core": "c1",
+          "interpretation": "服を合わせ全体の見た目を整える",
+          "gloss": "組み合わせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1c.also/1",
+          "fingerprint": "71fe6a1a61936239bb8c93f39ccc227959abecaf96fabae56729fc5f8dfa40cb",
+          "core": "c1",
+          "interpretation": "人の衣装や髪形をまとめて整える",
+          "gloss": "装いを整える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1d/1",
+          "fingerprint": "7cd497b6171721f6782538ae758b7a90cb5e99c4dba413f787521befd71f85a0",
+          "core": "c1",
+          "interpretation": "特定の時代らしく内装をそろえる",
+          "gloss": "〜風に仕上げる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "54b6876cfd42c1717de85454e1cb2ae45a7142f4dd94d344ed506fbcaa2c7408",
+          "core": "c1",
+          "interpretation": "自分に特定の呼び名を与える",
+          "gloss": "自称する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective combining form or adverb combining form/—/1",
+          "fingerprint": "bb762e507b012b2d6aad11aaf4510753652a30791e52ac29d3316624f657215e",
+          "core": "c1",
+          "interpretation": "家族で囲むような食事の出し方",
+          "gloss": "大皿で取り分ける",
+          "status": "verified"
+        },
+        {
+          "key": "extra/go out of style",
+          "fingerprint": "72c5bc8f787059f4ec354477e0b18c4c6bcf48c663bd3826d6225d85faa639ba",
+          "core": "c1",
+          "interpretation": "時代の好みから外れない",
+          "gloss": "流行遅れにならない",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:574",
+      "headword": "cold",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/cold",
+        "https://www.merriam-webster.com/dictionary/cold"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "温かさがない",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 ceald",
+                "meaning": "温度の低い"
+              }
+            ],
+            "meaning": "温度の低い"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "かぜの症状",
+          "origin": {
+            "parts": [
+              {
+                "form": "cold",
+                "meaning": "寒さ"
+              }
+            ],
+            "meaning": "寒さ"
+          },
+          "bridge": "寒さにさらされた時の症状に似ることから。"
+        },
+        {
+          "id": "c3",
+          "image": "余地を残さず",
+          "origin": {
+            "parts": [
+              {
+                "form": "cold",
+                "meaning": "完全に・突然に"
+              }
+            ],
+            "meaning": "完全に・突然に"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1a/1",
+          "fingerprint": "412e3907103b2348aef6de7b6f673ae9a748f4d1bdc605fb00141513070750c2",
+          "core": "c1",
+          "interpretation": "空気の温度が低く体が冷える",
+          "gloss": "寒い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1b/1",
+          "fingerprint": "cbb73648ebdb8ec9dfcad6441263ab9c64f3b552e3a21066f514a3eee3f92ae9",
+          "core": "c1",
+          "interpretation": "飲み物から温かさが抜ける",
+          "gloss": "冷める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1c(1)/1",
+          "fingerprint": "81b21e878dc4939d6cc0602cb01fc3356558176b0c478f502826713307469667",
+          "core": "c1",
+          "interpretation": "調理後に温め直さない状態の",
+          "gloss": "冷たい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1c(2)/1",
+          "fingerprint": "e80ea076b8a8ff7d4ea98521b1914f07c252ce100f4b891e0237546cf36f8a09",
+          "core": "c1",
+          "interpretation": "冷やしてさっぱり飲める",
+          "gloss": "冷えた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/1c(3)/1",
+          "fingerprint": "db1261b2eb4ecc8ec9fedc24bfb1c3f83e9a9172591cae1efe6b841f504ca9c1",
+          "core": "c1",
+          "interpretation": "熱を加えずに加工する",
+          "gloss": "冷間の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a/1",
+          "fingerprint": "7534317228eedb2de27229a048b2598b1c3371599a0f037130a8fd6cd4207693",
+          "core": "c1",
+          "interpretation": "視線に親しみが感じられない",
+          "gloss": "冷ややかな",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a.also/1",
+          "fingerprint": "a2340ff1b34ecf0645fc1a67de8fee91493caeaec882ef8a30a5f635b0c7e065",
+          "core": "c1",
+          "interpretation": "心に熱が生じない",
+          "gloss": "感動させない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2b/1",
+          "fingerprint": "2b875123da6887b3b5f5007d59584cbdc561f643dd281d6d95ec8852f09133a3",
+          "core": "c1",
+          "interpretation": "感情の熱を交えず分析する",
+          "gloss": "冷静な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2b.also/1",
+          "fingerprint": "89f14c54e32b5fbae7e43c5f22fee027d0b0ac18d8d019ef0f771b2aa2e562d9",
+          "core": "c1",
+          "interpretation": "情けを差し挟めない現実の",
+          "gloss": "厳然たる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2c/1",
+          "fingerprint": "c6834bdd922461248240e66625988ecb620dc53ab82f0707004a1f96fec8a570",
+          "core": "c3",
+          "interpretation": "迷う所がないほど覚え込む",
+          "gloss": "完璧に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3a/1",
+          "fingerprint": "9c3484f224de33b446b69f749c82a5e6ec4f02f13d2e6c788f1a5677463f8f83",
+          "core": "c1",
+          "interpretation": "ぬくもりを感じさせない光の",
+          "gloss": "冷たい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/3b/1",
+          "fingerprint": "4ea8155d31d4c76047621af8aba8232659d5e4b7dd56fc50747aa90688f7c82d",
+          "core": "c1",
+          "interpretation": "見る人に涼しさを感じさせる",
+          "gloss": "寒色系の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4a/1",
+          "fingerprint": "16aaf4508790b5cfbe107444ea24bde8110a279f86f4dc736a322afc4bcc5638",
+          "core": "c1",
+          "interpretation": "触れた肌に熱が伝わらない",
+          "gloss": "冷たい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4a.especially/1",
+          "fingerprint": "43aac630d2a4c61ccb54640c60ede40e5635790bab81de61d6d99a58ee81603b",
+          "core": "c1",
+          "interpretation": "命を失って体温が下がる",
+          "gloss": "冷たくなった",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/4b/1",
+          "fingerprint": "8b67869823d96fc9df1b2fc0e0c8ea73c9a95c6905236c32151ea95d0a3b5e52",
+          "core": "c3",
+          "interpretation": "反応できないほど意識が途絶える",
+          "gloss": "完全に気絶して",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5a/1",
+          "fingerprint": "5b4669de176511a70886186b555d9c16f975310fac5849105c5984d4e24a2470",
+          "core": "c1",
+          "interpretation": "時間がたち手がかりの鮮度が失われる",
+          "gloss": "途絶えた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5b/1",
+          "fingerprint": "023bbff381876f0798ea91ad0f376a2e37ab24239dbc77bce08f609fa93cebc5",
+          "core": "c1",
+          "interpretation": "正解から遠ざかるのを低温にたとえる",
+          "gloss": "遠ざかっている",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5c/1",
+          "fingerprint": "f8bbd6841d9a5507ba5d9494cdb6daae6bdefad55f6e30b0094717b03046fbe2",
+          "core": "c1",
+          "interpretation": "勢いが冷めて得点できなくなる",
+          "gloss": "不調になる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/5d/1",
+          "fingerprint": "e6b253702298c01f901029e4c91345759a16581befd8a3e765e85a6e63ef23e6",
+          "core": "c1",
+          "interpretation": "運動でまだ温まっていない",
+          "gloss": "冷えた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "d6df5363ab2fb95278780538a699d60c7bbea192a8de445ba5b8f89b3c0b0b22",
+          "core": "c1",
+          "interpretation": "肌で受ける温度の低さ",
+          "gloss": "寒さ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "5c0ee4b572a4cb1bef19e682ff9d0717ba0f8f7f7f49c59e4ae2b1cae88facb3",
+          "core": "c1",
+          "interpretation": "物に影響する低い温度",
+          "gloss": "低温",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2.especially/1",
+          "fingerprint": "3e194744d0be812378f1fe74944e714347872aac67104748e28ca72294a8dac6",
+          "core": "c1",
+          "interpretation": "冬に訪れる冷え込み",
+          "gloss": "寒さ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3/1",
+          "fingerprint": "9bda67af024ccd7e6dc0c4fe67d6ace84d3be7e6a3bf8b7cac408c8eec5b620d",
+          "core": "c2",
+          "interpretation": "鼻や喉に症状の出る病気にかかる",
+          "gloss": "かぜをひく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3/2",
+          "fingerprint": "0e49fd31e7a4893c926e908574eba47c6c8d438bc0b1b9bf0fa910e72d3b4889",
+          "core": "c2",
+          "interpretation": "一般的な鼻や喉の感染症",
+          "gloss": "普通のかぜ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/1/1",
+          "fingerprint": "a58bb223a0f5acdbcdd3174a712f0b2f040fb76e8a921fb6e36c065c13260d81",
+          "core": "c3",
+          "interpretation": "交渉の余地を残さず断る",
+          "gloss": "きっぱりと",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/1.also/1",
+          "fingerprint": "cc1c0f4d93fcd579ce7b2e757624345ee41da0a7b02d2988732769c5078444db",
+          "core": "c3",
+          "interpretation": "動きが一瞬で止まる",
+          "gloss": "ぴたりと",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/2a/1",
+          "fingerprint": "a0eabaa8d0fdc74e241bd1bac25832d4be480ce016efac50d2ccf7ffcaa10b96",
+          "core": "c1",
+          "interpretation": "関係を温める前にいきなり接する",
+          "gloss": "事前の接触なしに",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/2b/1",
+          "fingerprint": "732cfb18ccb9bee8cd7bf43c0b1e2567c9d066935624c2e29fb326fa9dc44eac",
+          "core": "c1",
+          "interpretation": "準備で慣らす前に本番に臨む",
+          "gloss": "初見で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in cold blood",
+          "fingerprint": "d06c5bd2c5a56d95fce1ea1f8542baae2f84107e97022e6ec304eed80928e085",
+          "core": "c1",
+          "interpretation": "感情に駆られず冷酷に行う",
+          "gloss": "冷酷に",
+          "status": "verified"
+        },
+        {
+          "key": "extra/leave someone out in the cold",
+          "fingerprint": "c35ed08a96cbb1138382a1acba4eba0da55532e07ac20f579bd55796093a4326",
+          "core": "c1",
+          "interpretation": "暖かい輪の外に置き去りにする",
+          "gloss": "仲間外れにする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/get cold feet",
+          "fingerprint": "01053322b2b6598d39e60288a22284f783cc2b733e0ac14b4c7ef3c6cacb5fa8",
+          "core": "c1",
+          "interpretation": "直前に勇気がしぼむ慣用句",
+          "gloss": "おじけづく",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:575",
+      "headword": "push",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/push",
+        "https://www.merriam-webster.com/dictionary/push"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "押して動かす",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 pulsāre",
+                "meaning": "打つ・押しやる"
+              }
+            ],
+            "meaning": "打つ・押しやる"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "00fa2f988743bbe72f494d324ad9fc268ca616d912e9f28feedf2a8bf23b9e9d",
+          "core": "c1",
+          "interpretation": "面に力を加え向こうへ動かす",
+          "gloss": "押す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "76801ad05ffe688766ba39393fd796dcfb88b36472f16721e173a134c6136278",
+          "core": "c1",
+          "interpretation": "抵抗に逆らって前へ運ぶ",
+          "gloss": "押し上げる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "1a989f680d1dfaea308f3f3de1ec66f87ad7a347ed24b3921f5f606086e48d20",
+          "core": "c1",
+          "interpretation": "隙間を通して体の一部を突き出す",
+          "gloss": "突き出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "14e4605aa43d2b40558203ad3843468227403f546471e0518c3f8cedcfc60b67",
+          "core": "c1",
+          "interpretation": "外からの要因で値を上に動かす",
+          "gloss": "押し上げる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2c/1",
+          "fingerprint": "6fea152f328ae16765b8c32110610186c549f0acf830eb2a1580443c972796df",
+          "core": "c1",
+          "interpretation": "これまでの限界を先へ広げる",
+          "gloss": "限界に挑む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2d/1",
+          "fingerprint": "5b9c0b0112ab47208a5e403182287f003fbd0314ae806acc04521d494e9842f4",
+          "core": "c1",
+          "interpretation": "狙いより利き手側に球を押し出す",
+          "gloss": "右に打ち出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3a/1",
+          "fingerprint": "e53b4aa95693396ed05ee4f94ec0e169e5ef572c0849de7a3748f19f587a2bb4",
+          "core": "c1",
+          "interpretation": "障害があっても最後まで進める",
+          "gloss": "やり遂げる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3b/1",
+          "fingerprint": "ded251efc3c81bc7f120b5ad78a799ff2a94d6e54d6fba255f276a341e06df15",
+          "core": "c1",
+          "interpretation": "実現に向けて案を前に出す",
+          "gloss": "推進する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3b.especially/1",
+          "fingerprint": "2d8adf785aed54327587d0f7ecebe7583c826d2c6c361485cd370716a363bf81",
+          "core": "c1",
+          "interpretation": "買わせようと繰り返し勧める",
+          "gloss": "強く勧める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3c/1",
+          "fingerprint": "8b1facdc83f443ea47ca9182ee1c5b0dfa674b5bd7701a99762cc5dd0c6630d5",
+          "core": "c1",
+          "interpretation": "違法な薬物を人に売りつける",
+          "gloss": "密売する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4/1",
+          "fingerprint": "dc1a6114438ff41c00bfd31954552bcb7dcdd9b7bb3b4be4ecd7deb09464b178",
+          "core": "c1",
+          "interpretation": "余裕を奪い限界の所まで動かす",
+          "gloss": "追い込む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5/1",
+          "fingerprint": "e5e8e8a140153f02621fdcdf7153fb1b846120777fe16e84b3c0937c3c06e7cb",
+          "core": "c1",
+          "interpretation": "数が大台のすぐ近くに迫る",
+          "gloss": "〜に迫る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "831d25a134c390232c1206374184f311f2f8cbdac0acf5353e1b5c0aca7c2ee8",
+          "core": "c1",
+          "interpretation": "引く人の反対側から力をかける",
+          "gloss": "押す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "6580640b3d8f302f1efba97c3dc4fc8cffe0422d9307642e97a3ef15451bf83f",
+          "core": "c1",
+          "interpretation": "周囲を押しのけて前へ進む",
+          "gloss": "かき分けて進む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3/1",
+          "fingerprint": "6584ae50777de844bf935a290dfddb3c3a560fac4b10aa2f2297a1a173b0df75",
+          "core": "c1",
+          "interpretation": "望む変化を実現するよう強く求める",
+          "gloss": "強く働きかける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1a/1",
+          "fingerprint": "a22b2053fa7c6a2f70124f915bf0ae01220b27d0b1b21d84057f0c7a37885e5f",
+          "core": "c1",
+          "interpretation": "敵を押し返しながら前進する作戦",
+          "gloss": "進攻",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b/1",
+          "fingerprint": "cc079c4769475d49890f3d08c24c0b39026485e9f1cc97a5fee6d4e8b56239fe",
+          "core": "c1",
+          "interpretation": "目標へ最後の力を振り向ける",
+          "gloss": "ひと踏ん張り",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1c/1",
+          "fingerprint": "f546c39a572dba822781071474b63d37c4d87777b9d0fcd963dc631f5bda7897",
+          "core": "c1",
+          "interpretation": "商品を売り込む集中的な活動",
+          "gloss": "販売攻勢",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "d99c0084c1cdc8697c91973b6400c0d0409cc83d3013f963cf38bc5bdfa4f355",
+          "core": "c1",
+          "interpretation": "無理に押し込むほど条件を詰めれば",
+          "gloss": "無理をすれば",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3a/1",
+          "fingerprint": "fce980c2653ea77e035e32fff330ae82e18dd1734ab58ceb4b017090f4cad476",
+          "core": "c1",
+          "interpretation": "一度だけ力をかけて動かす",
+          "gloss": "ひと押し",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3b(1)/1",
+          "fingerprint": "d361b003d6210321140704b95a0f784987da3bc7ee590296af3227fc251187f5",
+          "core": "c1",
+          "interpretation": "流れが絶えず物を動かす力",
+          "gloss": "押す力",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3b(2)/1",
+          "fingerprint": "2c2dc20961ba7481a038aa8e57d271e66ef7a73304178635898afb5d5a0d2c50",
+          "core": "c1",
+          "interpretation": "周囲に合わせる方向へ働く力",
+          "gloss": "圧力",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3c/1",
+          "fingerprint": "3d4faffb7250bd9a8e6e36fd246016e00a164972a8d6ecb70152e10c49b7e0b2",
+          "core": "c1",
+          "interpretation": "自分から物事を前へ進める力",
+          "gloss": "行動力",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4a/1",
+          "fingerprint": "856b6171e93cfe7827a99de5eecfc1727e144b8ab63247b24a048269ac76628f",
+          "core": "c1",
+          "interpretation": "外から力を貸して前進させる",
+          "gloss": "後押し",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4b/1",
+          "fingerprint": "8d541445946a5f87cb3cc99b47af1962d7119314bac442d78b13631009b5f50d",
+          "core": "c1",
+          "interpretation": "行動を続ける力を与えるきっかけ",
+          "gloss": "励み",
+          "status": "verified"
+        },
+        {
+          "key": "extra/push back against",
+          "fingerprint": "be9f185c5271795b1fcfcde3cbbb480a4f90cbabd893c4b53c961d243baa7b55",
+          "core": "c1",
+          "interpretation": "押しつけられた案を押し返す",
+          "gloss": "反発する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/push back",
+          "fingerprint": "6147866530d63c29b864743ef4527a005d4fd316e0fd05c2efa54ebbf96c4f94",
+          "core": "c1",
+          "interpretation": "予定を時間軸の後ろにずらす",
+          "gloss": "遅らせる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/push someone to do",
+          "fingerprint": "52a8018af510539e976ad7564371048576006fa7ff11a1da2512e49cbf41cf92",
+          "core": "c1",
+          "interpretation": "気持ちを動かして決断に至らせる",
+          "gloss": "決断を促す",
+          "status": "verified"
+        },
+        {
+          "key": "extra/push your luck",
+          "fingerprint": "69a041075ec721eded396e267b1522c16c90925cae3649949a11733cc8f31f48",
+          "core": "c1",
+          "interpretation": "幸運が続くと見込んで限界を試す",
+          "gloss": "調子に乗る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/when push comes to shove",
+          "fingerprint": "b28dc9f6675c6133453c7cd2aa19c978cf1676f9778fd2f84841371f631c16af",
+          "core": "c1",
+          "interpretation": "もう引けず決断を迫られる場面で",
+          "gloss": "いざとなれば",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

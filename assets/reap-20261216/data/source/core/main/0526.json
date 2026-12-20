@@ -1,0 +1,591 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:526",
+      "headword": "hire",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/hire",
+        "https://www.merriam-webster.com/dictionary/hire"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "お金を払って雇う・借りる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 hyrian",
+                "meaning": "賃金を払って雇う"
+              }
+            ],
+            "meaning": "報酬を払って働いてもらう"
+          },
+          "bridge": "対価を払って働きや使用権を得る。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "72fc1b807e795462d713bba0397db7e2e498f337c219377d9f281482b6420865",
+          "core": "c1",
+          "interpretation": "一日使う権利に払う額",
+          "gloss": "一日の貸し賃",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "8932ec7afcfc91d90d48b13771a9e069cc3d22093dd07d7b8a529cfd261a8d24",
+          "core": "c1",
+          "interpretation": "労働と引き換えに受け取る金",
+          "gloss": "賃金",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "fa33c9394542cef82af50dfdd8cabe229b615267b21060bfbf291c981ef9131e",
+          "core": "c1",
+          "interpretation": "報酬を払って人を迎えること",
+          "gloss": "採用",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "38e256367de2145d104ca93ad489a958585019329d96aa38822370816e233d64",
+          "core": "c1",
+          "interpretation": "働いて報酬を得る関係の始まり",
+          "gloss": "雇用",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "9cf89a1cbbf897b243374ea1b548bd63c66649b719564bc69c8f647fe07fb094",
+          "core": "c1",
+          "interpretation": "料金を払って一時的に使う仕組み",
+          "gloss": "自転車の貸し出し",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "fa5f56391ef0e67037a63ee5dcf1c6fe2559eb55ce62905d3cb7100dc180e2b4",
+          "core": "c1",
+          "interpretation": "雇い入れた人そのもの",
+          "gloss": "新しく雇った人",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1a/1",
+          "fingerprint": "57be24474d6f18fad7fbb305346c980f6a56a9e9ec3445ba389c7befcd47c3a4",
+          "core": "c1",
+          "interpretation": "報酬を払って専門家に頼む",
+          "gloss": "依頼した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1b/1",
+          "fingerprint": "717d17011a50e8c542695482f5a6a45018d4c4cf36b9759b4ed3926691415b88",
+          "core": "c1",
+          "interpretation": "一定期間の使用に料金を払う",
+          "gloss": "借りた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "1f2400e15aab54b11f40924a8797e2f59dbad3c4984453d664d8ec2b10a96255",
+          "core": "c1",
+          "interpretation": "outで料金を取って人に使わせる",
+          "gloss": "貸し出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3/1",
+          "fingerprint": "a398dbc1fece77d92c3d6e1536abfd1b4e739821218ee52e81d27d40602c479e",
+          "core": "c1",
+          "interpretation": "人に金を払って仕事を済ませる",
+          "gloss": "人を雇って済ませた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/—/1",
+          "fingerprint": "234a548bc971722463fe827d9bad10ed91ad2a6650e50831ea8e1bc68c83186b",
+          "core": "c1",
+          "interpretation": "自分の労働を報酬と引き換えにする",
+          "gloss": "雇われて働いた",
+          "status": "verified"
+        },
+        {
+          "key": "extra/for hire",
+          "fingerprint": "2243f56586dac3e0cc913e1edf510f3c7aa33e41fb48d1faf327efa6c4b8091d",
+          "core": "c1",
+          "interpretation": "料金を払えば借りられる",
+          "gloss": "貸し出し用の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/hire someone to do",
+          "fingerprint": "7bea9e05269e9f3057cdda1724c1183e6dc59b6699c8db1c71b87b17929f0bc3",
+          "core": "c1",
+          "interpretation": "特定の仕事のために雇い入れる",
+          "gloss": "雇った",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:527",
+      "headword": "employ",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/employ",
+        "https://www.merriam-webster.com/dictionary/employ"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "目的に合わせて働かせる",
+          "origin": {
+            "parts": [
+              {
+                "form": "im-",
+                "meaning": "中へ"
+              },
+              {
+                "form": "plicare",
+                "meaning": "折り込む"
+              }
+            ],
+            "meaning": "中に組み込む"
+          },
+          "bridge": "人や手段を仕事に組み込む。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "5b8f114b0e7a4556a7ef45fc95eaef67d7c64adf66119c97101c7a36f9c91635",
+          "core": "c1",
+          "interpretation": "目的を達する手段に選ぶ",
+          "gloss": "用いた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "ad7cd8b757278035c8680f3de2a492cafa8a575cc66a7509fe72c260b84c987b",
+          "core": "c1",
+          "interpretation": "能力を仕事の中で役立てる",
+          "gloss": "生かす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1c(1)/1",
+          "fingerprint": "6c7d0e7c19b94e3050c09b1eecbecfdb91abe8b4722094cae31d477f776d99db",
+          "core": "c1",
+          "interpretation": "専門家に仕事を任せる",
+          "gloss": "依頼した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1c(2)/1",
+          "fingerprint": "3ba46bbc6674a3ba4a513ccbfa93b19b35a91e4d7686995b3972ab629f16f26e",
+          "core": "c1",
+          "interpretation": "働き手として組織に迎えている",
+          "gloss": "雇用している",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "ceb48b90f960a8979592f42d561db90858ed4cf99a5231da3d93914733aef2ed",
+          "core": "c1",
+          "interpretation": "持てる力を仕事に振り向ける",
+          "gloss": "注いだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1a/1",
+          "fingerprint": "0145f527719e6559c099700ad524c7335173fd10ca2319d030969a13a3b4a4fc",
+          "core": "c1",
+          "interpretation": "物を役立てられる別の目的",
+          "gloss": "使い道",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b/1",
+          "fingerprint": "d08bb8d242b9816046b50c51cef6201e9dd6a157f3d3f43be34c72fae8026a48",
+          "core": "c1",
+          "interpretation": "日々力を注ぐ主な作業",
+          "gloss": "主な仕事",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "90ab0857f04f26067d97cc00aecf08305d561dfd554d61cfd2beada0f60fe3f3",
+          "core": "c1",
+          "interpretation": "特定の雇い主の下で働く状態",
+          "gloss": "雇われていた",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be employed as",
+          "fingerprint": "52ad13f111613fb68ec034e6f4e88f8f8a20ca868095ccfb3c75c98004b19150",
+          "core": "c1",
+          "interpretation": "役目を与えられて働いている",
+          "gloss": "雇われている",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:528",
+      "headword": "resign",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/resign",
+        "https://www.merriam-webster.com/dictionary/resign",
+        "https://www.etymonline.com/word/re-sign"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "自分の手から放す",
+          "origin": {
+            "parts": [
+              {
+                "form": "re-",
+                "meaning": "逆にする意とされる"
+              },
+              {
+                "form": "signare",
+                "meaning": "印を付けて記録する"
+              }
+            ],
+            "meaning": "記録を取り消す・返上する"
+          },
+          "bridge": "役職を手放すか、抵抗する気持ちを手放すか"
+        },
+        {
+          "id": "c2",
+          "image": "もう一度署名する",
+          "origin": {
+            "parts": [
+              {
+                "form": "re-",
+                "meaning": "再び"
+              },
+              {
+                "form": "sign",
+                "meaning": "署名する"
+              }
+            ],
+            "meaning": "改めて署名する"
+          },
+          "bridge": "re-signはハイフン付き。再署名で契約を続ける"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "692db489d6b37fb0bd65c4b79ea4729ae1b19c26a97e8c95f93f55b635ec6af2",
+          "core": "c1",
+          "interpretation": "抵抗を手放して状況を受け入れる",
+          "gloss": "覚悟を決めた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "07ae4b970307f11bed4deab5070888b1352b89fc4501e4931f96074a3ba64787",
+          "core": "c1",
+          "interpretation": "自分の持つ地位を返上する",
+          "gloss": "議席を辞した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "6b0d2986580090f5973b25d1dfc8ed05e9c722cb3dacb532e548c627b6885281",
+          "core": "c1",
+          "interpretation": "asで手放す役職を示す",
+          "gloss": "辞任した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "ac68e5537bb2ce7ef2c6362f64d7570a94bf27d4dcbc9de982776b34fc680e4b",
+          "core": "c1",
+          "interpretation": "変えようとする意志を手放す",
+          "gloss": "諦める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/—/1",
+          "fingerprint": "7305dc46f30f6858a5d13f407cde872c764df47a5584b090e48041686bf8e2e0",
+          "core": "c2",
+          "interpretation": "再び署名して選手をつなぎ留める",
+          "gloss": "再契約した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/—/1",
+          "fingerprint": "d8aa539b51e655c063bf01984a0f0f77b733adbd1055bd22d5e67528b586114f",
+          "core": "c2",
+          "interpretation": "もう一度署名して同じ所に残る",
+          "gloss": "契約を更新する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/resign from",
+          "fingerprint": "fc18d1f861d31d611b8f2e3555792a0baf09d0f41aa59348c357d4c214556815",
+          "core": "c1",
+          "interpretation": "fromで離れる組織を示す",
+          "gloss": "辞めた",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be resigned to",
+          "fingerprint": "5bad70b1fabd86153fdd8197907965d7d8cd233184736cd40ef492dc8fe707a3",
+          "core": "c1",
+          "interpretation": "望みを手放して現実を認める",
+          "gloss": "仕方ないと受け入れていた",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:529",
+      "headword": "qualify",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/qualify",
+        "https://www.merriam-webster.com/dictionary/qualify"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "性質や条件を定める",
+          "origin": {
+            "parts": [
+              {
+                "form": "qualis",
+                "meaning": "どのような"
+              },
+              {
+                "form": "-fy",
+                "meaning": "〜にする"
+              }
+            ],
+            "meaning": "ある性質を与える"
+          },
+          "bridge": "性質を定めれば範囲が絞れ、適否も決まる"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "fef9847b5b65911309ebfbb44a16bee12b752aad8e2449989a701036f0bd8f95",
+          "core": "c1",
+          "interpretation": "発言が当てはまる範囲を絞る",
+          "gloss": "条件を付ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "c047a5754ef8c617f0383efc70b2e238b6cd1861395e19ce9416ce6405e30c17",
+          "core": "c1",
+          "interpretation": "別の評価を添えて厳しさを抑える",
+          "gloss": "和らげた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1c/1",
+          "fingerprint": "a7b94757724f01a3d8c89f845ae7ba3d048ca801ff216e1bd4a89714f5d6becc",
+          "core": "c1",
+          "interpretation": "別の味を足して刺激を抑える",
+          "gloss": "和らげた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1d/1",
+          "fingerprint": "38bf78075aa3cf085ae2a1eb1957efe3f8a640e7cc98931508927a62185fec01",
+          "core": "c1",
+          "interpretation": "別の語の意味や程度を限定する",
+          "gloss": "修飾する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "f004e8cd216822341b568f04a873a49f000cc7fb70eb5e30b1f06c6ca0a9924a",
+          "core": "c1",
+          "interpretation": "どんな性質かを言葉で示す",
+          "gloss": "〜と評する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3a/1",
+          "fingerprint": "9d1555dae3fba8cfd1656f613cf1341c2f05e3974e31268bfd70cd353d2f8d8a",
+          "core": "c1",
+          "interpretation": "必要な条件を満たす人にする",
+          "gloss": "適任にする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3b(1)/1",
+          "fingerprint": "369107f467795d54a799218fe2a67e61a30b08faa1bac173eca9f732e4ac587a",
+          "core": "c1",
+          "interpretation": "条件を満たしたと判定する",
+          "gloss": "資格を認めた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3b(2)/1",
+          "fingerprint": "c6f6ffb593598c3e95a4e8ef14720bb080c18ea3b3b33ffe19ec7b4307f3d075",
+          "core": "c1",
+          "interpretation": "公に必要な条件を満たさせる",
+          "gloss": "資格を与える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "ad3865532f4cc45170e4f0bd45dbcdfb07e091187577b0c78859f2b6bd1012b8",
+          "core": "c1",
+          "interpretation": "特典を受ける条件に当てはまる",
+          "gloss": "対象になる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "7dde4013b91d17a09d60d9f77b34e3c4b0796de1e92f55254e0074a48fe24446",
+          "core": "c1",
+          "interpretation": "専門職に必要な条件を満たす",
+          "gloss": "資格を取得した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3a/1",
+          "fingerprint": "40ebb01ad8c9830e3bb69cd0a8f04d987bb9f87661299477201715a7551753bb",
+          "core": "c1",
+          "interpretation": "次へ進む基準をクリアする",
+          "gloss": "出場権を得た",
+          "status": "verified"
+        },
+        {
+          "key": "extra/qualify as",
+          "fingerprint": "44cf8cbc995c4580f3ab4a07a50610c71e3ab82246d88a198fb45f805f0e3c72",
+          "core": "c1",
+          "interpretation": "ある分類の条件に当てはまる",
+          "gloss": "〜とみなせる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be qualified for",
+          "fingerprint": "38ac5e5ecc1534c1f593d036da8f6d9ff057aa0f2eda82bee7596d8d995cb68c",
+          "core": "c1",
+          "interpretation": "仕事の求める条件を十分に満たす",
+          "gloss": "十分な適性がある",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:530",
+      "headword": "assign",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/assign",
+        "https://www.merriam-webster.com/dictionary/assign"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "行き先を指定して割り当てる",
+          "origin": {
+            "parts": [
+              {
+                "form": "as-",
+                "meaning": "〜へ"
+              },
+              {
+                "form": "sign",
+                "meaning": "印を付ける"
+              }
+            ],
+            "meaning": "印を付けて割り当てる"
+          },
+          "bridge": "印を付けるように人と仕事を対応させる"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "b30194ae46a6bf1771ef68560e38faad582b50cb491dd0719e9c73a35455be44",
+          "core": "c1",
+          "interpretation": "権利の移る先を指定する",
+          "gloss": "譲渡した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "324f0163a253652d87deefc083d2d0ebb891e8ab5051c611775f39c7f6056f8f",
+          "core": "c1",
+          "interpretation": "受け持つ勤務時間を指定される",
+          "gloss": "配置された",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2b/1",
+          "fingerprint": "5248be924d9e5d023d2ca28c3ea79d646497e51bfce6f5ed9302ea7b3f3b5626",
+          "core": "c1",
+          "interpretation": "やるべき分を人に割り当てる",
+          "gloss": "課題として出した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "97512a104ed52260b1e57e18a3c2f07fd26a5cd40b2f113c43411e55e8477230",
+          "core": "c1",
+          "interpretation": "一人ずつに番号が付く",
+          "gloss": "割り振られた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4a/1",
+          "fingerprint": "5d66efb5d1734d819e8363cf99422e932d1466285a78954921f15be235ebd06f",
+          "core": "c1",
+          "interpretation": "誰に責任を負わせるか決める",
+          "gloss": "責任の所在を決める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4b/1",
+          "fingerprint": "c4162bd9cbfa68006916741301b9fb6dff3d9c76f7bf7ebc032b4584eef06db1",
+          "core": "c1",
+          "interpretation": "資料をある時代に位置付ける",
+          "gloss": "〜のものと判定する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/—/1",
+          "fingerprint": "01859e17677dc0817990a0c410c1b264e49b79d407833285af3e0acdce457d95",
+          "core": "c1",
+          "interpretation": "権利を移す先に指定された人",
+          "gloss": "譲受人",
+          "status": "verified"
+        },
+        {
+          "key": "extra/assign someone to do",
+          "fingerprint": "8d1dd495493b61046f285e943e8b55ee295de019259e390c39d0ed525e36132f",
+          "core": "c1",
+          "interpretation": "仕事を任せる相手に選ぶ",
+          "gloss": "担当に指名した",
+          "status": "verified"
+        },
+        {
+          "key": "extra/assign a value to",
+          "fingerprint": "dd28a671e8f41106f1e89a62be3c5245e6fb2346dfea2798982ae7dc23e9a890",
+          "core": "c1",
+          "interpretation": "対象に見合う額を定める",
+          "gloss": "価値を付ける",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

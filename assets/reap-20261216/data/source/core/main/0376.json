@@ -1,0 +1,541 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:376",
+      "headword": "reason",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/reason",
+        "https://www.merriam-webster.com/dictionary/reason"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "根拠から筋道をたどる",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 reri",
+                "meaning": "計算する・考える"
+              },
+              {
+                "form": "-io",
+                "meaning": "行為を表す"
+              }
+            ],
+            "meaning": "計算・思考・理由"
+          },
+          "bridge": "筋道をたどる力が理性、逆にたどると理由。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "01e3607318eeb54c3f0053d56739f41052fece60fb001117e12acd131f7911e3",
+          "core": "c1",
+          "interpretation": "行動を説明する筋道を示す",
+          "gloss": "理由",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "e1061618d0969b57bda777430811ed028947ecadef3dc17277fc8d55d7e3ad3b",
+          "core": "c1",
+          "interpretation": "そう感じるだけの裏付けがある",
+          "gloss": "十分な理由",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c/1",
+          "fingerprint": "a35dfabac5ad0a8c28409b116748e30465fe6061f13aa98f8461af26fbdf7561",
+          "core": "c1",
+          "interpretation": "出来事を引き起こしたもと",
+          "gloss": "原因",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1d/1",
+          "fingerprint": "8a234fbaecb55e81abab6644055afbe94733401f86a1e21517e6c8a0f41d324f",
+          "core": "c1",
+          "interpretation": "判断を支える確かな材料",
+          "gloss": "根拠",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a(1)/1",
+          "fingerprint": "9b2874eca12b3a17bf184f6dc5bdd8e39f37a3a8eee0d5d8b57121f6674d5380",
+          "core": "c1",
+          "interpretation": "証拠から結論を導く力",
+          "gloss": "理性",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a(2)/1",
+          "fingerprint": "43d88902104bf45f402cd39cb4fde0a5ce36a4feaf3c94e6209e6e58aacfc1bc",
+          "core": "c1",
+          "interpretation": "感情に流されず考える力",
+          "gloss": "理性",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a(3)/1",
+          "fingerprint": "cd0cfa0477542b2663daf258875338f4fd0f6355024376098ee99db7d0dacb1f",
+          "core": "c1",
+          "interpretation": "まともに判断できる心の働き",
+          "gloss": "正気",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "083865eb2fa63275d976d3d1483a7fdddfc5fb0a55a67a17b0092a5af77ae026",
+          "core": "c1",
+          "interpretation": "筋道を追って理解する力",
+          "gloss": "理解力",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1/1",
+          "fingerprint": "40354b5924e718b4ab60b8e464f10d995ed770f2a2c32d85bf85c8b1b292db71",
+          "core": "c1",
+          "interpretation": "問いを重ねて筋道を探る",
+          "gloss": "筋道を立てて考える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/2a/1",
+          "fingerprint": "8136549891f43d555b89adcc735cac072369d8ae4a915931626e55671bf439f3",
+          "core": "c1",
+          "interpretation": "相手に筋道を示して話す",
+          "gloss": "道理を説く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1/1",
+          "fingerprint": "15264627adac9ac8a5884b24f64bb8fb168413358f7307ce179bc45da8b9b1e6",
+          "core": "c1",
+          "interpretation": "手がかりから結論を導く",
+          "gloss": "推論する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "71b43410c9acf960a613426e8a18ed2512b0cf9d9d3f65222edba750f08fcb7b",
+          "core": "c1",
+          "interpretation": "道理を説いて決心を変えさせる",
+          "gloss": "説得して思いとどまらせる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/the reason why ... is that",
+          "fingerprint": "d5870b0725cd2709632c185a582ab3825d173b719a2e74bc7cca254339dc1a53",
+          "core": "c1",
+          "interpretation": "行動のもとにある思い",
+          "gloss": "理由",
+          "status": "verified"
+        },
+        {
+          "key": "extra/for some reason",
+          "fingerprint": "0ee53954d82418968e48eb3542f6dd47a024b5f97cc2a96893f14efdca88d806",
+          "core": "c1",
+          "interpretation": "説明のつかない事情がある",
+          "gloss": "なぜか",
+          "status": "verified"
+        },
+        {
+          "key": "extra/within reason",
+          "fingerprint": "1b9e3d3089378ddff26f558021d9eca2883dff6407a702d6a9c747adec0113a9",
+          "core": "c1",
+          "interpretation": "道理にかなう範囲に限る",
+          "gloss": "常識の範囲で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/it stands to reason",
+          "fingerprint": "1e8a23f9d6a0e7856325c7f71cee45af3492dc6f5a11082bbf1aabb5cce9ed8d",
+          "core": "c1",
+          "interpretation": "筋道をたどれば自然に分かる",
+          "gloss": "当然だ",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:377",
+      "headword": "result",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/result",
+        "https://www.merriam-webster.com/dictionary/result",
+        "https://www.etymonline.com/word/resilience"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "原因を受けて生じるもの",
+          "origin": {
+            "parts": [
+              {
+                "form": "re-",
+                "meaning": "後ろへ"
+              },
+              {
+                "form": "salire",
+                "meaning": "跳ぶ"
+              }
+            ],
+            "meaning": "跳ね返る"
+          },
+          "bridge": "働きかけに応じて返ってくるものへ。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vi/1a/1",
+          "fingerprint": "abfc275c329e80f168067210bd19ab07ebc14789857ddfc8b1bce9c393af2446",
+          "core": "c1",
+          "interpretation": "起きたことから原因をたどる",
+          "gloss": "～から生じる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1b/1",
+          "fingerprint": "23c433da929dfa4462ae9a45f9ea571720758220d6f5edbf32e84be98d621f26",
+          "core": "c1",
+          "interpretation": "原因から生じた事態へ進む",
+          "gloss": "～をもたらす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "b55ec2d827790748d18309cb61c528014def677a13817dab3a73245ecb38e0d5",
+          "core": "c1",
+          "interpretation": "原因がそのまま形になったもの",
+          "gloss": "結果",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1.also/1",
+          "fingerprint": "a189786ff46fd5fcb47e07f86f7324f18c590ba5d48d1516c88c9839cafbf2c2",
+          "core": "c1",
+          "interpretation": "努力が実を結んで得られたもの",
+          "gloss": "成果",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "a198fd3b756d4eeccd04de04a5a648247c8edec4538f8f359d15dc5b06618a71",
+          "core": "c1",
+          "interpretation": "計算を進めて出た数値",
+          "gloss": "答え",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as a result",
+          "fingerprint": "968960e6d1c7fc523da7883fd9a82a248540ad762e6ef63815eca226aeee8203",
+          "core": "c1",
+          "interpretation": "前の出来事が次の原因になる",
+          "gloss": "その結果",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as a result of",
+          "fingerprint": "9f4ab80f9719df41f3eb21735e99e37a8d1689ca8fe476d66c8f0680f635519b",
+          "core": "c1",
+          "interpretation": "後の事態を招いた原因を示す",
+          "gloss": "～の結果として",
+          "status": "verified"
+        },
+        {
+          "key": "extra/with the result that",
+          "fingerprint": "a1363616c879876cf708bcf26171125ef22218a6d24c038ce5855e270b514406",
+          "core": "c1",
+          "interpretation": "先の出来事が招いた結末を添える",
+          "gloss": "その結果～となる",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:378",
+      "headword": "effect",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/effect",
+        "https://www.merriam-webster.com/dictionary/effect",
+        "https://www.etymonline.com/word/effects"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "働きかけが形になって現れる",
+          "origin": {
+            "parts": [
+              {
+                "form": "ef-（ex-）",
+                "meaning": "外へ"
+              },
+              {
+                "form": "facere",
+                "meaning": "作る・行う"
+              }
+            ],
+            "meaning": "やり遂げて結果を出す"
+          },
+          "bridge": "働きが心に残れば印象、制度で働けば効力。"
+        },
+        {
+          "id": "c2",
+          "image": "個人の持ち物",
+          "origin": {
+            "parts": [
+              {
+                "form": "フランス語 effets",
+                "meaning": "財物・持ち物"
+              }
+            ],
+            "meaning": "財産を指す複数形"
+          },
+          "bridge": "仏語にならい複数形で身の回りの品を指す。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "bf4624b13cc1ff20460ca769789b839174abff81ac7f5d9f477de7eeced2333d",
+          "core": "c1",
+          "interpretation": "変化が別の場所に及んだ結果",
+          "gloss": "影響",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "d0c76d7dc0c400776663a0f127a9096ba0ca3c5b8e7c519dd516f624ff81ade0",
+          "core": "c1",
+          "interpretation": "見た人の心に生まれる印象",
+          "gloss": "印象",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "ddc9dbf598eec2d8010ecbe9d2c1be24ca6db1d1df17a2a7f279a16e4b8ac38b",
+          "core": "c1",
+          "interpretation": "人の心に強く残そうとして",
+          "gloss": "効果を狙って",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2c(1)/1",
+          "fingerprint": "4fe203582d07455ee6820aaa67ad6909d67e31f9a963f428544c5cdba500ea54",
+          "core": "c1",
+          "interpretation": "技術で作り出す映像上の変化",
+          "gloss": "特殊効果",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2c(2)/1",
+          "fingerprint": "76f162681f6d7a4636947b456551dc294c58e25771e221917536e8f61b9bfd55",
+          "core": "c1",
+          "interpretation": "加工によって生まれる音の響き",
+          "gloss": "音響効果",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "df2286f5a377cda70a275c06970392c4bbfbadb08fb135c19bf5598de4d73a18",
+          "core": "c1",
+          "interpretation": "規則の力が現実に働き始める",
+          "gloss": "施行される",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "b8c4272af022267758a75f72ef160dd10eede0a07e9d077de276b6e8f0f072e1",
+          "core": "c1",
+          "interpretation": "働きかけで判断が変わる度合い",
+          "gloss": "影響",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5/1",
+          "fingerprint": "e524d6a22a95ff66413f03bb2985c82c8db1a4800cedf6334339b8266edb0385",
+          "core": "c2",
+          "interpretation": "個人の財産のうち身近な品々",
+          "gloss": "所持品",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6/1",
+          "fingerprint": "2f2cfaea6c45dd2042c6726a320fa9f06b27c844b0a7915b3f0a8f4bceab358a",
+          "core": "c1",
+          "interpretation": "受けた負担が外に表れたもの",
+          "gloss": "影響の跡",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/7/1",
+          "fingerprint": "3cbc4ff5491882a7461e2dc203a76fe9fb7899fd7c4893a04027a274f0002f85",
+          "core": "c1",
+          "interpretation": "実現したい内容を受けて指す",
+          "gloss": "その趣旨の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1/1",
+          "fingerprint": "bce63cc74455f3faf2191f6eff0670309f01834c8e1a3f00c7a254e05d311a37",
+          "core": "c1",
+          "interpretation": "働きかけて変化を成し遂げる",
+          "gloss": "実現する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "1f382e9cf04537344f7ce80742de74ec08503aa480f89b00bc9676364793f66a",
+          "core": "c1",
+          "interpretation": "構想を現実のものにする",
+          "gloss": "実行に移す",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in effect",
+          "fingerprint": "dbbf33aa8f8dd1774a107a1af78615a868be6dbe9c1ce29fac5d9ce2efb608f2",
+          "core": "c1",
+          "interpretation": "実際に生じる結果から見れば",
+          "gloss": "事実上",
+          "status": "verified"
+        },
+        {
+          "key": "extra/take effect",
+          "fingerprint": "4d166d12b3807b2bf0628b389405200272489aadf2fef378eaaabcd0427b27fa",
+          "core": "c1",
+          "interpretation": "成分の作用が体に現れ始める",
+          "gloss": "効き始める",
+          "status": "verified"
+        },
+        {
+          "key": "extra/to the effect that",
+          "fingerprint": "a83d41da86e9072b5ae7af6cf0b6325dd3ed7a608c93bac3e54d52e2031ed429",
+          "core": "c1",
+          "interpretation": "伝えたい内容を後に続ける",
+          "gloss": "～という趣旨の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/put into effect",
+          "fingerprint": "129de54b4f3e3d7b200b9c31a8185915a308ac435b4a76fcf499368c5e4d678e",
+          "core": "c1",
+          "interpretation": "計画を実際に働かせる",
+          "gloss": "実施に移す",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:379",
+      "headword": "influence",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/influence",
+        "https://www.merriam-webster.com/dictionary/influence"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "外から入り込んで働く力",
+          "origin": {
+            "parts": [
+              {
+                "form": "in-",
+                "meaning": "中へ"
+              },
+              {
+                "form": "fluere",
+                "meaning": "流れる"
+              },
+              {
+                "form": "-entia",
+                "meaning": "状態を表す"
+              }
+            ],
+            "meaning": "流れ込むこと"
+          },
+          "bridge": "星から力が流れ込むと考えられた。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "943a5317bbd4047d9bf0957cbf1be23b1a085626f7d6759dfcec89af8235fda6",
+          "core": "c1",
+          "interpretation": "外から人の判断を動かす力",
+          "gloss": "影響力",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "1e537cd07ae38962e386ec0f487b5a9a4d4f0587ef371b7f151c996cff57da77",
+          "core": "c1",
+          "interpretation": "作品に入り込んだ別の音楽の特徴",
+          "gloss": "影響",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "24c9c336eded2ccbcb9832806b313e98a2f33b3f971fac2d63034b31bc679621",
+          "core": "c1",
+          "interpretation": "外から不当に決定を動かすこと",
+          "gloss": "不当な働きかけ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "21d25ab811b703bbb013624e5c095432cf29d8d08a3722aecc8e86f7b7f08725",
+          "core": "c1",
+          "interpretation": "考え方に長く作用し続ける人",
+          "gloss": "影響を与えた人",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5b/1",
+          "fingerprint": "b86bf2e1c28373cdc59ed377658064fadc5ccead0263933fbd74b6b55519724f",
+          "core": "c1",
+          "interpretation": "星から人に及ぶとされる力",
+          "gloss": "感化力",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1/1",
+          "fingerprint": "1df0e84118ca46082a91467b1d775a85afe511ab3f087f9f803044ed38b1c868",
+          "core": "c1",
+          "interpretation": "外からの情報が選択を変える",
+          "gloss": "左右する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "d528b1d87ad5b651e74f07ce60a43f5b22bec219469a91e4cf854d11607a2823",
+          "core": "c1",
+          "interpretation": "外の条件が変化の速さを決める",
+          "gloss": "影響を与える",
+          "status": "verified"
+        },
+        {
+          "key": "extra/influence someone to do",
+          "fingerprint": "d465771fe42d458fc72162571080babb5e97eb5295140dea022c09e8dd914fe3",
+          "core": "c1",
+          "interpretation": "ある道へ進むよう心を動かす",
+          "gloss": "～するきっかけになる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/under the influence of",
+          "fingerprint": "4dbc0574afd310c2f76e39e7168ef8564e68100bfc5c8d9c1fd9e7ee441e8875",
+          "core": "c1",
+          "interpretation": "人から受けた力に導かれて",
+          "gloss": "影響を受けて",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

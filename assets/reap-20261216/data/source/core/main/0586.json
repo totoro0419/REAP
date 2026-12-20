@@ -1,0 +1,636 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:586",
+      "headword": "commute",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/commute",
+        "https://www.merriam-webster.com/dictionary/commute"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "別の形に置き換える",
+          "origin": {
+            "parts": [
+              {
+                "form": "com-",
+                "meaning": "強意とみられる"
+              },
+              {
+                "form": "mutare",
+                "meaning": "変える"
+              }
+            ],
+            "meaning": "すっかり変える"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "決まった区間を通う",
+          "origin": {
+            "parts": [
+              {
+                "form": "commutation ticket",
+                "meaning": "複数回分をまとめた割引乗車券"
+              }
+            ],
+            "meaning": "まとめ払いの定期券で通う",
+            "detail": "まとめ払いの乗車券で通う"
+          },
+          "bridge": "定期券で通う人がcommuter。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "732747302744ae58bb3617cef00312cb94c96972740f58f21acc826b6a610b9e",
+          "core": "c1",
+          "interpretation": "果たすべき義務の形を変える",
+          "gloss": "切り替えた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "3d15971a615aaf75a40d913bbe8b51b2169a61a7e2e83afd96bbac2032334dec",
+          "core": "c1",
+          "interpretation": "同じ価値を別の通貨に換える",
+          "gloss": "交換した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "2a362962e3823fabfe8caf579fcbb9c638bcb14d2bed3fdfce73fc7dfefd672b",
+          "core": "c1",
+          "interpretation": "定期的な受け取りを一度にまとめる",
+          "gloss": "一時金に換える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "6a8da127359f9f586842e77e4af356739b3b2b6d91a438a1ee7f22b42b2f6522",
+          "core": "c1",
+          "interpretation": "重い刑を軽い刑に替える",
+          "gloss": "減刑した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "2efa0b46561bc3c59bcbc78194e899c55aa0ff863a3255a6c174ce7451566875",
+          "core": "c1",
+          "interpretation": "善行を罪の埋め合わせにする",
+          "gloss": "罪を償う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "a69967c763d7f7d9c1a7b14dd189a4b333f3d59474e070e959b962ef950f3818",
+          "core": "c1",
+          "interpretation": "日々の支払いを年払いに替える",
+          "gloss": "一括払いする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3/1",
+          "fingerprint": "7d66911ed88fe73af3bee045f833066ff50cb442592c5889677811c17513792f",
+          "core": "c2",
+          "interpretation": "自宅と学校の間を定期的に往復する",
+          "gloss": "通学する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/4/1",
+          "fingerprint": "33277c7d66eccf56d2de9c2ff56bb3080dc6350a572fafad069bc21505a745c6",
+          "core": "c1",
+          "interpretation": "順序を入れ替えても結果が同じ",
+          "gloss": "交換可能である",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "5f87899e3face99883c5b1b1ec1c70766ecede9d76309bfb833c97a87a3e3fe2",
+          "core": "c2",
+          "interpretation": "毎日仕事場へ向かう時間",
+          "gloss": "通勤の道中",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "f01620d84d02da1c8431e26cf3d2dd98276cb4370fc7fee7ba7cb2967b2c8406",
+          "core": "c2",
+          "interpretation": "家から仕事場までの道のり",
+          "gloss": "通勤距離",
+          "status": "verified"
+        },
+        {
+          "key": "extra/commute between",
+          "fingerprint": "0e167c9941aefd7b09270d5f9e438bd908067d02e0fe3dacfe4e2f561465483b",
+          "core": "c2",
+          "interpretation": "決まった二地点を行き来する",
+          "gloss": "通勤で往復する",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:587",
+      "headword": "accompany",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/accompany",
+        "https://www.merriam-webster.com/dictionary/accompany"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "そばについて一緒に進む",
+          "origin": {
+            "parts": [
+              {
+                "form": "ac-",
+                "meaning": "〜に"
+              },
+              {
+                "form": "古フランス語 compaign",
+                "meaning": "仲間"
+              }
+            ],
+            "meaning": "仲間として連れ立つ"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "b52482b20d6cc3765c2e95a1f24dcdf21ff75c93308af7a94580e244801a16c9",
+          "core": "c1",
+          "interpretation": "相手のそばにいて支える",
+          "gloss": "付き添った",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "6c0d684164960fd10f05eca66ecd363ecc9deafe3a42476617a2073177768490",
+          "core": "c1",
+          "interpretation": "歌の進みに合わせて音を添える",
+          "gloss": "伴奏した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3a/1",
+          "fingerprint": "2bd6bf090315b9bb9074988c710c327a8b4e3f6327748acff4f5213f8e1cb385",
+          "core": "c1",
+          "interpretation": "言葉にもう一つの形で気持ちを添える",
+          "gloss": "添えた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3b/1",
+          "fingerprint": "06685467277b8e6bce6e379dbefad01e69b2c86fa912e4a6becf0179156d2116",
+          "core": "c1",
+          "interpretation": "一方が起こると他方もついてくる",
+          "gloss": "伴う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/—/1",
+          "fingerprint": "2a6288b1bb2d33a69a9aa8a5cc9a653be513610ae2612922a290ac4f4e4e3b01",
+          "core": "c1",
+          "interpretation": "歌に寄り添って楽器を弾く",
+          "gloss": "伴奏する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be accompanied by",
+          "fingerprint": "6dc64cbc57c93ba9314ec92ea7a4419d16c7f139c2ab4e6093aadbe5e172a0e5",
+          "core": "c1",
+          "interpretation": "大人がそばについて行動する",
+          "gloss": "同伴が必要だ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/accompanying",
+          "fingerprint": "6707bbfb9feaf5f78078df2ff5f0dc0d4e9ac6d96638a67e8747fbd144fa47cf",
+          "core": "c1",
+          "interpretation": "本文に添えて一緒に示す",
+          "gloss": "添付の",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:588",
+      "headword": "emit",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/emit",
+        "https://www.merriam-webster.com/dictionary/emit"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "中から外へ送り出す",
+          "origin": {
+            "parts": [
+              {
+                "form": "e-",
+                "meaning": "外へ"
+              },
+              {
+                "form": "mit",
+                "meaning": "送る"
+              }
+            ],
+            "meaning": "外に向けて放つ"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "be260b865e8183e996d6b15c8cf5cc5ae6ec1c4665fa3b701319681c7d7150cd",
+          "core": "c1",
+          "interpretation": "光源から周囲へ光を送る",
+          "gloss": "光を放つ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "a100e3e8c5c783d467fcdff8123d0ed4223029eb2429a0d3fd529265cc1b43e4",
+          "core": "c1",
+          "interpretation": "内側の物質を勢いよく放つ",
+          "gloss": "噴き出した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2a/1",
+          "fingerprint": "6dcc5364fd9f6a1e819c4df56904fed4d71db1f81463e3e1ebcdfab974b8e391",
+          "core": "c1",
+          "interpretation": "紙幣を世の中に送り出す",
+          "gloss": "発行する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "044e8ef84f1a85547f7bedaaa8e2508aa983a15e761bd9f047bfa507a67816b8",
+          "core": "c1",
+          "interpretation": "喜びが声になって外に出る",
+          "gloss": "声を上げた",
+          "status": "verified"
+        },
+        {
+          "key": "extra/emit a signal",
+          "fingerprint": "b99beb2ebe8a5c82de775b873709025316a53dc447966ced7eb395002f455b34",
+          "core": "c1",
+          "interpretation": "情報を信号にして外に送る",
+          "gloss": "発信する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/emit carbon dioxide",
+          "fingerprint": "9cd4f8097d1a7dad57f6e489c7155dd64aa9ac5e7fafc5290835e18e988a649e",
+          "core": "c1",
+          "interpretation": "生じた気体を大気中に出す",
+          "gloss": "排出する",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:589",
+      "headword": "progress",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/progress",
+        "https://www.merriam-webster.com/dictionary/progress"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "一歩ずつ先へ進む",
+          "origin": {
+            "parts": [
+              {
+                "form": "pro-",
+                "meaning": "前へ"
+              },
+              {
+                "form": "gress",
+                "meaning": "歩む"
+              }
+            ],
+            "meaning": "前方に歩を進めること"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a(1)/1",
+          "fingerprint": "22629438ca5ed4c6bc813ffd1c6522a5447223bb88328d206be82c8de99f4a6d",
+          "core": "c1",
+          "interpretation": "君主が各地を順に訪れる旅",
+          "gloss": "巡幸",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1a(2)/1",
+          "fingerprint": "2275e476a710021e3816dca3cbd032adba5666ca3abd166ae67b490210cd5244",
+          "core": "c1",
+          "interpretation": "一行が列をなして進むこと",
+          "gloss": "公式の行列",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "b6239f191331f254b2581d2a8526e8dc4ea8d4613989dce04431cd838b4c71c4",
+          "core": "c1",
+          "interpretation": "管内を順に訪ねて回る旅",
+          "gloss": "巡回",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c/1",
+          "fingerprint": "a8a739ff13f66038e84a6b864834016dcfcd44ab20635b12a8e04eea60e52d1f",
+          "core": "c1",
+          "interpretation": "少しずつ先へ進む様子",
+          "gloss": "前進",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "3074ef33097807e6f93ee51e09bfe2aeed1f7913ddf1b85f8713c4171f51edee",
+          "core": "c1",
+          "interpretation": "目的地へ向けて進む動き",
+          "gloss": "行く手",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "0e344e3ef887de8ba8015cea8a58026a5e906a839c836ad273a0b4eb5f20cbcb",
+          "core": "c1",
+          "interpretation": "社会がよりよい段階へ進むこと",
+          "gloss": "社会の進歩",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1/1",
+          "fingerprint": "cefa3bdbceb105463c92b08949489ea8df2fb3e432e06840cce7762f2d7cf1fb",
+          "core": "c1",
+          "interpretation": "時間が先へと進んでいく",
+          "gloss": "更けていく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/2/1",
+          "fingerprint": "3d01cf5d7b8371c971c9c168b0d88072d7eb7d8c86cd93ff92d5f2e72885fd91",
+          "core": "c1",
+          "interpretation": "より難しいことができるようになる",
+          "gloss": "上達した",
+          "status": "verified"
+        },
+        {
+          "key": "extra/make progress in",
+          "fingerprint": "2648072832c88cd8f57fcddd1960a9ae2d5942a74a66796b8df03594f3bc8f64",
+          "core": "c1",
+          "interpretation": "技能が以前より一段上がる",
+          "gloss": "進歩を遂げた",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in progress",
+          "fingerprint": "88b276a14c29fbb64b0cb48b3a42346e05bf66ee8979ac90a3fe330c51941046",
+          "core": "c1",
+          "interpretation": "始まってから今も続いている",
+          "gloss": "進行中である",
+          "status": "verified"
+        },
+        {
+          "key": "extra/a work in progress",
+          "fingerprint": "565f466a1b0675fd21ee2609e60fb1091406fe501cd3c8991b68e40086de3b82",
+          "core": "c1",
+          "interpretation": "完成に向けて作業が続くもの",
+          "gloss": "制作途中のもの",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:590",
+      "headword": "advance",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/advance",
+        "https://www.merriam-webster.com/dictionary/advance"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "今の位置より前へ出す・出る",
+          "origin": {
+            "parts": [
+              {
+                "form": "古フランス語 avancier",
+                "meaning": "前へ動かす・進む"
+              }
+            ],
+            "meaning": "前へ進める",
+            "detail": "前方へ進める"
+          },
+          "bridge": "位置のほか、段階や日程も前へ。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "3989ec4c18561f76a366a86b6d60c90d5c9693e5f28c17d687a2d2516571cd55",
+          "core": "c1",
+          "interpretation": "理解を一段先へ進める",
+          "gloss": "深めた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "1388cc8d75eb9ac850865f054cb9896da381c807c0bcd603f687cca3f11ee94b",
+          "core": "c1",
+          "interpretation": "盤上で駒を先へ移す",
+          "gloss": "進めた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "6a76aa8bc3f712b37d00a23563c036c0888c1a6edb7fb9d39675fc841c2a3dbf",
+          "core": "c1",
+          "interpretation": "今より上の階級に引き上げられる",
+          "gloss": "昇進した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5/1",
+          "fingerprint": "e34ce46e63cb223c522f5a72b6618861f4b6e22deaed6c39839a148671613c6c",
+          "core": "c1",
+          "interpretation": "予定を時間の手前に移す",
+          "gloss": "前倒しした",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6/1",
+          "fingerprint": "196027fdecf618fe3753b8e93fe6a45dc8cf61145e06fe9d577e64ff4d86d748",
+          "core": "c1",
+          "interpretation": "新しい考えを議論の場に出す",
+          "gloss": "提唱する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/7/1",
+          "fingerprint": "15a820502d90a93c1e454c5f72ac6acf75f940817b1e716402ab9f0fe4225b98",
+          "core": "c1",
+          "interpretation": "支払期日より先にお金を渡す",
+          "gloss": "前渡しした",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/8/1",
+          "fingerprint": "5fada11fb4049b1ec74a679600e5652733e8dd25eba4674ef507724d4eae91dc",
+          "core": "c1",
+          "interpretation": "金額を今より高く設定する",
+          "gloss": "引き上げた",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "fc0ab8acd2c65b74e2033da704639f2a0932ebd5c1351eedb7a247d7c7bc844d",
+          "core": "c1",
+          "interpretation": "列が少しずつ先へ動く",
+          "gloss": "前に進んだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "748f21e5c80c231ef3e65e32ad60c45d45ffff09acb72da5b01fb4c3596f0d2d",
+          "core": "c1",
+          "interpretation": "技術が次の段階に進む",
+          "gloss": "進歩する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3/1",
+          "fingerprint": "3113a31ee48887aa1dbc82aa1d8760bb44c6b2ef55e0820ab6f17a31daf1de45",
+          "core": "c1",
+          "interpretation": "組織の中で上の地位へ進む",
+          "gloss": "出世した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/4/1",
+          "fingerprint": "c2a559a0b89b6df877993a0a22a313169ff12948ace5e84d8c865830774de422",
+          "core": "c1",
+          "interpretation": "価格が高い方へ動く",
+          "gloss": "上昇した",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "bb6c39ec8e055ba1e34e95ecf66c8bf4e75a4f3262b70a06c89eec05cc155fbd",
+          "core": "c1",
+          "interpretation": "部隊が前方へ進むこと",
+          "gloss": "進軍",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2a/1",
+          "fingerprint": "46d97d18e1bd0ec59b840ba8cbcc0c855b8ebc36b88801860017f3ea68a1ffa5",
+          "core": "c1",
+          "interpretation": "導入が次々に進むこと",
+          "gloss": "進展",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2b/1",
+          "fingerprint": "1f3d53932463aa143e1c6ce1993c15b2cbc36b9addf3797b446b456e0d3ad6e0",
+          "core": "c1",
+          "interpretation": "従来の設計を超えた点",
+          "gloss": "大きな進歩",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3/1",
+          "fingerprint": "a4f8fc24cd11faaf381dd6d7145da4887d28c09c5adc7f64aa1785e9b737e8a2",
+          "core": "c1",
+          "interpretation": "賃金が前より上がった分",
+          "gloss": "賃上げ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4/1",
+          "fingerprint": "7034202486921d1e0514bb9b901e1e118e6b5b0a6d3cc300c64966a130339290",
+          "core": "c1",
+          "interpretation": "好意を示して相手に近づく行為",
+          "gloss": "言い寄ること",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/5/1",
+          "fingerprint": "c6d41db1fbe428d56bdd220667cb46a7240eacdfc122abfc018d45c4d45703f0",
+          "core": "c1",
+          "interpretation": "通常の支払いに先立って渡す分",
+          "gloss": "前払い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/5.also/1",
+          "fingerprint": "c4d7b040921a7163797ee9b060243d53826779a749a100895fbe8a8e7e413ce8",
+          "core": "c1",
+          "interpretation": "印税などに先立って受け取る金額",
+          "gloss": "前払い金",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/1/1",
+          "fingerprint": "2ee92c2f3bc368577239bcf8758bdcb6ca98c8f10eab77e0bf5b894624dd97dc",
+          "core": "c1",
+          "interpretation": "変更が起きる前に伝える",
+          "gloss": "事前の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/2/1",
+          "fingerprint": "622729f2e2c2d6b1f0110f83aded750f005c52b1dbb1fbfa0e14732fcb9d73e4",
+          "core": "c1",
+          "interpretation": "本隊より先に現地へ向かう",
+          "gloss": "先発の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in advance",
+          "fingerprint": "5109933ad7760f74141b6da33b38ee2d51b5719c5abb55c3003c2a2e7fb094a2",
+          "core": "c1",
+          "interpretation": "基準の日よりも早い時点で",
+          "gloss": "前もって",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in advance of",
+          "fingerprint": "bb7270c23eb094e2409b41dd4f38ecb789ddb5f56bcd2a2990a3478b53e11101",
+          "core": "c1",
+          "interpretation": "後に来る行事を基準にその前に",
+          "gloss": "〜に先立って",
+          "status": "verified"
+        },
+        {
+          "key": "extra/advance to",
+          "fingerprint": "f0f6a9218e556bd209396b7610b96610a9b79d7169a933ebd75ca8c05ed6624a",
+          "core": "c1",
+          "interpretation": "勝って次の段階へ進む",
+          "gloss": "勝ち進む",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

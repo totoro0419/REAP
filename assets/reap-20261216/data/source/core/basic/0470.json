@@ -1,0 +1,650 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:470",
+      "headword": "worker",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/worker",
+        "https://www.merriam-webster.com/dictionary/worker"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "仕事を担う者",
+          "origin": {
+            "parts": [
+              {
+                "form": "work",
+                "meaning": "働く"
+              },
+              {
+                "form": "-er",
+                "meaning": "〜するもの"
+              }
+            ],
+            "meaning": "働く者"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "a55558a0824a04ec3131d4b4f97e8ac76bf0c4f00ebd10bf62b55cf3bd37bba0",
+          "core": "c1",
+          "interpretation": "作業に必要な人手を数える",
+          "gloss": "作業員",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "e93eecbd851a3dacfb2cbf186079ecb1187f6cd2ef3f8348b188bd98f6057581",
+          "core": "c1",
+          "interpretation": "働いて生計を立てる階層",
+          "gloss": "労働者",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "8b626b7195b8e143d6803c1de5a9bbb78cfcd7d3b5d25ed9f92b9ba67b572756",
+          "core": "c1",
+          "interpretation": "群れの仕事を分担する個体",
+          "gloss": "働き蜂",
+          "status": "verified"
+        },
+        {
+          "key": "extra/a hard worker",
+          "fingerprint": "4b6be50096a63eaf79f76d39e3b8fac910ca80e7af8cc46459188b942f59ddcd",
+          "core": "c1",
+          "interpretation": "どのように仕事をするかで人を見る",
+          "gloss": "働き者",
+          "status": "verified"
+        },
+        {
+          "key": "extra/social worker",
+          "fingerprint": "753763bc1101adaafc44c857e27280f7a2458614a5fdedaea56792daf89ddba8",
+          "core": "c1",
+          "interpretation": "福祉の支援を仕事とする人",
+          "gloss": "福祉相談員",
+          "status": "verified"
+        },
+        {
+          "key": "extra/skilled worker",
+          "fingerprint": "61717afbe9a60e5794241edc9dcc6b18db46b945547bc000368cef2ea40e05d0",
+          "core": "c1",
+          "interpretation": "専門の技術で作業を担う人",
+          "gloss": "熟練労働者",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:471",
+      "headword": "whatever",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/whatever",
+        "https://www.merriam-webster.com/dictionary/whatever"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "何かを限定しない",
+          "origin": {
+            "parts": [
+              {
+                "form": "what",
+                "meaning": "何"
+              },
+              {
+                "form": "ever",
+                "meaning": "どこまでも"
+              }
+            ],
+            "meaning": "何であっても"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "何かを強く問う",
+          "origin": {
+            "parts": [
+              {
+                "form": "what",
+                "meaning": "何"
+              },
+              {
+                "form": "ever",
+                "meaning": "どこまでも"
+              }
+            ],
+            "meaning": "何であっても"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/pronoun/1a/1",
+          "fingerprint": "7d5a4723e74cfedb2ff2dd940f42ca83a3339c0975361f2947b98b88be93d951",
+          "core": "c1",
+          "interpretation": "作られる物を選ばず全部含める",
+          "gloss": "何でも",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/pronoun/1b/1",
+          "fingerprint": "2e057b7f681cba20bf5dd749a1c19ffe7d5ecf48e8a729c0c389706fe7d99aac",
+          "core": "c1",
+          "interpretation": "どの出来事でも結論を変えない",
+          "gloss": "何が起きても",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/pronoun/1c/1",
+          "fingerprint": "4a990861cc9005c07491ea31ceee11beb81e1415ffdf5e2d4c7dd9d94f378630",
+          "core": "c1",
+          "interpretation": "例を一つ挙げて他の候補も残す",
+          "gloss": "何かそんなもの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/pronoun/2/1",
+          "fingerprint": "95f2df8cca59bab6a5058e14060495aa1b91db4b073a157d46331baf6a2c476f",
+          "core": "c2",
+          "interpretation": "理由が思い当たらず強く尋ねる",
+          "gloss": "一体何が",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1a/1",
+          "fingerprint": "563c8a3a6feb9d0b55784bf1feaa1df2253b9188f396365ed8b30ab2b43ca4ab",
+          "core": "c1",
+          "interpretation": "手に入る範囲で種類を問わない",
+          "gloss": "あり合わせの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/1b/1",
+          "fingerprint": "bf49709c50f9addf6134c4879cfc392a55ec5e8d4e5c2ad69fb0cb4c4031cdc6",
+          "core": "c1",
+          "interpretation": "どの道を選んでも結果は同じ",
+          "gloss": "どんな〜でも",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/2/1",
+          "fingerprint": "6f4fbaa056f5657e96da865e5684261a52babb749ddb1889432c23464c216418",
+          "core": "c1",
+          "interpretation": "否定の範囲を例外なく広げる",
+          "gloss": "一切",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/—/1",
+          "fingerprint": "50840706b4103f5722fb8ea35bf61e9b25dbf4c226486cb78a95c98ec633a123",
+          "core": "c1",
+          "interpretation": "日付の違いを問題にせず先へ進む",
+          "gloss": "いずれにせよ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/whatever節が主語",
+          "fingerprint": "ad9027d8dd8b875493946c5a233cd2793cd5f556f7b634d937ef0b3eb989b8ab",
+          "core": "c1",
+          "interpretation": "決定の中身を問わず受け入れる",
+          "gloss": "何を決めても",
+          "status": "verified"
+        },
+        {
+          "key": "extra/whatever it takes",
+          "fingerprint": "ffd7962903af4e6ebea24ceddc49f9a341e25e9dd050901a7c0258df19cea8a8",
+          "core": "c1",
+          "interpretation": "必要なことには制限を設けない",
+          "gloss": "必要なことは何でも",
+          "status": "verified"
+        },
+        {
+          "key": "extra/whatever the reason",
+          "fingerprint": "874db9193b2a902fe7c8f3b0dba4356fe7537fc323b97a14089f2a5344e25251",
+          "core": "c1",
+          "interpretation": "理由が何でも判断は揺らがない",
+          "gloss": "理由はどうあれ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/whatever else",
+          "fingerprint": "8b43f5c30c42982c4714ec5cfda2e5a3ea4586652bfac0621165479dd3cf643b",
+          "core": "c1",
+          "interpretation": "ほかの何と比べても例外にする",
+          "gloss": "ほかは何を〜ても",
+          "status": "verified"
+        },
+        {
+          "key": "extra/for whatever reason",
+          "fingerprint": "9a5bf2ac34d7fd052758f8d64ab3cf7307e4d55b95e4506b95cec02df3a138f9",
+          "core": "c1",
+          "interpretation": "理由を特定できないまま述べる",
+          "gloss": "なぜか",
+          "status": "verified"
+        },
+        {
+          "key": "extra/whatever became of",
+          "fingerprint": "57ebbc7180c0fc8c7bb1daa9d145826f3da971b90ed995cdc06e47b2559ef140",
+          "core": "c2",
+          "interpretation": "その後の行方を強く尋ねる",
+          "gloss": "一体どうなった",
+          "status": "verified"
+        },
+        {
+          "key": "extra/Whatever（投げやりな返答）",
+          "fingerprint": "04fa5c3d3b5e524e907309c34438c81139fa835e9677be1270def0406b36df3a",
+          "core": "c1",
+          "interpretation": "選ぶ気がないと突き放す",
+          "gloss": "何でもいいよ",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:472",
+      "headword": "necessary",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/necessary",
+        "https://www.merriam-webster.com/dictionary/necessary"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "外すことができない",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 ne-",
+                "meaning": "否定"
+              },
+              {
+                "form": "cedere",
+                "meaning": "退く"
+              }
+            ],
+            "meaning": "退く余地がない"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1/1",
+          "fingerprint": "b2180fc44491c6ef36aac4702ba7aaca029f20fc8d2802d1c55e7ec7ad225bbd",
+          "core": "c1",
+          "interpretation": "成り立つために欠かせない",
+          "gloss": "必要な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2a/1",
+          "fingerprint": "86e50d4f49468b3a0ba68644c9628c2c855fa91c100914c408ac0e633c27e052",
+          "core": "c1",
+          "interpretation": "避けては通れない一部分",
+          "gloss": "不可避の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2b(1)/1",
+          "fingerprint": "17c9d0e409c9ec049795cc140126092a546dd7ce9086450aa2b87248ea899e6e",
+          "core": "c1",
+          "interpretation": "前提を認めると他の結論を選べない",
+          "gloss": "必然的な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2b(2)/1",
+          "fingerprint": "a9efece4f6bda60b00ef132cb5f9b78d9fb0310f404bd606ec97f18978773592",
+          "core": "c1",
+          "interpretation": "別のあり方を論理的に許さない",
+          "gloss": "必然的な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2c/1",
+          "fingerprint": "14bbc47154fa71cc320ceec72b9bdb0d49c49a2b8a7435b8e1958e8d7c9a4787",
+          "core": "c1",
+          "interpretation": "原因から避けようなく生じる",
+          "gloss": "必然の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2d/1",
+          "fingerprint": "3ef145b6be8d04118f7f2038682aa062d5cf7e2d2af8e5ddb681f4a918899a77",
+          "core": "c1",
+          "interpretation": "条件を満たさないと先に進めない",
+          "gloss": "必須の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/—/1",
+          "fingerprint": "0ae57e9d496eb246cad7c2284ddeda7016baf8d3a4a7417eaddad00d6d5c391e",
+          "core": "c1",
+          "interpretation": "暮らしから外せない物",
+          "gloss": "生活必需品",
+          "status": "verified"
+        },
+        {
+          "key": "extra/it is necessary for someone to do",
+          "fingerprint": "d00d081ac958a61daea8187e3220a739db106ac40994271f23ff063b7a5019de",
+          "core": "c1",
+          "interpretation": "その人が行うことが必須か尋ねる",
+          "gloss": "必要がある",
+          "status": "verified"
+        },
+        {
+          "key": "extra/it is necessary that + 原形",
+          "fingerprint": "55360a565d8ffe5acfccdbd41c5869af1b8c7fef2ed3f98c0acecdd82ddc0e2e",
+          "core": "c1",
+          "interpretation": "各人が守るべき要件を示す",
+          "gloss": "〜する必要がある",
+          "status": "verified"
+        },
+        {
+          "key": "extra/if necessary",
+          "fingerprint": "e9d3cd5ffd3bc2d86227fa9c25a768f34343a8df908c8069b16ecfc3474b6554",
+          "core": "c1",
+          "interpretation": "必要が生じた時に限る",
+          "gloss": "必要なら",
+          "status": "verified"
+        },
+        {
+          "key": "extra/where necessary",
+          "fingerprint": "95638401ee880761ba1119db0e786fb07cd2a1f909f9f569cdcc5136a1f1d59f",
+          "core": "c1",
+          "interpretation": "省けない箇所にだけ手を入れる",
+          "gloss": "必要な箇所で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/find it necessary to",
+          "fingerprint": "04eb9d7b9b0bfe0bc2db3be4b8eff0a48a2da25750cfaf3adb490bb0037078c0",
+          "core": "c1",
+          "interpretation": "他に選べる道がないと判断する",
+          "gloss": "必要だと感じる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/more than necessary",
+          "fingerprint": "17b463ada7ef3bdc0cf7e3cc5dd568f1f07fee341fc2def9f38d48f2539a55d6",
+          "core": "c1",
+          "interpretation": "欠かせない分を超える出費を抑える",
+          "gloss": "必要以上に",
+          "status": "verified"
+        },
+        {
+          "key": "extra/necessary but not sufficient",
+          "fingerprint": "780d0c551b28d1f8f583a48afbe11ba781aac14d78e7009ea67c98f7a839fa93",
+          "core": "c1",
+          "interpretation": "欠ければ成立しない条件",
+          "gloss": "必要条件",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:473",
+      "headword": "growth",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/growth",
+        "https://www.merriam-webster.com/dictionary/growth"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "育って大きくなる",
+          "origin": {
+            "parts": [
+              {
+                "form": "grow",
+                "meaning": "育つ"
+              },
+              {
+                "form": "-th",
+                "meaning": "状態・結果"
+              }
+            ],
+            "meaning": "育つこととその結果"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a(1)/1",
+          "fingerprint": "44a19dcd33d60cef4e42dbc2aa1ac7456610e97c5a766a785e009090ba99e812",
+          "core": "c1",
+          "interpretation": "今どこまで育ったかを比べる",
+          "gloss": "生育の度合い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1a(2)/1",
+          "fingerprint": "9796645f4336e94d8c40c729311ec456b3ffc42eaf29553fbebcc6224a766673",
+          "core": "c1",
+          "interpretation": "体が育ちきった大きさ",
+          "gloss": "成長しきった状態",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "d76d7d7505f78c1c4b57f760402caf71f57b951652873a7a4213a43c17eb9256",
+          "core": "c1",
+          "interpretation": "育つ過程で少しずつ増す太さ",
+          "gloss": "成長",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c/1",
+          "fingerprint": "c71f6d6d3b797d43ec0fbb3e6c0a3793e333460d1894e61df174b09028aea7e5",
+          "core": "c1",
+          "interpretation": "経験を通して内面が豊かになる",
+          "gloss": "心の成長",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1d/1",
+          "fingerprint": "3f4a59156a2aff5ba59cdd3583c77d7307f51527a5a03f99f8c8cc0c65b1a121",
+          "core": "c1",
+          "interpretation": "人の数が増えて集団が大きくなる",
+          "gloss": "人口増加",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "516267603cfe3fd19384ab343094857af9a74dc98285a2419b2a28a78e35088c",
+          "core": "c1",
+          "interpretation": "生い茂って一面を覆うもの",
+          "gloss": "茂み",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "3e048d01c3ddb734ae43a929098f95c3ddb365f2fefd583ee75a771c205ae6d8",
+          "core": "c1",
+          "interpretation": "体の組織が一部だけ増えてできたもの",
+          "gloss": "できもの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2c/1",
+          "fingerprint": "a66c2bc5349c755d688788accf58dfeb4723d939bde8fec7cabca727d7cae439",
+          "core": "c1",
+          "interpretation": "幹から盛り上がって育った部分",
+          "gloss": "こぶ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2d/1",
+          "fingerprint": "7d7ebb56d407760187438e35f4872fee593db7401beaabf8165cca42ab4b3904",
+          "core": "c1",
+          "interpretation": "一定の期間に新しく伸びた部分",
+          "gloss": "新しく伸びた枝",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "6958c5a635a6d164aee47a076ac214dfb42b1da04b86b14ceacbe45517b56f86",
+          "core": "c1",
+          "interpretation": "自分の手で育てて得たもの",
+          "gloss": "自家栽培",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "664ce8e894804d0f3e3ecbd021b4e90bb6de8340566d162592544d45374d1655",
+          "core": "c1",
+          "interpretation": "元の資産が時間とともに増える",
+          "gloss": "値上がり",
+          "status": "verified"
+        },
+        {
+          "key": "extra/growth in",
+          "fingerprint": "4b04641f038c55ad5ff29c749016decde9db80cffc02167691c9ffe578f6722f",
+          "core": "c1",
+          "interpretation": "求める量が徐々に大きくなる",
+          "gloss": "伸び",
+          "status": "verified"
+        },
+        {
+          "key": "extra/growth rate",
+          "fingerprint": "6c6061bf52de5961e85bd09175aa878d51928f1ef9738fe98a65670ee21364ad",
+          "core": "c1",
+          "interpretation": "一年でどれだけ規模が増すか",
+          "gloss": "年間増加率",
+          "status": "verified"
+        },
+        {
+          "key": "extra/growth spurt",
+          "fingerprint": "9d27376d168405f5facecc9c21a6acf7ba7e67bfd3d1e08a3e169d6eee90242e",
+          "core": "c1",
+          "interpretation": "短い間に体がぐんと大きくなる時期",
+          "gloss": "急成長期",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:474",
+      "headword": "evening",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/evening",
+        "https://www.merriam-webster.com/dictionary/evening"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "日暮れから夜へ",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 æfnian",
+                "meaning": "夕方になる"
+              },
+              {
+                "form": "-ung",
+                "meaning": "こと"
+              }
+            ],
+            "meaning": "日が暮れること"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "79ffe7a2dcd9caa8120ac30c21944edc14583c929e3e1b1fb5047d731752df43",
+          "core": "c1",
+          "interpretation": "日が傾き夜へ移る初めの時間",
+          "gloss": "夕方",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c/1",
+          "fingerprint": "0c1d9d279a06a907424c18df8ef69d88e95ffafe6f2453b9b1f307e9f9a5eb55",
+          "core": "c1",
+          "interpretation": "夕食後から寝る前までの時間",
+          "gloss": "晩",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "dcca2a391c897424cb66267f77107ae4746748784b58a13f3b614c63771ab7f8",
+          "core": "c1",
+          "interpretation": "一生を一日に重ねた終わりの時期",
+          "gloss": "晩年",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "084d77714d031e336164c7d4aeecee26149d2e9a4144ed52b171c9820eefe131",
+          "core": "c1",
+          "interpretation": "夜に開く催しを時間帯で指す",
+          "gloss": "夜の催し",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adjective/—/1",
+          "fingerprint": "ea8c9cf705a54dd9f75377314b44d6a599c57a49972f4153f1d3fd1cdd2aa46a",
+          "core": "c1",
+          "interpretation": "夜の正式な場にふさわしい",
+          "gloss": "夜会用の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/this evening",
+          "fingerprint": "6ebcc5acc3d84707893bcc131798ffc4cc69159d610c40f3d417b8e40346e91d",
+          "core": "c1",
+          "interpretation": "今日の日暮れ以降に時を絞る",
+          "gloss": "今晩",
+          "status": "verified"
+        },
+        {
+          "key": "extra/on Friday evening",
+          "fingerprint": "ceb8428d92cc3b0e80c37bf59c3c8d7d29701d5fd90f718e39dfc66c8ec224b2",
+          "core": "c1",
+          "interpretation": "特定の日の終わりに近い時間",
+          "gloss": "夕方",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in the evenings",
+          "fingerprint": "5e344b3c392cd9149f7c632c907c3f97bf70e1c08a5b34f71353b189f916465f",
+          "core": "c1",
+          "interpretation": "繰り返し訪れる夜の時間帯",
+          "gloss": "夕方に",
+          "status": "verified"
+        },
+        {
+          "key": "extra/Good evening",
+          "fingerprint": "cbbe7da0620fa6099ba0edd7fc973defc777aff1968f8c6c344d70416dd4923b",
+          "core": "c1",
+          "interpretation": "日暮れ以降に人を迎える挨拶",
+          "gloss": "こんばんは",
+          "status": "verified"
+        },
+        {
+          "key": "extra/call it an evening",
+          "fingerprint": "0c8cb36fbda0758d4ea35d65f4422823672c2616dd82ea12a850730b77162fb2",
+          "core": "c1",
+          "interpretation": "その晩の活動に区切りをつける",
+          "gloss": "今夜はお開きにする",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

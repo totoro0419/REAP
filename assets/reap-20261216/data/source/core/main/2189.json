@@ -1,0 +1,246 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:2189",
+      "headword": "staple",
+      "status": "verified",
+      "sources": [
+        "https://www.oxfordlearnersdictionaries.com/us/definition/english/staple_1",
+        "https://www.etymonline.com/word/staple",
+        "https://www.merriam-webster.com/dictionary/staple"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "留める金具",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 stapol",
+                "meaning": "柱、支え"
+              }
+            ],
+            "meaning": "物を支える柱"
+          },
+          "bridge": "門の留め具や、両端を差し込む針にも広がる。"
+        },
+        {
+          "id": "c2",
+          "image": "取引や暮らしの中心",
+          "origin": {
+            "parts": [
+              {
+                "form": "古仏語 estaple",
+                "meaning": "取引の拠点"
+              }
+            ],
+            "meaning": "商品を集める市場"
+          },
+          "bridge": "取引の場から、そこで扱う主要な品や、欠かせない要素へ。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/a/1",
+          "fingerprint": "fe453ba7100c27234b3bf1bc32453a36bcb3df3a96febbfc9849b33dde0a48c5",
+          "core": "c1",
+          "interpretation": "掛け金を受けて固定する輪",
+          "gloss": "受け金具",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/b/1",
+          "fingerprint": "d96a2c2c7708dd8fb862d0041679b24ce97b2c8adda8974c2875313862f2563d",
+          "core": "c1",
+          "interpretation": "紙を貫いて留めるコの字形の針",
+          "gloss": "ホチキスの針",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/c/1",
+          "fingerprint": "816f8942a14f3c64a79928811f13a3f1a2b0f702e6e47a7e53d5d025ca173efd",
+          "core": "c1",
+          "interpretation": "切り口を寄せて留める金具",
+          "gloss": "医療用ステープル",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/—/1",
+          "fingerprint": "78a6d96bf6f521b28eb0d20358866cb67548804daf998b502f1186a791f399e7",
+          "core": "c1",
+          "interpretation": "針で重なった紙を固定する",
+          "gloss": "ホチキスで留める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/1a/1",
+          "fingerprint": "4bad52a57f81e135273ed98d20fc0397d7fc9a5f02a45a8cd024aca0bea106cb",
+          "core": "c2",
+          "interpretation": "いつも必要で欠かせない品",
+          "gloss": "生活必需品",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/1b/1",
+          "fingerprint": "75a0f87fcadee0463070cb3109aeeaabed578c4320bc45147d45daa8377dbd81",
+          "core": "c2",
+          "interpretation": "繰り返し中心に使われる題材",
+          "gloss": "定番",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/1c/1",
+          "fingerprint": "40d85c2d225588c3406a92006657d284dbbadfeae7d65783c2809ddffe12381a",
+          "core": "c2",
+          "interpretation": "全体の土台になる重要な要素",
+          "gloss": "柱",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/2/1",
+          "fingerprint": "9a4bc7c899316b381a3a104624ad434ea181d362967b62ea73ac4e739d9d8488",
+          "core": "c2",
+          "interpretation": "特定の商品が集まる取引の中心",
+          "gloss": "集散地",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/3/1",
+          "fingerprint": "29a7dc3512b0d8bf05cf10c3388cafeaaac4ea019712102f43bc63e8543f45e6",
+          "core": "c2",
+          "interpretation": "地域の取引を支える品",
+          "gloss": "主産物",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/noun/5/1",
+          "fingerprint": "622cefa102deafac38e253e6910b2dc95584e9d6b9e418ddcd3449449f791bbb",
+          "core": "c2",
+          "interpretation": "製造の土台となる材料",
+          "gloss": "主要原料",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/1/1",
+          "fingerprint": "a5416f0ab96c46c5b1327e487a0d98f57f51daa1884a842b0cc707b33c6eccde",
+          "core": "c2",
+          "interpretation": "繰り返し買う欠かせない",
+          "gloss": "定番の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/2/1",
+          "fingerprint": "116430566cd82e2ed2624ef25ce968e750cbf9c3050507666eab82528aa8ac10",
+          "core": "c2",
+          "interpretation": "地域の生産の中心を占める",
+          "gloss": "主要な",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/3/1",
+          "fingerprint": "c203436d349355e8c95fccc90386ad39a6b69fcf04a7767af75ee35be7da963d",
+          "core": "c2",
+          "interpretation": "日々の食生活の中心となるもの",
+          "gloss": "主食",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:2190",
+      "headword": "scenario",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/scenario",
+        "https://www.merriam-webster.com/dictionary/scenario"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "場面をつなぐ筋書き",
+          "origin": {
+            "parts": [
+              {
+                "form": "イタリア語 scena",
+                "meaning": "舞台、場面"
+              },
+              {
+                "form": "-ario",
+                "meaning": "関連するもの"
+              }
+            ],
+            "meaning": "場面の構成"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "c2b8ccbef2c15b6534e7530e6716ad9b95e3378fc0fb57510cce3332aa1b3759",
+          "core": "c1",
+          "interpretation": "台詞を入れる前の話の流れ",
+          "gloss": "あらすじ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1a.especially/1",
+          "fingerprint": "d2ec609e30848d55adafee7d67b593bc20a9bb83579d8cd2bc517e0781319c35",
+          "core": "c1",
+          "interpretation": "即興で演じるための筋の骨組み",
+          "gloss": "筋書き",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "f6e983bd857839cc7fca8af2edb59b226fb6f1abcf0bc25d295aea34b53194d2",
+          "core": "c1",
+          "interpretation": "映画で見せる物語を記したもの",
+          "gloss": "脚本",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "c6f66e0303cf4101736580d182dc4be6e80622545068205e061fc937df50d7e6",
+          "core": "c1",
+          "interpretation": "映像をどの順で撮るか示す台本",
+          "gloss": "撮影台本",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "5c1a687c5c3fb3b7fe940983a0d6103c427f62f588a6e9fc6e46297b2a83a7d8",
+          "core": "c1",
+          "interpretation": "仮に思い描く物事の成り行き",
+          "gloss": "想定状況",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3.especially/1",
+          "fingerprint": "22b23f312bc11392bbd287e64f08d17fe70e0f433d61cc53267c24dd027fe3e2",
+          "core": "c1",
+          "interpretation": "今後起こり得る展開の道筋",
+          "gloss": "予測シナリオ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/worst-case scenario",
+          "fingerprint": "353a031b87fd9bd15f48ea58f0b13cc2c07187924f34bb64ca4c8b63e314b9c3",
+          "core": "c1",
+          "interpretation": "悪い方へ展開した場合",
+          "gloss": "最悪の場合",
+          "status": "verified"
+        },
+        {
+          "key": "extra/best-case scenario",
+          "fingerprint": "23c36133da366e72054c4ab463fd7d7d39cbc078f5a32e2d576886bffbae95ea",
+          "core": "c1",
+          "interpretation": "最も好都合に進んだ場合",
+          "gloss": "最良の場合",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

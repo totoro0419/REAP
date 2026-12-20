@@ -1,0 +1,470 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:255",
+      "headword": "yet",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/yet",
+        "https://www.merriam-webster.com/dictionary/yet"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "その時点でもなお",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 gīet",
+                "meaning": "まだ・さらに"
+              }
+            ],
+            "meaning": "まだ・さらに"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "予想を越えてなお",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 gīet",
+                "meaning": "まだ・さらに"
+              }
+            ],
+            "meaning": "まだ・さらに"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adverb/1a/1",
+          "fingerprint": "96f9b800bc7004c03099f46e65d056e5b606096e43fb1e074875c6fce91db6e0",
+          "core": "c1",
+          "interpretation": "既にあるものにもう一つ加える",
+          "gloss": "さらにもう一つ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/1b/1",
+          "fingerprint": "74055ae6ad88f0041aad2e8f25c4e9ed0f6fcbe23a8f6319d15a9be28f996cb7",
+          "core": "c1",
+          "interpretation": "今の程度をもう一段超える",
+          "gloss": "さらに",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/1c/1",
+          "fingerprint": "da2cd2e9b32058bdd05fd10cb19abf908ced35fb1d5b2f06f3c8ad6bb4f75c65",
+          "core": "c2",
+          "interpretation": "意外な事情を念押しする",
+          "gloss": "しかも",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2a(1)/1",
+          "fingerprint": "276c5443a9c6044c9eb75d45dd46301f78b13417f9ad01b02a545a9ace698475",
+          "core": "c1",
+          "interpretation": "今までに実現したかを尋ねる",
+          "gloss": "もう",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2a(2)/1",
+          "fingerprint": "990160d24bc5dc1d40be9f78c998007274e094356ebc27bb2135ad12ac4cb792",
+          "core": "c1",
+          "interpretation": "今は行動するには少し早い",
+          "gloss": "今はまだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2b/1",
+          "fingerprint": "dd8a47b17d0a69af5f8228e7eaff7fe1ba65061869c0fce9f0376208b7416cd7",
+          "core": "c1",
+          "interpretation": "早い段階がなお続いている",
+          "gloss": "まだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2c/1",
+          "fingerprint": "cb27034b11f453d493ab75f906f8f8cf33cd42f55afa53f61a8eb8d712e36455",
+          "core": "c1",
+          "interpretation": "今後の可能性が残っている",
+          "gloss": "これからでも",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/3/1",
+          "fingerprint": "cc9810a64d80ea97c399cba45f0bc071a680ee62a70bc842d857adb3029abe97",
+          "core": "c2",
+          "interpretation": "不利な条件でも結果は逆になる",
+          "gloss": "それでも",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/conjunction/—/1",
+          "fingerprint": "a634cf0ab36c372d7fab25d3acf50cee4712dcc95cae49650cb68ed2d1b8b06e",
+          "core": "c2",
+          "interpretation": "前の事実と対照的な点を示す",
+          "gloss": "しかし",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have yet to",
+          "fingerprint": "c4950f9580afd84f82bf01d1def0aa221860644df531a1a2ad66213d478b96bb",
+          "core": "c1",
+          "interpretation": "今に至るまで行為が未実現",
+          "gloss": "まだ〜していない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be yet to come",
+          "fingerprint": "bc8341ef262d5f285bb13975c745b522eba5b71bdf2ec688d970ccab2cf662c8",
+          "core": "c1",
+          "interpretation": "その部分はまだ先に残っている",
+          "gloss": "これからだ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as yet",
+          "fingerprint": "d1c39086baa14dd8eb512f9f1b805628e8abfe8857cd6dbcb003d4f58729e631",
+          "core": "c1",
+          "interpretation": "現時点までに範囲を限る",
+          "gloss": "今のところ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/最上級 + yet",
+          "fingerprint": "e26a025a1b39db1d44e60eed06bd03d6412d659f2b399fa95c6c409341971054",
+          "core": "c1",
+          "interpretation": "今までの全作品と比較する",
+          "gloss": "これまでで",
+          "status": "verified"
+        },
+        {
+          "key": "extra/not yet",
+          "fingerprint": "3c2c620d61a74365131a1bc37ca56d91d9e95b2b9da08e289af87649cf759e78",
+          "core": "c1",
+          "interpretation": "今も探し終えていない",
+          "gloss": "まだ〜ない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/形容詞 + yet + 形容詞",
+          "fingerprint": "53cb5bbe0ad57aa1a63db42a24eb13ff4fa2a86dea58a7b1947c1e004ac6f6f2",
+          "core": "c2",
+          "interpretation": "短さと明快さを対比する",
+          "gloss": "〜ながらも",
+          "status": "verified"
+        },
+        {
+          "key": "extra/for ... yet",
+          "fingerprint": "b58de737d54f234a98010c7d3c28562553253a76732205c31f3d26b55255f12d",
+          "core": "c1",
+          "interpretation": "今後もその期間は状態が続く",
+          "gloss": "まだあと",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:256",
+      "headword": "ever",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/ever",
+        "https://www.merriam-webster.com/dictionary/ever"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "どの時点を取っても",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 ǣfre",
+                "meaning": "いつでも・常に"
+              }
+            ],
+            "meaning": "いつでも・常に"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "疑問や感情を強める",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 ǣfre",
+                "meaning": "いつでも・常に"
+              }
+            ],
+            "meaning": "いつでも・常に"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adverb/1/1",
+          "fingerprint": "31d6122f36a1fd2d1f3eba906f71301836566837a93f5aca9a45ff00f3bec734",
+          "core": "c1",
+          "interpretation": "どの時点でも増え続ける",
+          "gloss": "絶えず",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2a/1",
+          "fingerprint": "d245c9c4042b1836a3b8c48c3f1c0c47c51e431efe2c699f383bca79deb79d4a",
+          "core": "c1",
+          "interpretation": "過去のどこか一度でも",
+          "gloss": "今までに",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2b/1",
+          "fingerprint": "a52ae634122eac387bbd9f72ce43b4cdf5acc85bdb3ac1341bf46d78f9c67afc",
+          "core": "c2",
+          "interpretation": "可能な手段を思いつけず強調する",
+          "gloss": "一体どうやって",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/3/1",
+          "fingerprint": "cbd7ffc469c9be8a2a5f7f32cbc073ab7312d697e1cb91b879079377c36f0c54",
+          "core": "c2",
+          "interpretation": "喜びの大きさを際立たせる",
+          "gloss": "本当に",
+          "status": "verified"
+        },
+        {
+          "key": "extra/if you ever",
+          "fingerprint": "85a1834f5c3c231adad81052ccfda9705513e8aeda60b1975e727dfd63c6a202",
+          "core": "c1",
+          "interpretation": "将来いつか機会があれば",
+          "gloss": "いつか",
+          "status": "verified"
+        },
+        {
+          "key": "extra/hardly ever",
+          "fingerprint": "50eb7c116ba8de9cde8f40cec1d528926471752d00294a693463c2a0a928bdce",
+          "core": "c1",
+          "interpretation": "該当する時がほぼ存在しない",
+          "gloss": "めったに〜ない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/ever since",
+          "fingerprint": "854dd53daa0d0ed0f1b62abd43f4f7a268df248e887f011cddc9900ea4984369",
+          "core": "c1",
+          "interpretation": "起点から今まで途切れない",
+          "gloss": "それ以来ずっと",
+          "status": "verified"
+        },
+        {
+          "key": "extra/最上級 + 完了形",
+          "fingerprint": "ab2c4782a424d84121202f4946dcc4f8f20d8cd16dc7647f5ea74d8c3c33f4fe",
+          "core": "c1",
+          "interpretation": "過去のどんな経験とも比べる",
+          "gloss": "それまでに",
+          "status": "verified"
+        },
+        {
+          "key": "extra/比較級 + than ever",
+          "fingerprint": "04f73d71dba704369b2c065a7ebfad9847d5788db8a53680678ed0ae96cba0d9",
+          "core": "c1",
+          "interpretation": "以前のどの時点も上回る",
+          "gloss": "これまで以上に",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as ... as ever",
+          "fingerprint": "acc3314850b98aab3963fe1a67fdc37836bacc82ba4c428ab04b5600d606d5e6",
+          "core": "c1",
+          "interpretation": "どの時期と比べても変わらない",
+          "gloss": "相変わらず",
+          "status": "verified"
+        },
+        {
+          "key": "extra/ever so",
+          "fingerprint": "a3ccb52d93555a438b9906d7fd2ed6bdb6b1d8503fab8cf3e4180ed9a2d03b22",
+          "core": "c2",
+          "interpretation": "soの程度を強く押し上げる",
+          "gloss": "とても",
+          "status": "verified"
+        },
+        {
+          "key": "extra/疑問詞 + ever",
+          "fingerprint": "e191b6a7271554c9c6a0eb48fa444efd18f2a2c941f18db46af58a48a568728a",
+          "core": "c2",
+          "interpretation": "場所への疑問に驚きを添える",
+          "gloss": "いったい",
+          "status": "verified"
+        },
+        {
+          "key": "extra/if ever",
+          "fingerprint": "2e26a1fba284cee3a420f232f45edc6d6ed9d8e65f117bcede6b83226fa267db",
+          "core": "c1",
+          "interpretation": "一度でもあると仮定しても",
+          "gloss": "あるとしても",
+          "status": "verified"
+        },
+        {
+          "key": "extra/never ever",
+          "fingerprint": "febb44d1041372ee8ac8ab18ffceafcfc816349b5afc1a3e95fc1c191adb0e87",
+          "core": "c1",
+          "interpretation": "例外となる時を徹底的に除く",
+          "gloss": "絶対に〜ない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/first ever",
+          "fingerprint": "4bbd214e3baf3ff35251d0bd6c637ebf4e498c13bf420907212a2fd764d12d71",
+          "core": "c1",
+          "interpretation": "以前の全期間に前例がない",
+          "gloss": "史上初の",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:257",
+      "headword": "anything",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/anything",
+        "https://www.merriam-webster.com/dictionary/anything"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "選ぶ対象を限定しない",
+          "origin": {
+            "parts": [
+              {
+                "form": "any",
+                "meaning": "どれでも"
+              },
+              {
+                "form": "thing",
+                "meaning": "もの"
+              }
+            ],
+            "meaning": "どんなものでも"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/pronoun/—/1",
+          "fingerprint": "0ee68c00aa39813478380cdb74b9c7ecf2ce32cc8f7bfb46e44909b2205c0c2b",
+          "core": "c1",
+          "interpretation": "候補のどれを選んでもよい",
+          "gloss": "何でも",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/—/1",
+          "fingerprint": "4e1a62bb9a74824e5ca6b1e59eeceedcea44034d6e0fd42ce2d27507a25b896a",
+          "core": "c1",
+          "interpretation": "少しでも近い状態を否定する",
+          "gloss": "到底〜ない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/否定文",
+          "fingerprint": "3da5b7ce856a22727bba1fe08b8c3e220e39bddae96846a41a945d951dd03223",
+          "core": "c1",
+          "interpretation": "見える候補を一つ残らず否定する",
+          "gloss": "何も〜ない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/anything + 形容詞",
+          "fingerprint": "829cc91604ba0befa055cfe33a1ab4566455ecd6f3d7bb5e65b4443f8c6d0612",
+          "core": "c1",
+          "interpretation": "どんな異変でもあるか尋ねる",
+          "gloss": "何か",
+          "status": "verified"
+        },
+        {
+          "key": "extra/anything to do",
+          "fingerprint": "b6afba077962028a1f440e6e897b59d17d0e7b88be9ad823852e455f8c23e158",
+          "core": "c1",
+          "interpretation": "条件に合うものが一つでもあるか問う",
+          "gloss": "何か",
+          "status": "verified"
+        },
+        {
+          "key": "extra/anything but",
+          "fingerprint": "bb789db815f82c58b16592fe6608f1dfe9e70d78d5b3c191fff54e441a5564dc",
+          "core": "c1",
+          "interpretation": "簡単さだけを候補から除外する",
+          "gloss": "決して〜ない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/if anything",
+          "fingerprint": "d3afc36a114957c950994e46cebcf3ba93e8acf3c56a5cb649e9bed0122f1758",
+          "core": "c1",
+          "interpretation": "あえて変化を挙げるなら逆方向",
+          "gloss": "むしろ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have anything to do with",
+          "fingerprint": "4d4a7922bb9eb401b3614dbf68ee90f061a1a06758175a2dd1a169aa065d7b43",
+          "core": "c1",
+          "interpretation": "わずかでも関連があるか問う",
+          "gloss": "何か",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as ... as anything",
+          "fingerprint": "eef1e8b548b26735357fe1c892a6c97104330900f1f48047f27f5cfd3cb3c5eb",
+          "core": "c1",
+          "interpretation": "極端な比較で程度を強める",
+          "gloss": "この上なく",
+          "status": "verified"
+        },
+        {
+          "key": "extra/anything like",
+          "fingerprint": "15390a4363e9e6f866c3eadc35fc56e06db3c6f284c1f13bea7f8d7975add74c",
+          "core": "c1",
+          "interpretation": "どこか少しでも似ているか問う",
+          "gloss": "少しでも",
+          "status": "verified"
+        },
+        {
+          "key": "extra/more than anything",
+          "fingerprint": "5eaec89825dc58f34f7a27409eda4c378910f4c92b91ecebbace81b39d088992",
+          "core": "c1",
+          "interpretation": "他の全候補より優先する",
+          "gloss": "何よりも",
+          "status": "verified"
+        },
+        {
+          "key": "extra/or anything",
+          "fingerprint": "e8795749a62a12959c421c93291d991bd27747b5461851deec5f0843892d2fe0",
+          "core": "c1",
+          "interpretation": "例に似た行為も広く含める",
+          "gloss": "〜とか",
+          "status": "verified"
+        },
+        {
+          "key": "extra/anything goes",
+          "fingerprint": "3e0c5f12a243c53500c1f94fae98277322357515325f3a4ae7aa5a68f51ca9ed",
+          "core": "c1",
+          "interpretation": "どの選択肢も許される",
+          "gloss": "何でもありだ",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}
