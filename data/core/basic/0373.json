@@ -365,31 +365,21 @@
       "cores": [
         {
           "id": "c1",
-          "image": "足元に広がる土地",
+          "image": "足の着く地面",
           "origin": {
             "parts": [
               {
                 "form": "古英語 land",
                 "meaning": "地面・領土"
-              }
-            ],
-            "meaning": "地面・領土"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "行き着いて収まる",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "land",
                 "meaning": "陸地"
               }
             ],
-            "meaning": "陸に下ろす"
+            "meaning": "地面・領土"
           },
-          "bridge": ""
+          "bridge": "動詞では陸や地面に足が着く瞬間を捉える。物が届く先や、巡り巡って落ち着く状況にも使える。"
         }
       ],
       "examples": [
@@ -476,7 +466,7 @@
         {
           "key": "mw/2/vt/1/1",
           "fingerprint": "80e9de34ed1c4acb198a4ca94fd9a6e91fea6a47aad485ca6df08e2874057ab1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "船から陸へ人を移す",
           "gloss": "上陸させる",
           "status": "verified"
@@ -484,7 +474,7 @@
         {
           "key": "mw/2/vt/2a/1",
           "fingerprint": "35c27eb67570beb6df0d77edafb427111b7619d891ce907f6b3ad9364f72bd80",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "乗り物で到着点まで運ぶ",
           "gloss": "送り届ける",
           "status": "verified"
@@ -492,7 +482,7 @@
         {
           "key": "mw/2/vt/2b/1",
           "fingerprint": "6d5cb9334eaa187defbd9c703405534cef101db8950ecaac13eae3227949a58f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "狙った地点に落とす",
           "gloss": "落とす",
           "status": "verified"
@@ -500,15 +490,15 @@
         {
           "key": "mw/2/vt/2c/1",
           "fingerprint": "7431c799e179a8be5446d8cd5da558eff3a08b3a5a8ca3b91be888adcad6c0e3",
-          "core": "c2",
-          "interpretation": "ある行為が人を窮地に運ぶ",
+          "core": "c1",
+          "interpretation": "ある行為の行き着く先が窮地になる",
           "gloss": "陥れる",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/2d/1",
           "fingerprint": "a6af7b2515b741eb156af23ef53733a6d71a6ad8d09dc67f3e2e0205000ce083",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "空から地面へ機体を下ろす",
           "gloss": "着陸させる",
           "status": "verified"
@@ -516,7 +506,7 @@
         {
           "key": "mw/2/vt/2e/1",
           "fingerprint": "5e69dcb3ceabe8f108754ac5464d221a1d594bcce079feff3ba0c644967b3a64",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "技を足元の安定した着地で終える",
           "gloss": "着地を決める",
           "status": "verified"
@@ -524,7 +514,7 @@
         {
           "key": "mw/2/vt/3a/1",
           "fingerprint": "569c0d44ab931fb8ed8f2558effa952bb3939f4786b58e7a06fd3c42fd7e7f73",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "水中から手元まで引き上げる",
           "gloss": "釣り上げる",
           "status": "verified"
@@ -532,15 +522,15 @@
         {
           "key": "mw/2/vt/3b/1",
           "fingerprint": "62fcad767fd9e4cf9d2676498d6171a40b0461490110407d95278b44076a1150",
-          "core": "c2",
-          "interpretation": "狙っていた機会を手中に収める",
+          "core": "c1",
+          "interpretation": "狙った機会を自分の手元に収める",
           "gloss": "取り付ける",
           "status": "verified"
         },
         {
           "key": "mw/2/vi/1a/1",
           "fingerprint": "11047bf72b50489b0c8bb93bd2c004ecc5f35132f875b11072c6e77b60704718",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "海を渡って陸に足をつける",
           "gloss": "上陸する",
           "status": "verified"
@@ -548,7 +538,7 @@
         {
           "key": "mw/2/vi/1b/1",
           "fingerprint": "3bb9537337009a739f5d4e2917f287f783ef9ce698d21426fb9e2c8397596654",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "船が岸に着いて止まる",
           "gloss": "着岸する",
           "status": "verified"
@@ -556,7 +546,7 @@
         {
           "key": "mw/2/vi/2a/1",
           "fingerprint": "46bd1cf2778ff1216a1df0f26e18b09d1e75918122c2817acbbb91048bde52d8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "巡り巡ってある場所に着く",
           "gloss": "たどり着く",
           "status": "verified"
@@ -564,15 +554,15 @@
         {
           "key": "mw/2/vi/2b/1",
           "fingerprint": "b6558baef1bc8ad9ab394c0a41f4e9cbcf2dbff0adb8f1be8b8f90a1ac50322b",
-          "core": "c2",
-          "interpretation": "思いがけずある状況に入る",
+          "core": "c1",
+          "interpretation": "思いがけず病院に行き着く",
           "gloss": "入院する",
           "status": "verified"
         },
         {
           "key": "mw/2/vi/2c/1",
           "fingerprint": "37ce2a587ab1c2b59d8567e952f6c92b667642be6d5ea2828966682ed229a090",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "転んで体の一部が地面につく",
           "gloss": "膝をつく",
           "status": "verified"
@@ -580,7 +570,7 @@
         {
           "key": "mw/2/vi/2d/1",
           "fingerprint": "559abf865ca0e51f2a2ffd71757c00434b49d6a281546ff82592414ff7921c1d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "飛んできて表面に落ち着く",
           "gloss": "とまる",
           "status": "verified"
@@ -604,15 +594,15 @@
         {
           "key": "extra/land someone with",
           "fingerprint": "8ed16a557b8499a75e246bd04d9b0c07838034cb167decae6415a1fcccc2dc07",
-          "core": "c2",
-          "interpretation": "厄介な仕事が自分の所に回ってくる",
+          "core": "c1",
+          "interpretation": "仕事の行き着く先が自分になる",
           "gloss": "押し付けられる",
           "status": "verified"
         },
         {
           "key": "extra/land on one's feet",
           "fingerprint": "30fa739d438e5b0903e913a3a99a04a48bfed7c11062451935c44ed78c244429",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "転んでも両足で立つように立ち直る",
           "gloss": "うまく切り抜ける",
           "status": "verified"
@@ -620,7 +610,7 @@
         {
           "key": "extra/a joke lands",
           "fingerprint": "1559bbefa5b3348eff3ea1012790694b1bae800195466c401a89d046b1fca5c7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "言葉が相手に届き反応を引き出す",
           "gloss": "受ける",
           "status": "verified"

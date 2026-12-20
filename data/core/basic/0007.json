@@ -20,15 +20,27 @@
               {
                 "form": "古英語 in",
                 "meaning": "中に、中へ"
+              },
+              {
+                "form": "ラテン語 in-",
+                "meaning": "～の中に"
+              },
+              {
+                "form": "英語 sit",
+                "meaning": "座る"
+              },
+              {
+                "form": "in",
+                "meaning": "中に"
               }
             ],
             "meaning": "中に、中へ"
           },
-          "bridge": ""
+          "bridge": "場所のほか時間や状態にも枠を置く。移動なら到達した先がその内側になる。"
         },
         {
           "id": "c2",
-          "image": "綴りを縮めた記号",
+          "image": "名称の短縮表記",
           "origin": {
             "parts": [
               {
@@ -42,7 +54,7 @@
         },
         {
           "id": "c3",
-          "image": "打ち消す",
+          "image": "性質を打ち消す",
           "origin": {
             "parts": [
               {
@@ -53,38 +65,6 @@
             "meaning": "～でない"
           },
           "bridge": ""
-        },
-        {
-          "id": "c4",
-          "image": "中に入れる",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 in-",
-                "meaning": "～の中に"
-              }
-            ],
-            "meaning": "中へ"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c5",
-          "image": "その場での集団行動",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 sit",
-                "meaning": "座る"
-              },
-              {
-                "form": "in",
-                "meaning": "中に"
-              }
-            ],
-            "meaning": "中に居続ける行動"
-          },
-          "bridge": "sit-inのような表現から、集団で行う活動の名に広がった。"
         }
       ],
       "examples": [
@@ -124,7 +104,7 @@
           "key": "mw/1/preposition/3b/1",
           "fingerprint": "2583ab2978c5e313d40b86f3f26e078164a281b25e70195ded03b4968c07c4d0",
           "core": "c1",
-          "interpretation": "分かれた結果の形を示す",
+          "interpretation": "分かれた結果が二つの形に収まる",
           "gloss": "二つに",
           "status": "verified"
         },
@@ -252,7 +232,7 @@
           "key": "mw/2/adverb/2g/1",
           "fingerprint": "0cba21dc368beb60cab507cae93e06495afb13a42d0ed769824d89163a4633de",
           "core": "c1",
-          "interpretation": "見えない状態から画面に現れる",
+          "interpretation": "映像が視野の中に入ってくる",
           "gloss": "浮かび上がる",
           "status": "verified"
         },
@@ -355,7 +335,7 @@
         {
           "key": "mw/9/prefix/1/1",
           "fingerprint": "2596198e4a9b3d10f2f1de5986aa7ffeca0a88173d8a903f05da84bd07d42d02",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "対象を中に収める",
           "gloss": "～の中へ",
           "status": "verified"
@@ -363,7 +343,7 @@
         {
           "key": "mw/9/prefix/2/1",
           "fingerprint": "48c008e0ada0f099dd2962db3a5f8b14764df98f66f3e1619531ad7c6bb6a174",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "危険という状態に置く",
           "gloss": "～に陥れる",
           "status": "verified"
@@ -371,8 +351,8 @@
         {
           "key": "mw/11/noun combining form/—/1",
           "fingerprint": "0f72966420c622e6a6f67d8d0bef73bb85e862826b1eb4a74c7cab99f2c4ee08",
-          "core": "c5",
-          "interpretation": "その場に座り続ける抗議行動",
+          "core": "c1",
+          "interpretation": "その場に居続けて抗議する",
           "gloss": "座り込み",
           "status": "verified"
         },
@@ -388,7 +368,7 @@
           "key": "extra/in + 期間（今から）",
           "fingerprint": "c3d03872adf2c4212cd94be3dc7fef0410bdac8f691d8ec54b45035e6028917b",
           "core": "c1",
-          "interpretation": "今からその時間が経った地点",
+          "interpretation": "今から取った時間枠の終わり",
           "gloss": "～後に",
           "status": "verified"
         },
@@ -468,7 +448,7 @@
           "key": "extra/in spite of",
           "fingerprint": "d212db946d004c08193b62a85e3a1cd7692b0bb912b17930f4877df952bfdf4d",
           "core": "c1",
-          "interpretation": "妨げがあっても結果は変わらない",
+          "interpretation": "妨げのある中でも結果が変わらない",
           "gloss": "～にもかかわらず",
           "status": "verified"
         },
@@ -557,7 +537,7 @@
           "status": "verified",
           "core": "c1",
           "gloss": "二日後に",
-          "interpretation": "今から二日進んだ時点を示す",
+          "interpretation": "今から二日間の終わりに当たる",
           "fingerprint": "5475263be1022cf50dfea014a81961458470bed7e67079eda6f2d1235304a547"
         }
       ]

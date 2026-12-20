@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "真ん中の一点",
+          "image": "周りを結ぶ真ん中の一点",
           "origin": {
             "parts": [
               {
@@ -22,21 +22,7 @@
             ],
             "meaning": "コンパスの固定点"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "物事が集まる所",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 centrum",
-                "meaning": "コンパスの固定点"
-              }
-            ],
-            "meaning": "コンパスの固定点"
-          },
-          "bridge": ""
+          "bridge": "距離で測れば図形の中心、人や活動の集まり方で見れば拠点になる。"
         }
       ],
       "examples": [
@@ -67,7 +53,7 @@
         {
           "key": "mw/1/noun/2a/1",
           "fingerprint": "1b1c4594954903c6dcf22c71549bc2293de0293d51bf353209f4217c64338325",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "取引が集まる場所",
           "gloss": "交易の拠点",
           "status": "verified"
@@ -75,15 +61,15 @@
         {
           "key": "mw/1/noun/2b/1",
           "fingerprint": "64afb7cb21d7563fc0e678db1d5882b04c6ec7287378a3ebc8eb57b28ff336e1",
-          "core": "c2",
-          "interpretation": "新しい考えが広がる起点",
+          "core": "c1",
+          "interpretation": "考えがそこから周囲に広がる",
           "gloss": "発信地",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/2c/1",
           "fingerprint": "70e5389323fc17cf774ea0b18ef3032fd0ba4ea5df728b5106be14d2e75dbed9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "身体機能をまとめて調節する部分",
           "gloss": "中枢",
           "status": "verified"
@@ -91,7 +77,7 @@
         {
           "key": "mw/1/noun/2d/1",
           "fingerprint": "9381b7a51aa2604e1228863a3cc1e9c7ed7dce3e7a3163a26fa5a564c9fc4f41",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "人口が集中する都市部",
           "gloss": "都市圏の中心地",
           "status": "verified"
@@ -99,7 +85,7 @@
         {
           "key": "mw/1/noun/2e/1",
           "fingerprint": "9c6d148224d14d64fd22886b122e787e6e36f2c95931a79bc6c60fc17ffad816",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "住民が集まって活動する施設",
           "gloss": "公民館",
           "status": "verified"
@@ -156,7 +142,7 @@
           "key": "mw/1/noun/4b/1",
           "fingerprint": "d0b73ece1ed7ac97092281edde311461ba381f82224e16e13228047dd8f6677e",
           "core": "c1",
-          "interpretation": "外野の中央部",
+          "interpretation": "外野の左右に挟まれた位置",
           "gloss": "中堅",
           "status": "verified"
         },
@@ -171,7 +157,7 @@
         {
           "key": "mw/2/vt/2/1",
           "fingerprint": "5eae3ae99d3442eb2287cae09985d08e91d904c5a2ae9f0b930e67e389b3b120",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一つの問いに内容を集める",
           "gloss": "軸にする",
           "status": "verified"
@@ -203,7 +189,7 @@
         {
           "key": "mw/2/vi/—/1",
           "fingerprint": "0cd0f1f4ce9c9718be130cc07617410dcf250feca2fb4b496c89f92938701864",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "議論が一つの論点に集まる",
           "gloss": "焦点となる",
           "status": "verified"
@@ -211,7 +197,7 @@
         {
           "key": "extra/the center of attention",
           "fingerprint": "75740cf6e040f8888b756ea141b773ac66c85a0adc446e336cc5bc841fcfcbfb",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "人々の視線が集まる先",
           "gloss": "注目の的",
           "status": "verified"
@@ -219,7 +205,7 @@
         {
           "key": "extra/at the center of",
           "fingerprint": "5a97844a66b4729a8cb56b918ef1aa8f1c73719b778bd10d4c7465d719a47e90",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "争いの焦点にいる人",
           "gloss": "渦中",
           "status": "verified"
@@ -227,7 +213,7 @@
         {
           "key": "extra/be centered in",
           "fingerprint": "e3cb1a8498532a3e45c1a0fde5ec6ed1efa6eab32c819b6ddc265e6142dbe13f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "活動がある地域に集中する",
           "gloss": "集積する",
           "status": "verified"
@@ -235,7 +221,7 @@
         {
           "key": "extra/take center stage",
           "fingerprint": "b48b3705a7b634aff6abd1ffa1429f00d91a2f33c0796c3b146f5f6139e8bc88",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "舞台の中央のように注目を集める",
           "gloss": "主役となる",
           "status": "verified"
@@ -470,7 +456,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "該当するものがゼロ",
+          "image": "一つもない",
           "origin": {
             "parts": [
               {
@@ -484,25 +470,7 @@
             ],
             "meaning": "一つもない"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "取るに足りない",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 nān",
-                "meaning": "一つもない"
-              },
-              {
-                "form": "þing",
-                "meaning": "もの"
-              }
-            ],
-            "meaning": "一つもない"
-          },
-          "bridge": ""
+          "bridge": "数や量だけでなく、価値や影響もゼロと見なせる。"
         }
       ],
       "examples": [
@@ -510,7 +478,7 @@
           "key": "mw/1/pronoun/1/1",
           "fingerprint": "92e62664829ad222a5cf2f8b86f2da85383dca9208830ae5f2b1ee24255eb5c1",
           "core": "c1",
-          "interpretation": "例外以外には欠けた物がない",
+          "interpretation": "挙げた例外のほかに不足はない",
           "gloss": "何も〜ない",
           "status": "verified"
         },
@@ -525,7 +493,7 @@
         {
           "key": "mw/1/pronoun/3/1",
           "fingerprint": "426d1390218574cef6ec454590038d04f3e54c9ecf994afc24c7456b99d43333",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "感じる価値が全くない",
           "gloss": "無意味だ",
           "status": "verified"
@@ -573,24 +541,24 @@
         {
           "key": "mw/3/noun/2/1",
           "fingerprint": "d41a1721c2573456ccbdd924cc3a680fe32dbbccad3a5590d40a3008c677047b",
-          "core": "c2",
-          "interpretation": "存在価値を認められない人",
+          "core": "c1",
+          "interpretation": "価値がないと見なされた人",
           "gloss": "取るに足りない人",
           "status": "verified"
         },
         {
           "key": "mw/3/noun/3/1",
           "fingerprint": "a4e65d1553b2c461de28d3dfe771c0cf71f1d3fb75d055dce9af119e7793b107",
-          "core": "c2",
-          "interpretation": "中身より親しさが中心のささやき",
+          "core": "c1",
+          "interpretation": "大した内容のない親しいささやき",
           "gloss": "愛のささやき",
           "status": "verified"
         },
         {
           "key": "mw/4/adjective/—/1",
           "fingerprint": "eba36e3e81e78247ceec6e6a4d24e2e644b542eaea70510b7346839f7a7f95d1",
-          "core": "c2",
-          "interpretation": "結果に影響を与えない",
+          "core": "c1",
+          "interpretation": "結果への影響をゼロと見る",
           "gloss": "重要でない",
           "status": "verified"
         },
@@ -685,8 +653,8 @@
         {
           "key": "extra/think nothing of doing",
           "fingerprint": "ce963f113f69c04a9e9bcfe23409f2a4360f0de3fefe5e46017908ab1ad1bf57",
-          "core": "c2",
-          "interpretation": "大した負担とは考えない",
+          "core": "c1",
+          "interpretation": "負担らしい負担を感じない",
           "gloss": "何とも思わない",
           "status": "verified"
         },

@@ -286,17 +286,17 @@
       "cores": [
         {
           "id": "c1",
-          "image": "項目を並べる",
+          "image": "細長い帯に沿って並ぶ",
           "origin": {
             "parts": [
               {
                 "form": "中英語 liste",
-                "meaning": "細長い帯・縁"
+                "meaning": "細長い帯・縁、縁・境界"
               }
             ],
             "meaning": "細長い帯・縁"
           },
-          "bridge": "細長い紙に名前を書き連ねたことから。"
+          "bridge": "細長い紙に名前を並べれば一覧。細長い帯で周りを区切れば境界になる。"
         },
         {
           "id": "c2",
@@ -309,20 +309,6 @@
               }
             ],
             "meaning": "片側に傾く（語源不詳）"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "帯状に区切る",
-          "origin": {
-            "parts": [
-              {
-                "form": "中英語 liste",
-                "meaning": "縁・境界"
-              }
-            ],
-            "meaning": "縁・境界"
           },
           "bridge": ""
         }
@@ -451,23 +437,23 @@
         {
           "key": "mw/5/noun/2a/1",
           "fingerprint": "900322f39412cfbb70361b7b2687cb9ae1d846f114a4d45483dc49303ae0677f",
-          "core": "c3",
-          "interpretation": "境界で囲った戦いの場",
+          "core": "c1",
+          "interpretation": "帯状の境界から囲まれた競技場へ",
           "gloss": "馬上試合場",
           "status": "verified"
         },
         {
           "key": "mw/5/noun/2b/1",
           "fingerprint": "b8743fe9df6e2b88045db49b1e2100e81dbe73062ad874134c653934b3cf437f",
-          "core": "c3",
-          "interpretation": "勝負の場に足を踏み入れる",
+          "core": "c1",
+          "interpretation": "囲いの中に進み出て勝負に加わる",
           "gloss": "名乗りを上げる",
           "status": "verified"
         },
         {
           "key": "mw/5/noun/3/1",
           "fingerprint": "fd92b5069a69c8271d0a1ad8f58af2d7df300f9a1c049e9a55378620838f6e3e",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "細く帯のように続く色の違い",
           "gloss": "筋",
           "status": "verified"

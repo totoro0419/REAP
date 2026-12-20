@@ -403,31 +403,21 @@
       "cores": [
         {
           "id": "c1",
-          "image": "基準に照らして量や程度を定める",
+          "image": "基準に照らして加減を決める",
           "origin": {
             "parts": [
               {
                 "form": "ラテン語 mensura",
                 "meaning": "測定、測る道具"
-              }
-            ],
-            "meaning": "基準と比べて量を決めること"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "目的に向けて取る手立て",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "英語 measure",
                 "meaning": "定めた分量、処置"
               }
             ],
-            "meaning": "目的を果たすための行動や立法措置"
+            "meaning": "基準と比べて量を決めること"
           },
-          "bridge": "take measuresでは対処のための行動。"
+          "bridge": "物差しを当てれば量が分かり、状況を見計らえば必要な手立てが決まる。"
         }
       ],
       "examples": [
@@ -571,7 +561,7 @@
           "key": "mw/1/noun/5/1",
           "fingerprint": "a0b02770be8131fc141fd42494ebfc53e71f5cf0fbbccd7d0ef3e27c1745cfdf",
           "core": "c1",
-          "interpretation": "両方を余りなく割れる数",
+          "interpretation": "両方を端数なく測れる共通の単位",
           "gloss": "公約数",
           "status": "verified"
         },
@@ -586,8 +576,8 @@
         {
           "key": "mw/1/noun/7/1",
           "fingerprint": "608d91c0cda646f520a00e14e75951b40758a7a0ade9c67249d818419afb1500",
-          "core": "c2",
-          "interpretation": "防止に向けて具体的に動く",
+          "core": "c1",
+          "interpretation": "危険に見合う予防の手立て",
           "gloss": "対策",
           "status": "verified"
         },
@@ -690,8 +680,8 @@
         {
           "key": "extra/pass a measure",
           "fingerprint": "9b1d2eb5c2b5e8bcfbe3cdfd8d3d9cb2a628f8d0db481d02cf54c96a6b798c01",
-          "core": "c2",
-          "interpretation": "議会で決める具体的な手立て",
+          "core": "c1",
+          "interpretation": "必要な措置を議会に諮る案",
           "gloss": "法案",
           "status": "verified"
         },

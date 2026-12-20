@@ -393,21 +393,29 @@
       "cores": [
         {
           "id": "c1",
-          "image": "立てた柱",
+          "image": "定めた場所に据える",
           "origin": {
             "parts": [
               {
                 "form": "ラテン語 postis",
                 "meaning": "柱"
+              },
+              {
+                "form": "イタリア語 posto",
+                "meaning": "置かれた場所"
+              },
+              {
+                "form": "post bail",
+                "meaning": "保釈金を納める（由来の系統は不明）"
               }
             ],
             "meaning": "柱"
           },
-          "bridge": ""
+          "bridge": "目印には柱、人には持ち場を定める。柱に出すように情報を掲げ、保証の金も所定の所に置くと捉える。"
         },
         {
           "id": "c2",
-          "image": "中継して届ける",
+          "image": "中継点を経て届ける",
           "origin": {
             "parts": [
               {
@@ -417,21 +425,7 @@
             ],
             "meaning": "中継用の馬を置く所"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "定められた持ち場",
-          "origin": {
-            "parts": [
-              {
-                "form": "イタリア語 posto",
-                "meaning": "置かれた場所"
-              }
-            ],
-            "meaning": "置かれた場所"
-          },
-          "bridge": ""
+          "bridge": "中継の早馬を使う移動や乗り方も指す。"
         },
         {
           "id": "c4",
@@ -444,20 +438,6 @@
               }
             ],
             "meaning": "後に"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c5",
-          "image": "保釈金を納める",
-          "origin": {
-            "parts": [
-              {
-                "form": "post bail",
-                "meaning": "保釈金を納める（由来の系統は不明）"
-              }
-            ],
-            "meaning": "保釈金を納める（由来の系統は不明）"
           },
           "bridge": ""
         }
@@ -659,7 +639,7 @@
           "key": "mw/4/vt/3b/1",
           "fingerprint": "54685a5a8cae2a99d2aef4ab6d3d7c014a730ec2c6cc9d35939bf940fb459555",
           "core": "c2",
-          "interpretation": "取引の数字を勘定ごとにまとめる",
+          "interpretation": "取引の数字を元帳の各勘定に移す",
           "gloss": "元帳に転記する",
           "status": "verified"
         },
@@ -667,7 +647,7 @@
           "key": "mw/4/vi/1/1",
           "fingerprint": "97287a1e6d7367e4b4c23b3fc24c016a10fd83b740cab9fbfeeabbc05b7132eb",
           "core": "c2",
-          "interpretation": "速歩のリズムに合わせて腰を上下させる",
+          "interpretation": "早馬に乗るように速歩で腰を上下させる",
           "gloss": "軽速歩をする",
           "status": "verified"
         },
@@ -698,7 +678,7 @@
         {
           "key": "mw/6/noun/1a/1",
           "fingerprint": "f1e98c975ce56acad516355b18de2474097684fa89cac49a1cb94cee6fc437b1",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "部隊ごとに守るべき場所",
           "gloss": "配置場所",
           "status": "verified"
@@ -706,7 +686,7 @@
         {
           "key": "mw/6/noun/1a.especially/1",
           "fingerprint": "0668880b9a09938c3b4b1099e79f6c6b12931ba04e7af99c9c6dc7ac79dd8abb",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "見張るために決められた位置",
           "gloss": "持ち場",
           "status": "verified"
@@ -714,7 +694,7 @@
         {
           "key": "mw/6/noun/1b/1",
           "fingerprint": "592e75cc09aafd56abb58b00244fb4996c26b8717eea491b6cbc19fb4a73448b",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "担当の仕事をする位置に着く",
           "gloss": "持ち場",
           "status": "verified"
@@ -722,7 +702,7 @@
         {
           "key": "mw/6/noun/1c/1",
           "fingerprint": "3ba200d8898dcf9bdb1c62aee82e72315ba9e7aa65be40e5ab6fced3c7754a56",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "軍隊が置かれ生活する所",
           "gloss": "駐屯地",
           "status": "verified"
@@ -730,7 +710,7 @@
         {
           "key": "mw/6/noun/1d/1",
           "fingerprint": "090015ae15e8bd61292837a2c891bb3ef4419e7575eac782136e35e120f03583",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "退役軍人の地域ごとの活動拠点",
           "gloss": "支部",
           "status": "verified"
@@ -738,7 +718,7 @@
         {
           "key": "mw/6/noun/1e/1",
           "fingerprint": "0e3e6703bd96377e90ce6fba61843c67486e1dab2cef532f2c1bc4034eb25453",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "軍の一日の終わりを告げるらっぱ",
           "gloss": "消灯らっぱ",
           "status": "verified"
@@ -746,7 +726,7 @@
         {
           "key": "mw/6/noun/2a/1",
           "fingerprint": "19570f208b73b2304aeeaeaa184572894bd0b4622c63adc3ac73b4c61b0f7bfe",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "職務を割り当てられた地位",
           "gloss": "職",
           "status": "verified"
@@ -754,7 +734,7 @@
         {
           "key": "mw/6/noun/2b/1",
           "fingerprint": "921ae0d7aab9ef58ab013577491b6505acb8cd46178b3749bf37f35625225751",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "ゴール付近に選手が構える場所",
           "gloss": "ローポスト",
           "status": "verified"
@@ -762,7 +742,7 @@
         {
           "key": "mw/6/noun/2b.also/1",
           "fingerprint": "de087de071592ba9f90820da89b7362ed4560d528ba30d8ff2e28bc6426831f6",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "ゴール近くを担当する役割",
           "gloss": "ポスト役",
           "status": "verified"
@@ -770,7 +750,7 @@
         {
           "key": "mw/6/noun/3a/1",
           "fingerprint": "eb5331423d8f405869a2f2cd9ada179178f806eb958d6020258d72fd2d04161c",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "交易のために設けた拠点",
           "gloss": "交易所",
           "status": "verified"
@@ -778,7 +758,7 @@
         {
           "key": "mw/7/vt/1a/1",
           "fingerprint": "76fd7f677cdf45ff386c7d6ef05d2b0c12540ad69811e572df8257ead6b452d3",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "任務を与えて決まった所に置く",
           "gloss": "配置する",
           "status": "verified"
@@ -786,7 +766,7 @@
         {
           "key": "mw/7/vt/1b/1",
           "fingerprint": "ef43f9a8b9920b07dafda75bc78fa7b79a18b0e0cb86ef69629eceedb3211e2f",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "旗を定められた位置に据える",
           "gloss": "立てる",
           "status": "verified"
@@ -794,7 +774,7 @@
         {
           "key": "mw/7/vt/2/1",
           "fingerprint": "73611082e0890a0f530776c2441fe0332566657262ff05e0ad50f875eb887786",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "任務先を指定して送り出す",
           "gloss": "赴任させる",
           "status": "verified"
@@ -802,8 +782,8 @@
         {
           "key": "mw/7/vt/3/1",
           "fingerprint": "0478b81937a1ee2c619a075daac4ef7b119c92b7d19b1f6f06a33c805f5476b7",
-          "core": "c5",
-          "interpretation": "保釈の条件になる金を差し出す",
+          "core": "c1",
+          "interpretation": "身柄の保証として金を預ける",
           "gloss": "保釈金を納める",
           "status": "verified"
         },
@@ -842,7 +822,7 @@
         {
           "key": "extra/take up a post",
           "fingerprint": "c8a467dff8f564a9a592893c066b291ac01f9a92ddc85ed94759ae91beaa7e6b",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "新しく任された地位に就く",
           "gloss": "役職",
           "status": "verified"

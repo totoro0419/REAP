@@ -12,17 +12,21 @@
       "cores": [
         {
           "id": "c1",
-          "image": "全体を支える足場",
+          "image": "全体を支える土台",
           "origin": {
             "parts": [
               {
                 "form": "ギリシャ語 basis",
                 "meaning": "一歩・足を置く所"
+              },
+              {
+                "form": "フランス語 base",
+                "meaning": "塩基"
               }
             ],
             "meaning": "立つための土台"
           },
-          "bridge": ""
+          "bridge": "出発点や支えになるものを土台と見る。化学では酸と反応して塩を作るもとの物質を指し、核酸の塩基にも使う。"
         },
         {
           "id": "c2",
@@ -38,20 +42,6 @@
             "detail": "低い・卑しい（古仏語 bas）"
           },
           "bridge": "高さを品位や価値に重ねる。"
-        },
-        {
-          "id": "c3",
-          "image": "化学でいう塩基",
-          "origin": {
-            "parts": [
-              {
-                "form": "フランス語 base",
-                "meaning": "塩基"
-              }
-            ],
-            "meaning": "酸と反応して塩を作る物質"
-          },
-          "bridge": "核酸を構成する塩基も指す。"
         }
       ],
       "examples": [
@@ -250,16 +240,16 @@
         {
           "key": "mw/1/noun/6a/1",
           "fingerprint": "3ba78900227cf7abcbd4f40648945c35a520e496ef3dc39ec712f1f00f30effc",
-          "core": "c3",
-          "interpretation": "酸を中和する相手となる物質",
+          "core": "c1",
+          "interpretation": "酸と反応し塩を作るもとの物質",
           "gloss": "塩基",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/6b/1",
           "fingerprint": "cb55a5d86133945ff04e25ecc04ad3d956d01c12610fc5f8b22b45fbe07964bb",
-          "core": "c3",
-          "interpretation": "核酸の中で対を作る部分",
+          "core": "c1",
+          "interpretation": "核酸を構成し対を作る成分",
           "gloss": "塩基",
           "status": "verified"
         },

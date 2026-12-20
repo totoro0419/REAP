@@ -295,32 +295,22 @@
       "cores": [
         {
           "id": "c1",
-          "image": "それと見分ける印",
+          "image": "それと見分けられる特徴",
           "origin": {
             "parts": [
               {
                 "form": "ギリシャ語 kharassein",
                 "meaning": "刻む"
-              }
-            ],
-            "meaning": "刻みつけた印",
-            "detail": "刻みつけた印（kharaktēr）"
-          },
-          "bridge": "刻んだ印のように、物や人を見分ける特徴へ。"
-        },
-        {
-          "id": "c2",
-          "image": "その人を形づくる人物像",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "ギリシャ語 kharaktēr",
                 "meaning": "刻印・心に刻まれた印"
               }
             ],
-            "meaning": "個人を特徴づける刻印"
+            "meaning": "刻みつけた印",
+            "detail": "刻みつけた印（kharaktēr）"
           },
-          "bridge": "人らしさを、作品で描けば登場人物、周囲が評すれば評判。"
+          "bridge": "文字なら一つの印、人ならその人らしさ。物語の中で特徴を備えた一人ひとりも指す。"
         }
       ],
       "examples": [
@@ -359,7 +349,7 @@
         {
           "key": "mw/1/noun/1d/1",
           "fingerprint": "efc68f0b75885f547af522af2e9588157b4cb806c07b6866e87f91efe5796e64",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "行動に表れたその人の本質",
           "gloss": "人柄",
           "status": "verified"
@@ -375,7 +365,7 @@
         {
           "key": "mw/1/noun/2a/1",
           "fingerprint": "037fafc204964fc1394566899384a13c5ea31e58f8fa8ef3cc3e2982ffbec4f1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "正しい行いを貫く心の強さ",
           "gloss": "人格的な強さ",
           "status": "verified"
@@ -391,15 +381,15 @@
         {
           "key": "mw/1/noun/3a/1",
           "fingerprint": "d9d99d0ef12a1816310ea006565ebe94ce014e537c22b4c7262db876a5bbfea3",
-          "core": "c2",
-          "interpretation": "物語の中に描かれる人",
+          "core": "c1",
+          "interpretation": "物語の中で個性を与えられた人",
           "gloss": "登場人物",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/3b/1",
           "fingerprint": "68ca0f9029461d730e85cfbfe6aa0b52449e1eb46ed97bd82de264ee48b10bb5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "役の人物像を保ったまま",
           "gloss": "役になりきって",
           "status": "verified"
@@ -407,15 +397,15 @@
         {
           "key": "mw/1/noun/3c/1",
           "fingerprint": "fa0cbf5021cd1ecfc6de9ca053026eb37ce1e2c36671ff38b0ea6cd51d261c2b",
-          "core": "c2",
-          "interpretation": "ゲームの中で行動する分身",
+          "core": "c1",
+          "interpretation": "ゲーム内で個性を持つ分身",
           "gloss": "キャラクター",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/3d/1",
           "fingerprint": "e0b89cab7f6e80e08f684d4dd82ff19102e1ff1903a9be50171b063d3afd7152",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "作品の中で人物像を描くこと",
           "gloss": "人物造形",
           "status": "verified"
@@ -423,7 +413,7 @@
         {
           "key": "mw/1/noun/3e/1",
           "fingerprint": "b3def9a545a834f37c460ad26ac868de61bd84da195f6958ae545cd476adc1db",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "様子からある印象を与える人",
           "gloss": "人物",
           "status": "verified"
@@ -431,7 +421,7 @@
         {
           "key": "mw/1/noun/3f/1",
           "fingerprint": "2caaae55ac15544d0675af10c9e99812667f8642b8b10db1b9f54a60aadb175a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "独特の人柄が目を引く人",
           "gloss": "かなり個性的な人",
           "status": "verified"
@@ -495,7 +485,7 @@
         {
           "key": "mw/1/noun/5/1",
           "fingerprint": "8eb886e4616a07dc0d3f4e25cbc4f2917e12817300ca873834a0e13bbd2ef2e9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "周囲の目に映る人物像",
           "gloss": "評判",
           "status": "verified"
@@ -503,7 +493,7 @@
         {
           "key": "mw/1/noun/6/1",
           "fingerprint": "99e7b06b6381f6ade45a8904b4f1ce8b292f99e7f565a50c019b1a07bdff67e6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "その場で担う社会的な役割",
           "gloss": "資格・立場",
           "status": "verified"
@@ -511,7 +501,7 @@
         {
           "key": "mw/1/noun/7/1",
           "fingerprint": "3ea300246818157336e04de2056bca8c7ee13d3accb19453b6e18ec3d70f72e9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "人柄の評価を書き記したもの",
           "gloss": "推薦状",
           "status": "verified"
@@ -519,7 +509,7 @@
         {
           "key": "mw/1/noun/8/1",
           "fingerprint": "dff22299cb71a93ae195904d727e10e3ffe828abda68b24a274648613d919211",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "人物の特徴を短く描いた文章",
           "gloss": "人物素描",
           "status": "verified"
@@ -527,7 +517,7 @@
         {
           "key": "mw/2/adjective/1/1",
           "fingerprint": "2da4321e7a72602ab1ce058b904930a1d7c50b1df121ff3e63f0c8773a70a6f5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "癖のある人物を演じる役柄の",
           "gloss": "個性派の",
           "status": "verified"
@@ -535,7 +525,7 @@
         {
           "key": "mw/2/adjective/2/1",
           "fingerprint": "93b4b32f49dbe440de661704f5fa246ff462d6bb4393314da72be32c837b6aa5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "人物の持ち味が際立つ",
           "gloss": "個性の強い",
           "status": "verified"
@@ -551,7 +541,7 @@
         {
           "key": "extra/out of character",
           "fingerprint": "c980fa0e38486ee9e78dd390a4458fe0b705d31d45c4a73d86e60737203d055f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "いつもの人物像から外れる",
           "gloss": "彼らしくない",
           "status": "verified"

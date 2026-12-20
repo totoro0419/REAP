@@ -123,7 +123,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "声にして届ける",
+          "image": "声にして表す",
           "origin": {
             "parts": [
               {
@@ -133,21 +133,7 @@
             ],
             "meaning": "声・発言"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "動作を捉える向き",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 vox",
-                "meaning": "声・発言"
-              }
-            ],
-            "meaning": "声・発言"
-          },
-          "bridge": ""
+          "bridge": "声そのものから、それに託す意見や表し方へ。文法では、動作のどちら側を主語にして言い表すかを指す。"
         }
       ],
       "examples": [
@@ -195,7 +181,7 @@
           "key": "mw/1/noun/1b(4)/1",
           "fingerprint": "0d61d5f5978e7ce2ba08e64753bb96036ff17250b2690f36d2ae95c0bff21df9",
           "core": "c1",
-          "interpretation": "重なった旋律の中の一本を追う",
+          "interpretation": "重なる歌声のように一つの旋律を追う",
           "gloss": "声部",
           "status": "verified"
         },
@@ -274,8 +260,8 @@
         {
           "key": "mw/1/noun/5/1",
           "fingerprint": "5f810d6f17e76fb0e5e401ed79d5bce5b1a0cba7bf8955ad477c391bc3dbc840",
-          "core": "c2",
-          "interpretation": "動作の受け手から出来事を述べる",
+          "core": "c1",
+          "interpretation": "受け手を主語に動作を言い表す",
           "gloss": "受動態",
           "status": "verified"
         },

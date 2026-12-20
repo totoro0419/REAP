@@ -167,31 +167,21 @@
       "cores": [
         {
           "id": "c1",
-          "image": "縛って自由に動けなくする",
+          "image": "一つの先に縛りつける",
           "origin": {
             "parts": [
               {
                 "form": "古英語 bindan",
                 "meaning": "縛る"
-              }
-            ],
-            "meaning": "bind の過去形・過去分詞"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "行き先が決まっている",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "古ノルド語 buinn",
                 "meaning": "準備ができた"
               }
             ],
-            "meaning": "出発の用意が整った"
+            "meaning": "bind の過去形・過去分詞"
           },
-          "bridge": "出発の準備から、forで向かう先を示す。"
+          "bridge": "物を結びつければ離れられず、義務や必然なら他の道を選べない。行き先を示す語は別由来だが、進路が定まった姿に重なる。"
         },
         {
           "id": "c3",
@@ -235,7 +225,7 @@
           "key": "mw/1/adjective/1b/1",
           "fingerprint": "eb466ed78cf4040c90f8afcf902e54980396e3b2c1f242bbb379c0148b2140d2",
           "core": "c1",
-          "interpretation": "ほかの結末は考えにくい",
+          "interpretation": "結末が一つに決まったように見える",
           "gloss": "きっと～する",
           "status": "verified"
         },
@@ -298,8 +288,8 @@
         {
           "key": "mw/3/adjective/1/1",
           "fingerprint": "939e378c34bf17931f2d1272d1f3af15cfc8478459c79beddce69a1baf675530",
-          "core": "c2",
-          "interpretation": "決まった目的地に向かう",
+          "core": "c1",
+          "interpretation": "進路がforの示す目的地に定まる",
           "gloss": "～行きの",
           "status": "verified"
         },

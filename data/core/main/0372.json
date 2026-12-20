@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "ある側に好意や有利さが傾く",
+          "image": "どちらか一方に傾く",
           "origin": {
             "parts": [
               {
@@ -22,25 +22,15 @@
               {
                 "form": "-or",
                 "meaning": "状態を表す"
-              }
-            ],
-            "meaning": "好意や支持を寄せること"
-          },
-          "bridge": "好意が行動や贈り物にも表れる。"
-        },
-        {
-          "id": "c2",
-          "image": "顔立ちが似ている",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "古フランス語 favor",
                 "meaning": "魅力・好意"
               }
             ],
-            "meaning": "人の外見の魅力"
+            "meaning": "好意や支持を寄せること"
           },
-          "bridge": "「似る」に至る経緯は不確か。"
+          "bridge": "好意が向いた側には利がある。外見については「どちら似か」と考えるとよいが、語史上の経緯は不確か。"
         }
       ],
       "examples": [
@@ -176,7 +166,7 @@
           "key": "mw/2/vt/1c/1",
           "fingerprint": "0e04ff5af755aa89338f29c2d68aa7db4d4f74f1d3bdb8a0cc8c58c0286ba11f",
           "core": "c1",
-          "interpretation": "傷んだ側に負担をかけずに動く",
+          "interpretation": "傷んだ側を優先して負担を減らす",
           "gloss": "かばう",
           "status": "verified"
         },
@@ -207,8 +197,8 @@
         {
           "key": "mw/2/vt/4/1",
           "fingerprint": "be0d337ce6965bd2009af61eb99ae0a75ec5544d5aa60e8e9a31b9d5d1ecb158",
-          "core": "c2",
-          "interpretation": "顔の一部に親の面影がある",
+          "core": "c1",
+          "interpretation": "顔立ちが片方の親の側に寄る",
           "gloss": "～に似ている",
           "status": "verified"
         },

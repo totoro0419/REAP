@@ -12,45 +12,25 @@
       "cores": [
         {
           "id": "c1",
-          "image": "大切に思い心を寄せる",
+          "image": "心から好きで引き寄せられる",
           "origin": {
             "parts": [
               {
                 "form": "古英語 lufu",
                 "meaning": "愛情・親しみ"
-              }
-            ],
-            "meaning": "愛情・親しみ"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "心から好む",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "古英語 lufian",
                 "meaning": "愛する・喜ぶ"
-              }
-            ],
-            "meaning": "愛する・喜ぶ"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "得点がない",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "英語 for love",
                 "meaning": "楽しみのために"
               }
             ],
-            "meaning": "楽しみのために"
+            "meaning": "愛情・親しみ"
           },
-          "bridge": "報酬なしの遊びと結び付ける説がある。"
+          "bridge": "人にも活動にも心が向く。競技の零点は、好きで遊ぶなら報酬はゼロという説に結び付けると覚えやすいが、由来は未確定。"
         }
       ],
       "examples": [
@@ -89,7 +69,7 @@
         {
           "key": "mw/1/noun/2/1",
           "fingerprint": "5b2fda576c94ee6512dc71f4b7e9cafa7e23f3f5757daafbc689f1f4b8840a30",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "ある活動に心が引かれ続けること",
           "gloss": "〜が好きな気持ち",
           "status": "verified"
@@ -97,7 +77,7 @@
         {
           "key": "mw/1/noun/3a/1",
           "fingerprint": "dd1599906e5be23ceccde68f4db54d9093e58592d12940ba56d3983b0ced30ee",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "最も情熱を注ぐ対象",
           "gloss": "本当に好きなもの",
           "status": "verified"
@@ -169,8 +149,8 @@
         {
           "key": "mw/1/noun/8/1",
           "fingerprint": "50e03677d564beb0e32f387eb96c25fc7ccda044ca8f1892cb8b94b811e879da",
-          "core": "c3",
-          "interpretation": "相手側に得点が一つもない",
+          "core": "c1",
+          "interpretation": "無報酬の「無」を点数に重ねる",
           "gloss": "零点",
           "status": "verified"
         },
@@ -217,7 +197,7 @@
         {
           "key": "mw/2/vt/3a/1",
           "fingerprint": "7701829484b206be955f892e838c5d16d0cb0724e88618e9f56fa3d9917d9cc2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "作る過程そのものを楽しむ",
           "gloss": "大好きだ",
           "status": "verified"
@@ -225,7 +205,7 @@
         {
           "key": "mw/2/vt/3b/1",
           "fingerprint": "1bcbdc4c9a05261fedb0bbb82e2834c02490dacb41b2d53ac8cb17c1db086021",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "ある振る舞いを好ましく感じる",
           "gloss": "気に入っている",
           "status": "verified"
@@ -233,8 +213,8 @@
         {
           "key": "mw/2/vt/4/1",
           "fingerprint": "476e35165530372657b0d69ae6b8babc296f5f8c894c367f68692478b4449e3b",
-          "core": "c2",
-          "interpretation": "好みを植物の生育条件に見立てる",
+          "core": "c1",
+          "interpretation": "育ちやすい条件を好みに見立てる",
           "gloss": "〜を好む",
           "status": "verified"
         },
@@ -249,7 +229,7 @@
         {
           "key": "extra/love to do",
           "fingerprint": "deb12243ba0a516747dde8bc390cec4d7367d96945864da857e27399738f2ebe",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "繰り返しすることに喜びを感じる",
           "gloss": "〜するのが大好きだ",
           "status": "verified"
@@ -257,7 +237,7 @@
         {
           "key": "extra/would love to",
           "fingerprint": "ac2efed9c07449fca8b1b66174e6dc3505669dab69f30c9256b599f2822f3663",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "実現すればうれしいという強い希望",
           "gloss": "ぜひ〜したい",
           "status": "verified"
@@ -265,7 +245,7 @@
         {
           "key": "extra/would love someone to do",
           "fingerprint": "9999112ba34cad0d09d04f0bd044d6e9e47a0667fa5d9162622864e7afee48d0",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手がそうしてくれればうれしい",
           "gloss": "ぜひ〜してほしい",
           "status": "verified"
@@ -273,7 +253,7 @@
         {
           "key": "extra/fall in love with",
           "fingerprint": "623fc7846b1b1479086c250bc4b7ac58e36fe73b035a8a5bff42fbbc145f4c79",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "場所に恋するほど心を引かれる",
           "gloss": "すっかり魅了される",
           "status": "verified"
@@ -297,7 +277,7 @@
         {
           "key": "extra/for the love of",
           "fingerprint": "c7a210e6ea4ce3c0e268a27af9c1addb88dcd9a44bfb2c592af3ed9a047f63b9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "競技そのものへの愛着が動機になる",
           "gloss": "好きだから",
           "status": "verified"
@@ -305,7 +285,7 @@
         {
           "key": "extra/a labor of love",
           "fingerprint": "35e89c15896fea77468a3976c7cb4c1b28e35186d2c91100f5b92d225a5ac0f4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "好きなことだから労力を惜しまない",
           "gloss": "好きでやる仕事",
           "status": "verified"
@@ -337,25 +317,15 @@
               {
                 "form": "英語 jobbe of worke",
                 "meaning": "ひと仕事（それ以前は不詳）"
-              }
-            ],
-            "meaning": "ひと仕事（それ以前は不詳）"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "仕組まれた一件",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "英語 job",
                 "meaning": "ひと仕事"
               }
             ],
-            "meaning": "ひと仕事"
+            "meaning": "ひと仕事（それ以前は不詳）"
           },
-          "bridge": "不正な企ても一件の仕事として扱う。"
+          "bridge": "引き受ける仕事から、作業の対象や出来栄えも指す。不正な企ても一件の仕事に見立てられる。"
         },
         {
           "id": "c3",
@@ -441,30 +411,30 @@
           "key": "mw/1/noun/2d/1",
           "fingerprint": "83de997eb00830d44ac53f5600dfab3ea90d199abb502f0cdf0a9103e50a9a7f",
           "core": "c1",
-          "interpretation": "特徴を挙げて品物をくだけて呼ぶ",
+          "interpretation": "出来上がった品を特徴で呼ぶ",
           "gloss": "やつ",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/3a/1",
           "fingerprint": "d033fbf5b08e6c22403dca3770893a7667adac44a45acd28e2daaa35848c2057",
-          "core": "c2",
-          "interpretation": "意図的に仕組んだ一件",
+          "core": "c1",
+          "interpretation": "わざと仕組んだひと仕事",
           "gloss": "やらせ",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/3b/1",
           "fingerprint": "2621f61ec15d73be8553b433d04671d0e0c274373d998e3a8b53e3c9cf92da65",
-          "core": "c2",
-          "interpretation": "内部の人間が手を貸した犯行",
+          "core": "c1",
+          "interpretation": "内側の人が加担したひと仕事",
           "gloss": "内部犯行",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/3b/2",
           "fingerprint": "1ce8d65367f7e0838b7d4c06540612c5277906114149341b02aeb8e23d3488e2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "犯罪を一件の仕事に見立てる",
           "gloss": "銀行強盗",
           "status": "verified"
@@ -504,7 +474,7 @@
         {
           "key": "mw/2/vi/2/1",
           "fingerprint": "c13ae97e53b47053e565241c551fd38fb260948ad28fa058aa4d6ffeacf8dae5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "職務を自分の利益のために使う",
           "gloss": "不正に利得を得る",
           "status": "verified"
@@ -513,7 +483,7 @@
           "key": "mw/2/vt/2/1",
           "fingerprint": "a204d57db37a71a263279b590180fe7ae3c759bd3cb5c6f10b4aff4afce5782f",
           "core": "c1",
-          "interpretation": "必要な期間だけ契約して使う",
+          "interpretation": "ひと仕事の間だけ契約して使う",
           "gloss": "賃借する",
           "status": "verified"
         },
@@ -528,8 +498,8 @@
         {
           "key": "mw/2/vt/5/1",
           "fingerprint": "41a11b9ce16b6767cf27305290a6ac7a548564c78b1bf95dc28474238b86ec23",
-          "core": "c2",
-          "interpretation": "不公平な扱いで機会を奪う",
+          "core": "c1",
+          "interpretation": "不正な一手で機会を奪う",
           "gloss": "不当に奪う",
           "status": "verified"
         },

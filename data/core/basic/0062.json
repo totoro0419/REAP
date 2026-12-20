@@ -12,45 +12,17 @@
       "cores": [
         {
           "id": "c1",
-          "image": "基準点に近づく",
+          "image": "基準となる所へ近づいてくる",
           "origin": {
             "parts": [
               {
                 "form": "古英語 cuman",
-                "meaning": "来る、到着する"
+                "meaning": "来る、到着する、到達する、現れる、知覚できるようになる"
               }
             ],
             "meaning": "ある地点へ移動する"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "ある段階に至る",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 cuman",
-                "meaning": "到達する"
-              }
-            ],
-            "meaning": "進んで到達する"
-          },
-          "bridge": "行き先を場所から時期や状態に広げる。"
-        },
-        {
-          "id": "c3",
-          "image": "姿を現す",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 cuman",
-                "meaning": "現れる、知覚できるようになる"
-              }
-            ],
-            "meaning": "視界に入る"
-          },
-          "bridge": ""
+          "bridge": "話し手のいる所だけでなく、意識の中や、今やがて迎える段階も到着点になる。"
         }
       ],
       "examples": [
@@ -73,7 +45,7 @@
         {
           "key": "mw/1/vi/1c(1)/1",
           "fingerprint": "a363d084710d2db9f4c65b75d0dbe325dd5e57239d75dab1e089f5e454e8644e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "話が進んで次の項目に届く",
           "gloss": "～に移る",
           "status": "verified"
@@ -81,8 +53,8 @@
         {
           "key": "mw/1/vi/1c(2)/1",
           "fingerprint": "b160f34f42cd2a800a42f935d787901390d6e49b819c49fd798f4c23147d18e3",
-          "core": "c3",
-          "interpretation": "季節の現象が初めて現れる",
+          "core": "c1",
+          "interpretation": "季節の現象が身の回りに訪れる",
           "gloss": "訪れる",
           "status": "verified"
         },
@@ -97,7 +69,7 @@
         {
           "key": "mw/1/vi/1d(2)/1",
           "fingerprint": "fd0a42f48fb716d2149ae4e8234b9e91f4cd1311df62f1ce1a46b585d8172da1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "時間をかけて新しい心境に至る",
           "gloss": "～するようになる",
           "status": "verified"
@@ -105,7 +77,7 @@
         {
           "key": "mw/1/vi/1e(1)/1",
           "fingerprint": "d48d35e0ede0878b3a5ce56987b4f080726c55781de9a53a5674be4864009f6d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "過程のどこまで来たかを問う",
           "gloss": "進んでいる",
           "status": "verified"
@@ -121,7 +93,7 @@
         {
           "key": "mw/1/vi/1e(3)/1",
           "fingerprint": "6d08f69a77eb1268eedb5f48fc39440f0ba2678fbfeba5a17892b8242bffa9da",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "始めた所から大きく前進する",
           "gloss": "進歩する",
           "status": "verified"
@@ -137,7 +109,7 @@
         {
           "key": "mw/1/vi/2a(1)/1",
           "fingerprint": "73ae690fbba2c00af7f01416fd7f8b5617068ecb74576933e74d736be8e37a02",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "意見の一致する段階に至る",
           "gloss": "合意に達する",
           "status": "verified"
@@ -145,7 +117,7 @@
         {
           "key": "mw/1/vi/2a(2)/1",
           "fingerprint": "000bdd47eb70ed03f8ee2e7f26d81f0bcbf62af81c7911f28bde3fcb99736f29",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "全額を足してその数値になる",
           "gloss": "合計～になる",
           "status": "verified"
@@ -153,7 +125,7 @@
         {
           "key": "mw/1/vi/2b(1)/1",
           "fingerprint": "68f534f62d3f5c542de41f3eaa90dfc2484e12f31c0ee9c3b13d19342d5aff40",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "考えが意識の中に現れる",
           "gloss": "思い浮かぶ",
           "status": "verified"
@@ -161,7 +133,7 @@
         {
           "key": "mw/1/vi/2b(2)/1",
           "fingerprint": "edb8b6ba9277983f181c6479490bc1862c3a9293bd6be52f8fe505101bc20bcc",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "それまでいなかった人が場に現れる",
           "gloss": "登場する",
           "status": "verified"
@@ -169,7 +141,7 @@
         {
           "key": "mw/1/vi/2c(1)/1",
           "fingerprint": "9221fbfab8d13b50c8012d8a0f238f332a2d50d38a5445135492d20aaef512e5",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "それまでなかった事態が現れる",
           "gloss": "起きる",
           "status": "verified"
@@ -177,7 +149,7 @@
         {
           "key": "mw/1/vi/2c(2)/1",
           "fingerprint": "6d18ae350fcb4be4ddad6205c4b56ff62d5be7e45c459194a80f3bcdb6c72ef1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "その時期が到来したらと見込む",
           "gloss": "～になれば",
           "status": "verified"
@@ -186,14 +158,14 @@
           "key": "mw/1/vi/2d/1",
           "fingerprint": "a73ef5d136ebb02387eb83882cf7ff14320d0de354aa0a937d324bd14f3f145c",
           "core": "c1",
-          "interpretation": "供給の流れを出所までたどる",
+          "interpretation": "こちらへ届く物の出所を示す",
           "gloss": "～から供給される",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/2e/1",
           "fingerprint": "31df7057bf9368cd82ca65f91f7f95f6cacf035fc02f3cb29b346651fc96aecc",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "効力を持つ状態に入る",
           "gloss": "施行される",
           "status": "verified"
@@ -201,7 +173,7 @@
         {
           "key": "mw/1/vi/2f/1",
           "fingerprint": "ac740dd28655c86277dbef7a36a8af5b63eb66d2bc2f179ba186ee71bd86a85e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "制度が及ぶ範囲の内側に入る",
           "gloss": "適用される",
           "status": "verified"
@@ -217,7 +189,7 @@
         {
           "key": "mw/1/vi/2h/1",
           "fingerprint": "5a8dabf35cd63a248d1516413c442ecdba615c277373585c2ec66de0951ad27c",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "加工の結果が目に見えて現れる",
           "gloss": "できる",
           "status": "verified"
@@ -225,15 +197,15 @@
         {
           "key": "mw/1/vi/2i/1",
           "fingerprint": "cd4d0a9d8d80325aed9e02730ff2839acdfac4ab9ec760960ce8c445011c31c4",
-          "core": "c3",
-          "interpretation": "売られる形にどんな種類があるか問う",
+          "core": "c1",
+          "interpretation": "どんな形で買い手に届くかを問う",
           "gloss": "～のものがある",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/2j/1",
           "fingerprint": "64cde93fbeab980cf49e57027e66279ff567be06668b700cd1b7f518ba7540c6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "性的な絶頂に達する俗な表現",
           "gloss": "絶頂に達する",
           "status": "verified"
@@ -242,14 +214,14 @@
           "key": "mw/1/vi/3/1",
           "fingerprint": "b905392715db84e1728c8b39f2cceac88ff7808b609eed9cb30867e1b6acf002",
           "core": "c1",
-          "interpretation": "所有権が次の人に移る",
+          "interpretation": "相続で次の持ち主の手に届く",
           "gloss": "相続される",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/5/1",
           "fingerprint": "066e5bdf278a3fe873e3dfff18b79032a1c38201562232c316be2ecfd748b04e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "手に入る時の値段を示す",
           "gloss": "安くは手に入らない",
           "status": "verified"
@@ -257,15 +229,15 @@
         {
           "key": "mw/1/vi/6/1",
           "fingerprint": "db960b60e6d03b08836ca26a7850d142d6c825b0a89584f22275044781b5c847",
-          "core": "c2",
-          "interpretation": "固定されていた物が緩む",
+          "core": "c1",
+          "interpretation": "固定された物が緩い状態に移る",
           "gloss": "緩くなる",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/1/1",
           "fingerprint": "2755b75176a650e057ad1762fd2bfbf36fde8536058f799a327450cc0e48fc8e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "次の年齢に近づいている",
           "gloss": "もうすぐ～歳になる",
           "status": "verified"
@@ -273,24 +245,24 @@
         {
           "key": "mw/1/vt/2/1",
           "fingerprint": "23f642637714d9cb32a1099cd891ee07c5a43851b7230a502d7cba21b49de720",
-          "core": "c3",
-          "interpretation": "人前で特定の人物を演じる",
+          "core": "c1",
+          "interpretation": "特定の人物を装って人前に現れる",
           "gloss": "～ぶる",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/1/1",
           "fingerprint": "e5084918571ca073ab37e1963d65b3a8d63fc7b662b57d6ef9a625cedcb408ab",
-          "core": "c3",
-          "interpretation": "精液を指す俗語",
+          "core": "c1",
+          "interpretation": "絶頂時に出るものを指す俗語",
           "gloss": "精液",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/2/1",
           "fingerprint": "3a4a13849ff91c53dc3250fbaf8d979b98fad459a020ae6f49110e7dae706eec",
-          "core": "c2",
-          "interpretation": "性的な絶頂を指す俗語",
+          "core": "c1",
+          "interpretation": "絶頂に至ることを名詞で表す",
           "gloss": "オーガズム",
           "status": "verified"
         },
@@ -321,7 +293,7 @@
         {
           "key": "extra/come to do 結果",
           "fingerprint": "3132848b61adb0bd1a1d04d672ec82b70d411ccf182ad8ae5088075e956b9f4e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "今に至る経緯をたずねる",
           "gloss": "～するに至る",
           "status": "verified"
@@ -329,7 +301,7 @@
         {
           "key": "extra/come true",
           "fingerprint": "65b9a084316a089d237cda6197fbe98515e3624c43fa968f14833d72b4ec48b6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "思い描いたことが現実になる",
           "gloss": "実現する",
           "status": "verified"
@@ -337,8 +309,8 @@
         {
           "key": "extra/come as",
           "fingerprint": "c4cb0e38c45032766b1259cb4f13be658f3dcbe63c1e00351f3a756af991d5e5",
-          "core": "c3",
-          "interpretation": "出来事が相手に与えた印象を示す",
+          "core": "c1",
+          "interpretation": "相手に衝撃となって届く",
           "gloss": "衝撃を与える",
           "status": "verified"
         },
@@ -353,7 +325,7 @@
         {
           "key": "extra/come across as",
           "fingerprint": "c8ff7b2e009a168f53167121af28e4e85345cbe679b773e4d9b884e6f7d1e9c3",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "他人に届く印象がそう見える",
           "gloss": "～という印象を与える",
           "status": "verified"
@@ -361,7 +333,7 @@
         {
           "key": "extra/come up",
           "fingerprint": "345f54929d1cf0c81cb3136d52b8b863d18b62c6dda546cbda1996e427d7fade",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "予定外の問題が表面に出る",
           "gloss": "持ち上がる",
           "status": "verified"
@@ -369,15 +341,15 @@
         {
           "key": "extra/come up with",
           "fingerprint": "57fa159d6fccdf477b7250c486ca0fef6bea229bee90484bd671033018bb2f61",
-          "core": "c3",
-          "interpretation": "考えを具体案として出す",
+          "core": "c1",
+          "interpretation": "考えが形になるところまで至る",
           "gloss": "考え出す",
           "status": "verified"
         },
         {
           "key": "extra/come up to",
           "fingerprint": "57a84709f9db380d38e720fa2104c258070253d35022a15db5d9cbb2adba08c2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "期待の水準まで届く",
           "gloss": "期待に応える",
           "status": "verified"
@@ -385,7 +357,7 @@
         {
           "key": "extra/come down to",
           "fingerprint": "8fc0e2fc248812421389a2e86d6f7cf31fe0a2daf348be5d74665bc9f9e46aca",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "検討を重ねて要点一つに絞られる",
           "gloss": "結局～にかかっている",
           "status": "verified"
@@ -393,7 +365,7 @@
         {
           "key": "extra/come down with",
           "fingerprint": "2c98ca7eb257bfe1b9aebc699ae52ad9469ec7cd687470185cf07437672b736f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "体調が悪くなる兆しが出る",
           "gloss": "～にかかりかける",
           "status": "verified"
@@ -409,7 +381,7 @@
         {
           "key": "extra/come out 結果",
           "fingerprint": "2a0fc5379d9feb710688d206676244710c3a1733747b6913b262ff92cc32e854",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "仕上がりが目に見える形で現れる",
           "gloss": "仕上がる",
           "status": "verified"
@@ -417,7 +389,7 @@
         {
           "key": "extra/come out 明らかになる",
           "fingerprint": "a1fe0c1a59796a9c54cb702dfd3f6777e0d1b13d9a43e58291b11672fa7f0953",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "隠れていた事実が世に出る",
           "gloss": "明るみに出る",
           "status": "verified"
@@ -441,7 +413,7 @@
         {
           "key": "extra/come to 意識",
           "fingerprint": "5c1796b964f2d9d365450434f52e0816a1891ee0c3a7a11edc67290797f8bae6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "意識のある状態に戻る",
           "gloss": "気がつく",
           "status": "verified"
@@ -449,7 +421,7 @@
         {
           "key": "extra/come around",
           "fingerprint": "6baa094a85f7350c1c4dbc807eb2a526d723742c65be27069edc6b4428f9170f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "考えが変わり相手の立場に近づく",
           "gloss": "同意するようになる",
           "status": "verified"
@@ -457,7 +429,7 @@
         {
           "key": "extra/come to terms with",
           "fingerprint": "c7fe65bf4b6383ed7ba2847846225d38a89523efc4be15daf4aaa7509a490162",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "つらい現実と折り合える段階に至る",
           "gloss": "受け入れる",
           "status": "verified"
@@ -465,7 +437,7 @@
         {
           "key": "extra/come into view",
           "fingerprint": "ce20e35a5d9886fd10f09040c437193c41c52c87327b9163575edd6ea4f07a64",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "見える範囲の中に入る",
           "gloss": "視界に入る",
           "status": "verified"
@@ -473,7 +445,7 @@
         {
           "key": "extra/come in handy",
           "fingerprint": "a22e88b2f910e16c7dfde979dd994cc12cc6b49d18594cd71f5f4be39b244f12",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "必要な場面で役立つ状態になる",
           "gloss": "役に立つ",
           "status": "verified"
@@ -481,7 +453,7 @@
         {
           "key": "extra/how come",
           "fingerprint": "5a30b527cd9a347e2694214dab0036214d326aee1212a980c00873f22c4b3a63",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "その結果に至った理由を問う",
           "gloss": "どうして",
           "status": "verified"
@@ -497,7 +469,7 @@
         {
           "key": "extra/to come",
           "fingerprint": "cc0769a6cf75d631368c4143bd5ae3a4378eacec1c4d51de9ce7fe4bd056e44e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "今後順にやって来る",
           "gloss": "これからの",
           "status": "verified"
@@ -505,7 +477,7 @@
         {
           "key": "extra/come first",
           "fingerprint": "f17ac05273ff4cea1a6cc3760ebe62dc6911f14e2f1cacf8a342a32e6ab9c333",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "優先順位の最初の位置にある",
           "gloss": "最優先だ",
           "status": "verified"
@@ -513,7 +485,7 @@
         {
           "key": "extra/when it comes to doing",
           "status": "verified",
-          "core": "c2",
+          "core": "c1",
           "gloss": "～となると",
           "interpretation": "話題が特定の分野に移る",
           "fingerprint": "f3d5159bafd9051851641c2d4c6054faa52e0f69150be23a9cd3d76482c74691"

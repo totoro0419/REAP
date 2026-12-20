@@ -101,31 +101,21 @@
       "cores": [
         {
           "id": "c1",
-          "image": "何かが巡ってくる時期",
+          "image": "頃合いが来る",
           "origin": {
             "parts": [
               {
                 "form": "ラテン語 satio",
                 "meaning": "種まき"
-              }
-            ],
-            "meaning": "種まき"
-          },
-          "bridge": "種をまく時期から、物事に適した時期へ。"
-        },
-        {
-          "id": "c2",
-          "image": "ほどよく仕上げる",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "古フランス語 saisonner",
                 "meaning": "熟させる・味をつける"
               }
             ],
-            "meaning": "熟させる・味をつける"
+            "meaning": "種まき"
           },
-          "bridge": "果実が旬に熟して味がよくなることから。"
+          "bridge": "種まきのように、物事にはふさわしい時期がある。旬の実が食べ頃になるように、料理も味を整えてほどよく仕上げる。"
         }
       ],
       "examples": [
@@ -229,7 +219,7 @@
           "key": "mw/1/noun/2d/1",
           "fingerprint": "0a494e815e34242036d1f240283b8101cacb89170d25d8e829c904ec7a6d12b9",
           "core": "c1",
-          "interpretation": "続けて放送する回を一組にする",
+          "interpretation": "まとまった放送期間を一区切りにする",
           "gloss": "シーズン",
           "status": "verified"
         },
@@ -244,7 +234,7 @@
         {
           "key": "mw/1/noun/4/1",
           "fingerprint": "c87e5c89802ac1bb97bf13c3aa68c1148f464ed35a351addc20708361d73ed32",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "料理の味を整えるもの",
           "gloss": "味付け",
           "status": "verified"
@@ -268,15 +258,15 @@
         {
           "key": "mw/2/vt/1a/1",
           "fingerprint": "8c85927669548ad29a7577d9def88c535be9fe1ad6ea20657dd93658dc39d3ec",
-          "core": "c2",
-          "interpretation": "調味料で味を整える",
+          "core": "c1",
+          "interpretation": "調味料でちょうどよい味に仕上げる",
           "gloss": "味付けする",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/1b/1",
           "fingerprint": "37ee0747ba81c578b4b8415252ec4a9596e1daa58bdb89b6e283e668280f2122",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "文章に特色を加えて味わいを出す",
           "gloss": "彩りを添える",
           "status": "verified"
@@ -284,7 +274,7 @@
         {
           "key": "mw/2/vt/1b.especially/1",
           "fingerprint": "a059bb93d2ce920076d7cfb419cdcd6fca231e43e74092140ae4670528a2d927",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "単調さをなくす材料を混ぜる",
           "gloss": "織り交ぜる",
           "status": "verified"
@@ -292,7 +282,7 @@
         {
           "key": "mw/2/vt/2a/1",
           "fingerprint": "46e46cd2a769b93eb57e9e56db3ee4a27fa35969e1350d23c8f1bd93ad5c6f85",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "時間をかけて木を使える状態にする",
           "gloss": "乾燥させる",
           "status": "verified"
@@ -300,15 +290,15 @@
         {
           "key": "mw/2/vt/2b/1",
           "fingerprint": "187a3f5b3d8a236216cecd609c73637aeaddfdb2a7b590ff5c6042b21f489204",
-          "core": "c2",
-          "interpretation": "経験を積ませて力を磨く",
+          "core": "c1",
+          "interpretation": "経験を積ませ一人前に仕上げる",
           "gloss": "鍛える",
           "status": "verified"
         },
         {
           "key": "mw/2/vi/—/1",
           "fingerprint": "1eb29ff509e181ba8309e9bf2731b5a962a1d8ee6cf491bcf42c62e66f8a1d24",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "木材の水分が抜けて安定する",
           "gloss": "乾燥する",
           "status": "verified"
@@ -340,7 +330,7 @@
         {
           "key": "extra/seasoned + 名詞",
           "fingerprint": "a2a4d48679548f18b4b2b01bbb94a23668321aea7a335eccb2fc3d81abc3b4e4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "経験を重ねて判断力が備わった",
           "gloss": "熟練した",
           "status": "verified"

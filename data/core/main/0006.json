@@ -1667,7 +1667,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "内から形にして出す",
+          "image": "際立つ形で外に出す",
           "origin": {
             "parts": [
               {
@@ -1677,42 +1677,20 @@
               {
                 "form": "premere",
                 "meaning": "押す"
-              }
-            ],
-            "meaning": "押し出す",
-            "detail": "押し出す（exprimereの過去分詞expressus）"
-          },
-          "bridge": "心の内から外へ"
-        },
-        {
-          "id": "c2",
-          "image": "はっきり指定した",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "ラテン語 expressus",
                 "meaning": "はっきり示された"
-              }
-            ],
-            "meaning": "明示的な・特別に",
-            "detail": "古仏語expresを経て明示的な、特別にという意味がある"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "特別扱いで早く届ける",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "英語 express",
                 "meaning": "特別にあてた"
               }
             ],
-            "meaning": "特別の使者・急送の便",
-            "detail": "特別の使者、急送の便。列車では特定の駅へ走る便を指した"
+            "meaning": "押し出す",
+            "detail": "押し出す（exprimereの過去分詞expressus）"
           },
-          "bridge": ""
+          "bridge": "内にあるものを表に出して明らかにする。目的を明示して特別に出す使者や便に注目すると、速達や急行にもつながる。"
         }
       ],
       "examples": [
@@ -1767,8 +1745,8 @@
         {
           "key": "mw/1/vt/2/1",
           "fingerprint": "f1f82ea432ea7b0d8342b7107fa67e82969c83ff124ab0638d8c3f9983dab9c3",
-          "core": "c3",
-          "interpretation": "特別扱いで急いで届ける",
+          "core": "c1",
+          "interpretation": "普通の便と分けて急ぎで送り出す",
           "gloss": "速達で送る",
           "status": "verified"
         },
@@ -1800,14 +1778,14 @@
           "key": "mw/1/vt/4.also/1",
           "fingerprint": "73d8d7358d20e1e159e15faaa5868276de94f01d7718141df9ed1b8359451f62",
           "core": "c1",
-          "interpretation": "遺伝情報をもとにタンパク質を作る",
+          "interpretation": "遺伝情報をタンパク質の形で表す",
           "gloss": "タンパク質を発現する",
           "status": "verified"
         },
         {
           "key": "mw/2/adjective/1a/1",
           "fingerprint": "e64e80749717d5662c6e7a14a33cedbd0176491af70640cf5dff3a9e37791668",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "言葉などで明確に示された",
           "gloss": "明示的な",
           "status": "verified"
@@ -1815,7 +1793,7 @@
         {
           "key": "mw/2/adjective/1b/1",
           "fingerprint": "a4e677f3abe68ec8913b0c37ef7b44459ca4e71184cd7a3afcf6de9a13dacfd4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "本人が口にしたとおりの",
           "gloss": "まさにその",
           "status": "verified"
@@ -1823,7 +1801,7 @@
         {
           "key": "mw/2/adjective/2a/1",
           "fingerprint": "7233b40c9c8682d4470dba6181aadc30941d5283c038d415ae43744a3fad424c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "目的をその一点に絞った",
           "gloss": "ほかでもない",
           "status": "verified"
@@ -1831,15 +1809,15 @@
         {
           "key": "mw/2/adjective/2b/1",
           "fingerprint": "32bbc7172057e4a564d316c5a44604fc1cb4e50ffb76e948f8767d6540a82a11",
-          "core": "c2",
-          "interpretation": "特定の用途に限って設けた",
+          "core": "c1",
+          "interpretation": "特定の用途を明確にして設けた",
           "gloss": "専用の",
           "status": "verified"
         },
         {
           "key": "mw/2/adjective/3a/1",
           "fingerprint": "0e074c823d3c5de0c3f83b6c95e4a61cef8b9e075a3d7c217f308ab3a9df2d3b",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "停車駅を絞って早く着く",
           "gloss": "急行の",
           "status": "verified"
@@ -1847,7 +1825,7 @@
         {
           "key": "mw/2/adjective/3b/1",
           "fingerprint": "1229f23ba01570a2da7fd3290c4fc7a98e3646f7b6414d1006b12cdfb1b83b29",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "対象を絞って早く通す",
           "gloss": "少量客専用の",
           "status": "verified"
@@ -1855,7 +1833,7 @@
         {
           "key": "mw/2/adjective/3c(1)/1",
           "fingerprint": "692b798bd6ef69241c12de585fb36ab34f5cba34be52f05d188eb4e93aebb433",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "普通より優先して届ける",
           "gloss": "速達の",
           "status": "verified"
@@ -1863,7 +1841,7 @@
         {
           "key": "mw/2/adjective/3c(2)/1",
           "fingerprint": "ded0b3c9e1d9a141ab791179582a61f576cefe6bec445e5e8c5bfaf8fcd89905",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "優先して運ぶ目印となる",
           "gloss": "速達用の",
           "status": "verified"
@@ -1871,7 +1849,7 @@
         {
           "key": "mw/3/noun/1a(1)/1",
           "fingerprint": "b0cd3d435cf3f11e47ee133a0c79135c8d891dc064d1e7df0203cab85d3d72ea",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "優先して届ける配送方式",
           "gloss": "速達便",
           "status": "verified"
@@ -1879,7 +1857,7 @@
         {
           "key": "mw/3/noun/1a(2)/1",
           "fingerprint": "55f5242e09119b55a35885adfb72c130f1f522bac420c3879a7a9331061cefca",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "急ぎの荷物を扱う業者",
           "gloss": "急送会社",
           "status": "verified"
@@ -1887,15 +1865,15 @@
         {
           "key": "mw/3/noun/1b/1",
           "fingerprint": "02af45b7306f05589971a3706b68a327c614f76ca5efd854749d9fff2148fdc3",
-          "core": "c3",
-          "interpretation": "急ぎの知らせを運ぶ人",
+          "core": "c1",
+          "interpretation": "急ぎの知らせのため特に送る人",
           "gloss": "急使",
           "status": "verified"
         },
         {
           "key": "mw/3/noun/1c/1",
           "fingerprint": "e120277397359e84438d4f2f3eabb247b5549b2e4d4b7940d31926be87cdbfa9",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "急いで届けられた知らせ",
           "gloss": "急報",
           "status": "verified"
@@ -1903,7 +1881,7 @@
         {
           "key": "mw/3/noun/1d/1",
           "fingerprint": "10b5caa40173fcdab9ce9e736b94e37db59b36a4e35bbfa68ae43aea50a289d9",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "優先扱いの便を使って",
           "gloss": "速達で",
           "status": "verified"
@@ -1911,7 +1889,7 @@
         {
           "key": "mw/3/noun/2/1",
           "fingerprint": "fd9f3663f56180a1df7d18703c59ed66c0a3dd47ad1710d035b2fba716166d8e",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "途中の駅を通過して急ぐ列車",
           "gloss": "急行列車",
           "status": "verified"
@@ -1919,7 +1897,7 @@
         {
           "key": "mw/4/adverb/1/1",
           "fingerprint": "076820cc918b34e0c679203d46094b6a2c737217e6fdfdd9867bfa4cbcf08018",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "通常より早く届く扱いで",
           "gloss": "速達で",
           "status": "verified"

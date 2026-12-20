@@ -12,49 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "力を加えて進ませる",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 drīfan",
-                "meaning": "追う・動かす"
-              }
-            ],
-            "meaning": "追う・動かす"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "運転して進む",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 drīfan",
-                "meaning": "追う・動かす"
-              }
-            ],
-            "meaning": "追う・動かす"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "内から突き動かす",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 drīfan",
-                "meaning": "追う・動かす"
-              }
-            ],
-            "meaning": "追う・動かす"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c4",
-          "image": "動力を伝える",
+          "image": "力を伝えて先へ進ませる",
           "origin": {
             "parts": [
               {
@@ -103,7 +61,7 @@
         {
           "key": "mw/1/vt/3c/1",
           "fingerprint": "acf6e79ba99d69c41b2b2277b3039315b5972baafd29c2d54ef2e30cc6f14322",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "回転力を車輪に伝える",
           "gloss": "駆動する",
           "status": "verified"
@@ -127,15 +85,15 @@
         {
           "key": "mw/1/vt/4b/1",
           "fingerprint": "3ff207dfe5339b5a5c5c879581b7ecc7b7ecce59b36fc3a0ba8da03eb8f3455f",
-          "core": "c2",
-          "interpretation": "車の動きを操る",
+          "core": "c1",
+          "interpretation": "車を操って前へ進める",
           "gloss": "運転する",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/4c/1",
           "fingerprint": "bc6ce4fd4dbd4f3e66cc320bd6b778414e9d96aa1f4ae7365ad8e0f39b25f2e4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "人を乗せて目的地まで運ぶ",
           "gloss": "車で送る",
           "status": "verified"
@@ -151,7 +109,7 @@
         {
           "key": "mw/1/vt/5a/1",
           "fingerprint": "da39317ec0271de1c35a4101daea5b115c91c65cbad4f6abfea939c9f12d2b0c",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "恐れが努力を強く促す",
           "gloss": "駆り立てる",
           "status": "verified"
@@ -175,7 +133,7 @@
         {
           "key": "mw/1/vt/5d/1",
           "fingerprint": "ad700176b865f768a57ad7523e0b0a11727525c6a48ac6dacca27cf431222570",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "好奇心が行動の引き金になる",
           "gloss": "〜する気にさせる",
           "status": "verified"
@@ -263,7 +221,7 @@
         {
           "key": "mw/1/vi/2a/1",
           "fingerprint": "c4c450133d072456e6d562e9173c2302e475770ef83285311baa2b39ce4239fb",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "車を操る能力がある",
           "gloss": "運転できる",
           "status": "verified"
@@ -271,7 +229,7 @@
         {
           "key": "mw/1/vi/2b/1",
           "fingerprint": "9408c0bb1d08f94852157adc8e52bd1dd6fd10a76b7976f84a9a2e56bdc0758a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "車に乗って目的地へ移る",
           "gloss": "車で行く",
           "status": "verified"
@@ -287,7 +245,7 @@
         {
           "key": "mw/2/noun/1a/1",
           "fingerprint": "7af8715a5850bdc08de0df303f400cb2ec75cd081005ecf33a2cd07775753f65",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "車で移動する距離を指す",
           "gloss": "車での道のり",
           "status": "verified"
@@ -343,7 +301,7 @@
         {
           "key": "mw/2/noun/2a/1",
           "fingerprint": "c94df091cc66f22ab2bbea60104de81004be3374a40ba3ba2ba52ad9e55bd828",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "家まで車で入るための道",
           "gloss": "車道",
           "status": "verified"
@@ -351,7 +309,7 @@
         {
           "key": "mw/2/noun/2b/1",
           "fingerprint": "a30f3c7a3988fc29a6ac7d27d569535e7bac88bd819a42b21ff25348b589258d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "景色を楽しみながら車で通る道",
           "gloss": "ドライブコース",
           "status": "verified"
@@ -383,7 +341,7 @@
         {
           "key": "mw/2/noun/5a/1",
           "fingerprint": "d1a819ddb3a483d6208c554f994080c14a7b595ff9c9591973f32ea7a23c1716",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "ベルトで回転を伝える仕組み",
           "gloss": "ベルト駆動",
           "status": "verified"
@@ -391,7 +349,7 @@
         {
           "key": "mw/2/noun/5b/1",
           "fingerprint": "bf55fb023aac19fd5df02c817ce0b1afb80fdf479f7b0562144abd732428adee",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "四輪すべてに動力を伝える",
           "gloss": "四輪駆動",
           "status": "verified"
@@ -399,7 +357,7 @@
         {
           "key": "mw/2/noun/5c/1",
           "fingerprint": "2bcf0c07f64ba569bce6aab99fa51a4433e0ff081f74bddacdc1746d3612a650",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "運転操作をする側を示す",
           "gloss": "右ハンドル",
           "status": "verified"
@@ -431,7 +389,7 @@
         {
           "key": "mw/2/noun/7a/1",
           "fingerprint": "9a35d43e3343591dcabb27787448da9accd3ea3d02bde74ec397c12758e13f84",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "体の欲求が行動を促す",
           "gloss": "衝動",
           "status": "verified"
@@ -439,15 +397,15 @@
         {
           "key": "mw/2/noun/7b/1",
           "fingerprint": "c383ac4161a74cfafb7a7043b4dc404670461c2ccb1904c078f4127c4bcbecfb",
-          "core": "c3",
-          "interpretation": "成功を目指す強い気持ち",
+          "core": "c1",
+          "interpretation": "成功へと人を突き動かす気持ち",
           "gloss": "意欲",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/7c/1",
           "fingerprint": "a83559e5b8ac00d4db99156c5576cc3f553173404db13623780636da5c219d07",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "行動を続けさせる内なる力",
           "gloss": "行動力",
           "status": "verified"
@@ -455,7 +413,7 @@
         {
           "key": "mw/2/noun/8/1",
           "fingerprint": "b4924fabc5faa5b92ccaf57c670ac51ad0daeb99302c16abdaf2b78cfe3267b4",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "円盤を動かし情報を読み取る機器",
           "gloss": "読み取り装置",
           "status": "verified"
@@ -463,8 +421,8 @@
         {
           "key": "mw/2/noun/8.broadly/1",
           "fingerprint": "0577ec215b5e6fe3b5489c1b4f57a08afcfdc7cccfadcdff00e092f813e72ee1",
-          "core": "c4",
-          "interpretation": "情報を読み書きする保存先",
+          "core": "c1",
+          "interpretation": "円盤を動かす装置の名を保存先にも使う",
           "gloss": "記憶装置",
           "status": "verified"
         },
@@ -479,7 +437,7 @@
         {
           "key": "extra/drive off",
           "fingerprint": "04d1e9ec77bf113cdfb2c8fa2c34a55d4b5903451f6b6a9e7d77ffc54a930dbd",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "車がその場を離れる",
           "gloss": "走り去る",
           "status": "verified"
@@ -527,8 +485,8 @@
         {
           "key": "extra/go for a drive",
           "fingerprint": "33885168b8f154dfd15a2f425922791181350d0c00e19b1c2112080109dd6b87",
-          "core": "c2",
-          "interpretation": "移動そのものを楽しむ外出",
+          "core": "c1",
+          "interpretation": "車を走らせることを楽しむ外出",
           "gloss": "ドライブ",
           "status": "verified"
         },

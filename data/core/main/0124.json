@@ -12,31 +12,21 @@
       "cores": [
         {
           "id": "c1",
-          "image": "外から見える面",
+          "image": "外に向けた顔",
           "origin": {
             "parts": [
               {
                 "form": "ラテン語 facies",
                 "meaning": "外見・顔"
-              }
-            ],
-            "meaning": "目に映る姿や顔"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "正面を向け合う",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "古仏語 face",
                 "meaning": "顔・外見"
               }
             ],
-            "meaning": "顔・外見"
+            "meaning": "目に映る姿や顔"
           },
-          "bridge": "顔を相手の方へ向ける"
+          "bridge": "人の顔のように外から見える側が物の面。顔を何かに向けると、それと向き合う。"
         }
       ],
       "examples": [
@@ -235,7 +225,7 @@
         {
           "key": "mw/2/vt/1/1",
           "fingerprint": "e44cc1da0e3547581fc385021cd95ddff5f2bfd91bfd964b377d527c46b862f4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手の正面に立って接する",
           "gloss": "面と向かう",
           "status": "verified"
@@ -244,7 +234,7 @@
           "key": "mw/2/vt/2a/1",
           "fingerprint": "c07a4cd470629d2ec793987e6ec5d9ca673512ccf7819adf57e8c01c4c4d63e8",
           "core": "c1",
-          "interpretation": "縁の裏に別布を当てて整える",
+          "interpretation": "縁の表を整えるため裏に別布を当てる",
           "gloss": "見返しを付ける",
           "status": "verified"
         },
@@ -259,7 +249,7 @@
         {
           "key": "mw/2/vt/3/1",
           "fingerprint": "50ec1345a60988249e6a59a73a01008742cccaf4146409d985d87e18425f6230",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "勝負の相手と向かい合う",
           "gloss": "対戦する",
           "status": "verified"
@@ -267,7 +257,7 @@
         {
           "key": "mw/2/vt/4a/1",
           "fingerprint": "a102b5bcb7e52b0df5c279442ea8f4f64a6169e1582969650031da6bae515adb",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "正面が相手の側に来るようにする",
           "gloss": "顔を向ける",
           "status": "verified"
@@ -275,7 +265,7 @@
         {
           "key": "mw/2/vt/4b/1",
           "fingerprint": "668a3bff8efde2fa2588cc7826ac290c9ace6f18faa28ae83a7ba9eb4661d7f5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "正面の先に景色が広がる",
           "gloss": "面している",
           "status": "verified"
@@ -283,7 +273,7 @@
         {
           "key": "mw/2/vt/5a/1",
           "fingerprint": "5a182d5b80b86bc62762cb6364678e2fc7653f66d7968ad572aa65a23796210f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "不都合でも目をそらさずに見る",
           "gloss": "直視する",
           "status": "verified"
@@ -291,7 +281,7 @@
         {
           "key": "mw/2/vt/5b/1",
           "fingerprint": "a08c5ed73d7896607fb18f19571726d065806eca5b04d1961c8c7b16dd307423",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "正面から向き合って相手を退かせる",
           "gloss": "ひるまずに退ける",
           "status": "verified"
@@ -299,7 +289,7 @@
         {
           "key": "mw/2/vt/6a/1",
           "fingerprint": "23b239b93a3dbe2d688d42491c6710d991d6cfbdcf3f40be590fc5414c91b33f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "厳しい状況が目前に迫る",
           "gloss": "直面する",
           "status": "verified"
@@ -307,7 +297,7 @@
         {
           "key": "mw/2/vt/6b/1",
           "fingerprint": "a04277014767b53cbce7a46eb4bfb614a1dfdefff6b135c52c0f7122727e14bf",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "対処すべきものが目の前に現れる",
           "gloss": "立ちはだかる",
           "status": "verified"
@@ -315,7 +305,7 @@
         {
           "key": "mw/2/vt/6c/1",
           "fingerprint": "fcc15c104d2cc09bcc8a074a02ce67b7aeb68f0854392a61aff0f549f7763bb1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "目をそらせないよう前に示す",
           "gloss": "突きつける",
           "status": "verified"
@@ -323,7 +313,7 @@
         {
           "key": "mw/2/vi/1/1",
           "fingerprint": "06ef0b8381edb0d2adf4910c391b05440e36bb5cdcd7c4468bbceeff88e5ee22",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "正面が一定の方角を指す",
           "gloss": "向いている",
           "status": "verified"
@@ -331,7 +321,7 @@
         {
           "key": "mw/2/vi/2/1",
           "fingerprint": "9281e3d7e80c2f1b527b44fc36095bad5766a8d01d620f7da55535bc2ed44224",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "体の正面を別の方へ向ける",
           "gloss": "向きを変える",
           "status": "verified"
@@ -339,7 +329,7 @@
         {
           "key": "extra/face up to",
           "fingerprint": "bc2f03a3ad5a16a9b2e82c061b530e5b90b12135d020b1aae7934dab0bcc7fb2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "避けていた事実を正面から認める",
           "gloss": "向き合って認める",
           "status": "verified"
@@ -347,7 +337,7 @@
         {
           "key": "extra/in the face of",
           "fingerprint": "b025755a1d25e774f17db9f4e513113c2dec15d9c0e541c727030224113108f3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "厳しいものが目の前にある中で",
           "gloss": "〜を前にして",
           "status": "verified"
@@ -355,7 +345,7 @@
         {
           "key": "extra/be faced with",
           "fingerprint": "e481019791692605b2966ae77bbcea9d29683ca9004d1b594eed73c10c0b59d3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "問題を目の前に突きつけられて",
           "gloss": "直面して",
           "status": "verified"
@@ -363,7 +353,7 @@
         {
           "key": "extra/face to face",
           "fingerprint": "d7f3b6cb5a84f532311bc06623bd57b3a4d1b6e0c5e1c95390602287914305c0",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "互いの顔が見える距離で会う",
           "gloss": "直接会って",
           "status": "verified"
@@ -371,8 +361,8 @@
         {
           "key": "extra/face the music",
           "fingerprint": "845204682e72e0170a5cbcc6b4561a880860ab09bccb971245f599e541891e22",
-          "core": "c2",
-          "interpretation": "自分が招いた結果から逃げない",
+          "core": "c1",
+          "interpretation": "自分が招いた結果に正面から向き合う",
           "gloss": "結果を引き受ける",
           "status": "verified"
         },

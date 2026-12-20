@@ -12,31 +12,17 @@
       "cores": [
         {
           "id": "c1",
-          "image": "帰り着く本拠",
+          "image": "自分の収まるべき所",
           "origin": {
             "parts": [
               {
                 "form": "古英語 ham",
-                "meaning": "住居、故郷"
+                "meaning": "住居、故郷、住まい"
               }
             ],
             "meaning": "生活のよりどころ"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "ぴたりと届く",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 ham",
-                "meaning": "住まい"
-              }
-            ],
-            "meaning": "帰り着く所"
-          },
-          "bridge": "帰るべき所を、物が収まる位置や働きかけの到達点として捉える。"
+          "bridge": "人なら帰る家、物ならぴたりと収まる位置。言葉なら、伝える相手の心がその行き先になる。"
         }
       ],
       "examples": [
@@ -123,7 +109,7 @@
         {
           "key": "mw/1/noun/6/1",
           "fingerprint": "3f627b6fcc9173d44832a4000a392e3004ddde1308c381ad7954cc88f1b9ea58",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "ゲームで戻るべき特定の地点",
           "gloss": "ゴール",
           "status": "verified"
@@ -131,7 +117,7 @@
         {
           "key": "mw/1/noun/6.especially/1",
           "fingerprint": "811eb3b7bb4b84648fe1b845384eec448873dbd6d03b8fd0f5ab4a6905aea0d9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一周して戻り得点になる地点",
           "gloss": "本塁",
           "status": "verified"
@@ -147,7 +133,7 @@
         {
           "key": "mw/2/adverb/2a/1",
           "fingerprint": "5c9665a343b30afc0811fd3f99a68e2ca805883cbfbd74d7f860fee27626fd86",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "本来収まる位置まで押し込む",
           "gloss": "奥まで",
           "status": "verified"
@@ -155,7 +141,7 @@
         {
           "key": "mw/2/adverb/2b/1",
           "fingerprint": "ded07ba658dd40edede33bcfcfbbdc872176c25f809e81fbe5b0c6c07c85b086",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "ボールを得点になる位置まで送る",
           "gloss": "ゴールに",
           "status": "verified"
@@ -163,7 +149,7 @@
         {
           "key": "mw/2/adverb/3/1",
           "fingerprint": "cc2bdc3790baec0afe9a8abe077ee949da1bc60e94296ef0aed0b39885876332",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "言葉が実感を伴って心に届く",
           "gloss": "身にしみる",
           "status": "verified"
@@ -211,7 +197,7 @@
         {
           "key": "mw/4/vi/3/1",
           "fingerprint": "177ae2aa65a64e7038143250951245d907dddf0506c98632d2c84e1fc588ad73",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "手がかりを追って発信源に近づく",
           "gloss": "～を目指して進む",
           "status": "verified"
@@ -219,7 +205,7 @@
         {
           "key": "mw/4/vi/4/1",
           "fingerprint": "1045972576b0322459ca09740c28ec844ef760c3975fe00e562cc4f230ed98f2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "論点を一つの的に絞っていく",
           "gloss": "～に焦点を絞る",
           "status": "verified"
@@ -251,7 +237,7 @@
         {
           "key": "extra/bring home to",
           "fingerprint": "598842805bed713b1e8d1aaef4052e7c5e61e3f19404b0bf021bebc3dfdc8b93",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "事実の重みが心に届くようにする",
           "gloss": "実感させる",
           "status": "verified"
@@ -259,7 +245,7 @@
         {
           "key": "extra/drive home",
           "fingerprint": "a764b3bfab52248ade6587eac1b11ab1da3e0d7d6475ee90854d9407a070a397",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "要点が確実に伝わるまで押し込む",
           "gloss": "強く印象づける",
           "status": "verified"
@@ -436,7 +422,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "たどる道筋",
+          "image": "ひと続きにたどる道筋",
           "origin": {
             "parts": [
               {
@@ -446,21 +432,7 @@
             ],
             "meaning": "走ること、進路"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "順に並ぶひとまとまり",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 cursus",
-                "meaning": "走行、進路"
-              }
-            ],
-            "meaning": "進んでいく道筋"
-          },
-          "bridge": "進む順序に目を向けると、続けて行う一組や順番に置く一段が見えてくる。"
+          "bridge": "順を追って進む過程と、その流れの一区切りの両方を指せる。"
         }
       ],
       "examples": [
@@ -547,7 +519,7 @@
         {
           "key": "mw/1/noun/4a/1",
           "fingerprint": "2845ceb9e8ab1739ea8fda31657fb4dba34f770ffed5c90fbbe76578174077d3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一つのテーマを順に学ぶ授業",
           "gloss": "講座",
           "status": "verified"
@@ -555,7 +527,7 @@
         {
           "key": "mw/1/noun/4a.also/1",
           "fingerprint": "48f113f9e7974a787025221cb613328a991d4c1dcd97a3782e077318798d82bb",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "修了までの学びをまとめたもの",
           "gloss": "課程",
           "status": "verified"
@@ -563,7 +535,7 @@
         {
           "key": "mw/1/noun/4b/1",
           "fingerprint": "346dbd4aa9ad5118717b0fbf7b3c1d1d1c5f77d5cde8d5fe70a4e7b9074392c0",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "決めた期間に続ける一組の治療",
           "gloss": "一連の投薬",
           "status": "verified"
@@ -571,7 +543,7 @@
         {
           "key": "mw/1/noun/5a/1",
           "fingerprint": "fc365515cccc864d3202af3c9e1cd984e12ab4c3448062d7d2e28f75ae871ef6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "食事で順に出される一皿",
           "gloss": "料理",
           "status": "verified"
@@ -579,7 +551,7 @@
         {
           "key": "mw/1/noun/5b/1",
           "fingerprint": "7f24a5a5efe2a60d8a62ea68278c3291da6cb66c8125e43c7626a33a25bc98b8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "面に沿って一続きに敷いたもの",
           "gloss": "一層",
           "status": "verified"
@@ -587,8 +559,8 @@
         {
           "key": "mw/1/noun/5b.especially/1",
           "fingerprint": "cdd6800d0b0e91cde3dbd057926538d5662b260155151499754f6a9e6b03811d",
-          "core": "c2",
-          "interpretation": "横に一列並べて積む単位",
+          "core": "c1",
+          "interpretation": "横に一続きに積んだ部分",
           "gloss": "一段",
           "status": "verified"
         },

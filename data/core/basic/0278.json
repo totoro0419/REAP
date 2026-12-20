@@ -12,17 +12,21 @@
       "cores": [
         {
           "id": "c1",
-          "image": "光で見える",
+          "image": "辺りを照らす光",
           "origin": {
             "parts": [
               {
                 "form": "古英語 lēoht",
                 "meaning": "光・昼の明るさ"
+              },
+              {
+                "form": "古英語 līehtan",
+                "meaning": "火をつける・照らす"
               }
             ],
             "meaning": "光・昼の明るさ"
           },
-          "bridge": ""
+          "bridge": "目に見える明るさを、火をともして生む側からも、光を受けて見える側からも捉える。"
         },
         {
           "id": "c2",
@@ -40,7 +44,7 @@
         },
         {
           "id": "c3",
-          "image": "降りてとまる",
+          "image": "降りて一点に落ち着く",
           "origin": {
             "parts": [
               {
@@ -49,20 +53,6 @@
               }
             ],
             "meaning": "降りる"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c4",
-          "image": "明かりを生む",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 līehtan",
-                "meaning": "火をつける・照らす"
-              }
-            ],
-            "meaning": "火をつける・照らす"
           },
           "bridge": ""
         }
@@ -208,7 +198,7 @@
           "key": "mw/1/noun/8/1",
           "fingerprint": "61729445c233d8cbc84505ba0b0577507c84adf94fd120e8f893d1ce5b75a1a9",
           "core": "c1",
-          "interpretation": "明るさを読むための助けにする",
+          "interpretation": "文字が見えるように照らす",
           "gloss": "明かり",
           "status": "verified"
         },
@@ -232,7 +222,7 @@
           "key": "mw/1/noun/11/1",
           "fingerprint": "dc78b038d8bda0b1488fe96b4a86dd54300c03a64fd6aaa6079ad56d11abe6d7",
           "core": "c1",
-          "interpretation": "本人の判断を導く基準",
+          "interpretation": "自分の進む道を照らす判断基準",
           "gloss": "自分なりの基準",
           "status": "verified"
         },
@@ -279,7 +269,7 @@
         {
           "key": "mw/1/noun/16/1",
           "fingerprint": "aede49e0f8cf2757d117d4e3963172bcd4ae6b8c40b74781730ccd95313e116f",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "別のものに点火するための火",
           "gloss": "火",
           "status": "verified"
@@ -296,7 +286,7 @@
           "key": "mw/2/adjective/2a/1",
           "fingerprint": "fd6cb728ade0f001e9e3aa7927439a73360adcc9cfbe6ef4a1e5a2c3c18c4343",
           "core": "c1",
-          "interpretation": "色の濃さが小さい",
+          "interpretation": "明るく見えるほど色が薄い",
           "gloss": "色が薄い",
           "status": "verified"
         },
@@ -319,7 +309,7 @@
         {
           "key": "mw/3/vi/1/1",
           "fingerprint": "d926849c03abaa9681b1dbf08657064dff5a10ed3f8a1f050f51f718b3cbd7a4",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "画面が光を発し始める",
           "gloss": "点灯する",
           "status": "verified"
@@ -327,7 +317,7 @@
         {
           "key": "mw/3/vi/2/1",
           "fingerprint": "f42ce80c70af6b200ae4d4e6ea74c0d13ef8ef4b46b4f262461fd4accbd7f02e",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "燃え始める状態になる",
           "gloss": "火がつく",
           "status": "verified"
@@ -335,7 +325,7 @@
         {
           "key": "mw/3/vi/3/1",
           "fingerprint": "2b8eba95d9084f056882e48c4c072cbac7421321401bf0139b81a7f583956639",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "たばこの先に点火する",
           "gloss": "たばこに火をつける",
           "status": "verified"
@@ -343,7 +333,7 @@
         {
           "key": "mw/3/vt/1/1",
           "fingerprint": "5f7306eb810a275108cddabf130801e4d1db0f46c82e02ef8b2940de69f120d8",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "芯に火を移す",
           "gloss": "火をともす",
           "status": "verified"
@@ -351,7 +341,7 @@
         {
           "key": "mw/3/vt/2a/1",
           "fingerprint": "21579eceac4a744da0d16cc909851b0677a0e221b2776b2dd19a154acb9a4090",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "前を照らして歩く人を導く",
           "gloss": "足元を照らして案内する",
           "status": "verified"
@@ -359,7 +349,7 @@
         {
           "key": "mw/3/vt/2b/1",
           "fingerprint": "9a80ce55bf5f8fef8c37573d74918eceb4d17084ff610051a52d0066c377d337",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "光を当てて道を見えるようにする",
           "gloss": "照らす",
           "status": "verified"
@@ -367,7 +357,7 @@
         {
           "key": "mw/3/vt/2c/1",
           "fingerprint": "5c63d0e2d9f67d9ed0da1f96862cfe5971e732dc63b547e2cf32ec623359cad0",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "喜びが表情を明るくする",
           "gloss": "顔を輝かせる",
           "status": "verified"
@@ -416,7 +406,7 @@
           "key": "mw/4/adjective/2b/1",
           "fingerprint": "bb7ec60a694fc1f4ce846c68f3ef64e0117347d87dde57524bfdd26f2c1bb3e0",
           "core": "c2",
-          "interpretation": "走る車の数が少ない",
+          "interpretation": "車がまばらで道が混まない",
           "gloss": "交通量が少ない",
           "status": "verified"
         },
@@ -640,7 +630,7 @@
           "key": "mw/6/vi/3/1",
           "fingerprint": "163c33dc64d81e63dc2df5055b295d4a6be18c8182c5a398c7a91f2bb75fa9b0",
           "core": "c3",
-          "interpretation": "疑いの行き先が特定の人に定まる",
+          "interpretation": "疑いが特定の人の上に落ち着く",
           "gloss": "向けられる",
           "status": "verified"
         },
@@ -695,7 +685,7 @@
         {
           "key": "extra/light up（表情）",
           "fingerprint": "bb0ee5254a4bc49d7568005b09f081c43b5fa3b8e8975c28f0fd2f0e8c1640ca",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "喜びで瞳が輝き始める",
           "gloss": "目を輝かせる",
           "status": "verified"
@@ -704,7 +694,7 @@
           "key": "extra/light into",
           "fingerprint": "b74145ba37f926389dacf0aeede6b2dba1d45590027fa3c900586e730872b76c",
           "core": "c3",
-          "interpretation": "怒りの矛先が一気に相手に向かう",
+          "interpretation": "相手に飛びかかる勢いで責める",
           "gloss": "しかりつける",
           "status": "verified"
         },
@@ -737,31 +727,25 @@
       "cores": [
         {
           "id": "c1",
-          "image": "食い込む部分",
+          "image": "ひとかじり",
           "origin": {
             "parts": [
               {
                 "form": "古英語 bite",
                 "meaning": "かむこと"
+              },
+              {
+                "form": "古英語 bita",
+                "meaning": "かみ取った一片"
+              },
+              {
+                "form": "古英語 bītan",
+                "meaning": "歯でかむ"
               }
             ],
             "meaning": "かむこと"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "小さなひとかけら",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 bita",
-                "meaning": "かみ取った一片"
-              }
-            ],
-            "meaning": "かみ取った一片"
-          },
-          "bridge": ""
+          "bridge": "歯が食い込む側に注目すれば刃やはみ、かみ取る側に注目すれば小さな一片。"
         },
         {
           "id": "c3",
@@ -778,20 +762,6 @@
               }
             ],
             "meaning": "二進数一桁"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c4",
-          "image": "歯でかみ切る",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 bītan",
-                "meaning": "歯でかむ"
-              }
-            ],
-            "meaning": "歯でかむ"
           },
           "bridge": ""
         }
@@ -840,7 +810,7 @@
         {
           "key": "mw/3/noun/1/1",
           "fingerprint": "35319aee180f0ce362707b820df0e22a826d5ac1dcb52dec3552dff44e338c7c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "食べ物から取り分けた少量",
           "gloss": "一切れ",
           "status": "verified"
@@ -848,7 +818,7 @@
         {
           "key": "mw/3/noun/1.especially/1",
           "fingerprint": "031e3425302312689d505bc6e68bc968ae3f185abd8c7062672010371cd7d3c4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "全体の中のおいしい部分",
           "gloss": "小片",
           "status": "verified"
@@ -856,7 +826,7 @@
         {
           "key": "mw/3/noun/2a/1",
           "fingerprint": "0adf2523385cac0bfae4b95afafa6a3dff893396f1fc625c90b5907e000839a0",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "ちぎれた小さな部分",
           "gloss": "紙切れ",
           "status": "verified"
@@ -864,7 +834,7 @@
         {
           "key": "mw/3/noun/2b(1)/1",
           "fingerprint": "4b75e588cae70cfc0a18c4bfc74f3bb9960724a99cbbdc2f859bc9cbb8a29cfa",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "小額を表す一枚の硬貨",
           "gloss": "硬貨",
           "status": "verified"
@@ -872,15 +842,15 @@
         {
           "key": "mw/3/noun/2b(2)/1",
           "fingerprint": "335edf7779b54184398fa97a30f5965d352db296fb0b2fe0bf60f6d532be62e4",
-          "core": "c2",
-          "interpretation": "一ドルの八分の一に当たる単位",
+          "core": "c1",
+          "interpretation": "一ドルを八つに分けた一片",
           "gloss": "八分の一ドル",
           "status": "verified"
         },
         {
           "key": "mw/3/noun/3a/1",
           "fingerprint": "cc2165843b6edc4da4013bcc6ac7f93dc387394a57dd43f9618c3100a0e25f4d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "時間の短いひとかたまり",
           "gloss": "少しの間",
           "status": "verified"
@@ -888,7 +858,7 @@
         {
           "key": "mw/3/noun/3b/1",
           "fingerprint": "003b3bd977f79b7f32494b1d4aea247dd5ae621a9506cf3f9d889270f491b4d7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "程度をわずかに変える",
           "gloss": "少し",
           "status": "verified"
@@ -896,7 +866,7 @@
         {
           "key": "mw/3/noun/3c(1)/1",
           "fingerprint": "1bdf4ceca60539a1ccaf3963ca6ea06052a19cb407fb227977fc252dfcc21a59",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "出番の少ない役",
           "gloss": "端役",
           "status": "verified"
@@ -904,7 +874,7 @@
         {
           "key": "mw/3/noun/3c(2)/1",
           "fingerprint": "ebf408b59735c31f0eea17f37d34eb653b6bd3c6f91ac82bb16001e769ce4b1b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "芸の中の短い一まとまり",
           "gloss": "小ネタ",
           "status": "verified"
@@ -912,8 +882,8 @@
         {
           "key": "mw/3/noun/4/1",
           "fingerprint": "a87fda1d621c4fd8cadec985c2e9261ca912ccda3d92eeb3438b071d316a43a6",
-          "core": "c2",
-          "interpretation": "細部までひっくるめた一式",
+          "core": "c1",
+          "interpretation": "小さな一片まで残さず含める",
           "gloss": "何もかも",
           "status": "verified"
         },
@@ -936,7 +906,7 @@
         {
           "key": "mw/5/past tense of bite/—/1",
           "fingerprint": "10430588e07e7dc96f46daa682fa392b7f95ade64b9e8c9aef76d0899752198b",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "歯を食い込ませて切断した",
           "gloss": "かみ切った",
           "status": "verified"
@@ -944,7 +914,7 @@
         {
           "key": "extra/a bit of a",
           "fingerprint": "054e9c1979552d115307a27b76a378973810043dddd3b9bbca70359a8db61b61",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "難しさを控えめに言う",
           "gloss": "ちょっとした",
           "status": "verified"
@@ -952,7 +922,7 @@
         {
           "key": "extra/quite a bit",
           "fingerprint": "e612d8e7a2b7bcdf937d7df802a7cfd054f0920ad7ecdc12977430406400b90a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "少しを強めて相当な量を示す",
           "gloss": "かなり",
           "status": "verified"
@@ -960,7 +930,7 @@
         {
           "key": "extra/not a bit",
           "fingerprint": "bd3877783993416ecc0b49e59456423686f683e01522da573787a5f8c08c6a90",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "わずかな程度まで否定する",
           "gloss": "少しも〜ない",
           "status": "verified"
@@ -968,7 +938,7 @@
         {
           "key": "extra/every bit as ... as",
           "fingerprint": "7ba0ccd6e96620786f1a059eb7e600e114947af52c120491515d809f1f590047",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "細部に至るまで同じ程度",
           "gloss": "まったく同じくらい",
           "status": "verified"
@@ -976,7 +946,7 @@
         {
           "key": "extra/bit by bit",
           "fingerprint": "aeb150379cd51de08999c889e7d1853c69f8f15615c5384a18d6d525ef162525",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "小さな単位を一つずつ重ねる",
           "gloss": "少しずつ",
           "status": "verified"
@@ -984,7 +954,7 @@
         {
           "key": "extra/bits and pieces",
           "fingerprint": "9555356a667cd272b63e414579ecd4591d3fb7a4ad18bc3c4d6ef6834728ae8e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "まとまらず離れた部分だけ",
           "gloss": "断片",
           "status": "verified"
@@ -992,7 +962,7 @@
         {
           "key": "extra/to bits",
           "fingerprint": "498b3849fd4277b4560164cd78eb67867720ac5e286917db28645179ad30fe4a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "細かな破片に分かれる",
           "gloss": "粉々に",
           "status": "verified"
@@ -1000,7 +970,7 @@
         {
           "key": "extra/do one's bit",
           "fingerprint": "31d8a5391d07f708d4dcd05d794046f9f290d3af26a9567cea0800300eaa9bb4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "全体の仕事のうち自分の分",
           "gloss": "役割",
           "status": "verified"
@@ -1008,7 +978,7 @@
         {
           "key": "extra/the best bit（英）",
           "fingerprint": "fd31c58272938571e64c805ca173c3ce08c2f21b036299436e69540d1f1d6bdb",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "物語から切り取った一場面",
           "gloss": "部分",
           "status": "verified"
@@ -1016,7 +986,7 @@
         {
           "key": "extra/not a bit（補完）",
           "status": "verified",
-          "core": "c2",
+          "core": "c1",
           "gloss": "少しも〜ない",
           "interpretation": "わずかな程度さえ否定する",
           "fingerprint": "017b4a0bdd1178be14eaca9cc5e4217ecbcfb4c0bfd2e2eef204243e1cf26009"

@@ -12,45 +12,21 @@
       "cores": [
         {
           "id": "c1",
-          "image": "印を刻んで記す",
+          "image": "線を刻んで記す",
           "origin": {
             "parts": [
               {
                 "form": "古ノルド語 skor",
                 "meaning": "刻み目"
-              }
-            ],
-            "meaning": "刻み目"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "得点をものにする",
-          "origin": {
-            "parts": [
-              {
-                "form": "古ノルド語 skor",
-                "meaning": "刻み目"
-              }
-            ],
-            "meaning": "刻み目"
-          },
-          "bridge": "刻んで記す点から、成果を得ることへ。"
-        },
-        {
-          "id": "c3",
-          "image": "音の組み立てを記す",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "score",
                 "meaning": "線で区切った楽譜"
               }
             ],
-            "meaning": "線で区切った楽譜"
+            "meaning": "刻み目"
           },
-          "bridge": ""
+          "bridge": "数を刻めば得点の記録になり、点を取ることは成果を得るたとえにもなる。音を線で区切って記すのが楽譜。"
         }
       ],
       "examples": [
@@ -145,15 +121,15 @@
         {
           "key": "mw/1/noun/6a/1",
           "fingerprint": "0ed1b54281ddb3b911a798c718dc081365f6178a32ee0507b49a1f9b521f73e9",
-          "core": "c3",
-          "interpretation": "各パートをまとめて読める楽譜",
+          "core": "c1",
+          "interpretation": "各声部の音を並べて記した譜面",
           "gloss": "総譜",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/6b/1",
           "fingerprint": "28f0e5b59ea45cf381fdfea415994d1d51624e4ba614057cb729086987bd72db",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "譜面に書かれた音楽そのもの",
           "gloss": "楽曲",
           "status": "verified"
@@ -161,7 +137,7 @@
         {
           "key": "mw/1/noun/6b/2",
           "fingerprint": "dc8d419fef4c8fc5cce1a9befbbbef63c10c0db159c7e699de76b83c2fbd9625",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "映像に合わせて書いた音楽",
           "gloss": "映画音楽",
           "status": "verified"
@@ -185,8 +161,8 @@
         {
           "key": "mw/1/noun/8/1",
           "fingerprint": "03705ba248dc076ad4459ad7f62af4c7bddc111ff9daba79e453340a00b59745",
-          "core": "c2",
-          "interpretation": "大きな獲物を成功に見立てる",
+          "core": "c1",
+          "interpretation": "大きな利益を大量得点に見立てる",
           "gloss": "大もうけ",
           "status": "verified"
         },
@@ -234,7 +210,7 @@
           "key": "mw/2/vt/3/1",
           "fingerprint": "198f7180c199221f910e437b3eefbbd8a38de3576565db1259b518169c4b1d0e",
           "core": "c1",
-          "interpretation": "言葉で相手の落ち度を厳しく突く",
+          "interpretation": "傷を刻むように言葉で責める",
           "gloss": "叱責する",
           "status": "verified"
         },
@@ -242,14 +218,14 @@
           "key": "mw/2/vt/3.also/1",
           "fingerprint": "c2d307dfa0a3c7ad452d46e210d5c488c3f319485f3f43699612cc93d188c1c9",
           "core": "c1",
-          "interpretation": "問題点を鋭く指摘する",
+          "interpretation": "切り込むように欠点を指摘する",
           "gloss": "酷評する",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/4a(1)/1",
           "fingerprint": "84036a6f639ee7fa05d5ff9e2ffa71ba2e4ec50564654500d066cc0fe468a1e6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "勝敗を決める点を取る",
           "gloss": "決勝点を挙げる",
           "status": "verified"
@@ -257,7 +233,7 @@
         {
           "key": "mw/2/vt/4a(2)/1",
           "fingerprint": "b26509934ea80975ff238dea0f111909dfdfc237ee0800052134a2ccd607e549",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "走者を本塁に迎え得点させる",
           "gloss": "生還させる",
           "status": "verified"
@@ -265,7 +241,7 @@
         {
           "key": "mw/2/vt/4a(3)/1",
           "fingerprint": "a95a29136ea40a861734f76e8388cfa45c686a3cb0e920a9e532004ecc8bca4b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "プレーが決まった点数を生む",
           "gloss": "得点になる",
           "status": "verified"
@@ -273,7 +249,7 @@
         {
           "key": "mw/2/vt/4b(1)/1",
           "fingerprint": "d3c342b834cbb0b0089cc5afd80e53347eb841b46db15c5cf1db4e7687f9682a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "求めていた成果を勝ち取る",
           "gloss": "勝利を収める",
           "status": "verified"
@@ -281,15 +257,15 @@
         {
           "key": "mw/2/vt/4b(2)/1",
           "fingerprint": "926e431ae76fd54692d6af3d2624aff87fd0ede811ce1ecba8c73a442e0c4612",
-          "core": "c2",
-          "interpretation": "ほしかった物をうまく手にする",
+          "core": "c1",
+          "interpretation": "目当ての品を得点のように取る",
           "gloss": "手に入れる",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/4b(3)/1",
           "fingerprint": "73b8ed059ba51cabd428718ac948d57c2fc993f317afc2f859c188d8479dec4e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "競争に勝って目当ての物を得る",
           "gloss": "獲得する",
           "status": "verified"
@@ -305,7 +281,7 @@
         {
           "key": "mw/2/vt/6a/1",
           "fingerprint": "03e3ba38b6cd5cdadca116f575d552100a958d35666caacf03a928f1be225bf6",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "楽器を指定して譜面に書く",
           "gloss": "〜用に作曲する",
           "status": "verified"
@@ -313,7 +289,7 @@
         {
           "key": "mw/2/vt/6b/1",
           "fingerprint": "2ba0416281f78728d2fa80d3a4f4855e326a919086a82afa53195effdd0745f9",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "楽器ごとの音を割り振り直す",
           "gloss": "編曲する",
           "status": "verified"
@@ -321,7 +297,7 @@
         {
           "key": "mw/2/vt/6c/1",
           "fingerprint": "904a05e027a546ff3e589f65ab6b823db1236d69edc58651f94fc1b7fc3d86cb",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "映像に付ける曲を書く",
           "gloss": "音楽を担当する",
           "status": "verified"
@@ -337,7 +313,7 @@
         {
           "key": "mw/2/vi/2/1",
           "fingerprint": "224cf1d81ab5b026c91a958238774471454d0f0361c5342a92e917b04709f3f9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "得点を自分の側に加える",
           "gloss": "点を取る",
           "status": "verified"
@@ -345,7 +321,7 @@
         {
           "key": "mw/2/vi/3a/1",
           "fingerprint": "80a17f5ee33694864c3530f953e7b6de14a085425840c31f3e111c0742d44546",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "発言で有利な評価を得る",
           "gloss": "一本取る",
           "status": "verified"
@@ -353,15 +329,15 @@
         {
           "key": "mw/2/vi/3b/1",
           "fingerprint": "39dd03799ac1630b236d9c9d8818bed5609803da58f64c8980f4aab89158d13a",
-          "core": "c2",
-          "interpretation": "観客の好評を得る",
+          "core": "c1",
+          "interpretation": "観客の支持という点を稼ぐ",
           "gloss": "受ける",
           "status": "verified"
         },
         {
           "key": "mw/2/vi/3b(1)/1",
           "fingerprint": "04793a0fea2ee826312d74b07141ef009ec0ed89a17866e608748250b0db73de",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "性的な関係を得点に見立てる俗語",
           "gloss": "関係を持つ",
           "status": "verified"
@@ -369,7 +345,7 @@
         {
           "key": "mw/2/vi/3b(2)/1",
           "fingerprint": "4fdf592e5edf2d08229c5aa34b217cbd224cc6bf564f579473073eb06b522e39",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "薬物を入手することをいう俗語",
           "gloss": "薬物を手に入れる",
           "status": "verified"
@@ -385,7 +361,7 @@
         {
           "key": "extra/score ... on a test",
           "fingerprint": "d68f2a5358b8ededb5cb3c91c6f0a32b176dadfd8305ad23a27017141fcf7c04",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "試験で一定の点に届く",
           "gloss": "〜点を取る",
           "status": "verified"
@@ -401,7 +377,7 @@
         {
           "key": "extra/score points with",
           "fingerprint": "d4b5b8d1b9dd76d43e2fc81df9327976e04c42c1c5394af5134838b43ce1eb77",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "人からの評価を点数のように稼ぐ",
           "gloss": "点を稼ぐ",
           "status": "verified"
@@ -427,7 +403,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "軽く足を運ぶ",
+          "image": "ひょいと足を踏み出す",
           "origin": {
             "parts": [
               {
@@ -437,42 +413,14 @@
             ],
             "meaning": "跳ねる・踊る"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "足を取られる",
-          "origin": {
-            "parts": [
-              {
-                "form": "古フランス語 triper",
-                "meaning": "跳ねる・踊る"
-              }
-            ],
-            "meaning": "跳ねる・踊る"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "ひと巡りの体験",
-          "origin": {
-            "parts": [
-              {
-                "form": "古フランス語 triper",
-                "meaning": "跳ねる・踊る"
-              }
-            ],
-            "meaning": "跳ねる・踊る"
-          },
-          "bridge": "出かけて戻る旅から、日常と違う体験へ。"
+          "bridge": "足が軽く弾めば軽快な歩み、何かに掛かればつまずき。ひと足出かける旅に、日常を離れた経験も重ねる。"
         }
       ],
       "examples": [
         {
           "key": "mw/1/vi/1/1",
           "fingerprint": "6aec71235d5aa832744e6bc88454762e189c165c6a13b4f0d05fd01f14c4c4e9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "足先が物に引っかかる",
           "gloss": "つまずく",
           "status": "verified"
@@ -480,7 +428,7 @@
         {
           "key": "mw/1/vi/2/1",
           "fingerprint": "ecde35420a3cd1a5cff73093d5b7ebafe99a2e466d37887e0bb40a1c76d7d71e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "小さな点で判断が引っかかる",
           "gloss": "うっかり間違える",
           "status": "verified"
@@ -504,7 +452,7 @@
         {
           "key": "mw/1/vi/4/1",
           "fingerprint": "3a9d71207b673814114c280f7e49e6353d946007b543e405cb52d921970a11bb",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "言葉が滑らかに出ず引っかかる",
           "gloss": "言いよどむ",
           "status": "verified"
@@ -512,7 +460,7 @@
         {
           "key": "mw/1/vi/5/1",
           "fingerprint": "723a6dc8308531753cc62862091f944720e435a3fdb215c393b876f1bfaa8c64",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "場所を変えながら旅を続ける",
           "gloss": "旅して回る",
           "status": "verified"
@@ -520,15 +468,15 @@
         {
           "key": "mw/1/vi/6a/1",
           "fingerprint": "0251f1890891f9dfd057951fbca136b62cd3a2ad20b5725fb0c99cdb346f3daa",
-          "core": "c2",
-          "interpretation": "きっかけで留めが外れ動き出す",
+          "core": "c1",
+          "interpretation": "引っかかりが外れ装置が動く",
           "gloss": "作動する",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/6b/1",
           "fingerprint": "371e26cd635a80ce1f70c91c0640616cc19ff5bc719ebc542ed3cdd22939704e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "仕掛けが働いて接続が切れる",
           "gloss": "落ちる",
           "status": "verified"
@@ -536,23 +484,23 @@
         {
           "key": "mw/1/vi/7a/1",
           "fingerprint": "c5a784af11b7e811d90362daaaaca256c578733ca7aa868d9dfb4888d7e517db",
-          "core": "c3",
-          "interpretation": "薬物で現実感が変わる",
+          "core": "c1",
+          "interpretation": "薬物で現実を離れた感覚になる",
           "gloss": "幻覚を見ている",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/7b/1",
           "fingerprint": "03b454dafed3aed0a5add75e2363077793c847f1141cea68ad472b13bcbae2b5",
-          "core": "c3",
-          "interpretation": "平静さを失うほど強い衝撃を受ける",
+          "core": "c1",
+          "interpretation": "衝撃で心の足並みが乱れる",
           "gloss": "動揺する",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/1a/1",
           "fingerprint": "8947508968b8ce126d9e898857ed04c67fb0abd1d3b189177b5eafd79c131e97",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "足を引っかけて転ばせかける",
           "gloss": "つまずかせる",
           "status": "verified"
@@ -560,7 +508,7 @@
         {
           "key": "mw/1/vt/1b/1",
           "fingerprint": "0eb9f7be62b387c9d6df137c106645f0cbc4c7510f0fd35b61f863e3f1040bc2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "難所で間違いを引き起こす",
           "gloss": "つまずかせる",
           "status": "verified"
@@ -568,7 +516,7 @@
         {
           "key": "mw/1/vt/2/1",
           "fingerprint": "40372b44c6a04b53ab6ceea8dad90acd755c176543d1d00ebe3cdd0b96d2c9e9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "細部を突いて誤りを誘う",
           "gloss": "引っかける",
           "status": "verified"
@@ -576,7 +524,7 @@
         {
           "key": "mw/1/vt/2.also/1",
           "fingerprint": "cf178a67ce91cdb49a157c9101db8790ab13fdd5d6bd840a4462a578d0cb9cc9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "小さな矛盾が破綻のきっかけになる",
           "gloss": "ぼろを出させる",
           "status": "verified"
@@ -584,7 +532,7 @@
         {
           "key": "mw/1/vt/3/1",
           "fingerprint": "141a3ad74b9cd7e2ea68e93b77559fab11e86eff8195a28ae23a98b2ae959903",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "通過がきっかけで装置が動く",
           "gloss": "作動させる",
           "status": "verified"
@@ -592,7 +540,7 @@
         {
           "key": "mw/2/noun/1a/1",
           "fingerprint": "c716024fec4437398c177f2b9654bc0676a34dcff89696e0b6571407f3139d33",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "日常を離れ目的地へ出かける",
           "gloss": "旅行",
           "status": "verified"
@@ -600,7 +548,7 @@
         {
           "key": "mw/2/noun/1b/1",
           "fingerprint": "9752107033f84360ef0b2542786231e2ae604f7624e56c8bf591bd70cb3b4bfe",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "近くまで行って戻る一回の移動",
           "gloss": "ひとっ走り",
           "status": "verified"
@@ -608,15 +556,15 @@
         {
           "key": "mw/2/noun/2a/1",
           "fingerprint": "da6a18d46a5a36450bf39afeea56455391866a62d11ccc4637195a1d44aaed9c",
-          "core": "c3",
-          "interpretation": "薬物で起こる苦しい幻覚体験",
+          "core": "c1",
+          "interpretation": "現実から離れ苦しむ幻覚体験",
           "gloss": "不快な幻覚体験",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/2b/1",
           "fingerprint": "eed7ca6df608fdab697018d2b042fd3e461966e7b5f6dfea880d05c9afcd8932",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "いつもと違う強い印象を受ける経験",
           "gloss": "不思議な体験",
           "status": "verified"
@@ -624,7 +572,7 @@
         {
           "key": "mw/2/noun/3/1",
           "fingerprint": "fc18e6697e42f21fbf548a3283bbd7d49fe03ebd6f6f6b9fd0504762c2dbcc7a",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "心の中で懐かしい時を旅する",
           "gloss": "懐かしさに浸ること",
           "status": "verified"
@@ -632,7 +580,7 @@
         {
           "key": "mw/2/noun/4/1",
           "fingerprint": "366d3b06c86f1444dba70cb7d5154b4cbbe815c0e0db3b970c7ab9cc07f05966",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "足が何かに当たって乱れること",
           "gloss": "つまずき",
           "status": "verified"
@@ -640,7 +588,7 @@
         {
           "key": "mw/2/noun/6/1",
           "fingerprint": "3a4eabc8d24feefe2f5c2d49b5e0e8ca797d6778c1e8176356e3c866b1e7a1c1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "計算の途中で足を取られるような誤り",
           "gloss": "小さなミス",
           "status": "verified"
@@ -656,15 +604,15 @@
         {
           "key": "mw/2/noun/9/1",
           "fingerprint": "f8f6b211a9146253acb4f1ca84be3cc403e0115a829933a0363ba2389feefe92",
-          "core": "c3",
-          "interpretation": "ある立場につきものの生活全体",
+          "core": "c1",
+          "interpretation": "その立場ならではの一連の体験",
           "gloss": "有名人暮らし",
           "status": "verified"
         },
         {
           "key": "extra/round trip",
           "fingerprint": "e2f9dfaa1c6c9b894e64cfc099a7ef768bb2ac2e9ba4384071874bf49a423498",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "行きと帰りで一つの移動",
           "gloss": "往復",
           "status": "verified"
@@ -672,7 +620,7 @@
         {
           "key": "extra/business trip",
           "fingerprint": "636bf94ce98eded456c1a50271b11658a60f5b4fd9d2596347e3a74122844478",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "仕事の目的で出かける旅",
           "gloss": "出張",
           "status": "verified"
@@ -680,7 +628,7 @@
         {
           "key": "extra/guilt trip",
           "fingerprint": "844f88f6da459b41d1488699674aa371d92a290421e5645d57d9ab7c22b0565a",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "人を後ろめたさに引き込む",
           "gloss": "罪悪感を抱かせる",
           "status": "verified"
@@ -688,7 +636,7 @@
         {
           "key": "extra/take a trip down memory lane",
           "fingerprint": "0933d31136cacd3902c06cfe67d0d98e39353216d0f1c3abf813b4181be1d228",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "記憶の道をたどり過去を訪ねる",
           "gloss": "思い出をたどる",
           "status": "verified"

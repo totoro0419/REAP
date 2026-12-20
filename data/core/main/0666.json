@@ -169,22 +169,8 @@
       ],
       "cores": [
         {
-          "id": "c1",
-          "image": "途切れずにもつ",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 læstan",
-                "meaning": "後を追う・続く・耐える"
-              }
-            ],
-            "meaning": "続いていく"
-          },
-          "bridge": "足跡をたどり続ける姿から、どこまでもつかへ。"
-        },
-        {
           "id": "c2",
-          "image": "並びのいちばん後ろ",
+          "image": "最後の地点まで残る",
           "origin": {
             "parts": [
               {
@@ -194,11 +180,15 @@
               {
                 "form": "-ost",
                 "meaning": "最も"
+              },
+              {
+                "form": "古英語 læstan",
+                "meaning": "後を追う・続く・耐える"
               }
             ],
             "meaning": "最も遅い・最後の"
           },
-          "bridge": "古英語の最上級 latost の短縮。"
+          "bridge": "並びの末尾なら最後、今までの末尾なら直近。動詞は由来が異なるが、足跡をたどるようにどこまで続くかを見る。"
         },
         {
           "id": "c3",
@@ -219,15 +209,15 @@
         {
           "key": "mw/1/vi/1/1",
           "fingerprint": "fac7359f172652d9d50ac4fa5491c5c2d588505f784a6328aeba9dbda4ef7938",
-          "core": "c1",
-          "interpretation": "拍手の音が途切れない",
+          "core": "c2",
+          "interpretation": "拍手の音がその時まで続く",
           "gloss": "続いた",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/2a/1",
           "fingerprint": "4442baeb51d0e50670a08447f131342d541c93d435ce2f76bda4f9cc0022fa95",
-          "core": "c1",
+          "core": "c2",
           "interpretation": "長く使っても傷まずにもつ",
           "gloss": "十冬もった",
           "status": "verified"
@@ -235,7 +225,7 @@
         {
           "key": "mw/1/vi/2b/1",
           "fingerprint": "cc20644a60c8cf6fcc454c88332a22453a5b00393609277c2c80e708fa2a7b23",
-          "core": "c1",
+          "core": "c2",
           "interpretation": "仕事に耐えて踏みとどまる",
           "gloss": "一週間しかもたなかった",
           "status": "verified"
@@ -243,7 +233,7 @@
         {
           "key": "mw/1/vi/2c/1",
           "fingerprint": "e072a32a1938a877b6a604e2636a4b3d984e7d415658827caa14f2111e2e9e57",
-          "core": "c1",
+          "core": "c2",
           "interpretation": "朝まで命がもたなかった",
           "gloss": "生き延びる",
           "status": "verified"
@@ -251,7 +241,7 @@
         {
           "key": "mw/1/vt/1/1",
           "fingerprint": "20d09e1a01ba9296bc604dc94bc332e793aa9fd68100445c0a56531b67c90ce2",
-          "core": "c1",
+          "core": "c2",
           "interpretation": "使っても途中で尽きない",
           "gloss": "旅行中ずっと足りる",
           "status": "verified"
@@ -259,7 +249,7 @@
         {
           "key": "mw/1/vt/2/1",
           "fingerprint": "65f288a0d60e369aaab72370923b712e4bf8d96a658bc2e7ad7cd52861b883bc",
-          "core": "c1",
+          "core": "c2",
           "interpretation": "終点まで力がもたなかった",
           "gloss": "最後まで走り切る",
           "status": "verified"
@@ -300,7 +290,7 @@
           "key": "mw/2/adjective/3b/1",
           "fingerprint": "233ce3364e87adba4b256bdc663a00a7d3256135e4dbd9a2e8b42e47726dad25",
           "core": "c2",
-          "interpretation": "進歩の先端に位置する",
+          "interpretation": "今までの進歩のいちばん先",
           "gloss": "最先端",
           "status": "verified"
         },
@@ -380,7 +370,7 @@
           "key": "mw/4/noun/—/1",
           "fingerprint": "40ebdc5dcbe8925d713a2a99f0cafc1dc52fbe23af0b89db6a008e723b8a1b2b",
           "core": "c2",
-          "interpretation": "使った後に残る分すべて",
+          "interpretation": "最後に使える分の全て",
           "gloss": "残り全部",
           "status": "verified"
         },

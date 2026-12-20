@@ -107,31 +107,21 @@
       "cores": [
         {
           "id": "c1",
-          "image": "端に立つ鋭い線",
+          "image": "端をなす細い境目",
           "origin": {
             "parts": [
               {
                 "form": "古英語 ecg",
                 "meaning": "端・角・刃"
-              }
-            ],
-            "meaning": "物の端や刃先"
-          },
-          "bridge": "刃の鋭さや、崖のような危うい境目へ。"
-        },
-        {
-          "id": "c2",
-          "image": "わずかずつ進む",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "edge",
                 "meaning": "縁・端"
               }
             ],
-            "meaning": "縁を向けて進む"
+            "meaning": "物の端や刃先"
           },
-          "bridge": "縁を先にして狭い幅ずつ進む。"
+          "bridge": "刃なら切れる鋭さ、崖なら越えると危ない限界。縁を先にして進む姿から、ほんの少しずつ動く感覚もつかめる。"
         }
       ],
       "examples": [
@@ -274,8 +264,8 @@
         {
           "key": "mw/2/vt/2/1",
           "fingerprint": "952ac23e818bb894395c6b752512988ea8e44e2aed60bf4dae5212b2b42de90f",
-          "core": "c2",
-          "interpretation": "少しずつ位置を近づける",
+          "core": "c1",
+          "interpretation": "縁をじりじりと近づける",
           "gloss": "少しずつ寄せた",
           "status": "verified"
         },
@@ -290,7 +280,7 @@
         {
           "key": "mw/2/vt/4/1",
           "fingerprint": "71e71046e31c91aa9aaa55b2e60cdb7a0fb46784aca7a2e8df82bbb4e1854155",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "ほんのわずか前に出て勝つ",
           "gloss": "競り勝った",
           "status": "verified"
@@ -298,7 +288,7 @@
         {
           "key": "mw/2/vi/—/1",
           "fingerprint": "b3746a572a0fda5982100fc9ce52367fde651b4f8178bbc74ce68658b6120ddb",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "わずかな距離ずつ間を詰める",
           "gloss": "じりじり近づいた",
           "status": "verified"
@@ -330,8 +320,8 @@
         {
           "key": "extra/edge out",
           "fingerprint": "d3f33e2deffa9e64a875004be6ea41143004e8fa52bc5c010bbf7aef33a1d384",
-          "core": "c2",
-          "interpretation": "少しずつ居場所を奪われる",
+          "core": "c1",
+          "interpretation": "端に追いやられ居場所を失う",
           "gloss": "徐々に締め出された",
           "status": "verified"
         }
@@ -348,7 +338,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "組み合わせて仕上げる",
+          "image": "必要なものをそろえて整える",
           "origin": {
             "parts": [
               {
@@ -357,44 +347,16 @@
               },
               {
                 "form": "up",
-                "meaning": "仕上がりまで"
-              }
-            ],
-            "meaning": "集めて一つの形にする"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "足りない分を埋める",
-          "origin": {
-            "parts": [
-              {
-                "form": "make",
-                "meaning": "作る"
+                "meaning": "仕上がりまで、十分なところまで"
               },
-              {
-                "form": "up",
-                "meaning": "十分なところまで"
-              }
-            ],
-            "meaning": "不足を補ってそろえる"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "人との仲を近づける",
-          "origin": {
-            "parts": [
               {
                 "form": "make up",
                 "meaning": "争いを収める・仲直りする"
               }
             ],
-            "meaning": "関係を整える"
+            "meaning": "集めて一つの形にする"
           },
-          "bridge": "仲直りや、make up to 人なら好意を得ること"
+          "bridge": "足りない分を埋めれば全体が整い、人間関係なら仲が戻る。makeとupを分けて書く動詞句も含む。"
         }
       ],
       "examples": [
@@ -457,7 +419,7 @@
         {
           "key": "mw/1/noun/4/1",
           "fingerprint": "d68ed7ddd7eaa1ba2ee3c6e5750db980024196beb93899b222d144075748efe1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "減った量を元に戻す",
           "gloss": "補給用の",
           "status": "verified"
@@ -465,7 +427,7 @@
         {
           "key": "mw/1/noun/5/1",
           "fingerprint": "1ff0b2aad486fd45a57a1f7a337e676c2f25414b14253713ca6b3f05df8b1f6e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "実施できなかった試合を別日に補う",
           "gloss": "振替の",
           "status": "verified"
@@ -505,7 +467,7 @@
         {
           "key": "mw/2/vt/3a/1",
           "fingerprint": "13f36f397887786942d4b112a17c55cb5f106ba8c8e462af97676fbb699e246a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "欠けた金額を足して満たす",
           "gloss": "補った",
           "status": "verified"
@@ -513,7 +475,7 @@
         {
           "key": "mw/2/vt/3b/1",
           "fingerprint": "cf5e22a47232343f02ff1599f601173d6f48cf2b44bce2ac936926370bf3d951",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "出られなかった分を後で補う",
           "gloss": "補講を受ける",
           "status": "verified"
@@ -569,32 +531,32 @@
         {
           "key": "mw/2/vi/1/1",
           "fingerprint": "36f4e562be2575b866c8aed8719fde26a208bd9fc955fadb512a03c4c7ed2b30",
-          "core": "c3",
-          "interpretation": "離れていた心の距離を戻す",
+          "core": "c1",
+          "interpretation": "崩れた関係を元どおりに整える",
           "gloss": "仲直りした",
           "status": "verified"
         },
         {
           "key": "mw/2/vi/2a/1",
           "fingerprint": "077bba908b2de4496ee608847cbd829b34f0bbad06ea3344ac05db04092dd03c",
-          "core": "c3",
-          "interpretation": "気に入られようと近づく",
+          "core": "c1",
+          "interpretation": "相手の機嫌を取って距離を埋める",
           "gloss": "こびる",
           "status": "verified"
         },
         {
           "key": "mw/2/vi/2b/1",
           "fingerprint": "e5998a1d4e4e511ae59b84a2dd7a5175d5584d193f270aa21ba80d429b2b3dcc",
-          "core": "c3",
-          "interpretation": "好意を求めて相手に近づく",
+          "core": "c1",
+          "interpretation": "好意を求めて相手との距離を縮める",
           "gloss": "言い寄る",
           "status": "verified"
         },
         {
           "key": "mw/2/vi/3/1",
           "fingerprint": "da24f6008b2adcd94574cda36a9a3612163b9ea7c9a46288bec66d2bf4c5b9ac",
-          "core": "c2",
-          "interpretation": "苦労を上回る満足を与える",
+          "core": "c1",
+          "interpretation": "苦労を埋めてなお余る満足を与える",
           "gloss": "補って余りある",
           "status": "verified"
         },
@@ -625,7 +587,7 @@
         {
           "key": "extra/make it up to",
           "fingerprint": "10628040536df538b74901a60bbcc3ed4d8abe4131909b29363dafbe9a5c915e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手にかけた迷惑を別の形で補う",
           "gloss": "埋め合わせをする",
           "status": "verified"

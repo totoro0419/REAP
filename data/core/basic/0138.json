@@ -12,31 +12,21 @@
       "cores": [
         {
           "id": "c1",
-          "image": "命をつないで暮らす",
+          "image": "生きて働き続ける",
           "origin": {
             "parts": [
               {
                 "form": "古英語 libban",
                 "meaning": "命がある"
-              }
-            ],
-            "meaning": "生きている、生活する"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "今も働いている",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "英語 alive",
                 "meaning": "生きている（短縮形が形容詞live）"
               }
             ],
-            "meaning": "生きている"
+            "meaning": "生きている、生活する"
           },
-          "bridge": "命があるように、力や動きがその場で続いている。"
+          "bridge": "暮らしを続ける動詞から、命があるようにその場で動いている形容詞へとつなげる。"
         }
       ],
       "examples": [
@@ -163,7 +153,7 @@
         {
           "key": "mw/2/adjective/1a/1",
           "fingerprint": "4ecf56bfb498e7d58b4d05c787d2a8777bc460ea3255b63be244260c663daee0",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "実際に命を持って動いている",
           "gloss": "生きた",
           "status": "verified"
@@ -171,15 +161,15 @@
         {
           "key": "mw/2/adjective/1b/1",
           "fingerprint": "7cfba681ba1c768f9b69554ec3711dcced4703adfea65cafc3fad5341e158785",
-          "core": "c2",
-          "interpretation": "話の中の人が目の前にいる",
+          "core": "c1",
+          "interpretation": "話に出た人が生身で現れる",
           "gloss": "本物の",
           "status": "verified"
         },
         {
           "key": "mw/2/adjective/2a/1",
           "fingerprint": "9da09433777942ae59c16bf4e50f47013ccc3c8bed651eb64931854c8609b67b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "火の力がまだ残っている",
           "gloss": "火の残った",
           "status": "verified"
@@ -187,7 +177,7 @@
         {
           "key": "mw/2/adjective/2b/1",
           "fingerprint": "4ce6c4a4da5e04ac5c05fbfd990a96a379541a76e83920dc1164db40d9488a33",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "電気を通す力が働いている",
           "gloss": "通電中の",
           "status": "verified"
@@ -195,7 +185,7 @@
         {
           "key": "mw/2/adjective/2c/1",
           "fingerprint": "5a368840ec12023e88f87a47cd28143e3536d26180c1dadcc639cf67097bb62a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "実際に発射できる弾を含む",
           "gloss": "実弾の",
           "status": "verified"
@@ -203,7 +193,7 @@
         {
           "key": "mw/2/adjective/2c.also/1",
           "fingerprint": "f45e2760fc0f612c4d5c8802fe73a9a439cbadccfcb4c7b585970e3b628c521e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "爆発する力がまだ残っている",
           "gloss": "爆発し得る",
           "status": "verified"
@@ -211,7 +201,7 @@
         {
           "key": "mw/2/adjective/2e/1",
           "fingerprint": "6c1528b363c19958e583e2fd4c8c5d3d2e0bd67bf4f8bcc12dbc9df444f7274b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "今も音を拾い送っている",
           "gloss": "作動中の",
           "status": "verified"
@@ -219,7 +209,7 @@
         {
           "key": "mw/2/adjective/3/1",
           "fingerprint": "993b1f284a53cde19e70fc7c25895586c7203477619d5540edbfbd2a2be14ab7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "その場が動き出すほど実感のある",
           "gloss": "生き生きした",
           "status": "verified"
@@ -227,7 +217,7 @@
         {
           "key": "mw/2/adjective/5/1",
           "fingerprint": "86819ecf2c92aa20c0c9e7738d16d3eecb9f32dccb0624a1517235d4ab79cd60",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "色が力強く目に飛び込む",
           "gloss": "鮮やかな",
           "status": "verified"
@@ -235,7 +225,7 @@
         {
           "key": "mw/2/adjective/6/1",
           "fingerprint": "f3df358363b54c6bbce704f7ac57179e68646acabddebe2837b55e3ccc27c383",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "今も議論が続いている",
           "gloss": "現在進行中の",
           "status": "verified"
@@ -243,7 +233,7 @@
         {
           "key": "mw/2/adjective/8a/1",
           "fingerprint": "a9314924fdb816c65e0147a70e2e4abb1a55ccc67bafd9216cbfda16e8a20c50",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "今その場で奏でられる",
           "gloss": "生演奏の",
           "status": "verified"
@@ -251,7 +241,7 @@
         {
           "key": "mw/2/adjective/8b/1",
           "fingerprint": "fd615f0f1d0348ce7c2404d49bfc3faa68a8a4ce837042ab2386dfc20c2b1b00",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "出来事と同時に届けられる",
           "gloss": "生中継の",
           "status": "verified"
@@ -259,7 +249,7 @@
         {
           "key": "mw/2/adjective/8c/1",
           "fingerprint": "57b6a54d20117731dccbda4623cf413a1c7c5c80d7a983746001eae2aeec44db",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手がその場で応じる",
           "gloss": "リアルタイムの",
           "status": "verified"
@@ -267,7 +257,7 @@
         {
           "key": "mw/2/adjective/9/1",
           "fingerprint": "a19926d88272cabd10f74ddff91954346c07f3af3c4c7e452c23326e1aec02b4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "競技が途切れず続いている",
           "gloss": "インプレーの",
           "status": "verified"
@@ -275,7 +265,7 @@
         {
           "key": "mw/3/adverb/—/1",
           "fingerprint": "5048719f91d15d188e5e124c0e276a2115768d1c189c93dc9bc334b6f6431c6b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "演奏するのと同時に届ける",
           "gloss": "生で",
           "status": "verified"
@@ -284,7 +274,7 @@
           "key": "extra/live up to",
           "fingerprint": "3aa7e67bbf6dbca868c84eef3866763ed83fdb8c2c1c9448abb8bc0bdad70cbe",
           "core": "c1",
-          "interpretation": "実際の姿が期待の高さに届く",
+          "interpretation": "日々の行動で期待の水準に届く",
           "gloss": "期待に応える",
           "status": "verified"
         },
@@ -339,7 +329,7 @@
         {
           "key": "extra/go live",
           "fingerprint": "209819155c6bddb455da1902b3df3047d520692dd770765f42f7256f4ffaea84",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "利用者の前で実際に動き始める",
           "gloss": "公開される",
           "status": "verified"

@@ -13,7 +13,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "同じ線に重ねる",
+          "image": "基準に重ねて捉える",
           "origin": {
             "parts": [
               {
@@ -23,25 +23,15 @@
               {
                 "form": "swā",
                 "meaning": "そのように"
-              }
-            ],
-            "meaning": "まったくそのように"
-          },
-          "bridge": "程度・様子・役割を別のものに重ねて捉える。"
-        },
-        {
-          "id": "c2",
-          "image": "背景を添える",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "古英語 eallswā",
                 "meaning": "ちょうどそのように"
               }
             ],
-            "meaning": "そのように"
+            "meaning": "まったくそのように"
           },
-          "bridge": "同時に進むことを背景に置くと、理由や対照としても読める。"
+          "bridge": "程度や役割を重ねるほか、二つの出来事を重ねると、一方が他方の時や理由を示す背景になる。"
         },
         {
           "id": "c3",
@@ -150,7 +140,7 @@
         {
           "key": "mw/2/conjunction/5/1",
           "fingerprint": "f1b28cdbc29f128f6fdfa5b81b18ec585866b4ec2c6ae9c5a49cf30a4fae305c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "二つの出来事が同じ瞬間に重なる",
           "gloss": "ちょうど～した時",
           "status": "verified"
@@ -158,16 +148,16 @@
         {
           "key": "mw/2/conjunction/6/1",
           "fingerprint": "51c48c6a3213cf6987a0c604be27b42a3f1e06b961f5e38df08287c9a67132bb",
-          "core": "c2",
-          "interpretation": "性質を先に認め予想と逆の話を続ける",
+          "core": "c1",
+          "interpretation": "認めた事実に予想外の結論を重ねる",
           "gloss": "～だけれども",
           "status": "verified"
         },
         {
           "key": "mw/2/conjunction/7/1",
           "fingerprint": "26b627523d5db9f6dd561134e3fca1da4220d7ec7ef8acaf0be4c4c8da37b99e",
-          "core": "c2",
-          "interpretation": "判断の背景となった事情を添える",
+          "core": "c1",
+          "interpretation": "判断とその背景を重ねて理由を示す",
           "gloss": "～なので",
           "status": "verified"
         },
@@ -279,14 +269,14 @@
           "key": "extra/as many as",
           "fingerprint": "1473ca8c70f0caeaf3eec4255213c307acc485f2f108245e857dae22c25edc24",
           "core": "c1",
-          "interpretation": "意外に多い数まで達したと強調する",
+          "interpretation": "意外なほど大きい数を比較の基準にする",
           "gloss": "～もの",
           "status": "verified"
         },
         {
           "key": "extra/as ... so ...",
           "fingerprint": "69658bd60b4f38c63b48a46032de3117697a79cd0290b62d522b0fb0cdad4be2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "二つの変化が並行して進む",
           "gloss": "～につれて",
           "status": "verified"
@@ -350,7 +340,7 @@
         {
           "key": "extra/as much as 譲歩",
           "fingerprint": "01ae220df1fc29ac9d7fba47696805d05eb9eb7470a00baa5aed02611770f41a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "強い願いは認めても事情は別だ",
           "gloss": "いくら～でも",
           "status": "verified"
@@ -358,7 +348,7 @@
         {
           "key": "extra/名詞＋as 譲歩",
           "fingerprint": "9d8cc752cc2ef703e91fcb4128a3336a659a6b079fdeef1fdf629bb89ab6f13a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "立場を先に出して予想を裏切る",
           "gloss": "～ながら",
           "status": "verified"
@@ -366,7 +356,7 @@
         {
           "key": "extra/動詞＋as 譲歩",
           "fingerprint": "fa54e50929523efbfcbe8f384e75f51674c087c6e61974bfca2f2d6dc97d9cfe",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "どれだけ努力しても結果が変わらない",
           "gloss": "いくら～しても",
           "status": "verified"
@@ -391,7 +381,7 @@
           "key": "extra/as a child",
           "fingerprint": "0bf5866489d8869f2492d22e975b6abc645451c9ce445e0c593b156cf6fb753d",
           "core": "c1",
-          "interpretation": "当時の自分の立場を示す",
+          "interpretation": "その頃の自分に役割を重ねる",
           "gloss": "～だった頃",
           "status": "verified"
         },
@@ -455,7 +445,7 @@
           "key": "extra/so as not to",
           "fingerprint": "c6f9a0a5962d252dadb1e4307ad474cc4436e881808531ce81fbc4d3909edd26",
           "core": "c1",
-          "interpretation": "望まない結果が起きないようにする",
+          "interpretation": "避けたい結果に合わせて方法を選ぶ",
           "gloss": "～しないように",
           "status": "verified"
         },
@@ -488,35 +478,25 @@
       "cores": [
         {
           "id": "c1",
-          "image": "一点に合わせる",
+          "image": "一点に狙いを定める",
           "origin": {
             "parts": [
               {
                 "form": "古英語 æt",
                 "meaning": "～で、～に"
-              }
-            ],
-            "meaning": "～に、～のそばで"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "相手を名指しする",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "@",
                 "meaning": "アットマーク"
               }
             ],
-            "meaning": "宛先を示す記号"
+            "meaning": "～に、～のそばで"
           },
-          "bridge": ""
+          "bridge": "場所や時を一点で示すほか、動作や反応の向かう相手を示す。＠もその相手を指定する。"
         },
         {
           "id": "c3",
-          "image": "名称の略記",
+          "image": "固有の名称を縮めた記号",
           "origin": {
             "parts": [
               {
@@ -558,7 +538,7 @@
           "key": "mw/1/preposition/4/1",
           "fingerprint": "ea86baea874cc666836988c878511ee6c500bd7c31d8e2af2c980b0c7cc99c87",
           "core": "c1",
-          "interpretation": "ある状態に落ち着いている",
+          "interpretation": "状態を今いる位置に見立てる",
           "gloss": "～の状態で",
           "status": "verified"
         },
@@ -629,8 +609,8 @@
         {
           "key": "mw/3/vt/—/1",
           "fingerprint": "59fdbd43a3554054aad2940614904d62990120f5ad4f2ec8a9f220afe007fbef",
-          "core": "c2",
-          "interpretation": "ネット上で名指しで異論をぶつける",
+          "core": "c1",
+          "interpretation": "＠で相手を指定して異論をぶつける",
           "gloss": "直接反論する",
           "status": "verified"
         },
@@ -750,7 +730,7 @@
           "key": "extra/at the expense of",
           "fingerprint": "814319206c61d87873b7a54f27362fecdc2b3df8e7ada090f57a44e707b8eacb",
           "core": "c1",
-          "interpretation": "ある犠牲を代価として払う",
+          "interpretation": "支払う代価に焦点を当てる",
           "gloss": "～を犠牲にして",
           "status": "verified"
         },

@@ -283,7 +283,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "実体や中身をなすもの",
+          "image": "中身を成り立たせるもの",
           "origin": {
             "parts": [
               {
@@ -293,26 +293,16 @@
               {
                 "form": "-alis",
                 "meaning": "〜に関する"
-              }
-            ],
-            "meaning": "物質に関する",
-            "detail": "物質に関する（materialis）"
-          },
-          "bridge": "物の材料から作品の材料へ"
-        },
-        {
-          "id": "c2",
-          "image": "結果を左右する重みがある",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "英語 material",
                 "meaning": "実体のある"
               }
             ],
-            "meaning": "実質に関わる・重要な"
+            "meaning": "物質に関する",
+            "detail": "物質に関する（materialis）"
           },
-          "bridge": ""
+          "bridge": "製品なら材料、作品なら題材。判断の中身を左右するなら重要だということ。"
         }
       ],
       "examples": [
@@ -335,8 +325,8 @@
         {
           "key": "mw/1/adjective/2/1",
           "fingerprint": "747e28931f80fb3d465dec67306eea180e8322b4d6315b77cf2f2f838901c6cb",
-          "core": "c2",
-          "interpretation": "結果を変えるほど重みのある",
+          "core": "c1",
+          "interpretation": "判断の中身に響くほど重い",
           "gloss": "重大な",
           "status": "verified"
         },

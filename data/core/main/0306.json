@@ -375,31 +375,17 @@
       "cores": [
         {
           "id": "c1",
-          "image": "平らな板とその使い道",
+          "image": "平らな板で場を作る",
           "origin": {
             "parts": [
               {
                 "form": "古英語 bord",
-                "meaning": "板・平らな面"
+                "meaning": "板・平らな面、縁・船べり"
               }
             ],
             "meaning": "平たく加工した板"
           },
-          "bridge": "板から食卓、食事、卓を囲む人々へ"
-        },
-        {
-          "id": "c2",
-          "image": "乗り物の内側に入る",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 bord",
-                "meaning": "縁・船べり"
-              }
-            ],
-            "meaning": "船の側面や縁"
-          },
-          "bridge": "船べりを越えて乗る。板と同源かは不詳。"
+          "bridge": "板を食卓に見立てれば食事や集まる人々に、船べりの板に見立てれば乗り込みに結びつく。板と船べりが同源かは不詳。"
         }
       ],
       "examples": [
@@ -519,7 +505,7 @@
           "key": "mw/1/noun/3b/1",
           "fingerprint": "aac0b923abcc59e4b1462c3ccb21ee5d6f9a23a9c364a6f9f61d8b5abf796f8f",
           "core": "c1",
-          "interpretation": "同業者が一堂に集まる組織",
+          "interpretation": "同業者が一つの卓を囲む組織",
           "gloss": "業界団体",
           "status": "verified"
         },
@@ -598,15 +584,15 @@
         {
           "key": "mw/2/vt/1a/1",
           "fingerprint": "720e916118e2dbfa5dcd21b98768e20cf0713802043c0eed21e558c6391f53a3",
-          "core": "c2",
-          "interpretation": "列車の外から中へ移る",
+          "core": "c1",
+          "interpretation": "船べりを越すように列車に入る",
           "gloss": "乗り込む",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/1b/1",
           "fingerprint": "66f284c1a877351001bd1db3234d5bf116fafaf8d379f17f9363bc038a492c3d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "人を機内へと送り入れる",
           "gloss": "搭乗させる",
           "status": "verified"
@@ -646,7 +632,7 @@
         {
           "key": "mw/2/vi/3a/1",
           "fingerprint": "e7cc943bbe817307298bab3d5a39340434a2815ddd84af22c847e929c6018187",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "外から乗り物の中へ入る",
           "gloss": "乗車する",
           "status": "verified"
@@ -654,7 +640,7 @@
         {
           "key": "mw/2/vi/3b/1",
           "fingerprint": "b2f44ba1d639c43c6d1241d824f52b99e884b79e53966647525c32d594f52753",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "便が客を迎え入れ始める",
           "gloss": "搭乗が始まる",
           "status": "verified"
@@ -662,15 +648,15 @@
         {
           "key": "extra/on board",
           "fingerprint": "c3255b3534a2bbc5e27f6cc7f18ce7fd630669ee1660227074f82b05ad293fe9",
-          "core": "c2",
-          "interpretation": "乗り物の中にいる状態",
+          "core": "c1",
+          "interpretation": "船べりを越えて内側にいる状態",
           "gloss": "乗っている",
           "status": "verified"
         },
         {
           "key": "extra/get someone on board",
           "fingerprint": "314eb7608d956c8363bfcc37ec4c27be96e95bf87b563df67119cd7a492b2499",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "同じ船に乗るように協力する",
           "gloss": "賛同してもらう",
           "status": "verified"
@@ -696,7 +682,7 @@
           "status": "verified",
           "core": "c1",
           "gloss": "乗り込む",
-          "interpretation": "外から乗り物の中に入る",
+          "interpretation": "乗り物の縁を越えて中に入る",
           "fingerprint": "9e90331154a820fd287d9b8e6ba705ec2884989ebd0a82768376879e0a2d6a5d"
         }
       ]

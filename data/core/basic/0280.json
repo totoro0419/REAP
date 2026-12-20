@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "現実にある",
+          "image": "現実にあるもの",
           "origin": {
             "parts": [
               {
@@ -22,11 +22,15 @@
               {
                 "form": "-ālis",
                 "meaning": "〜に関する"
+              },
+              {
+                "form": "ラテン語 reālis",
+                "meaning": "現実の"
               }
             ],
             "meaning": "現実の物事に関する"
           },
-          "bridge": ""
+          "bridge": "見かけや想像と対比する。数学の「実」は虚数と区別する名称で、数の実在を論じるものではない。"
         },
         {
           "id": "c2",
@@ -43,20 +47,6 @@
               }
             ],
             "meaning": "王の貨幣"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "実数の範囲",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 reālis",
-                "meaning": "現実の"
-              }
-            ],
-            "meaning": "現実の"
           },
           "bridge": ""
         }
@@ -145,15 +135,15 @@
         {
           "key": "mw/1/adjective/1g(1)/1",
           "fingerprint": "d061d41d4158c7909097efe28b0ed40a341160a4ab5c3e3e48afb7260ebc5dab",
-          "core": "c3",
-          "interpretation": "実数の範囲にある解",
+          "core": "c1",
+          "interpretation": "数直線上に位置を取れる解",
           "gloss": "実根",
           "status": "verified"
         },
         {
           "key": "mw/1/adjective/1g(2)/1",
           "fingerprint": "05a124c5b700fceb53ee2a911e624234c42b1bd6656fab7b73c2e441158b6c93",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "実数を基礎とする解析",
           "gloss": "実解析",
           "status": "verified"
@@ -161,8 +151,8 @@
         {
           "key": "mw/1/adjective/1g(3)/1",
           "fingerprint": "1f217131555e0221c3dc7c4700cfa18e19de110fe03427bb049caebc482b1330",
-          "core": "c3",
-          "interpretation": "実数の範囲で選ぶ値",
+          "core": "c1",
+          "interpretation": "数直線上で選べる値",
           "gloss": "実数の",
           "status": "verified"
         },
@@ -178,7 +168,7 @@
           "key": "mw/2/adverb/—/1",
           "fingerprint": "642bdf24d444831a7c9385cf6175b7d9965692df998bcedcefe25b206337fa36",
           "core": "c1",
-          "interpretation": "程度を強める口語の副詞",
+          "interpretation": "本当にそうだと口語で強める",
           "gloss": "とても",
           "status": "verified"
         },
@@ -193,8 +183,8 @@
         {
           "key": "mw/3/noun/—.especially/1",
           "fingerprint": "bb11c89f78afb2a29c2fda2ce18023a727f0b74abcf0fd689b632b9dfbf4d147",
-          "core": "c3",
-          "interpretation": "実数全体をひとまとめにする",
+          "core": "c1",
+          "interpretation": "数直線上の値を残らず含める",
           "gloss": "実数全体",
           "status": "verified"
         },
@@ -283,43 +273,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "働きかけに応じる",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 and-",
-                "meaning": "向かって"
-              },
-              {
-                "form": "swaru",
-                "meaning": "断言"
-              }
-            ],
-            "meaning": "相手に言葉を返す"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "求めに合う",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 and-",
-                "meaning": "向かって"
-              },
-              {
-                "form": "swaru",
-                "meaning": "断言"
-              }
-            ],
-            "meaning": "相手に言葉を返す"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "説明する責任を負う",
+          "image": "投げかけられたものに応じる",
           "origin": {
             "parts": [
               {
@@ -380,7 +334,7 @@
         {
           "key": "mw/1/noun/4/1",
           "fingerprint": "70d1a062b99b2cd781ea0c13b4356a2193e8742def20e3ec3c641bdc15c5bd5e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "問題に応じて解決をもたらすもの",
           "gloss": "解決策",
           "status": "verified"
@@ -388,7 +342,7 @@
         {
           "key": "mw/1/noun/5/1",
           "fingerprint": "a5e7f9418484cb1ebfc1fe6879baa61ba2fc7ccb648593146bfe160bd86ad3c1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "別の土地で同じ役割を果たすもの",
           "gloss": "〜に当たるもの",
           "status": "verified"
@@ -404,15 +358,15 @@
         {
           "key": "mw/2/vi/2a/1",
           "fingerprint": "9943cec6eae49dad9a61153fe0db094f04b7e7db14eaf06efcbe753c518274d2",
-          "core": "c3",
-          "interpretation": "集団の行動について責任を持つ",
+          "core": "c1",
+          "interpretation": "集団の行動を問われて答える立場にある",
           "gloss": "責任を負う",
           "status": "verified"
         },
         {
           "key": "mw/2/vi/2b/1",
           "fingerprint": "3f4bbdd5992d030fb8242aa6dc229c7b14868d2017299b5e44e38f8bdc870d36",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "行いについて弁明を求められる",
           "gloss": "責任を取る",
           "status": "verified"
@@ -420,7 +374,7 @@
         {
           "key": "mw/2/vi/3/1",
           "fingerprint": "89ab242ac81744d3cf5aa56984ce28c5106776789bc41dd631bff0c68efef56f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "記された特徴と合う",
           "gloss": "一致する",
           "status": "verified"
@@ -436,8 +390,8 @@
         {
           "key": "mw/2/vi/5/1",
           "fingerprint": "a1d9c9a2e80a5972df73b70d474982c7b1769a3a1a6a5fe00da3debe7cfd93a2",
-          "core": "c2",
-          "interpretation": "代わりの物で用が足りる",
+          "core": "c1",
+          "interpretation": "代わりの物でも求めに応じられる",
           "gloss": "代用になる",
           "status": "verified"
         },
@@ -468,7 +422,7 @@
         {
           "key": "mw/2/vt/3a/1",
           "fingerprint": "7d4e6cbdeb300ed04d8270e7c89bd13807d08f46f9cef59db463785cc732772b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "説明通りの特徴を備える",
           "gloss": "合致する",
           "status": "verified"
@@ -476,7 +430,7 @@
         {
           "key": "mw/2/vt/3b/1",
           "fingerprint": "e2c48e22267d02adbb56851f44b5113e97d7d1f26832f16c41a3af93fc6a176f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "目的を満たす働きをする",
           "gloss": "用が足りる",
           "status": "verified"
@@ -524,8 +478,8 @@
         {
           "key": "extra/answer to someone",
           "fingerprint": "6a89a832f4596735583350ca46884cbcdef9aae833846ef51e69a64f72cfb66b",
-          "core": "c3",
-          "interpretation": "上位の組織に説明を求められる",
+          "core": "c1",
+          "interpretation": "報告を求める上位組織に答える",
           "gloss": "直属である",
           "status": "verified"
         },
@@ -540,8 +494,8 @@
         {
           "key": "extra/have a lot to answer for",
           "fingerprint": "5abff477febebfc9cbf0924687c462ad4dcbdc96d25c26b5fd9f50508b9f58a4",
-          "core": "c3",
-          "interpretation": "結果について重い責任が残る",
+          "core": "c1",
+          "interpretation": "結果を問われ説明すべきことが多い",
           "gloss": "責任が重い",
           "status": "verified"
         },
@@ -582,21 +536,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "腰を据える",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 sittan",
-                "meaning": "腰を下ろす・とどまる"
-              }
-            ],
-            "meaning": "腰を下ろす・とどまる"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "その位置に収まる",
+          "image": "腰を据えてそこに収まる",
           "origin": {
             "parts": [
               {
@@ -621,7 +561,7 @@
         {
           "key": "mw/1/vi/1b/1",
           "fingerprint": "36fb2d8b3ac5d766dd9312d335032a04bcf737cb189901f897bac97fe1d8a563",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "足で体を支えて一か所にいる",
           "gloss": "とまる",
           "status": "verified"
@@ -669,7 +609,7 @@
         {
           "key": "mw/1/vi/7a/1",
           "fingerprint": "0d544507076500ad9bcb2884f1761f8bd20640fbe810b45e315fdaf92e25c949",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "体の形に沿って収まる",
           "gloss": "ぴったり合う",
           "status": "verified"
@@ -677,7 +617,7 @@
         {
           "key": "mw/1/vi/7b/1",
           "fingerprint": "d1bbb5cbf47a2f2b48f22579e09fefb126f562f3a8631f3168f1e148333462cc",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "食べ物が胃に重く残る",
           "gloss": "胃にもたれる",
           "status": "verified"
@@ -685,7 +625,7 @@
         {
           "key": "mw/1/vi/8/1",
           "fingerprint": "a1b4534c0058e0abbf09469204dc204c9771d01f2873f9fe9cbb32feca03f2c8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "物が動かずそこにある",
           "gloss": "置いてある",
           "status": "verified"
@@ -693,7 +633,7 @@
         {
           "key": "mw/1/vi/9a/1",
           "fingerprint": "a3fe3cbcd18d1646f87dd0ef74b7d7cb54d03706b5a64d71a32bd3825a8e61d1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "土地の中で位置を占める",
           "gloss": "位置する",
           "status": "verified"
@@ -701,7 +641,7 @@
         {
           "key": "mw/1/vi/9b/1",
           "fingerprint": "a9227e3f9f28b7972f154be1ebe1c80326d0e7a71126d4843e05d84b952f07d8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "風向きが変わらず続く",
           "gloss": "東風のままだ",
           "status": "verified"
@@ -709,7 +649,7 @@
         {
           "key": "mw/1/vi/10/1",
           "fingerprint": "1b03ea984ddbbaf1f24d46ff56f58052b8c9b291678d4ec5c7cd7427867babbc",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "使われないまま置かれる",
           "gloss": "放置される",
           "status": "verified"
@@ -733,7 +673,7 @@
         {
           "key": "mw/1/vi/13/1",
           "fingerprint": "fb8e7a3ed1163361d024dff74772ab16fbf394a1652b78bfa0f9173c4af2badd",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "心にうまく収まらない",
           "gloss": "しっくりこない",
           "status": "verified"
@@ -773,7 +713,7 @@
         {
           "key": "mw/2/noun/1/1",
           "fingerprint": "376a7b816a24207d2af9d4e59f934be84b454d2090fd0cb67c2e1fb8df81951b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "服が体に収まる具合",
           "gloss": "フィット感",
           "status": "verified"
@@ -838,7 +778,7 @@
           "key": "extra/sit back",
           "fingerprint": "b13c73c46f7e4bf10edadcfdbd74ffe2dff100f27e2bfae0d5727d050ad34764",
           "core": "c1",
-          "interpretation": "何もせず成り行きに任せる",
+          "interpretation": "腰を上げず成り行きに任せる",
           "gloss": "傍観する",
           "status": "verified"
         },
@@ -853,7 +793,7 @@
         {
           "key": "extra/sit on（放置）",
           "fingerprint": "57497b0aeaef7986fb7dd80c1f8d9b8c3acb077d7c961b450bc3e91f7d1da256",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "書類を抱えたまま処理しない",
           "gloss": "棚上げする",
           "status": "verified"
@@ -862,7 +802,7 @@
           "key": "extra/sit an exam（英）",
           "fingerprint": "41b8e19b84bb14968643e53a078089677650e9ea658e4915a603dc24f059dfea",
           "core": "c1",
-          "interpretation": "試験を目的語に取って臨む",
+          "interpretation": "試験の席に着き問題に向かう",
           "gloss": "受ける",
           "status": "verified"
         }

@@ -107,31 +107,17 @@
       "cores": [
         {
           "id": "c1",
-          "image": "声を届けて応答を求める",
+          "image": "声に出して呼ぶ",
           "origin": {
             "parts": [
               {
                 "form": "古ノルド語 kalla",
-                "meaning": "叫ぶ、呼び寄せる"
+                "meaning": "叫ぶ、呼び寄せる、名づける、呼ぶ"
               }
             ],
             "meaning": "大声で呼ぶ"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "名や判断を言い表す",
-          "origin": {
-            "parts": [
-              {
-                "form": "古ノルド語 kalla",
-                "meaning": "名づける、呼ぶ"
-              }
-            ],
-            "meaning": "名を呼ぶ"
-          },
-          "bridge": "何と呼ぶかに、話し手の評価や決定が表れる。"
+          "bridge": "相手を呼べば応答を促せる。何と呼ぶかを決めると、対象への判断も表せる。"
         }
       ],
       "examples": [
@@ -179,7 +165,7 @@
           "key": "mw/1/vi/2/1",
           "fingerprint": "0a085afd16d68b3c56d226fa0bb986bb52b838306ad00a485fa69ca06e86eb30",
           "core": "c1",
-          "interpretation": "相手に会いに立ち寄る",
+          "interpretation": "声をかけに相手のもとへ立ち寄る",
           "gloss": "訪ねる",
           "status": "verified"
         },
@@ -211,7 +197,7 @@
           "key": "mw/1/vt/1b(1)/1",
           "fingerprint": "3494d9082b5b23b339299c7083c660e7502ed7fd6b06057fd26654be93aa0c83",
           "core": "c1",
-          "interpretation": "用事のために来てもらう",
+          "interpretation": "用事のある相手を呼び寄せる",
           "gloss": "呼び出す",
           "status": "verified"
         },
@@ -235,7 +221,7 @@
           "key": "mw/1/vt/1d/1",
           "fingerprint": "5117cc0d6fe1814926d5a9bddb82eb636bfa3338487baf085146a69912e094a1",
           "core": "c1",
-          "interpretation": "会議のため人を集める",
+          "interpretation": "会議のために人を呼び集める",
           "gloss": "招集する",
           "status": "verified"
         },
@@ -290,7 +276,7 @@
         {
           "key": "mw/1/vt/1i/1",
           "fingerprint": "b88e8c8d6be07a86f1d07444a9a704206ca452255f0c0077129ba4c450276895",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "試合を終える決定を告げる",
           "gloss": "打ち切る",
           "status": "verified"
@@ -298,8 +284,8 @@
         {
           "key": "mw/1/vt/1j/1",
           "fingerprint": "5e4804fbb107e34fc9099294ceb88d7f837a4b28b18f9b824bff494274bd65b3",
-          "core": "c2",
-          "interpretation": "プレーに規則上の判断を下す",
+          "core": "c1",
+          "interpretation": "プレーをどう判定したか告げる",
           "gloss": "判定する",
           "status": "verified"
         },
@@ -346,7 +332,7 @@
         {
           "key": "mw/1/vt/2a/1",
           "fingerprint": "dea5e16371b468010cc49c236444d5d452a64f24d562d0231a797ed7e6a1a42b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "普段使う呼び名を当てる",
           "gloss": "～と呼ぶ",
           "status": "verified"
@@ -354,31 +340,31 @@
         {
           "key": "mw/1/vt/2b(1)/1",
           "fingerprint": "ee8418f501459792736a849cfe184287a5bd85373acdd076714d1c1f509b3652",
-          "core": "c2",
-          "interpretation": "その評価に値するか判断する",
+          "core": "c1",
+          "interpretation": "そう呼べるだけの価値を認める",
           "gloss": "～とみなす",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/2b(2)/1",
           "fingerprint": "0b1815c22d89b9b03e5509be25107be78d6e6b02fe71c360ac9ac1f0c1a06d35",
-          "core": "c2",
-          "interpretation": "ひとまずその数字として扱う",
+          "core": "c1",
+          "interpretation": "この数字とひとまず言い決める",
           "gloss": "～ということにする",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/2c(1)/1",
           "fingerprint": "7868c8569559cecba3e72331fb0a25bf17ff4d813263f562a047e35280f58e6b",
-          "core": "c2",
-          "interpretation": "結果が出る前に正しく判断する",
+          "core": "c1",
+          "interpretation": "結果が出る前に正解を口にする",
           "gloss": "言い当てる",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/2c(2)/1",
           "fingerprint": "a75d587f51613385375db8cfef8e812b4eb7ed4ab6bcd8c82bfe80e93491be24",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "結果が決まる前に選択を告げる",
           "gloss": "宣言する",
           "status": "verified"
@@ -474,7 +460,7 @@
         {
           "key": "mw/2/noun/2i/1",
           "fingerprint": "390aab49cfb8517197978e37a9b0c3e3eae0436f7b217ceafaf59ee1528b23d4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "次に何をするか決めた指示",
           "gloss": "作戦の選択",
           "status": "verified"
@@ -523,14 +509,14 @@
           "key": "mw/2/noun/5/1",
           "fingerprint": "08baa4e786a4aa3873eac8f915863d09b40496ac5f3f0dc40895d5d7f3c273bb",
           "core": "c1",
-          "interpretation": "相手を訪ねる短い機会",
+          "interpretation": "顔を出して声をかける機会",
           "gloss": "訪問",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/6/1",
           "fingerprint": "f415487a5a277f37d8cf55e1b2d8b60c1ae1ce1f90db9a1ba1cf968d485dd230",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "結果を前もって言葉にしたもの",
           "gloss": "予想",
           "status": "verified"
@@ -554,7 +540,7 @@
         {
           "key": "mw/2/noun/10/1",
           "fingerprint": "3c8b55a957f620d9182c8f98421e96754da4147eb99973bded0809120f52583f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "審判が示した判断",
           "gloss": "判定",
           "status": "verified"
@@ -562,8 +548,8 @@
         {
           "key": "mw/2/noun/10.also/1",
           "fingerprint": "720642674e66f37302cbb6ac4f63cf34889fe35358913b1836719de8538507d3",
-          "core": "c2",
-          "interpretation": "どちらにするか決める権限",
+          "core": "c1",
+          "interpretation": "最終的にどうするかを言い渡す権限",
           "gloss": "判断",
           "status": "verified"
         },
@@ -578,8 +564,8 @@
         {
           "key": "extra/call off",
           "fingerprint": "0405aefc2203d492ec20c67ee11b600646bb9c11b9d1686ef4de73988c8f7358",
-          "core": "c2",
-          "interpretation": "予定を取りやめると決める",
+          "core": "c1",
+          "interpretation": "中止の合図で予定を取り消す",
           "gloss": "中止する",
           "status": "verified"
         },
@@ -642,7 +628,7 @@
         {
           "key": "extra/call into question",
           "fingerprint": "5aa0a7691a959130198ec668700143b0528aa878b68af946e986b2ba7c4edb33",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "確かとした判断を再び問い直す",
           "gloss": "疑問を投げかける",
           "status": "verified"
@@ -650,8 +636,8 @@
         {
           "key": "extra/close call",
           "fingerprint": "db369bd8f00281a605df716f1c0e5b31319dc09b655287e4a1a4c1d5df03d41f",
-          "core": "c2",
-          "interpretation": "無事と危険が紙一重の局面",
+          "core": "c1",
+          "interpretation": "どちらとも判定しがたいほど危うい場面",
           "gloss": "危機一髪",
           "status": "verified"
         },
@@ -666,7 +652,7 @@
         {
           "key": "extra/call it quits",
           "fingerprint": "308f56856e59c8ac112188b77310f583f1d988d6ad8eab452aa18690e83c2808",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "ここで終わりと宣言する",
           "gloss": "切り上げる",
           "status": "verified"
@@ -674,7 +660,7 @@
         {
           "key": "extra/call A names",
           "fingerprint": "97ad48cdbbd20fd827003044791c8ec0111e85ff93021eff370598121c48e033",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手を侮辱的な名で呼ぶ",
           "gloss": "悪口を言う",
           "status": "verified"

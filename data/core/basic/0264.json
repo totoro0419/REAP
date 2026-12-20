@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "物事を可能にする力",
+          "image": "物事を動かす力",
           "origin": {
             "parts": [
               {
@@ -22,49 +22,7 @@
             ],
             "meaning": "〜できる"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "人や社会を動かす権限",
-          "origin": {
-            "parts": [
-              {
-                "form": "古仏語 povoir",
-                "meaning": "〜できる"
-              }
-            ],
-            "meaning": "〜できる"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "機械を動かす力",
-          "origin": {
-            "parts": [
-              {
-                "form": "古仏語 povoir",
-                "meaning": "〜できる"
-              }
-            ],
-            "meaning": "〜できる"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c4",
-          "image": "同じ数を掛け重ねる",
-          "origin": {
-            "parts": [
-              {
-                "form": "古仏語 povoir",
-                "meaning": "〜できる"
-              }
-            ],
-            "meaning": "〜できる"
-          },
-          "bridge": ""
+          "bridge": "人の能力から社会を動かす権限、機械の動力まで含む。数学では数が自分自身を掛ける働きに重ねて覚える。"
         }
       ],
       "examples": [
@@ -95,7 +53,7 @@
         {
           "key": "mw/1/noun/1b/1",
           "fingerprint": "b12aac9e1b9d2711f8158f91fc98302bbda73278cdd1c117d9591fa7e2626a3a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "決定を下せる立場上の力",
           "gloss": "権限",
           "status": "verified"
@@ -127,7 +85,7 @@
         {
           "key": "mw/1/noun/3a/1",
           "fingerprint": "4cbe2af2f39474fd794d7f8d15b99e432e69fb243212b90540d5944c8adb31c6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "他者の選択を左右する力",
           "gloss": "影響力",
           "status": "verified"
@@ -135,7 +93,7 @@
         {
           "key": "mw/1/noun/3b/1",
           "fingerprint": "b7f0236f7f9e672f8792dc1c56bfb6bb7fb97ca77e7222ade93e2b2a0a54d9b7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "国を動かす立場に就く",
           "gloss": "政権を握る",
           "status": "verified"
@@ -143,7 +101,7 @@
         {
           "key": "mw/1/noun/3c/1",
           "fingerprint": "91b0a12d434e6773f501e64bd2cf9792e83509a5b3569dba4c846673380634ed",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "組織を実際に動かす人",
           "gloss": "実力者",
           "status": "verified"
@@ -151,7 +109,7 @@
         {
           "key": "mw/1/noun/3c/2",
           "fingerprint": "a84f24e96b038cb588bbc6e16c494b07a58b3ebfef5a25e7defee3e0b58d0391",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "国際関係を左右する国家",
           "gloss": "大国",
           "status": "verified"
@@ -159,7 +117,7 @@
         {
           "key": "mw/1/noun/3d/1",
           "fingerprint": "8fd3a9f5ebfd87b519f03865adda3a4a8326e8f16e0d3e93b6eb6a62eed55b4d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "海軍の力で影響を持つ国",
           "gloss": "海軍大国",
           "status": "verified"
@@ -175,7 +133,7 @@
         {
           "key": "mw/1/noun/3f/1",
           "fingerprint": "ebbc308b159d11837b1cf563e90ba1794084e16abcd45839a728ae9aa26eb734",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "決定権を握る人々",
           "gloss": "当局",
           "status": "verified"
@@ -183,15 +141,15 @@
         {
           "key": "mw/1/noun/5a/1",
           "fingerprint": "0299fdbfbb92ae656d0140380d0c0209aaf5261971dc1fdaf8c269355f2debc6",
-          "core": "c4",
-          "interpretation": "何乗するかを示す数",
+          "core": "c1",
+          "interpretation": "同じ数をいくつ掛け合わせるか",
           "gloss": "指数",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/5a.also/1",
           "fingerprint": "4619ccbc37baa392c90fea8acffe35626b4ddd525ce32cb839b26e237a6a7061",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "同じ数を掛け合わせた結果",
           "gloss": "累乗",
           "status": "verified"
@@ -199,7 +157,7 @@
         {
           "key": "mw/1/noun/6a/1",
           "fingerprint": "7833d1e8ca6c3629d4af463366b01a86c7c44be59efb44d5d6ab0c8b091fde8f",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "水の動きから得る動力",
           "gloss": "水力",
           "status": "verified"
@@ -207,7 +165,7 @@
         {
           "key": "mw/1/noun/6a.especially/1",
           "fingerprint": "8939a70c64c00cdf85ebd784b4b4c196e75559ab136fde6da192fa094f30dedc",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "機器を動かす電気の供給",
           "gloss": "電力",
           "status": "verified"
@@ -215,7 +173,7 @@
         {
           "key": "mw/1/noun/6b/1",
           "fingerprint": "ff536577562c69844b3c4b36224e07872de89722efb3dd2d6a0e13ad79d2aaf0",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "外部に頼らず自ら進む力",
           "gloss": "自力",
           "status": "verified"
@@ -223,7 +181,7 @@
         {
           "key": "mw/1/noun/6c/1",
           "fingerprint": "a4dba0eb99fcc658a936edb635bffb79acdc0740039e004613c94fb1bb4754ca",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "単位時間に移すエネルギー量",
           "gloss": "仕事率",
           "status": "verified"
@@ -248,7 +206,7 @@
           "key": "mw/1/noun/9/1",
           "fingerprint": "27fab4fb9555b1e8e18785be1d5d5270ce9d56156fe5ef4d97de9f52af71a8c2",
           "core": "c1",
-          "interpretation": "対立仮説が真のとき棄却できる確率",
+          "interpretation": "対立仮説の下で帰無仮説を退ける確率",
           "gloss": "検出力",
           "status": "verified"
         },
@@ -263,7 +221,7 @@
         {
           "key": "mw/2/vt/1/1",
           "fingerprint": "5cf0387f697bd6f1ddf9894f493c9c9febf1e4cb1354d93ddf64d3092972ce3b",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "機器に必要な電気を送る",
           "gloss": "動かす",
           "status": "verified"
@@ -279,7 +237,7 @@
         {
           "key": "mw/2/vi/1/1",
           "fingerprint": "3d1da10dbd49fd0c5c36ca5671bb30c41a41a8da89fd7ec97847d764e4ff8837",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "帆に代えて機関の力で進む",
           "gloss": "機走する",
           "status": "verified"
@@ -295,7 +253,7 @@
         {
           "key": "mw/3/adjective/1/1",
           "fingerprint": "5af16f95ff7fcd73abaf3df04d25e50942e05511e0a033508bb4208ca17f4575",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "モーターの力で開閉する",
           "gloss": "電動の",
           "status": "verified"
@@ -311,7 +269,7 @@
         {
           "key": "mw/3/adjective/2.also/1",
           "fingerprint": "aac74d2e4fb97da2b5b3f976beddc026d081d74f3b9a9a32562a4046e0eb0aca",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "人々の判断を左右する",
           "gloss": "有力な",
           "status": "verified"
@@ -319,7 +277,7 @@
         {
           "key": "mw/3/adjective/3/1",
           "fingerprint": "181e8ab013386f5fb17abfac329c8b8c32c3c599a78c99d4f5ace225c2c5098f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "有力者が商談を交わす朝食",
           "gloss": "朝食会",
           "status": "verified"
@@ -335,7 +293,7 @@
         {
           "key": "extra/in power",
           "fingerprint": "80cc0519a2f5ab166877ddefc00aefef3b6d492d6593c9e6ebbf132101f85b34",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "政治を動かす地位にとどまる",
           "gloss": "政権を維持する",
           "status": "verified"
@@ -343,7 +301,7 @@
         {
           "key": "extra/power supply",
           "fingerprint": "dd82489a1e0dfb36f3f07ebab94e9380233539b24dea719aca7841b9026cba4b",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "電気を供給する設備",
           "gloss": "電源",
           "status": "verified"
@@ -351,7 +309,7 @@
         {
           "key": "extra/power up",
           "fingerprint": "3b497571a939897477d1a60c8260f63ad902d9f1f5320c5ae60e3df8c1f8768e",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "電気を入れて作動させる",
           "gloss": "起動する",
           "status": "verified"
@@ -473,7 +431,7 @@
           "key": "mw/1/noun/4/1",
           "fingerprint": "66bc9ae9b46d1556791cd147c15262ff55fb6865dbf2f1f7a428f8cf09810334",
           "core": "c1",
-          "interpretation": "国を代表するチームの正式な対戦",
+          "interpretation": "代表同士が実力を試す正式な試合",
           "gloss": "テストマッチ",
           "status": "verified"
         },

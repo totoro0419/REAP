@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "予定を順に示す",
+          "image": "進める手順を前もって組む",
           "origin": {
             "parts": [
               {
@@ -27,24 +27,6 @@
             "meaning": "公に書き出す"
           },
           "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "手順を組み込む",
-          "origin": {
-            "parts": [
-              {
-                "form": "ギリシャ語 pro",
-                "meaning": "前へ"
-              },
-              {
-                "form": "graphein",
-                "meaning": "書く"
-              }
-            ],
-            "meaning": "公に書き出す"
-          },
-          "bridge": "実行する順序を先に決めておく。"
         }
       ],
       "examples": [
@@ -60,7 +42,7 @@
           "key": "mw/1/noun/2a/1",
           "fingerprint": "7d67d529dcd50ad46a403cefb48928903f23e6bf10dfb1a2e93a1028591bd51c",
           "core": "c1",
-          "interpretation": "演目と出演者を印刷したもの",
+          "interpretation": "演目と出演者を進行順に印刷したもの",
           "gloss": "曲目表",
           "status": "verified"
         },
@@ -107,7 +89,7 @@
         {
           "key": "mw/1/noun/6a/1",
           "fingerprint": "11ca36a638114a6b5acefa95ea0aaee106830bb64e877ea73e19730ce16bb906",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "機械が実行する命令の列",
           "gloss": "プログラム",
           "status": "verified"
@@ -115,15 +97,15 @@
         {
           "key": "mw/1/noun/6c/1",
           "fingerprint": "07bd0e2ed35bd2777e8e452f4ba62245cbf7b5da350d284d5d06faebf0f9b474",
-          "core": "c2",
-          "interpretation": "成長を導く遺伝情報の働き",
+          "core": "c1",
+          "interpretation": "成長の手順を組み込んだ遺伝情報",
           "gloss": "発生の仕組み",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/6c.also/1",
           "fingerprint": "8d2ae3c9d71f32af0ca20b0afdad107cbf5bbcb605e13be1afdceac382c8ce28",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "生まれつき備わった行動の型",
           "gloss": "行動様式",
           "status": "verified"
@@ -147,15 +129,15 @@
         {
           "key": "mw/2/vt/2/1",
           "fingerprint": "6cbc1998326665c49946fb1566d155ba96bfd596f1f6d1d513a76796eb94535f",
-          "core": "c2",
-          "interpretation": "機械に動作を指示する",
+          "core": "c1",
+          "interpretation": "機械に動作の手順を与える",
           "gloss": "プログラムする",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/3a/1",
           "fingerprint": "4e0132ee562b2995e6bf39f64a9083ed8f6823f8d37afbef41b39ca186baaab5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "待ち時間を動作に組み込む",
           "gloss": "設定する",
           "status": "verified"
@@ -163,7 +145,7 @@
         {
           "key": "mw/2/vt/3b/1",
           "fingerprint": "7d49851fc08d264679672d05cfeb9a2dfd88b51b2c3a7eac76ee5ca579f906e0",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "点灯の順序を指定する",
           "gloss": "制御する",
           "status": "verified"
@@ -171,7 +153,7 @@
         {
           "key": "mw/2/vt/3c(1)/1",
           "fingerprint": "289f5ef46544546a71eeb3737ba335f7aefa3d44062c98f6bd63508a7e9890b4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "行動の型を遺伝情報に記す",
           "gloss": "組み込む",
           "status": "verified"
@@ -179,7 +161,7 @@
         {
           "key": "mw/2/vt/3c(2)/1",
           "fingerprint": "39e3ef670deb34c5991b998129e2b53ea385adc1b8c65e94ef5f2da7506449cf",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "生まれつき行動が決まっている",
           "gloss": "本能的に〜する",
           "status": "verified"
@@ -187,7 +169,7 @@
         {
           "key": "mw/2/vt/4/1",
           "fingerprint": "c1499185a2118a13344d05267d600e54b92742d96cb9e18b4710185a3a4d0b7d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "反復で期待の仕方を定着させる",
           "gloss": "刷り込む",
           "status": "verified"
@@ -195,7 +177,7 @@
         {
           "key": "extra/program something to do",
           "fingerprint": "678cd1ba867cd0c16c895033b82b9b2d70a7e9dd31715da204b8eb0c3f40b26e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "機器の動く条件を決める",
           "gloss": "設定する",
           "status": "verified"

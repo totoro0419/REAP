@@ -12,31 +12,17 @@
       "cores": [
         {
           "id": "c1",
-          "image": "勢いよく飛び出す",
+          "image": "内から弾む勢いで動く",
           "origin": {
             "parts": [
               {
                 "form": "古英語 springan",
-                "meaning": "跳び上がる・湧き出す"
+                "meaning": "跳び上がる・湧き出す、跳ねる"
               }
             ],
             "meaning": "急に動き出す・生え出る"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "しなって跳ね返る",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 springan",
-                "meaning": "跳ねる"
-              }
-            ],
-            "meaning": "力を受けて跳ぶ"
-          },
-          "bridge": "曲がっても元に戻ろうとする。"
+          "bridge": "しなる物には跳ね返る力がたまる。その勢いを、急な動きや内から湧き出るものにも重ねる。"
         }
       ],
       "examples": [
@@ -51,7 +37,7 @@
         {
           "key": "mw/1/vi/1a(2)/1",
           "fingerprint": "672bd25efb688524b6cca3bc5fe468be697d714398de77be4e8bf26cac162a28",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "重みを受けて一時的にしなる",
           "gloss": "たわむ",
           "status": "verified"
@@ -67,7 +53,7 @@
         {
           "key": "mw/1/vi/1b/1",
           "fingerprint": "69104dd42b0b15d3e1e575972d15566327f68270e4eaa1fae1a17b93429bb453",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "しなった形のまま元に戻らない",
           "gloss": "反り返る",
           "status": "verified"
@@ -140,7 +126,7 @@
           "key": "mw/1/vi/6/1",
           "fingerprint": "fecd8a9bfa76bd5036ca15f7472b897774855a394a58f5436e21bb0c6e53ceea",
           "core": "c1",
-          "interpretation": "気前よく自分が代金を出す",
+          "interpretation": "気前よくさっと代金を出す",
           "gloss": "おごる",
           "status": "verified"
         },
@@ -155,7 +141,7 @@
         {
           "key": "mw/1/vt/2a/1",
           "fingerprint": "0d64fa12c8cd15a9cf22ba02438660391f53fcb440a213a3dbe02ed49dd65bb2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "力で曲げて限度を超えさせる",
           "gloss": "たわませて傷める",
           "status": "verified"
@@ -171,7 +157,7 @@
         {
           "key": "mw/1/vt/3a/1",
           "fingerprint": "24293aa0e88d5d97f5c8c06148ca39767c982c7a3e1f31a82d05647d4e98d86c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "仕掛けを押さえから解き放つ",
           "gloss": "作動させる",
           "status": "verified"
@@ -179,7 +165,7 @@
         {
           "key": "mw/1/vt/3b/1",
           "fingerprint": "cc04c2a32dc322fb0242207c0fcbf7098879e9d2cb3041f4589c42363d1c7c3f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "曲げてから戻る力で固定する",
           "gloss": "しならせてはめる",
           "status": "verified"
@@ -187,7 +173,7 @@
         {
           "key": "mw/1/vt/3c/1",
           "fingerprint": "7b0d2521f4928be94bc7c53d31b8560be9a7f70653a0d0ac2cdb31e3d982d369",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "しならせて両端の間を開く",
           "gloss": "押し広げる",
           "status": "verified"
@@ -204,7 +190,7 @@
           "key": "mw/1/vt/5/1",
           "fingerprint": "3a4a9d13689bf48564e9b4d617d0bfaa85de9e4c4ddf4d04ef87a50b2fb6585f",
           "core": "c1",
-          "interpretation": "心の準備のない相手に突きつける",
+          "interpretation": "相手の前に突然話を持ち出す",
           "gloss": "不意に告げる",
           "status": "verified"
         },
@@ -243,7 +229,7 @@
         {
           "key": "mw/2/noun/4/1",
           "fingerprint": "907f32b1e4381810e78fc35f4d1132ec5457087222424a9a0761b65bfc5ff6d7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "縮んで戻る力を使う部品",
           "gloss": "ばね",
           "status": "verified"
@@ -259,7 +245,7 @@
         {
           "key": "mw/2/noun/5b(1)/1",
           "fingerprint": "977cda5935e2518a5d77703e8511b7569964b69583b1144a1d7e1817e031e6e3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "押し返して元に戻る力",
           "gloss": "弾力",
           "status": "verified"
@@ -267,7 +253,7 @@
         {
           "key": "mw/2/noun/5b(2)/1",
           "fingerprint": "84e9b2032cd96ebce1c5dc1edd0c5f845b5d33ab6a11b5f1faf3a42fdbe16e50",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "地面に弾かれるような足取り",
           "gloss": "弾み",
           "status": "verified"
@@ -275,7 +261,7 @@
         {
           "key": "mw/3/vt/—/1",
           "fingerprint": "88f67d4b305e2211c2da8464b97a311f8b1f311c7ac074d674856629a7116f44",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "ばねで衝撃を吸収する",
           "gloss": "ばねの利いた",
           "status": "verified"
@@ -479,7 +465,7 @@
         },
         {
           "id": "c2",
-          "image": "まとまりや状態を名詞にする",
+          "image": "名詞を作る語尾",
           "origin": {
             "parts": [
               {

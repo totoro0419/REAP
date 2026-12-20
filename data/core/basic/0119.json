@@ -247,7 +247,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "足りない力を補う",
+          "image": "手を貸して何とかする",
           "origin": {
             "parts": [
               {
@@ -257,21 +257,7 @@
             ],
             "meaning": "手を貸す、役立つ"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "自分で抑えを利かせる",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 helpan",
-                "meaning": "助ける、改善する"
-              }
-            ],
-            "meaning": "改善する、救う"
-          },
-          "bridge": "避けたい事態に自分の力で対処できるかを問題にする。"
+          "bridge": "他人の力を補うだけでなく、自分で手を打てるかにも使う。否定すれば、避けようにも手がない。"
         }
       ],
       "examples": [
@@ -318,7 +304,7 @@
         {
           "key": "mw/1/vt/4b/1",
           "fingerprint": "2750173817cbee89891bb790b4fa024c0ca2e3ebc6d57d10abb326d7e47bd1cd",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "湧いた反応を抑える力が及ばない",
           "gloss": "～せずにいられない",
           "status": "verified"
@@ -326,7 +312,7 @@
         {
           "key": "mw/1/vt/4c/1",
           "fingerprint": "28fe9424f1933e0edfa162fb60608915d8f97070411c3578b4f4e7c3491e93e9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "望ましくない結果を自力で避ける",
           "gloss": "避けられる",
           "status": "verified"
@@ -334,8 +320,8 @@
         {
           "key": "mw/1/vt/4d/1",
           "fingerprint": "43fa511bfd8bc37d142e44c654005bce5fc339102337dd23acf16900613bacd5",
-          "core": "c2",
-          "interpretation": "自分の衝動を制御できない",
+          "core": "c1",
+          "interpretation": "衝動を抑える手立てがない",
           "gloss": "自分を抑えられない",
           "status": "verified"
         },
@@ -446,7 +432,7 @@
         {
           "key": "extra/cannot help but do",
           "fingerprint": "6d0f9dc21dafc7c997a22852240904db57785d3c17370139782893df4e557d0a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "疑問が自然に湧くのを止められない",
           "gloss": "どうしても～と思う",
           "status": "verified"
@@ -454,8 +440,8 @@
         {
           "key": "extra/cannot help it if",
           "fingerprint": "ee5d2949883647c9ab45c4f2aac4a96f88ae55d10f4f5cf97005838924a832e4",
-          "core": "c2",
-          "interpretation": "自分の意思では変えられない",
+          "core": "c1",
+          "interpretation": "自分では打つ手がない",
           "gloss": "仕方がない",
           "status": "verified"
         },
@@ -463,7 +449,7 @@
           "key": "extra/help yourself to",
           "fingerprint": "b36ea91e629eea9871f573d167f65ec4f4ae1a6acccbc9fd74eaea15c39286a0",
           "core": "c1",
-          "interpretation": "自分の分を自分で取る",
+          "interpretation": "人の手を借りず自分に給仕する",
           "gloss": "自由に取る",
           "status": "verified"
         },

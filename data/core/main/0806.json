@@ -166,31 +166,21 @@
       "cores": [
         {
           "id": "c1",
-          "image": "刃のように鋭い",
+          "image": "とがった刃のように鋭い",
           "origin": {
             "parts": [
               {
                 "form": "古英語 scearp",
                 "meaning": "刃の立った、とがった、勘の鋭い"
-              }
-            ],
-            "meaning": "鋭く切れる"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "基準の音より高い",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "英語 sharp",
                 "meaning": "鋭い、高く響く"
               }
             ],
-            "meaning": "音を半音上げる"
+            "meaning": "鋭く切れる"
           },
-          "bridge": ""
+          "bridge": "感覚や判断には刃の切れ味を重ねる。音楽では耳に鋭く響く高い音と結び付け、基準より高い側を示す。"
         }
       ],
       "examples": [
@@ -246,7 +236,7 @@
           "key": "mw/1/adjective/2d.also/1",
           "fingerprint": "5a82c43aca7a42c2359067fad765fc1caa49481c63d18692074a909e88964615",
           "core": "c1",
-          "interpretation": "利を追うあまり公正さを欠く",
+          "interpretation": "抜け目のなさが行き過ぎて不正に及ぶ",
           "gloss": "あくどい",
           "status": "verified"
         },
@@ -357,7 +347,7 @@
         {
           "key": "mw/1/adjective/7a/1",
           "fingerprint": "84c83917f12e7c34d056221b910ef528eb484b5e5c00111eea8a70c030e702c1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "ファの音を半音上げる",
           "gloss": "ファのシャープ",
           "status": "verified"
@@ -365,7 +355,7 @@
         {
           "key": "mw/1/adjective/7b/1",
           "fingerprint": "c87ffd6e7e2562ac9951a7e20b3e2ce21d0dc3f5e11345ab5cd794900dfd470f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "狙った音より少し上にずれる",
           "gloss": "音程が高すぎる",
           "status": "verified"
@@ -390,7 +380,7 @@
           "key": "mw/2/adverb/2/1",
           "fingerprint": "dd130356cf92dc06b960161384dc44dda95606c4a152f74aa6369ee1c462ab27",
           "core": "c1",
-          "interpretation": "指定した時刻から少しもずれない",
+          "interpretation": "時刻を一点にくっきり絞る",
           "gloss": "ちょうど",
           "status": "verified"
         },
@@ -405,7 +395,7 @@
         {
           "key": "mw/3/noun/b(1)/1",
           "fingerprint": "2c7061c7519d18d5958fe568c6799ad01f76ab1bd79e323ccd10a44a1eed2257",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "基準の音より半音高い音",
           "gloss": "半音上の音",
           "status": "verified"
@@ -413,7 +403,7 @@
         {
           "key": "mw/3/noun/b(2)/1",
           "fingerprint": "1994139d2fb8f4468b296b3f43c90112ebd05a30755a4cbfacd76539f7f935ba",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "音を半音上げる合図",
           "gloss": "嬰記号",
           "status": "verified"
@@ -445,7 +435,7 @@
         {
           "key": "mw/4/vt/—/1",
           "fingerprint": "c0b6b8cbd309bc06a53e0c0644756894c2d8bd3acb399b3daa84d94d694dc77d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "音階の第四音を半音上げる",
           "gloss": "半音上げる",
           "status": "verified"
@@ -453,7 +443,7 @@
         {
           "key": "mw/4/vi/—/1",
           "fingerprint": "ce994c75d83e84ab5e95fe3eaeaa46e4aa4c250d88a34f64ca05b9daefb01bf7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "狙った音より高く歌ってしまう",
           "gloss": "音程が上ずる",
           "status": "verified"

@@ -330,31 +330,21 @@
       "cores": [
         {
           "id": "c1",
-          "image": "豊かさが失われていく",
+          "image": "生かせるものが失われる",
           "origin": {
             "parts": [
               {
                 "form": "ラテン語 vastus",
                 "meaning": "空っぽの・荒れた"
-              }
-            ],
-            "meaning": "何もない荒れた状態"
-          },
-          "bridge": "草木の消えた土地から、体や物の衰えへ。"
-        },
-        {
-          "id": "c2",
-          "image": "生かせるものを失う",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "古北フランス語 waster",
                 "meaning": "荒らす・浪費する"
               }
             ],
-            "meaning": "価値を損ない無駄にする"
+            "meaning": "何もない荒れた状態"
           },
-          "bridge": "使えるものを失うことや、使い道を失った物。"
+          "bridge": "土地からは実り、体からは力が失われる。金や時間も役立てずに費やせば、価値を失う。"
         }
       ],
       "examples": [
@@ -378,14 +368,14 @@
           "key": "mw/1/noun/1c/1",
           "fingerprint": "d573808007853b0f76a8cad662eeba0fb4e46f668ad0ee6b642347bdefffc97d",
           "core": "c1",
-          "interpretation": "何も見当たらない広い空間",
+          "interpretation": "見渡す限り何も残らない空間",
           "gloss": "果てしない広がり",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/2/1",
           "fingerprint": "67382d186d245be312eb3761d9214b84ad36995de3e621017005f09f5ea356da",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "使えるものを捨ててしまうこと",
           "gloss": "もったいないこと",
           "status": "verified"
@@ -409,7 +399,7 @@
         {
           "key": "mw/1/noun/4a(1)/1",
           "fingerprint": "bd8820762579e1e53933aa57bb9a3a772b19cc392053b74e3831a71b44af72ad",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "使い残しの綿の繊維",
           "gloss": "綿くず",
           "status": "verified"
@@ -417,7 +407,7 @@
         {
           "key": "mw/1/noun/4a(2)/1",
           "fingerprint": "87364df75b50009043b71833f5df79d2f2aec32f0a09115c72b39759e27349f0",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "加工後に残った金属の切れ端",
           "gloss": "金属くず",
           "status": "verified"
@@ -425,7 +415,7 @@
         {
           "key": "mw/1/noun/4a(3)/1",
           "fingerprint": "d8a5be6597503a1e460e6ee8b12c190035e119bfdc3bf9f2eb8210f136b956df",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "使い道を失った化学物質",
           "gloss": "化学廃棄物",
           "status": "verified"
@@ -433,7 +423,7 @@
         {
           "key": "mw/1/noun/4b(1)/1",
           "fingerprint": "b8d1d1eb6e42f7b9cd21e606edcca231ced366d2e40e4867035fd5b1769500de",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "家庭で不要になったもの",
           "gloss": "家庭ごみ",
           "status": "verified"
@@ -441,7 +431,7 @@
         {
           "key": "mw/1/noun/4b(2)/1",
           "fingerprint": "18301875eb409437e67cf779b2e64c9702f78adcf5c45211132b1c5ab8a37cf5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "動物が体外に出した不要物",
           "gloss": "ふん",
           "status": "verified"
@@ -449,7 +439,7 @@
         {
           "key": "mw/1/noun/4b(3)/1",
           "fingerprint": "806113606d1a1f017baf51e3b7eec44bca64a6628a69311ce51856d163d17619",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "用済みになって流し出す液体",
           "gloss": "廃液",
           "status": "verified"
@@ -481,7 +471,7 @@
         {
           "key": "mw/2/vt/4a/1",
           "fingerprint": "35a0600bad1e92624cf7656c0e98dafe724f864bb6eab86e9bf44b712fc60c3c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "使った金を十分に生かさない",
           "gloss": "無駄遣いする",
           "status": "verified"
@@ -489,7 +479,7 @@
         {
           "key": "mw/2/vt/4b/1",
           "fingerprint": "1dc6eda1126227f8766c1e65380422774bbb8c0ea0302d9d6190eeb0589aed24",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "せっかくの力を眠らせておく",
           "gloss": "宝の持ち腐れにする",
           "status": "verified"
@@ -537,7 +527,7 @@
         {
           "key": "mw/2/vi/3/1",
           "fingerprint": "0526c62b16544432b2f3ac8ad10a4a6b35f066993d2fd4e82381a9a594cf4498",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "金をむやみに使ってなくす",
           "gloss": "浪費した",
           "status": "verified"
@@ -577,7 +567,7 @@
         {
           "key": "mw/3/adjective/3a/1",
           "fingerprint": "3543283e54d912255018af729d16a22823217937c581ccfdde0bf41e87ebcaf7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "使い終えて不要になった",
           "gloss": "古紙の",
           "status": "verified"
@@ -585,7 +575,7 @@
         {
           "key": "mw/3/adjective/3b/1",
           "fingerprint": "0c4168fdbb400d2fdeb6e2c8cf3ef66861a7779c673bb1796303e56b62c8ed9c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "体が使い終えて排出する",
           "gloss": "老廃物の",
           "status": "verified"
@@ -593,7 +583,7 @@
         {
           "key": "mw/3/adjective/4/1",
           "fingerprint": "b3f04ccfaad3895120bb5541167f284359f0272dcc50a000fd2e21ee70222b35",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "使った水を外へ流す",
           "gloss": "排水用の",
           "status": "verified"
@@ -601,7 +591,7 @@
         {
           "key": "mw/3/adjective/5/1",
           "fingerprint": "4ae2683a5ca9d80add3030964301548532c5369944809db8e3f291dcb43cc7df",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "注いだ力が実を結ばない",
           "gloss": "無駄な",
           "status": "verified"
@@ -609,7 +599,7 @@
         {
           "key": "extra/a waste of time",
           "fingerprint": "aba0d9cef32e39895a169f00acb17bd3c2fd2f1cde8597ade712b0fb76e469b1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "費やした時間が生きないこと",
           "gloss": "時間の無駄",
           "status": "verified"
@@ -617,7 +607,7 @@
         {
           "key": "extra/waste time doing",
           "fingerprint": "220cdbc28fef9b76f73c9457643ea7226bfe3128df6eb6d56c15cf903a6e6c91",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "実りなく時間を費やす",
           "gloss": "無駄にした",
           "status": "verified"
@@ -625,7 +615,7 @@
         {
           "key": "extra/go to waste",
           "fingerprint": "24049034d2a699ccb917af37559c1f078e75ae598d47034bb1039be7a934d06b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "使えたはずが生かされずに終わる",
           "gloss": "無駄になる",
           "status": "verified"
@@ -633,8 +623,8 @@
         {
           "key": "extra/waste no time in doing",
           "fingerprint": "c286841f4d2403297fdc940a35c765812dca423a52abbc9dcbd36a1191d05f99",
-          "core": "c2",
-          "interpretation": "一刻も無駄にせず動き出す",
+          "core": "c1",
+          "interpretation": "時間を一刻も失わず動き出す",
           "gloss": "すぐに取りかかった",
           "status": "verified"
         },

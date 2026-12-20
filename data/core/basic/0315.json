@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "体をなす本体",
+          "image": "一つにまとまった実体",
           "origin": {
             "parts": [
               {
@@ -22,35 +22,7 @@
             ],
             "meaning": "胴・体・主要部"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "まとまった一群",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 bodig",
-                "meaning": "胴・体・主要部"
-              }
-            ],
-            "meaning": "胴・体・主要部"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "中身の厚み",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 bodig",
-                "meaning": "胴・体・主要部"
-              }
-            ],
-            "meaning": "胴・体・主要部"
-          },
-          "bridge": ""
+          "bridge": "体のように一つの形をなすもの。人の集まりも一体と見られ、味や音では中身が詰まった厚みを指す。"
         }
       ],
       "examples": [
@@ -137,7 +109,7 @@
         {
           "key": "mw/1/noun/3c/1",
           "fingerprint": "cfbc6fcee1c17aa60d864839085018f39f84c56b90fd5877d7a3260d9884c235",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "個々の証拠が集まって支えになる",
           "gloss": "証拠の蓄積",
           "status": "verified"
@@ -169,7 +141,7 @@
         {
           "key": "mw/1/noun/5a/1",
           "fingerprint": "1f66305d72451ce768ba3a63d2cbf4c4b3e30fb667ac7dd57db5a35d41c5afd6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "まとまって行動する兵士",
           "gloss": "一隊",
           "status": "verified"
@@ -177,7 +149,7 @@
         {
           "key": "mw/1/noun/5b/1",
           "fingerprint": "06e1ef4262ef3c5d8abf0b271a1145d226115d7f7bc6cb7eb6c87c7a714dae6e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "決定を下す一つの組織",
           "gloss": "機関",
           "status": "verified"
@@ -185,7 +157,7 @@
         {
           "key": "mw/1/noun/6a/1",
           "fingerprint": "a6aa65dec5298faaee50d91bfa2ef2d41987f1764090d1551e9026708d96b575",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "味に厚みと深みが加わる",
           "gloss": "こく",
           "status": "verified"
@@ -193,15 +165,15 @@
         {
           "key": "mw/1/noun/6b/1",
           "fingerprint": "37bd11c7469748f3cb94cfc200ed10c10167e69e77d3612843bec5b8785fbc3b",
-          "core": "c3",
-          "interpretation": "流れにくさとして感じる濃さ",
+          "core": "c1",
+          "interpretation": "中身の濃さが流れにくさに出る",
           "gloss": "粘り",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/6c/1",
           "fingerprint": "5d70228a90923e6808bca87547bea72a679b94073f66581aa51688d6cdfebacf",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "毛がまとまって生む厚み",
           "gloss": "ボリューム",
           "status": "verified"
@@ -209,7 +181,7 @@
         {
           "key": "mw/1/noun/6d/1",
           "fingerprint": "36c502191edda11956721ef9268aaa533b601638897ac9da455eaaa0a1b602ab",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "音が重なって生じる豊かさ",
           "gloss": "厚み",
           "status": "verified"
@@ -226,7 +198,7 @@
           "key": "mw/2/vt/2/1",
           "fingerprint": "8c2570b3cba62b7f9d28636e44e7c15045bc137d0158a5fa83c9fd60c840ec6a",
           "core": "c1",
-          "interpretation": "心の中のものを作品に現す",
+          "interpretation": "内面を作品として形にする",
           "gloss": "表現する",
           "status": "verified"
         },
@@ -241,7 +213,7 @@
         {
           "key": "extra/a body of water",
           "fingerprint": "151ddce6abed3df3f537e40694a3453400c848b254b84ff8015e12ee1d83ea95",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一つにつながった水の広がり",
           "gloss": "水域",
           "status": "verified"
@@ -249,7 +221,7 @@
         {
           "key": "extra/student body",
           "fingerprint": "ecc73da3bc724901e60e709bdc8ed2489d443df83d33e298fd183f5d8b7c51a3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "学生を一つの集団として捉える",
           "gloss": "全学生",
           "status": "verified"
@@ -257,7 +229,7 @@
         {
           "key": "extra/body of work",
           "fingerprint": "c630db7a09dcf089050ddbb68cf56b3e59e1a62e747ae990b4a7af5a9b42c766",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "作品をまとめて一つの成果と見る",
           "gloss": "作品群",
           "status": "verified"
@@ -265,7 +237,7 @@
         {
           "key": "extra/in a body",
           "fingerprint": "d2dea81ad4434df30a212d0ea0142474c3d451731ef8392870c7d68f94c2c099",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "全員が一体となって動く",
           "gloss": "そろって",
           "status": "verified"
@@ -291,7 +263,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "起きるまで控える",
+          "image": "その時まで控えている",
           "origin": {
             "parts": [
               {
@@ -301,21 +273,7 @@
             ],
             "meaning": "見張る"
           },
-          "bridge": "様子を見守りながら時を待つ。"
-        },
-        {
-          "id": "c2",
-          "image": "そばで用に応じる",
-          "origin": {
-            "parts": [
-              {
-                "form": "古北仏語 waitier",
-                "meaning": "見張る"
-              }
-            ],
-            "meaning": "見張る"
-          },
-          "bridge": ""
+          "bridge": "人のそばで用が生じるのを待てば、求めに応じて世話をすることにもなる。"
         }
       ],
       "examples": [
@@ -338,8 +296,8 @@
         {
           "key": "mw/1/vt/3/1",
           "fingerprint": "627eb94d81632a245b4664a08eceebb794e674ed8b90dbc6229c0722b38710ab",
-          "core": "c2",
-          "interpretation": "客の必要に応じて料理を運ぶ",
+          "core": "c1",
+          "interpretation": "客の求めに備え料理を運ぶ",
           "gloss": "給仕する",
           "status": "verified"
         },
@@ -378,8 +336,8 @@
         {
           "key": "mw/1/vi/3/1",
           "fingerprint": "b05003f48cb97146f5c6e64bdcbb33b77c25b1a358798b47fd0fb94d44888ad5",
-          "core": "c2",
-          "interpretation": "卓の客に付き添って世話する",
+          "core": "c1",
+          "interpretation": "卓のそばに控えて客の世話をする",
           "gloss": "給仕する",
           "status": "verified"
         },

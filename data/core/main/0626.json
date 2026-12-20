@@ -135,47 +135,25 @@
       "cores": [
         {
           "id": "c1",
-          "image": "押して力を加える",
+          "image": "押しつけるように力をかける",
           "origin": {
             "parts": [
               {
                 "form": "ラテン語 pressare",
                 "meaning": "押す・圧する"
-              }
-            ],
-            "meaning": "押さえ付ける"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "印刷して世に伝える",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "古フランス語 presse",
                 "meaning": "圧搾機"
-              }
-            ],
-            "meaning": "圧力をかける装置",
-            "detail": "力をかけて押す装置"
-          },
-          "bridge": "版を押す印刷機から、出版や報道へ。"
-        },
-        {
-          "id": "c3",
-          "image": "必要に迫られて動員する",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "中英語 prest",
                 "meaning": "前金を払って雇う"
               }
             ],
-            "meaning": "前金で人を雇う",
-            "detail": "兵士や船員を前払いで雇い入れる"
+            "meaning": "押さえ付ける"
           },
-          "bridge": "徴募のprestが「押す」のpressの影響で変化。"
+          "bridge": "版を押す印刷機から出版や報道へ。徴募の語は別由来だが、本人に圧力をかけて役目を負わせると捉えられる。"
         }
       ],
       "examples": [
@@ -215,7 +193,7 @@
           "key": "mw/1/noun/3/1",
           "fingerprint": "a58020bef96931bf0abafe797cb870c91dbdec36476f61968ac2e0f34ac0b724",
           "core": "c1",
-          "interpretation": "畳んだ布類を収める戸棚",
+          "interpretation": "押し整えた布類をしまう戸棚",
           "gloss": "リネン戸棚",
           "status": "verified"
         },
@@ -246,7 +224,7 @@
         {
           "key": "mw/1/noun/6a/1",
           "fingerprint": "fe2f88e756602826b14d77823a7e2e6482c91abac0a248d2d434309ae3b63972",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "版を押し当てて文字を写す機械",
           "gloss": "印刷機",
           "status": "verified"
@@ -254,7 +232,7 @@
         {
           "key": "mw/1/noun/6b/1",
           "fingerprint": "8bb0fbfc2c903cf44a143a0da6ce75c46003c0a9ec0a1797084a3841e6774cde",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "原稿が印刷の工程に入る",
           "gloss": "印刷に回る",
           "status": "verified"
@@ -262,7 +240,7 @@
         {
           "key": "mw/1/noun/6c/1",
           "fingerprint": "22cb49eea843d5f2cb577c8eeca8a406819d49df21b11077bc875eb579846dbe",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "書物を印刷し世に出す組織",
           "gloss": "大学出版局",
           "status": "verified"
@@ -270,15 +248,15 @@
         {
           "key": "mw/1/noun/7a/1",
           "fingerprint": "01f2162eb24076b49e9e32de1188a8bbaf13088d95dadf5f863e7c3e9ac51823",
-          "core": "c2",
-          "interpretation": "情報を公に伝えられる自由",
+          "core": "c1",
+          "interpretation": "印刷物などで自由に情報を伝える権利",
           "gloss": "報道の自由",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/7b/1",
           "fingerprint": "e5ec6dc008f58f2a6b57e30c7ff3f0eb5b551c21f32de175606eaa4f9f1c2159",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "地域のニュースを伝える媒体",
           "gloss": "地元の報道機関",
           "status": "verified"
@@ -286,7 +264,7 @@
         {
           "key": "mw/1/noun/7c/1",
           "fingerprint": "b24c2927dbd68869fc65eaf972ee1962c28dafc823fe11f6c85265cf6fc750a8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "取材して世に伝える人々",
           "gloss": "報道陣",
           "status": "verified"
@@ -294,7 +272,7 @@
         {
           "key": "mw/1/noun/7d/1",
           "fingerprint": "c17392d3bf226136fdb2eaf8a358f3e4a1da34b7efb5fcc246616d43577e82ca",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "報道を通じて広まる評価",
           "gloss": "好評",
           "status": "verified"
@@ -486,31 +464,31 @@
         {
           "key": "mw/3/vt/1/1",
           "fingerprint": "a99c822cc42094ff1d3b818b0eef499b40afd0652c3f0e4adc491b8bb0dfc9f4",
-          "core": "c3",
-          "interpretation": "本人の意思を無視して兵に取る",
+          "core": "c1",
+          "interpretation": "兵役を無理に押しつけられる",
           "gloss": "強制徴募された",
           "status": "verified"
         },
         {
           "key": "mw/3/vt/2a/1",
           "fingerprint": "f0aa6087db68a00eca2bd3a5c67ed97c3f006ca851b948496e4245f65adb0260",
-          "core": "c3",
-          "interpretation": "公の目的で私物を強制的に使う",
+          "core": "c1",
+          "interpretation": "私物を強制的に公用に充てる",
           "gloss": "徴用した",
           "status": "verified"
         },
         {
           "key": "mw/3/vt/2b/1",
           "fingerprint": "f1d9d6fabf3ef4e38def58079c27c161492c9969b7b543a7877910960317a447",
-          "core": "c3",
-          "interpretation": "間に合わせに別の役目を負わせる",
+          "core": "c1",
+          "interpretation": "急場で本来と違う役目を押しつける",
           "gloss": "急きょ転用した",
           "status": "verified"
         },
         {
           "key": "mw/3/vi/—/1",
           "fingerprint": "2d9d2503e2dd0423592db9628cc5a3e00999f5b2b6e05c4e2cf15dcdb48755e7",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "人を強制的に兵役に就かせる",
           "gloss": "強制徴募する",
           "status": "verified"
@@ -518,7 +496,7 @@
         {
           "key": "mw/4/noun/1/1",
           "fingerprint": "667b891992a6bbc40ad71da8c2a2dc68be49e98c229d73ff28b1b41c5166d6e2",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "兵役に無理やり人を集める制度",
           "gloss": "強制徴募",
           "status": "verified"
@@ -543,14 +521,14 @@
           "key": "extra/press charges",
           "fingerprint": "cf40af7653be5be8903bca4f51c901c4ea0013d4ff3967bf5e798b9cf8501043",
           "core": "c1",
-          "interpretation": "罪を問う手続きを求める",
+          "interpretation": "罪を問う手続きを強く求める",
           "gloss": "告訴する",
           "status": "verified"
         },
         {
           "key": "extra/press conference",
           "fingerprint": "6aaf26edc8e5090591aa0af2bb2227fecff7d3cc77aebcd95c47a51d9726d6b2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "報道陣を集めて説明する場",
           "gloss": "記者会見",
           "status": "verified"

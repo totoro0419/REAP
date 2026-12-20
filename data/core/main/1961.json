@@ -13,45 +13,25 @@
       "cores": [
         {
           "id": "c1",
-          "image": "端から端まで長く伸びる",
+          "image": "先へ遠く伸びる",
           "origin": {
             "parts": [
               {
                 "form": "古英語 lang",
                 "meaning": "長い、高い"
-              }
-            ],
-            "meaning": "距離や時間が長い"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "心が切実に向かう",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "古英語 langian",
                 "meaning": "切望する"
-              }
-            ],
-            "meaning": "恋しく思う"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "買い持ちの立場",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "英語 long",
                 "meaning": "長い"
               }
             ],
-            "meaning": "長い"
+            "meaning": "距離や時間が長い"
           },
-          "bridge": "売り持ちのshortと対になる取引用語。時間の長さは問わない。"
+          "bridge": "距離や時間の長さから、届かないものへ心が伸びる感覚も連想できる。取引では売り持ちのshortと対になる買い持ちを指し、期間は問わない。"
         },
         {
           "id": "c4",
@@ -253,7 +233,7 @@
           "key": "mw/1/adjective/9/1",
           "fingerprint": "8ae5c5d49647949163b854d2bebeb0130214fda79dcc451083ffd4e278491e88",
           "core": "c1",
-          "interpretation": "onの後の物があり余る",
+          "interpretation": "一つの面で十分な量を超える",
           "gloss": "～ばかり多い",
           "status": "verified"
         },
@@ -268,8 +248,8 @@
         {
           "key": "mw/1/adjective/12/1",
           "fingerprint": "924322778e6cc270d58348864f88edd825304176d1f95363e923fb90f41a79f0",
-          "core": "c3",
-          "interpretation": "商品を買った側の立場にある",
+          "core": "c1",
+          "interpretation": "売り持ちとは逆に買い分を持つ",
           "gloss": "買い持ちの",
           "status": "verified"
         },
@@ -324,7 +304,7 @@
         {
           "key": "mw/2/adverb/7/1",
           "fingerprint": "5abb803718ae04ac1db107911c1edef07f01a88b2246c9b1ef38d568904df35c",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "取引で買った側の立場になる",
           "gloss": "買い持ちに転じる",
           "status": "verified"
@@ -340,7 +320,7 @@
         {
           "key": "mw/3/noun/3/1",
           "fingerprint": "62197b86afd0b0ca872aa0d13c827334ee4354f3b5f7854aef0cedf0f66e03ad",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "買い持ちの立場にある人々",
           "gloss": "買い持ちの投資家",
           "status": "verified"
@@ -364,8 +344,8 @@
         {
           "key": "mw/4/vi/—/1",
           "fingerprint": "394c257fdc163fb61abf6233772c77c6918a1a2e57122eed54272b417f282449",
-          "core": "c2",
-          "interpretation": "手に入らないものを切なく求める",
+          "core": "c1",
+          "interpretation": "遠いものへ心を伸ばして求める",
           "gloss": "恋しく思う",
           "status": "verified"
         },
@@ -380,16 +360,16 @@
         {
           "key": "extra/long to do",
           "fingerprint": "76c4911a896a6b2b6d8c9d2221d88ced15e00d0ff43b8ce892df50b9bb7c27ee",
-          "core": "c2",
-          "interpretation": "実現したい思いが強く募る",
+          "core": "c1",
+          "interpretation": "実現まで思いが募り続ける",
           "gloss": "～したくてたまらない",
           "status": "verified"
         },
         {
           "key": "extra/long for someone to do",
           "fingerprint": "ab6b42a713f0369688711d7f16c26fd27795332e577996232880317526afb18f",
-          "core": "c2",
-          "interpretation": "誰かの行為を切実に望む",
+          "core": "c1",
+          "interpretation": "相手の行為へ切実な思いを向ける",
           "gloss": "～してほしいと願う",
           "status": "verified"
         },
@@ -397,7 +377,7 @@
           "key": "extra/as long as（条件）",
           "fingerprint": "25129b9a2ed9c14ff3fa12059951664ca4ac12a3591b5b0dd78fd2c0e79ddc9b",
           "core": "c1",
-          "interpretation": "成り立つ範囲を条件で区切る",
+          "interpretation": "条件が続く範囲で話が成り立つ",
           "gloss": "～しさえすれば",
           "status": "verified"
         },

@@ -12,53 +12,33 @@
       "cores": [
         {
           "id": "c1",
-          "image": "心に思い描く",
+          "image": "心のままに思い描く",
           "origin": {
             "parts": [
               {
                 "form": "ギリシャ語 phantasia",
                 "meaning": "心に浮かぶ像・想像力"
-              }
-            ],
-            "meaning": "想像に浮かぶもの"
-          },
-          "bridge": "fantasyの短縮。事実を超えて思い描く。"
-        },
-        {
-          "id": "c2",
-          "image": "ふと心が向く",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "英語 fantasy",
                 "meaning": "好み・気まぐれ"
-              }
-            ],
-            "meaning": "心の向くままの好み"
-          },
-          "bridge": "短縮前から好みの意があり、同好の人々にも広がる。"
-        },
-        {
-          "id": "c3",
-          "image": "凝っていて並外れている",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "英語 fancy",
                 "meaning": "想像力・好み"
               }
             ],
-            "meaning": "趣向を凝らしたもの"
+            "meaning": "想像に浮かぶもの"
           },
-          "bridge": "形容詞では趣向を凝らした飾りや質の高さへ。"
+          "bridge": "fantasyの短縮形。心に描くものに引かれれば好みになり、思い描いた趣向を形にすれば凝ったものになる。"
         }
       ],
       "examples": [
         {
           "key": "mw/1/vt/1/1",
           "fingerprint": "d8480787ab6772359c87797b6231f0cc22c7a81bb9e6476b5b77d5600f4d0f81",
-          "core": "c2",
-          "interpretation": "紅茶に気が向くかを尋ねる",
+          "core": "c1",
+          "interpretation": "紅茶を思い浮かべて飲みたいか聞く",
           "gloss": "いかがですか",
           "status": "verified"
         },
@@ -97,7 +77,7 @@
         {
           "key": "mw/2/noun/1a/1",
           "fingerprint": "a3af595019da97e824dd83ed7bb4c436043df532165e987051687237367709ea",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "目にした物に心が傾く",
           "gloss": "ふと気に入る",
           "status": "verified"
@@ -105,7 +85,7 @@
         {
           "key": "mw/2/noun/1b/1",
           "fingerprint": "5e3b0ea5778aa15bf7de59e198a20a86e443c52a4752cdcf4f13156d4c6e247d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "特定の相手に恋心が向く",
           "gloss": "好意を抱く",
           "status": "verified"
@@ -113,7 +93,7 @@
         {
           "key": "mw/2/noun/2a/1",
           "fingerprint": "9940889fa0470aaadfe4535ea7e2e414e228e442c45decdcdd7ef95fd4569a6d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一時だけ気持ちが傾く",
           "gloss": "気まぐれ",
           "status": "verified"
@@ -145,7 +125,7 @@
         {
           "key": "mw/2/noun/5/1",
           "fingerprint": "74d904710ba58dd35cf3beac928d79f4328fd7123e19090808b120c7d4c870bb",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "心の向くものが選択の基準",
           "gloss": "好み",
           "status": "verified"
@@ -153,7 +133,7 @@
         {
           "key": "mw/2/noun/6a/1",
           "fingerprint": "d71d5b65be3af0d82b7fbe24ea23bedc866877534251121774d6d9c9eede0efe",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "同じ対象に心を寄せる人々",
           "gloss": "愛好家たち",
           "status": "verified"
@@ -161,7 +141,7 @@
         {
           "key": "mw/2/noun/6b/1",
           "fingerprint": "b0fd120e3aa54db7480dc38822cae40c38fb0969b2468391eb30734fb85a1cdb",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "昔の愛好家が熱中した競技",
           "gloss": "ボクシング",
           "status": "verified"
@@ -177,7 +157,7 @@
         {
           "key": "mw/3/adjective/2a(1)/1",
           "fingerprint": "49988e08dc599f8df1ea8c9ccdb57ae17c1899bf16ebdd1d9e0bbd0df52c05f3",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "飾りに細かな工夫を凝らす",
           "gloss": "凝った",
           "status": "verified"
@@ -185,23 +165,23 @@
         {
           "key": "mw/3/adjective/2a(2)/1",
           "fingerprint": "f2f9b5cfe02ac933edb1de518d9fea54fdd3d76f03a6a39eeda1ab552a7230ac",
-          "core": "c3",
-          "interpretation": "店構えや料理が上等な",
+          "core": "c1",
+          "interpretation": "店構えや料理に趣向を凝らした",
           "gloss": "高級な",
           "status": "verified"
         },
         {
           "key": "mw/3/adjective/2b(1)/1",
           "fingerprint": "e4121e3521faeb00aeba119c6c5b3c5c7f58779231a08b9f8f714c37f86c9af0",
-          "core": "c3",
-          "interpretation": "品質が際立つものだけを選ぶ",
+          "core": "c1",
+          "interpretation": "特に好まれる上等な品を選ぶ",
           "gloss": "特選の",
           "status": "verified"
         },
         {
           "key": "mw/3/adjective/2b(2)/1",
           "fingerprint": "d983e7fa89c1db824648c73ef8c49c14867b29c63b4b857d8265f3edaee0e104",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "普通の新人の水準を超える",
           "gloss": "立派な",
           "status": "verified"
@@ -209,7 +189,7 @@
         {
           "key": "mw/3/adjective/2c/1",
           "fingerprint": "58696d50473fdb179d0534cbd67775317524f4bdc8c966f148f91b3dc94b26c1",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "姿の美しさを求めて育てた",
           "gloss": "観賞用の",
           "status": "verified"
@@ -225,7 +205,7 @@
         {
           "key": "mw/3/adjective/4a/1",
           "fingerprint": "014ef3204901846fc65daa7c46ca5e916dbecfe4f41dd63978297e0b775ce582",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "身なりを飾る小物をそろえる",
           "gloss": "服飾雑貨を扱う",
           "status": "verified"
@@ -233,7 +213,7 @@
         {
           "key": "mw/3/adjective/4b/1",
           "fingerprint": "e379319a927a7372f48789cb8168babfcbe0ae3b21751472ed827010f5bb7713",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "希少さで相場を大きく超える",
           "gloss": "法外に高い",
           "status": "verified"
@@ -241,7 +221,7 @@
         {
           "key": "mw/3/adjective/5/1",
           "fingerprint": "5382a9516d00ef4b9fec4e4602e69870356cc01395fcbd84639b5f1c6299b69e",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "高度な技を自在に使う",
           "gloss": "技巧を凝らした",
           "status": "verified"
@@ -249,15 +229,15 @@
         {
           "key": "mw/3/adjective/6/1",
           "fingerprint": "2a0eba9355f3acb0cea63e390305ccea4db8b0879f410c5e613ca424046baf2e",
-          "core": "c3",
-          "interpretation": "花びらに複雑な色模様が入る",
+          "core": "c1",
+          "interpretation": "趣向を凝らしたような花の色模様",
           "gloss": "絞り咲きの",
           "status": "verified"
         },
         {
           "key": "extra/fancy doing",
           "fingerprint": "fbb230f831ff7fcdbcb25d22d2e393f1eba0d344651dadbf1c8a2f18c8bbf675",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "散歩に心が向くかを尋ねる",
           "gloss": "〜したい気分だ",
           "status": "verified"
@@ -265,7 +245,7 @@
         {
           "key": "extra/fancy someone",
           "fingerprint": "27842af5bd86a15024a54b5009d7a861606f7e2d3b8fdc6b8712704e2baaad89",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手に恋心が向く",
           "gloss": "恋愛相手として好きだ",
           "status": "verified"
@@ -281,7 +261,7 @@
         {
           "key": "extra/take someone's fancy",
           "fingerprint": "8e357c98603c04487b655cdbc57a9b2d7bc29bcf1e6a6bdf317c0b6223e3bf94",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "品物がふと心をとらえる",
           "gloss": "気に入る",
           "status": "verified"

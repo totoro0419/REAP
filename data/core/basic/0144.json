@@ -12,31 +12,21 @@
       "cores": [
         {
           "id": "c1",
-          "image": "可能性を残す",
+          "image": "物事を可能にする力",
           "origin": {
             "parts": [
               {
                 "form": "古英語 mihte",
                 "meaning": "magan（できる）の過去形"
-              }
-            ],
-            "meaning": "できた、してよかった"
-          },
-          "bridge": "過去を語るほか、現実や断言から一歩引いて可能性を考える。"
-        },
-        {
-          "id": "c2",
-          "image": "物事を動かす力",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "古英語 miht",
                 "meaning": "力"
               }
             ],
-            "meaning": "能力、強さ"
+            "meaning": "できた、してよかった"
           },
-          "bridge": ""
+          "bridge": "名詞は実現させる力そのもの。助動詞はmayの過去形で、過去にできたことや、断言を避けて「あり得る」と見ることを示す。"
         }
       ],
       "examples": [
@@ -60,7 +50,7 @@
           "key": "mw/1/auxiliary verb/2b/1",
           "fingerprint": "0583dd5d15494204ad6c0e4daf279888d54d48e85589519a3de1256151ce8b42",
           "core": "c1",
-          "interpretation": "相手の見方をいったん認めて譲る",
+          "interpretation": "相手の見方もあり得ると一度認める",
           "gloss": "確かに～だろう",
           "status": "verified"
         },
@@ -100,14 +90,14 @@
           "key": "mw/1/auxiliary verb/6/1",
           "fingerprint": "8d2700c31bbe004c4da92f12a0deef0687553e4eeff61f74d95f8d9c04457318",
           "core": "c1",
-          "interpretation": "直接問い詰めるのを避けていぶかしむ",
+          "interpretation": "あり得る答えを遠回しに探る",
           "gloss": "いったいどこへ",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/1a/1",
           "fingerprint": "58cd10f6b526e713f0eb84b71bb386824331d908d86a0e2fec2ec51ebe4711dc",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "組織が持つ力を合わせたもの",
           "gloss": "総力",
           "status": "verified"
@@ -115,7 +105,7 @@
         {
           "key": "mw/2/noun/1b(1)/1",
           "fingerprint": "4958cd3a803a60dfd7db48d4850792387a07a0e231976263a331e34c19be6e8f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "体が出せる力の限り",
           "gloss": "筋力",
           "status": "verified"
@@ -123,7 +113,7 @@
         {
           "key": "mw/2/noun/1b(2)/1",
           "fingerprint": "b07a9ad9be8c59aac5811e0426b204e522c577b3a9037eacc63483a831b64a8b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "できる限りの力を一度に出す",
           "gloss": "力いっぱい",
           "status": "verified"
@@ -180,7 +170,7 @@
           "key": "extra/might as well ... as",
           "fingerprint": "4b5eebf4b9b1635d2a7ec4c7edd812860602002ffec2b837ec13611ef649f084",
           "core": "c1",
-          "interpretation": "どちらを選んでも同じほど無駄だと比べる",
+          "interpretation": "別の選択肢も同じほど無駄だと見る",
           "gloss": "～するのも同然だ",
           "status": "verified"
         },
@@ -436,7 +426,7 @@
           "key": "extra/must have been doing",
           "fingerprint": "82d1fde2be3068f891b01c1fa679273348357c88f1dbd8da479bfe70e2e6100b",
           "core": "c1",
-          "interpretation": "痕跡から過去の活動を推定する",
+          "interpretation": "痕跡から過去の活動をほぼ確信する",
           "gloss": "～していたに違いない",
           "status": "verified"
         },

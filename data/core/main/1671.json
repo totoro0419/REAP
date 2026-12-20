@@ -79,31 +79,21 @@
       "cores": [
         {
           "id": "c1",
-          "image": "パッと鋭く動く",
+          "image": "ぱっと弾ける鋭い動き",
           "origin": {
             "parts": [
               {
                 "form": "オランダ語 snappen",
                 "meaning": "ぱくっとかむ（同系の語）"
-              }
-            ],
-            "meaning": "急にかみつく"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "ぱちんと弾ける",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "英語 snap",
                 "meaning": "急にかむ、パチッと鳴る"
               }
             ],
-            "meaning": "鋭い音を立てる"
+            "meaning": "急にかみつく"
           },
-          "bridge": "一瞬の動きに伴う音や、張り詰めたものが切れる瞬間に注目。"
+          "bridge": "一瞬でかみつくあごの動きに、切れる音や、いきなり飛び出す言葉を重ねる。"
         }
       ],
       "examples": [
@@ -134,7 +124,7 @@
         {
           "key": "mw/1/vi/3a/1",
           "fingerprint": "9b4db9982a03ab507d02d59abe272dc4a8c9ef80e8813d28ef18ea103e66ae77",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "張力に耐えきれず一気に切れる",
           "gloss": "ぷつんと切れる",
           "status": "verified"
@@ -142,7 +132,7 @@
         {
           "key": "mw/1/vi/3b/1",
           "fingerprint": "4112ddafbab7c2853ef2da916db4920375192a3a02e1ed7346e3c9d4935d313d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "張り詰めていた我慢の糸が切れる",
           "gloss": "かっとなる",
           "status": "verified"
@@ -150,7 +140,7 @@
         {
           "key": "mw/1/vi/4a/1",
           "fingerprint": "7d20b466a39f6b3c1e77564984f78924d70e3bb937bb702a7cf8eacac96f307e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "熱で弾ける短い音が続く",
           "gloss": "ぱちぱち鳴る",
           "status": "verified"
@@ -158,7 +148,7 @@
         {
           "key": "mw/1/vi/4b/1",
           "fingerprint": "729ad54aa45dfef0ae1b492f1c6acf4a7caab095fbe8f876327f2e9c0f2930fb",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "指を弾いて鋭い音を出す",
           "gloss": "指を鳴らす",
           "status": "verified"
@@ -166,7 +156,7 @@
         {
           "key": "mw/1/vi/5/1",
           "fingerprint": "c33ba744f69139d031fcd2a8cd55a72e17bc84fba1af11b2fa3b753417a04105",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "勢いよく閉じて音がする",
           "gloss": "パチンと閉まる",
           "status": "verified"
@@ -207,7 +197,7 @@
           "key": "mw/1/vt/2/1",
           "fingerprint": "94350627aea71b08876e98b93dafef02adfa4ddba62243456861672b9b13b173",
           "core": "c1",
-          "interpretation": "人より先に残らず手に入れる",
+          "interpretation": "目に入るなり次々と買い取る",
           "gloss": "先を争って買う",
           "status": "verified"
         },
@@ -230,7 +220,7 @@
         {
           "key": "mw/1/vt/4/1",
           "fingerprint": "7e0971c461fe309557cb2dfdea676271ffa8bbcae468e1426042f41d32500abe",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "力を加えて一気に割る",
           "gloss": "パキッと折る",
           "status": "verified"
@@ -238,7 +228,7 @@
         {
           "key": "mw/1/vt/5a/1",
           "fingerprint": "dfb86e9da16cd7b16706a7779068fccfbb2a2eb511788a0303a5979b4a196f7a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "勢いよく当たって音を出す",
           "gloss": "パシッと鳴る",
           "status": "verified"
@@ -246,7 +236,7 @@
         {
           "key": "mw/1/vt/5b/1",
           "fingerprint": "ceb2244d91fe30c82cbacd9de67d0868186c9eb157d919f9471e703548256187",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "指先を勢いよく弾く",
           "gloss": "鳴らす",
           "status": "verified"
@@ -254,7 +244,7 @@
         {
           "key": "mw/1/vt/5c/1",
           "fingerprint": "c03c4136fa5e7df435c80967b082fd34a22e15ea5f2c1a6523854bd803a712b5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "留め具が音を立ててかみ合う",
           "gloss": "はめ込む",
           "status": "verified"
@@ -271,7 +261,7 @@
           "key": "mw/1/vt/6b/1",
           "fingerprint": "622cf720a001ea3ae90956628453c8f0199f57b2f0b13b441bc07beb040bb596",
           "core": "c1",
-          "interpretation": "プレー開始時に球を後方に送る",
+          "interpretation": "開始時に球を後ろへさっと送る",
           "gloss": "スナップする",
           "status": "verified"
         },
@@ -311,14 +301,14 @@
           "key": "mw/2/noun/2c/1",
           "fingerprint": "5366fe1a14e3cfd1ac890dafc9d43ed04475e4a622df193b91575aee413048f9",
           "core": "c1",
-          "interpretation": "苦労なく利益を得られる機会",
+          "interpretation": "ひと手間で簡単に利益が出る機会",
           "gloss": "うまい話",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/3/1",
           "fingerprint": "fa724eac9a5bc956f9197cdec1f1aa8de3a2f6da2156e6b68d71db456a69eac9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "指を一度鳴らすほどのわずかな量",
           "gloss": "少しも～ない",
           "status": "verified"
@@ -342,7 +332,7 @@
         {
           "key": "mw/2/noun/4c/1",
           "fingerprint": "9a750f5ae56e7f3ad972d1bdcf01cbd837c9547f4cdd09bb29ee971d353f5c50",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "張っていたものが急に切れること",
           "gloss": "破断",
           "status": "verified"
@@ -350,7 +340,7 @@
         {
           "key": "mw/2/noun/5a/1",
           "fingerprint": "37fa27f9488fbcb739c851fe85369c1b6593ae0cfe86df0e15406db39e9f9948",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "硬いものが折れる鋭い音",
           "gloss": "パキッという音",
           "status": "verified"
@@ -374,7 +364,7 @@
         {
           "key": "mw/2/noun/7/1",
           "fingerprint": "21dcf3a227ae15aebdeea6223d43671d8d9afcb203bf7ed2a16b3ec5b5d38718",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "押すとパチンとかみ合う留め具",
           "gloss": "スナップボタン",
           "status": "verified"
@@ -382,7 +372,7 @@
         {
           "key": "mw/2/noun/8/1",
           "fingerprint": "c450c2c6ad90b15595ef79309e84f6b0c441a7e80f7848430605ade305aad52f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "かむとパリッと割れる焼き菓子",
           "gloss": "薄焼きクッキー",
           "status": "verified"
@@ -415,14 +405,14 @@
           "key": "mw/2/noun/11/1",
           "fingerprint": "e8537751941690eb9e23a21a48b119675d59bc70874adfe6049656e238315bb6",
           "core": "c1",
-          "interpretation": "プレー開始の合図となる後方への送球",
+          "interpretation": "試合を動かす素早い後方への送球",
           "gloss": "スナップ",
           "status": "verified"
         },
         {
           "key": "mw/3/adverb/—/1",
           "fingerprint": "ecc591f7cc329a7577a9cee4a036f75a589cef345d74f24ce56c7e8409e606c2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "留め具が閉まる一瞬の音",
           "gloss": "パチン",
           "status": "verified"
@@ -446,7 +436,7 @@
         {
           "key": "mw/4/adjective/3/1",
           "fingerprint": "422ecc9bcd41d5a1d2b50eafe0634747ab885c7ce96714ea67450c75dd3a8076",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "パチンと押して固定する方式の",
           "gloss": "スナップ式の",
           "status": "verified"
@@ -455,7 +445,7 @@
           "key": "mw/4/adjective/4/1",
           "fingerprint": "9ac1c0ae6878ba6bbee383ca636880f33c799b60582c4c1f4f6d031c8fa18ea1",
           "core": "c1",
-          "interpretation": "手間がかからず楽に済む",
+          "interpretation": "一瞬で済むほど手間がない",
           "gloss": "楽な",
           "status": "verified"
         },

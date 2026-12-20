@@ -148,77 +148,21 @@
       "cores": [
         {
           "id": "c1",
-          "image": "向けられた先",
+          "image": "向き合う先を指し示す",
           "origin": {
             "parts": [
               {
                 "form": "古英語 for",
-                "meaning": "～のために、～に代わって"
+                "meaning": "～のために、～に代わって、～が理由で、～の間、～に関して"
               }
             ],
             "meaning": "～の前に、～のために"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "対応づける",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 for",
-                "meaning": "～に代わって"
-              }
-            ],
-            "meaning": "～の代わりに、～として"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "理由を添える",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 for",
-                "meaning": "～が理由で"
-              }
-            ],
-            "meaning": "～のために、～ゆえに"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c4",
-          "image": "続く幅を取る",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 for",
-                "meaning": "～の間"
-              }
-            ],
-            "meaning": "～にわたって"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c5",
-          "image": "行動の主体を置く",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 for",
-                "meaning": "～に関して"
-              }
-            ],
-            "meaning": "～のために"
-          },
-          "bridge": "forの後の人や物が、続く不定詞の動作・状態の主体になる。"
+          "bridge": "何に向けるかを示し、判断なら根拠、交換なら対価、継続なら対応する幅を示す。人の後に不定詞が続くと、その人が行為の主体になる。"
         },
         {
           "id": "c6",
-          "image": "反対の働きを添える",
+          "image": "逆向きに働く接頭辞",
           "origin": {
             "parts": [
               {
@@ -259,7 +203,7 @@
         {
           "key": "mw/1/preposition/2a/1",
           "fingerprint": "8afc7365a460f833b1c634814bcd112b44093c6ed09fe9b9259bb3138de1eddd",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一方を別のものと見なす",
           "gloss": "～だと",
           "status": "verified"
@@ -267,7 +211,7 @@
         {
           "key": "mw/1/preposition/2b/1",
           "fingerprint": "1d1177ce86e1d464ebc7e3790a7fbb420963897f8bd4bdc1103fccc87a0598ca",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "集団の中で自分の立場に限る",
           "gloss": "私としては",
           "status": "verified"
@@ -275,8 +219,8 @@
         {
           "key": "mw/1/preposition/3/1",
           "fingerprint": "058fdb98a3586a8fb00acb3d7f3f2c39cd2bfd9fa3b21c69ff5e567b3bd09ffa",
-          "core": "c3",
-          "interpretation": "思うようにできない理由を示す",
+          "core": "c1",
+          "interpretation": "できない理由に目を向ける",
           "gloss": "～のあまり",
           "status": "verified"
         },
@@ -291,7 +235,7 @@
         {
           "key": "mw/1/preposition/5a/1",
           "fingerprint": "b3845b07823830fdd71dc44825fe90ecf47a537f497503af3b6a22a72f2ea44b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "本来の担当者の役を引き受ける",
           "gloss": "～の代わりに",
           "status": "verified"
@@ -299,7 +243,7 @@
         {
           "key": "mw/1/preposition/5b(1)/1",
           "fingerprint": "47a08f6e04cc51be35bd4012775d7e702721b32ec67e65a2b57596b0ccfad988",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "皆の立場に立って意見を述べる",
           "gloss": "～を代表して",
           "status": "verified"
@@ -315,7 +259,7 @@
         {
           "key": "mw/1/preposition/6/1",
           "fingerprint": "e454f27eb7bc6a3b004473ec6146881cffb65f3f78e94d3273e4ffb1dc77971d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "有利な条件をすべて考慮しても",
           "gloss": "～にもかかわらず",
           "status": "verified"
@@ -323,7 +267,7 @@
         {
           "key": "mw/1/preposition/7/1",
           "fingerprint": "4770fa3d99c0f537f5d5b9bfdad526c47003d7e0e13d45ddf62e2948d1ea542e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "ある基準から普通予想する値と比べる",
           "gloss": "～の割に",
           "status": "verified"
@@ -331,7 +275,7 @@
         {
           "key": "mw/1/preposition/8a/1",
           "fingerprint": "74569b954290cf096fe2b2b206ef0cc0190890c31db573b64ff521402af4bb44",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "手放す物に対して得る物",
           "gloss": "～と引き換えに",
           "status": "verified"
@@ -339,7 +283,7 @@
         {
           "key": "mw/1/preposition/8a/2",
           "fingerprint": "6078c306d3539324dfd686cfc16561fb4b5e86146b4e2e089cf33ab96ab265a6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一つずつ同じだけ応じる",
           "gloss": "～のたびに同じだけ",
           "status": "verified"
@@ -347,7 +291,7 @@
         {
           "key": "mw/1/preposition/8a/3",
           "fingerprint": "49123cb06a4e2195e000463dcc749529530c349b42000b4209d1c6bebcd928d8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一定数ごとに必要な数を割り当てる",
           "gloss": "～につき",
           "status": "verified"
@@ -355,7 +299,7 @@
         {
           "key": "mw/1/preposition/8b/1",
           "fingerprint": "2653dab2204baea87f26519fb08618def4344371258270f423dd70100cc1cb2b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "成功した数を試行数と対応させる",
           "gloss": "五打数中",
           "status": "verified"
@@ -363,16 +307,16 @@
         {
           "key": "mw/1/preposition/9/1",
           "fingerprint": "57a2dc363854343d6a3dc05d796b4f9a82102c5b2ff788188092252a2cdcb9ae",
-          "core": "c4",
-          "interpretation": "状態が続く時間の長さを測る",
+          "core": "c1",
+          "interpretation": "続く状態に時間の幅を対応させる",
           "gloss": "～の間",
           "status": "verified"
         },
         {
           "key": "mw/1/preposition/9/2",
           "fingerprint": "8b05ce8c78cd44677afc39a1d33ab1e2449a78b866d7fc4274adf0d8f66d2ea1",
-          "core": "c4",
-          "interpretation": "道のりが続く距離を測る",
+          "core": "c1",
+          "interpretation": "続く道のりに距離を対応させる",
           "gloss": "～にわたって",
           "status": "verified"
         },
@@ -387,7 +331,7 @@
         {
           "key": "mw/2/conjunction/—/1",
           "fingerprint": "a5345847af21a6a3c8918b2fd68f91a18ea8f5807ab7b50541caa6db5e933b9b",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "前に述べた判断の根拠を後から添える",
           "gloss": "というのも",
           "status": "verified"
@@ -403,23 +347,23 @@
         {
           "key": "extra/for A to do",
           "fingerprint": "45b32e2e935ac02106bc8d899ca71e8d0f27e5ff82ee327f9bfacb5dd1718bbe",
-          "core": "c5",
-          "interpretation": "時間をかけて変化するものを示す",
+          "core": "c1",
+          "interpretation": "時間のかかる変化の主体に目を向ける",
           "gloss": "～が…するのに",
           "status": "verified"
         },
         {
           "key": "extra/名詞＋for A to do",
           "fingerprint": "f8783db0d797db0ddde7f3b547ad27e33ba5b2b422eec6eec200418d3de0840a",
-          "core": "c5",
-          "interpretation": "残り時間で行動できる人を示す",
+          "core": "c1",
+          "interpretation": "残り時間で動ける人に焦点を当てる",
           "gloss": "私たちが～する",
           "status": "verified"
         },
         {
           "key": "extra/wait for A to do",
           "fingerprint": "0cb22212712c20d009a3ebe7dc3040dd8b41e4382f4f85bef296ca75a41217ab",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "その主体が動くまで待つ",
           "gloss": "～が…するのを",
           "status": "verified"
@@ -427,7 +371,7 @@
         {
           "key": "extra/too ... for A to do",
           "fingerprint": "5f994391521fc08457588d472a22a41d0dda398e49d853a97aa3c7006a699755",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "誰にとって限度を超えるかを示す",
           "gloss": "私が～するには",
           "status": "verified"
@@ -435,7 +379,7 @@
         {
           "key": "extra/have been doing for",
           "fingerprint": "031a85402d984584bbecb8d12710602a407138dd2bbde19f0eb77af3201eb602",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "過去から今まで探し続けた長さ",
           "gloss": "～の間",
           "status": "verified"
@@ -459,7 +403,7 @@
         {
           "key": "extra/for good",
           "fingerprint": "ee55406060aee37e985f568c71d857899d8092cf67a4a23c90ba298d17c4a423",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "終わりを設けず以後ずっと",
           "gloss": "永久に",
           "status": "verified"
@@ -467,7 +411,7 @@
         {
           "key": "extra/for now",
           "fingerprint": "1904da333708e3068cf9cd49525d05402b33b7e84898fae3b167b41b344d585a",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "今の範囲だけに限る",
           "gloss": "さしあたり",
           "status": "verified"
@@ -475,7 +419,7 @@
         {
           "key": "extra/for the first time",
           "fingerprint": "d2590faa5ffeec394528de12d8c58a8bea8f5f780a64dbc1e125bc2ddbe92a8c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "経験を回数の一つに位置づける",
           "gloss": "初めて",
           "status": "verified"
@@ -483,7 +427,7 @@
         {
           "key": "extra/for example",
           "fingerprint": "34f9f4d7030dbcd13e4e0cdab76ec9b3b1298a7fabae9863ada23a9f328c42ff",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "具体例の役を担わせる",
           "gloss": "例えば",
           "status": "verified"
@@ -499,7 +443,7 @@
         {
           "key": "extra/but for",
           "fingerprint": "7afde389e9c7a1b1db1ec64606edb067da1252df74a12eb9235ac0cae41db72d",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "結果を変えた条件を取り除いて考える",
           "gloss": "～がなければ",
           "status": "verified"
@@ -507,7 +451,7 @@
         {
           "key": "extra/if it weren't for",
           "fingerprint": "51cd30ea6a1e1c91dbeea93ed7a10e3c7586f985b78c820b11a8e45fea198518",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "妨げとなる条件を仮に取り除く",
           "gloss": "～さえなければ",
           "status": "verified"
@@ -515,7 +459,7 @@
         {
           "key": "extra/except for",
           "fingerprint": "4c335fdd678b80aa48dfb62af806371afff52dad8b4f3fd6807508c7bf118528",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "全体の中で例外に当たるものを示す",
           "gloss": "～を除けば",
           "status": "verified"
@@ -523,7 +467,7 @@
         {
           "key": "extra/for fear of",
           "fingerprint": "554ba508da86b463c6690cc6b9a0b12af6bc894edfb5ad451a03afbd4593324e",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "避けたい事態が行動の理由になる",
           "gloss": "～を恐れて",
           "status": "verified"
@@ -547,7 +491,7 @@
         {
           "key": "extra/thank A for doing",
           "fingerprint": "14c255be427b91a033c661157537a3db4ed54f94f173533ce09fe520bae84373",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "感謝するきっかけを示す",
           "gloss": "～してくれて",
           "status": "verified"
@@ -555,7 +499,7 @@
         {
           "key": "extra/take ... for granted",
           "fingerprint": "cc5b9ce40ecb65cf676e4fac19077b89fb9355a9cebaffa6c9b1335c58de914f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "当然のこととして扱う",
           "gloss": "当然と見なす",
           "status": "verified"
@@ -563,9 +507,9 @@
         {
           "key": "extra/it is C for A to do",
           "status": "verified",
-          "core": "c5",
+          "core": "c1",
           "gloss": "～が",
-          "interpretation": "聞き取る動作の主体を示す",
+          "interpretation": "聞き取る側に焦点を当てる",
           "fingerprint": "76a0b53a7d472ae7b57ae145601bac4ab9411baa9c5555d92c1403be92ccea72"
         }
       ]

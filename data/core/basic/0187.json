@@ -167,7 +167,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "関わって取り組む事柄",
+          "image": "人が携わるひとまとまりの事",
           "origin": {
             "parts": [
               {
@@ -181,25 +181,7 @@
             ],
             "meaning": "仕事にかかりきりの状態"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "ひとまとまりの振る舞い",
-          "origin": {
-            "parts": [
-              {
-                "form": "busy（古英語 bisig）",
-                "meaning": "仕事に追われた"
-              },
-              {
-                "form": "-ness",
-                "meaning": "状態・性質"
-              }
-            ],
-            "meaning": "携わること"
-          },
-          "bridge": "特定の行動を細かく言わずに指す。"
+          "bridge": "継続して取り組めば仕事になり、個々の行為をまとめて指せば一件の出来事や一連のしぐさになる。"
         }
       ],
       "examples": [
@@ -294,15 +276,15 @@
         {
           "key": "mw/1/noun/5b/1",
           "fingerprint": "ebeff4f0b2b142b8380162f6af360357d593b849b7e888f96c3840c0aaad0543",
-          "core": "c2",
-          "interpretation": "力を出し切るよう促す口語表現",
+          "core": "c1",
+          "interpretation": "やるべき事を存分にやれと促す",
           "gloss": "全力を尽くす",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/6/1",
           "fingerprint": "3cc35f4acf729453c8f9015d16f7a124a93b6b31e1cbf50f5597b6883133e124",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "奇妙に思う行動をまとめて指す",
           "gloss": "一体何のまね",
           "status": "verified"
@@ -310,31 +292,31 @@
         {
           "key": "mw/1/noun/7/1",
           "fingerprint": "10b82243f9ae44464b0016f409a86a1015f903dfbee6f979d8f8c166284642db",
-          "core": "c2",
-          "interpretation": "せりふ以外で心情を伝える動き",
+          "core": "c1",
+          "interpretation": "役者がせりふの合間にする動作",
           "gloss": "しぐさ",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/8a/1",
           "fingerprint": "2a8660aa8ae4a0978346f3f2f7484408fd687654a055e45d7429932640215987",
-          "core": "c2",
-          "interpretation": "相手から手ひどい攻撃を受ける",
+          "core": "c1",
+          "interpretation": "ひどい仕打ちをまとめて受ける",
           "gloss": "めった打ちにされる",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/8b/1",
           "fingerprint": "d490b02b91af9140f49d88c894353a677530b342745241a7e2350bf3d96b9171",
-          "core": "c2",
-          "interpretation": "批判を相手に集中させる",
+          "core": "c1",
+          "interpretation": "相手にひとしきり非難を浴びせる",
           "gloss": "やじる",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/9/1",
           "fingerprint": "12cfaf1e54a5919f5d5e13110a3be48469466f9ec01545dee8bfcd68eff4cd6e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "直接言いにくい用をぼかして呼ぶ",
           "gloss": "用を足す",
           "status": "verified"
@@ -416,7 +398,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "外側にある",
+          "image": "範囲の外にある",
           "origin": {
             "parts": [
               {
@@ -430,25 +412,7 @@
             ],
             "meaning": "外側に向かって"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "何かを伴わずに",
-          "origin": {
-            "parts": [
-              {
-                "form": "with（古英語 wið）",
-                "meaning": "〜に向かって"
-              },
-              {
-                "form": "out（古英語 ūtan）",
-                "meaning": "外側に"
-              }
-            ],
-            "meaning": "外側に向かって"
-          },
-          "bridge": "一緒にあるものの範囲から外す。"
+          "bridge": "場所なら境界の外。行動に伴うものの範囲から外せば「なしで」となる。"
         }
       ],
       "examples": [
@@ -463,7 +427,7 @@
         {
           "key": "mw/1/preposition/2/1",
           "fingerprint": "8a1a9899624c036772d08e3ee0b2b30d45312fbeae434f92feb971edb7ae6c2b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "道具を使う条件から外す",
           "gloss": "〜なしで",
           "status": "verified"
@@ -479,7 +443,7 @@
         {
           "key": "mw/2/adverb/2/1",
           "fingerprint": "60c48536f02b0e08bcc56653b04f5392305b309879eec1daea17ee68080721a4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "必要なものが欠けたまま工夫する",
           "gloss": "なしで済ませる",
           "status": "verified"
@@ -495,7 +459,7 @@
         {
           "key": "extra/without doing",
           "fingerprint": "9d2f586fb80418327aa54e64a0f4eebd67d6c65639b1c4f6abc21a154ee5b0cd",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "主な動作に発話が伴わない",
           "gloss": "一言も言わずに",
           "status": "verified"
@@ -503,7 +467,7 @@
         {
           "key": "extra/without someone doing",
           "fingerprint": "59d181e8254cd1acc15df5cec0b1dbc56bc4c713b3baba55a6bf6701f0948dda",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "周囲が気づく事態を伴わない",
           "gloss": "気づかれずに",
           "status": "verified"
@@ -511,7 +475,7 @@
         {
           "key": "extra/without being done",
           "fingerprint": "3d7b9292e961c282ff8a5d3cd7a34ebdc15f0ed795bf136f130d5a643c5fe9bd",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "人の目に触れないまま行動する",
           "gloss": "見られずに",
           "status": "verified"
@@ -519,7 +483,7 @@
         {
           "key": "extra/without + object + complement",
           "fingerprint": "e7eecebfe0e4611dfb53c30a8c59357dba41ad4490e3244d28aa4336b174029f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "必要な状態が欠ける場合を除外する",
           "gloss": "〜でない限り",
           "status": "verified"
@@ -527,7 +491,7 @@
         {
           "key": "extra/without + hypothetical condition",
           "fingerprint": "78a7605c3445ca95799d53314589dac1a0b570506557a1befec561e4f04c4ee8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "助けを仮に条件から取り去る",
           "gloss": "〜がなければ",
           "status": "verified"
@@ -535,7 +499,7 @@
         {
           "key": "extra/without + past counterfactual",
           "fingerprint": "fa0e2c6fb9b32e26293fee44fb576cb802b8889c1f9886e5170f3b33b04fcc7e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "過去の決め手を仮に取り除く",
           "gloss": "〜がなかったら",
           "status": "verified"
@@ -543,7 +507,7 @@
         {
           "key": "extra/go without",
           "fingerprint": "acb1573b0692a34b251fea490bc2fb1f3a2a256fecc50fe73930a83b723c924f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "使えない状態で期間を過ごす",
           "gloss": "〜なしで過ごす",
           "status": "verified"
@@ -551,15 +515,15 @@
         {
           "key": "extra/without fail",
           "fingerprint": "390dc2d0da8d1a209518a63225dd4dd46655a25b87b6f5bc26ce3d8ddcdf50f5",
-          "core": "c2",
-          "interpretation": "一度の欠けも許さない",
+          "core": "c1",
+          "interpretation": "失敗する場合を一切除く",
           "gloss": "必ず",
           "status": "verified"
         },
         {
           "key": "extra/it goes without saying",
           "fingerprint": "aee02f7cb685d3ca0b4f0db4882df8d749fe3a514b1145b197b534168d65b4dd",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "言葉で補う必要もない",
           "gloss": "言うまでもない",
           "status": "verified"
@@ -567,7 +531,7 @@
         {
           "key": "extra/not without",
           "fingerprint": "f89cc2bc0817199554dbd9e5f754d3b32bc5be4ec94dacd90f3bf8449e7f3c50",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "困難がないことを否定する",
           "gloss": "困難もある",
           "status": "verified"
@@ -575,7 +539,7 @@
         {
           "key": "extra/without so much as",
           "fingerprint": "75195a07a61c1d2eb4006c558e619c9dd3a35ec3aa858f33f30c67898d767de8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "最低限の動作すら伴わない",
           "gloss": "〜さえせずに",
           "status": "verified"
@@ -583,7 +547,7 @@
         {
           "key": "extra/without a doubt",
           "fingerprint": "99bb175296f3cf9ef9cec23de9d83779d543a9e4e5c3efca33e4a8633c80f00e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "疑いの余地をすべて除く",
           "gloss": "間違いなく",
           "status": "verified"

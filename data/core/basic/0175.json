@@ -159,31 +159,17 @@
       "cores": [
         {
           "id": "c1",
-          "image": "こちらへ運ぶ",
+          "image": "行き先まで連れてくる",
           "origin": {
             "parts": [
               {
                 "form": "古英語 bringan",
-                "meaning": "携えてくる"
+                "meaning": "携えてくる、生み出す"
               }
             ],
             "meaning": "携えてくる"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "結果へ導く",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 bringan",
-                "meaning": "生み出す"
-              }
-            ],
-            "meaning": "生み出す"
-          },
-          "bridge": ""
+          "bridge": "人や物の受け手から到着を見る。行き先を状態に置き換えると、そこまで事態を運んで結果をもたらす。"
         }
       ],
       "examples": [
@@ -206,7 +192,7 @@
         {
           "key": "mw/1/vt/1b(2)/1",
           "fingerprint": "e2abea9f5ecf51ada6d1ca08c4b608b4db435174df6d54c74b41682500bacf70",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "人の気持ちを行動へ導く",
           "gloss": "〜する気にさせる",
           "status": "verified"
@@ -222,7 +208,7 @@
         {
           "key": "mw/1/vt/1b(4)/1",
           "fingerprint": "a441ef7181aea89fe9f8db56269fc51d712ee09667748f8d7c3368279af9dbca",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "動きが止まる状態に至らせる",
           "gloss": "停止させる",
           "status": "verified"
@@ -246,7 +232,7 @@
         {
           "key": "mw/1/vt/2a/1",
           "fingerprint": "d008e4d1d44727789c832db144848953c95f9c762b3421b1b537ffd19e0ab171",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "季節の到来とともに人が押し寄せる",
           "gloss": "呼び寄せる",
           "status": "verified"
@@ -254,8 +240,8 @@
         {
           "key": "mw/1/vt/2b/1",
           "fingerprint": "0223bfead9650011b9a618fe5fa27c3fd8367ee9c94969374481df126514b02f",
-          "core": "c2",
-          "interpretation": "負担が軽くなる結果を生む",
+          "core": "c1",
+          "interpretation": "負担の軽い状態へと運ぶ",
           "gloss": "もたらす",
           "status": "verified"
         },
@@ -270,7 +256,7 @@
         {
           "key": "mw/1/vt/2d/1",
           "fingerprint": "6daf0116300f2e10f6dc0d555444ea7195fcc64958fc4e67080bf17e649977af",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "子をこの世に迎え入れる",
           "gloss": "出産を助ける",
           "status": "verified"
@@ -294,7 +280,7 @@
         {
           "key": "mw/1/vt/4/1",
           "fingerprint": "8c89dfdd6f0c37588734683bc503911d3a3b37c81713b15a53c20f6b76abfde2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "売れた結果その額が手元に入る",
           "gloss": "〜の値がつく",
           "status": "verified"
@@ -310,7 +296,7 @@
         {
           "key": "extra/bring oneself to do",
           "fingerprint": "d5bbf6c33426a789b374665f8aa9f170d0f7a8ca6abad7d8e74e0097cb6ab017",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "自分の気持ちを行動まで持っていけない",
           "gloss": "どうしても〜できない",
           "status": "verified"
@@ -318,7 +304,7 @@
         {
           "key": "extra/bring about",
           "fingerprint": "8e9bd27f166a569841d4ab1af48320562910bf40841c5b24cbcb088bf90a6596",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "変化を現実の結果として生む",
           "gloss": "引き起こす",
           "status": "verified"
@@ -326,7 +312,7 @@
         {
           "key": "extra/bring up a child",
           "fingerprint": "b9ff6c322ba547d4f9ca3772a757090eb1e469a13e3e4c432a6747245c56f51a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "子を成長へと導く",
           "gloss": "育てる",
           "status": "verified"
@@ -351,14 +337,14 @@
           "key": "extra/bring back a practice",
           "fingerprint": "bf135a6242bf23964abc7ccc78150c74e3fddf889f6a737e73829bd7d3235080",
           "core": "c1",
-          "interpretation": "途絶えた行事を再び実現する",
+          "interpretation": "途絶えた行事を今に呼び戻す",
           "gloss": "復活させる",
           "status": "verified"
         },
         {
           "key": "extra/bring out",
           "fingerprint": "a4afb46e96324d4c76348f467ae613d2c186b5dc308d0cf228ef5d441665bead",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "隠れた持ち味を表に出す",
           "gloss": "引き出す",
           "status": "verified"
@@ -382,7 +368,7 @@
         {
           "key": "extra/bring in revenue",
           "fingerprint": "e2da48ae77c55fe0324b24cd597383b0b2db1d7fe2177e01182d940fe32031fc",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "収益を手元に呼び込む",
           "gloss": "稼ぎ出す",
           "status": "verified"
@@ -390,7 +376,7 @@
         {
           "key": "extra/bring down",
           "fingerprint": "b4d20bc11735f0d5d45907f76e9943a5864d1079cb27422c370b8a876b008874",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "数値を低い水準へ移す",
           "gloss": "引き下げる",
           "status": "verified"
@@ -438,15 +424,15 @@
         {
           "key": "extra/bring to bear on",
           "fingerprint": "dbb4c87030e598db5834b281dda16d731326a189d5a0ea2b7a2f20cc39ec727d",
-          "core": "c2",
-          "interpretation": "蓄えた力を問題に向けて働かせる",
+          "core": "c1",
+          "interpretation": "持てる力を問題の前に集める",
           "gloss": "活用する",
           "status": "verified"
         },
         {
           "key": "extra/bring to an end",
           "fingerprint": "fbf36d3fd5d30417793152c802ba5272af4d31edab4e6558ea76fb90e20121f9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "出来事を終点に至らせる",
           "gloss": "終わらせる",
           "status": "verified"
@@ -462,7 +448,7 @@
         {
           "key": "extra/bring someone round",
           "fingerprint": "f68ca17e2d1e427526573222f00ddccce0f2bcb28bd45847f37ab3446de5eddd",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手の考えを賛成の側へ導く",
           "gloss": "説得して賛成させる",
           "status": "verified"

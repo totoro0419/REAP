@@ -501,7 +501,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "力の及ぶ下に置かれる",
+          "image": "下に据えられたもの",
           "origin": {
             "parts": [
               {
@@ -511,40 +511,16 @@
               {
                 "form": "iacere",
                 "meaning": "投げる"
+              },
+              {
+                "form": "ラテン語 subiectum",
+                "meaning": "下に置かれたもの・命題の土台、基礎・命題の主語"
               }
             ],
             "meaning": "下に置く",
             "detail": "下に置く（subicere、過去分詞 subiectus）"
           },
-          "bridge": "支配や規則の力が及ぶ。"
-        },
-        {
-          "id": "c2",
-          "image": "取り上げて考えるもの",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 subiectum",
-                "meaning": "下に置かれたもの・命題の土台"
-              }
-            ],
-            "meaning": "判断のよりどころ"
-          },
-          "bridge": "話や調査の中心に据える。"
-        },
-        {
-          "id": "c3",
-          "image": "認識や叙述の土台",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 subiectum",
-                "meaning": "基礎・命題の主語"
-              }
-            ],
-            "meaning": "判断の土台"
-          },
-          "bridge": "認識する側や述語のよりどころ。"
+          "bridge": "力の下にあれば支配を受ける。考察の下に置けば題材、判断を下から支えればその土台になる。"
         }
       ],
       "examples": [
@@ -575,15 +551,15 @@
         {
           "key": "mw/1/noun/2c/1",
           "fingerprint": "939f5cc292221aee42b626af89b840235e8064251470d4891a3ca384ef8c176b",
-          "core": "c3",
-          "interpretation": "物事を認識する側の存在",
+          "core": "c1",
+          "interpretation": "認識が成り立つ土台となる存在",
           "gloss": "主体",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/3a/1",
           "fingerprint": "1bd8ff8396940857a0406f12a4d85b7ef04b3d4a4f38051e70aeb827bede7434",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "授業で取り上げる学問の分野",
           "gloss": "教科",
           "status": "verified"
@@ -591,7 +567,7 @@
         {
           "key": "mw/1/noun/3b/1",
           "fingerprint": "2a57a9b045ab6243db4f58c4de6654108360b2cf8ba43f4d05c673d05da55515",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "喜びを向ける出来事",
           "gloss": "祝うべきこと",
           "status": "verified"
@@ -599,7 +575,7 @@
         {
           "key": "mw/1/noun/3c(1)/1",
           "fingerprint": "35b6903f70170706e44c67baa48542b106a73794004e8c1129b67e5fa964bfa3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "調べる中心に据えられた人",
           "gloss": "調査対象",
           "status": "verified"
@@ -607,7 +583,7 @@
         {
           "key": "mw/1/noun/3c(2)/1",
           "fingerprint": "35c02fbd849d98c8157ab9902924efd67acecd9db76bb914e3b4a1fca77235c5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "実験で反応を調べられる人",
           "gloss": "被験者",
           "status": "verified"
@@ -615,7 +591,7 @@
         {
           "key": "mw/1/noun/3d(1)/1",
           "fingerprint": "06f64804286f4fe80ffc7dd272ff7944b8b7710aca04fb33af70f00207110d8d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "会話の中心に据える事柄",
           "gloss": "話題",
           "status": "verified"
@@ -623,7 +599,7 @@
         {
           "key": "mw/1/noun/3d(2)/1",
           "fingerprint": "741bf025d1144c6d21cddeaa2c72934af286458b34cba19ff5d47808672e1d66",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "作品で描こうと選んだもの",
           "gloss": "題材",
           "status": "verified"
@@ -631,15 +607,15 @@
         {
           "key": "mw/1/noun/3e(2)/1",
           "fingerprint": "505c30a46a60076f4e50c31ca2767aab0cf1fb05ecd46d7142e81829905b4cb8",
-          "core": "c3",
-          "interpretation": "述語が何かを述べる相手",
+          "core": "c1",
+          "interpretation": "述語が述べる内容の土台",
           "gloss": "主語",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/3f/1",
           "fingerprint": "f51298b028f69bee638671655884459d07659d8bdf13e9aea6f74532b7158565",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "楽曲の展開の中心になる旋律",
           "gloss": "主題",
           "status": "verified"
@@ -712,14 +688,14 @@
           "key": "extra/subject to change",
           "fingerprint": "dd6f0e7cb7922103c6131b75e56cc36834733a4cd0482dcba1cfd54e3b0ffee8",
           "core": "c1",
-          "interpretation": "後から変えられる可能性がある",
+          "interpretation": "後から変更の手が及びうる",
           "gloss": "変更されることがある",
           "status": "verified"
         },
         {
           "key": "extra/on the subject of",
           "fingerprint": "840f892f9ebe1d4b438bc3b6d807643ea04a7c8faa2e4f42eca157225e1d1530",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "話の中心にその事柄を据えて",
           "gloss": "〜をテーマに",
           "status": "verified"

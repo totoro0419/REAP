@@ -84,31 +84,21 @@
       "cores": [
         {
           "id": "c1",
-          "image": "ここまでという境",
+          "image": "ここまでという境目",
           "origin": {
             "parts": [
               {
                 "form": "ラテン語 limes（limit-）",
                 "meaning": "土地の境界・限界"
-              }
-            ],
-            "meaning": "土地を区切る境目"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "限りなく近づく先",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "ラテン語 limes",
                 "meaning": "境界"
               }
             ],
-            "meaning": "境目・限界"
+            "meaning": "土地を区切る境目"
           },
-          "bridge": "数学では越せない壁でなく、近づく先。"
+          "bridge": "一般には許される範囲の端。数学では近づく先を指し、その値をまたいでもよい。"
         }
       ],
       "examples": [
@@ -171,7 +161,7 @@
         {
           "key": "mw/1/noun/6a/1",
           "fingerprint": "992a6d276e974ca735458ccc726381ffa957c5e75c52b4503a70e9f53aa647bc",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "入力がある値に近づくときの出力の行き先",
           "gloss": "極限値",
           "status": "verified"
@@ -179,8 +169,8 @@
         {
           "key": "mw/1/noun/6b/1",
           "fingerprint": "2e38658cbb4a32778cb275c054283a17071bee4a6e89ff93436551fb3c8ec286",
-          "core": "c2",
-          "interpretation": "項を先へ進めるほど近づく値",
+          "core": "c1",
+          "interpretation": "項を先へ進めると限りなく近づく値",
           "gloss": "極限",
           "status": "verified"
         },

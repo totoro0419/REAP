@@ -12,61 +12,21 @@
       "cores": [
         {
           "id": "c1",
-          "image": "繰り返し打つ",
+          "image": "力を込めて打つ",
           "origin": {
             "parts": [
               {
                 "form": "古英語 bēatan",
                 "meaning": "繰り返し打つ"
+              },
+              {
+                "form": "英語 beat",
+                "meaning": "打ち負かす、茂みをたたいて獲物を追う、打ち負かされた・疲れ切った"
               }
             ],
             "meaning": "何度も打撃を加える"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "相手を上回って押し切る",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 beat",
-                "meaning": "打ち負かす"
-              }
-            ],
-            "meaning": "相手を負かす"
-          },
-          "bridge": "相手のほか記録や困難にも打ち勝つ。"
-        },
-        {
-          "id": "c3",
-          "image": "範囲を往復して進む",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 beat",
-                "meaning": "茂みをたたいて獲物を追う"
-              }
-            ],
-            "meaning": "くまなく捜し歩く",
-            "detail": "辺りをくまなく進んで捜す"
-          },
-          "bridge": "繰り返し回る場所から担当範囲へ。"
-        },
-        {
-          "id": "c4",
-          "image": "打ちのめされた状態",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 beat",
-                "meaning": "打ち負かされた・疲れ切った"
-              }
-            ],
-            "meaning": "力を使い果たす",
-            "detail": "力を使い果たした状態"
-          },
-          "bridge": "疲れ切った姿。世代名のBeatにも関連。"
+          "bridge": "打ち重ねれば拍を刻み、足なら地面を踏んで巡る。相手を打ち負かす力は記録や難題にも向く。"
         }
       ],
       "examples": [
@@ -81,8 +41,8 @@
         {
           "key": "mw/1/vt/1b/1",
           "fingerprint": "ed5d84c063c0a924ea07bdc24742a400997b47b5c5b89a3e9d327e7630b00a6a",
-          "core": "c3",
-          "interpretation": "足で街をくまなく回って捜す",
+          "core": "c1",
+          "interpretation": "街の隅々まで足を運んで捜す",
           "gloss": "街を歩き回った",
           "status": "verified"
         },
@@ -113,8 +73,8 @@
         {
           "key": "mw/1/vt/1e.also/1",
           "fingerprint": "c38940b2923d74df70851f298d6bd3ae54f8da27bf4abf193be1d6a23aa596b6",
-          "core": "c3",
-          "interpretation": "範囲を行き来して捜す",
+          "core": "c1",
+          "interpretation": "何度も足を運び隅々まで捜す",
           "gloss": "森をくまなく捜した",
           "status": "verified"
         },
@@ -201,15 +161,15 @@
         {
           "key": "mw/1/vt/4a/1",
           "fingerprint": "e4e6a1c84f13994c294fb0a618ab93305e27a56cb4b33905f6c6ed6621166ea9",
-          "core": "c2",
-          "interpretation": "勝負で相手を上回る",
+          "core": "c1",
+          "interpretation": "勝負で相手を打ち負かす",
           "gloss": "勝った",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/4a.also/1",
           "fingerprint": "d42673e7c750ef23639dd8f02823d70129b50deb85377b494e657ce92e6f0a85",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "過去の自分の成績を超える",
           "gloss": "記録を更新した",
           "status": "verified"
@@ -217,7 +177,7 @@
         {
           "key": "mw/1/vt/4b/1",
           "fingerprint": "8c9fb0924f56b92e6477c46a5c52035a94bbd60c4add3a1fc0b24af987d2ca49",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "不利な条件に打ち勝つ",
           "gloss": "不利な予想を覆した",
           "status": "verified"
@@ -225,23 +185,23 @@
         {
           "key": "mw/1/vt/4c/1",
           "fingerprint": "e9ce926f7e37edc917ff1b8743625e6bc75711c9b2ffb9f97f5ab75dc96c6361",
-          "core": "c2",
-          "interpretation": "自分の理解できる範囲を超える",
+          "core": "c1",
+          "interpretation": "難問に自分の理解力が負ける",
           "gloss": "さっぱり分からない",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/4d(1)/1",
           "fingerprint": "f4d1ead3fc1fa594b2628cca4ac769bcb17d94a9363365b312e0847e79691a3d",
-          "core": "c4",
-          "interpretation": "負担が体力の限界を超える",
+          "core": "c1",
+          "interpretation": "負担が重なって体力を奪う",
           "gloss": "へとへとにした",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/4d(2)/1",
           "fingerprint": "733af1623f58f15c4d34bc2083b7e0043f83a0540525f09b373904bd0a70c95f",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "度重なる失敗が気力を奪う",
           "gloss": "打ちのめした",
           "status": "verified"
@@ -249,7 +209,7 @@
         {
           "key": "mw/1/vt/4e/1",
           "fingerprint": "74d2783cfcc92703f57a9514f576ffb7ad471a373b2ca2441390e772033c6654",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手を出し抜いて財産を奪う",
           "gloss": "だまし取った",
           "status": "verified"
@@ -257,7 +217,7 @@
         {
           "key": "mw/1/vt/5a(1)/1",
           "fingerprint": "13279fe778b756b7aba20ca53ec8fd7562fde1e19c858866c61641e8407727d1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "同じことを相手より先にする",
           "gloss": "先を越した",
           "status": "verified"
@@ -265,7 +225,7 @@
         {
           "key": "mw/1/vt/5a(2)/1",
           "fingerprint": "c2e0bae25d0416aa30175dc1245a5a6b42fa28746573a2899416b6ad8e84c4a1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "他社より早く報道する",
           "gloss": "先んじた",
           "status": "verified"
@@ -273,7 +233,7 @@
         {
           "key": "mw/1/vt/5b/1",
           "fingerprint": "1b19412df9c373292eddc45ed6513ec7ed9f458f59249f17a66a446c84400a88",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手よりも早く目的地に着く",
           "gloss": "先に着く",
           "status": "verified"
@@ -281,7 +241,7 @@
         {
           "key": "mw/1/vt/5c/1",
           "fingerprint": "c134011e67d678f1185386b76054de2ba27aec3e14581ef63efce6327a17c263",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "仕組みの裏をかいて負担を避ける",
           "gloss": "支払いを免れる",
           "status": "verified"
@@ -289,7 +249,7 @@
         {
           "key": "mw/1/vt/5d/1",
           "fingerprint": "f6222f1905dcd4026b53b8ee5cb192a02f03ec01a42eeb74ba7b5a1669ce3859",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "守りをかわして先へ出る",
           "gloss": "抜き去った",
           "status": "verified"
@@ -297,7 +257,7 @@
         {
           "key": "mw/1/vt/5e/1",
           "fingerprint": "2a34deade55abc0b7c3e65d0cd6d90c7299e7f614f5df04a49b0b7d514476948",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "守備の手が届かず球が通る",
           "gloss": "キーパーを破った",
           "status": "verified"
@@ -385,15 +345,15 @@
         {
           "key": "mw/1/vi/3c/1",
           "fingerprint": "4fa8d13b6648a674e1aecb3648053d6c6829ea8e8f39a72ed9d58c1bc82eb590",
-          "core": "c3",
-          "interpretation": "茂みの中を広く歩き回る",
+          "core": "c1",
+          "interpretation": "茂みを何度も押しのけて進む",
           "gloss": "茂みをかき分けた",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/3c.also/1",
           "fingerprint": "b618aca65b0d4e9429ea00a57dce6fbee799a593a0612ef42eb1ecae61ba7c91",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "同じ範囲を往復して捜す",
           "gloss": "行きつ戻りつ捜した",
           "status": "verified"
@@ -401,7 +361,7 @@
         {
           "key": "mw/1/vi/4/1",
           "fingerprint": "a5321c65a7fa4b6a0469115501f0f04fbb657bddc7869f446495f112f666121d",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "草木を押しのけながら進む",
           "gloss": "かき分けて進んだ",
           "status": "verified"
@@ -409,7 +369,7 @@
         {
           "key": "mw/1/vi/5/1",
           "fingerprint": "5626534ad101f56daee3e9ea544dadd33970f46a21cf659745331358e936db63",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "向きを交互に変えて風に逆らう",
           "gloss": "風上へ間切って進んだ",
           "status": "verified"
@@ -457,16 +417,16 @@
         {
           "key": "mw/2/noun/3a/1",
           "fingerprint": "ec630b4ed0e6baf7324cc77621a0730f09c26f595fe1f545120f82504beca8af",
-          "core": "c3",
-          "interpretation": "決まって見回る範囲",
+          "core": "c1",
+          "interpretation": "繰り返し足を運ぶ持ち場",
           "gloss": "巡回区域",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/3b/1",
           "fingerprint": "d0ee4f1b5f5005872d89398ed804572e4bf0b1d559cdd68149eff214d11c3e47",
-          "core": "c3",
-          "interpretation": "記者が継続して取材する領域",
+          "core": "c1",
+          "interpretation": "繰り返し取材に回る領域",
           "gloss": "担当分野",
           "status": "verified"
         },
@@ -513,7 +473,7 @@
         {
           "key": "mw/2/noun/5a/1",
           "fingerprint": "6b622613d508830cdf3e3a702f254b8785bb9679bd20237aa9629094685d8b27",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "比べて肩を並べるほどのもの",
           "gloss": "かなうもの",
           "status": "verified"
@@ -521,7 +481,7 @@
         {
           "key": "mw/2/noun/5b/1",
           "fingerprint": "3758075b00c6cc7b390e70d85be7647e4b170002ab399a99d59a89ac1f8d2ed1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "他紙より先に伝えたニュース",
           "gloss": "特ダネ",
           "status": "verified"
@@ -529,15 +489,15 @@
         {
           "key": "mw/2/noun/6/1",
           "fingerprint": "c5bbad1a4ffca07c30e2d933f921d288dd35c15f76e77fefd52ef8e577394044",
-          "core": "c4",
-          "interpretation": "責任を果たさない人への軽蔑的な呼称",
+          "core": "c1",
+          "interpretation": "責任を逃れて人を出し抜く者への蔑称",
           "gloss": "ろくでなし",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/7a/1",
           "fingerprint": "58ddffa7e28f44941920a42541fbe2898b42b93f38829a29c33089c70e730003",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "左右に進路を変え風に逆らう区間",
           "gloss": "風上に向かう区間",
           "status": "verified"
@@ -569,7 +529,7 @@
         {
           "key": "mw/3/adjective/1a/1",
           "fingerprint": "58fe5bfac93fca6932d28a3c938f3452caabd08ca79ff00edf21e6299e453147",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "打ちのめされたように力が尽きた",
           "gloss": "へとへとだ",
           "status": "verified"
@@ -577,7 +537,7 @@
         {
           "key": "mw/3/adjective/1b/1",
           "fingerprint": "cbb89b5169856dd098a9073f519516c186f5a04636918dd0f261a59b660f0a15",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "勝つ気力をなくした様子の",
           "gloss": "負けたような",
           "status": "verified"
@@ -585,15 +545,15 @@
         {
           "key": "mw/3/adjective/2/1",
           "fingerprint": "7f7b479dd444a686b89ab86098913efd08bcea240d724f65f0c42c1530cf161c",
-          "core": "c4",
-          "interpretation": "既成の価値観に反発した世代の",
+          "core": "c1",
+          "interpretation": "疲れ果てた姿を世代の名に重ねる",
           "gloss": "ビート世代の",
           "status": "verified"
         },
         {
           "key": "mw/4/noun/—/1",
           "fingerprint": "b36b5205bcc58b1ace3911d4034574e1834eb5dc5f4417ab296c8f2b15e59540",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "ビート文化を担った人々",
           "gloss": "ビート世代の人々",
           "status": "verified"
@@ -601,7 +561,7 @@
         {
           "key": "extra/beat around the bush",
           "fingerprint": "bf542698974b61b3fc7baa1ad7ee6bf8f0af54dc417ae0a5399ed97b0d5bbeea",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "核心を避け周囲を巡るように話す",
           "gloss": "遠回しに話す",
           "status": "verified"
@@ -609,7 +569,7 @@
         {
           "key": "extra/beat the rush",
           "fingerprint": "4aff912275d8bb8d81aad62cda0ab135911d08a77b0a92659122fc87b51ab748",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "混み始めるより先に済ませる",
           "gloss": "混雑を避ける",
           "status": "verified"
@@ -617,7 +577,7 @@
         {
           "key": "extra/can't beat",
           "fingerprint": "454c7bf2415b99dc4cd9b6c8bbdc46c5eae73710daf13e53548d036a73647944",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "比べても上回るものがない",
           "gloss": "〜に勝るものはない",
           "status": "verified"

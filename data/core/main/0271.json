@@ -86,7 +86,7 @@
           "key": "mw/1/vt/2a/1",
           "fingerprint": "37efd08361c618bf54bd052e8501aea2bc08e81a433ed06b19a96f3b0dccbc2c",
           "core": "c1",
-          "interpretation": "ある評価に当てはまると考える",
+          "interpretation": "その評価に値するものに数える",
           "gloss": "みなす",
           "status": "verified"
         },
@@ -142,7 +142,7 @@
           "key": "mw/1/vi/4a/1",
           "fingerprint": "0a410be0431dced56e6538f08e6c103cf40381f3481279d6e3fb9db31e34e009",
           "core": "c1",
-          "interpretation": "判断の中で重みを持つ",
+          "interpretation": "判断材料に数えるだけの重みがある",
           "gloss": "ものをいう",
           "status": "verified"
         },
@@ -403,32 +403,22 @@
       "cores": [
         {
           "id": "c1",
-          "image": "全体を四つに分けた一つ",
+          "image": "四つに分けた一角",
           "origin": {
             "parts": [
               {
                 "form": "ラテン語 quartus",
                 "meaning": "第四の"
-              }
-            ],
-            "meaning": "四分の一",
-            "detail": "四分の一（quartarius）"
-          },
-          "bridge": "時間も金額も試合も、全体を四つに区切る。"
-        },
-        {
-          "id": "c2",
-          "image": "区切られた一角",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "古仏語 quartier",
                 "meaning": "四分の一・区画"
               }
             ],
-            "meaning": "全体を分けた一区画"
+            "meaning": "四分の一",
+            "detail": "四分の一（quartarius）"
           },
-          "bridge": "場所を区切れば地区、人に割り当てれば持ち場や宿舎。"
+          "bridge": "時間や量は四等分する。場所では四つに限らず、区切って割り当てた一角に注目する。"
         },
         {
           "id": "c3",
@@ -506,7 +496,7 @@
         {
           "key": "mw/1/noun/6b/1",
           "fingerprint": "b07e0b4ff790a73c6ccfcf121c5114fde5369019b256390bd19b802260719465",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "馬の体を区切った後ろの部分",
           "gloss": "後躯",
           "status": "verified"
@@ -514,7 +504,7 @@
         {
           "key": "mw/1/noun/7a/1",
           "fingerprint": "42fb5ccfb716b74f42ce9f15831525f15477ea7464d8e130b0970795f2d58fd0",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "空を方位で区切った一方",
           "gloss": "方角",
           "status": "verified"
@@ -522,7 +512,7 @@
         {
           "key": "mw/1/noun/7d(1)/1",
           "fingerprint": "79499227c1fc857d9d490596730393883c49a958c83c45d739b6a97ef850b400",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "働きかけの出どころとなる側",
           "gloss": "方面",
           "status": "verified"
@@ -530,7 +520,7 @@
         {
           "key": "mw/1/noun/7d(2)/1",
           "fingerprint": "cabddc09fb96d15ab224d0a487a478855defb20b4d6324ede6a21c0aabbf40ae",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "区切った場所のあらゆる方向",
           "gloss": "隅々",
           "status": "verified"
@@ -538,7 +528,7 @@
         {
           "key": "mw/1/noun/8a/1",
           "fingerprint": "c348e04cb21fbd7b4e38c2d9bfb21c506a4f11bcf903b36e79a10cc00011ad4d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "街の中でひとまとまりをなす一角",
           "gloss": "地区",
           "status": "verified"
@@ -546,7 +536,7 @@
         {
           "key": "mw/1/noun/8b/1",
           "fingerprint": "abeca39e250b57dced56d6d5bb9452a53f69a5f1839b22d763f7e9c54a9d7662",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "その一角に暮らす人々全体",
           "gloss": "地区の住民",
           "status": "verified"
@@ -554,7 +544,7 @@
         {
           "key": "mw/1/noun/9a/1",
           "fingerprint": "d7bb3ac6bf83f25046c5317a2e57b7d3dfa8732828ec5f7046f21af1c47a7f71",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "戦うために割り当てられた持ち場",
           "gloss": "戦闘配置",
           "status": "verified"
@@ -562,7 +552,7 @@
         {
           "key": "mw/1/noun/9c/1",
           "fingerprint": "619001004ca300e5fbb1dda60630e2ecb8fd8995a53c7f709c59962aa1f07a8a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "寝起きするために割り当てた場所",
           "gloss": "職員宿舎",
           "status": "verified"
@@ -594,7 +584,7 @@
         {
           "key": "mw/1/noun/14/1",
           "fingerprint": "7355a4eb328215dfc8ac3cf876136300eaeb6c4c96f9e063a55dc523206fac16",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "船体を四つに区切った左後ろ",
           "gloss": "左舷後部",
           "status": "verified"
@@ -618,7 +608,7 @@
         {
           "key": "mw/2/vt/2/1",
           "fingerprint": "bfd7fef3d43bb5f9a863cebc2a3a63b9ff80456069fc308bd40eb71c2c6fa09a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "泊まる場所を割り当てる",
           "gloss": "宿泊させる",
           "status": "verified"
@@ -626,7 +616,7 @@
         {
           "key": "mw/2/vt/3/1",
           "fingerprint": "69d5a980b3647cdee3a7cbef7f870250565c6a5fef57657066f48e3777b99371",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "区画ごとに行き来して探す",
           "gloss": "くまなく捜す",
           "status": "verified"
@@ -634,7 +624,7 @@
         {
           "key": "mw/2/vi/1/1",
           "fingerprint": "c923ae879bb6c36a4edd5d7f82e742ee907f3cd489cbf0d83ea3b59eae0a79fc",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "割り当てられた場所で寝泊まりする",
           "gloss": "宿営する",
           "status": "verified"
@@ -642,7 +632,7 @@
         {
           "key": "mw/2/vi/2/1",
           "fingerprint": "b854549786f8f92762e1190c4e58f960220df35f8062afc25ebfb1fe1408e65c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "区域を順に覆うように飛ぶ",
           "gloss": "行き来しながら飛ぶ",
           "status": "verified"
@@ -658,7 +648,7 @@
         {
           "key": "extra/at close quarters",
           "fingerprint": "8995ce9c360286eb68e9e888973017d0e8a833ff20c267d89a74bd5cde495ca1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "同じ狭い空間で向き合う距離に",
           "gloss": "間近で",
           "status": "verified"

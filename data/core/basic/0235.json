@@ -212,7 +212,7 @@
           "key": "mw/1/adjective/9a/1",
           "fingerprint": "1408c6fd10ac911543230c72bc30bf5d91346b67f0ffe198efa61c579f3f3856",
           "core": "c1",
-          "interpretation": "音量を抑える",
+          "interpretation": "音量を小さく抑える",
           "gloss": "小さな",
           "status": "verified"
         },
@@ -260,7 +260,7 @@
           "key": "mw/1/adjective/12a/1",
           "fingerprint": "4ac9fa1843d39fa2e9a0bf000c64e1eb18569706971ea59fb0b217ab326ddc89",
           "core": "c1",
-          "interpretation": "古い分類で単純とされた",
+          "interpretation": "古い分類で序列の下に置いた",
           "gloss": "下等な",
           "status": "verified"
         },
@@ -348,7 +348,7 @@
           "key": "extra/highs and lows",
           "fingerprint": "b65aba00672bc97d9506f9f1adf2fcb6f91338593da344b2596d3c25a4472373",
           "core": "c1",
-          "interpretation": "よい時期と対になる苦しい時期",
+          "interpretation": "調子の波が下がった時期",
           "gloss": "不調な時期",
           "status": "verified"
         },
@@ -373,7 +373,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "言葉にして伝える",
+          "image": "声に出して語る",
           "origin": {
             "parts": [
               {
@@ -383,35 +383,7 @@
             ],
             "meaning": "言葉を発する"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "言葉なしに伝わる",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 sprecan",
-                "meaning": "言葉を発する"
-              }
-            ],
-            "meaning": "言葉を発する"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "信号を交わす",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 sprecan",
-                "meaning": "言葉を発する"
-              }
-            ],
-            "meaning": "言葉を発する"
-          },
-          "bridge": "船同士の通信にも広がる。"
+          "bridge": "人が声で思いを伝えるように、表情や物も何かを語り、船同士も信号で語り合う。"
         }
       ],
       "examples": [
@@ -459,7 +431,7 @@
           "key": "mw/1/vi/1c(2)/1",
           "fingerprint": "e705db79a9d70ef4fde57a204bed38b0b71cc807f13b57d97ea328341b6510ad",
           "core": "c1",
-          "interpretation": "指定された論点に答える",
+          "interpretation": "話題を指定された論点に向ける",
           "gloss": "〜について述べる",
           "status": "verified"
         },
@@ -490,7 +462,7 @@
         {
           "key": "mw/1/vi/3a/1",
           "fingerprint": "9e488fa76731c7b9be397da923dc8d4bbe5f3bfc8b31bf2725588a59ba17cd75",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "表情が気持ちを強く伝える",
           "gloss": "物語る",
           "status": "verified"
@@ -498,7 +470,7 @@
         {
           "key": "mw/1/vi/3b/1",
           "fingerprint": "3dd26da1e028f1a53489e74aae5d691118bd9a1c436ff91aefa09e1a37e36a10",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "旗を言葉の代わりにする",
           "gloss": "交信する",
           "status": "verified"
@@ -506,7 +478,7 @@
         {
           "key": "mw/1/vi/3c/1",
           "fingerprint": "7d209748d2949cbe3a6430272d0eac5cae5bd592b09f4a74b1c84f43f96b09ec",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "歌が聴き手の心に届く",
           "gloss": "訴えかける",
           "status": "verified"
@@ -522,7 +494,7 @@
         {
           "key": "mw/1/vi/5/1",
           "fingerprint": "fc2d64199a23e41e910b96d5c092aa4faa3f5a977b5e991a8698ed9b28e13cc7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "鐘の音を声に見立てる",
           "gloss": "鳴り響く",
           "status": "verified"
@@ -538,7 +510,7 @@
         {
           "key": "mw/1/vi/6b/1",
           "fingerprint": "5da071cef666b010cc79d1cb37cc9ea4ac37ce92d8c0edadb3943d66a6cfd737",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "痕跡が過去の出来事を伝える",
           "gloss": "物語る",
           "status": "verified"
@@ -570,15 +542,15 @@
         {
           "key": "mw/1/vt/1c/1",
           "fingerprint": "4e68dd4a682074041d185216aa3461c0f743dc93e32ef0adeeaf18c387000480",
-          "core": "c3",
-          "interpretation": "航海中に相手の船と連絡を取る",
+          "core": "c1",
+          "interpretation": "船同士が信号で言葉を交わす",
           "gloss": "交信する",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/2/1",
           "fingerprint": "a566325e41bc0e5ecf9c2f6feeb97a0937695e51b7b4f1a2e109f27bf17d02b3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "文章から感情が伝わる",
           "gloss": "表す",
           "status": "verified"
@@ -594,7 +566,7 @@
         {
           "key": "mw/1/vt/4/1",
           "fingerprint": "2065470ec91114539094c01698da7688b1495a625418a1c8a37cb834075651d5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "体の反応が感情を示す",
           "gloss": "物語る",
           "status": "verified"
@@ -667,7 +639,7 @@
           "key": "extra/speak to someone about",
           "fingerprint": "e43c3c230e9288d8bc8bb52bb3d1c5e3dfa194b95fcdc126af9559075ee48c7d",
           "core": "c1",
-          "interpretation": "話の相手をtoで指定する",
+          "interpretation": "言葉がtoの先の相手に向かう",
           "gloss": "〜と話す",
           "status": "verified"
         },
@@ -682,7 +654,7 @@
         {
           "key": "extra/speak for itself",
           "fingerprint": "20b9e0eb6204657850fe1609c0d5b4dada0f2340511f4dc8965202f78307cc3b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "事実だけで十分に伝わる",
           "gloss": "自明だ",
           "status": "verified"

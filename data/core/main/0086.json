@@ -642,29 +642,15 @@
       "cores": [
         {
           "id": "c1",
-          "image": "前に突き出すくちばし",
+          "image": "くちばし状に突き出た先",
           "origin": {
             "parts": [
               {
                 "form": "古英語 bill",
-                "meaning": "くちばし"
+                "meaning": "くちばし、剣・切る道具"
               }
             ],
             "meaning": "くちばし（刃物と同系とされる）"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "切りつける刃物",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 bill",
-                "meaning": "剣・切る道具"
-              }
-            ],
-            "meaning": "切ったり打ったりする道具"
           },
           "bridge": ""
         },
@@ -728,16 +714,16 @@
         {
           "key": "mw/3/noun/1/1",
           "fingerprint": "01d7545eb81820700df9dc09ea762ec0d76f1fb78f2fe69899730ce8b136173b",
-          "core": "c2",
-          "interpretation": "長い柄の先に鉤状の刃がある武器",
+          "core": "c1",
+          "interpretation": "柄の先でくちばしのように曲がる刃",
           "gloss": "鉤槍",
           "status": "verified"
         },
         {
           "key": "mw/3/noun/2/1",
           "fingerprint": "df08663d6524ce5ddf145af4ab499f18de762760660b3a3379b182387e1fffbd",
-          "core": "c2",
-          "interpretation": "枝を払うための厚い刃物",
+          "core": "c1",
+          "interpretation": "先に厚い刃を備えて枝を払う道具",
           "gloss": "なた",
           "status": "verified"
         },
@@ -906,46 +892,21 @@
       "cores": [
         {
           "id": "c1",
-          "image": "相手とやり取りする",
+          "image": "決まった道筋を行き来する",
           "origin": {
             "parts": [
               {
                 "form": "中期オランダ語・中低ドイツ語 trade",
                 "meaning": "通り道・進路"
+              },
+              {
+                "form": "英語 trade",
+                "meaning": "いつもの仕事、決まった進路"
               }
             ],
             "meaning": "決まった道筋・日々の営み"
           },
-          "bridge": "日々の商いで品物を交換する"
-        },
-        {
-          "id": "c2",
-          "image": "日々携わる仕事の分野",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 trade",
-                "meaning": "いつもの仕事"
-              }
-            ],
-            "meaning": "日常の営み・職業"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "決まった方向に吹く風",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 trade",
-                "meaning": "決まった進路"
-              }
-            ],
-            "meaning": "決まった進路",
-            "detail": "trade windに古い進路の意味が残る"
-          },
-          "bridge": "風が吹く一定の方向に注目"
+          "bridge": "決まった道を通うように日々営むのが仕事、そこで品物が行き来すれば取引。貿易風の名では一定の進路に注目する。"
         }
       ],
       "examples": [
@@ -985,14 +946,14 @@
           "key": "mw/1/noun/2b/1",
           "fingerprint": "d203337b40d02f9586de91a7c50d18a561d8e9270e0b42bbd5170b7c76474f74",
           "core": "c1",
-          "interpretation": "特定の時間に来る客層",
+          "interpretation": "その時間に店に通う人々",
           "gloss": "昼食客",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/2c/1",
           "fingerprint": "71fbbec4cc4c8ffc8ab009602da56e4865d837f9fbf4d3f0b291f01020d87138",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "同じ商品を扱う仕事の分野",
           "gloss": "出版・書籍業界",
           "status": "verified"
@@ -1000,15 +961,15 @@
         {
           "key": "mw/1/noun/3a/1",
           "fingerprint": "4e2b6822d78b83e49c7c09f15f843fcc9a1f550941f01594d344a0ade15d55c0",
-          "core": "c2",
-          "interpretation": "仕事にするため身につけた技",
+          "core": "c1",
+          "interpretation": "日々の仕事で身につける技",
           "gloss": "専門技能",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/3b/1",
           "fingerprint": "5884313939483373971dc137d4170a1b516934abc108b80ca770a108d2b2586b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "日々の仕事としては",
           "gloss": "職業は",
           "status": "verified"
@@ -1016,7 +977,7 @@
         {
           "key": "mw/1/noun/3c/1",
           "fingerprint": "5d55149aa1b52c8a79afa5b445ba45cdf878a6cb81ca9a103de9035fe9b4e3be",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "同じ仕事に携わる人々全体",
           "gloss": "業界の人々",
           "status": "verified"
@@ -1024,7 +985,7 @@
         {
           "key": "mw/1/noun/4/1",
           "fingerprint": "2e3c4aa11bdb99487a7e59458942215d63d09dfff6dcd49359ca1d0460bda5c7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "仕事のように毎日する行い",
           "gloss": "日課",
           "status": "verified"
@@ -1032,15 +993,15 @@
         {
           "key": "mw/1/noun/5/1",
           "fingerprint": "8da496ec2f9662f3cc66b62c037d08e79915ccc3513ea176e8730b6f1fb69df5",
-          "core": "c3",
-          "interpretation": "熱帯で東寄りに吹く恒常風",
+          "core": "c1",
+          "interpretation": "熱帯で決まって東寄りに吹く風",
           "gloss": "貿易風",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/6/1",
           "fingerprint": "83b2d5fa59f8e193ad0b4334e238a9b5899f982b1b273f8351e48fd4da7d6e43",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "業界の人に向けた刊行物",
           "gloss": "業界紙",
           "status": "verified"
@@ -1112,7 +1073,7 @@
         {
           "key": "mw/3/adjective/2a/1",
           "fingerprint": "0659ca0ff04f7712daa9da4768e6254a6e578bdf62745a883af117be1cdebd53",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "特定の仕事に携わる人向けの",
           "gloss": "業界向けの",
           "status": "verified"
@@ -1120,7 +1081,7 @@
         {
           "key": "mw/3/adjective/2b/1",
           "fingerprint": "e6ac8fad0477d92875bca9304f57aff470df13f86b679a30fd42a991327e7bf2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "同じ業界の業者を顧客とする",
           "gloss": "同業者向けの",
           "status": "verified"
@@ -1128,7 +1089,7 @@
         {
           "key": "mw/3/adjective/3/1",
           "fingerprint": "1420d59402c8c0a15034bcf009c4642e041869baa734296dff38668419af090d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "働く人が共通の利益のために組む団体",
           "gloss": "労働組合",
           "status": "verified"
@@ -1136,7 +1097,7 @@
         {
           "key": "mw/3/adjective/4/1",
           "fingerprint": "e19ea6587d571544f80cf457cdcc16221800a60f1bbdf110139a6fb39fa33bf6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一般書店向けの大きめの紙表紙本",
           "gloss": "大判ペーパーバック",
           "status": "verified"
@@ -1144,7 +1105,7 @@
         {
           "key": "mw/3/adjective/4.also/1",
           "fingerprint": "8acf65c65fab4da2e35b8d0ebc7752d0c114e25fc01068731e26bfc9410e975b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一般読者向けに書店で扱う本の",
           "gloss": "一般書の",
           "status": "verified"

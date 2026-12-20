@@ -155,7 +155,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "ある所や状態に置く",
+          "image": "狙った所へ移し置く",
           "origin": {
             "parts": [
               {
@@ -165,21 +165,7 @@
             ],
             "meaning": "押しやる、置く"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "押し出す",
-          "origin": {
-            "parts": [
-              {
-                "form": "中英語 putten",
-                "meaning": "押す、置く"
-              }
-            ],
-            "meaning": "押しやる"
-          },
-          "bridge": ""
+          "bridge": "移す先は場所だけでなく気分や立場にもなる。送り出す力に注目すれば砲丸を押し出す動作になる。"
         }
       ],
       "examples": [
@@ -202,7 +188,7 @@
         {
           "key": "mw/1/vt/1c(1)/1",
           "fingerprint": "4683cc2d38b466519b31ab9ff13a86f1785b227c662d1265ef630fcecd1f659f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "押し進めて反対側まで通す",
           "gloss": "打ち通す",
           "status": "verified"
@@ -210,7 +196,7 @@
         {
           "key": "mw/1/vt/1c(2)/1",
           "fingerprint": "993a31566f9453a91d27b9371fca019656cdbb7b00590ef04edaf9c7d6cfed68",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "手元から力いっぱい押し出す",
           "gloss": "砲丸を投げる",
           "status": "verified"
@@ -243,7 +229,7 @@
           "key": "mw/1/vt/2b/1",
           "fingerprint": "add702bdf25ce0cb2e1cd4d016d2c24ec5bb51c422453c9a1744563ffee63aad",
           "core": "c1",
-          "interpretation": "数が超えられない線を引く",
+          "interpretation": "数量の上に限度を置く",
           "gloss": "上限を設ける",
           "status": "verified"
         },
@@ -386,7 +372,7 @@
         {
           "key": "mw/1/vi/1/1",
           "fingerprint": "489082116209c4e92abc33f4ffdbfe251280a1d34d0922ee9f2b7a9219427374",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "今いる場所から前へ進み出る",
           "gloss": "出発する",
           "status": "verified"
@@ -394,7 +380,7 @@
         {
           "key": "mw/1/vi/1.especially/1",
           "fingerprint": "e4ff80792b44e3cbc61b96038c5c287e1c8310a951fe12f05a5ee15b08ff4591",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "出発点を離れ目的地へ進む",
           "gloss": "急いで向かう",
           "status": "verified"
@@ -402,7 +388,7 @@
         {
           "key": "mw/1/vi/2/1",
           "fingerprint": "ee99c91dc48bea01f1ccae56159700a44e2353ff46a5ef49ace032f47642505f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "岸を離れて海へ繰り出す",
           "gloss": "出航する",
           "status": "verified"
@@ -410,7 +396,7 @@
         {
           "key": "mw/2/noun/1/1",
           "fingerprint": "91b32516467cdb89f3fc36fcae591b79a534c06561a4a12ac125e25595bbe158",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "押し出す動きで行う投げ方",
           "gloss": "押し出し投げ",
           "status": "verified"
@@ -418,7 +404,7 @@
         {
           "key": "mw/2/noun/1/2",
           "fingerprint": "8a8976623665b58ca9c110f9ecb76b776ddf9a828f43429fb22450885deaecdb",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "砲丸を押し出す一回の動作",
           "gloss": "一投",
           "status": "verified"
@@ -539,7 +525,7 @@
           "key": "extra/put up with",
           "fingerprint": "8771e0a55fdd57427d0761fdb929c22a477c4228a51cbc7cd9be1cbd88de30ab",
           "core": "c1",
-          "interpretation": "不快なものを受け入れてやり過ごす",
+          "interpretation": "不快なものをそばに置いたまま耐える",
           "gloss": "我慢する",
           "status": "verified"
         },
@@ -563,7 +549,7 @@
           "key": "extra/be put out",
           "fingerprint": "0f7ef4939522f168ea2f4b5617cccc4a9ec35c4fb38d2157d54aae3b06fe036b",
           "core": "c1",
-          "interpretation": "思いどおりにいかず不快になる",
+          "interpretation": "快適な状態から外へ押し出される",
           "gloss": "気を悪くする",
           "status": "verified"
         },
@@ -594,7 +580,7 @@
         {
           "key": "extra/put forth",
           "fingerprint": "4bd5db63f7e91cfa119c8c473206e3cde71259beab24895b0161480c1ec3ae7c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "内側から芽を外に伸ばす",
           "gloss": "葉を出す",
           "status": "verified"

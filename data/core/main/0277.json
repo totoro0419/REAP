@@ -12,39 +12,24 @@
       "cores": [
         {
           "id": "c1",
-          "image": "見分けられる形や姿",
+          "image": "はっきり捉えられる形",
           "origin": {
             "parts": [
               {
                 "form": "ラテン語 figura",
-                "meaning": "形・姿・比喩"
+                "meaning": "形・姿・比喩、形・記号"
               }
             ],
             "meaning": "目に見える形や表現"
           },
-          "bridge": "輪郭が目に映る人影から、社会で目立つ人物へ。"
-        },
-        {
-          "id": "c2",
-          "image": "数字にして見積もる",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 figura",
-                "meaning": "形・記号"
-              }
-            ],
-            "meaning": "数の記号・それを使う計算",
-            "detail": "数を表す記号、英語でその数字を使って計算すること"
-          },
-          "bridge": "数字で答えを出すように、状況から結論を推し量る。"
+          "bridge": "姿や輪郭だけでなく、数を表す形が数字。数字で答えを出すように、考えをまとめて結論を出す。"
         }
       ],
       "examples": [
         {
           "key": "mw/1/noun/1a/1",
           "fingerprint": "ff7cff2f000ecb6395c616b9f3df561bb002e1effb433b596675a6d0480f661b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "数を書き表す一つの記号",
           "gloss": "数字",
           "status": "verified"
@@ -52,7 +37,7 @@
         {
           "key": "mw/1/noun/1b/1",
           "fingerprint": "25be1fb5b4b56d8320ef7dc81dc87960795b7cf8c01628644875ae0391ff24f1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "数にして表した具体的な値",
           "gloss": "数値",
           "status": "verified"
@@ -68,7 +53,7 @@
         {
           "key": "mw/1/noun/1d/1",
           "fingerprint": "837b057ca600ac3eab057fdcee849721f9c39601e4804cd2a92fc63492e1016d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "取引の値段を数字で示したもの",
           "gloss": "金額",
           "status": "verified"
@@ -76,7 +61,7 @@
         {
           "key": "mw/1/noun/1e/1",
           "fingerprint": "5afa03a767bdcd3136c634aca286ce2319e041b7a02694edc413421839b147d2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "数字が六つ並ぶ大きさ",
           "gloss": "六桁",
           "status": "verified"
@@ -173,7 +158,7 @@
           "key": "mw/1/noun/10/1",
           "fingerprint": "2a4b9208b88351e1c0b1b36c036cb4248d0710f4a6498b1752f86d23f1c51f28",
           "core": "c1",
-          "interpretation": "集団の中で際立った存在",
+          "interpretation": "集団の中でひときわ目に映る人",
           "gloss": "重要人物",
           "status": "verified"
         },
@@ -204,7 +189,7 @@
         {
           "key": "mw/2/vt/3/1",
           "fingerprint": "7c1a8f6bb34fe9b7b79420bb998537cbf7539b9f5049c4a03dc5b5c3db89a822",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "計算して結果を数字で示す",
           "gloss": "算出する",
           "status": "verified"
@@ -212,7 +197,7 @@
         {
           "key": "mw/2/vt/4a/1",
           "fingerprint": "8cf47d35c792750cc1d06930f02806299a0ea10e448249578756213d0f53b018",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "数値を組み合わせて答えを出す",
           "gloss": "計算する",
           "status": "verified"
@@ -220,23 +205,23 @@
         {
           "key": "mw/2/vt/4b/1",
           "fingerprint": "0c35a95619e6042d1601a01e007a1c0f2487b40c431b0cd429e64ed2aa6736aa",
-          "core": "c2",
-          "interpretation": "状況を材料に結論を出す",
+          "core": "c1",
+          "interpretation": "状況から結論の輪郭をつかむ",
           "gloss": "判断する",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/4b.also/1",
           "fingerprint": "73ac7ab0cf8c427e88221900963f994ce5da07b660a8226cc1de2cfb8b69d8f5",
-          "core": "c2",
-          "interpretation": "事情から先のことを予想する",
+          "core": "c1",
+          "interpretation": "事情から先の展開を思い描く",
           "gloss": "〜だろうと思う",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/4c/1",
           "fingerprint": "f06ecefc2625700fb2e33e87146f0471f9a0bb4f4bf666c9c7b921df378fc641",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "手掛かりから人物像を見積もる",
           "gloss": "〜と見なす",
           "status": "verified"
@@ -244,7 +229,7 @@
         {
           "key": "mw/2/vt/4d/1",
           "fingerprint": "cb1cc627c29bfea1cdd13a1e768a6f08f4922203f9db4f6af0323d70610e39f6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "条件から勝つと予想される",
           "gloss": "勝ちそうだ",
           "status": "verified"
@@ -268,7 +253,7 @@
         {
           "key": "mw/2/vi/3/1",
           "fingerprint": "22a41506e22638aa289bcd8bbeebdb32f5af3ae49265de9064ed606455141f0d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "数字を使って答えを求める",
           "gloss": "計算する",
           "status": "verified"
@@ -276,7 +261,7 @@
         {
           "key": "mw/2/vi/4/1",
           "fingerprint": "e885709cfc203ab5dcd60a12885eaffa160d3b9d2aacd6d6130a61c2f3211760",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "予想と結果が合っていて納得する",
           "gloss": "やっぱりね",
           "status": "verified"
@@ -284,15 +269,15 @@
         {
           "key": "mw/2/vi/5/1",
           "fingerprint": "22ad74cd1316a98a988b5777c020e9a037035c752db776f1c71dccb1603f2e5b",
-          "core": "c2",
-          "interpretation": "考えても説明がつかずあきれる",
+          "core": "c1",
+          "interpretation": "どう考えても筋道が見えてこない",
           "gloss": "どういうわけだろう",
           "status": "verified"
         },
         {
           "key": "extra/figure out",
           "fingerprint": "4ceb4f00078e70857235b96aefa10aeb27ec6bf0e4ad0af246c522a88416df50",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "手掛かりをつないで答えにたどり着く",
           "gloss": "突き止める",
           "status": "verified"
@@ -300,7 +285,7 @@
         {
           "key": "extra/figure on",
           "fingerprint": "0aa0967cb3ffb797dbc85f4b496f435d91acb10f38a29309bcf30f321154ddc8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "先の見通しにあらかじめ含める",
           "gloss": "見込んでおく",
           "status": "verified"

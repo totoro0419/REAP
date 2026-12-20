@@ -574,17 +574,21 @@
       "cores": [
         {
           "id": "c1",
-          "image": "足元にある土台",
+          "image": "足元を支える底面",
           "origin": {
             "parts": [
               {
                 "form": "古英語 grund",
                 "meaning": "底・土台・地表"
+              },
+              {
+                "form": "中英語にさかのぼる grounds",
+                "meaning": "沈殿物"
               }
             ],
             "meaning": "下にあって支える面"
           },
-          "bridge": "足元の地面から、主張を支える根拠や活動の場へ。"
+          "bridge": "活動の場や考えを支える根拠も土台。液体のかすは底にたまるものとして捉える。"
         },
         {
           "id": "c2",
@@ -600,21 +604,6 @@
             "detail": "粉にする（grind の過去形・過去分詞 ground）"
           },
           "bridge": "grindの過去形・過去分詞。"
-        },
-        {
-          "id": "c3",
-          "image": "底に残ったかす",
-          "origin": {
-            "parts": [
-              {
-                "form": "中英語にさかのぼる grounds",
-                "meaning": "沈殿物"
-              }
-            ],
-            "meaning": "液体の底に残るもの",
-            "detail": "液体の底に残るもの。grind の過去形に由来する可能性がある"
-          },
-          "bridge": "grindの過去形に由来するともいう。"
         }
       ],
       "examples": [
@@ -677,15 +666,15 @@
         {
           "key": "mw/1/noun/3b(1)/1",
           "fingerprint": "b4fce0fd78559561d7bc82e8d0401fe7d3d58c7bc53451c93064c2b0ae8993b9",
-          "core": "c3",
-          "interpretation": "抽出後に残る粉の部分",
+          "core": "c1",
+          "interpretation": "抽出した後に底に残る粉",
           "gloss": "コーヒーかす",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/3b(2)/1",
           "fingerprint": "47b98c91cbd2f893a37b6bea170ada42f0fdc87d3b7efe05d8712fb93d747e09",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "液体の底に沈んだ細かい粒",
           "gloss": "沈殿物",
           "status": "verified"
@@ -782,7 +771,7 @@
           "key": "mw/2/vt/3b/1",
           "fingerprint": "b605f6bdea43118ca95b9120070b6ba14712120a679083c553e3c9c2ec54ead1",
           "core": "c1",
-          "interpretation": "家から動けないようにする",
+          "interpretation": "家に足止めして外に出さない",
           "gloss": "外出禁止にする",
           "status": "verified"
         },

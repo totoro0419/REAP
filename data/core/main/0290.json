@@ -12,31 +12,17 @@
       "cores": [
         {
           "id": "c1",
-          "image": "流れていく時間を区切る",
+          "image": "時の流れを区切って捉える",
           "origin": {
             "parts": [
               {
                 "form": "古英語 tīma",
-                "meaning": "時間の長さ・限られた期間"
+                "meaning": "時間の長さ・限られた期間、限られた時間"
               }
             ],
             "meaning": "ひと区切りの時間"
           },
-          "bridge": "流れの一点や区間を切り取る"
-        },
-        {
-          "id": "c2",
-          "image": "一度を一単位に数える",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 tīma",
-                "meaning": "限られた時間"
-              }
-            ],
-            "meaning": "一つの時間の区切り"
-          },
-          "bridge": "出来事の区切りを一回と数える。"
+          "bridge": "一つの区切りに注目すれば時点や期間、出来事で区切って数えれば回数になる。"
         }
       ],
       "examples": [
@@ -195,7 +181,7 @@
         {
           "key": "mw/1/noun/9a/1",
           "fingerprint": "c6d951e81e543a1907cfa6cf1f033e0ebb5bffbcae7c7e337d5840cf1451e179",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "見るたびに一回と数える",
           "gloss": "回",
           "status": "verified"
@@ -203,7 +189,7 @@
         {
           "key": "mw/1/noun/9b(1)/1",
           "fingerprint": "83b3ecfff1fa5e9b1bc5c293338dd6d8ef7a38d0169785f2ca88f38e06c47ec8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "基準の量を何回分か重ねる",
           "gloss": "倍",
           "status": "verified"
@@ -211,15 +197,15 @@
         {
           "key": "mw/1/noun/9b(2)/1",
           "fingerprint": "ca511992845764cb4552671af672a8abf471490f39f9ac0aabeae0bacc6b753d",
-          "core": "c2",
-          "interpretation": "小さい方の十個分が元の量",
+          "core": "c1",
+          "interpretation": "小さい方を十回重ねると元の量",
           "gloss": "十分の一",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/9c/1",
           "fingerprint": "7655740de111c392fc0dd2b291651d2a48f2b638a998ce4cf7416c4e696c051b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "打席に立つたび一回と数える",
           "gloss": "打席の一回",
           "status": "verified"
@@ -252,7 +238,7 @@
           "key": "mw/1/noun/12b/1",
           "fingerprint": "f694a6ce0b1f406c6282103a101192e9fb3e0d2a49de1bee5765758a724102b7",
           "core": "c1",
-          "interpretation": "時給にその半額を上乗せする",
+          "interpretation": "同じ一時間に通常の一回半分を払う",
           "gloss": "通常の一・五倍の賃金",
           "status": "verified"
         },
@@ -403,7 +389,7 @@
         {
           "key": "extra/at a time",
           "fingerprint": "20d37fbee14f48b616561253735dff3fc9d65519e8e8a9ee7be2e093c3193a29",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一回分をまとめて扱う",
           "gloss": "一度に",
           "status": "verified"
@@ -411,7 +397,7 @@
         {
           "key": "extra/from time to time",
           "fingerprint": "dffab3ebc3ace00f46b2495b5cbecb1b21bdcc9548da915143f701b21f4a929d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "間を置いて次の一回が来る",
           "gloss": "時々",
           "status": "verified"
@@ -451,7 +437,7 @@
         {
           "key": "extra/the first time",
           "fingerprint": "0510e481e8fb14a82129ca246c1e4a4e6a910a0b3ca8dff8392f03d6f63eef7a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一回目を時の目印にする",
           "gloss": "初めて〜したとき",
           "status": "verified"

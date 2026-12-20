@@ -12,45 +12,17 @@
       "cores": [
         {
           "id": "c1",
-          "image": "意味を伝えるひと単位",
+          "image": "意味を託したひとこと",
           "origin": {
             "parts": [
               {
                 "form": "古英語 word",
-                "meaning": "言葉・発言"
+                "meaning": "言葉・発言、知らせ"
               }
             ],
             "meaning": "言葉・発言"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "人に伝わる知らせ",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 word",
-                "meaning": "知らせ"
-              }
-            ],
-            "meaning": "知らせ"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "責任を持つ一言",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 word",
-                "meaning": "発言"
-              }
-            ],
-            "meaning": "発言"
-          },
-          "bridge": "発言そのものが保証になる。"
+          "bridge": "発した言葉が人に届けば知らせになり、言った本人が責任を負えば約束になる。"
         }
       ],
       "examples": [
@@ -137,7 +109,7 @@
         {
           "key": "mw/1/noun/4a/1",
           "fingerprint": "54f2f04ce71d328de8a96ccf0c78eb05b608c1c98398f2a4a3eb9fcd47a31553",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手から知らせが届く",
           "gloss": "連絡",
           "status": "verified"
@@ -145,7 +117,7 @@
         {
           "key": "mw/1/noun/4b/1",
           "fingerprint": "d5002b41bd8052ca879efc4b50b4f17f11c0a4a07dc3b498a1d790bd88e43342",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "人づてに伝わっている話",
           "gloss": "うわさ",
           "status": "verified"
@@ -153,7 +125,7 @@
         {
           "key": "mw/1/noun/5/1",
           "fingerprint": "fd18c9dbd6c230710a781400c93d1febe56d86d9c05eb2438f6c0b9d957b6d4f",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "口にしたことに責任を持つ",
           "gloss": "約束",
           "status": "verified"
@@ -210,7 +182,7 @@
           "key": "mw/1/noun/10/1",
           "fingerprint": "24dc8259be9a933db8685dce4a0ff0b63fd1f3d3d130f1289a6fe6661829b853",
           "core": "c1",
-          "interpretation": "機械が一度に扱うビットのまとまり",
+          "interpretation": "一語のように一度で扱うビットの組",
           "gloss": "ワード",
           "status": "verified"
         },
@@ -273,7 +245,7 @@
         {
           "key": "extra/by word of mouth",
           "fingerprint": "9aeb4859e37a7f8bdd89dd48eeac0a76da576f7c99e136543b375c3c10466dd2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "話が人から人へ伝わる",
           "gloss": "口コミで",
           "status": "verified"
@@ -289,7 +261,7 @@
         {
           "key": "extra/take someone's word for it",
           "fingerprint": "60c17eec2cebc60d3859bae534b188028a88e244fb78c993ce1b0e13625036ad",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "相手の発言を十分な根拠とする",
           "gloss": "言葉を信じる",
           "status": "verified"
@@ -297,8 +269,8 @@
         {
           "key": "extra/get word out",
           "fingerprint": "41a521ab06ce677e1b7aff8f5bc781602a024d5104993a53b60c3992d317ca77",
-          "core": "c2",
-          "interpretation": "知らせを外へ広く届ける",
+          "core": "c1",
+          "interpretation": "伝えたいひと言を広く行き渡らせる",
           "gloss": "周知する",
           "status": "verified"
         },
@@ -313,7 +285,7 @@
         {
           "key": "extra/go back on one's word",
           "fingerprint": "1773cf5cb3b3831e7648bcffd79fa08ced7a31bd74a2ab8190903b8df1181716",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "口にした内容に責任を持つ",
           "gloss": "約束する",
           "status": "verified"

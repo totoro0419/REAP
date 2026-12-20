@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "長く続かない",
+          "image": "すぐ先で終わる",
           "origin": {
             "parts": [
               {
@@ -22,35 +22,7 @@
             ],
             "meaning": "長さが少ない"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "必要な所に届かない",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 sceort",
-                "meaning": "長さが少ない"
-              }
-            ],
-            "meaning": "長さが少ない"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "途中でぷつりと切れる",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 sceort",
-                "meaning": "長さが少ない"
-              }
-            ],
-            "meaning": "長さが少ない"
-          },
-          "bridge": ""
+          "bridge": "端までの距離がわずかなら短く、必要な所の手前で終われば足りない。途中で切れるような動きや態度にも使う。"
         }
       ],
       "examples": [
@@ -66,7 +38,7 @@
           "key": "mw/1/adjective/1b/1",
           "fingerprint": "5532b2027bb2213c8bb58448e60cfe6027074957fb2add28e318b8e185cdfcf8",
           "core": "c1",
-          "interpretation": "身長を縦の長さで比べる",
+          "interpretation": "足元から頭までの長さが小さい",
           "gloss": "背が低い",
           "status": "verified"
         },
@@ -129,7 +101,7 @@
         {
           "key": "mw/1/adjective/5a/1",
           "fingerprint": "dc34f7344dde2a495464488cf9e4e814dc6877b2f329126c9afd12e92418a297",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "求める量を供給できない",
           "gloss": "品薄の",
           "status": "verified"
@@ -137,7 +109,7 @@
         {
           "key": "mw/1/adjective/5b/1",
           "fingerprint": "3a3680c6e4e569e947289317910f2dd461028b8228791d0b6271961caae11c00",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "狙った所まで球が届かない",
           "gloss": "届かない",
           "status": "verified"
@@ -145,7 +117,7 @@
         {
           "key": "mw/1/adjective/5c/1",
           "fingerprint": "b94b93fe613722c5ec81ea7c0204e5d74a8406812fc7a4f46f62fe33394bda47",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "必要な物が足りないまま暮らす",
           "gloss": "切り詰める",
           "status": "verified"
@@ -153,7 +125,7 @@
         {
           "key": "mw/1/adjective/5d/1",
           "fingerprint": "3bd78fd9593c7a452696b2e4916b2df904bbbdb04412fd4d18a8437742708a6c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "必要人数までの差を数える",
           "gloss": "〜人足りない",
           "status": "verified"
@@ -161,7 +133,7 @@
         {
           "key": "mw/1/adjective/6a/1",
           "fingerprint": "06a98bf5217fc2858139b50831c59707d60fb8c2435543cb8438f7ea450470b4",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "話をすぐ切るような態度",
           "gloss": "そっけない",
           "status": "verified"
@@ -193,7 +165,7 @@
         {
           "key": "mw/1/adjective/9a/1",
           "fingerprint": "01e578338b06ec2c917d7082f328d4c9898f828db911b2c7bdaf1c13f965c930",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "生地が伸びずほろりと崩れる",
           "gloss": "もろい",
           "status": "verified"
@@ -201,7 +173,7 @@
         {
           "key": "mw/1/adjective/9a.also/1",
           "fingerprint": "9e367dcc14a5fbdcba8e25262be689df37adfc51726846f8eaa961a84a514a7c",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "かむと層が簡単に崩れる",
           "gloss": "さくさくした",
           "status": "verified"
@@ -225,7 +197,7 @@
         {
           "key": "mw/1/adjective/11b/1",
           "fingerprint": "df0c450aa8b8640c53996260ab41f506ea986257898f7932b365b954bbbcde6d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "手持ちにない株を先に売る",
           "gloss": "空売り",
           "status": "verified"
@@ -233,7 +205,7 @@
         {
           "key": "mw/2/adverb/1/1",
           "fingerprint": "99f4a2670a3f4fe5252efa7051f032715e948a944dff53eea958f4c2835517e7",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "返事を切り上げて冷たく響く",
           "gloss": "ぶっきらぼうに",
           "status": "verified"
@@ -249,7 +221,7 @@
         {
           "key": "mw/2/adverb/3/1",
           "fingerprint": "172beae6a551e8d24590e8ddfb4aa4468a07f46dacc2f1498864651071d5762d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "不意に不足した状態に置く",
           "gloss": "不足に陥らせる",
           "status": "verified"
@@ -257,7 +229,7 @@
         {
           "key": "mw/2/adverb/4/1",
           "fingerprint": "c02375d6f409c990bdc59df1d8a1f1ac665a4a5de45b72a08bc9ded2f9297b9f",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "進んでいた動きを急に切る",
           "gloss": "急に止まる",
           "status": "verified"
@@ -265,15 +237,15 @@
         {
           "key": "mw/2/adverb/5/1",
           "fingerprint": "46c8d3667c48ecbab052671aa51320198ed66522b2e31fbd41c1305caa6591d7",
-          "core": "c2",
-          "interpretation": "目標の手前にわずかに届かず落ちる",
+          "core": "c1",
+          "interpretation": "目標に届く少し前に落ちる",
           "gloss": "すぐ手前に",
           "status": "verified"
         },
         {
           "key": "mw/2/adverb/6/1",
           "fingerprint": "d18e6b2d436b26339bf65bd9504ce95a3df0d6e251c7bc78f6149f787a8a94ec",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "一気に折れて離れる",
           "gloss": "ぽきりと",
           "status": "verified"
@@ -281,7 +253,7 @@
         {
           "key": "mw/2/adverb/7/1",
           "fingerprint": "1779a0a379e562b227574e1d20936be576768c7ad4440a0bcb601c69d0d65e10",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "手元にない株の売却を示す",
           "gloss": "空売りで",
           "status": "verified"
@@ -329,7 +301,7 @@
         {
           "key": "mw/3/noun/6/1",
           "fingerprint": "955af01057e1c69e6fcfed85ecc917e95bb06986ea44d9b4971908c58a8f7cb6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "予定の数量に満たない分",
           "gloss": "不足分",
           "status": "verified"
@@ -337,7 +309,7 @@
         {
           "key": "mw/3/noun/7/1",
           "fingerprint": "4dca50b63b7f63d7195080d361ed41ba7593b49936ac907511c65205dd5a1cfe",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "電流が本来の経路を飛び越える",
           "gloss": "短絡",
           "status": "verified"
@@ -362,14 +334,14 @@
           "key": "mw/3/noun/9b/1",
           "fingerprint": "e02bdcb2b89be397f20abbe58fc6a090574aeb5c3cb3054859653138ee90e45e",
           "core": "c1",
-          "interpretation": "紙面のわずかな記事",
+          "interpretation": "少ない行数で終わる記事",
           "gloss": "短報",
           "status": "verified"
         },
         {
           "key": "mw/4/vt + vi/1/1",
           "fingerprint": "d79c10025b139cc05961512f2b10d1b96fc32e8fd26ebe7d8a231e7a5bf9e828",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "電気が意図しない近道を通る",
           "gloss": "ショートする",
           "status": "verified"
@@ -377,7 +349,7 @@
         {
           "key": "mw/4/vt/2/1",
           "fingerprint": "eb1bbca976dfb7d4505e616ad9acef16e62a84fe9b8afd476719ae0b2947be52",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "渡すべき額より少なく渡す",
           "gloss": "少なく渡す",
           "status": "verified"
@@ -385,7 +357,7 @@
         {
           "key": "mw/4/vt/3/1",
           "fingerprint": "10010502579df3af74629f76ace71b0806d492117736b32ea9d41c6eccd6848e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "保有せずに株を売る",
           "gloss": "空売りする",
           "status": "verified"
@@ -417,7 +389,7 @@
         {
           "key": "extra/run short of",
           "fingerprint": "a608fbcb7a643ab3b49dc53b077b0e76c268442e05ce8f07cb691810a977810d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "残りが必要量を下回る",
           "gloss": "時間が足りなくなる",
           "status": "verified"
@@ -425,7 +397,7 @@
         {
           "key": "extra/short of doing",
           "fingerprint": "e877290797dc660c1510d1b215cb0e06c84301889ad942bf5ef405d182582537",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "最後の手段に至らない範囲で",
           "gloss": "〜以外に",
           "status": "verified"
@@ -433,7 +405,7 @@
         {
           "key": "extra/cut short",
           "fingerprint": "445c69553092e37557d431a8590427cc651afd4a82b6cba2376b9e4897fe3269",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "予定の終わりより前にやめる",
           "gloss": "切り上げる",
           "status": "verified"
@@ -457,7 +429,7 @@
         {
           "key": "extra/sell oneself short",
           "fingerprint": "d9c9978e518d81f54eb802ba69808b5c02e524279d9fa7160c2b4133bbee42df",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "実際の価値に届かない評価をする",
           "gloss": "過小評価する",
           "status": "verified"
@@ -465,7 +437,7 @@
         {
           "key": "extra/short on",
           "fingerprint": "8a482ed821d064c246a4bcb7c96a950915c36385791c9bdea4148a391088c1fc",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "ある面で必要な量を欠く",
           "gloss": "〜に乏しい",
           "status": "verified"
@@ -473,7 +445,7 @@
         {
           "key": "extra/be short of breath",
           "fingerprint": "befc560694afd177702f81293a8c223a15a9706c4d77ae1ca0919ae3c302a67e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "必要なだけ息を吸えない",
           "gloss": "息切れしている",
           "status": "verified"
@@ -481,7 +453,7 @@
         {
           "key": "extra/short out + 目的語",
           "fingerprint": "63efd8e7c322d1abb46bb913f92ab8b5296c435b468fdcc6ea2dcf7f73860de4",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "回路に意図しない近道を生じさせる",
           "gloss": "短絡させる",
           "status": "verified"

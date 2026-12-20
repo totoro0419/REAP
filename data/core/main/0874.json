@@ -12,45 +12,21 @@
       "cores": [
         {
           "id": "c1",
-          "image": "求めるものにかなっている",
+          "image": "求める水準を満たす",
           "origin": {
             "parts": [
               {
                 "form": "古英語 gōd",
-                "meaning": "好ましい、役に立つ、正しい"
-              }
-            ],
-            "meaning": "望ましい性質を備えた"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "不足なく十分に",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 gōd",
-                "meaning": "十分な、完全な"
-              }
-            ],
-            "meaning": "必要なところまで満ちた"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "価値をもたらすもの",
-          "origin": {
-            "parts": [
+                "meaning": "好ましい、役に立つ、正しい、十分な、完全な"
+              },
               {
                 "form": "古英語 gōd（名詞）",
                 "meaning": "善、利益、財産"
               }
             ],
-            "meaning": "よいもの、役立つもの"
+            "meaning": "望ましい性質を備えた"
           },
-          "bridge": "価値そのものから、価値ある品物へ。"
+          "bridge": "質なら望ましい、量なら不足がない。人の役に立つ価値に注目すると、役に立つ品物も指せる。"
         }
       ],
       "examples": [
@@ -185,7 +161,7 @@
         {
           "key": "mw/1/adjective/1d(1)/1",
           "fingerprint": "8d0128b16845af5991a2a6fe4550aa378bc76a2ce9fdbac6aa25940daae2d2fc",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "十分な隔たりを置いている",
           "gloss": "かなりの距離",
           "status": "verified"
@@ -193,7 +169,7 @@
         {
           "key": "mw/1/adjective/1d(2)/1",
           "fingerprint": "bc7bf929da5d965fd758fff23b12595fba177275ea09555553bd33cf5b01cf9d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "二時間を少しも欠かない",
           "gloss": "丸二時間",
           "status": "verified"
@@ -201,15 +177,15 @@
         {
           "key": "mw/1/adjective/1d(3)/1",
           "fingerprint": "00fe0750a64d72d7f56377cee0b94891da895ccf9f8b9bb6a1dd9c13aefba75e",
-          "core": "c2",
-          "interpretation": "数の多さを強く打ち出す",
+          "core": "c1",
+          "interpretation": "十分といえるほど数が多い",
           "gloss": "かなり多くの",
           "status": "verified"
         },
         {
           "key": "mw/1/adjective/1d(4)/1",
           "fingerprint": "0d43c3330e05b1ad2aeb2c2783f770e30d41c7850d61a2f3f1fb3f182ae7e1e2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "汚れが落ちるまで念入りに",
           "gloss": "しっかりした",
           "status": "verified"
@@ -338,7 +314,7 @@
           "key": "mw/1/adjective/2c/1",
           "fingerprint": "58d7fe2328bcadc116717479dcc55bc4585d29868ab7dfa58e40ad1647076b33",
           "core": "c1",
-          "interpretation": "atの後の活動に腕がある",
+          "interpretation": "その活動で期待以上の腕を示す",
           "gloss": "得意な",
           "status": "verified"
         },
@@ -385,7 +361,7 @@
         {
           "key": "mw/2/noun/1a/1",
           "fingerprint": "8b38d1404085d509ac7827de947d53ad271a3c0cc25f43dd367f12d06fbc7e56",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "暮らしを豊かにするもの",
           "gloss": "恵み",
           "status": "verified"
@@ -393,7 +369,7 @@
         {
           "key": "mw/2/noun/1b(1)/1",
           "fingerprint": "851d498ff4441098f47d9d4d41f914eb5e185e03ddb255b556fc27ad955e9488",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "悪と対になる正しさ",
           "gloss": "善",
           "status": "verified"
@@ -401,7 +377,7 @@
         {
           "key": "mw/2/noun/1b(2)/1",
           "fingerprint": "ec6efdf363322697b0bb2b6e4e7b07e472afa7cff7b1554cddb5f8548b9da41f",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "人の内にある思いやり",
           "gloss": "善良さ",
           "status": "verified"
@@ -409,7 +385,7 @@
         {
           "key": "mw/2/noun/1c/1",
           "fingerprint": "08380cc0f90497d26cc1e4e486b4e46de6810fe0d0c174538f6f0e54c908af7b",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "経験の中の喜ばしい面",
           "gloss": "よかったこと",
           "status": "verified"
@@ -425,7 +401,7 @@
         {
           "key": "mw/2/noun/2a/1",
           "fingerprint": "6bb496f630402932d41f05721b4d1d1895c113a867a41ea27a517482e021543f",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "集団のためになること",
           "gloss": "利益",
           "status": "verified"
@@ -433,7 +409,7 @@
         {
           "key": "mw/2/noun/2b/1",
           "fingerprint": "0e7c9879e589d61d285ffb2008d21e30aac3f460afadd740d93380fae8fae41a",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "実際に生み出せる効用",
           "gloss": "何の役",
           "status": "verified"
@@ -441,7 +417,7 @@
         {
           "key": "mw/2/noun/3a/1",
           "fingerprint": "28f0cc184a537fa69bfc2d956eb9b903834fa53caf9cd333b862c715ca818729",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "人の必要を満たすもの",
           "gloss": "財",
           "status": "verified"
@@ -449,7 +425,7 @@
         {
           "key": "mw/2/noun/3b/1",
           "fingerprint": "9fff0607c8c3e874275b4ef24f0fb09ad644a26b0942c4c1b8566d43ada37934",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "家庭で暮らしに役立つ品",
           "gloss": "家財道具",
           "status": "verified"
@@ -457,7 +433,7 @@
         {
           "key": "mw/2/noun/3c/1",
           "fingerprint": "33c834e20fbc382ad4e3e5107bc8e604ac4c0aeb199823d35284acbb652ff5c0",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "加工して価値を加えた品",
           "gloss": "製品",
           "status": "verified"
@@ -465,15 +441,15 @@
         {
           "key": "mw/2/noun/3d/1",
           "fingerprint": "ace324b4d176e0c6d6a472bb4f93327218ea4bccd5784b01d4d685a4f6d6b4e9",
-          "core": "c3",
-          "interpretation": "列車で運ぶ品物のまとまり",
+          "core": "c1",
+          "interpretation": "商品を運搬の対象として捉える",
           "gloss": "貨物",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/4a/1",
           "fingerprint": "d50c54c31a94e87e9b0eb3876cedd42f1a0f5a80a535f8fdc0ba3e6371c2e245",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "活躍するための力を備える",
           "gloss": "必要な実力",
           "status": "verified"
@@ -481,8 +457,8 @@
         {
           "key": "mw/2/noun/4b/1",
           "fingerprint": "5759fddd0c3a8d9cc31050f1ef6955e4c2ff7a9919af159204b2867a57e4417c",
-          "core": "c3",
-          "interpretation": "相手の不正を裏付ける材料",
+          "core": "c1",
+          "interpretation": "不正を立証するのに十分な材料",
           "gloss": "動かぬ証拠",
           "status": "verified"
         },
@@ -497,15 +473,15 @@
         {
           "key": "mw/3/adverb/2/1",
           "fingerprint": "f0cbae2431ce5dac52aaf163b4240f37af7271ff742734c71b1e8df65aff3ced",
-          "core": "c2",
-          "interpretation": "泥だらけの程度を強める",
+          "core": "c1",
+          "interpretation": "十分すぎるほど泥がつく",
           "gloss": "すっかり",
           "status": "verified"
         },
         {
           "key": "extra/for good",
           "fingerprint": "3f361841bd7ffca7e423cbac71f6e07c1525c0f3e2a1371f6861a752225e8c53",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "もう元に戻る余地を残さない",
           "gloss": "永久に",
           "status": "verified"
@@ -521,7 +497,7 @@
         {
           "key": "extra/no good doing",
           "fingerprint": "b992b06ab5f03a561149a225b491e6764cded44e96c3d32f020c13127e1fcba0",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "働きかけても効果が出ない",
           "gloss": "無駄だ",
           "status": "verified"
@@ -530,14 +506,14 @@
           "key": "extra/make good on",
           "fingerprint": "41d11d9ed548c113cebaca9c930454501191140f6a5ef5c5c7cbfed546940f8e",
           "core": "c1",
-          "interpretation": "言ったことを現実にする",
+          "interpretation": "実行して約束の内容を満たす",
           "gloss": "約束を果たす",
           "status": "verified"
         },
         {
           "key": "extra/do someone good",
           "fingerprint": "6c9c932fdf100d8bdb0c5f26c2f42e30c99a6924ee288e93addb3c0d15a23f75",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "好ましい効果をもたらす",
           "gloss": "ためになる",
           "status": "verified"
@@ -545,7 +521,7 @@
         {
           "key": "extra/up to no good",
           "fingerprint": "9182c4846035d817dfcf504a61486ce72e861a8ffc7204eb8b48ba82d2dc3ec6",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "よい結果を生まないたくらみ",
           "gloss": "何か悪いことを企む",
           "status": "verified"

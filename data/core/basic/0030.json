@@ -13,59 +13,21 @@
       "cores": [
         {
           "id": "c1",
-          "image": "今いる所から進む",
+          "image": "今いるところから先へ進む",
           "origin": {
             "parts": [
               {
                 "form": "古英語 gān",
-                "meaning": "歩く、進む"
-              }
-            ],
-            "meaning": "進む、立ち去る"
-          },
-          "bridge": "場所を移る動きから、時間の経過や、物事がある結果に至る過程にも広がる。"
-        },
-        {
-          "id": "c2",
-          "image": "ある状態へ移る",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 gān",
-                "meaning": "進む、起こる"
-              }
-            ],
-            "meaning": "進む、起こる"
-          },
-          "bridge": "後に続く語が変化の行き先を示す。"
-        },
-        {
-          "id": "c3",
-          "image": "うまく通る",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 gān",
-                "meaning": "進む"
-              }
-            ],
-            "meaning": "進む"
-          },
-          "bridge": "物が無理なく入ったり、考えや規則が通用したりする。"
-        },
-        {
-          "id": "c4",
-          "image": "一度動いてみる",
-          "origin": {
-            "parts": [
+                "meaning": "歩く、進む、進む、起こる"
+              },
               {
                 "form": "英語 go",
                 "meaning": "動く"
               }
             ],
-            "meaning": "行く、進む"
+            "meaning": "進む、立ち去る"
           },
-          "bridge": "動作を一まとまりとして数えると、順番や挑戦になる。"
+          "bridge": "場所を移る動きから、時間の経過や、物事がある結果に至る過程にも広がる。"
         },
         {
           "id": "c5",
@@ -159,7 +121,7 @@
           "key": "mw/1/vi/3c/1",
           "fingerprint": "7f12b7ebcca1a02792bebfcd5a180b5723ed08eb6826d31c10eb9f8c599ea3c7",
           "core": "c1",
-          "interpretation": "余計な行動が結果を招いたと責める",
+          "interpretation": "余計な行動にまで踏み出したと責める",
           "gloss": "～してしまう",
           "status": "verified"
         },
@@ -238,15 +200,15 @@
         {
           "key": "mw/1/vi/6f/1",
           "fingerprint": "a0689eb46346e4f4d0a20a12620fe57953565b3ed717c0c0c899606d2271fddd",
-          "core": "c2",
-          "interpretation": "今までの機能が次第に失われる",
+          "core": "c1",
+          "interpretation": "働きが次第に失われていく",
           "gloss": "衰える",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/6g/1",
           "fingerprint": "ae102b7bb9a92f0019614ff3ad8b6714ee25ef99324435823fa69171642f97b8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "張力に耐えられない所まで達する",
           "gloss": "切れる",
           "status": "verified"
@@ -263,7 +225,7 @@
           "key": "mw/1/vi/7b/1",
           "fingerprint": "54f8ad310926a6bec7ff61f6f5211835e525688ce689cb0d2ed80b79bc8f3535",
           "core": "c1",
-          "interpretation": "同類の普通の様子を基準にする",
+          "interpretation": "同じ種類の物が普通たどる範囲で見る",
           "gloss": "～としては",
           "status": "verified"
         },
@@ -375,7 +337,7 @@
           "key": "mw/1/vi/11d(2)/1",
           "fingerprint": "7194230c706280e606697c4e1d85a4f656ed487dc58a7f8cd9e9c737eb47c7f1",
           "core": "c1",
-          "interpretation": "有利に働く要素がある",
+          "interpretation": "自分に有利な方向に働くものがある",
           "gloss": "強みがある",
           "status": "verified"
         },
@@ -398,7 +360,7 @@
         {
           "key": "mw/1/vi/13b/1",
           "fingerprint": "13215103cb2d1d0c74322b0c9dd4c6018a3acae85987f63faefce91f0ae3256a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "起きた状態から眠りへ移る",
           "gloss": "眠りにつく",
           "status": "verified"
@@ -406,7 +368,7 @@
         {
           "key": "mw/1/vi/13c/1",
           "fingerprint": "a5b347651b713e65100d6c3dca088528c304f0977c4c45c5984de304e4156f08",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "品質が変わり酸味を帯びる",
           "gloss": "酸っぱくなる",
           "status": "verified"
@@ -414,7 +376,7 @@
         {
           "key": "mw/1/vi/13c/2",
           "fingerprint": "e1e9ec6a1408f77ca2ae76c49b8f060e1cde3c23caca4035920c7c7049279b21",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "新しい方式へと切り替わる",
           "gloss": "～に移行する",
           "status": "verified"
@@ -422,7 +384,7 @@
         {
           "key": "mw/1/vi/13d/1",
           "fingerprint": "394ff357b1f8a1cc9ecba406d4b5c34df19a829fffc5d38546b0694a6e1f2af4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "ある状態から別の状態へ変わる",
           "gloss": "変化する",
           "status": "verified"
@@ -446,15 +408,15 @@
         {
           "key": "mw/1/vi/15/1",
           "fingerprint": "a5ae2e1ad347bf0426b785cc0f5705532e949b301155391a2f29256e5e414a21",
-          "core": "c3",
-          "interpretation": "並べても違和感がない",
+          "core": "c1",
+          "interpretation": "二つを一緒にしてもうまくいく",
           "gloss": "似合う",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/16a/1",
           "fingerprint": "8810a31c72bcfd6634a74ceb7e9d843c90464a8f57023a8ffbdf066feb7ba186",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "形や大きさが合って中に入る",
           "gloss": "差し込める",
           "status": "verified"
@@ -462,7 +424,7 @@
         {
           "key": "mw/1/vi/16b/1",
           "fingerprint": "033e06ceb13d906596b4fc64306c25e67369d378fd0606e28b8fdf91561f651b",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "物が本来収まる場所を尋ねる",
           "gloss": "しまう",
           "status": "verified"
@@ -471,14 +433,14 @@
           "key": "mw/1/vi/17/1",
           "fingerprint": "0cc39522200f1a463b6e2bb84fc6c1fe1e3d9103115952a1e4e6d0ac314b2eb3",
           "core": "c1",
-          "interpretation": "結果がそのまま証拠になる",
+          "interpretation": "事実をたどると結論に行き着く",
           "gloss": "～を示す",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/18a/1",
           "fingerprint": "cd50027097b5634cdc74f0dcbc7fa9277bc26aee5ce66c1783d46d2342c7590f",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "その人の言うことがそのまま通る",
           "gloss": "絶対だ",
           "status": "verified"
@@ -486,7 +448,7 @@
         {
           "key": "mw/1/vi/18b/1",
           "fingerprint": "7574e4043f25740684c96d2f0c929166d8fcf818014c64044d104e96e4c037f9",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "どんなやり方でも通用する",
           "gloss": "何でもありだ",
           "status": "verified"
@@ -535,7 +497,7 @@
           "key": "mw/1/vt/4a/1",
           "fingerprint": "0865b32a90563cd204df8500f3dbf08d3eddf0510e8f512ca3755d8a39b4f87b",
           "core": "c1",
-          "interpretation": "本人に代わって保証を引き受ける",
+          "interpretation": "保証を引き受ける立場に踏み出す",
           "gloss": "保釈保証人になる",
           "status": "verified"
         },
@@ -575,7 +537,7 @@
           "key": "mw/1/vt/6c/1",
           "fingerprint": "5210275f24f30810be66610fe94a5d357ff8a55791ab4222861b57d7cbeb6f5d",
           "core": "c1",
-          "interpretation": "今なら喜んで口にしたい",
+          "interpretation": "今なら喜んで手を伸ばす",
           "gloss": "いただきたい",
           "status": "verified"
         },
@@ -614,7 +576,7 @@
         {
           "key": "mw/2/noun/1/1",
           "fingerprint": "8deae0484739bcb94dc42f9c68db54e40dd21e0d46c969d783ec71a1ecb37d9b",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "静止と対になる動き出し",
           "gloss": "発進",
           "status": "verified"
@@ -638,7 +600,7 @@
         {
           "key": "mw/2/noun/4/1",
           "fingerprint": "92203db77e08388a9ebac5f284811c75c38ec8db22e622573a399d672970322f",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "装置が一度動く分",
           "gloss": "一回につき",
           "status": "verified"
@@ -654,15 +616,15 @@
         {
           "key": "mw/2/noun/6a/1",
           "fingerprint": "0313c9e6124deac0879f20b84cc1031e1d66a240a27766a9461b44c71463dcf9",
-          "core": "c4",
-          "interpretation": "次に一度使える機会",
+          "core": "c1",
+          "interpretation": "自分が一度動ける番",
           "gloss": "順番",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/6b/1",
           "fingerprint": "94e19da256442cbee96d9394d33f23b4f9cfba0f6b352a396a6ef7578675ab0b",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "試しに一度取り組んでみる",
           "gloss": "やってみる",
           "status": "verified"
@@ -670,7 +632,7 @@
         {
           "key": "mw/2/noun/7/1",
           "fingerprint": "c0201f74d673a06349af7fbd080fa966d327337e377d80db79e73728a59d5f32",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "途中で区切らず一度で終える",
           "gloss": "一気に",
           "status": "verified"
@@ -678,7 +640,7 @@
         {
           "key": "mw/2/noun/8/1",
           "fingerprint": "68bba5531c13888fe9d8791efd42d03adca9f59d9c7dccd079dee2e7ebfb60cc",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "事業を軌道に乗せて続ける",
           "gloss": "成功させる",
           "status": "verified"
@@ -742,7 +704,7 @@
         {
           "key": "extra/go out 消える",
           "fingerprint": "8fc3e9bdcae425f9c456b5fcb097f04f3fd17c561eeb0d7e16745b13157ab430",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "明かりがなくなる状態に移る",
           "gloss": "消える",
           "status": "verified"
@@ -758,7 +720,7 @@
         {
           "key": "extra/go off 鳴る",
           "fingerprint": "3a63210414a5b1aaa7b6129916c43776fac76bf444ff8be45861d3efe5f11d55",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "仕掛けが作動して音を出す",
           "gloss": "鳴る",
           "status": "verified"
@@ -831,7 +793,7 @@
           "key": "extra/go back on",
           "fingerprint": "989575d9e68cca5537c690ed6c420aa10d2593fd27e49a22410b2d6b4d90586a",
           "core": "c1",
-          "interpretation": "以前の約束を引っ込める",
+          "interpretation": "約束した地点から後ろに引き返す",
           "gloss": "約束を破る",
           "status": "verified"
         },
@@ -870,8 +832,8 @@
         {
           "key": "extra/go for 当てはまる",
           "fingerprint": "c158ad66845a94a6e0b003b568bc16f77c7826c4c1742efc2ae4fe5171cdc51c",
-          "core": "c3",
-          "interpretation": "同じ話が別の人にも当てはまる",
+          "core": "c1",
+          "interpretation": "同じ話が別の人にも通じる",
           "gloss": "～にも言える",
           "status": "verified"
         },
@@ -886,7 +848,7 @@
         {
           "key": "extra/go wrong",
           "fingerprint": "bd1d17a1bc3b433bb9b7c45e82ab9190fab4719c37cbf5ccb29f155e106121d8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "予定した筋道から外れる",
           "gloss": "うまくいかなくなる",
           "status": "verified"
@@ -894,8 +856,8 @@
         {
           "key": "extra/go unnoticed",
           "fingerprint": "847b5379af9de2c1f58cf66ed47147adc82f2e1b75cdd1dbf19a824f100bbcbb",
-          "core": "c2",
-          "interpretation": "誰にも気づかれずに済むことはなかった",
+          "core": "c1",
+          "interpretation": "誰も気づかないままでは過ぎなかった",
           "gloss": "ちゃんと注目された",
           "status": "verified"
         },
@@ -903,7 +865,7 @@
           "key": "extra/let go of",
           "fingerprint": "76cfbba94f03624d184d28c6c50e629fb6b4734d39f65d79c8194948c2f5e9d5",
           "core": "c1",
-          "interpretation": "押さえている物を解放する",
+          "interpretation": "つかんだ物が離れていくのを許す",
           "gloss": "手を離す",
           "status": "verified"
         },

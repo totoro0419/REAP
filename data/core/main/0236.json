@@ -236,50 +236,21 @@
       "cores": [
         {
           "id": "c1",
-          "image": "偏りなく筋が通る",
+          "image": "難のない好ましさ",
           "origin": {
             "parts": [
               {
                 "form": "古英語 fæger",
-                "meaning": "美しい・道徳的によい"
+                "meaning": "美しい・道徳的によい、美しい・晴れた、好ましい"
               }
             ],
             "meaning": "好ましく正しい"
           },
-          "bridge": "一方に都合よく判断を曲げない。"
-        },
-        {
-          "id": "c2",
-          "image": "明るく好ましい",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 fæger",
-                "meaning": "美しい・晴れた"
-              }
-            ],
-            "meaning": "見た目がよく快い"
-          },
-          "bridge": "見た目のよさから、天気や条件の好ましさへ。"
-        },
-        {
-          "id": "c3",
-          "image": "無視できない程度に達する",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 fæger",
-                "meaning": "好ましい"
-              }
-            ],
-            "meaning": "満足できる程度の",
-            "detail": "満足のいく程度を表す用法もある"
-          },
-          "bridge": "評価ならまずまず、量ならかなり多いことも示す。"
+          "bridge": "判断なら偏りがなく、見た目なら晴れやか。程度ならまずまずで、量ならかなりになる。色では明るい色調を指す。"
         },
         {
           "id": "c4",
-          "image": "人と品物が集まる催し",
+          "image": "人や品物が集まる催し",
           "origin": {
             "parts": [
               {
@@ -353,7 +324,7 @@
         {
           "key": "mw/1/adjective/2a/1",
           "fingerprint": "374a3159286b39ad310a25ea3d1e825830afab62410056a9e9fb1b2983e3a47f",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "十分とはいえなくても及第点の",
           "gloss": "まずまずの",
           "status": "verified"
@@ -361,7 +332,7 @@
         {
           "key": "mw/1/adjective/2b/1",
           "fingerprint": "a15b478b9a900cfed9acf957fa42f4eacaf407a5ad7f9f16fa779cbbfb2db9cd",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "期待を持てる程度の",
           "gloss": "十分な",
           "status": "verified"
@@ -369,15 +340,15 @@
         {
           "key": "mw/1/adjective/2c/1",
           "fingerprint": "5893f5a13fd000f8632e2acee2d1ea8c003d5ed5665e335a7622e0fbe6482534",
-          "core": "c3",
-          "interpretation": "無視できないほど長い",
+          "core": "c1",
+          "interpretation": "十分と言えるほど長い",
           "gloss": "かなりの",
           "status": "verified"
         },
         {
           "key": "mw/1/adjective/3/1",
           "fingerprint": "66784d1356c3a57a4bbadf5c46337c1d5fbb57281648c0b68eaf5304c13234c3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "雲が少なく空が明るい",
           "gloss": "晴れた",
           "status": "verified"
@@ -385,7 +356,7 @@
         {
           "key": "mw/1/adjective/4/1",
           "fingerprint": "8acf2364d54314fd210ccbdeba4e3a31a8183c0f483f5ebda6f5b0b052eb6046",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "明るく淡い色合いの",
           "gloss": "色の薄い",
           "status": "verified"
@@ -393,7 +364,7 @@
         {
           "key": "mw/1/adjective/5/1",
           "fingerprint": "6e97f55f906cb3f5fbefdecc66f60c1b6f8db939b8cbc8b8c5715eedabc8e4a6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "目に心地よく映る",
           "gloss": "美しい",
           "status": "verified"
@@ -401,7 +372,7 @@
         {
           "key": "mw/1/adjective/6/1",
           "fingerprint": "7fbf37bf877868de397d2db4eee37e054c529a45f89b9c8ea0b5a419a5c4841e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "聞く人を心地よくさせる",
           "gloss": "耳当たりのよい",
           "status": "verified"
@@ -409,7 +380,7 @@
         {
           "key": "mw/1/adjective/7a/1",
           "fingerprint": "cb89d62e532fb6b7c451f04e0850cde4f83d6645e1c63b6d0dc255ce75c330ea",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "濁りがなく澄んだ",
           "gloss": "清らかな",
           "status": "verified"
@@ -417,7 +388,7 @@
         {
           "key": "mw/1/adjective/7b/1",
           "fingerprint": "2dd630b11fd08bef39ad3f77cf75c5e75ac775362940ed03f14b3c59fe363dd5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "見苦しい訂正の跡をなくした",
           "gloss": "清書した",
           "status": "verified"
@@ -425,15 +396,15 @@
         {
           "key": "mw/1/adjective/8/1",
           "fingerprint": "f8d79405a605cc976ace1bb6775fa02ee9a80b1cb2c1eb279c5ece8d3db3d42b",
-          "core": "c3",
-          "interpretation": "見過ごせないほど大きな",
+          "core": "c1",
+          "interpretation": "十分な大きさがある",
           "gloss": "相当な",
           "status": "verified"
         },
         {
           "key": "mw/1/adjective/9a/1",
           "fingerprint": "d1d4e5d94e8c196bf2f028cf1648a3b2fe4a547b6a6fc4cbb5872637e0d68f76",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "望ましい道筋に乗って",
           "gloss": "順調に進んで",
           "status": "verified"
@@ -441,7 +412,7 @@
         {
           "key": "mw/1/adjective/9b/1",
           "fingerprint": "6ed647e9eff9148f8847d1d7a6bac8fc4f64a8d04495a17194be8cb75aba2852",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "進みたい向きに吹く",
           "gloss": "追い風の",
           "status": "verified"
@@ -449,7 +420,7 @@
         {
           "key": "mw/1/adjective/10/1",
           "fingerprint": "67109a51c515b5c354ab89273829ee87bad7bc8a9f7f36532b67c21087842756",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "疑う余地もないほどの",
           "gloss": "まったくの",
           "status": "verified"
@@ -513,15 +484,15 @@
         {
           "key": "mw/3/adverb/2/1",
           "fingerprint": "a20612f33014da0f7a287a374823763c9d5c8a7217bcc162be06f9511781e559",
-          "core": "c3",
-          "interpretation": "動作の激しさを強調する",
+          "core": "c1",
+          "interpretation": "十分を超えて激しさを強調する",
           "gloss": "実に",
           "status": "verified"
         },
         {
           "key": "mw/4/vi/—/1",
           "fingerprint": "345b9f57e5912162d6d5819e68834c0253d438eb224c894e3fdf5011c75b090c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "雲が切れて空が明るくなる",
           "gloss": "晴れ上がる",
           "status": "verified"
@@ -529,7 +500,7 @@
         {
           "key": "mw/5/noun/1/1",
           "fingerprint": "66aea1423ba80b50d7ce9ee9f86cad0c3346429a33281a7e270400f3dab51439",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "悪いことと対になる好ましいこと",
           "gloss": "よいこと",
           "status": "verified"

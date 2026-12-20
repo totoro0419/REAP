@@ -195,7 +195,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "一瞬の時",
+          "image": "物事が動く一瞬",
           "origin": {
             "parts": [
               {
@@ -209,43 +209,7 @@
             ],
             "meaning": "動き・動かす力"
           },
-          "bridge": "わずかな動きの間を時間で捉える。"
-        },
-        {
-          "id": "c2",
-          "image": "結果を左右する重み",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 movēre",
-                "meaning": "動かす"
-              },
-              {
-                "form": "-mentum",
-                "meaning": "働き・結果"
-              }
-            ],
-            "meaning": "動き・動かす力"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "回転させる働き",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 movēre",
-                "meaning": "動かす"
-              },
-              {
-                "form": "-mentum",
-                "meaning": "働き・結果"
-              }
-            ],
-            "meaning": "動き・動かす力"
-          },
-          "bridge": ""
+          "bridge": "ひと動きにかかる短さと、動かす力の両方に注目する。後者は結果への影響や物体を回す働きに当たる。"
         }
       ],
       "examples": [
@@ -284,15 +248,15 @@
         {
           "key": "mw/1/noun/3/1",
           "fingerprint": "3d71744b25d97ca02df4af9c48d413c0ab285ffbd9bb590dc9a3328621eac2b6",
-          "core": "c2",
-          "interpretation": "物事の行方を左右する重み",
+          "core": "c1",
+          "interpretation": "流れを動かすほどの重み",
           "gloss": "重要性",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/5/1",
           "fingerprint": "c2d3c2ac97ce2330c5bb42bdddb373a3e1132cca26cc2f84fbb6ff507dc5025c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "その後を決める分かれ目",
           "gloss": "決定的な瞬間",
           "status": "verified"
@@ -300,7 +264,7 @@
         {
           "key": "mw/1/noun/6a/1",
           "fingerprint": "2028983464f3bee445880acd9a6c0675f18c9092038fdf8cde48943f511853bc",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "同じ力でも支点に近いほど回しにくい",
           "gloss": "力のモーメント",
           "status": "verified"
@@ -308,8 +272,8 @@
         {
           "key": "mw/1/noun/6b/1",
           "fingerprint": "30014b2117d6b34801883c4631fe8bb931c7902ba33eb4443dc2d74218015631",
-          "core": "c3",
-          "interpretation": "力と作用線までの腕の長さで決まる",
+          "core": "c1",
+          "interpretation": "力の大きさに支点から作用線までの距離を掛ける",
           "gloss": "力のモーメント",
           "status": "verified"
         },

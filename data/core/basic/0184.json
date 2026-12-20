@@ -12,29 +12,15 @@
       "cores": [
         {
           "id": "c1",
-          "image": "しるしから意味を取る",
+          "image": "しるしをたどって意味を取る",
           "origin": {
             "parts": [
               {
                 "form": "古英語 rǣdan",
-                "meaning": "助言する・読み解く"
+                "meaning": "助言する・読み解く、読む"
               }
             ],
             "meaning": "助言する・読み解く"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "読んで学ぶ",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 rǣdan",
-                "meaning": "読む"
-              }
-            ],
-            "meaning": "読む"
           },
           "bridge": ""
         }
@@ -99,7 +85,7 @@
         {
           "key": "mw/1/vt/1d(2)/1",
           "fingerprint": "03257dabc3d03e1d491d6a3e83ba45d869f0ce2dec7645618e4998a3408abfae",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "大学で文献を通して学問を修める",
           "gloss": "専攻する",
           "status": "verified"
@@ -108,7 +94,7 @@
           "key": "mw/1/vt/1d(3)/1",
           "fingerprint": "0fc2c3b85afe0524654cd1c6511af24bc0856eec008a389393af998475bf2497",
           "core": "c1",
-          "interpretation": "作者の名でその作品を指す",
+          "interpretation": "作者の名でその作品を読み解く",
           "gloss": "作品を読む",
           "status": "verified"
         },
@@ -267,8 +253,8 @@
         {
           "key": "mw/1/vi/1b(2)/1",
           "fingerprint": "bec41972151a88f5f42a5c569a625c0c5aa9b43d0523440423083ced07f412bf",
-          "core": "c2",
-          "interpretation": "学位を目指して学問に取り組む",
+          "core": "c1",
+          "interpretation": "文献を読み学位を目指す",
           "gloss": "勉強する",
           "status": "verified"
         },
@@ -299,7 +285,7 @@
         {
           "key": "mw/2/adjective/—/1",
           "fingerprint": "b827ba5224c6977f0edd0997afeeac1ecda191db8bbcef54c2cb7e6ebf153d89",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "多くの作品を読んで知識が深い",
           "gloss": "博識な",
           "status": "verified"
@@ -339,7 +325,7 @@
         {
           "key": "extra/read up on",
           "fingerprint": "fed80401ad74e2cc2746e550042c7dc06cd3139c496cd66087cf827f7acca005",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "資料を読んで知識を蓄える",
           "gloss": "読んで調べる",
           "status": "verified"

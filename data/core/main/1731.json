@@ -254,31 +254,17 @@
       "cores": [
         {
           "id": "c1",
-          "image": "小さな一粒",
+          "image": "全体を作る小さな粒",
           "origin": {
             "parts": [
               {
                 "form": "ラテン語 granum",
-                "meaning": "穀粒"
+                "meaning": "穀粒、粒"
               }
             ],
             "meaning": "穀物の種"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "素材に通るきめ",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 granum",
-                "meaning": "粒"
-              }
-            ],
-            "meaning": "穀粒、粒"
-          },
-          "bridge": "粒や繊維の並びが作る模様から、物や人に備わる性質へ。"
+          "bridge": "粒や繊維の並びが作るのがきめ。全体に通うその模様を、人や文章に備わる性質に重ねる。"
         }
       ],
       "examples": [
@@ -325,7 +311,7 @@
         {
           "key": "mw/1/noun/2a(2).also/1",
           "fingerprint": "698ecc473dcefcef58fe5f8c3921b1984af9043072a114d864fe4371c46b3537",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "細かな粒が生む画像の質感",
           "gloss": "粒状感",
           "status": "verified"
@@ -357,7 +343,7 @@
         {
           "key": "mw/1/noun/4a/1",
           "fingerprint": "e4cefbbe5cdd17b5c574369c7ad275c41142e82a026423d2ecffc7ab129650bc",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "表面の細かな起伏が作る模様",
           "gloss": "きめ",
           "status": "verified"
@@ -365,7 +351,7 @@
         {
           "key": "mw/1/noun/4b/1",
           "fingerprint": "edcfd574f64c6464a1d507cdb167220807a45f4cf7747b4ce509de87787de506",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "皮本来のきめが残る表層",
           "gloss": "銀面",
           "status": "verified"
@@ -381,7 +367,7 @@
         {
           "key": "mw/1/noun/6a/1",
           "fingerprint": "236d77ddf3882e22020f9235ed390407d8dd980b8c86cbbc4f2e5586303f7406",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "木の繊維が通る方向と模様",
           "gloss": "木目",
           "status": "verified"
@@ -389,7 +375,7 @@
         {
           "key": "mw/1/noun/6b/1",
           "fingerprint": "2e7dc685f59a93f451ab366de01cadf5e62ae7a8b4aaf5c6e38140456f9f3848",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "粒の大きさや並びが作る構造",
           "gloss": "組織",
           "status": "verified"
@@ -397,7 +383,7 @@
         {
           "key": "mw/1/noun/6c/1",
           "fingerprint": "b5996c03ffd29be2dd16871f9b06e2ff64abe44d8799d45751392e4f40f314ff",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "織り糸が通る方向",
           "gloss": "布目",
           "status": "verified"
@@ -405,7 +391,7 @@
         {
           "key": "mw/1/noun/7/1",
           "fingerprint": "fec6f3fac0ccd14b1fca9665a804dcb0392befbb91235eeafcfc5216be5400b4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "表面のきめが指に伝える感覚",
           "gloss": "肌触り",
           "status": "verified"
@@ -413,15 +399,15 @@
         {
           "key": "mw/1/noun/8a/1",
           "fingerprint": "21c8f37a81da7d142893a7588edd40393eaf042a7114b2641431cccb6f8a368f",
-          "core": "c2",
-          "interpretation": "自分に備わった性質に逆らう",
+          "core": "c1",
+          "interpretation": "木目に逆らうように自分の性質に逆らう",
           "gloss": "性に合わない",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/8b/1",
           "fingerprint": "c557a560b4a71309b4f2622bb976a0f6c6ba63dba6fb649c3501b8b5d2542e56",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "文章の隅々に通う個性",
           "gloss": "持ち味",
           "status": "verified"
@@ -429,7 +415,7 @@
         {
           "key": "mw/1/noun/8c/1",
           "fingerprint": "6add7705fafce5cd712aeb0c2bc977d77c56ccedf528a222b7582f0ed3028f7c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "世の中に通る流れに逆らう",
           "gloss": "風潮に逆らう",
           "status": "verified"
@@ -437,7 +423,7 @@
         {
           "key": "mw/2/vt/1/1",
           "fingerprint": "bef79565cb18d15f40ad76a603b07601e2020a0e3245fb0850759b4f5dc1b96d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "素材の奥のきめのように定着する",
           "gloss": "深く染みつく",
           "status": "verified"
@@ -445,7 +431,7 @@
         {
           "key": "mw/2/vt/3/1",
           "fingerprint": "6cc7f9a75c697b7c444772a4db303b751e45c5104335e8571d80d1ef4dd35122",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "木の繊維に似た模様をつける",
           "gloss": "木目を描く",
           "status": "verified"
@@ -470,7 +456,7 @@
           "key": "extra/take with a grain of salt",
           "fingerprint": "2ed897d8f1d01d8c79cb1543f080ea14cf35d9b767ef12424d0ff581a4d7b1be",
           "core": "c1",
-          "interpretation": "話を丸ごと信じず疑いを残して聞く",
+          "interpretation": "塩一粒ほどの疑いを添えて話を聞く",
           "gloss": "割り引いて聞く",
           "status": "verified"
         }

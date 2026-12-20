@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "先へ送り出す",
+          "image": "行き先へ送り出す",
           "origin": {
             "parts": [
               {
@@ -22,21 +22,7 @@
             ],
             "meaning": "行かせる・放つ"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "状態に追い込む",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 sendan",
-                "meaning": "行かせる・放つ"
-              }
-            ],
-            "meaning": "行かせる・放つ"
-          },
-          "bridge": ""
+          "bridge": "行き先は場所に限らない。人を新しい行動や気分へと一気に動かすこともある。"
         }
       ],
       "examples": [
@@ -115,16 +101,16 @@
         {
           "key": "mw/1/vt/5a/1",
           "fingerprint": "98cb89094b933e728b8eb449b7cbce675eb184d8ab7b5746d3e9062494ca7143",
-          "core": "c2",
-          "interpretation": "音をきっかけに逃げ出させる",
+          "core": "c1",
+          "interpretation": "音が人を逃げる行動へ駆り立てる",
           "gloss": "逃げ出させる",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/5b/1",
           "fingerprint": "fd0afa3f481ad2744049b2f220abb3719ef5ba767bdb36ab450e02a623163448",
-          "core": "c2",
-          "interpretation": "知らせが感情を急変させる",
+          "core": "c1",
+          "interpretation": "知らせが人を混乱に追い込む",
           "gloss": "パニックに陥れる",
           "status": "verified"
         },
@@ -195,7 +181,7 @@
         {
           "key": "mw/1/vt/10/1",
           "fingerprint": "89e31b23a7f836d53bbf96c0f8e80266bcacbcba55a06b7fe4568fd0965a0054",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "心を強い興奮に導く",
           "gloss": "夢中にさせる",
           "status": "verified"
@@ -283,7 +269,7 @@
         {
           "key": "extra/send shivers down one's spine",
           "fingerprint": "e06e0e4202b621bf7214f4aa2a603f720dbaeb368ebd0a62ae2336eb3935a2f2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "恐怖で背筋に震えを走らせる",
           "gloss": "ぞっとさせる",
           "status": "verified"
@@ -438,7 +424,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "目を離さずにいる",
+          "image": "注意を絶やさず見守る",
           "origin": {
             "parts": [
               {
@@ -448,35 +434,7 @@
             ],
             "meaning": "起きて見張る"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "見張りの持ち場",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 wæccan",
-                "meaning": "起きて見張る"
-              }
-            ],
-            "meaning": "起きて見張る"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "携帯する時計",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 wæccan",
-                "meaning": "起きて見張る"
-              }
-            ],
-            "meaning": "起きて見張る"
-          },
-          "bridge": ""
+          "bridge": "見守る役目やその時間帯も指す。腕時計は手元で時の進みを見守る道具と捉えられる。"
         }
       ],
       "examples": [
@@ -484,7 +442,7 @@
           "key": "mw/1/vi/1a/1",
           "fingerprint": "5d3ff1c97211d390f0139cf3d195b14af6b003c747895b11d26d7b68616f5e13",
           "core": "c1",
-          "interpretation": "夜通し眠らず祈る",
+          "interpretation": "夜じゅう目を覚まして祈る",
           "gloss": "夜を徹する",
           "status": "verified"
         },
@@ -635,7 +593,7 @@
         {
           "key": "mw/2/noun/2a/1",
           "fingerprint": "4793d89dbcb87186d8ddc65466f8e6ae95350c0b13401416895e417e90be2fe6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "夜を見張りの交代で区切る",
           "gloss": "夜警の一区切り",
           "status": "verified"
@@ -643,7 +601,7 @@
         {
           "key": "mw/2/noun/2b/1",
           "fingerprint": "25f5e88b349d1ddcf985d35ec3cffd4b46de42cd3ecf0c99549c4749caa75aec",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "眠れず夜を過ごす時間",
           "gloss": "夜の長い時間",
           "status": "verified"
@@ -651,7 +609,7 @@
         {
           "key": "mw/2/noun/3a/1",
           "fingerprint": "1f615c5352ad86fb947181e9ac23624416881cf3635fd4956c3e574b2f50bfb8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "門を守る役の人",
           "gloss": "番人",
           "status": "verified"
@@ -659,7 +617,7 @@
         {
           "key": "mw/2/noun/4a/1",
           "fingerprint": "7bb4bf67346cb48ea5df09c55ebaa74dd48747c9aabf6ae17d33dbdbc42fef3b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "見張る人員のまとまり",
           "gloss": "警備隊",
           "status": "verified"
@@ -667,7 +625,7 @@
         {
           "key": "mw/2/noun/4b/1",
           "fingerprint": "d1bf2ba19097916390858ffd30388c0fecc80cabfd28e1aac7ee49f0a9065be8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "町を巡って警戒する集団",
           "gloss": "夜警隊",
           "status": "verified"
@@ -675,7 +633,7 @@
         {
           "key": "mw/2/noun/5a(1)/1",
           "fingerprint": "4e4837d0383b8d1c5317aa06f8dde2dea2cefb2d5ada72e8f809aa4d2437962a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "船で交代して受け持つ時間",
           "gloss": "当直時間",
           "status": "verified"
@@ -683,7 +641,7 @@
         {
           "key": "mw/2/noun/5a(2)/1",
           "fingerprint": "d57af3b792d0b44e93e02608ad6b406f001dde6657b559f7405846406528f227",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "同じ当番を務める人々",
           "gloss": "当直班",
           "status": "verified"
@@ -691,7 +649,7 @@
         {
           "key": "mw/2/noun/5a(3)/1",
           "fingerprint": "1fcbadde044ac2f34c12cf894b9af654062651db6fe31045b388702dafd3fe51",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "自分が警戒に当たる時間",
           "gloss": "当直",
           "status": "verified"
@@ -699,7 +657,7 @@
         {
           "key": "mw/2/noun/5b/1",
           "fingerprint": "c746da6e6251136f6047228f2d0747fe570650fe79b7d54a448ab21b117aa82b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "警備を担う時間の区切り",
           "gloss": "勤務時間",
           "status": "verified"
@@ -707,15 +665,15 @@
         {
           "key": "mw/2/noun/5c/1",
           "fingerprint": "53c3f7200a343b615be27598fa12d6e67f458766abe134a5150678a84f11c6ad",
-          "core": "c2",
-          "interpretation": "運営に責任を持っていた時期",
+          "core": "c1",
+          "interpretation": "責任を持って運営を見守る期間",
           "gloss": "在任中",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/6/1",
           "fingerprint": "0b70c8af4d8237cfbbba8bddb6edc7e7ef3e67d1082ad150cbfb840d92a14c12",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "身につけて時刻を確かめる道具",
           "gloss": "腕時計",
           "status": "verified"
@@ -779,8 +737,8 @@
         {
           "key": "extra/set one's watch",
           "fingerprint": "c10f13a271c5ab71f58696dfe8951f300ab67f486bd5c0e1e1b6c9792551d730",
-          "core": "c3",
-          "interpretation": "手元で現地の時刻を示すもの",
+          "core": "c1",
+          "interpretation": "手元で現地の時刻を追う道具",
           "gloss": "腕時計",
           "status": "verified"
         }
@@ -797,7 +755,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "基準点を越える",
+          "image": "目印を通り越す",
           "origin": {
             "parts": [
               {
@@ -811,32 +769,14 @@
             ],
             "meaning": "通り過ぎた"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "過ぎ去った時間",
-          "origin": {
-            "parts": [
-              {
-                "form": "中英語 passen",
-                "meaning": "通り過ぎる"
-              },
-              {
-                "form": "-ed",
-                "meaning": "過去分詞"
-              }
-            ],
-            "meaning": "通り過ぎた"
-          },
-          "bridge": ""
+          "bridge": "場所や限度を越えればその先にいる。時が出来事を通り越して今に至れば、出来事は過去に残る。"
         }
       ],
       "examples": [
         {
           "key": "mw/1/adjective/1a/1",
           "fingerprint": "6152977061d24629b067a1723c9dae222506bfffa9f1c369e6b5d1e256171aad",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "今から長い時を隔てた",
           "gloss": "何年も前に",
           "status": "verified"
@@ -844,15 +784,15 @@
         {
           "key": "mw/1/adjective/1b/1",
           "fingerprint": "9bb9168745d45c1ca03762edaf3f2e0a483094a582f7c19c01060ac4b4251ce3",
-          "core": "c2",
-          "interpretation": "今まで続く直近の期間",
+          "core": "c1",
+          "interpretation": "今までに過ぎてきた直近の期間",
           "gloss": "過去の",
           "status": "verified"
         },
         {
           "key": "mw/1/adjective/2/1",
           "fingerprint": "83d5dc26394a57fc4450ecb4c1f918499ab75686722ca6ce9c9ea6f856c771b6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "以前にしてしまった",
           "gloss": "過去の",
           "status": "verified"
@@ -860,7 +800,7 @@
         {
           "key": "mw/1/adjective/3/1",
           "fingerprint": "dc3731d0a9cd481ab80bdffb9e1df675d13fc1c735b47221a89026b5e0aa4462",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "出来事を過去に置く文法形式",
           "gloss": "過去の",
           "status": "verified"
@@ -868,8 +808,8 @@
         {
           "key": "mw/1/adjective/4/1",
           "fingerprint": "ae1e013cd257a3b1def3b02c4c22b7d421ece4ad1ebd6b899ac4e5f43d3a39f0",
-          "core": "c2",
-          "interpretation": "以前に役職に就いていた",
+          "core": "c1",
+          "interpretation": "すでにその任期を過ぎた",
           "gloss": "歴代の",
           "status": "verified"
         },
@@ -916,7 +856,7 @@
         {
           "key": "mw/3/noun/1a/1",
           "fingerprint": "8fe26657fc90488b7344531eb83dc8fa8a479c23a62a2120f3eb125fcb9e211a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "今と対比した以前の時代",
           "gloss": "以前は",
           "status": "verified"
@@ -924,7 +864,7 @@
         {
           "key": "mw/3/noun/1b/1",
           "fingerprint": "048f8b0e9e462826a06f1c51d7ab37df0f0936c4986136e87a5d81e5406b4ddc",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "すでに起きた出来事全体",
           "gloss": "過去",
           "status": "verified"
@@ -932,7 +872,7 @@
         {
           "key": "mw/3/noun/2a/1",
           "fingerprint": "b0ade60fba8861bec56198f30664c1adc317686e29fedb0e0fb55a7c16336b52",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "以前の出来事として語る時制",
           "gloss": "過去形",
           "status": "verified"
@@ -940,7 +880,7 @@
         {
           "key": "mw/3/noun/2b/1",
           "fingerprint": "af3e1408ec206f42e4406e5e9854ab95e3daa2359da5cca5f9f89c02d1dbc0de",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "動詞が過去を示すときの形",
           "gloss": "過去形",
           "status": "verified"
@@ -948,7 +888,7 @@
         {
           "key": "mw/3/noun/3/1",
           "fingerprint": "b19a768ed31f8f3239a207a14bc114f81e1de49d4c51de0b12723a87f43a453e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "以前の用途を含む来歴",
           "gloss": "歴史",
           "status": "verified"
@@ -956,7 +896,7 @@
         {
           "key": "mw/3/noun/3.especially/1",
           "fingerprint": "d06338f317e085a6a6862675553c351de56f12ba4c4c19d508623525d0fb0250",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "明かしたくない以前の出来事",
           "gloss": "訳ありの過去",
           "status": "verified"
@@ -972,7 +912,7 @@
         {
           "key": "extra/over the past ...",
           "fingerprint": "432d6cbf66ee87a02c974aaea89b160f2ec6c13ba7ddaca3fd3356cccc4e5beb",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "今に至る期間全体にわたる",
           "gloss": "この〜の間に",
           "status": "verified"
@@ -1005,14 +945,14 @@
           "key": "extra/run ... past someone",
           "fingerprint": "621bb59b11a3a5f7becfcebbfd833055d0510ac6fe103d5f63c5f3887a50c340",
           "core": "c1",
-          "interpretation": "案を人に聞かせて反応を見る",
+          "interpretation": "案を相手の前に通して反応を見る",
           "gloss": "意見を聞く",
           "status": "verified"
         },
         {
           "key": "extra/put the past behind",
           "fingerprint": "bbee563fbc04836383df4ab26c54fc6d5e1fa14a56f62e79c9100b8b6abe87f9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "過ぎた争いを今に持ち込まない",
           "gloss": "過去を水に流す",
           "status": "verified"

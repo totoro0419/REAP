@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "土手状の高まり",
+          "image": "縁に沿って盛り上がる形",
           "origin": {
             "parts": [
               {
@@ -40,7 +40,7 @@
         },
         {
           "id": "c3",
-          "image": "ひと並びの設備",
+          "image": "同じ物がひと並びになる",
           "origin": {
             "parts": [
               {
@@ -130,7 +130,7 @@
           "key": "mw/2/vt/1b/1",
           "fingerprint": "5bf6346e7b030dd59bce2db572b4e52362b2e33ac066016e56639802d8370c56",
           "core": "c1",
-          "interpretation": "灰などをかぶせ火を長持ちさせる",
+          "interpretation": "灰を盛って火を長持ちさせる",
           "gloss": "火を埋める",
           "status": "verified"
         },
@@ -162,7 +162,7 @@
           "key": "mw/2/vt/3b/1",
           "fingerprint": "972f897b3e8a5d91a47631a3a7cb186b94b8bd903de12d734f49356418188024",
           "core": "c1",
-          "interpretation": "板で跳ね返して中に入れる",
+          "interpretation": "球を縁の板で跳ね返して入れる",
           "gloss": "板に当てて決める",
           "status": "verified"
         },
@@ -322,7 +322,7 @@
           "key": "extra/bank on someone to do",
           "fingerprint": "913ae8bc5ba089d4cea33e6a72e029007e4d3ced06d7e9d86df978d929a34c54",
           "core": "c2",
-          "interpretation": "結果を人に託して期待する",
+          "interpretation": "預けるように人を信頼して託す",
           "gloss": "当てにする",
           "status": "verified"
         },
@@ -355,31 +355,21 @@
       "cores": [
         {
           "id": "c1",
-          "image": "勢いよく進む",
+          "image": "力が緩まない",
           "origin": {
             "parts": [
               {
                 "form": "古英語 fæste",
                 "meaning": "しっかりと・力強く"
-              }
-            ],
-            "meaning": "しっかりと・力強く"
-          },
-          "bridge": "力強い動きから速さへ広がったとされる。"
-        },
-        {
-          "id": "c2",
-          "image": "固く動かない",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "古英語 fæst",
                 "meaning": "固く固定された"
               }
             ],
-            "meaning": "固く固定された"
+            "meaning": "しっかりと・力強く"
           },
-          "bridge": ""
+          "bridge": "留める力が緩まなければ動かず、進む力が緩まなければ勢いよく進む。"
         },
         {
           "id": "c3",
@@ -488,7 +478,7 @@
         {
           "key": "mw/1/adjective/2a/1",
           "fingerprint": "d7dec217cd96a9d60c14cbe032802c4cc8190f524836e081c4d29fbd36ff62f4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "土台にしっかり固定されている",
           "gloss": "ぐらつかない",
           "status": "verified"
@@ -496,7 +486,7 @@
         {
           "key": "mw/1/adjective/2b/1",
           "fingerprint": "1cb7492b9563668f8c726e13ff840e75c6bc9d15a42c09503638aa185bb28b91",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "外から力を受けても開かない",
           "gloss": "固く閉まった",
           "status": "verified"
@@ -504,7 +494,7 @@
         {
           "key": "mw/1/adjective/2c/1",
           "fingerprint": "4ba0a1124548532638a998af6bd25ab56274c9ae88d9ebea736aba954642d072",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "表面に密着して離れない",
           "gloss": "ぴったり付いた",
           "status": "verified"
@@ -512,7 +502,7 @@
         {
           "key": "mw/1/adjective/2d/1",
           "fingerprint": "8170ecb3c70a9cc94873dc5de0a6d9b8d9ee6fc97e1f758c938bc57f3975435b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "はまり込んで動かせない",
           "gloss": "抜けない",
           "status": "verified"
@@ -520,7 +510,7 @@
         {
           "key": "mw/1/adjective/2e/1",
           "fingerprint": "49d42be4577588af6c332e56cb13068c248257d611a0bde71e213a969e70b90b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "動かない状態にしておく",
           "gloss": "固定する",
           "status": "verified"
@@ -528,7 +518,7 @@
         {
           "key": "mw/1/adjective/3/1",
           "fingerprint": "41e861606d26de3aa75e30566c9f5108032f78031832f0501e0bc1866505334a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "結びつきが揺らがない",
           "gloss": "固い友情で結ばれた",
           "status": "verified"
@@ -536,7 +526,7 @@
         {
           "key": "mw/1/adjective/4a/1",
           "fingerprint": "04b81333c0ddeb52c6df0755da0f72b82126d3f04a943509432cf203288ed73c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "動かないよう岸につないだ",
           "gloss": "係留された",
           "status": "verified"
@@ -544,7 +534,7 @@
         {
           "key": "mw/1/adjective/4b/1",
           "fingerprint": "e3b4743d2f6d4ee14015b1a77ca7b9b679516903bdbf9d148a11cdad46cdbbe7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "しっかり握って離さない",
           "gloss": "固い",
           "status": "verified"
@@ -552,7 +542,7 @@
         {
           "key": "mw/1/adjective/5b/1",
           "fingerprint": "03755c5db89f6e8067e5c44dac873d39120212bb8fa4fd89aa956f77e1a73080",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "少しのことでは目が覚めない",
           "gloss": "深い",
           "status": "verified"
@@ -560,7 +550,7 @@
         {
           "key": "mw/1/adjective/6/1",
           "fingerprint": "57986ca7367915f449cfa822b0a393699c7683d8c941c6c3bf3aa92eceb46b12",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "洗っても色が動かず残る",
           "gloss": "色落ちしない",
           "status": "verified"
@@ -569,7 +559,7 @@
           "key": "mw/1/adjective/7a/1",
           "fingerprint": "11bd308fb957f9581359f7fa4a5c97f8f35ecc5f037a0554e550b96eceaa7fdf",
           "core": "c1",
-          "interpretation": "刺激を追い求めて暮らす",
+          "interpretation": "目まぐるしく刺激を追う暮らし",
           "gloss": "派手な",
           "status": "verified"
         },
@@ -577,14 +567,14 @@
           "key": "mw/1/adjective/7b/1",
           "fingerprint": "0203904bc9a2043eb3f67833909a6d5890b5deb45551332078e95873d9956b74",
           "core": "c1",
-          "interpretation": "当時の規範に反すると決めつける語",
+          "interpretation": "奔放な振る舞いを非難した古い言い方",
           "gloss": "ふしだらな",
           "status": "verified"
         },
         {
           "key": "mw/1/adjective/8/1",
           "fingerprint": "4eedf1b4ffb021997e8ebdf813c4f2d5aa3f6881adbce6129d1e4f037c2e4fb5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "日光を浴びても色が変わりにくい",
           "gloss": "日光で色あせない",
           "status": "verified"
@@ -592,7 +582,7 @@
         {
           "key": "mw/2/adverb/1/1",
           "fingerprint": "f816c63f6f4463258134c39777107faa6d789dc7f5509e3b6a0c44eaa239882c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "力を緩めず握り続ける",
           "gloss": "しっかりと",
           "status": "verified"
@@ -600,7 +590,7 @@
         {
           "key": "mw/2/adverb/2/1",
           "fingerprint": "649a21aa77f7e81ab9e3b9037f8b58200e6530cb2d94781e17383115bdf33461",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "眠りが深く揺るがない",
           "gloss": "ぐっすり",
           "status": "verified"
@@ -688,7 +678,7 @@
         {
           "key": "extra/stand fast",
           "fingerprint": "bc791b5f0f92a8f829837c0dab8058836315de1d6a2c174121a6bc913f511822",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "押されても立場を動かさない",
           "gloss": "譲らない",
           "status": "verified"
@@ -696,7 +686,7 @@
         {
           "key": "extra/hard and fast",
           "fingerprint": "7d3b9c071025da1dae6ec542411d49d95b512f54dc029ef3cf5db1af141d37b4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "事情で変わらないほど厳格な",
           "gloss": "絶対的な",
           "status": "verified"
@@ -713,7 +703,7 @@
           "key": "extra/play fast and loose with",
           "fingerprint": "3ac661d4aec85c4aa9ff45dee0d8da0692b21c05f187a1c899a66c1509e4846b",
           "core": "c1",
-          "interpretation": "都合よく扱い一貫性を欠く慣用句",
+          "interpretation": "固くしたり緩めたりと都合よく変える",
           "gloss": "勝手に扱う",
           "status": "verified"
         }

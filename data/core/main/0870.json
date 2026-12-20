@@ -12,87 +12,39 @@
       "cores": [
         {
           "id": "c1",
-          "image": "予想を裏切る仕掛けや技",
+          "image": "ひと手で見せる技",
           "origin": {
             "parts": [
               {
                 "form": "古北フランス語 trique",
                 "meaning": "欺き、計略"
-              }
-            ],
-            "meaning": "相手を欺く仕掛け"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "特有の振る舞い",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "英語 trick",
-                "meaning": "行い、癖"
-              }
-            ],
-            "meaning": "ふと現れるその人らしい動き"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "ひと回りの単位",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 trick",
-                "meaning": "カードの一巡、ひと当番"
-              }
-            ],
-            "meaning": "一巡して区切れるまとまり"
-          },
-          "bridge": "カードの一巡も仕事の交代も一区切り。先後は不明。"
-        },
-        {
-          "id": "c4",
-          "image": "売春の行為やその客",
-          "origin": {
-            "parts": [
+                "meaning": "行い、癖、カードの一巡、ひと当番"
+              },
               {
                 "form": "米俗語 trick",
                 "meaning": "売春の客"
               }
             ],
-            "meaning": "売春に関わる俗称"
+            "meaning": "相手を欺く仕掛け"
           },
-          "bridge": "行為や客を指す俗語。"
+          "bridge": "一手が人の意表を突けば仕掛け、繰り返せば癖になる。札を一回出す一巡や交代までのひと仕事も表す。"
         },
         {
           "id": "c5",
-          "image": "人を軽く品定めする呼び名",
+          "image": "人の見た目を評する古い語",
           "origin": {
             "parts": [
               {
                 "form": "英語 trick",
-                "meaning": "小物、玩具などを指した古い用法もある"
+                "meaning": "小物、玩具などを指した古い用法もある、着飾らせる"
               }
             ],
             "meaning": "人を指す古いくだけた呼び名"
           },
-          "bridge": "人を物のように評する古い表現。由来は不確か。"
-        },
-        {
-          "id": "c6",
-          "image": "身なりが小ぎれいな",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 trick",
-                "meaning": "着飾らせる"
-              }
-            ],
-            "meaning": "装いを整える"
-          },
-          "bridge": "装う古義は欺く語とは別の由来とも。"
+          "bridge": "人の見た目を軽く評する呼び方と、身なりが整っているという形容詞。両者の由来が同じかは不明。"
         }
       ],
       "examples": [
@@ -123,8 +75,8 @@
         {
           "key": "mw/1/noun/1d/1",
           "fingerprint": "247c6b7b71194817fd62e909e7884879624abec241b9fe63a33ec840289d2b1e",
-          "core": "c2",
-          "interpretation": "うかつにやってしまった行動",
+          "core": "c1",
+          "interpretation": "思わずやってしまったまずい一手",
           "gloss": "ばかなまね",
           "status": "verified"
         },
@@ -163,15 +115,15 @@
         {
           "key": "mw/1/noun/3b/1",
           "fingerprint": "3882aec6bc83817bccb5a6c87a2ce83d506d360dd08b8393783145100ca8bce8",
-          "core": "c2",
-          "interpretation": "考えるたびに出る独特の動作",
+          "core": "c1",
+          "interpretation": "何度も繰り返すその人の仕草",
           "gloss": "癖",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/3c/1",
           "fingerprint": "eeab19e87206769836e6f0cae32a2acaed160b82a82702d08c7eeb56c9eccea3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "本人を見分けられる声の癖",
           "gloss": "独特の調子",
           "status": "verified"
@@ -179,7 +131,7 @@
         {
           "key": "mw/1/noun/4/1",
           "fingerprint": "0e53dfbca3970f2a85870df46e19381b9d4e80c13d9c60dba52ad6731820c5a1",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "一巡で全員が出した札のまとまり",
           "gloss": "一巡の札",
           "status": "verified"
@@ -187,23 +139,23 @@
         {
           "key": "mw/1/noun/5a/1",
           "fingerprint": "efde48213646cb65d0f55c26dede018851d28d862d543300a3a7eba5cf21411e",
-          "core": "c4",
-          "interpretation": "性的な行為で金を得る",
+          "core": "c1",
+          "interpretation": "金銭を伴う一件の性行為を指す俗語",
           "gloss": "売春をする",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/5a.also/1",
           "fingerprint": "7ee59be079e3c451e3dbd626c20fcc4bf413d637c0d97964d6f00769009b20a0",
-          "core": "c4",
-          "interpretation": "性的な行為に金を払う人",
+          "core": "c1",
+          "interpretation": "その一件に対して金を払う人",
           "gloss": "売春の客",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/5b/1",
           "fingerprint": "67736af8c7070d33d985f62d7384072dd754ad58068cfb288da18d2f11a53c15",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "交代までのひと続きの勤務",
           "gloss": "一勤務",
           "status": "verified"
@@ -211,7 +163,7 @@
         {
           "key": "mw/1/noun/5c/1",
           "fingerprint": "7d721c2db9c7f4dc806c25dd6f7fbaae6eeb53f0f4e07f0da7289cc2ddc65bc1",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "一度の乗車で受け持つ仕事",
           "gloss": "乗務",
           "status": "verified"
@@ -219,7 +171,7 @@
         {
           "key": "mw/1/noun/5d/1",
           "fingerprint": "b6c72bb957156c2236c493219be1c2226402c1ce848ef359f175aff2133ef7f5",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "自分に回ってきた操舵の時間",
           "gloss": "当番",
           "status": "verified"
@@ -259,7 +211,7 @@
         {
           "key": "mw/3/adjective/2a/1",
           "fingerprint": "3a67110c1a9d7b61bccef3687236154773029898d688bf4e72c72e2176c38700",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "ときどき動かなくなる癖がある",
           "gloss": "時々不調になる",
           "status": "verified"
@@ -267,7 +219,7 @@
         {
           "key": "mw/3/adjective/2b/1",
           "fingerprint": "17fb6580569494732763f0be2367d8a76f700d891c1f25c752bccc854be989d2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "突然力が抜ける癖がある",
           "gloss": "時々がくっとなる",
           "status": "verified"
@@ -275,7 +227,7 @@
         {
           "key": "mw/3/adjective/3/1",
           "fingerprint": "9d1806888f327692869e0ee9482b6ff90fcc12b9fb1829697e1ff1932f3db369",
-          "core": "c6",
+          "core": "c5",
           "interpretation": "服装の整い方をほめる古い用法",
           "gloss": "こざっぱりした",
           "status": "verified"
@@ -284,7 +236,7 @@
           "key": "extra/trick someone out of",
           "fingerprint": "3feb43b58490c0c47461828c3796116c8c83dc85694afb5d412def77c68a1939",
           "core": "c1",
-          "interpretation": "out ofで手元から奪い去る",
+          "interpretation": "だまして相手の手元から奪う",
           "gloss": "だまして奪う",
           "status": "verified"
         },

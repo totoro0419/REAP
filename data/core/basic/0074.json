@@ -12,45 +12,17 @@
       "cores": [
         {
           "id": "c1",
-          "image": "自分から相手へ渡す",
+          "image": "自分の側から差し出す",
           "origin": {
             "parts": [
               {
                 "form": "古英語 giefan",
-                "meaning": "授ける、手渡す"
+                "meaning": "授ける、手渡す、与える、譲る"
               }
             ],
             "meaning": "与える、委ねる"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "外に出して生じさせる",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 giefan",
-                "meaning": "与える"
-              }
-            ],
-            "meaning": "与える"
-          },
-          "bridge": "受け手よりも、出てくる動きや結果に焦点を当てる。"
-        },
-        {
-          "id": "c3",
-          "image": "押されて譲る",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 giefan",
-                "meaning": "与える、譲る"
-              }
-            ],
-            "meaning": "譲り渡す"
-          },
-          "bridge": "相手に一歩譲るように、力に押されて物がたわむ。"
+          "bridge": "物と同じように力や動作も外へ出せる。押されて自分の場所を譲れば、物ならたわみ、人なら譲歩になる。"
         }
       ],
       "examples": [
@@ -137,15 +109,15 @@
         {
           "key": "mw/1/vt/5a/1",
           "fingerprint": "7d56e5b6db48591bd951739fd34e46eb8c5a4d1444e76f442fab9c9c7fe7cf89",
-          "core": "c2",
-          "interpretation": "人前で演技を披露する",
+          "core": "c1",
+          "interpretation": "観客に演技を届ける",
           "gloss": "公演する",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/5b/1",
           "fingerprint": "277dcdefc311c5c8081a6d9bbe00a17e8258f97ef6b280cd7f7d6e924f08d2ca",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "うなずきを合図として送る",
           "gloss": "軽くうなずく",
           "status": "verified"
@@ -201,7 +173,7 @@
         {
           "key": "mw/1/vt/9a/1",
           "fingerprint": "a7237f330be874a2b0fd6b433c517b80782703874f50b33e2ffa7dbc6c9d2b0d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "操作から一つの数値が出る",
           "gloss": "答えが～になる",
           "status": "verified"
@@ -209,8 +181,8 @@
         {
           "key": "mw/1/vt/9b/1",
           "fingerprint": "7073d886fc313fbd63cc7494412a3059411b80639840f9a391f32dc7c4cb9a09",
-          "core": "c2",
-          "interpretation": "木が実を生み出す",
+          "core": "c1",
+          "interpretation": "木が育てた実を外に送り出す",
           "gloss": "実をつける",
           "status": "verified"
         },
@@ -233,7 +205,7 @@
         {
           "key": "mw/1/vt/11a/1",
           "fingerprint": "8532f8e53fc2e82d7080dd5d79aeaff2360c93ad2482e6a5674d1d2f7f3b382e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "対象に一度力を及ぼす",
           "gloss": "軽く引く",
           "status": "verified"
@@ -241,8 +213,8 @@
         {
           "key": "mw/1/vt/11b/1",
           "fingerprint": "0ab887ad395d12fc1d14f69af4475d7fb9f7e06dafdfe6528b7de982ec68fef9",
-          "core": "c2",
-          "interpretation": "短い身ぶりを一度する",
+          "core": "c1",
+          "interpretation": "肩の動きで反応を表に出す",
           "gloss": "肩をすくめる",
           "status": "verified"
         },
@@ -305,7 +277,7 @@
         {
           "key": "mw/1/vt/14a/1",
           "fingerprint": "611b8c0fd4beb46895b1796ffba89eaae08f353daf95a8b45758e379eea0fc37",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "原因が人の体に不調を生む",
           "gloss": "頭痛を起こさせる",
           "status": "verified"
@@ -353,15 +325,15 @@
         {
           "key": "mw/1/vi/2a/1",
           "fingerprint": "cb4e80708f19501cfc299a5e950e52e337cd3c5be849969067f314d4d23579f3",
-          "core": "c3",
-          "interpretation": "重みに押されて形を変える",
+          "core": "c1",
+          "interpretation": "重みに場所を譲るように曲がる",
           "gloss": "しなる",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/2b/1",
           "fingerprint": "07cfb77dd4a40ff3e9cff73d6fd45beca08eeefefa9e2d10dfc00e20d1dfb8ac",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "重さに抵抗しきれず崩れる",
           "gloss": "抜ける",
           "status": "verified"
@@ -369,7 +341,7 @@
         {
           "key": "mw/1/vi/2c/1",
           "fingerprint": "096060418febc5427e3e3962fa3f481edc6c08b299c66ed343cce3ae09102837",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "相手に合わせ主張の一部を引く",
           "gloss": "譲歩する",
           "status": "verified"
@@ -377,8 +349,8 @@
         {
           "key": "mw/1/vi/3/1",
           "fingerprint": "fadec6cee1746a166d659cb87164363004b715ce9a2df1d899c28b3434dcce5d",
-          "core": "c2",
-          "interpretation": "開口部の先に空間が広がる",
+          "core": "c1",
+          "interpretation": "開口部が先の空間へ道を開く",
           "gloss": "～に通じる",
           "status": "verified"
         },
@@ -393,15 +365,15 @@
         {
           "key": "mw/1/vi/5/1",
           "fingerprint": "d5f8d83cd159b681b1350b6994b5faa0db90bfcf12fd8dc359bce4ae22ff92fd",
-          "core": "c2",
-          "interpretation": "普段と違う様子に理由をたずねる",
+          "core": "c1",
+          "interpretation": "何が起きているか尋ねる決まり文句",
           "gloss": "どうしたの",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/1/1",
           "fingerprint": "ad62188556ae0f485f93672e929651db19a52571ff9306be7ff6bb5c0e55cbd5",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "立場を変えられる余地",
           "gloss": "譲歩の余地",
           "status": "verified"
@@ -409,7 +381,7 @@
         {
           "key": "mw/2/noun/2/1",
           "fingerprint": "1bebf2efd95977b4e39c9eb1c53b5561548a716fc6c1b1bb291d21f414ce54ab",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "押し広げると伸びる性質",
           "gloss": "伸縮性",
           "status": "verified"
@@ -418,14 +390,14 @@
           "key": "extra/give A to B",
           "fingerprint": "ecd7f0391aec56c4d3de7884b680c349a2947f4f4539611d3cac5f5ac4cb473f",
           "core": "c1",
-          "interpretation": "toの後に受け手を置く",
+          "interpretation": "手元を離れた物がtoの先へ",
           "gloss": "譲る",
           "status": "verified"
         },
         {
           "key": "extra/give up on",
           "fingerprint": "b691803b70e6a5209256b0df19c230cc3f942aaf36d90f99bc417860c75b9a83",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "困難に押されて努力を手放す",
           "gloss": "見限る",
           "status": "verified"
@@ -433,7 +405,7 @@
         {
           "key": "extra/give in to",
           "fingerprint": "bfd1257c039053a48a017cd886ed00c8040604472e715b87190396f9abeaf78c",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "抵抗をやめて相手に譲る",
           "gloss": "屈する",
           "status": "verified"
@@ -449,7 +421,7 @@
         {
           "key": "extra/give away 秘密",
           "fingerprint": "8b47dd5606cba272733d9c3cecc0985bfc0812bfc3a3504d24e724ac6071fedf",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "隠したい情報が外に漏れる",
           "gloss": "ばらす",
           "status": "verified"
@@ -457,7 +429,7 @@
         {
           "key": "extra/give off",
           "fingerprint": "3a68d0ebb43d1754efd2ec071fdb8f905354bed0a8d0289d5f803b0aa41d9020",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "内側からにおいなどを放つ",
           "gloss": "発する",
           "status": "verified"
@@ -473,7 +445,7 @@
         {
           "key": "extra/give out 尽きる",
           "fingerprint": "b9311dbb14ef5949de1aeda4951d3ad29fe55b22c0e39f59cec6905d2a92274d",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "耐える力が尽きて機能を失う",
           "gloss": "力が尽きる",
           "status": "verified"
@@ -489,7 +461,7 @@
         {
           "key": "extra/give rise to",
           "fingerprint": "6486a4785cf58fbdf1692c7bfa413d2c625074cebacfae86b6a0a7aece2922db",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "新しい状況が生まれるきっかけになる",
           "gloss": "引き起こす",
           "status": "verified"
@@ -497,7 +469,7 @@
         {
           "key": "extra/give way to",
           "fingerprint": "c1508d17a16b18004ba7f1a940d4f4d3eda66329c4b380ffe5ca99fdf5afba9d",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "前の景色が次の景色に場所を譲る",
           "gloss": "～に変わる",
           "status": "verified"
@@ -505,7 +477,7 @@
         {
           "key": "extra/give birth to",
           "fingerprint": "26363a9e50a430b8954ea670fffb448f220e1608e17b8bb8da66c7937385ece9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "新しい命を世に送り出す",
           "gloss": "産む",
           "status": "verified"
@@ -521,8 +493,8 @@
         {
           "key": "extra/give it a try",
           "fingerprint": "def584a3102dc30f59ee2c8a80701f645a36c73a50b98c5f884426d5bdd88c4e",
-          "core": "c2",
-          "interpretation": "一度の試みに移す",
+          "core": "c1",
+          "interpretation": "試しに一度力を注いでみる",
           "gloss": "やってみる",
           "status": "verified"
         },
@@ -547,13 +519,13 @@
           "status": "verified",
           "core": "c1",
           "gloss": "渡す",
-          "interpretation": "物を受け取る相手を示す",
+          "interpretation": "自分の手元から受け手へ移す",
           "fingerprint": "e7856d2fc67c7a7806edb84e88637cf4c3803d1c8f10ec123216f7709e986e7f"
         },
         {
           "key": "extra/give A up",
           "status": "verified",
-          "core": "c3",
+          "core": "c1",
           "gloss": "諦める",
           "interpretation": "困難に押されて目標を手放す",
           "fingerprint": "2303693100fd8b12f204e32af35fbe0de097c0bac098adca092acb4709d0a9ad"
@@ -561,7 +533,7 @@
         {
           "key": "extra/give up doing",
           "status": "verified",
-          "core": "c3",
+          "core": "c1",
           "gloss": "諦める",
           "interpretation": "続けてきた努力を打ち切る",
           "fingerprint": "90ef421af536a6ae41ea83901ac419bbf5cc09f28163d325814b66cecc299642"

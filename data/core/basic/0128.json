@@ -276,31 +276,17 @@
       "cores": [
         {
           "id": "c1",
-          "image": "時間をさかのぼる",
+          "image": "今までに時を重ねた",
           "origin": {
             "parts": [
               {
                 "form": "古英語 eald",
-                "meaning": "古い、年を取った"
+                "meaning": "古い、年を取った、長く続く"
               }
             ],
             "meaning": "古くからある、年を重ねた"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "親しみを添える",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 eald",
-                "meaning": "長く続く"
-              }
-            ],
-            "meaning": "長い付き合いのある"
-          },
-          "bridge": "長年なじんだ感じから、親しみや軽い評価を添える使い方へ。"
+          "bridge": "どれだけ時を重ねたかが年齢。長い付き合いを思わせて、親しみや気軽さを添えることもある。"
         }
       ],
       "examples": [
@@ -435,15 +421,15 @@
         {
           "key": "mw/1/adjective/9b/1",
           "fingerprint": "e4cf8e1e1700d4c7946e8fcba907e030a79b63e4ed0bc10e73f53c874a0c841c",
-          "core": "c2",
-          "interpretation": "形容詞に感情を乗せて強める",
+          "core": "c1",
+          "interpretation": "なじみのある口調で程度を強める",
           "gloss": "実に",
           "status": "verified"
         },
         {
           "key": "mw/1/adjective/9c/1",
           "fingerprint": "e312a00759e1540a66a3ce1eed3fbf5a2feff0efbb50ef63aa241d38c9722e66",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "軽い悪口に愛着をにじませる",
           "gloss": "かわいい",
           "status": "verified"
@@ -507,8 +493,8 @@
         {
           "key": "extra/any old",
           "fingerprint": "1729d3293141e03024cd4e43c9352b1098e8f6d780064390fd91e13a7adeb6f3",
-          "core": "c2",
-          "interpretation": "どれでも大差ないと軽く扱う",
+          "core": "c1",
+          "interpretation": "見慣れたもののように軽く扱う",
           "gloss": "そこらの",
           "status": "verified"
         },

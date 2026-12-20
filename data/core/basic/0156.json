@@ -13,31 +13,17 @@
       "cores": [
         {
           "id": "c1",
-          "image": "妨げずに通す",
+          "image": "止めずにそのままさせる",
           "origin": {
             "parts": [
               {
                 "form": "古英語 lætan",
-                "meaning": "許す、手放す"
+                "meaning": "許す、手放す、貸し出す"
               }
             ],
             "meaning": "許す、任せる"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "人に使わせる",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 lætan",
-                "meaning": "貸し出す"
-              }
-            ],
-            "meaning": "賃料を取って貸す"
-          },
-          "bridge": ""
+          "bridge": "人の行動を許すほか、家なら人に使わせ、仕事なら相手に任せる。"
         },
         {
           "id": "c3",
@@ -55,7 +41,7 @@
         },
         {
           "id": "c4",
-          "image": "小さな仲間を作る",
+          "image": "小さなものを表す語尾",
           "origin": {
             "parts": [
               {
@@ -73,7 +59,7 @@
           "key": "mw/1/vt/1/1",
           "fingerprint": "9a728ff152bcadd3bd60cb9c0dffb13c0898ab59afa4bc2a291ac59315e7eb92",
           "core": "c1",
-          "interpretation": "自分が知ることのできる状態にしてもらう",
+          "interpretation": "情報が自分に届くようにしてもらう",
           "gloss": "知らせる",
           "status": "verified"
         },
@@ -120,7 +106,7 @@
         {
           "key": "mw/1/vt/5a/1",
           "fingerprint": "490a5176051ae5765e0acdb15e9a7474a392814b24e4669890829c05570fd914",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "対価を受けて住む権利を渡す",
           "gloss": "賃貸する",
           "status": "verified"
@@ -128,7 +114,7 @@
         {
           "key": "mw/1/vt/5b/1",
           "fingerprint": "265e6e7cb0bbbe6969f5cf2c1c3daf14f394c7a05f04951ccddc208178042618",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "仕事を引き受ける権利を与える",
           "gloss": "発注する",
           "status": "verified"
@@ -144,15 +130,15 @@
         {
           "key": "mw/1/vi/1/1",
           "fingerprint": "76c82b21cd2cecfe97911d98930c03dba75f05ed58d60926cfa1ab8e788f5ac9",
-          "core": "c2",
-          "interpretation": "貸し出しが成立する",
+          "core": "c1",
+          "interpretation": "人に使わせる契約がまとまる",
           "gloss": "借り手がつく",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/2/1",
           "fingerprint": "9215d639b5fb80f17334818315545c4b4c8358691460c0accf01e3b0b213a6a2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "仕事の引き受け手が決まる",
           "gloss": "落札される",
           "status": "verified"
@@ -241,7 +227,7 @@
           "key": "extra/let down",
           "fingerprint": "83db11d71e9d3c1e57d6de0b890c2a6e06f39cff174533762705dd1566d5b4a6",
           "core": "c1",
-          "interpretation": "期待に応えず相手を失望させる",
+          "interpretation": "支えを緩めて相手を落胆させる",
           "gloss": "がっかりさせる",
           "status": "verified"
         },
@@ -297,14 +283,14 @@
           "key": "extra/let ... be",
           "fingerprint": "081ae9017ff5573eca751695b3bf21f8d2c6ce4f7cc610c70280e67e933aeda5",
           "core": "c1",
-          "interpretation": "議論の前提として値を置く",
+          "interpretation": "ある値を前提として認めて進む",
           "gloss": "～とする",
           "status": "verified"
         },
         {
           "key": "extra/to let",
           "fingerprint": "6b57ba07e2d1ab6ded02e4f086e2947f861a69b435694cf6361fe05f92d5a0c1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "使う人を募っている",
           "gloss": "借り手募集中の",
           "status": "verified"

@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "表面に触れる",
+          "image": "軽く触れて接点を持つ",
           "origin": {
             "parts": [
               {
@@ -22,35 +22,7 @@
             ],
             "meaning": "触れる・打つ・言及する"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "わずかな加わり",
-          "origin": {
-            "parts": [
-              {
-                "form": "古フランス語 tochier",
-                "meaning": "触れる・打つ・言及する"
-              }
-            ],
-            "meaning": "触れる・打つ・言及する"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "人に金を求める",
-          "origin": {
-            "parts": [
-              {
-                "form": "古フランス語 tochier",
-                "meaning": "触れる・打つ・言及する"
-              }
-            ],
-            "meaning": "触れる・打つ・言及する"
-          },
-          "bridge": ""
+          "bridge": "一触れの軽さからわずかな量を、人との接触から連絡や働きかけを捉える。"
         }
       ],
       "examples": [
@@ -82,7 +54,7 @@
           "key": "mw/1/vt/2b/1",
           "fingerprint": "8f4732ac7a18bd5b8eb15e04ed79a04cfc3e4f2dcc8da8e8bb474ff93a7f3408",
           "core": "c1",
-          "interpretation": "食べ物に手をつけず残す",
+          "interpretation": "食べ物に触れることすらしない",
           "gloss": "手をつける",
           "status": "verified"
         },
@@ -193,7 +165,7 @@
         {
           "key": "mw/1/vt/10a.also/1",
           "fingerprint": "fbc67629f6b78dbe3735362362a6a67028b57d23fd7f914d11fa78f0b075bf75",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "わずかに色の違いが現れる",
           "gloss": "ちらほら見える",
           "status": "verified"
@@ -201,7 +173,7 @@
         {
           "key": "mw/1/vt/10b/1",
           "fingerprint": "2f690a5f9bb1897162e722478cf25c2af9927299e2885d3a96b956f55a605c52",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "表面が少しだけ害を受ける",
           "gloss": "傷める",
           "status": "verified"
@@ -209,7 +181,7 @@
         {
           "key": "mw/1/vt/10c/1",
           "fingerprint": "f25fa6fd3c6fe34cae51d288f5d26a7a3ad01ecb93d8e45ddd71eb27e716b2b8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "表情に気持ちがわずかに出る",
           "gloss": "よぎる",
           "status": "verified"
@@ -218,14 +190,14 @@
           "key": "mw/1/vt/10d/1",
           "fingerprint": "5d332518eb7bbd6423ca48ffabbd650e60aff5c90d66d6553b4d7bd0811f2e40",
           "core": "c1",
-          "interpretation": "相手投手の球を打って安打を奪う",
+          "interpretation": "球にバットを当てて安打にする",
           "gloss": "安打を浴びせる",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/11/1",
           "fingerprint": "2c3c6a59ef5f829135924daa52f5d93b557f67ced82ee557b427ea072416e45c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "筆先を軽く当てて描き加える",
           "gloss": "描き入れる",
           "status": "verified"
@@ -233,8 +205,8 @@
         {
           "key": "mw/1/vt/12/1",
           "fingerprint": "318c812bd6c1c305115d7497d84345c9be237eff89c5fb56d4b1e44d479770dc",
-          "core": "c3",
-          "interpretation": "人に頼んで金を引き出す",
+          "core": "c1",
+          "interpretation": "相手に金を頼みに近づく口語表現",
           "gloss": "借りる",
           "status": "verified"
         },
@@ -337,8 +309,8 @@
         {
           "key": "mw/2/noun/5a/1",
           "fingerprint": "c3fa01da2c67ddf7089bcd64b2007de2f6063887d482d2ebcbeceef56198b024",
-          "core": "c2",
-          "interpretation": "少しの工夫で印象をよくする",
+          "core": "c1",
+          "interpretation": "ひと手間だけ加えて印象を変える",
           "gloss": "気の利いた工夫",
           "status": "verified"
         },
@@ -353,7 +325,7 @@
         {
           "key": "mw/2/noun/5c/1",
           "fingerprint": "b369d22b6d3fcde1e1de59e363079473284664227acf174b9a271b81c463905f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "全体に少しだけ特色を加える",
           "gloss": "ほんのりした",
           "status": "verified"
@@ -369,15 +341,15 @@
         {
           "key": "mw/2/noun/7a/1",
           "fingerprint": "e67bbbab2777f3e7b9f3d6e2e91417c0560fafe07c07807bd941284ebd208e83",
-          "core": "c2",
-          "interpretation": "症状が軽く現れる",
+          "core": "c1",
+          "interpretation": "病気が軽くかすめた程度",
           "gloss": "軽い症状",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/7b/1",
           "fingerprint": "04e79c8cf046e0c640823f5f7df4a5bc07e9b1b2d54cb61255f63a6b70b72ed1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "量にほんの少し上乗せする",
           "gloss": "もう少し",
           "status": "verified"
@@ -385,7 +357,7 @@
         {
           "key": "mw/2/noun/7c/1",
           "fingerprint": "e118291fa0ff138926e001e2a4b7ae938b6e9eb20be4e6c0a4a09aeabfe7620f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一瞬だけ感情が心をかすめる",
           "gloss": "かすかな",
           "status": "verified"
@@ -393,7 +365,7 @@
         {
           "key": "mw/2/noun/7d/1",
           "fingerprint": "10ae04a05953625d677167d2c97b196c71033281d7bd972284eb52438eb5f50c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "わずかな差で相手を上回る",
           "gloss": "僅差",
           "status": "verified"
@@ -425,7 +397,7 @@
         {
           "key": "mw/2/noun/9b/1",
           "fingerprint": "922fbe6e9cf2f8baccdc5679fe7a8b91f3d437a8c25f508477adc741b71c7382",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一部に軽い異常があるとする古い表現",
           "gloss": "不具合",
           "status": "verified"
@@ -473,15 +445,15 @@
         {
           "key": "mw/2/noun/15/1",
           "fingerprint": "a3e8d2186f3647262ffc187a5b43cb5af58039ac7467a8edfbff69237a314461",
-          "core": "c3",
-          "interpretation": "相手から金を引き出そうとすること",
+          "core": "c1",
+          "interpretation": "相手に金を頼みに行くこと",
           "gloss": "無心",
           "status": "verified"
         },
         {
           "key": "mw/2/phrase/—/1",
           "fingerprint": "e25e31f31a1fa4055c1d61877c1cf3ad95c5ad63c3c1edfe107ebe6b3a3fdefc",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "程度が少しだけ上回る",
           "gloss": "少し",
           "status": "verified"
@@ -521,7 +493,7 @@
         {
           "key": "extra/touch up",
           "fingerprint": "48fd3821b760b42c1f21d53079b6f11657649b899034ca7387fe18fbd3ae5a8a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "部分的に手を入れ仕上げを直す",
           "gloss": "塗り直す",
           "status": "verified"
@@ -538,7 +510,7 @@
           "key": "extra/touch base with",
           "fingerprint": "4f4653996aa7550371b3670915f2aea82cbcb92fde9e4f5510bba5d2ee691f2b",
           "core": "c1",
-          "interpretation": "短く連絡し認識を合わせる",
+          "interpretation": "一度接点を持って確認し合う",
           "gloss": "打ち合わせる",
           "status": "verified"
         },

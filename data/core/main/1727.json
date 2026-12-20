@@ -347,31 +347,21 @@
       "cores": [
         {
           "id": "c1",
-          "image": "ちょうどよく整える",
+          "image": "余分を抑えて整える",
           "origin": {
             "parts": [
               {
                 "form": "古英語 trymman",
                 "meaning": "強くする、整える"
-              }
-            ],
-            "meaning": "しっかりした状態にする"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "相手を打ち負かす",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "英語 trim",
                 "meaning": "整える"
               }
             ],
-            "meaning": "整える、仕込む"
+            "meaning": "しっかりした状態にする"
           },
-          "bridge": "人を殴る、勝負で負かす口語的な用法。"
+          "bridge": "余分を切ったり、飾りを添えて仕上げたりする。口語では人をこらしめる、試合で相手を負かす意味もある。"
         }
       ],
       "examples": [
@@ -410,7 +400,7 @@
         {
           "key": "mw/1/vt/3a/1",
           "fingerprint": "c31e5bf55e7e88f627fe72fa886841153585b112cfff0aed24951ac97b6a2f66",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "力で相手をこらしめる",
           "gloss": "殴る",
           "status": "verified"
@@ -418,8 +408,8 @@
         {
           "key": "mw/1/vt/3b/1",
           "fingerprint": "f55056a361df1516f1d13df2db82918409a639be506b515ffdb7e9724202f5c4",
-          "core": "c2",
-          "interpretation": "試合で相手を下す",
+          "core": "c1",
+          "interpretation": "勝負で相手の勢いを抑え込む",
           "gloss": "勝つ",
           "status": "verified"
         },

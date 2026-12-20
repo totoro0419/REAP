@@ -12,73 +12,17 @@
       "cores": [
         {
           "id": "c1",
-          "image": "物に触れ動かす手",
+          "image": "物を扱う人の手",
           "origin": {
             "parts": [
               {
                 "form": "古英語 hand",
-                "meaning": "人の手"
+                "meaning": "人の手、所有・支配、側・方向"
               }
             ],
             "meaning": "人の手"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "手元に握る力",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 hand",
-                "meaning": "所有・支配"
-              }
-            ],
-            "meaning": "所有・支配"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "左右の一方",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 hand",
-                "meaning": "側・方向"
-              }
-            ],
-            "meaning": "側・方向"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c4",
-          "image": "手を働かせる人",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 hand",
-                "meaning": "人の手"
-              }
-            ],
-            "meaning": "人の手"
-          },
-          "bridge": "働く手に注目して、人やその腕前を指す。"
-        },
-        {
-          "id": "c5",
-          "image": "次の手に渡す",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 hand",
-                "meaning": "人の手"
-              }
-            ],
-            "meaning": "人の手"
-          },
-          "bridge": "手から手へ移す動作が動詞に。"
+          "bridge": "手に持てば支配でき、手を動かせば仕事ができる。左右の手で二つの側を分けても考えられる。"
         }
       ],
       "examples": [
@@ -117,7 +61,7 @@
         {
           "key": "mw/1/noun/2a/1",
           "fingerprint": "70d031be4a23370290524351150acec26abb765ca00fb2a13eb86c1b0e09e906",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "持つ人の手から別の手へ移る",
           "gloss": "持ち主が替わる",
           "status": "verified"
@@ -125,7 +69,7 @@
         {
           "key": "mw/1/noun/2b/1",
           "fingerprint": "bb4d39dbdfdf5cfbbf7ac3fea2273fd79b546bc0eb942e310cc5e4cc3eeaeeae",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "判断を握っている人に委ねられる",
           "gloss": "〜次第だ",
           "status": "verified"
@@ -133,7 +77,7 @@
         {
           "key": "mw/1/noun/3a/1",
           "fingerprint": "69c5280ad4c93de85505091395a36e04b6e077aa92b747786bfae01ba2f54400",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "左右に分けて二つの面を見る",
           "gloss": "一方では・他方では",
           "status": "verified"
@@ -141,7 +85,7 @@
         {
           "key": "mw/1/noun/3b/1",
           "fingerprint": "959c104731fcc3606c2606c6b13748f562d5283662580cc997ec38f238588d9e",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "体の左右それぞれの方向",
           "gloss": "両側",
           "status": "verified"
@@ -149,7 +93,7 @@
         {
           "key": "mw/1/noun/4a/1",
           "fingerprint": "39ed59ed8f836d9a2bf7463559248400a41e8c105c6dfce83f66f3347b57b28a",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "作業にもう一人の手を貸す",
           "gloss": "手伝う",
           "status": "verified"
@@ -157,7 +101,7 @@
         {
           "key": "mw/1/noun/4b/1",
           "fingerprint": "5a62d926f0aa4f5c32c725ec7a98f6811976cc24c3033f9246ab99ff3dc19720",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "選ぶ作業に手を加える",
           "gloss": "関与",
           "status": "verified"
@@ -173,7 +117,7 @@
         {
           "key": "mw/1/noun/5a/1",
           "fingerprint": "aea7b29a09d0629af98334c24e09de3dd2e6d24ea454d689b47bc8555aa95180",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "自分の腕が通用するか試す",
           "gloss": "挑戦する",
           "status": "verified"
@@ -181,7 +125,7 @@
         {
           "key": "mw/1/noun/5b/1",
           "fingerprint": "bf9cc5a5b2a0e9eca5f33c72d527edbb80d662720ec500625d5b410621811bfe",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "結果を生む一因として働く",
           "gloss": "一役買う",
           "status": "verified"
@@ -190,14 +134,14 @@
           "key": "mw/1/noun/6/1",
           "fingerprint": "c144deb6c3951bf1ec9fc0b98c061ca0c528e4d1d7beb799ba53482831a09550",
           "core": "c1",
-          "interpretation": "結婚の申し込みで求めるもの",
+          "interpretation": "手を取ることで結婚の承諾を表す",
           "gloss": "結婚の承諾",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/7a(1)/1",
           "fingerprint": "7d09ee711010c2ead482e3ba77fd3151283e39049148fca6d6a0c94e2caaabce",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "自分の手元に持つ札",
           "gloss": "手札",
           "status": "verified"
@@ -205,7 +149,7 @@
         {
           "key": "mw/1/noun/7a(2)/1",
           "fingerprint": "38e64e941c7e2e94920ba033a6c65b75d2af4e1e1c539dc85ec6885d50b92449",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一組の手札を受け持つ人",
           "gloss": "参加者",
           "status": "verified"
@@ -213,7 +157,7 @@
         {
           "key": "mw/1/noun/7b/1",
           "fingerprint": "0020bb0c1a9030fd1020630e15db083d85cd10510721bc3c5941ce8ece77a754",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "札を配ってから勝負がつくまで",
           "gloss": "一勝負",
           "status": "verified"
@@ -221,15 +165,15 @@
         {
           "key": "mw/1/noun/7c/1",
           "fingerprint": "bf1b131d12b7806a36ebdb3d51d3d82b711fa427cbbeab48735acc28f062edab",
-          "core": "c2",
-          "interpretation": "交渉で使える手段や力",
+          "core": "c1",
+          "interpretation": "手札のように使える交渉の材料",
           "gloss": "立場",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/8a(1)/1",
           "fingerprint": "9ce787ee40d2a03bef99c53005090d425ad338b8dfee4d6acc81be4c3aff9aa1",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "作業を担う人を手で数える",
           "gloss": "働き手",
           "status": "verified"
@@ -237,7 +181,7 @@
         {
           "key": "mw/1/noun/8a(2)/1",
           "fingerprint": "59a5ad8b3884ec64e9d1f4b730844690abd759c573a2ec8f957eaf90ea9458ca",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "工場で手を動かす人々",
           "gloss": "工員",
           "status": "verified"
@@ -245,7 +189,7 @@
         {
           "key": "mw/1/noun/8b/1",
           "fingerprint": "27323752ec59e4cdb083a1451ebc0e0c8b75aa954c4b029d359c42d99c518558",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "船の作業を担う人の総称",
           "gloss": "乗組員",
           "status": "verified"
@@ -253,7 +197,7 @@
         {
           "key": "mw/1/noun/8c/1",
           "fingerprint": "d59a27196a09d68547a5248c9f631c17df3af2b05f5454c9ce48afe374b8aa84",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "作品を描いた手の持ち主",
           "gloss": "作者",
           "status": "verified"
@@ -261,7 +205,7 @@
         {
           "key": "mw/1/noun/8d/1",
           "fingerprint": "861dc50ed2fcbf0603f461f13e6f72a0cd6706de6a8df0861c9dc8bce53a3a64",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "手仕事を巧みにこなせる人",
           "gloss": "上手な人",
           "status": "verified"
@@ -269,15 +213,15 @@
         {
           "key": "mw/1/noun/8e/1",
           "fingerprint": "717f93f6b16ca1d06c7a0f2a9243f63d504026134158d147c960c5f8e720e7e5",
-          "core": "c4",
-          "interpretation": "長く携わって事情に通じた人",
+          "core": "c1",
+          "interpretation": "長く手がけて事情に通じた人",
           "gloss": "ベテラン",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/9a/1",
           "fingerprint": "85b118e88916495b91b8952523d76f846d4e19c62edc93967b20d303ca2d6a80",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "仕事の跡に現れる作り手の技",
           "gloss": "腕前",
           "status": "verified"
@@ -285,7 +229,7 @@
         {
           "key": "mw/1/noun/9b/1",
           "fingerprint": "2805a72f58da09a8cd407b2982614ea8113c261bd649380d498043667e0b399f",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "痕跡から分かる人の関与",
           "gloss": "仕業",
           "status": "verified"
@@ -333,7 +277,7 @@
         {
           "key": "mw/2/vt/1a/1",
           "fingerprint": "f80a06dacb7928c93ce316285c563087de9718a17fda507ed0f28f6bbdc1fcd9",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "手から相手の手へ物を移す",
           "gloss": "手渡す",
           "status": "verified"
@@ -341,7 +285,7 @@
         {
           "key": "mw/2/vt/1b/1",
           "fingerprint": "d09425ca9c99a3dec6b8ea68c1b73b920f1003d22d78bc66a2fc7e83f7bf130c",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "相手に勝利を差し出す形になる",
           "gloss": "みすみす与える",
           "status": "verified"
@@ -365,7 +309,7 @@
         {
           "key": "extra/hand in",
           "fingerprint": "256d3cad604c216f90746d606c3a5a28fc54f86f1cec38e8f3f3e137872c0a06",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "受け取る側に書類を渡す",
           "gloss": "提出する",
           "status": "verified"
@@ -373,7 +317,7 @@
         {
           "key": "extra/hand out",
           "fingerprint": "f43972687f26bcdea1c6b8c76f56ddfe4f28517a6e98f63cfe0feb63e802819d",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "一人ずつに行き渡るよう渡す",
           "gloss": "配る",
           "status": "verified"
@@ -381,7 +325,7 @@
         {
           "key": "extra/hand over",
           "fingerprint": "dceffac6b4cb161a3f3a8fa90f8c033fce078694ddb4eafa3e8a54ff714065ed",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "管理する人の手に移す",
           "gloss": "引き渡す",
           "status": "verified"
@@ -389,7 +333,7 @@
         {
           "key": "extra/hand down",
           "fingerprint": "ef926d5dc6865534d108300d5e9af5ed16132df67aa665e0a415b6024ee0a989",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "前の世代から次の世代へ渡す",
           "gloss": "伝える",
           "status": "verified"
@@ -397,7 +341,7 @@
         {
           "key": "extra/hand back",
           "fingerprint": "36de4424445fc10b982fe0ceeff84741f616696b620874dfe8cec3d47a5fb6ca",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "元の持ち主の手に戻す",
           "gloss": "返却する",
           "status": "verified"
@@ -413,7 +357,7 @@
         {
           "key": "extra/on hand",
           "fingerprint": "4cdf0f356f2d0d459b132d47cd628e61f1b52b00cdcd43f4f8aa6304507aa13a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "必要なとき手の届く所にある",
           "gloss": "手元にある",
           "status": "verified"
@@ -421,7 +365,7 @@
         {
           "key": "extra/in hand",
           "fingerprint": "e591082f0435dbcf3def16b8e19a88ea399ffc980a6243f6cc7ca0507d2177d8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "仕事の進み具合を掌握している",
           "gloss": "順調に進んでいる",
           "status": "verified"
@@ -429,7 +373,7 @@
         {
           "key": "extra/out of hand",
           "fingerprint": "4f92499b19a7fd0b590c9163bc097ecfd3f13d6a0f22239c50ed9199ad15b8b4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "抑えていた手から外れる",
           "gloss": "収拾がつかなくなる",
           "status": "verified"
@@ -461,7 +405,7 @@
         {
           "key": "extra/have one's hands full",
           "fingerprint": "59d471789d44a04de6cae774d98487e12e7c6af213bca9d1426d3b696d094916",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "両手がふさがり余裕がない",
           "gloss": "手いっぱいだ",
           "status": "verified"
@@ -469,7 +413,7 @@
         {
           "key": "extra/have time on one's hands",
           "fingerprint": "79c284a3030e7551b862230d6e8c0f0d37635d7e38a6f184090abb7f83d1b87c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "自分の使える時間が手元にある",
           "gloss": "時間を持て余して",
           "status": "verified"
@@ -477,15 +421,15 @@
         {
           "key": "extra/in good hands",
           "fingerprint": "354cc974c0a5e69dc4e109dff61b52f76dbf725b79a44f813a893dacc901f037",
-          "core": "c2",
-          "interpretation": "安心して世話を任せられる",
+          "core": "c1",
+          "interpretation": "世話を確かな手に委ねている",
           "gloss": "頼れる人に任されている",
           "status": "verified"
         },
         {
           "key": "extra/get one's hands on",
           "fingerprint": "57f1f86454f890497b1110fe6a3f20fbcb49ab90a4a5c30725aefe94a8ed2d61",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "求めていた物を手元に収める",
           "gloss": "手に入れる",
           "status": "verified"
@@ -493,7 +437,7 @@
         {
           "key": "extra/hand it to",
           "fingerprint": "7e5e1af388090628af901434e82e8efe1926b7d6edde39907c4980c402cbb0a4",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "相手の手腕を率直に認める",
           "gloss": "〜には感心する",
           "status": "verified"

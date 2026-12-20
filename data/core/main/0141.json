@@ -12,74 +12,25 @@
       "cores": [
         {
           "id": "c1",
-          "image": "引いて動かす",
+          "image": "力をかけて引く",
           "origin": {
             "parts": [
               {
                 "form": "古英語 dragan",
                 "meaning": "引く・引きずる"
+              },
+              {
+                "form": "英語 drawn match",
+                "meaning": "決着しない試合"
+              },
+              {
+                "form": "英語 draw",
+                "meaning": "船が水を押しのける、小さな谷"
               }
             ],
             "meaning": "力をかけて引く"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "線を引いて形にする",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 dragan",
-                "meaning": "引く"
-              }
-            ],
-            "meaning": "筆記具を引いて線を作る"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "勝負がつかない",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 drawn match",
-                "meaning": "決着しない試合"
-              }
-            ],
-            "meaning": "決着しない試合",
-            "detail": "勝者の出ない試合。「引く」との歴史的なつながりは不確か"
-          },
-          "bridge": "「引く」とのつながりは不確か。"
-        },
-        {
-          "id": "c4",
-          "image": "船が水面下に占める深さ",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 draw",
-                "meaning": "船が水を押しのける"
-              }
-            ],
-            "meaning": "船が水を押しのける"
-          },
-          "bridge": "船体がどこまで水に沈むか"
-        },
-        {
-          "id": "c5",
-          "image": "地面に刻まれた小さな谷",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 draw",
-                "meaning": "小さな谷"
-              }
-            ],
-            "meaning": "谷を指す由来は未確認"
-          },
-          "bridge": ""
+          "bridge": "手元に引くほか、筆を引けば線が残る。引き分けは双方が引き合って釣り合う姿、小さな谷は地面に引いた筋で覚える。これらの由来は不確か。"
         }
       ],
       "examples": [
@@ -175,7 +126,7 @@
           "key": "mw/1/vt/5a/1",
           "fingerprint": "1e9f168f9af47e489c5e621be1a9fca66c18937566b0f697639784ae09e210c5",
           "core": "c1",
-          "interpretation": "内に含まれる成分を外に出す",
+          "interpretation": "中に含む成分を外へ引き出す",
           "gloss": "引き出す",
           "status": "verified"
         },
@@ -198,8 +149,8 @@
         {
           "key": "mw/1/vt/6/1",
           "fingerprint": "904c14b8d0f5ba0f78faffca0b6da201a691b44d80fa94ee8602d5ae1a49bc3e",
-          "core": "c4",
-          "interpretation": "船底が水面から一定の深さまで沈む",
+          "core": "c1",
+          "interpretation": "水中に引き込まれた船体の深さを測る",
           "gloss": "喫水が〜ある",
           "status": "verified"
         },
@@ -207,7 +158,7 @@
           "key": "mw/1/vt/7a/1",
           "fingerprint": "6fad0ba4ece94cc603db3a8db9b5c964bc045617fed072c928b03b16ffd92987",
           "core": "c1",
-          "interpretation": "預けた金が利息を生む",
+          "interpretation": "預金が利息を引き寄せる",
           "gloss": "利息がつく",
           "status": "verified"
         },
@@ -223,7 +174,7 @@
           "key": "mw/1/vt/7c/1",
           "fingerprint": "9bf64fe419d0ece0f20fae6d9a2baa7e153c7d39870b15bba5b19009c22d5ba2",
           "core": "c1",
-          "interpretation": "口座から支払うよう書面で指示する",
+          "interpretation": "口座からの引き出しを指示する",
           "gloss": "小切手を振り出す",
           "status": "verified"
         },
@@ -270,15 +221,15 @@
         {
           "key": "mw/1/vt/12/1",
           "fingerprint": "234e93e9c5d903b789a47c65582f15cc6ed7dbbc0170f87eab165e7df39a8dde",
-          "core": "c3",
-          "interpretation": "同じ得点で勝負を終える",
+          "core": "c1",
+          "interpretation": "同点で両者が釣り合ったまま終わる",
           "gloss": "引き分ける",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/13a(1)/1",
           "fingerprint": "102ccbdde16334ba5ae93392bac6fc1e3f0ca61582fa05be466d333aaeb24884",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "線を重ねて目に映る物を表す",
           "gloss": "絵を描く",
           "status": "verified"
@@ -286,7 +237,7 @@
         {
           "key": "mw/1/vt/13a(2)/1",
           "fingerprint": "ef05c4f6a67405ef8b351fd2dff762d28373f7933a61caad1be13950852c0a72",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "言葉で読者の心に像を描く",
           "gloss": "描写する",
           "status": "verified"
@@ -294,15 +245,15 @@
         {
           "key": "mw/1/vt/13b/1",
           "fingerprint": "93bd7faddecbaf0672d86e3d5abc7f6f7efd1340b3dee125c6009b20b0063a05",
-          "core": "c2",
-          "interpretation": "条件を文書の形にまとめる",
+          "core": "c1",
+          "interpretation": "条件を書き出し文面を整える",
           "gloss": "起草する",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/13c/1",
           "fingerprint": "4c359ecbafcfdcc8c9f0c20d0a84621cb8ecfb690b7507c0a59b37ff84d35117",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "線で建物の構造を示す",
           "gloss": "図面を引く",
           "status": "verified"
@@ -327,7 +278,7 @@
           "key": "mw/1/vi/1/1",
           "fingerprint": "a6719407f7de1247b2db67ca0df974153e725001352be57b56938bed38f59928",
           "core": "c1",
-          "interpretation": "時間の隔たりが縮まってくる",
+          "interpretation": "時がこちらに引き寄せられるように迫る",
           "gloss": "近づく",
           "status": "verified"
         },
@@ -398,7 +349,7 @@
         {
           "key": "mw/1/vi/7/1",
           "fingerprint": "8af1a1839846ed5f9753dac32d4597c3268d660a384274ed6a016e19f7caea3b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "線を使って物の形を表す",
           "gloss": "絵を描く",
           "status": "verified"
@@ -406,8 +357,8 @@
         {
           "key": "mw/1/vi/8/1",
           "fingerprint": "950ec858f38192b506c5dd96dfed5c96a0802b0e0a2db9697541df04a524e20a",
-          "core": "c3",
-          "interpretation": "相手と決着がつかずに終わる",
+          "core": "c1",
+          "interpretation": "双方が競り合ったまま決着しない",
           "gloss": "引き分ける",
           "status": "verified"
         },
@@ -470,8 +421,8 @@
         {
           "key": "mw/2/noun/3/1",
           "fingerprint": "691795482344217ea485dff61f827d4469cff182c6f037b99f4b6aef4e06f646",
-          "core": "c3",
-          "interpretation": "双方に勝ちがつかない結果",
+          "core": "c1",
+          "interpretation": "引き合う両者に勝敗がつかない結果",
           "gloss": "引き分け",
           "status": "verified"
         },
@@ -486,8 +437,8 @@
         {
           "key": "mw/2/noun/6/1",
           "fingerprint": "f380ca2a488e7ccf4402ddd48655eaffbbfd9511d700ad58009899135812617b",
-          "core": "c5",
-          "interpretation": "周囲より低く細く続くくぼみ",
+          "core": "c1",
+          "interpretation": "地面に線を引いたような細いくぼみ",
           "gloss": "小さな谷",
           "status": "verified"
         },
@@ -510,7 +461,7 @@
         {
           "key": "extra/draw up",
           "fingerprint": "5d456848204c942998c7bf105a19e8ac256ca597c6639278831acaa006e1fe4f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "項目を書き出して形にまとめる",
           "gloss": "作成する",
           "status": "verified"
@@ -518,7 +469,7 @@
         {
           "key": "extra/draw a line between",
           "fingerprint": "9337547906a6b8f3c63b70a65cb98eacac380a56d078cda02e5c9f327e0a3f68",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "違いを区切る境界を設ける",
           "gloss": "線引きする",
           "status": "verified"
@@ -543,7 +494,7 @@
           "key": "extra/draw to a close",
           "fingerprint": "49d6bbcb402edce5fd10e38ff8b9ed308b9a530540bafb3c2b9d53939716bc27",
           "core": "c1",
-          "interpretation": "終点までの隔たりが縮まる",
+          "interpretation": "終点がこちらへ迫ってくる",
           "gloss": "終わりに近づく",
           "status": "verified"
         }

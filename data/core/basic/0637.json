@@ -286,7 +286,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "線が交わる",
+          "image": "別の筋と交わる",
           "origin": {
             "parts": [
               {
@@ -296,35 +296,7 @@
             ],
             "meaning": "十字架"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "反対に立ちはだかる",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 crux",
-                "meaning": "十字架"
-              }
-            ],
-            "meaning": "十字架"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "異なる系統を交ぜる",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 crux",
-                "meaning": "十字架"
-              }
-            ],
-            "meaning": "十字架"
-          },
-          "bridge": ""
+          "bridge": "進路を横切れば妨げになり、二つの血筋が交われば両方の性質が現れる。"
         }
       ],
       "examples": [
@@ -419,15 +391,15 @@
         {
           "key": "mw/1/noun/9/1",
           "fingerprint": "45ae527bb634f3a3aff56b9f2702356f14efd90370d4d76257933191894fc4b2",
-          "core": "c2",
-          "interpretation": "思うような成就を阻む出来事",
+          "core": "c1",
+          "interpretation": "恋の行く手を遮る出来事",
           "gloss": "恋の挫折",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/10a/1",
           "fingerprint": "e18d9e4d40cec61252dad2db6a13ab763e47e2d45d9e867d6e9db879cbdfa37b",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "二系統を掛け合わせること",
           "gloss": "交配",
           "status": "verified"
@@ -435,23 +407,23 @@
         {
           "key": "mw/1/noun/10b/1",
           "fingerprint": "86f5a83219045247409f2f6209ba05d5c76a69ff949105cf6fe17c57eb9c4b48",
-          "core": "c3",
-          "interpretation": "別品種の特徴を受け継ぐ個体",
+          "core": "c1",
+          "interpretation": "二つの血筋が交わった個体",
           "gloss": "雑種",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/10c/1",
           "fingerprint": "f223c4cb497696902a4004c25a8fa0b12a42ef492d86227e733358444c6abd4c",
-          "core": "c3",
-          "interpretation": "二つの形式を併せ持つもの",
+          "core": "c1",
+          "interpretation": "別々の形式が交わったもの",
           "gloss": "折衷",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/11a/1",
           "fingerprint": "655ff6ec92c58389f68114f0320d46cc2a1ee843eca4e99d7d39a47a083c2de6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "正当な勝負を裏切る不正",
           "gloss": "八百長",
           "status": "verified"
@@ -459,7 +431,7 @@
         {
           "key": "mw/1/noun/11b/1",
           "fingerprint": "bac0d22a100f97d4ae37de40fa7a813ae955a8eebc6609ddf168c545dd354a3c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "正道に背くやり方で暮らす",
           "gloss": "悪事を働いて",
           "status": "verified"
@@ -531,7 +503,7 @@
         {
           "key": "mw/2/vt/5a(1)/1",
           "fingerprint": "a33eaf1cd8464661151f31f194ae4f3ea4cb7fc2c6423e4617fe84661becf8ab",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手の意向に逆らって行動する",
           "gloss": "逆らう",
           "status": "verified"
@@ -539,15 +511,15 @@
         {
           "key": "mw/2/vt/5a(2)/1",
           "fingerprint": "ec72236aca8162ad777e8346ca89d685eb9670b3751b04d76dc97885128372ca",
-          "core": "c2",
-          "interpretation": "二つの説明が両立しない",
+          "core": "c1",
+          "interpretation": "説明の筋が途中で食い違う",
           "gloss": "食い違う",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/5b/1",
           "fingerprint": "5cab85c49f6e1ba5bab8fc52dc8d0e8aa6e9e1145ffccb56878830f0cd67040f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "進める計画の前に障害が現れる",
           "gloss": "邪魔をする",
           "status": "verified"
@@ -555,15 +527,15 @@
         {
           "key": "mw/2/vt/5c(1)/1",
           "fingerprint": "c4e80bfbac682800a69550aa19d70d445d2ea60a2b22dda99ae65729db7ddb44",
-          "core": "c2",
-          "interpretation": "予定が予定どおり進まなくなる",
+          "core": "c1",
+          "interpretation": "横から予定の進行を妨げる",
           "gloss": "狂わせる",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/5c(2)/1",
           "fingerprint": "7b28a936e6b4320a7ebaad0cc7f3a83f882397bad6a9bd57d861ee482244a704",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "期待に反して相手の側につく",
           "gloss": "裏切る",
           "status": "verified"
@@ -611,7 +583,7 @@
         {
           "key": "mw/2/vt/8/1",
           "fingerprint": "9a44cd12a3c5b9279b912945a32db1da932f771689317513444387b0617fdf13",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "異なる品種を掛け合わせる",
           "gloss": "交配する",
           "status": "verified"
@@ -683,7 +655,7 @@
         {
           "key": "mw/2/vi/4/1",
           "fingerprint": "28bd31b3c2ce821be45c4dfbdd8419839d9fca8431ed0dfa00bad796c9acfd5a",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "異なる種の間で子が生まれる",
           "gloss": "交雑する",
           "status": "verified"
@@ -707,7 +679,7 @@
         {
           "key": "mw/3/adjective/2a/1",
           "fingerprint": "39111655c566c0037aaf28aaebe9f7d1c6cc9fad2cc518cff758f62a5c9f1344",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "進む向きに逆らう",
           "gloss": "向かい風の",
           "status": "verified"
@@ -715,7 +687,7 @@
         {
           "key": "mw/3/adjective/2b/1",
           "fingerprint": "c39fa1e32fc12588939c0ceb2d70cdc157b0cf34378166a4a98361d8654f425d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一方の行動が他方の狙いを妨げる",
           "gloss": "目的がかみ合わず",
           "status": "verified"
@@ -731,8 +703,8 @@
         {
           "key": "mw/3/adjective/4/1",
           "fingerprint": "b4f5b06f7acc1d9d8627b95b36742d72dbb1d85c72f0561f4398f0445ef98c19",
-          "core": "c2",
-          "interpretation": "気に障ってとげのある気分になる",
+          "core": "c1",
+          "interpretation": "思いに逆らわれて機嫌を損ねる",
           "gloss": "腹を立てて",
           "status": "verified"
         },
@@ -747,7 +719,7 @@
         {
           "key": "mw/3/adjective/6/1",
           "fingerprint": "4df5bf657a976e1b5607247ea9df2fb401ed1e95984fc9674f5b44962dbfacb8",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "異なる品種の血が混じった",
           "gloss": "交雑種の",
           "status": "verified"

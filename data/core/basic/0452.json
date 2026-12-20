@@ -12,45 +12,21 @@
       "cores": [
         {
           "id": "c1",
-          "image": "ぽたりと一粒",
+          "image": "しずくのように離れ落ちる",
           "origin": {
             "parts": [
               {
                 "form": "古英語 dropa",
                 "meaning": "液体の一粒"
+              },
+              {
+                "form": "古英語 dropian",
+                "meaning": "滴って落ちる"
               }
             ],
             "meaning": "液体の一粒"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "すとんと下がる",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 dropian",
-                "meaning": "滴って落ちる"
-              }
-            ],
-            "meaning": "滴って落ちる"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "手元から離す",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 dropian",
-                "meaning": "滴って落ちる"
-              }
-            ],
-            "meaning": "滴って落ちる"
-          },
-          "bridge": "物を落とす動きから、届けたり途中でやめたりする用法へ。"
+          "bridge": "ぽとりと離れる一粒に注目すれば少量、下への動きなら低下。手を離す側から見ると、届け先に置くことや途中でやめることにもなる。"
         }
       ],
       "examples": [
@@ -97,7 +73,7 @@
         {
           "key": "mw/1/noun/2a/1",
           "fingerprint": "c70ec227f6eb8d680ab1d14b6dd1f15d7cba9e577b33f00042dbe46228975f1e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "下に垂れた飾り",
           "gloss": "下げ飾り",
           "status": "verified"
@@ -105,7 +81,7 @@
         {
           "key": "mw/1/noun/2a.also/1",
           "fingerprint": "a49e1759c28f1d77bebb50bb6e6b25adfa9fb6dc86581df6d1ec9ff13a60ad0b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "耳から垂れ下がる対の飾り",
           "gloss": "耳飾り",
           "status": "verified"
@@ -121,7 +97,7 @@
         {
           "key": "mw/1/noun/3a/1",
           "fingerprint": "541b80b88f6dc17fa6b968d4190b95f97e8399e9f50843fee8764020113cf019",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "高い所から一気に下る部分",
           "gloss": "急降下",
           "status": "verified"
@@ -129,7 +105,7 @@
         {
           "key": "mw/1/noun/3b/1",
           "fingerprint": "f22212999bb3e8b79fc1925d14391b8a84f4aadbfbdf637c1b3a518b3adee9be",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "数が前の水準より少なくなる",
           "gloss": "減少",
           "status": "verified"
@@ -137,7 +113,7 @@
         {
           "key": "mw/1/noun/3c/1",
           "fingerprint": "bf47baef6fd3396d87203971f3c798a5f2160c424d54a35725a8ebd53b118980",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "空から地上へ降りる動き",
           "gloss": "落下傘降下",
           "status": "verified"
@@ -145,7 +121,7 @@
         {
           "key": "mw/1/noun/3c.also/1",
           "fingerprint": "0d7042392d35abeb682d1470edaf78a3e3f8521e41647ddc55552d14be9803b4",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "空から地上へ届けたひとまとまり",
           "gloss": "投下物資",
           "status": "verified"
@@ -153,23 +129,23 @@
         {
           "key": "mw/1/noun/3d/1",
           "fingerprint": "60d058a466034a15448be8f524dcef31409dbf9f34261a56984d2a928724798d",
-          "core": "c3",
-          "interpretation": "荷物を引き渡す中継地点",
+          "core": "c1",
+          "interpretation": "途中で荷を下ろして託す場所",
           "gloss": "集配所",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/3d.also/1",
           "fingerprint": "bd598a23708c9267edbe727ec794c5109eb8bf5fcb3a5deb03c9197876e129ad",
-          "core": "c3",
-          "interpretation": "一か所で荷を引き渡すこと",
+          "core": "c1",
+          "interpretation": "届け先で荷を下ろす一回分",
           "gloss": "配達",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/4a/1",
           "fingerprint": "f7e2421a22253a7a22c59aaf7d8fd8dcadebc2d53915b9cf84f39cf72f430495",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "真下まで一気に落ちる高さ",
           "gloss": "落差",
           "status": "verified"
@@ -177,7 +153,7 @@
         {
           "key": "mw/1/noun/4b/1",
           "fingerprint": "de82ac1c506057019a209c4753b80b27f3293564eb03a30a888d6a372eef65e9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "電圧がもとの値より下がる",
           "gloss": "低下",
           "status": "verified"
@@ -185,7 +161,7 @@
         {
           "key": "mw/1/noun/5/1",
           "fingerprint": "efe13a88c056f94cc9740733b59563a3585fc4dad2baee43f29f9a044bc5a7e9",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "郵便物を中へ落とし入れる口",
           "gloss": "投函口",
           "status": "verified"
@@ -193,7 +169,7 @@
         {
           "key": "mw/1/noun/6b/1",
           "fingerprint": "2791d2f170a763410c79b009d6c449b3c2e399590c8b94b2cbe21ae88a4ad2fd",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "上からつるして背景にする布",
           "gloss": "背景幕",
           "status": "verified"
@@ -201,7 +177,7 @@
         {
           "key": "mw/1/noun/6b.also/1",
           "fingerprint": "bd9ecedf80e315d2e06b2e13a55670aadf5c9d3390589206aad6094314abb0f0",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "場面の区切りに下ろす布",
           "gloss": "幕",
           "status": "verified"
@@ -209,7 +185,7 @@
         {
           "key": "mw/1/noun/6d/1",
           "fingerprint": "d808675cdad2f5cee682cf424aa5ee2fe247fa746a9b698be668c5bfb4137669",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "木から自然に落ちた実",
           "gloss": "落果",
           "status": "verified"
@@ -217,15 +193,15 @@
         {
           "key": "mw/1/noun/7/1",
           "fingerprint": "178f1a18e2c221590e1813ee22a71c69bb7f4ebed6a78758a1adcf557d3d3adf",
-          "core": "c3",
-          "interpretation": "作品を一斉に世に出すこと",
+          "core": "c1",
+          "interpretation": "手元の作品を一斉に世に放つこと",
           "gloss": "リリース",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/8/1",
           "fingerprint": "a7669db03cb78386c9b8769ed74d430ad15ef9e352b84d81939ec511c8c193e0",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "相手が動く前に優位を押さえる",
           "gloss": "先手を取る",
           "status": "verified"
@@ -233,7 +209,7 @@
         {
           "key": "mw/1/noun/8.broadly/1",
           "fingerprint": "54cf12a04afe4a2f83c6043f8198864383efc1b85173f83a42072913d2d9b6e1",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "競争相手に先んじて動く",
           "gloss": "出し抜く",
           "status": "verified"
@@ -249,7 +225,7 @@
         {
           "key": "mw/2/vi/2a(1)/1",
           "fingerprint": "01ca64ed0911ce56bc20286610aa06c52876d3f6d80939dd71209395dd974c0b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "支えを失って下へ移る",
           "gloss": "落ちる",
           "status": "verified"
@@ -257,7 +233,7 @@
         {
           "key": "mw/2/vi/2a(2)/1",
           "fingerprint": "b47e71155de6e0a891dd9f81ee70ba5a0bbd61ee8aed996a738b111747da5b7a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "道が急に低い所へ向かう",
           "gloss": "下る",
           "status": "verified"
@@ -265,7 +241,7 @@
         {
           "key": "mw/2/vi/2b/1",
           "fingerprint": "b78cd1a0c0da73b72e07a1bef27045f83bb71eb0ca8b23108e863b30b91445df",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "力が抜けて地面に身を沈める",
           "gloss": "倒れ込む",
           "status": "verified"
@@ -273,7 +249,7 @@
         {
           "key": "mw/2/vi/2d/1",
           "fingerprint": "5d1c3472a49442653960e17fb191b565c7570f59f1bc4ec552a81c99a0a81f81",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "輪の内側に球が落ちる",
           "gloss": "入る",
           "status": "verified"
@@ -281,7 +257,7 @@
         {
           "key": "mw/2/vi/3/1",
           "fingerprint": "8da63f4f71e39385efb9098cf14c5612f5ef83f90a4b5f31b826cbc8f35b0a43",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "意識が急に眠りへ沈む",
           "gloss": "眠りに落ちる",
           "status": "verified"
@@ -289,7 +265,7 @@
         {
           "key": "mw/2/vi/4a/1",
           "fingerprint": "2c22159f5180fbff19c2cd6265611f637364bfe320d5f6555ba434c24f724e1a",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "話題をそれ以上追わず手放す",
           "gloss": "話を打ち切る",
           "status": "verified"
@@ -297,15 +273,15 @@
         {
           "key": "mw/2/vi/4b/1",
           "fingerprint": "c3b8ed099254f1c9f8707828d3f88c11b06b3e64900b4528531bc99a2c2642f9",
-          "core": "c2",
-          "interpretation": "視界の中から消えていく",
+          "core": "c1",
+          "interpretation": "視界から抜け落ちる",
           "gloss": "見えなくなる",
           "status": "verified"
         },
         {
           "key": "mw/2/vi/4c/1",
           "fingerprint": "78d557e5470edc56984d63bcaff8773fa22e74f0575948173dfc6b2e44df268b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "基準の温度より下に移る",
           "gloss": "下がる",
           "status": "verified"
@@ -313,7 +289,7 @@
         {
           "key": "mw/2/vi/5/1",
           "fingerprint": "cc00a0210b3e1dd1e17256e6003d02bd9cee619271283b486d7d0e6e5d479368",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "水の流れに沿って下流へ行く",
           "gloss": "下る",
           "status": "verified"
@@ -321,15 +297,15 @@
         {
           "key": "mw/2/vi/6/1",
           "fingerprint": "916029dee3c68402beb29509864996bc1406665114aeb7d45f9c513bb1bbb42f",
-          "core": "c3",
-          "interpretation": "新しい作品が人々の手に届く",
+          "core": "c1",
+          "interpretation": "作品が作り手を離れ人々に届く",
           "gloss": "配信される",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/1/1",
           "fingerprint": "8c551fac52816cd3a3a9e8be81c0cae0a5165e272ed27f38ceccf80647ed17c9",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "手から離れて下へ落ちるに任せる",
           "gloss": "落とす",
           "status": "verified"
@@ -337,7 +313,7 @@
         {
           "key": "mw/2/vt/2a/1",
           "fingerprint": "6bea2fa24443b76f6b74284e79a51a2e62c6f2641167407f04fa2e73daf3c0ea",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "進めていた案を手放す",
           "gloss": "撤回する",
           "status": "verified"
@@ -345,7 +321,7 @@
         {
           "key": "mw/2/vt/2b/1",
           "fingerprint": "315db733d4734a0f1b87c9e6ec8e6471d1a640ab264f01f1377ee8fd6da336eb",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "今していることをすべて中断する",
           "gloss": "放り出す",
           "status": "verified"
@@ -353,7 +329,7 @@
         {
           "key": "mw/2/vt/2c/1",
           "fingerprint": "c2d11662ada55aa5c77571df7ce2921b2487266087db4c9f745873cb4d129e30",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "所属する集団から外す",
           "gloss": "外す",
           "status": "verified"
@@ -361,7 +337,7 @@
         {
           "key": "mw/2/vt/3a/1",
           "fingerprint": "65805d454fb0a2531a5ac6705a1d7a3ae37470835d531a4d9bc9b707a2c0dda6",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "小さな手がかりを会話に落とす",
           "gloss": "ほのめかす",
           "status": "verified"
@@ -369,15 +345,15 @@
         {
           "key": "mw/2/vt/3b/1",
           "fingerprint": "78270a658289cac380163c8a1999742af0e38125bdcd85c53722eb5fb670923e",
-          "core": "c3",
-          "interpretation": "短い便りを相手に送る",
+          "core": "c1",
+          "interpretation": "一言だけ便りを送り届ける",
           "gloss": "一筆書く",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/4a/1",
           "fingerprint": "160bc7b15bebcbf3d30d4df4a1fb5d1c4d2bb5dc22ecce572c2fa4734a029dfd",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "力を抜いて位置を低くする",
           "gloss": "下げる",
           "status": "verified"
@@ -385,7 +361,7 @@
         {
           "key": "mw/2/vt/4b/1",
           "fingerprint": "b08bd52f5077f0f1aff6bd385a47303e3d21ab82bd499c1b14bc075778da7ec2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "価格を低い水準へ移す",
           "gloss": "値下げする",
           "status": "verified"
@@ -393,7 +369,7 @@
         {
           "key": "mw/2/vt/5/1",
           "fingerprint": "5b6c7a37e798263c88c3d61859085ae9791ba251ae80139bb70d88a8a78de445",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "母体から子を産み落とす",
           "gloss": "産む",
           "status": "verified"
@@ -401,7 +377,7 @@
         {
           "key": "mw/2/vt/6a/1",
           "fingerprint": "b96d39d30b5e18f6a18912a6347a0f55b6e02f95311f4562aef814f4848b1a6f",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "取れるはずの勝ちを逃す",
           "gloss": "落とす",
           "status": "verified"
@@ -409,7 +385,7 @@
         {
           "key": "mw/2/vt/6b/1",
           "fingerprint": "fd761c7cd33fe6613862159a9a7a21a6f227f3fe8da9f15714b135dc9a89f432",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "まとまったお金を一度に手放す",
           "gloss": "使う",
           "status": "verified"
@@ -417,15 +393,15 @@
         {
           "key": "mw/2/vt/6c/1",
           "fingerprint": "2c30303dc0751f7eeb60d8e5f4f9172631ddb02b021723e2dc21ec7b944273c7",
-          "core": "c3",
-          "interpretation": "身についた行動をやめる",
+          "core": "c1",
+          "interpretation": "身についた習慣を手放す",
           "gloss": "やめる",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/7a/1",
           "fingerprint": "109ece3a6a65f23ceb9d3a20c76b2ae2a0f74f4cbbf55f5d8356c575eb6c6252",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一撃で相手を床へ倒す",
           "gloss": "倒す",
           "status": "verified"
@@ -433,7 +409,7 @@
         {
           "key": "mw/2/vt/7c/1",
           "fingerprint": "363a6e238b637acf107258fca4456df4718ac3fe4f35098659e1f60478416f06",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "球を狙った穴に落とし入れる",
           "gloss": "沈める",
           "status": "verified"
@@ -441,7 +417,7 @@
         {
           "key": "mw/2/vt/8a/1",
           "fingerprint": "71fc927937bfa539ad90e5cf3208e6a0a861a215004afa49ae3c2e53642d17ab",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "途中で荷物を渡して離れる",
           "gloss": "届ける",
           "status": "verified"
@@ -449,7 +425,7 @@
         {
           "key": "mw/2/vt/8b/1",
           "fingerprint": "05540b4120c00ec7e5d9b198e70de6217987d0bdcf8bdb16d1c5cf93aad8c603",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "上空から地上に物資を落とす",
           "gloss": "投下する",
           "status": "verified"
@@ -457,7 +433,7 @@
         {
           "key": "mw/2/vt/9/1",
           "fingerprint": "259535407e4e91d9af4e3b3d34220978ecb1ab3280d5b46d38042961416ed1da",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "声の大きさを一段下げる",
           "gloss": "声を落とす",
           "status": "verified"
@@ -465,7 +441,7 @@
         {
           "key": "mw/2/vt/10a/1",
           "fingerprint": "baf8bff5105ab48bbfac9fbef4f66bf68a7e70cd2bbc9f776c6806b7225c9eca",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "本来ある音を発音から外す",
           "gloss": "発音しない",
           "status": "verified"
@@ -473,7 +449,7 @@
         {
           "key": "mw/2/vt/10b/1",
           "fingerprint": "400f9c05ddd5aa32704130c5c61f045c415973883272e1186d9f1f374b4b6f4c",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "写す途中で一部を抜かす",
           "gloss": "書き落とす",
           "status": "verified"
@@ -481,7 +457,7 @@
         {
           "key": "mw/2/vt/11/1",
           "fingerprint": "b920023518253fa9c83dd13bcb120ab5be0a3699c26fa74cb8afe185d160a95e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一点から直線に垂直に線を下ろす",
           "gloss": "垂線を下ろす",
           "status": "verified"
@@ -489,7 +465,7 @@
         {
           "key": "mw/2/vt/12/1",
           "fingerprint": "917cc6d15f1e59f8ba7ffe91a32e55ebbb224f234eeb7739eacb508b1e42dce2",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "薬物を摂取することを指す俗語",
           "gloss": "ＬＳＤを使う",
           "status": "verified"
@@ -497,7 +473,7 @@
         {
           "key": "mw/2/vt/13/1",
           "fingerprint": "c8829d59b3c222f920c56517849b324bfa60cb909536999cb692761709f23632",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "つかんでいた画像を指定位置で放す",
           "gloss": "ドロップする",
           "status": "verified"
@@ -505,15 +481,15 @@
         {
           "key": "extra/drop by",
           "fingerprint": "f4b2168929f589a7a7aa3f99d7a07b555ff1f4d64efb94d44d2ade5d5e2c0603",
-          "core": "c2",
-          "interpretation": "移動の途中で短く顔を出す",
+          "core": "c1",
+          "interpretation": "途中でふっと足を向ける",
           "gloss": "立ち寄る",
           "status": "verified"
         },
         {
           "key": "extra/drop in on",
           "fingerprint": "60802e231d36172d6b49ab348b3658288588a292219e450e0e1df455c4dbbe89",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "道すがら人のもとに立ち寄る",
           "gloss": "ふらりと訪ねる",
           "status": "verified"
@@ -521,7 +497,7 @@
         {
           "key": "extra/drop out of",
           "fingerprint": "2d7c8a53a4846a6e510dc7ad254cdf403b340fc87f255593d51e378616047c71",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "途中で所属先から抜ける",
           "gloss": "中退する",
           "status": "verified"
@@ -529,7 +505,7 @@
         {
           "key": "extra/drop off（降ろす）",
           "fingerprint": "de7eb504d94d4c159cef462a5af26a6926bb5592122d8d255e2ce8658ca01042",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "途中で人を車から降ろす",
           "gloss": "降ろす",
           "status": "verified"
@@ -537,7 +513,7 @@
         {
           "key": "extra/drop off（眠る）",
           "fingerprint": "13b8318672d9e86e3ec06f3352b05ca8ae82bfc1c71beacb92b63472e62ec5fb",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "意識がふっと眠りに移る",
           "gloss": "寝入る",
           "status": "verified"
@@ -545,7 +521,7 @@
         {
           "key": "extra/drop off（減る）",
           "fingerprint": "b7a476ef52449a75f80bffefc3026e56055f1369c163614f2612037c91e14742",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "勢いが弱まり数が減る",
           "gloss": "落ち込む",
           "status": "verified"
@@ -553,7 +529,7 @@
         {
           "key": "extra/drop the ball",
           "fingerprint": "e23e84b979cf5a6ae4200eb7f5f616c81d530d3af523ebcf10ff0ecd5f559f90",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "受け持った球を落とすようにしくじる",
           "gloss": "へまをする",
           "status": "verified"
@@ -569,15 +545,15 @@
         {
           "key": "extra/at the drop of a hat",
           "fingerprint": "07a069ec7072deead99475b6274cea395b5ddb0c0586fa2fce327079ef6d3a20",
-          "core": "c2",
-          "interpretation": "合図と同時と思えるほどすぐ動く",
+          "core": "c1",
+          "interpretation": "帽子が落ちるのを合図にするほど早く",
           "gloss": "すぐに",
           "status": "verified"
         },
         {
           "key": "extra/drop behind",
           "fingerprint": "b961b563e54cd46755c9b68ab93e421a4544475c8d1686d4cd403b259b2930c9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "進む速さが落ち集団の後ろへ移る",
           "gloss": "遅れる",
           "status": "verified"
@@ -585,7 +561,7 @@
         {
           "key": "extra/drop a class",
           "fingerprint": "fad714663290c301fa40e88fecfbd28909dbac5f0561311fd85104ca56c73349",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "履修する科目から外す",
           "gloss": "履修を取りやめる",
           "status": "verified"
@@ -593,7 +569,7 @@
         {
           "key": "extra/drop it",
           "fingerprint": "8e5448f8206dc07192fd5bd4f2daffb582060bbe144ca005ce335ab556a78ef2",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "話題を手放して議論を終える",
           "gloss": "もうやめる",
           "status": "verified"
@@ -769,7 +745,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "公に開かない",
+          "image": "公から離れた個人の側",
           "origin": {
             "parts": [
               {
@@ -779,21 +755,7 @@
             ],
             "meaning": "公から切り離された"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "役職のない個人",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 privatus",
-                "meaning": "公から切り離された"
-              }
-            ],
-            "meaning": "公から切り離された"
-          },
-          "bridge": ""
+          "bridge": "一般に開かないものや、公の肩書を持たない一個人を指す。"
         }
       ],
       "examples": [
@@ -856,7 +818,7 @@
         {
           "key": "mw/1/adjective/2a(2)/1",
           "fingerprint": "83945bd1eaaaf99724abe61738096a2e3162c42f676516ada68f38c73d7ed9ce",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "公職の肩書を外した立場",
           "gloss": "一市民として",
           "status": "verified"
@@ -864,7 +826,7 @@
         {
           "key": "mw/1/adjective/2b/1",
           "fingerprint": "f0ebadf8827dd80c878a2494c26744d02dedf4868c110ab356c38b076371ef70",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "指揮官の立場にない兵",
           "gloss": "一般の",
           "status": "verified"
@@ -912,8 +874,8 @@
         {
           "key": "mw/2/noun/1a/1",
           "fingerprint": "983264c3326e6a3fe1551602e30f7abb941d29c351c2cf3e3317cb05fad55a6c",
-          "core": "c2",
-          "interpretation": "軍の階級で最下位の兵",
+          "core": "c1",
+          "interpretation": "部下を指揮しない一兵士の階級",
           "gloss": "二等兵",
           "status": "verified"
         },

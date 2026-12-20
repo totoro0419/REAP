@@ -13,7 +13,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "行動を実際に行う",
+          "image": "具体的な働きをする",
           "origin": {
             "parts": [
               {
@@ -23,35 +23,7 @@
             ],
             "meaning": "する、作る"
           },
-          "bridge": "何をするかは後ろの名詞や文脈から具体的に決まる。"
-        },
-        {
-          "id": "c2",
-          "image": "動詞の働きを引き受ける",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 dōn",
-                "meaning": "行う"
-              }
-            ],
-            "meaning": "する"
-          },
-          "bridge": "一般動詞に代わり疑問・否定・強調などを担う。前に出た動作を受け直すこともできる。"
-        },
-        {
-          "id": "c3",
-          "image": "目的にかなう",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 dōn",
-                "meaning": "行う"
-              }
-            ],
-            "meaning": "行う、成し遂げる"
-          },
-          "bridge": "必要な働きを果たせるかに注目する。"
+          "bridge": "何をするかは文脈で決まる。必要な働きをすれば用が足りる。助動詞では時制や否定などを担う。"
         },
         {
           "id": "c4",
@@ -69,7 +41,7 @@
         },
         {
           "id": "c5",
-          "image": "略記",
+          "image": "別の語を縮めた表記",
           "origin": {
             "parts": [
               {
@@ -223,7 +195,7 @@
           "key": "mw/1/vt/10a/1",
           "fingerprint": "ac86a7dd64cfde15cb813eecb1647d8ac8ac4a8cb4b3865b70c82a2fa686c34c",
           "core": "c1",
-          "interpretation": "走る速さを数値で示す",
+          "interpretation": "走って実際にその速さを出す",
           "gloss": "速度を出す",
           "status": "verified"
         },
@@ -318,7 +290,7 @@
         {
           "key": "mw/1/vt/18/1",
           "fingerprint": "6a6438a3b50628272da8f6ebd6d7dc39a684bd8cf65ce50e2108ebbe5a1a8686",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "人数分の必要を満たす",
           "gloss": "足りる",
           "status": "verified"
@@ -335,7 +307,7 @@
           "key": "mw/1/vt/20a/1",
           "fingerprint": "f61a9c40d94e1acfb0837249b2bd44504284985dfa7c1c50f668ad281d06d046",
           "core": "c1",
-          "interpretation": "力を使い果たした状態になる",
+          "interpretation": "やり終えて力が残っていない",
           "gloss": "疲れ果てる",
           "status": "verified"
         },
@@ -383,14 +355,14 @@
           "key": "mw/1/vi/2a/1",
           "fingerprint": "fb41b9a939f4a3e282437fd489e1ea5c921b6c3bdba8c15e13bf1a3f74098419",
           "core": "c1",
-          "interpretation": "どう日々を送っているかを問う",
+          "interpretation": "日々の活動がどう進んでいるか",
           "gloss": "調子はどうだ",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/2b/1",
           "fingerprint": "7e7b99856973dc20d039a2533cd6d14cccdd1ebcfdcdccaac4c5b1398435ed89",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "必要な物がなくても生活を成り立たせる",
           "gloss": "～なしで済ませる",
           "status": "verified"
@@ -398,7 +370,7 @@
         {
           "key": "mw/1/vi/3/1",
           "fingerprint": "d9890017c5df19b50d8e983db7201e03153b0772e2323c8e7c20f80afc62395d",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "特別な条件なしで用が足りる",
           "gloss": "間に合う",
           "status": "verified"
@@ -406,7 +378,7 @@
         {
           "key": "mw/1/vi/4/1",
           "fingerprint": "8e457bcfbc898b8ae54cd76e7451cb0ace376a9972db30f2368ca26a34b3d4e1",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "行動が許容範囲に収まらない",
           "gloss": "～してはならない",
           "status": "verified"
@@ -414,7 +386,7 @@
         {
           "key": "mw/1/vi/5/1",
           "fingerprint": "f68d268f56ea0c3a2c5eaffe4dfeb35a66aaef7d25486d762d197c6f926f2e9a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "前に出た好みを動詞ごと受ける",
           "gloss": "同じように好きだ",
           "status": "verified"
@@ -422,7 +394,7 @@
         {
           "key": "mw/1/vi/5/2",
           "fingerprint": "1d58a0124bf3bf142022a21173ca168131874573340fabef58dcce57b51d5b18",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "誘われた行動を繰り返さずに受ける",
           "gloss": "行くかもしれない",
           "status": "verified"
@@ -454,7 +426,7 @@
         {
           "key": "mw/1/vi/9/1",
           "fingerprint": "082d82caec4ccfca78a7ec7636f21c5b121df87df73750d1256944c72c3153d5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "命令の後から勧めを強める",
           "gloss": "ぜひ",
           "status": "verified"
@@ -462,7 +434,7 @@
         {
           "key": "mw/1/auxiliary verb/1a/1",
           "fingerprint": "9157bdb7f4dcc104ed8621372385c59f09ebee32fb7333efc93fce7f209fc76b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "否定に近い語を文頭に置き倒置を支える",
           "gloss": "めったに～ない",
           "status": "verified"
@@ -470,7 +442,7 @@
         {
           "key": "mw/1/auxiliary verb/1a/2",
           "fingerprint": "cac9e4cb7161889506ff33386d010f2b29badda70c786fd13c338e21620987b7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "行為が済んだかを過去形で問う",
           "gloss": "～したか",
           "status": "verified"
@@ -478,7 +450,7 @@
         {
           "key": "mw/1/auxiliary verb/1a/3",
           "fingerprint": "0efa9d9d0f78787b9e70998e2707023813cb907aaa2e8eb8df925e83c8300f5f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一般動詞に代わり否定を担う",
           "gloss": "～しない",
           "status": "verified"
@@ -486,7 +458,7 @@
         {
           "key": "mw/1/auxiliary verb/1a/4",
           "fingerprint": "81a6cc1b332e1e81e07a280e35abc24f4fdb77e736704167cdbb622e9315ccf2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "命令文の内容を打ち消す",
           "gloss": "～するな",
           "status": "verified"
@@ -494,7 +466,7 @@
         {
           "key": "mw/1/auxiliary verb/1b/1",
           "fingerprint": "ad09ac6f5cb14195420eec1d102455003ebf939572f7d546339a49286ddf36b3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "宣言を今ここで明確に行う",
           "gloss": "ここに～する",
           "status": "verified"
@@ -502,7 +474,7 @@
         {
           "key": "mw/1/auxiliary verb/1b/2",
           "fingerprint": "cc528752644c8d64a4400466d2df4b2e1213c4b46c11725c4d63a401160f3a62",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "詩の中で動作の過去を担う",
           "gloss": "～した",
           "status": "verified"
@@ -510,7 +482,7 @@
         {
           "key": "mw/1/auxiliary verb/2/1",
           "fingerprint": "c7debb7132e2796443b31eec579fc42584bfbd4a4a8b8b374483a1760bad3116",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "疑いに反して実際にしたと強調する",
           "gloss": "確かに～した",
           "status": "verified"
@@ -518,7 +490,7 @@
         {
           "key": "mw/1/auxiliary verb/2/2",
           "fingerprint": "cfe28af80003113bdd45a76f7843c67b6f32a8467ffbcab26e7353f53a60291e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "命令に積極的な勧めを添える",
           "gloss": "ぜひ～して",
           "status": "verified"
@@ -590,7 +562,7 @@
         {
           "key": "extra/短答",
           "fingerprint": "0c7b135c7243f0d1d6f5a3e0f39a000b7f94f5150ee687984fdbb72f36a3e9ec",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "質問の動詞を受けて肯定する",
           "gloss": "はい、話せます",
           "status": "verified"
@@ -598,7 +570,7 @@
         {
           "key": "extra/付加疑問",
           "fingerprint": "42cb0e1277823ea1c992bc8f294c81a9a4a367b6b567896f198d6fc6ff540f0b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "直前の動作を受けて確認する",
           "gloss": "～したよね",
           "status": "verified"
@@ -606,7 +578,7 @@
         {
           "key": "extra/so do I",
           "fingerprint": "4e7bcd7169e9caed9116c2cb1dbd07355bbeeb72cb76200f5dc6570ad9e5cf13",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手と同じことが自分にも当てはまる",
           "gloss": "私もそうだ",
           "status": "verified"
@@ -614,7 +586,7 @@
         {
           "key": "extra/neither do I",
           "fingerprint": "32ea372b9934e0f13756896f1f2122c433a04ae144777fecd21fb0d4426e3da7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手の否定を自分にも当てはめる",
           "gloss": "私も～しない",
           "status": "verified"
@@ -622,7 +594,7 @@
         {
           "key": "extra/do so",
           "fingerprint": "92aaedd85c004fbcb86acdeb4c69147d02c37add49d201c1ed61c0dbfd996fa4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "前の行動をそのまま指し直す",
           "gloss": "そうする",
           "status": "verified"
@@ -655,14 +627,14 @@
           "key": "extra/do away with",
           "fingerprint": "eac2b402f7c1fbdca9ce17535688249e40f8c5776897bb80f49d44664d2d8c2f",
           "core": "c1",
-          "interpretation": "制度をなくして使わないようにする",
+          "interpretation": "制度が残らないよう処置する",
           "gloss": "廃止する",
           "status": "verified"
         },
         {
           "key": "extra/make do with",
           "fingerprint": "088e96f41425d1c49dcf4e797c901ff6c1d82018bd757180ea7862f00b883a51",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "不十分な物を工夫して役立てる",
           "gloss": "～で間に合わせる",
           "status": "verified"
@@ -670,7 +642,7 @@
         {
           "key": "extra/could do with",
           "fingerprint": "2bf2143219d88ce4cec63dd76f5f0de715335902d07e60a1ab8f4ddf0d1db725",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "今の自分にちょうど役立つ",
           "gloss": "～が欲しい",
           "status": "verified"
@@ -687,7 +659,7 @@
           "key": "extra/have nothing to do with",
           "fingerprint": "f2877d59ec7d83e3c8032926bce4b7ec6e79f1c963dc77765344592c60146beb",
           "core": "c1",
-          "interpretation": "二つの間に共通の関わりがない",
+          "interpretation": "相手と関わってすることがない",
           "gloss": "無関係だ",
           "status": "verified"
         },
@@ -702,7 +674,7 @@
         {
           "key": "extra/do the trick",
           "fingerprint": "e78b3f0ce5014d9c8beb383bc637afdb180443357abd777dbdf28ffed356b442",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "必要な効果を出して問題を解決する",
           "gloss": "うまくいく",
           "status": "verified"
@@ -742,7 +714,7 @@
         {
           "key": "extra/will do",
           "fingerprint": "ae5e722b2deac986d80eed1ba2ee8dbf31295bf96944de3c03b3d214e9af83c1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "頼まれた行動を引き受ける",
           "gloss": "そうします",
           "status": "verified"
@@ -766,7 +738,7 @@
         {
           "key": "extra/so I do",
           "status": "verified",
-          "core": "c2",
+          "core": "c1",
           "gloss": "確かにそうだ",
           "interpretation": "指摘された内容を受けて認める",
           "fingerprint": "0b78e63f46fecbc9d007d7e6e2430b51f7fb94d53c5871c3bea045c6ee8db2e2"

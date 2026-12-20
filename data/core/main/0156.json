@@ -395,7 +395,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "代わりに姿を示す",
+          "image": "別の形で目の前に示す",
           "origin": {
             "parts": [
               {
@@ -405,18 +405,7 @@
               {
                 "form": "praesentare",
                 "meaning": "目の前に置く"
-              }
-            ],
-            "meaning": "目の前に現す",
-            "detail": "目の前に現す（repraesentare）"
-          },
-          "bridge": "代わりの人や物を通して示す。"
-        },
-        {
-          "id": "c2",
-          "image": "改めて提示する",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "英語 re-",
                 "meaning": "再び"
@@ -426,9 +415,10 @@
                 "meaning": "提示する"
               }
             ],
-            "meaning": "もう一度差し出す"
+            "meaning": "目の前に現す",
+            "detail": "目の前に現す（repraesentare）"
           },
-          "bridge": "ハイフンで「再び」を明示。"
+          "bridge": "人や記号を通して元のものを示す。ハイフンで区切るre-presentでは、同じ物を改めて提示する。"
         }
       ],
       "examples": [
@@ -604,14 +594,14 @@
           "key": "mw/1/vi/2/1",
           "fingerprint": "25a20e4f93ce0d15f6b76679f7c299603c1dd94ad17d816c82bb0eed26e44de8",
           "core": "c1",
-          "interpretation": "仲間の名に恥じない働きをする",
+          "interpretation": "仲間を代表して見せ場を作る",
           "gloss": "見事に活躍する",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/—/1",
           "fingerprint": "1ee15bfda59432ab6197e182745e6cde2df5f7b5181abdc3fd57dbfdd889fede",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一度出した物を改めて示す",
           "gloss": "再提出する",
           "status": "verified"

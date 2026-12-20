@@ -273,25 +273,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "前の方へ",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 fore",
-                "meaning": "前"
-              },
-              {
-                "form": "weard",
-                "meaning": "向いた"
-              }
-            ],
-            "meaning": "前方を向いた"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "先の段階へ",
+          "image": "今の位置から前の方へ",
           "origin": {
             "parts": [
               {
@@ -344,7 +326,7 @@
         {
           "key": "mw/1/adjective/3/1",
           "fingerprint": "304fc44a1590ed361a57008e654278710a3031cf26b275a5f31ad1e9527a4c4b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "年齢から期待される発達を先取りする",
           "gloss": "早熟な",
           "status": "verified"
@@ -368,7 +350,7 @@
         {
           "key": "mw/1/adjective/5a/1",
           "fingerprint": "1c2ec2e2de0c14d1b6a2f28e28d75814a5cee77c2d477494ee0814074160115f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "従来より一歩進んだ方針",
           "gloss": "先進的な",
           "status": "verified"
@@ -376,7 +358,7 @@
         {
           "key": "mw/1/adjective/5b/1",
           "fingerprint": "21baa0a5a6d91e9b84dd243288476a2519246e477278a0268c057ff88068ccc4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "変化をより先まで求める",
           "gloss": "進歩的な",
           "status": "verified"
@@ -384,7 +366,7 @@
         {
           "key": "mw/1/adjective/6/1",
           "fingerprint": "cb1a80f82483b84d757b7df728abd9a656f28120ae8b6d475e5020898efda470",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "先のことを見越して備える",
           "gloss": "事前の",
           "status": "verified"
@@ -400,7 +382,7 @@
         {
           "key": "mw/3/vt/1/1",
           "fingerprint": "8f66f22ceb772240ef26b947733db7f73641bf80406e7854d2e271460c490562",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "経歴を次の段階に進める",
           "gloss": "促進する",
           "status": "verified"
@@ -409,7 +391,7 @@
           "key": "mw/3/vt/2a/1",
           "fingerprint": "090358654e0cf314336daf49cf883ea440b3d0f59f28e84ca53284025c628811",
           "core": "c1",
-          "interpretation": "書類を目的の部署まで送る",
+          "interpretation": "次の行き先へ書類を送る",
           "gloss": "送付する",
           "status": "verified"
         },
@@ -432,7 +414,7 @@
         {
           "key": "extra/look forward to doing",
           "fingerprint": "8d5c6bb21e76a5caea7c70341d28ff676efd530c3cd2aa7a5314bcfd08db4750",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "先にある喜びへ気持ちが向く",
           "gloss": "楽しみにする",
           "status": "verified"
@@ -464,7 +446,7 @@
         {
           "key": "extra/move forward with",
           "fingerprint": "02e91671ede9f2ef0c66fa6f338d75d21deedda6a5511b97978e9f31504c611a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "実施に向けて段階を進める",
           "gloss": "進める",
           "status": "verified"
@@ -472,7 +454,7 @@
         {
           "key": "extra/from ... forward",
           "fingerprint": "cce2ad2908ca919050ee7f66504c4e43dba7daff71613a4bed639e60f137ba83",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "起点から未来に向かって続く",
           "gloss": "〜以降",
           "status": "verified"
@@ -480,7 +462,7 @@
         {
           "key": "extra/step forward",
           "fingerprint": "65db2b20e063f956508337db21f69928c4ecbd934a82859887db8759ebf16bd6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "目標に近づく一歩",
           "gloss": "前進",
           "status": "verified"
@@ -488,7 +470,7 @@
         {
           "key": "extra/fast-forward",
           "fingerprint": "e1ab3a91618c377b881ed87340f79ae88af031773b5ff0254a0d0bd7481d2f98",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "再生位置を素早く先へ送る",
           "gloss": "早送りする",
           "status": "verified"
@@ -496,7 +478,7 @@
         {
           "key": "extra/look forward to A",
           "status": "verified",
-          "core": "c2",
+          "core": "c1",
           "gloss": "楽しみにする",
           "interpretation": "先の楽しみに気持ちを向ける",
           "fingerprint": "0b41d0a98bc1d8089ebd0a877d1d9e1a124ea493483584c9b127d155384266ab"

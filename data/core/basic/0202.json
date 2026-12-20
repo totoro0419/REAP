@@ -205,7 +205,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "その場から離れる",
+          "image": "元の位置を離れていく",
           "origin": {
             "parts": [
               {
@@ -219,25 +219,7 @@
             ],
             "meaning": "道へ出てここを離れる"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "どんどん続ける",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 on",
-                "meaning": "〜に"
-              },
-              {
-                "form": "weg",
-                "meaning": "道"
-              }
-            ],
-            "meaning": "道へ出てここを離れる"
-          },
-          "bridge": ""
+          "bridge": "出発点からどんどん先へ進む感覚が、勢いを止めず続ける動作にも重なる。"
         }
       ],
       "examples": [
@@ -292,8 +274,8 @@
         {
           "key": "mw/1/adverb/6/1",
           "fingerprint": "acbf0a99dd32478b7c246e4f187ac8820badb88d00c112a931b03d11dd9e0b86",
-          "core": "c2",
-          "interpretation": "休まず作業を進める",
+          "core": "c1",
+          "interpretation": "始めた作業をどんどん先へ進める",
           "gloss": "せっせと",
           "status": "verified"
         },
@@ -397,7 +379,7 @@
           "key": "extra/pass away",
           "fingerprint": "ee4e13e71784dd681edd55c42326e14174422304fc3c6f7fb25652bb0d51b223",
           "core": "c1",
-          "interpretation": "死を遠回しに伝える",
+          "interpretation": "この世を離れたと遠回しに言う",
           "gloss": "亡くなる",
           "status": "verified"
         },
@@ -412,8 +394,8 @@
         {
           "key": "extra/fire away",
           "fingerprint": "b9257052df1cf47bff5e950842d96cae9c8c9683163de5a7c13b7df981ae5375",
-          "core": "c2",
-          "interpretation": "ためらわず質問を続けてよい",
+          "core": "c1",
+          "interpretation": "遠慮せず先へと質問を促す",
           "gloss": "どんどんどうぞ",
           "status": "verified"
         }

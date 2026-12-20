@@ -270,32 +270,22 @@
       "cores": [
         {
           "id": "c1",
-          "image": "決まりに沿って位置づける",
+          "image": "あるべき配置を定める",
           "origin": {
             "parts": [
               {
                 "form": "ラテン語 ordo（語幹 ordin-）",
                 "meaning": "列・順位・配置"
-              }
-            ],
-            "meaning": "列の中に位置が定まること",
-            "detail": "一つの列の中に位置が定まっていること"
-          },
-          "bridge": "位置が定まると全体が整う。"
-        },
-        {
-          "id": "c2",
-          "image": "するべきことを指定する",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "古フランス語 ordre",
                 "meaning": "規則・決まり"
               }
             ],
-            "meaning": "従うべき決まり"
+            "meaning": "列の中に位置が定まること",
+            "detail": "一つの列の中に位置が定まっていること"
           },
-          "bridge": "行動を指定すれば命令、品を指定すれば注文。"
+          "bridge": "位置が定まると全体が整う。人の取るべき行動を定めれば命令、店が用意する品を定めれば注文になる。"
         }
       ],
       "examples": [
@@ -310,7 +300,7 @@
         {
           "key": "mw/1/vt/2a/1",
           "fingerprint": "523d62f70076c715d22b91d841c630de3f98efdeeb66a3e1d1a5f448721ffd6d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "従うべき行動を人に伝える",
           "gloss": "命じる",
           "status": "verified"
@@ -318,7 +308,7 @@
         {
           "key": "mw/1/vt/2b/1",
           "fingerprint": "1cf8fcd62a06f35b69a54dac981efd4035a7984c882e9995dda1ca63a7e977b0",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "先の成り行きを決めてしまう",
           "gloss": "定める",
           "status": "verified"
@@ -326,7 +316,7 @@
         {
           "key": "mw/1/vt/2c/1",
           "fingerprint": "bd7f1a0446568f755a584d9c4d814a1890fe849ff861384b6ba5390bedf7bc98",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "移るべき場所を指定する",
           "gloss": "行くよう命じる",
           "status": "verified"
@@ -334,7 +324,7 @@
         {
           "key": "mw/1/vt/2d/1",
           "fingerprint": "3a74e5fde53451a552a69129a46752dd9d49be8027c083a0a7c5d52a2808d959",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "欲しい品物を指定して頼む",
           "gloss": "注文する",
           "status": "verified"
@@ -350,7 +340,7 @@
         {
           "key": "mw/1/vi/2a/1",
           "fingerprint": "ad66e7527d440e632ed8bb179955cf643bd7e8515c2bdd7147110d25e210183a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手の取る行動を一方的に決める",
           "gloss": "命令する",
           "status": "verified"
@@ -358,7 +348,7 @@
         {
           "key": "mw/1/vi/2b/1",
           "fingerprint": "f77a1a03771cfa043f157d80a7a628a8994a88bd2674ba9dcb02f8bb10fd3938",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "店に用意してほしい物を伝える",
           "gloss": "注文する",
           "status": "verified"
@@ -391,7 +381,7 @@
           "key": "mw/2/noun/1b.also/1",
           "fingerprint": "37a1f5cfec59359ac1635d0455ad6ac6c45fef097ae0daefd7f39452adc2e962",
           "core": "c1",
-          "interpretation": "授けられた栄誉を示すしるし",
+          "interpretation": "定められた栄誉のしるし",
           "gloss": "勲章類",
           "status": "verified"
         },
@@ -526,7 +516,7 @@
         {
           "key": "mw/2/noun/7b/1",
           "fingerprint": "e59ab77f195753ebe2f9709cab42d89e33c931220acf8266606cf219f718246b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "行動を上から指定されている",
           "gloss": "命令を受けて",
           "status": "verified"
@@ -566,7 +556,7 @@
         {
           "key": "mw/2/noun/10a/1",
           "fingerprint": "d8bfa5afd57aa179b9c34634671008e8610ac8487205a7efc7f5be0937d49ca9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "すべきことを書面で伝える",
           "gloss": "指図書",
           "status": "verified"
@@ -574,7 +564,7 @@
         {
           "key": "mw/2/noun/10b/1",
           "fingerprint": "a327bfa220cf0a0aa27baf22df6d7f9baa134aa2207df3e82ce9cd5fda50e636",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "品目と数量を指定して頼む",
           "gloss": "発注",
           "status": "verified"
@@ -582,7 +572,7 @@
         {
           "key": "mw/2/noun/10c/1",
           "fingerprint": "52886e3f8ae3b01020ef7e7be003e5afa49d3524b2a0f4427cd84447b94ec226",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "指定した内容から品物自体へ",
           "gloss": "注文品",
           "status": "verified"
@@ -590,8 +580,8 @@
         {
           "key": "mw/2/noun/10d/1",
           "fingerprint": "654655022feca31a4c7f6734067b5c72d2d37047de525071bdfe219da0110274",
-          "core": "c2",
-          "interpretation": "求められる水準が高い",
+          "core": "c1",
+          "interpretation": "指定された条件を満たしにくい",
           "gloss": "難しい要求",
           "status": "verified"
         },
@@ -630,15 +620,15 @@
         {
           "key": "extra/order around",
           "fingerprint": "d95b6bfbe6f18591f50d67fdad1cab659a6b6203581e81e5f0885488767b3394",
-          "core": "c2",
-          "interpretation": "細かな行動まで次々に決めつける",
+          "core": "c1",
+          "interpretation": "相手の行動を次々に指定する",
           "gloss": "あれこれ指図する",
           "status": "verified"
         },
         {
           "key": "extra/order that",
           "fingerprint": "9d739b0988058520bf4984514c94ad20073e6bf043f232958f44051d72e1f797",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "権限をもって実行を求める",
           "gloss": "命じる",
           "status": "verified"
@@ -646,7 +636,7 @@
         {
           "key": "extra/made to order",
           "fingerprint": "c892a20f92e5057c853d63b24034d8c29f4fde2c7ca75d5491b0a2feeffed537",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "客の指定どおりに作る",
           "gloss": "注文に応じて",
           "status": "verified"

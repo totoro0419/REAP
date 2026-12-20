@@ -12,59 +12,17 @@
       "cores": [
         {
           "id": "c1",
-          "image": "自由に動いて楽しむ",
+          "image": "場に応じて自在に動く",
           "origin": {
             "parts": [
               {
                 "form": "古英語 plegian",
-                "meaning": "動き回る、遊ぶ"
+                "meaning": "動き回る、遊ぶ、運動する、遊ぶ、動き回る、奏でる"
               }
             ],
             "meaning": "軽やかに動く、楽しむ"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "勝負の一手を打つ",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 plegian",
-                "meaning": "運動する、遊ぶ"
-              }
-            ],
-            "meaning": "活発に体を動かす"
-          },
-          "bridge": "遊びの中で決まりに沿って動くことから、勝負や駆け引きにも広がる。"
-        },
-        {
-          "id": "c3",
-          "image": "役を演じる",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 plegian",
-                "meaning": "遊ぶ"
-              }
-            ],
-            "meaning": "遊びに興じる"
-          },
-          "bridge": "人のまねをする遊びのように、役になって振る舞う。"
-        },
-        {
-          "id": "c4",
-          "image": "音や映像を送り出す",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 plegian",
-                "meaning": "動き回る、奏でる"
-              }
-            ],
-            "meaning": "軽やかに動く、音楽を奏でる"
-          },
-          "bridge": "楽器を操る人から、音を出す機器や流れる曲へも視点が移る。"
+          "bridge": "自由に動けば遊び、ルールの中で動けば競技、役に合わせて動けば芝居。楽器を操って音を出すことから、録音を再生する機器にも使う。"
         }
       ],
       "examples": [
@@ -135,7 +93,7 @@
         {
           "key": "mw/1/vi/2a/1",
           "fingerprint": "2585faf85d325240ca2f0e52110957746055c5f722ce4fba42421b9b4ec774a9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "勝負の輪に加わって動く",
           "gloss": "参加する",
           "status": "verified"
@@ -143,7 +101,7 @@
         {
           "key": "mw/1/vi/2b/1",
           "fingerprint": "40a7f1915d81a7996c59f30f34a4e34d40eeb57664b814a0ad525010a2484765",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "試合で自分の持ち場を務める",
           "gloss": "プレーする",
           "status": "verified"
@@ -151,7 +109,7 @@
         {
           "key": "mw/1/vi/2c/1",
           "fingerprint": "b96634e799790fd93947573146b0aa84521d45ffb371ad1667b0cd040314e9a7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "考えた末に一手を実行する",
           "gloss": "指す",
           "status": "verified"
@@ -159,7 +117,7 @@
         {
           "key": "mw/1/vi/2d/1",
           "fingerprint": "2520ff349b0df858a225405a1eca1526ab9e1277c267ff68436ff3c4bbe6351b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "金銭を勝負にかけて競う",
           "gloss": "賭け事をする",
           "status": "verified"
@@ -167,7 +125,7 @@
         {
           "key": "mw/1/vi/2e(1)/1",
           "fingerprint": "d7e391d5a80a90b04c7392876c286c2133fcb5d4940f5297c7db6b1b2c5ab5aa",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "勝負の中でどう振る舞うかを示す",
           "gloss": "戦う",
           "status": "verified"
@@ -175,7 +133,7 @@
         {
           "key": "mw/1/vi/2e(2)/1",
           "fingerprint": "29b04fafec496a6d6296000c270adc5c32be6205fd4e722bf51982ad24db49e1",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "実際と違う状態をまねる",
           "gloss": "死んだふりをする",
           "status": "verified"
@@ -183,7 +141,7 @@
         {
           "key": "mw/1/vi/2e(3)/1",
           "fingerprint": "e5077e45a09de76257121ad391fc413d1b27d95f9a665dfce77cd16d15b99c2a",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "相手が作った筋書きに合わせる",
           "gloss": "話を合わせる",
           "status": "verified"
@@ -191,7 +149,7 @@
         {
           "key": "mw/1/vi/2e(4)/1",
           "fingerprint": "a254053050a39f34d4546140a3b13917cbeca55e7312b331890a82ac01a24a0d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "自分の行動が相手の狙いに合う",
           "gloss": "思うつぼにはまる",
           "status": "verified"
@@ -199,7 +157,7 @@
         {
           "key": "mw/1/vi/3a(1)/1",
           "fingerprint": "e3d8c878122a5b198ebd22376ad9197a9cdd46fdecdc6eea153563449a314f17",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "楽団の一員として音を出す",
           "gloss": "演奏する",
           "status": "verified"
@@ -207,15 +165,15 @@
         {
           "key": "mw/1/vi/3a(2)/1",
           "fingerprint": "af93e52b34c32291a65603a9364c77e4091adbf925ba87d7b4fcda22ba80a267",
-          "core": "c4",
-          "interpretation": "楽器を主語に音の出方を捉える",
+          "core": "c1",
+          "interpretation": "楽器が奏者に応じて音を出す",
           "gloss": "鳴る",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/3a(3)/1",
           "fingerprint": "17ced437abf2c99d41c878ccb15f49761a6cdf9d8a2daa71f285ec0f69b8008e",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "音を届ける機器が働く",
           "gloss": "鳴っている",
           "status": "verified"
@@ -223,7 +181,7 @@
         {
           "key": "mw/1/vi/3a(4)/1",
           "fingerprint": "cd80a2b3f49e9950b61f7a947423251b4ad31e8ba85b52d5baf34b2584482408",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "録音された曲が音になって出る",
           "gloss": "流れる",
           "status": "verified"
@@ -231,7 +189,7 @@
         {
           "key": "mw/1/vi/3b(1)/1",
           "fingerprint": "ae32eb328228e096b0ba1a2bdefd167148512d7debe53b71264baed2419a9b77",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "映像が観客に向けて流れる",
           "gloss": "上映される",
           "status": "verified"
@@ -239,7 +197,7 @@
         {
           "key": "mw/1/vi/3b(2)/1",
           "fingerprint": "b31c9f97e9bf1a067de13df85c16588378bdb086c101aefb7b346db316c0e93b",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "向き合う配役で共に演じる",
           "gloss": "相手役を務める",
           "status": "verified"
@@ -247,7 +205,7 @@
         {
           "key": "mw/1/vi/3c/1",
           "fingerprint": "3e07b30e172dce2d13600ac2245a8ab976116fc1ac4ed418f769792b7d9a9fe7",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "文字を舞台の動きにした時の効果を見る",
           "gloss": "舞台映えする",
           "status": "verified"
@@ -255,7 +213,7 @@
         {
           "key": "mw/1/vi/3d/1",
           "fingerprint": "a5187e5d569e49960ee6810d7c057031ebe26de542f8cae877d4166df8626e14",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "特定の観客の反応を狙って振る舞う",
           "gloss": "受けを狙う",
           "status": "verified"
@@ -263,7 +221,7 @@
         {
           "key": "mw/1/vi/3e/1",
           "fingerprint": "ac159928a231883d4e184282a289e60b70cdd37f75a13053335e39d93f33f88a",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "物語が観客の前でどう進むかを見る",
           "gloss": "展開する",
           "status": "verified"
@@ -271,8 +229,8 @@
         {
           "key": "mw/1/vi/4a/1",
           "fingerprint": "9e565b0c2324bed1b987bea07dbc899924b094130b9542d472a3172eb8982a01",
-          "core": "c2",
-          "interpretation": "相手の感情を利用して働きかける",
+          "core": "c1",
+          "interpretation": "相手の感情を巧みに操る",
           "gloss": "つけ込む",
           "status": "verified"
         },
@@ -311,15 +269,15 @@
         {
           "key": "mw/1/vi/5/1",
           "fingerprint": "364d23813df72be6bd1fb7397cd7207284b9d48d1cbc99f32f836b1ea35912c6",
-          "core": "c3",
-          "interpretation": "人前に出したものがどんな反応を得るかを見る",
+          "core": "c1",
+          "interpretation": "舞台のように人前で反応を得る",
           "gloss": "受ける",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/1a(1)/1",
           "fingerprint": "1c75800733c37f9c030274f6a1c4d9dde7dcc3a02417fd3b771304900b216535",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "決まりに沿って駒を動かす",
           "gloss": "チェスを指す",
           "status": "verified"
@@ -335,7 +293,7 @@
         {
           "key": "mw/1/vt/1a(3)/1",
           "fingerprint": "2d8b528fc8e18301b0601c948101705eaf6a8dd75ac3293eb5b5b8775212d4c9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "状況を勝負の局面と見て動く",
           "gloss": "切り抜ける",
           "status": "verified"
@@ -343,7 +301,7 @@
         {
           "key": "mw/1/vt/1a(4)/1",
           "fingerprint": "8de13ac33c2cc6db536cec5b58a19bf377f4f23c184fc0a9a5642563827ff691",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "双方を競わせて自分に有利にする",
           "gloss": "対立させる",
           "status": "verified"
@@ -351,7 +309,7 @@
         {
           "key": "mw/1/vt/1b/1",
           "fingerprint": "e0e88df83f7f046ff79a24c0477bcf99bfb9f526925f89ae422c02720ec0456b",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "ある場面の役をまねて遊ぶ",
           "gloss": "～ごっこをする",
           "status": "verified"
@@ -359,7 +317,7 @@
         {
           "key": "mw/1/vt/1c(1)/1",
           "fingerprint": "fc49ee8cdfb8b53fa1939e9ce194e932e76a1b63391ee4381f209f31fa40b9e6",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "ある役を担って結果に影響する",
           "gloss": "役割を果たす",
           "status": "verified"
@@ -376,14 +334,14 @@
           "key": "mw/1/vt/1c(3)/1",
           "fingerprint": "46001f1ad36d56da497efaf43313e1239b119ba71f80a777583651ba2e51cdd1",
           "core": "c1",
-          "interpretation": "予測できない乱れを引き起こす",
+          "interpretation": "勝手に動き回るように乱す",
           "gloss": "めちゃくちゃにする",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/1c(4)/1",
           "fingerprint": "4930703547d442f15286a9af46a2bece7841a92d267edcd35cbe30d81c6aaa23",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "手札のように強みを持ち出す",
           "gloss": "切り札にする",
           "status": "verified"
@@ -391,15 +349,15 @@
         {
           "key": "mw/1/vt/2a(1)/1",
           "fingerprint": "f4b158728e488e2844257a0464652ed3fe5e0f28fd1ea1f33d0d25d36aad4321",
-          "core": "c2",
-          "interpretation": "競い合う相手に焦点を当てる",
+          "core": "c1",
+          "interpretation": "勝負の場で相手と競い合う",
           "gloss": "対戦する",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/2a(2)/1",
           "fingerprint": "48ed804b8840cebd824216184a50a8af2e03322423a6e1e9b9d8f1b25563559e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "選手を勝負の場に送り込む",
           "gloss": "出場させる",
           "status": "verified"
@@ -407,7 +365,7 @@
         {
           "key": "mw/1/vt/2a(3)/1",
           "fingerprint": "ae8d4366473818cc1202615cfcfe83b9e167eb8ecdf75401ef41a117bdf87a71",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "競技中に特定の位置を受け持つ",
           "gloss": "～を守る",
           "status": "verified"
@@ -415,7 +373,7 @@
         {
           "key": "mw/1/vt/2a(4)/1",
           "fingerprint": "df9de921bf6ef23bcb9eb095c7f2e73473329409f776d929b798463d6d20da90",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "特定の相手に狙いを絞って守る",
           "gloss": "マークする",
           "status": "verified"
@@ -423,7 +381,7 @@
         {
           "key": "mw/1/vt/2b(1)/1",
           "fingerprint": "2949c84b89a8793e9aae7ec681c6e8cd5631ac78db37552d578a95da98615d49",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "勝敗に託した金額を指す",
           "gloss": "賭ける",
           "status": "verified"
@@ -431,7 +389,7 @@
         {
           "key": "mw/1/vt/2b(2)/1",
           "fingerprint": "2750375c74a19b8b3cf97898069c955e44da973a4a493c39a256049e397bb67d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "競走の結果に金銭を賭ける",
           "gloss": "競馬をする",
           "status": "verified"
@@ -439,7 +397,7 @@
         {
           "key": "mw/1/vt/2b(3)/1",
           "fingerprint": "82abff34c2ad654fb2587732e1ddb71d9169d00377fadd7030e0c84169d1a9db",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "値動きを勝負と見て資金を投じる",
           "gloss": "投機する",
           "status": "verified"
@@ -447,7 +405,7 @@
         {
           "key": "mw/1/vt/2b(4)/1",
           "fingerprint": "05c6c1ebd98e800e2c5453be5acf62f6ed0e19c71aba4ecf3cde751733d760a0",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "確証のない直感に賭けて動く",
           "gloss": "勘に従う",
           "status": "verified"
@@ -455,7 +413,7 @@
         {
           "key": "mw/1/vt/2c/1",
           "fingerprint": "4d0bbe088c6441f44b5b5137073f95c16b9bc0164109d5b09258b0c4c99f254c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "駒を動かして局面を進める",
           "gloss": "駒を置く",
           "status": "verified"
@@ -463,7 +421,7 @@
         {
           "key": "mw/1/vt/2c.especially/1",
           "fingerprint": "a1025724035343bc5fa26aa00e33efb2581de8249cf6939da9efd1b4384a8507",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "手札から一枚を選び場に出す",
           "gloss": "カードを出す",
           "status": "verified"
@@ -471,7 +429,7 @@
         {
           "key": "mw/1/vt/2d/1",
           "fingerprint": "eebf14ab57aae6f18d6042696afd09b03c70cabf27b0306d45a4b4332a218a3b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "打球に応じて守備の動きを取る",
           "gloss": "捕球する",
           "status": "verified"
@@ -479,7 +437,7 @@
         {
           "key": "mw/1/vt/2e/1",
           "fingerprint": "404625f73279d486231721fe46cbde222983535567dc9849aa846fbfc7c7f2f5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "狙った方向に球を送り出す",
           "gloss": "パスを出す",
           "status": "verified"
@@ -487,7 +445,7 @@
         {
           "key": "mw/1/vt/2e.also/1",
           "fingerprint": "90549ac984d645b639ec383786c0922b5774fb9f71f3a1b7332ff68540896bf4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "壁を使って軌道を変え味方へ送る",
           "gloss": "パスする",
           "status": "verified"
@@ -495,7 +453,7 @@
         {
           "key": "mw/1/vt/3a(1)/1",
           "fingerprint": "db27dc091b6d17875e43a3110470412ae55bf32a156ec7a59190f35afa709829",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "作品を舞台で形にする",
           "gloss": "上演する",
           "status": "verified"
@@ -503,7 +461,7 @@
         {
           "key": "mw/1/vt/3a(2)/1",
           "fingerprint": "9804a7ae7c7262ce21386e508bd073d122e7e1282908cfbb909c15a4483fed85",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "物語の中の人物になって振る舞う",
           "gloss": "演じる",
           "status": "verified"
@@ -511,15 +469,15 @@
         {
           "key": "mw/1/vt/3a(3)/1",
           "fingerprint": "49bd953e0711f600d772e6aac3981ad6b16667509a8ae437412585c79a87fa45",
-          "core": "c4",
-          "interpretation": "会場を目的語にして出演先を示す",
+          "core": "c1",
+          "interpretation": "その会場で音楽を披露する",
           "gloss": "～で演奏する",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/3b/1",
           "fingerprint": "1516e396c19590c9dc603c3b4aa83ee8df359396a024db9156ea19563d6aeed1",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "都合のよい役になりきって見せる",
           "gloss": "～を装う",
           "status": "verified"
@@ -527,7 +485,7 @@
         {
           "key": "mw/1/vt/4a/1",
           "fingerprint": "0a6cb47d3f0218bf694e9996fb22173f639a3f2f8fadc6e9818e48ee37e694a1",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "旋律を楽器の音にする",
           "gloss": "吹く",
           "status": "verified"
@@ -535,7 +493,7 @@
         {
           "key": "mw/1/vt/4b/1",
           "fingerprint": "c2ed4bce0322b871698425ed8852ab31129e8a3114f937997d26a1183a63d2c6",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "担当する楽器を操って音を出す",
           "gloss": "たたく",
           "status": "verified"
@@ -543,15 +501,15 @@
         {
           "key": "mw/1/vt/4c/1",
           "fingerprint": "017f9348a9e88e0c78bb9c7207d1856fe1434a3c3abb4dda70a389a303bf6768",
-          "core": "c4",
-          "interpretation": "作曲者の名でその作品を指す",
+          "core": "c1",
+          "interpretation": "名を挙げた作曲家の曲を音にする",
           "gloss": "曲を演奏する",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/4d(1)/1",
           "fingerprint": "ad66bcbde705cdcf83a5cc3b8391ea32c87e5eaf1cf6c7c89f8dca8389354e2d",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "機器を動かして音を出させる",
           "gloss": "かける",
           "status": "verified"
@@ -559,7 +517,7 @@
         {
           "key": "mw/1/vt/4d(2)/1",
           "fingerprint": "e4bda838b7eb9f6d818a1d6d7f8b270553ed972bd566548232e25dd7741816a8",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "記録した映像を再び動かす",
           "gloss": "再生する",
           "status": "verified"
@@ -591,7 +549,7 @@
         {
           "key": "mw/2/noun/1a/1",
           "fingerprint": "8ca645d67a9ed2caa94affd2e40459940fdad10da37de22e7afd0e4b644f181a",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "人が役になって見せる舞台作品",
           "gloss": "芝居",
           "status": "verified"
@@ -599,7 +557,7 @@
         {
           "key": "mw/2/noun/1b/1",
           "fingerprint": "8e9d807062ae8f105eb5dc5378824c7e9bfc19a503c604b4dbb08917162c0937",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "役を演じるために書いた作品",
           "gloss": "戯曲",
           "status": "verified"
@@ -639,7 +597,7 @@
         {
           "key": "mw/2/noun/2d/1",
           "fingerprint": "3fbf9966a03b9a3afd2f07edf1f6a8c8fbc09ce4ba1840bbc9bc943870b69b94",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "金銭を伴う勝負という活動",
           "gloss": "賭博",
           "status": "verified"
@@ -647,7 +605,7 @@
         {
           "key": "mw/2/noun/3a/1",
           "fingerprint": "891fe2de2d35839faff5bb35a7df29475d8cfc8a38ff924e2b4259fb24729026",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "競技が進行している時間",
           "gloss": "試合",
           "status": "verified"
@@ -655,7 +613,7 @@
         {
           "key": "mw/2/noun/3b/1",
           "fingerprint": "00c4330affa9b2584479e37ee290bceeee90ff936fb7d671a50ca3f9b45b3321",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一手を打つ権利が回った時",
           "gloss": "順番",
           "status": "verified"
@@ -663,7 +621,7 @@
         {
           "key": "mw/2/noun/3c(1)/1",
           "fingerprint": "f008418be4e3a90398e188a4120bdf4942d1ecbca57ca12607cbc821bf304738",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "試合を構成する一回の攻防",
           "gloss": "プレー",
           "status": "verified"
@@ -671,7 +629,7 @@
         {
           "key": "mw/2/noun/3c(2)/1",
           "fingerprint": "e01e76b859e3926fe66194f8de3ea2a1c300e34eed1ebfc6ac9ce6f21de0519e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "走者と守備側が競う瞬間",
           "gloss": "プレー",
           "status": "verified"
@@ -679,7 +637,7 @@
         {
           "key": "mw/2/noun/3d/1",
           "fingerprint": "7230b7859a10bac361f60e76981f1f2291f421f5e6b8429ba205cba1d573e43d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "次に選べる一つの動き",
           "gloss": "一手",
           "status": "verified"
@@ -695,7 +653,7 @@
         {
           "key": "mw/2/noun/4a(2)/1",
           "fingerprint": "30942794f1e62b0466f538e636ed3e6d19218ac1b6482e26ea70b11f47555254",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "記録された音を出すための操作",
           "gloss": "再生",
           "status": "verified"
@@ -735,7 +693,7 @@
         {
           "key": "mw/2/noun/4b(1)/1",
           "fingerprint": "aa14b48779e05eacae9fe7482cc1ca3edd5af30ce906026e54e25229cd77154c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手を動かすために考えた行動",
           "gloss": "一手",
           "status": "verified"
@@ -743,7 +701,7 @@
         {
           "key": "mw/2/noun/4b(2)/1",
           "fingerprint": "f9fd18ad83df81c676ce36cfd0656ca77680a40090a5b6de6522ba4e7a666117",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "企業が勝負をかける事業上の一手",
           "gloss": "投資",
           "status": "verified"
@@ -751,7 +709,7 @@
         {
           "key": "mw/2/noun/5/1",
           "fingerprint": "3f6d23b2648ecffeef0f45bf23b02ab9b7772686d30607697b5bb254aa127b76",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "放送で繰り返し人の耳に届くこと",
           "gloss": "報道での扱い",
           "status": "verified"
@@ -759,7 +717,7 @@
         {
           "key": "mw/2/noun/6/1",
           "fingerprint": "85a311aff40df6ce288b2299d799134e85c1bbb06bab46dcea9992c2a4e28b46",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "気を引こうと自分から働きかける",
           "gloss": "言い寄る",
           "status": "verified"
@@ -767,7 +725,7 @@
         {
           "key": "mw/2/noun/7b/1",
           "fingerprint": "d988dcc10c04561c746a522214864f979ea4d4e3f09584880684125b4b2fd8f0",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "好意を探り合って応じるやり取り",
           "gloss": "恋の駆け引き",
           "status": "verified"
@@ -775,23 +733,23 @@
         {
           "key": "extra/play down",
           "fingerprint": "71fc55103e440d403090b876576fab9df3254837f7ab9dd097c7ac3d072fd749",
-          "core": "c3",
-          "interpretation": "目立たないよう重みを下げて示す",
+          "core": "c1",
+          "interpretation": "芝居で控えめに演じるように示す",
           "gloss": "軽く見せる",
           "status": "verified"
         },
         {
           "key": "extra/play up",
           "fingerprint": "067d79fea838237fa558f6de089503ac84d52f3abcaa2b9dbf8e39b4730c98f5",
-          "core": "c3",
-          "interpretation": "目立つように価値を押し上げて示す",
+          "core": "c1",
+          "interpretation": "見せ場のように目立たせる",
           "gloss": "強調する",
           "status": "verified"
         },
         {
           "key": "extra/play out",
           "fingerprint": "e7779a22c1e7943b688c13c67de4c64820b845fdd77feb6a59bbb043cc67af99",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "一連の出来事が結末まで進む",
           "gloss": "成り行きが決まる",
           "status": "verified"
@@ -799,7 +757,7 @@
         {
           "key": "extra/play back",
           "fingerprint": "6840588da4a5fb6e6e4c2d7bfee21d9fd6cf201f2e9c8232f264cf2c698e7f89",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "記録した音をもう一度流す",
           "gloss": "再生する",
           "status": "verified"
@@ -807,7 +765,7 @@
         {
           "key": "extra/play by ear",
           "fingerprint": "ed6d744f49602d59c9415e4d2140fae957ed218ff078813316c226eb61f30814",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "楽譜に頼らず聞いた音を再現する",
           "gloss": "耳で覚えて弾く",
           "status": "verified"
@@ -815,7 +773,7 @@
         {
           "key": "extra/play it by ear",
           "fingerprint": "ac0062f9b2951167308455ac086835c7e2e10711017994dbc411df3668c29b64",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "楽譜なしの演奏のようにその場で応じる",
           "gloss": "臨機応変に動く",
           "status": "verified"
@@ -823,7 +781,7 @@
         {
           "key": "extra/play it safe",
           "fingerprint": "9b7a118fc0330feb60a36f2d601d26b7a8254e17cb3f558245d67973bf80732b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "危険の小さい一手を選ぶ",
           "gloss": "安全策を取る",
           "status": "verified"
@@ -831,7 +789,7 @@
         {
           "key": "extra/play second fiddle to",
           "fingerprint": "fd03fa4a91fef22a92a741a1b48c08e668f53f2e1af2e3030d58ed623a902deb",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "主旋律を支える第二奏者の立場に甘んじる",
           "gloss": "脇役に回る",
           "status": "verified"
@@ -847,7 +805,7 @@
         {
           "key": "extra/out of play",
           "fingerprint": "fb409f6e9590f8eacc7c400eeaeccc33a6967644a18877b2cc40379db5aaca65",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "試合の進行に使えない状態になる",
           "gloss": "プレー外になる",
           "status": "verified"
@@ -863,7 +821,7 @@
         {
           "key": "extra/play a part in doing",
           "fingerprint": "6c940f969355242bd9c4d72822959c29e17f1ef282d4b8486c98b180e50c39e8",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "全体の中で役目の一部を担う",
           "gloss": "一役買う",
           "status": "verified"
@@ -872,14 +830,14 @@
           "key": "extra/play on someone's mind",
           "fingerprint": "f09ac18c41f434e38da60acf3f43ff58d6b13db80901c9264b5e62eda89cedf8",
           "core": "c1",
-          "interpretation": "考えが何度も心に戻ってくる",
+          "interpretation": "考えが心の中を行き来する",
           "gloss": "気にかかる",
           "status": "verified"
         },
         {
           "key": "extra/play host to",
           "fingerprint": "c1bd5c6de90f33bd0ee851b0ed253bf3d9ca361d3a94bc8a4c7cc49132601438",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "迎える側の役目を引き受ける",
           "gloss": "主催する",
           "status": "verified"

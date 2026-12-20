@@ -389,35 +389,21 @@
       "cores": [
         {
           "id": "c1",
-          "image": "人や物がのる台",
+          "image": "ひと区切りの足場",
           "origin": {
             "parts": [
               {
                 "form": "古フランス語 estage",
-                "meaning": "階・舞台"
+                "meaning": "階・舞台、旅の中継点・段階"
               }
             ],
             "meaning": "階・舞台"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "進み具合の一区切り",
-          "origin": {
-            "parts": [
-              {
-                "form": "古フランス語 estage",
-                "meaning": "旅の中継点・段階"
-              }
-            ],
-            "meaning": "旅の中継点・段階"
-          },
-          "bridge": ""
+          "bridge": "人が立つ台を思い浮かべる。旅の途中で足を止める場所や、次に進む前の一段にも重ねられる。"
         },
         {
           "id": "c3",
-          "image": "現場での研修",
+          "image": "現場での実地研修",
           "origin": {
             "parts": [
               {
@@ -442,8 +428,8 @@
         {
           "key": "mw/1/noun/1b/1",
           "fingerprint": "5bf9b0af2eda2bbcea4a05cbed0b02f57ae523d33a7cadd562c6da36441e2b24",
-          "core": "c2",
-          "interpretation": "水の高さが危険の目安に達する",
+          "core": "c1",
+          "interpretation": "水面が危険とされる高さの段階に達する",
           "gloss": "洪水位",
           "status": "verified"
         },
@@ -506,7 +492,7 @@
         {
           "key": "mw/1/noun/4a/1",
           "fingerprint": "82123daa78fa2f5aa8f4b2c920b18a50ef094f65d7a6cdc92b5446f697ffa290",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "馬を替えて旅を区切る所",
           "gloss": "宿駅",
           "status": "verified"
@@ -514,7 +500,7 @@
         {
           "key": "mw/1/noun/4b/1",
           "fingerprint": "3a721a9ab368cb364732ca876ca9073bc187bd38ea9e9857ff63b21206189d7f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "行程を分けた一つ分",
           "gloss": "区間",
           "status": "verified"
@@ -522,7 +508,7 @@
         {
           "key": "mw/1/noun/4c/1",
           "fingerprint": "a64bf4b56596abeb2c57415afaf4a964cc38455245e5c9917a6acc6b98d41226",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "宿駅ごとに馬を替えて走る車",
           "gloss": "駅馬車",
           "status": "verified"
@@ -530,7 +516,7 @@
         {
           "key": "mw/1/noun/5a/1",
           "fingerprint": "3ce4baf315f5aaeeaabc37ae57e9f898c8eb52e8dd9c6bba5c222f98df085624",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "進み具合を一区切りで捉える",
           "gloss": "段階",
           "status": "verified"
@@ -538,7 +524,7 @@
         {
           "key": "mw/1/noun/5a(1)/1",
           "fingerprint": "59cf15e4974e9201ec29f03a1fae0168ba277bacc797974bc0274e5e9543bd0e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "成長に伴って形が変わる区切り",
           "gloss": "段階",
           "status": "verified"
@@ -546,7 +532,7 @@
         {
           "key": "mw/1/noun/5a(2)/1",
           "fingerprint": "75e098142960e7257face3fc067aaeed2fac5d7daf69913c793e2f93f0a2af76",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "発症からの進み具合で分ける",
           "gloss": "時期",
           "status": "verified"
@@ -554,7 +540,7 @@
         {
           "key": "mw/1/noun/5a(2).also/1",
           "fingerprint": "599b0be3d880aeeeecb479d909ed64f5ebcd404ce46d32c702dfaf176774e9cd",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "病気がどこまで進んだかを区分する",
           "gloss": "病期",
           "status": "verified"
@@ -562,7 +548,7 @@
         {
           "key": "mw/1/noun/7/1",
           "fingerprint": "37831dfa8ff078c82ab5b8008fd225e3833e29fd9d1aa2ac3a8f1138c19ec769",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "順に役目を終えて離れる部分",
           "gloss": "段",
           "status": "verified"
@@ -579,7 +565,7 @@
           "key": "mw/2/vt/2/1",
           "fingerprint": "c330088424e9394400a416a82ab70a778c503f223b591f32827ccd16d625f5ac",
           "core": "c1",
-          "interpretation": "人に訴える行動を企画して見せる",
+          "interpretation": "人に訴える行動を舞台にのせるように行う",
           "gloss": "実施する",
           "status": "verified"
         },
@@ -594,7 +580,7 @@
         {
           "key": "mw/2/vt/4/1",
           "fingerprint": "ea1574886c3e6016a17df185ea89f367a23143a31589ea0a81227602374d0531",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "進行の程度を調べて分類する",
           "gloss": "病期を判定する",
           "status": "verified"
@@ -619,7 +605,7 @@
           "key": "mw/4/noun/2/1",
           "fingerprint": "167cf7f9f30ba89a714dce1d8f75f7db50c4f05e3c56bb8310d0eee581798d3c",
           "core": "c3",
-          "interpretation": "現場で修業している人",
+          "interpretation": "現場で修業する期間から人を指す",
           "gloss": "研修生",
           "status": "verified"
         },
@@ -650,7 +636,7 @@
         {
           "key": "extra/in stages",
           "fingerprint": "9d1d59db06f1f6dae739701d1a03d22548681294198185d84fc5d76aeb1867ff",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "進め方をいくつかに区切る",
           "gloss": "段階的に",
           "status": "verified"
@@ -658,7 +644,7 @@
         {
           "key": "extra/at this stage",
           "fingerprint": "a830817ae7e55dbf48ffdff50769a35c154b030bf836777b3698230f737a222e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "経過の中で今いる位置に絞る",
           "gloss": "現段階では",
           "status": "verified"

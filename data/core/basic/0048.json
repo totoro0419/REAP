@@ -18,26 +18,12 @@
             "parts": [
               {
                 "form": "古英語 seon",
-                "meaning": "目で見る、理解する"
+                "meaning": "目で見る、理解する、見る、訪ねる"
               }
             ],
             "meaning": "見る、理解する"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "会って関わる",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 seon",
-                "meaning": "見る、訪ねる"
-              }
-            ],
-            "meaning": "訪ねる、見届ける"
-          },
-          "bridge": "直接顔を合わせることや、目を配って世話をすることへ。"
+          "bridge": "人を目の前にすれば会うことに、最後まで目を配れば世話や確認につながる。"
         },
         {
           "id": "c3",
@@ -162,7 +148,7 @@
         {
           "key": "mw/1/vt/5a/1",
           "fingerprint": "78c39a28035d57042fe4c61739d6e7414aa157e38d8a0bf64f3a0311ab85360d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "望ましい結果まで注意を払う",
           "gloss": "確実に～する",
           "status": "verified"
@@ -170,8 +156,8 @@
         {
           "key": "mw/1/vt/5b/1",
           "fingerprint": "21336962fd49bd1fdff1fbce44fc80c626fd62c9f88c491b1c059205edfcfe79",
-          "core": "c2",
-          "interpretation": "難しい期間の終わりまで支える",
+          "core": "c1",
+          "interpretation": "困難が終わるまで見守り支える",
           "gloss": "乗り切らせる",
           "status": "verified"
         },
@@ -202,15 +188,15 @@
         {
           "key": "mw/1/vt/7a/1",
           "fingerprint": "fd787b63648384e277783ebcde14b77fc477264d4edb9dd1a199092b6fad0ca7",
-          "core": "c2",
-          "interpretation": "相手のいる場所まで会いに行く",
+          "core": "c1",
+          "interpretation": "相手の様子を見に会いに行く",
           "gloss": "見舞う",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/7b(1)/1",
           "fingerprint": "55ef54b8e9d6a1493cefa063f2fc271bcee40bb9fc517de55d4dd609ca44a520",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "特別な相手と継続的に会う",
           "gloss": "交際する",
           "status": "verified"
@@ -218,7 +204,7 @@
         {
           "key": "mw/1/vt/7b(2)/1",
           "fingerprint": "78de12b777d51af5db59a6520927d344ad1145db44d32ddd0c3577749c2d991e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "患者と会い様子を確かめる",
           "gloss": "診察する",
           "status": "verified"
@@ -226,7 +212,7 @@
         {
           "key": "mw/1/vt/8/1",
           "fingerprint": "9bd1862171b7e2412b2129b8e31a28bb305b991e363c9b7ec8690f288abadeb5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "到着を見届けるために付き添う",
           "gloss": "送る",
           "status": "verified"
@@ -274,7 +260,7 @@
         {
           "key": "mw/1/vi/2b/1",
           "fingerprint": "017637cc5b0b3ffe9ac7322ffce05ca581d23ffbd7cdf3acfcc5fe83fb93b6d3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "望む結果になるまで目を配る",
           "gloss": "取り計らう",
           "status": "verified"
@@ -362,7 +348,7 @@
         {
           "key": "extra/see off",
           "fingerprint": "e6465e137f7a1c4a0128a7f3aa1ea2226cb6048faad366eda6bc0b3e3675b1f7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "出発するところまで付き添う",
           "gloss": "見送る",
           "status": "verified"
@@ -378,15 +364,15 @@
         {
           "key": "extra/see through やり遂げる",
           "fingerprint": "995aa8af19b2fa85bd45680550f3f57d2b4ca7bd6c5638171804195ef47e80dc",
-          "core": "c2",
-          "interpretation": "途中で離れず最後まで関わる",
+          "core": "c1",
+          "interpretation": "途中で離れず完成まで見届ける",
           "gloss": "やり遂げる",
           "status": "verified"
         },
         {
           "key": "extra/see to",
           "fingerprint": "1a717854209020a42a7058a19eebf99cb2989f4179ad817b123bd0bb4ef68882",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "担当として気を配って処理する",
           "gloss": "手配する",
           "status": "verified"
@@ -418,7 +404,7 @@
         {
           "key": "extra/see you",
           "fingerprint": "ef97ad449504e524884de24b58e64989a0d0b5513582a959d5a1ee4fdd7cce2c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "次に顔を合わせることを挨拶にする",
           "gloss": "また会おう",
           "status": "verified"
@@ -436,21 +422,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "物事の中身を指す",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 hwæt",
-                "meaning": "何"
-              }
-            ],
-            "meaning": "何、どんなもの"
-          },
-          "bridge": "中身を問うと疑問になり、後ろの説明で埋めると「～するもの」になる。"
-        },
-        {
-          "id": "c2",
-          "image": "反応や強調を引き出す",
+          "image": "中身を空けて指し示す",
           "origin": {
             "parts": [
               {
@@ -458,9 +430,9 @@
                 "meaning": "何、実に"
               }
             ],
-            "meaning": "何、実に"
+            "meaning": "何、どんなもの"
           },
-          "bridge": ""
+          "bridge": "空いた所を相手に尋ねれば疑問、後ろの説明で埋めれば「～するもの」。感嘆ではどんなものか言い切れないほどの驚きを伝える。"
         }
       ],
       "examples": [
@@ -491,7 +463,7 @@
         {
           "key": "mw/1/pronoun/1c/1",
           "fingerprint": "9d28d739e2e7a66adac1490269b6f770ee2113ea58dc4a02c72b1f89e53e5629",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "意外な話に聞き返す声",
           "gloss": "えっ",
           "status": "verified"
@@ -499,7 +471,7 @@
         {
           "key": "mw/1/pronoun/1d/1",
           "fingerprint": "14497aa411788cc2510fcac8b391db07f3394ec66a1992f89170b92aff69af70",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "これから明かす内容に注意を引く",
           "gloss": "ちょっと聞いて",
           "status": "verified"
@@ -515,7 +487,7 @@
         {
           "key": "mw/1/pronoun/1e(2)/1",
           "fingerprint": "3b06aa654b20392eea6ed894c09514e42bd4d044460ff0ad819f1ca889987c2e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "ほかに答えがないと同意を迫る",
           "gloss": "～じゃないか",
           "status": "verified"
@@ -523,8 +495,8 @@
         {
           "key": "mw/1/pronoun/1f/1",
           "fingerprint": "a9be27189e5b07b24c91ba28ad6902f1202316fc164ce540c14f459c303f4c1a",
-          "core": "c2",
-          "interpretation": "聞き手に軽く同意を求める",
+          "core": "c1",
+          "interpretation": "どう思うかと軽く反応を促す",
           "gloss": "ねえ",
           "status": "verified"
         },
@@ -563,7 +535,7 @@
         {
           "key": "mw/2/adverb/1/1",
           "fingerprint": "0328197140590a958a79184ddb69525ae375fc57d1c8b1e7bff42df8df7987a5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "どれほど重要かと問い返して否定する",
           "gloss": "何だというのか",
           "status": "verified"
@@ -587,8 +559,8 @@
         {
           "key": "mw/3/adjective/1b/1",
           "fingerprint": "a875fa42846e5acb0b26a6456ae31fe213fee71266b8f26c210b4b6e570bed9d",
-          "core": "c2",
-          "interpretation": "性質の際立ちを感嘆として示す",
+          "core": "c1",
+          "interpretation": "どれほどかと言いたくなるほど際立つ",
           "gloss": "なんて～なのだろう",
           "status": "verified"
         },
@@ -691,8 +663,8 @@
         {
           "key": "extra/what's more",
           "fingerprint": "e01c7d22a314dda17b938403ed72eeccc09c49ea9d88482a714bd6654c7c39f5",
-          "core": "c2",
-          "interpretation": "先の話よりさらに大きな利点を加える",
+          "core": "c1",
+          "interpretation": "さらに加えたい中身を先取りする",
           "gloss": "そのうえ",
           "status": "verified"
         },
@@ -723,7 +695,7 @@
         {
           "key": "extra/so what",
           "fingerprint": "6a40c188344003bde2d2815dfc540810b373086db52746eddd72916ee23b561e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "何が問題なのかと突き放す",
           "gloss": "だから何",
           "status": "verified"
@@ -747,9 +719,9 @@
         {
           "key": "extra/what C 複数名詞!",
           "status": "verified",
-          "core": "c2",
+          "core": "c1",
           "gloss": "なんと～な",
-          "interpretation": "目の前の花への感動を表す",
+          "interpretation": "どれほど見事な花かと感嘆する",
           "fingerprint": "f5c273d1436657d8a679da6e91cc53ae131980c2babbdd337873e184736bb5de"
         }
       ]

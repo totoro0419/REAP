@@ -12,33 +12,22 @@
       "cores": [
         {
           "id": "c1",
-          "image": "分けて渡す・割り当てられた分",
+          "image": "それぞれの取り分を渡す",
           "origin": {
             "parts": [
               {
                 "form": "古英語 dæl ／ dælan",
                 "meaning": "取り分／分配する"
-              }
-            ],
-            "meaning": "一部分・分け与える",
-            "detail": "全体の中の一部分・分け与える"
-          },
-          "bridge": "配る動作から各人の取り分へ。"
-        },
-        {
-          "id": "c2",
-          "image": "相手や物事と関わる",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "古英語 dælan",
                 "meaning": "分け合う・関わる"
               }
             ],
-            "meaning": "分け合う・関わる",
-            "detail": "人と分け合い、関わりを持つ"
+            "meaning": "一部分・分け与える",
+            "detail": "全体の中の一部分・分け与える"
           },
-          "bridge": "人とのやり取りから取引や交渉へ。"
+          "bridge": "分けたものが人の間を行き来すれば取引。そのやり取りを問題に向ければ対処になる。"
         },
         {
           "id": "c3",
@@ -59,23 +48,23 @@
         {
           "key": "mw/1/vi/1/1",
           "fingerprint": "aa577d6a913351cd6f4d1b6b0fa8b0c84121ec7858795af0c4ba6b856b03ba73",
-          "core": "c2",
-          "interpretation": "話題として取り上げる",
+          "core": "c1",
+          "interpretation": "話の中で扱う分を割く",
           "gloss": "扱う",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/2a/1",
           "fingerprint": "a4a8848649878c3f3c8ce5704fcedbe81d6567f106cfeb1e7e1ec4904e92daa6",
-          "core": "c2",
-          "interpretation": "相手に応じて行動を決める",
+          "core": "c1",
+          "interpretation": "相手の出方に応じた手を返す",
           "gloss": "対応する",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/2b/1",
           "fingerprint": "19727cd7939343c70507857a37d87108651d9e6b71fdea5e56e4abc434787e99",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "つらい現実と折り合いをつける",
           "gloss": "向き合う",
           "status": "verified"
@@ -91,7 +80,7 @@
         {
           "key": "mw/1/vi/4a/1",
           "fingerprint": "a3854a3e891e4de7faca6e61f98bddce26c05519621200e88647ad6b28d3f0d2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "特定の商品を扱って商売する",
           "gloss": "商う",
           "status": "verified"
@@ -99,7 +88,7 @@
         {
           "key": "mw/1/vi/4b/1",
           "fingerprint": "197e2a2794456fed9602f47ec609772ee1b1a36629c2ce54b6841d71132c19a2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "売り手と買い手が直接やり取りする",
           "gloss": "取引する",
           "status": "verified"
@@ -124,14 +113,14 @@
           "key": "mw/1/vt/2/1",
           "fingerprint": "7cc8ea5167af3ef04c8e0e7ef9414972019193edc87fa4153551b19d5d359696",
           "core": "c1",
-          "interpretation": "相手に痛手を負わせる",
+          "interpretation": "相手の取り分のように一撃を与える",
           "gloss": "打撃を与えた",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/3a/1",
           "fingerprint": "df6e23d3cfdc4f8e80f0d3d74fd938c4140ea9be4a515d845928f854af79ecbe",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "商品を売り手から買い手へ渡す",
           "gloss": "売買する",
           "status": "verified"
@@ -139,7 +128,7 @@
         {
           "key": "mw/1/vt/3b/1",
           "fingerprint": "21c5a4be7251c7213bc809d4a7b7b041f1206dae1c06fa342407d7cdaedb5e82",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "球団同士の取引で選手を移す",
           "gloss": "トレードした",
           "status": "verified"
@@ -147,7 +136,7 @@
         {
           "key": "mw/2/noun/1a/1",
           "fingerprint": "5bb02e2004e74177a2ee0f6d07f604d12ce326462df6554bb838ec288a104270",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "土地をめぐる売買の取り決め",
           "gloss": "土地取引",
           "status": "verified"
@@ -155,7 +144,7 @@
         {
           "key": "mw/2/noun/1b/1",
           "fingerprint": "99726812bd3bf1e4548e3b5db98714aeda4d71ff7d53ad3be81eec8d0fc14758",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "双方が署名して結ぶ取り決め",
           "gloss": "契約",
           "status": "verified"
@@ -163,7 +152,7 @@
         {
           "key": "mw/2/noun/1c/1",
           "fingerprint": "1234e30bda4009be9012b12abb96f82153cd01c1c6fd11e02bf3d1c0b15de56c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "買い手に条件のよい取引",
           "gloss": "お得な買い物",
           "status": "verified"
@@ -171,7 +160,7 @@
         {
           "key": "mw/2/noun/2/1",
           "fingerprint": "8674374dbb5dd6ac44ec6ca912e871a5fa015ddaf0de6debb1eb4bc32a4056a0",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "互いの役割を決めたこと",
           "gloss": "約束",
           "status": "verified"
@@ -179,23 +168,23 @@
         {
           "key": "mw/2/noun/3/1",
           "fingerprint": "4e9526c654357a50cefa7e98b033bde1164cdf69c9e7e3b8c89b8111a017a83c",
-          "core": "c2",
-          "interpretation": "一方だけが損をする扱い",
+          "core": "c1",
+          "interpretation": "一方の取り分だけが小さい",
           "gloss": "不公平な扱い",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/4/1",
           "fingerprint": "436f0bc8dd5ef203af89bf6029a5e061cb716436ae8e37fe787493dd676c27a7",
-          "core": "c2",
-          "interpretation": "目の前の状況の裏にある事情",
+          "core": "c1",
+          "interpretation": "今のやり取りの裏にある事情",
           "gloss": "どういう事情か",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/5/1",
           "fingerprint": "88e32ee7b358f8a4827e6a181131eb39faa0fa8cf75f3f8de1ecc8267949ac64",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "評判どおりの実力を持つ人",
           "gloss": "本物",
           "status": "verified"
@@ -203,7 +192,7 @@
         {
           "key": "mw/2/noun/6/1",
           "fingerprint": "3248ec544daacf9ffa9ecbb436a5b26a86aa57eb9dafb5b7a39ad3f8dcf6a513",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "人が集まる一つの行事",
           "gloss": "催し",
           "status": "verified"
@@ -211,7 +200,7 @@
         {
           "key": "mw/2/noun/7/1",
           "fingerprint": "2045c87c02bfd3438d5ac7989048711326c4f367485276e1d23c4d83d12753dc",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "複数の品目を一つの取引にまとめたもの",
           "gloss": "セット商品",
           "status": "verified"
@@ -260,14 +249,14 @@
           "key": "extra/a good deal better",
           "fingerprint": "c62f39a18e04f9e955f1d11b040ac9b69e58e967b8305ef9b46590c67c4dc545",
           "core": "c1",
-          "interpretation": "改善の幅が大きいことを示す",
+          "interpretation": "改善した分の大きさを示す",
           "gloss": "かなり",
           "status": "verified"
         },
         {
           "key": "extra/no big deal",
           "fingerprint": "447b2e45a4c1006c635eb59b18bf0668724c42d1f827a0483cfdcb3ad9193760",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "大きく取り上げるほどの問題ではない",
           "gloss": "たいしたことではない",
           "status": "verified"
@@ -275,7 +264,7 @@
         {
           "key": "extra/strike a deal",
           "fingerprint": "20cf4b472fb772d095d28f44a281e8da2261f8679577d20f0ad5d99b008f6d10",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "交渉を経て条件がまとまる",
           "gloss": "合意に達した",
           "status": "verified"
@@ -283,7 +272,7 @@
         {
           "key": "extra/deal with it",
           "fingerprint": "23e276f19ae698fb18f9f147b023a1a102f5b52900b9665ae62d2a781b277ded",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "起きた事態に応じて手を打つ",
           "gloss": "対処する",
           "status": "verified"

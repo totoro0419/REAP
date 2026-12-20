@@ -12,73 +12,29 @@
       "cores": [
         {
           "id": "c1",
-          "image": "空や海の青",
+          "image": "空や海に見る青",
           "origin": {
             "parts": [
               {
                 "form": "古フランス語 bleu",
                 "meaning": "青い・青ざめた"
-              }
-            ],
-            "meaning": "青い・青ざめた"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "沈んだ気分",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "blue",
-                "meaning": "憂鬱な"
-              }
-            ],
-            "meaning": "憂鬱な"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "学問好きの女性",
-          "origin": {
-            "parts": [
+                "meaning": "憂鬱な、わいせつな（転義の由来は不確か）"
+              },
               {
                 "form": "bluestocking",
                 "meaning": "知識人女性の呼び名"
-              }
-            ],
-            "meaning": "知識人女性の呼び名"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c4",
-          "image": "道徳に厳しい",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "blue laws",
                 "meaning": "厳格な道徳法規"
               }
             ],
-            "meaning": "厳格な道徳法規"
+            "meaning": "青い・青ざめた"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c5",
-          "image": "下品で際どい",
-          "origin": {
-            "parts": [
-              {
-                "form": "blue",
-                "meaning": "わいせつな（転義の由来は不確か）"
-              }
-            ],
-            "meaning": "わいせつな（転義の由来は不確か）"
-          },
-          "bridge": ""
+          "bridge": "身につけた色で人を示し、沈んだ気持ちも青で表す。道徳に厳しい意味と逆に際どい意味もあり、どちらも色との結び付きは不確か。"
         }
       ],
       "examples": [
@@ -117,16 +73,16 @@
         {
           "key": "mw/1/adjective/3a/1",
           "fingerprint": "24efb5cedf1deaca937622e914c5e4595851965de62d59b8340b57a945cdc7dd",
-          "core": "c2",
-          "interpretation": "気持ちが晴れず沈んでいる",
+          "core": "c1",
+          "interpretation": "心が沈む感じを青に重ねる",
           "gloss": "憂鬱な",
           "status": "verified"
         },
         {
           "key": "mw/1/adjective/3b/1",
           "fingerprint": "a185668cc3d990742ad3d4fdd829910792212a7cd9c7c874693bfff3ef89c918",
-          "core": "c2",
-          "interpretation": "寂しさが祝いの日を包む",
+          "core": "c1",
+          "interpretation": "祝いの日にも青い気分が漂う",
           "gloss": "寂しい",
           "status": "verified"
         },
@@ -141,31 +97,31 @@
         {
           "key": "mw/1/adjective/5/1",
           "fingerprint": "3ece9d18c180a645167c3b7048e40e20b43a856d8c37ca3884eec889707ef066",
-          "core": "c3",
-          "interpretation": "学問好きの女性への当時の偏見を込める",
+          "core": "c1",
+          "interpretation": "青い靴下の呼び名に当時の偏見を込める",
           "gloss": "学問に凝った",
           "status": "verified"
         },
         {
           "key": "mw/1/adjective/6/1",
           "fingerprint": "34d2eeb6f5cd2c7d21a12126ebd44415d9f414873833c520ece868ff68846bc5",
-          "core": "c4",
-          "interpretation": "行動を道徳的に細かく制限する",
+          "core": "c1",
+          "interpretation": "道徳を厳しく守らせる規制の呼び名",
           "gloss": "厳格な",
           "status": "verified"
         },
         {
           "key": "mw/1/adjective/7a/1",
           "fingerprint": "217cb9fc91a76e1590e3084f82ba0e21191f6c8b1bb1112efa9993b5efe317a4",
-          "core": "c5",
-          "interpretation": "公の場をはばかる言葉遣い",
+          "core": "c1",
+          "interpretation": "ここでは人前をはばかる内容を指す",
           "gloss": "卑わいな",
           "status": "verified"
         },
         {
           "key": "mw/1/adjective/7b/1",
           "fingerprint": "a8d10e35a41f9de274fd3645850b532a9993c8c9cef8e78a0b88ffafa56586cf",
-          "core": "c5",
+          "core": "c1",
           "interpretation": "性的な話題を笑いに使う",
           "gloss": "際どい",
           "status": "verified"
@@ -173,8 +129,8 @@
         {
           "key": "mw/1/adjective/8/1",
           "fingerprint": "019879b638ab566090b01fc4683bd3d49ff89c40497df0755a6f5aad3dcf2c3a",
-          "core": "c2",
-          "interpretation": "ブルース特有の音のずれをつける",
+          "core": "c1",
+          "interpretation": "ブルースの哀感を響かせる独特の音",
           "gloss": "ブルーノート",
           "status": "verified"
         },
@@ -277,7 +233,7 @@
         {
           "key": "mw/2/noun/7/1",
           "fingerprint": "6331c619629d42b5a8dac2a89d03cd90f44cf669fd3d0ab66cf8bfa2f6442bbc",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "青い靴下に由来する当時の呼び名",
           "gloss": "女性知識人",
           "status": "verified"
@@ -326,7 +282,7 @@
           "key": "extra/out of the blue",
           "fingerprint": "2541b593ed0665ef756fa980bf26ed7be105701c7a29c2ea68c5a857b7d4c932",
           "core": "c1",
-          "interpretation": "晴天の雷のように前触れがない",
+          "interpretation": "青空に突然雷が落ちるように",
           "gloss": "突然",
           "status": "verified"
         },
@@ -334,7 +290,7 @@
           "key": "extra/until you're blue in the face",
           "fingerprint": "a077a68412e8984a5fde2d909471a776318ee48127e497b29fdda283fc3eea8e",
           "core": "c1",
-          "interpretation": "顔色が変わるほど必死に続けても",
+          "interpretation": "顔が青くなるほど続けても",
           "gloss": "いくら〜しても",
           "status": "verified"
         }
@@ -365,7 +321,7 @@
         },
         {
           "id": "c2",
-          "image": "一打を加える",
+          "image": "手で一打を加える",
           "origin": {
             "parts": [
               {
@@ -393,7 +349,7 @@
         },
         {
           "id": "c4",
-          "image": "向きを次々変える",
+          "image": "方角を順に巡る",
           "origin": {
             "parts": [
               {

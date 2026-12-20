@@ -13,35 +13,21 @@
       "cores": [
         {
           "id": "c1",
-          "image": "接して支えられる",
+          "image": "接したまま離れない",
           "origin": {
             "parts": [
               {
                 "form": "古英語 on",
-                "meaning": "上に、接して"
+                "meaning": "上に、接して、上に、進んで"
               }
             ],
             "meaning": "接して、上に"
           },
-          "bridge": "物に接することから、活動のよりどころや注意を向ける先にも広がる。"
-        },
-        {
-          "id": "c2",
-          "image": "動きが続く",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 on",
-                "meaning": "上に、進んで"
-              }
-            ],
-            "meaning": "上に、先へ"
-          },
-          "bridge": "動作が始まったり、そのまま先へ続いたりする状態を捉える。"
+          "bridge": "面に接していれば支えられる。動きに乗ったままなら、その先も動きが続く。"
         },
         {
           "id": "c3",
-          "image": "州名の略",
+          "image": "オンタリオ州の略記",
           "origin": {
             "parts": [
               {
@@ -55,7 +41,7 @@
         },
         {
           "id": "c4",
-          "image": "科学用語の語尾",
+          "image": "科学用語を作る語尾",
           "origin": {
             "parts": [
               {
@@ -161,7 +147,7 @@
           "key": "mw/1/preposition/5b/1",
           "fingerprint": "90a0f20044114a87ffc169da54702cde6cd0aae7f988f9e7f9fe1f72d52758b3",
           "core": "c1",
-          "interpretation": "演奏の手段となる楽器を示す",
+          "interpretation": "音を出すのに使う楽器に手を置く",
           "gloss": "～で",
           "status": "verified"
         },
@@ -169,14 +155,14 @@
           "key": "mw/1/preposition/5c/1",
           "fingerprint": "40ec3170003dcd2106445f92c58548c3d3c144cc30b1bea8d028a4e64c91c54f",
           "core": "c1",
-          "interpretation": "情報を運ぶ媒体を示す",
+          "interpretation": "情報を伝える媒体に載せる",
           "gloss": "～で",
           "status": "verified"
         },
         {
           "key": "mw/1/preposition/6a(1)/1",
           "fingerprint": "f4c412f2475fd400203f61fdf7d09179b3bd8d5ae752f3e17c859d4fce70041d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "上昇する流れの途中にある",
           "gloss": "増加中だ",
           "status": "verified"
@@ -184,7 +170,7 @@
         {
           "key": "mw/1/preposition/6a(2)/1",
           "fingerprint": "45b97f56aac40ae1b6588520e96076eb607bd410270658ceb42e401a340349ac",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "薬を使う治療を続けている",
           "gloss": "服薬中だ",
           "status": "verified"
@@ -225,7 +211,7 @@
           "key": "mw/1/preposition/7b/1",
           "fingerprint": "bc887eb294f83b1a7f8622902db20f477e8fc5c9d70f3be3489221fd02d8b015",
           "core": "c1",
-          "interpretation": "利益を生んだ取引を示す",
+          "interpretation": "利益がどの取引に伴うかを示す",
           "gloss": "～によって",
           "status": "verified"
         },
@@ -281,7 +267,7 @@
           "key": "mw/1/preposition/9d/1",
           "fingerprint": "41c8be220419961e8e36835df7d33e9ce104bdda7380663073b80e98f541ed4d",
           "core": "c1",
-          "interpretation": "話題の中心に置く対象",
+          "interpretation": "話の焦点を一つの対象に当てる",
           "gloss": "～について",
           "status": "verified"
         },
@@ -289,7 +275,7 @@
           "key": "mw/1/preposition/9e/1",
           "fingerprint": "4faa50c5b594870ca75c492eb63c2afdbf9de6d0db3baf329a959dafe7e835ee",
           "core": "c1",
-          "interpretation": "何が足りないかを限定する",
+          "interpretation": "不足の話を特定の点に絞る",
           "gloss": "～の点で",
           "status": "verified"
         },
@@ -328,7 +314,7 @@
         {
           "key": "mw/2/adverb/2a/1",
           "fingerprint": "426bd624d4af924829cd43c239133f3977b73d3363a14d1ad5cea02a5d0153d4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "今の進行方向へさらに進む",
           "gloss": "もっと先へ",
           "status": "verified"
@@ -336,7 +322,7 @@
         {
           "key": "mw/2/adverb/2b/1",
           "fingerprint": "b894357b945a47fef899c2bda30bd4fb72dbae45c17a32db41e8d59d9d2e1c67",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "止まらず同じ動きを続ける",
           "gloss": "～し続ける",
           "status": "verified"
@@ -344,15 +330,15 @@
         {
           "key": "mw/2/adverb/3/1",
           "fingerprint": "029fd17b8f5f61d5ca8036b5585e10068aa135469752f3b92e97e8335f5a516a",
-          "core": "c2",
-          "interpretation": "機器を働く状態に切り替える",
+          "core": "c1",
+          "interpretation": "機器を動き続ける状態にする",
           "gloss": "つける",
           "status": "verified"
         },
         {
           "key": "mw/3/adjective/1/1",
           "fingerprint": "a09ef60eee1a4320eb6dea7133e8866b4c6c28b7c4146161d6248afac8636c21",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "自分が活動する番になる",
           "gloss": "出番だ",
           "status": "verified"
@@ -360,15 +346,15 @@
         {
           "key": "mw/3/adjective/2a(1)/1",
           "fingerprint": "d00eeb185c60dbd7a66f770a70989b5a42cb2c40a9aee22e8c5f9ca3e5d50b67",
-          "core": "c2",
-          "interpretation": "機械が実際に動いている",
+          "core": "c1",
+          "interpretation": "機械が動き続けている",
           "gloss": "稼働中だ",
           "status": "verified"
         },
         {
           "key": "mw/3/adjective/2a(2)/1",
           "fingerprint": "160b40e30fc4faa8ab4079f13552ab9c2ff3f3cfc938ab821926977fe5f104e8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "電気が流れる設定になっている",
           "gloss": "入っている",
           "status": "verified"
@@ -376,7 +362,7 @@
         {
           "key": "mw/3/adjective/2b/1",
           "fingerprint": "9acab144852e541f2adc789eb8130e249eb492c90cd505d206a1ff66a97f2a5a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "観客に向け作品をかけている",
           "gloss": "上映中だ",
           "status": "verified"
@@ -392,15 +378,15 @@
         {
           "key": "mw/3/adjective/4/1",
           "fingerprint": "304cea2a5d3b03fa09ffb7cd9d87948c3566339953c64aecb8647bb09698d300",
-          "core": "c2",
-          "interpretation": "取り組む予定がいくつもある",
+          "core": "c1",
+          "interpretation": "予定がいくつも入っている",
           "gloss": "用事がある",
           "status": "verified"
         },
         {
           "key": "mw/3/adjective/4.also/1",
           "fingerprint": "53fe2ea56e61f8509718cc0be4219147576eda1abd9e64ffdf63194e3dfd5e39",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "約束が今も有効なまま続く",
           "gloss": "予定どおりだ",
           "status": "verified"
@@ -408,7 +394,7 @@
         {
           "key": "mw/3/adjective/5/1",
           "fingerprint": "7b3f600848fe437b8708c4d910ddc02620940a4aa7b42d9f95d4c55a545299e1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "何を話し続けているかを問う",
           "gloss": "何の話をしている",
           "status": "verified"
@@ -416,15 +402,15 @@
         {
           "key": "mw/3/adjective/6/1",
           "fingerprint": "a7cde226330763059d543703fdb1d628d9af4a214c652ec3b93ab04dc6a44521",
-          "core": "c2",
-          "interpretation": "許される行動の範囲を外れる",
+          "core": "c1",
+          "interpretation": "そのまま通すわけにいかない",
           "gloss": "許されない",
           "status": "verified"
         },
         {
           "key": "mw/3/adjective/7a/1",
           "fingerprint": "b8f0e30a6b9f5e5ad0f4810bc56f42b662aaea11e9dffe1924ec36ad07d9d91b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "人前で演じる状態が続いている",
           "gloss": "本番さながらだ",
           "status": "verified"
@@ -432,8 +418,8 @@
         {
           "key": "mw/3/adjective/7b/1",
           "fingerprint": "d9cc0ef94187a6f9bce879305997b072f1c8948d1d8716fcd9280cabcc208f8c",
-          "core": "c2",
-          "interpretation": "力を十分発揮できる状態にある",
+          "core": "c1",
+          "interpretation": "うまく動ける調子に乗っている",
           "gloss": "好調だ",
           "status": "verified"
         },
@@ -521,14 +507,14 @@
           "key": "extra/on the contrary",
           "fingerprint": "9095257f09c21b9e960a6d56dd34eb0efdb796916df0108899fdc0a55457fb84",
           "core": "c1",
-          "interpretation": "前の内容を退け正反対を示す",
+          "interpretation": "正反対の立場に立って前言を退ける",
           "gloss": "それどころか",
           "status": "verified"
         },
         {
           "key": "extra/on and off",
           "fingerprint": "0b03d562ff64024cf22a76131ec892d546d19b4f512526595fdff202672a3f57",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "続く状態と止まる状態を繰り返す",
           "gloss": "断続的に",
           "status": "verified"
@@ -536,7 +522,7 @@
         {
           "key": "extra/from now on",
           "fingerprint": "73e9631c2b0fbb87e583bf9a8cf1ebaa924a76ec1355dee55fa518025dacf2be",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "今を起点に先へ続く",
           "gloss": "今後は",
           "status": "verified"
@@ -560,7 +546,7 @@
         {
           "key": "extra/go on to do",
           "fingerprint": "3fa9d7ec790ee1b38eab21c3327cfb1611620f2f93d56625fb0a8b56c5ccd968",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "その先で別のことを成し遂げる",
           "gloss": "その後～する",
           "status": "verified"
@@ -568,7 +554,7 @@
         {
           "key": "extra/go on doing",
           "fingerprint": "b7206516e006ea001ea84fe69affbc2ec42b866084d77b48a46182ce14016eb8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "それまでの行動を続ける",
           "gloss": "～し続ける",
           "status": "verified"
@@ -592,7 +578,7 @@
         {
           "key": "extra/come on",
           "fingerprint": "aeb11b139e5eeb2c26d1bcb4a05a0ebcd61dea2e8f95bdfd971a52bf9e78d4e0",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "ためらう相手の次の動きを促す",
           "gloss": "さあ",
           "status": "verified"
@@ -600,7 +586,7 @@
         {
           "key": "extra/hold on",
           "fingerprint": "b2cd89c3b9947e092060b459e50856a7270a7f0bd9798ed0115ab3a66035159f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "今の状態をもう少し保つ",
           "gloss": "ちょっと待つ",
           "status": "verified"
@@ -626,7 +612,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "相手と向き合う",
+          "image": "同じ場に並べて捉える",
           "origin": {
             "parts": [
               {
@@ -636,21 +622,7 @@
             ],
             "meaning": "向かい合って、対して"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "同じ場に伴う",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 wiþ",
-                "meaning": "～に対して、～の近くに"
-              }
-            ],
-            "meaning": "近くに、そばに"
-          },
-          "bridge": "そばにある物から、動作に伴う道具・状態・事情へ。"
+          "bridge": "同じ場にいれば仲間にも向き合う相手にもなる。動作に道具や状況を添えることもできる。"
         }
       ],
       "examples": [
@@ -673,7 +645,7 @@
         {
           "key": "mw/1/preposition/2a/1",
           "fingerprint": "e3dc2424127ad6c78fd206991f1146c14c6e6122e5c6122779c09bdd95fd414b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "同じ物を一緒に使う",
           "gloss": "～と共同で",
           "status": "verified"
@@ -698,7 +670,7 @@
           "key": "mw/1/preposition/2d/1",
           "fingerprint": "03c3fc2bfe3d9b2851dbbcdccedd519e2f6567da185b976fb34220ebacab888c",
           "core": "c1",
-          "interpretation": "排除を求める対象を叫ぶ",
+          "interpretation": "退けたい相手を掛け声に添える",
           "gloss": "～を撤廃せよ",
           "status": "verified"
         },
@@ -729,7 +701,7 @@
         {
           "key": "mw/1/preposition/3b/1",
           "fingerprint": "f35c85f3b56ff6a4423db4f4a71c1248d7542b67e784144f1a614ed1d42f0f74",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "意見が同じ側にある",
           "gloss": "～に賛成だ",
           "status": "verified"
@@ -737,7 +709,7 @@
         {
           "key": "mw/1/preposition/3c/1",
           "fingerprint": "db82e6b1d2bd8c6b766ebd8e0e45c411310c2f8a3b341ae69ffd6ba9fa3c4512",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手の側に立って支える",
           "gloss": "～の味方だ",
           "status": "verified"
@@ -745,7 +717,7 @@
         {
           "key": "mw/1/preposition/3d/1",
           "fingerprint": "22a9245f052e59659ad53c18d0b1c984fb9f20dd0e2c4975dc92f1e4368bb3fb",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "実力のある相手と並んで進める",
           "gloss": "～に負けずに",
           "status": "verified"
@@ -753,7 +725,7 @@
         {
           "key": "mw/1/preposition/4a/1",
           "fingerprint": "10e5224b02654894ced48a3cf3e46aa03249d8dceb24a8266438f45383d14da4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "主になる料理に添える",
           "gloss": "～と一緒に",
           "status": "verified"
@@ -761,7 +733,7 @@
         {
           "key": "mw/1/preposition/4b/1",
           "fingerprint": "793cb4020f1e624858c92a47d85c5e616683d06d7baffbe41602c89310b7dd49",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "付属する分も全体に含める",
           "gloss": "～込みで",
           "status": "verified"
@@ -777,7 +749,7 @@
         {
           "key": "mw/1/preposition/5b/1",
           "fingerprint": "defa968147dc54bd3c8f1a91d5796fed43a131c6e8532749e22375f670d45b1a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "同じ事情を持つ人々に重ねる",
           "gloss": "～と同様に",
           "status": "verified"
@@ -785,7 +757,7 @@
         {
           "key": "mw/1/preposition/6a/1",
           "fingerprint": "9070af601691ec646521b58662344f49fae44546500fed91fbb81a687df2db22",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "手元で動作に使う道具",
           "gloss": "～を使って",
           "status": "verified"
@@ -793,7 +765,7 @@
         {
           "key": "mw/1/preposition/6a/2",
           "fingerprint": "0db662760d4ce8021cba2d2343c63a3b9ed3908ac1ef4130a9d0662579ecd5ef",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "動作に伴う感情が原因になる",
           "gloss": "～のあまり",
           "status": "verified"
@@ -801,7 +773,7 @@
         {
           "key": "mw/1/preposition/7a/1",
           "fingerprint": "d078da227b919eafd55c2ebca2f336ef6f7c1febd8b78ea2f5fe72a7a07bf3a6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "どんな態度を伴うかを示す",
           "gloss": "～を込めて",
           "status": "verified"
@@ -809,7 +781,7 @@
         {
           "key": "mw/1/preposition/7b/1",
           "fingerprint": "f7db6e45c528e264f578959a719f3c1db06734b7c884d5d81ec6e66f8038969e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "主動作と同時に続く状態",
           "gloss": "～をつけたまま",
           "status": "verified"
@@ -817,15 +789,15 @@
         {
           "key": "mw/1/preposition/7c/1",
           "fingerprint": "c6c8f7bae6e1bd20fa1a3bde8e0f36af6608be18b129d0f0d10866c3d102246b",
-          "core": "c2",
-          "interpretation": "逃げた時点で残っていたけが",
+          "core": "c1",
+          "interpretation": "逃げた時に伴っていたけが",
           "gloss": "～を負って",
           "status": "verified"
         },
         {
           "key": "mw/1/preposition/8a(1)/1",
           "fingerprint": "aea904412b77480f2f1f01f09c8a6b9a9e80c870d9c34936be141f3a5295492e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "持参した物が一緒に到着する",
           "gloss": "～を携えて",
           "status": "verified"
@@ -833,7 +805,7 @@
         {
           "key": "mw/1/preposition/8a(2)/1",
           "fingerprint": "0df0cd2cb7c2c96847a144e4461ae037be1e77e196bdf1e26d0f3bb334acdc88",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手の手元に残して任せる",
           "gloss": "～に預けて",
           "status": "verified"
@@ -841,7 +813,7 @@
         {
           "key": "mw/1/preposition/8b/1",
           "fingerprint": "870580a844a0277a84910bce8fb6e28a88bf14aff9e08a65d2bae453ca1bf30c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "その人に備わった特徴",
           "gloss": "～のある",
           "status": "verified"
@@ -849,7 +821,7 @@
         {
           "key": "mw/1/preposition/9a/1",
           "fingerprint": "ca651558133aec5d62459244a142931349aba65eb6c422e217cbd07ae666aec8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一つの変化に別の変化が伴う",
           "gloss": "～とともに",
           "status": "verified"
@@ -857,7 +829,7 @@
         {
           "key": "mw/1/preposition/9b/1",
           "fingerprint": "256061f6e486f6c1fab9946f75bd9c8072dc029b19e69cfaf4cd2273afce0920",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一方が増えるにつれて他方も増す",
           "gloss": "～に応じて",
           "status": "verified"
@@ -865,7 +837,7 @@
         {
           "key": "mw/1/preposition/10a/1",
           "fingerprint": "b5999ce349e2b03e4aee986501ee0c1311038f3d9819230f2f376c518c317df6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "欠点も含めたうえでなお",
           "gloss": "～があっても",
           "status": "verified"
@@ -873,7 +845,7 @@
         {
           "key": "mw/1/preposition/10b/1",
           "fingerprint": "74f4cedc81f346f15ae0eb620438ad90a10a4e047d3d3ab964b3962c68beaf0e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "例外として伴う差を認める",
           "gloss": "～を除けば",
           "status": "verified"
@@ -881,7 +853,7 @@
         {
           "key": "mw/1/preposition/11/1",
           "fingerprint": "4e0db28ae086f51b6b82ff88d9b252c8d472243a7c861cf0cb50ffbe7d241856",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "流れと同じ向きに進む",
           "gloss": "～に乗って",
           "status": "verified"
@@ -889,7 +861,7 @@
         {
           "key": "extra/with A doing",
           "fingerprint": "9f0ff5bda6e0c45e220dcb90342074c0c61e34324e7787102e6b227d05d53dbd",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "同時に起きていることが妨げになる",
           "gloss": "～していては",
           "status": "verified"
@@ -897,7 +869,7 @@
         {
           "key": "extra/with A done",
           "fingerprint": "14cd07f8942251aa43622cd6efb73899e8478ef77f1f94df0f8010041e33b3fd",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "体の一部がある状態に保たれる",
           "gloss": "～を組んで",
           "status": "verified"
@@ -905,7 +877,7 @@
         {
           "key": "extra/with A 形容詞",
           "fingerprint": "cf459b8ab2d4d923d047c9631165b32c5967350f06c42da32741973610266ed1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "体の一部がどんな状態かを添える",
           "gloss": "～がいっぱいのまま",
           "status": "verified"
@@ -913,15 +885,15 @@
         {
           "key": "extra/with A 前置詞句",
           "fingerprint": "7d25a9c54f83535e7adaf76c0a76d16355ba2c3e7d41d7a476d9882fcf4f823a",
-          "core": "c2",
-          "interpretation": "一緒にいる物の位置まで添える",
+          "core": "c1",
+          "interpretation": "手元にある物とその位置を添える",
           "gloss": "～を抱えて",
           "status": "verified"
         },
         {
           "key": "extra/with A to do",
           "fingerprint": "86d9223c6786540adbcf6ddc9dde1d140d62a62014d68ea985e8d29724f1ecaa",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "これからする課題を事情として添える",
           "gloss": "～する必要があり",
           "status": "verified"
@@ -929,7 +901,7 @@
         {
           "key": "extra/provide A with B",
           "fingerprint": "14031041ef21bf6e2d6df05390776e6dd011538896b7dc01aa72832df130b628",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手の手元に必要な物を届ける",
           "gloss": "～を提供する",
           "status": "verified"
@@ -937,8 +909,8 @@
         {
           "key": "extra/replace A with B",
           "fingerprint": "15f153a93fb8707bc5ff6951d87768e3cee2e1ae207405c82949c067ec45d320",
-          "core": "c2",
-          "interpretation": "入れ替えた後に残る物",
+          "core": "c1",
+          "interpretation": "交換後に代わりに収まる物",
           "gloss": "～と取り替える",
           "status": "verified"
         },
@@ -969,7 +941,7 @@
         {
           "key": "extra/catch up with",
           "fingerprint": "555a1304fe309df19d791a75ad0fd48709f70862341411981721b339c61504a8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "差を縮めて相手と並ぶ",
           "gloss": "～に追いつく",
           "status": "verified"
@@ -977,8 +949,8 @@
         {
           "key": "extra/come up with",
           "fingerprint": "e30dbf34fae049295f6a36bfc0c5d534f35573919836be9d4dd9fd3deedcc291",
-          "core": "c2",
-          "interpretation": "考えを生み出して提示する",
+          "core": "c1",
+          "interpretation": "新しい考えを携えて現れる",
           "gloss": "～を思いつく",
           "status": "verified"
         },
@@ -994,14 +966,14 @@
           "key": "extra/to begin with",
           "fingerprint": "246aba1cbff341d74a0be004fb30792488ea1674766e024474958af32246e69e",
           "core": "c1",
-          "interpretation": "話の出発点を振り返る",
+          "interpretation": "最初に取り上げる事柄を示す",
           "gloss": "そもそも",
           "status": "verified"
         },
         {
           "key": "extra/what with A and B",
           "fingerprint": "22f0cb6f291ac85ff5abd0f03cb887cfbf76f8f63a36db4843e7a1de87f72f34",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "事情がいくつも重なり結果を招く",
           "gloss": "～やら…やらで",
           "status": "verified"
@@ -1009,7 +981,7 @@
         {
           "key": "extra/by A",
           "status": "verified",
-          "core": "c2",
+          "core": "c1",
           "gloss": "～で",
           "interpretation": "動作に使った道具を添える",
           "fingerprint": "7ea2516b9cb4d0f13b57aed5d056889592f53ff6cd892a1faf0918fa283f3344"

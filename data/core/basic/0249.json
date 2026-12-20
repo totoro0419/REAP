@@ -342,7 +342,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "手元から離れる",
+          "image": "つかんでおけず手を離れる",
           "origin": {
             "parts": [
               {
@@ -352,35 +352,7 @@
             ],
             "meaning": "失われる・滅びる"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "勝ちを逃す",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 losian",
-                "meaning": "失われる・滅びる"
-              }
-            ],
-            "meaning": "失われる・滅びる"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "つながりが切れる",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 losian",
-                "meaning": "失われる・滅びる"
-              }
-            ],
-            "meaning": "失われる・滅びる"
-          },
-          "bridge": ""
+          "bridge": "手元の物や人とのつながりを失うほか、つかめたはずの勝利や機会を逃す場合にも使う。"
         }
       ],
       "examples": [
@@ -404,7 +376,7 @@
           "key": "mw/1/vt/3a/1",
           "fingerprint": "e8e654b5e993f2d45e169ccb813f44f706d55d4cd15ab0f521baacc2b01dd268",
           "core": "c1",
-          "interpretation": "大切な人が亡くなる",
+          "interpretation": "死によって大切な人を失う",
           "gloss": "亡くす",
           "status": "verified"
         },
@@ -427,7 +399,7 @@
         {
           "key": "mw/1/vt/4b(1)/1",
           "fingerprint": "38a6214698194167f0c6e3fd0a001e9634c45e3bffc060f2811bc6c3a5e3df89",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "狙っていた役が他人に渡る",
           "gloss": "奪われる",
           "status": "verified"
@@ -435,15 +407,15 @@
         {
           "key": "mw/1/vt/4b(2)/1",
           "fingerprint": "1f6123763fac6e2dfb586b337f1a7bc0336633a87cb8ccf8ca4023a8072a1a81",
-          "core": "c2",
-          "interpretation": "争った末に勝利を逃す",
+          "core": "c1",
+          "interpretation": "争った勝利が相手の手に渡る",
           "gloss": "負ける",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/4c/1",
           "fingerprint": "0cc47a53e77855dffaee8b64747dd51f350b25795ace93f81df3143394ac0753",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "音に遮られて言葉を追えない",
           "gloss": "聞き逃す",
           "status": "verified"
@@ -467,7 +439,7 @@
         {
           "key": "mw/1/vt/7a/1",
           "fingerprint": "b23217625fcaff25eaee4c24d33f99e5ae6f110bba274e14720eb4cabfd4be49",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "自分の位置が分からなくなる",
           "gloss": "迷い込む",
           "status": "verified"
@@ -475,7 +447,7 @@
         {
           "key": "mw/1/vt/7b/1",
           "fingerprint": "f0a980326a540a92a315b0e1cf535a88160018d9083a23ffb7719e12f2dbf511",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "周囲への意識が消える",
           "gloss": "没頭する",
           "status": "verified"
@@ -483,7 +455,7 @@
         {
           "key": "mw/1/vt/8a/1",
           "fingerprint": "f590cb9c10a92ca27c9817242ed950948c1570de1553407631792c270feecc52",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "進むべき道が分からなくなる",
           "gloss": "道に迷う",
           "status": "verified"
@@ -491,7 +463,7 @@
         {
           "key": "mw/1/vt/8b/1",
           "fingerprint": "5f6653f5bcf6ca0588e69b5f7bfc7243683be204441e7afdbbbd3a56e9b2cf90",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "追手とのつながりを断つ",
           "gloss": "まく",
           "status": "verified"
@@ -499,7 +471,7 @@
         {
           "key": "mw/1/vt/9/1",
           "fingerprint": "6dfca6dfd772d7348e8bbfe8c949106be8aa9daebf139b97252a44db73e26fac",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "視線で相手を追えなくなる",
           "gloss": "見失う",
           "status": "verified"
@@ -524,7 +496,7 @@
           "key": "mw/1/vt/12a/1",
           "fingerprint": "a0130670937ae451b79db30363c034b1668519fdffb6a8f78ea637bf35fcd3dc",
           "core": "c1",
-          "interpretation": "船が海上で失われる",
+          "interpretation": "船が海で帰らぬものになる",
           "gloss": "遭難する",
           "status": "verified"
         },
@@ -547,8 +519,8 @@
         {
           "key": "mw/1/vi/2/1",
           "fingerprint": "b16080e1099353ebc564a623fd6c2cde94ec8923e6877728298b6c6036eedc8f",
-          "core": "c2",
-          "interpretation": "相手に敗れて勝利を逃す",
+          "core": "c1",
+          "interpretation": "相手に勝ちを持っていかれる",
           "gloss": "負ける",
           "status": "verified"
         },
@@ -556,14 +528,14 @@
           "key": "mw/1/vi/3/1",
           "fingerprint": "616e7f7a2bf71e76ff331a43fc33466f539f7f9eb2568d728939099ee20c42ef",
           "core": "c1",
-          "interpretation": "正しい時刻より後れを取る",
+          "interpretation": "時計が正しい時刻に追いつけない",
           "gloss": "遅れる",
           "status": "verified"
         },
         {
           "key": "extra/lose touch with",
           "fingerprint": "402ee3778f07a1896b693a7ceadd2a01b70fd1d8c74d48e21621c1759aab70d0",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "やり取りが途絶える",
           "gloss": "疎遠になる",
           "status": "verified"
@@ -571,7 +543,7 @@
         {
           "key": "extra/lose sight of",
           "fingerprint": "50eca388e3e17ea16df689e2f3ebc54610e6b235a4165eaefc03b2d6e664197c",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "目標を意識しなくなる",
           "gloss": "見失う",
           "status": "verified"
@@ -579,7 +551,7 @@
         {
           "key": "extra/lose track of",
           "fingerprint": "fbb260024db9f6a99d204955e3f51a5526ad36527ae90156d609c70b199d53ad",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "経過を追えなくなる",
           "gloss": "時間を忘れる",
           "status": "verified"
@@ -588,7 +560,7 @@
           "key": "extra/lose one's temper",
           "fingerprint": "7111aabd98830f07520c9963197058964a0ea958ba284bb30151294a4b9cf9cb",
           "core": "c1",
-          "interpretation": "抑えていた感情があふれる",
+          "interpretation": "感情を抑える力を失う",
           "gloss": "腹を立てる",
           "status": "verified"
         },
@@ -611,7 +583,7 @@
         {
           "key": "extra/lose out on",
           "fingerprint": "53ea7fe72335595b5b3a464abaa59d1b5074f09dc6fdfea51a6816ec469a0d47",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "機会をつかみ損ねる",
           "gloss": "逃す",
           "status": "verified"
@@ -619,7 +591,7 @@
         {
           "key": "extra/lose ground to",
           "fingerprint": "2f050452dae131a899df0ed5a1c3f23924dffc4f09ae1db2d5416e84d083e46f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "競争で優位な位置を譲る",
           "gloss": "劣勢になる",
           "status": "verified"
@@ -627,8 +599,8 @@
         {
           "key": "extra/be lost on",
           "fingerprint": "9e05f14791198b784aa71fe050bc9d6a625a1070a7081a0ba1ed9003795e2843",
-          "core": "c3",
-          "interpretation": "面白さが相手まで届かない",
+          "core": "c1",
+          "interpretation": "相手が面白さをつかめない",
           "gloss": "通じない",
           "status": "verified"
         },

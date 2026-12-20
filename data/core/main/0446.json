@@ -230,23 +230,13 @@
       "cores": [
         {
           "id": "c1",
-          "image": "動きを止めて落ち着く",
+          "image": "動かずその場にとどまる",
           "origin": {
             "parts": [
               {
                 "form": "古英語 reste",
                 "meaning": "休息・静けさ"
-              }
-            ],
-            "meaning": "活動が止まり静かになること"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "そのまま残る",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "re-",
                 "meaning": "後ろに"
@@ -256,9 +246,9 @@
                 "meaning": "立つ"
               }
             ],
-            "meaning": "後に残る"
+            "meaning": "活動が止まり静かになること"
           },
-          "bridge": ""
+          "bridge": "体なら動きを止めて休む。残りを表す語は由来が異なるが、一部を取った後もそこにとどまるものと捉えられる。"
         }
       ],
       "examples": [
@@ -394,7 +384,7 @@
           "key": "mw/2/vi/4/1",
           "fingerprint": "9248fe4371ba5a8c06a3d867e44bf17ee99f3f323b48e790781248b255c6dab2",
           "core": "c1",
-          "interpretation": "重みを支えに預けている",
+          "interpretation": "支えの上で重みが落ち着く",
           "gloss": "支えられている",
           "status": "verified"
         },
@@ -417,8 +407,8 @@
         {
           "key": "mw/2/vi/6/1",
           "fingerprint": "e8a61a59784347105d4a7d7615a1b77eba4b6fbc2bad3b06a61d55499da9b10b",
-          "core": "c2",
-          "interpretation": "判断する権限がその手に残る",
+          "core": "c1",
+          "interpretation": "判断する権限がその人のもとにある",
           "gloss": "～に委ねられている",
           "status": "verified"
         },
@@ -481,16 +471,16 @@
         {
           "key": "mw/4/noun/—/1",
           "fingerprint": "45365a0910ee4f6baac8d3ebc71350068e7c61d6c6669c8c17cbcb26472e85dc",
-          "core": "c2",
-          "interpretation": "一部を取り除いたあとの全て",
+          "core": "c1",
+          "interpretation": "一部を取ってもそこに残る分",
           "gloss": "残り",
           "status": "verified"
         },
         {
           "key": "extra/rest assured",
           "fingerprint": "1b7eb7926d460d3c7e6fde06db3f989cf5edc3b5d373d45f9672550fa4d8749c",
-          "core": "c2",
-          "interpretation": "不安を抱かずにいられる",
+          "core": "c1",
+          "interpretation": "不安のない状態でいられる",
           "gloss": "安心してよい",
           "status": "verified"
         },
@@ -521,8 +511,8 @@
         {
           "key": "extra/the rest of",
           "fingerprint": "78c7a7de8be91c579f9ba014189c8ed0b48e98ddfff4e36c2c7337e0b85746d8",
-          "core": "c2",
-          "interpretation": "過ぎた分を除いた時間",
+          "core": "c1",
+          "interpretation": "過ぎた分を除いてまだ残る時間",
           "gloss": "残りの時間",
           "status": "verified"
         }

@@ -275,21 +275,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "前に面する側",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 frons",
-                "meaning": "額・正面"
-              }
-            ],
-            "meaning": "額・正面"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "人に見せる顔",
+          "image": "相手に向かって表に出る面",
           "origin": {
             "parts": [
               {
@@ -314,7 +300,7 @@
         {
           "key": "mw/1/noun/1a(1).also/1",
           "fingerprint": "26dddb6972c23dde332f1a3b10a0ab59f0bb63f1c852be9872fbd1c06a306e35",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "感情が表に出る顔つき",
           "gloss": "表情",
           "status": "verified"
@@ -330,7 +316,7 @@
         {
           "key": "mw/1/noun/1b/1",
           "fingerprint": "e27212b995eb32132826febbb2b1f8e897dd8337d2ea1640c0752519bdf3e1d8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "内心を隠す表情を作る",
           "gloss": "ふり",
           "status": "verified"
@@ -362,7 +348,7 @@
         {
           "key": "mw/1/noun/2b(1)/1",
           "fingerprint": "683782c54c17f8334fd88b18fe65629d18e15cea20e6b2492c5d22631cc57cfe",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "問題に向き合う姿勢を外に示す",
           "gloss": "態度",
           "status": "verified"
@@ -458,7 +444,7 @@
         {
           "key": "mw/1/noun/7a/1",
           "fingerprint": "81c8bacfb5cc0975f554eb79dc68b138fa31a83eab99a359bff33cea1cd434d8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "裏の活動を隠す表向きの組織",
           "gloss": "隠れみの",
           "status": "verified"
@@ -466,7 +452,7 @@
         {
           "key": "mw/1/noun/7b/1",
           "fingerprint": "5d6c85b5dff7e629a5967c6380a2b7cdc230f1c1f87a979349f3930d3c66579b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "実権を持つ人の代わりに表に出る",
           "gloss": "名目上の代表",
           "status": "verified"
@@ -490,7 +476,7 @@
         {
           "key": "mw/2/vi/2a/1",
           "fingerprint": "ceb4553cb58a32ebe5f0ab2d46f7ea1f09a8a42867a24b1131c3c09640a79a98",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "背後の人に代わって表に立つ",
           "gloss": "隠れみのになる",
           "status": "verified"
@@ -498,7 +484,7 @@
         {
           "key": "mw/2/vi/2b/1",
           "fingerprint": "bd9471bed551a193e6c3d4b8e9119e11410f8eae9a0764a63cc8cc9309cc6e98",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "本心と違う顔を見せる",
           "gloss": "強がる",
           "status": "verified"
@@ -563,7 +549,7 @@
           "key": "mw/2/vt/7/1",
           "fingerprint": "a4dcd76293a57d8d8e0525ee5501e5ccbe176f79a1bf727f47156a44f19a233e",
           "core": "c1",
-          "interpretation": "支払う時を先へ繰り上げる",
+          "interpretation": "相手より先に支払いを引き受ける",
           "gloss": "立て替える",
           "status": "verified"
         },
@@ -578,7 +564,7 @@
         {
           "key": "mw/3/adjective/1b/1",
           "fingerprint": "a4b1762e2683d394a24358a027bfd6b89d4db1c317a3784d1f08399040e8a70c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "背後の実態を隠すための",
           "gloss": "表向きの",
           "status": "verified"
@@ -618,7 +604,7 @@
         {
           "key": "extra/up front about",
           "fingerprint": "0d30c5f75b0d53a3b91a971172af4e32a7d3770e9cc4510b693e8dcb1760e6e7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "隠さず初めから表に出す",
           "gloss": "率直な",
           "status": "verified"

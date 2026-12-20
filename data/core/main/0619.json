@@ -12,31 +12,17 @@
       "cores": [
         {
           "id": "c1",
-          "image": "力で形や向きが変わる",
+          "image": "まっすぐなものをしならせる",
           "origin": {
             "parts": [
               {
                 "form": "古英語 bendan",
-                "meaning": "弓をしならせる"
+                "meaning": "弓をしならせる、ひもで縛る"
               }
             ],
             "meaning": "弦を張って弓を曲げる"
           },
-          "bridge": "弓のしなりを進路や考えの変化に重ねる。"
-        },
-        {
-          "id": "c2",
-          "image": "ひもで結び留める",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 bendan",
-                "meaning": "ひもで縛る"
-              }
-            ],
-            "meaning": "結んで固定する"
-          },
-          "bridge": ""
+          "bridge": "弓を張るように力をかけると向きが変わる。綱なら曲げて相手に回すことで結び留められる。"
         }
       ],
       "examples": [
@@ -75,8 +61,8 @@
         {
           "key": "mw/1/vt/3/1",
           "fingerprint": "757a1e11de03cffb8480cc47c0f1a92634d0c379b9572a21eb5a9d0fa2f98589",
-          "core": "c2",
-          "interpretation": "綱で帆を横木に留める",
+          "core": "c1",
+          "interpretation": "綱を横木に回して帆を留める",
           "gloss": "結び付けた",
           "status": "verified"
         },
@@ -187,8 +173,8 @@
         {
           "key": "mw/3/noun/2/1",
           "fingerprint": "edad62becccf73916c46999e98523b760dff0e4a9a34dbca4914351e9398a9c3",
-          "core": "c2",
-          "interpretation": "二本の綱をつなぐ結び目",
+          "core": "c1",
+          "interpretation": "綱を互いに折り返してつなぐ結び目",
           "gloss": "一重つぎ",
           "status": "verified"
         },
@@ -196,7 +182,7 @@
           "key": "extra/bend over backward",
           "fingerprint": "6a5c93fd732b536d5ee323e51e20b015fbd5ca57dffe98498c26a6530fcdb0c4",
           "core": "c1",
-          "interpretation": "無理な姿勢を取るほど相手に尽くす",
+          "interpretation": "無理に体を反らすほど相手に尽くす",
           "gloss": "できる限り尽くした",
           "status": "verified"
         },
@@ -212,7 +198,7 @@
           "key": "extra/drive someone around the bend",
           "fingerprint": "0a01b4dc284839bf3a35f145d4c55d5a7a5843d3736a44b46e2245a213420863",
           "core": "c1",
-          "interpretation": "平静を失わせるほどいら立たせる",
+          "interpretation": "限度を越えて平静を失わせる慣用句",
           "gloss": "気が変になりそうだ",
           "status": "verified"
         }

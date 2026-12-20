@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "望ましい状態から外れる",
+          "image": "望ましい水準から外れる",
           "origin": {
             "parts": [
               {
@@ -22,21 +22,7 @@
             ],
             "meaning": "不十分な・不運な（起源不詳）"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "並外れてすごい",
-          "origin": {
-            "parts": [
-              {
-                "form": "中英語 bad",
-                "meaning": "不十分な・不運な（起源不詳）"
-              }
-            ],
-            "meaning": "不十分な・不運な（起源不詳）"
-          },
-          "bridge": "俗語では悪いという評価を反転させる。"
+          "bridge": "普通は期待を下回る。俗語では「ひどい」の評価を逆転して、並外れた腕前をほめることもある。"
         }
       ],
       "examples": [
@@ -171,8 +157,8 @@
         {
           "key": "mw/1/adjective/10a/1",
           "fingerprint": "833b9f8d0433f91cac2b7a72da11bb0ea42751fc2afc9c271d6d0a9db29314d3",
-          "core": "c2",
-          "interpretation": "卓越した腕前をたたえる",
+          "core": "c1",
+          "interpretation": "「やばい」と悪い評価を反転してほめる",
           "gloss": "最高の",
           "status": "verified"
         },
@@ -430,7 +416,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "日が沈んでからの時間",
+          "image": "日の光が消えた時間",
           "origin": {
             "parts": [
               {
@@ -440,21 +426,7 @@
             ],
             "meaning": "夜・暗闇"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "光のない暗さ",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 niht",
-                "meaning": "夜・暗闇"
-              }
-            ],
-            "meaning": "夜・暗闇"
-          },
-          "bridge": ""
+          "bridge": "その時間の暗さは、先の見えない苦しみのたとえにもなる。"
         }
       ],
       "examples": [
@@ -485,7 +457,7 @@
         {
           "key": "mw/1/noun/3a/1",
           "fingerprint": "84c1f0e6e4360ed6592c6c7eaad9df90685f4e3f99a587bc92ad2d92b8823313",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "辺りを包む日のない暗さ",
           "gloss": "夜の闇",
           "status": "verified"
@@ -493,7 +465,7 @@
         {
           "key": "mw/1/noun/3b(1)/1",
           "fingerprint": "c0b45b9c764cfbc46521e61c27c9372479a287023dc176bab520d3e706acf026",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "苦しみの期間を闇に重ねる",
           "gloss": "暗黒の時代",
           "status": "verified"
@@ -501,7 +473,7 @@
         {
           "key": "mw/1/noun/3b(2)/1",
           "fingerprint": "a3713e5a113bf2d5bbd0f9d2ba90314f2eb4e432f657aab9ac1e1313f97094f3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "善悪を見失った状態を闇に重ねる",
           "gloss": "道徳的暗黒",
           "status": "verified"

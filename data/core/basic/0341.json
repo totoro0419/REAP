@@ -230,7 +230,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "支えて運ぶ",
+          "image": "荷を支えて先へ運ぶ",
           "origin": {
             "parts": [
               {
@@ -240,49 +240,7 @@
             ],
             "meaning": "荷車で運ぶ"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "身に帯びる",
-          "origin": {
-            "parts": [
-              {
-                "form": "古北仏語 carrier",
-                "meaning": "荷車で運ぶ"
-              }
-            ],
-            "meaning": "荷車で運ぶ"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "力を支える",
-          "origin": {
-            "parts": [
-              {
-                "form": "古北仏語 carrier",
-                "meaning": "荷車で運ぶ"
-              }
-            ],
-            "meaning": "荷車で運ぶ"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c4",
-          "image": "勢いで通す",
-          "origin": {
-            "parts": [
-              {
-                "form": "古北仏語 carrier",
-                "meaning": "荷車で運ぶ"
-              }
-            ],
-            "meaning": "荷車で運ぶ"
-          },
-          "bridge": ""
+          "bridge": "荷を支えている間は身に帯びている。人や計画を支えて先へ進めば、成果にも届く。"
         }
       ],
       "examples": [
@@ -305,7 +263,7 @@
         {
           "key": "mw/1/vt/4/1",
           "fingerprint": "2c3f50b001624c45ecccdb352a2caa733d918c322ccb9db5568c5bf9229bf3df",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "話の勢いで聴衆を引き込む",
           "gloss": "心をつかむ",
           "status": "verified"
@@ -313,7 +271,7 @@
         {
           "key": "mw/1/vt/5/1",
           "fingerprint": "a5f673838824d77ef05a0ecdec461edc413d6a6c0e50783ebe017d9f19c317ce",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "競争の末に賞を手にして去る",
           "gloss": "獲得する",
           "status": "verified"
@@ -337,7 +295,7 @@
         {
           "key": "mw/1/vt/8a/1",
           "fingerprint": "15e32826f312c01f6aba4840977e8cb0b2497610160b4995c551d64469e1fdbf",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "使えるよう身近に持つ",
           "gloss": "携帯する",
           "status": "verified"
@@ -345,15 +303,15 @@
         {
           "key": "mw/1/vt/8b/1",
           "fingerprint": "fa0ab573cbde7bdf9bcc53c6d265ca9743842685b6feac2641cdc572d1b7b84d",
-          "core": "c2",
-          "interpretation": "枝の上に花をつける",
+          "core": "c1",
+          "interpretation": "枝が花を支えている",
           "gloss": "つける",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/8b.also/1",
           "fingerprint": "fed30c0b4a0946f0fc0ddf7295e60a2b7249fa6990c52e83460f4009e687ca0a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "胎内で子を育てている",
           "gloss": "身ごもる",
           "status": "verified"
@@ -361,7 +319,7 @@
         {
           "key": "mw/1/vt/8c/1",
           "fingerprint": "68b1c935b52159a4abbc8cc464be28222cfc7b462ae9a228cf8882d3098abb9a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "病原体を体内に保ち運ぶ",
           "gloss": "媒介する",
           "status": "verified"
@@ -369,7 +327,7 @@
         {
           "key": "mw/1/vt/8d/1",
           "fingerprint": "d4782f91a18d4a4c07478a1c18ac1e36ba9c752ca7762286ea1d83365cba621c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "遺伝的な特徴を内に持つ",
           "gloss": "保有する",
           "status": "verified"
@@ -377,7 +335,7 @@
         {
           "key": "mw/1/vt/8d/2",
           "fingerprint": "91099cb16bba78accd8a6015f9a49b12b3830e9232e3113f4bb2c2d7ce43f4ac",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "形質が出なくても遺伝子を持つ",
           "gloss": "保因する",
           "status": "verified"
@@ -385,7 +343,7 @@
         {
           "key": "mw/1/vt/9a/1",
           "fingerprint": "469e4aed38b227c5f4cf71335fb009b726c0d647916cf8df09695c4af86e8e45",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "出来事の跡が表面に残る",
           "gloss": "とどめる",
           "status": "verified"
@@ -393,7 +351,7 @@
         {
           "key": "mw/1/vt/9b/1",
           "fingerprint": "9d321aea0f549b08a6dbdb0f59e1018c72cd3fe3601afbf2048beb81780d36ff",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "行為に罰が伴う",
           "gloss": "罰金が科される",
           "status": "verified"
@@ -409,7 +367,7 @@
         {
           "key": "mw/1/vt/11/1",
           "fingerprint": "fb41becc8aa97b97fb9eb45816aabcee6a72cafbb824c3b74333a36c600a9e03",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "上からの荷重を受ける",
           "gloss": "支える",
           "status": "verified"
@@ -417,8 +375,8 @@
         {
           "key": "mw/1/vt/12/1",
           "fingerprint": "c6de5e1a888ff0734052c1927ea8babcde9ec9709f648269bfde0b461ffbe90a",
-          "core": "c3",
-          "interpretation": "土地が作物を育てて実らせる",
+          "core": "c1",
+          "interpretation": "土地が作物の生育を支える",
           "gloss": "産する",
           "status": "verified"
         },
@@ -433,7 +391,7 @@
         {
           "key": "mw/1/vt/14a/1",
           "fingerprint": "c48c326c396d43b786f84d5a5d34e4f122ee3a3eb722f620122489b56b399652",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "売るために商品を置いている",
           "gloss": "取り扱う",
           "status": "verified"
@@ -441,7 +399,7 @@
         {
           "key": "mw/1/vt/14b/1",
           "fingerprint": "ef3e61b8139d92b21dc2169930e8035f7308c9775ee3429cb73856ae65b84baa",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "土地が家畜を養える",
           "gloss": "養う",
           "status": "verified"
@@ -449,7 +407,7 @@
         {
           "key": "mw/1/vt/14c/1",
           "fingerprint": "fe3e82da19452fef0379622eda42528b575a53f2cdd05259476b45abe3ce56cc",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "名簿に載せて雇用を続ける",
           "gloss": "在籍させる",
           "status": "verified"
@@ -457,7 +415,7 @@
         {
           "key": "mw/1/vt/15/1",
           "fingerprint": "b8478722e1ca6ee014c9b1a37e40f7e50fe96ad66eafda510718383e54b333b4",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "一人の力で全体を成り立たせる",
           "gloss": "支える",
           "status": "verified"
@@ -473,24 +431,24 @@
         {
           "key": "mw/1/vt/17a/1",
           "fingerprint": "4fc4544eeeb6a685abcc8d0a70ac44774cd91090852efa9fd4d3c99696062aee",
-          "core": "c4",
-          "interpretation": "結果を自分の側に引き寄せる",
+          "core": "c1",
+          "interpretation": "勢いで勝利まで導く",
           "gloss": "勝利をもたらす",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/17a.especially/1",
           "fingerprint": "a8e4d4b4e68c3dcb83dec3acff77aaed82ca75914df7ead72c818dfe437b3c36",
-          "core": "c4",
-          "interpretation": "賛成が上回って議案が通る",
+          "core": "c1",
+          "interpretation": "賛成の力で議案が通る",
           "gloss": "可決される",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/17b/1",
           "fingerprint": "cde31f32a03ca99ae03bf1f1db8855ce008927dc15c5699933533aa0e4778774",
-          "core": "c4",
-          "interpretation": "選挙で地域の支持を勝ち取る",
+          "core": "c1",
+          "interpretation": "地域の支持を得て勝利に運ぶ",
           "gloss": "制する",
           "status": "verified"
         },
@@ -505,7 +463,7 @@
         {
           "key": "mw/1/vt/19b/1",
           "fingerprint": "46df1131a673fac1fd97c73fa724558f329d5b182b3cbeec3a672399e8177228",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "代金を後回しにして生活を支える",
           "gloss": "掛けで売る",
           "status": "verified"
@@ -521,7 +479,7 @@
         {
           "key": "mw/1/vt/21/1",
           "fingerprint": "8444cbb6bd3c5a5c9808c9b87295f30be8d262b419080b65f7642a3cce4c9a5f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "帆を広げた状態で進む",
           "gloss": "帆を張る",
           "status": "verified"
@@ -577,7 +535,7 @@
         {
           "key": "mw/1/vi/5/1",
           "fingerprint": "e0dae7e3c36cb3693ab0a18797667d069e8274f5921726b068c02fce52930f49",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "反対を越えて議案が通る",
           "gloss": "可決される",
           "status": "verified"
@@ -585,8 +543,8 @@
         {
           "key": "mw/1/vi/6/1",
           "fingerprint": "8a20d31b0866a1787d7b872991fa9d10d236681d8f80142ead125a59debb6d95",
-          "core": "c2",
-          "interpretation": "目的語を省き武器の携帯を指す",
+          "core": "c1",
+          "interpretation": "武器を身につけて歩く",
           "gloss": "銃を携帯する",
           "status": "verified"
         },
@@ -673,7 +631,7 @@
         {
           "key": "extra/get carried away",
           "fingerprint": "38615cdb1da3137052153f3ada2ce1299f40ccab48aaf1cb3dd04f970bb4dd00",
-          "core": "c4",
+          "core": "c1",
           "interpretation": "気持ちの勢いに流される",
           "gloss": "夢中になる",
           "status": "verified"
@@ -681,7 +639,7 @@
         {
           "key": "extra/carry someone through",
           "fingerprint": "15ddd474bb9921ddcd2b7e90ab9069eb56b5468357c69c17d9eab2a72d5d2ec5",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "困難な時期を越すまで支える",
           "gloss": "乗り切らせる",
           "status": "verified"
@@ -689,7 +647,7 @@
         {
           "key": "extra/carry weight",
           "fingerprint": "648773c2fb04b7c111c8f13d7800e43cb99ed12da289eacd17dbacd924469533",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "判断に影響する重みを持つ",
           "gloss": "重要視される",
           "status": "verified"
@@ -697,8 +655,8 @@
         {
           "key": "extra/carry off（成功させる）",
           "fingerprint": "8e470dc7c1e29689bbbcbd0356348879b5ddf465690c98be35d5d870f7e65e2f",
-          "core": "c4",
-          "interpretation": "難しい役目を最後まで果たす",
+          "core": "c1",
+          "interpretation": "役目を引き受け最後まで運ぶ",
           "gloss": "やり遂げる",
           "status": "verified"
         },
@@ -731,7 +689,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "父として導く人",
+          "image": "子を生み育てる父",
           "origin": {
             "parts": [
               {
@@ -741,21 +699,7 @@
             ],
             "meaning": "父・男性の祖先"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "生み出した源",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 fæder",
-                "meaning": "父・男性の祖先"
-              }
-            ],
-            "meaning": "父・男性の祖先"
-          },
-          "bridge": ""
+          "bridge": "父のように導く人にも、新しいものを生み出した源にも重なる。"
         }
       ],
       "examples": [
@@ -834,7 +778,7 @@
         {
           "key": "mw/1/noun/5a/1",
           "fingerprint": "4a8fc099bf0d0a2604c1e6460d0254d7a0de68b477b016c054e660a9baa2ee39",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "発明の基礎を築いた人物",
           "gloss": "生みの親",
           "status": "verified"
@@ -842,15 +786,15 @@
         {
           "key": "mw/1/noun/5b/1",
           "fingerprint": "867008eb88f1d8ffe6c8915dd7b37a5cdc2187f8e57e18be06d1246287d1e324",
-          "core": "c2",
-          "interpretation": "繁栄をもたらした源",
+          "core": "c1",
+          "interpretation": "繁栄を生み出した親に当たるもの",
           "gloss": "源",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/5c/1",
           "fingerprint": "bee87661e6169c9c4f100b730604a74cc164e663158571c5196d860fa34ec42f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "後の製品の原型になったもの",
           "gloss": "先駆け",
           "status": "verified"
@@ -882,7 +826,7 @@
         {
           "key": "mw/2/vt/1a/1",
           "fingerprint": "0bcbe3c9e4e701eb6f9b7c686dd7b791c83f642554df2f27e70451a2f79cd5f4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "雄親として子をもうける",
           "gloss": "父となる",
           "status": "verified"
@@ -890,8 +834,8 @@
         {
           "key": "mw/2/vt/3/1",
           "fingerprint": "112a52e67b24d24001773ac67868cebe4de93a390c820951c16cbf084faf3022",
-          "core": "c2",
-          "interpretation": "考案者を別人に見せかける",
+          "core": "c1",
+          "interpretation": "別人を発案の親に仕立てる",
           "gloss": "〜の発案にする",
           "status": "verified"
         },

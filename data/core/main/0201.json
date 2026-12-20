@@ -76,31 +76,21 @@
       "cores": [
         {
           "id": "c1",
-          "image": "目に入る",
+          "image": "視線で対象を捉える",
           "origin": {
             "parts": [
               {
                 "form": "古英語 gesiht",
                 "meaning": "見る力・見えたもの"
-              }
-            ],
-            "meaning": "見る働きとその対象"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "目を向ける先を定める",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "古英語 sihð",
                 "meaning": "視覚・見えるもの"
               }
             ],
-            "meaning": "目で捉えること"
+            "meaning": "見る働きとその対象"
           },
-          "bridge": "視線を合わせる動作から、照準やそのための器具へ。"
+          "bridge": "目で捉える力、捉えた光景、視線を対象に合わせる道具も指す。"
         }
       ],
       "examples": [
@@ -187,7 +177,7 @@
         {
           "key": "mw/1/noun/5d/1",
           "fingerprint": "01311899519ac5b55c8758178c0dab04acea9bbf79b62ef76d7064b226d730b1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "天体に視線を合わせ角度を測る",
           "gloss": "高度を観測する",
           "status": "verified"
@@ -211,7 +201,7 @@
         {
           "key": "mw/1/noun/8a/1",
           "fingerprint": "51f8a87e9446658c08d6d4081e0b6e947d1c5709e995c9686e2c5b447b2926d7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "対象に視線を合わせる道具",
           "gloss": "照準器",
           "status": "verified"
@@ -219,8 +209,8 @@
         {
           "key": "mw/1/noun/8b/1",
           "fingerprint": "a825393a916b503308c3a6caf6c129743f4fa3cbe90dfcf00c11baa894d02181",
-          "core": "c2",
-          "interpretation": "手に入れたいものに狙いを絞る",
+          "core": "c1",
+          "interpretation": "目当てのものに照準を合わせる",
           "gloss": "目標を定める",
           "status": "verified"
         },
@@ -243,7 +233,7 @@
         {
           "key": "mw/2/vi/1/1",
           "fingerprint": "9b33830bf2ae63a2abbbe81b42b9e0a0e9eeb9ac03dc0f1ed4909d6c279c7476",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "機器の向きに視線を沿わせる",
           "gloss": "狙いを定める",
           "status": "verified"
@@ -251,7 +241,7 @@
         {
           "key": "mw/2/vi/2/1",
           "fingerprint": "909dfeb462c30de6dc844d6a79ebdc64d61b8960cc56a37cbd920b699d9765b2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "端から先まで視線を通す",
           "gloss": "一直線に見通す",
           "status": "verified"

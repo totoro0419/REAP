@@ -368,7 +368,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "間に入って遮る",
+          "image": "間に立つ仕切り",
           "origin": {
             "parts": [
               {
@@ -378,35 +378,7 @@
             ],
             "meaning": "火などを遮るついたて"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "通すものを選ぶ",
-          "origin": {
-            "parts": [
-              {
-                "form": "古北フランス語 escren",
-                "meaning": "火などを遮るついたて"
-              }
-            ],
-            "meaning": "火などを遮るついたて"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "像を映す面",
-          "origin": {
-            "parts": [
-              {
-                "form": "古北フランス語 escren",
-                "meaning": "火などを遮るついたて"
-              }
-            ],
-            "meaning": "火などを遮るついたて"
-          },
-          "bridge": "光を受け止める幕から、映像を見せる装置へ。"
+          "bridge": "網の仕切りは通すものを選び、光を受け止める幕は映像を見せる面になる。"
         }
       ],
       "examples": [
@@ -461,7 +433,7 @@
         {
           "key": "mw/1/noun/3a/1",
           "fingerprint": "a1eb39b48d6069de480660cf3a90338d6181f21e4c8f31621515c908713365d1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "網の目で粒を大きさごとに分ける",
           "gloss": "ふるい",
           "status": "verified"
@@ -469,15 +441,15 @@
         {
           "key": "mw/1/noun/3b/1",
           "fingerprint": "1b0a2b56b533266c100a77d190a99e06ebad9dfe69572e158cb9d0b1bb159764",
-          "core": "c2",
-          "interpretation": "最初に候補を絞る手段",
+          "core": "c1",
+          "interpretation": "候補を最初のふるいにかける手段",
           "gloss": "一次選考",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/3d/1",
           "fingerprint": "25ce1d7d13fe14b1edc67c9a162003ba4b5a0946ae131ee6246cb65a3e0d7456",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "風を通して虫を遮る網",
           "gloss": "網戸",
           "status": "verified"
@@ -485,7 +457,7 @@
         {
           "key": "mw/1/noun/4a/1",
           "fingerprint": "e29d563ab229a7af81022c1e5ec7c7dba2e9fbb9b4a3079973ec644fac009767",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "投影した光を受ける白い面",
           "gloss": "映写幕",
           "status": "verified"
@@ -493,7 +465,7 @@
         {
           "key": "mw/1/noun/4b/1",
           "fingerprint": "58cab1e24624f52a4d9e3e0b72863d645e664002b7326d9d492bc39c0e3cc299",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "機器で映像を見せる表面",
           "gloss": "画面",
           "status": "verified"
@@ -501,7 +473,7 @@
         {
           "key": "mw/1/noun/4b.also/1",
           "fingerprint": "a053cf6fa25e10072bfd6a43696b298685586ca15b3ed697f16c17f3f6e73d2d",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "一度に表示される操作のまとまり",
           "gloss": "画面",
           "status": "verified"
@@ -509,7 +481,7 @@
         {
           "key": "mw/1/noun/6/1",
           "fingerprint": "fb64d3a82644c2b2b6caf7016689b5ceae6de9335e8d321476d8de35cb1db0d0",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "映写する幕から作品の媒体へ",
           "gloss": "映画",
           "status": "verified"
@@ -549,7 +521,7 @@
         {
           "key": "mw/2/vt/3a/1",
           "fingerprint": "685431491fd8e5f125c0e6ff1cf7ca07b6a716241d69585dca126ce1cd06de9c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "ふるいで余分な物を除く",
           "gloss": "ふるいにかける",
           "status": "verified"
@@ -557,7 +529,7 @@
         {
           "key": "mw/2/vt/3a.also/1",
           "fingerprint": "7c5d4126139d56c2937cac1dfa7cc7e80b3abaeef72f943159057b0e840ca6c3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "通り抜けないよう網で止める",
           "gloss": "取り除く",
           "status": "verified"
@@ -565,15 +537,15 @@
         {
           "key": "mw/2/vt/3b(1)/1",
           "fingerprint": "5b2fa7fd5b0b2979910c4f770bc0402396c7ec8e35a1f81b4b2b3ba5e3e0a882",
-          "core": "c2",
-          "interpretation": "条件に照らして仕分ける",
+          "core": "c1",
+          "interpretation": "条件をふるいにして通すものを選ぶ",
           "gloss": "選別する",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/3b(2)/1",
           "fingerprint": "6538765460a55a3fa55f4c2b104601e0508fe0ff53168df2c9aa5936c6e12f14",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "条件を満たさない人を外す",
           "gloss": "ふるい落とす",
           "status": "verified"
@@ -581,15 +553,15 @@
         {
           "key": "mw/2/vt/3b(3)/1",
           "fingerprint": "8182606a132b33b7b903198ba7493472199ced0e049925ecd8f99156b10e34be",
-          "core": "c2",
-          "interpretation": "異常の疑いがないか広く調べる",
+          "core": "c1",
+          "interpretation": "広く調べて異常の疑いを拾い上げる",
           "gloss": "検査する",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/4/1",
           "fingerprint": "682568444049cde7e3d30c13fef285751f6fe75ef4e7b1a568863d80dc4333ee",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "虫を通さない網で囲う",
           "gloss": "網を張る",
           "status": "verified"
@@ -597,7 +569,7 @@
         {
           "key": "mw/2/vt/5a(1)/1",
           "fingerprint": "8d5be90dca0036595c7d6204c70b125fddda4787dde46ec140cd3567390fbca5",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "作品を幕に映して見せる",
           "gloss": "上映する",
           "status": "verified"
@@ -605,7 +577,7 @@
         {
           "key": "mw/2/vt/5a(2)/1",
           "fingerprint": "2b3f1e3a5ed6e397e5841d9ee11b901aadddafef38f9ce05208a97091b7b32c3",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "審査のため映像を通して見る",
           "gloss": "試写する",
           "status": "verified"
@@ -613,7 +585,7 @@
         {
           "key": "mw/2/vt/5b/1",
           "fingerprint": "76d4f39bac0aa3579aed7752a715ec68ba7d20ad59f17acb9571def606526cdc",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "文章の物語を映像作品にする",
           "gloss": "映画化する",
           "status": "verified"
@@ -621,7 +593,7 @@
         {
           "key": "mw/2/vi/1/1",
           "fingerprint": "03f6d888434b3a0997d9e3323f337d027ee3527240cb673e9d28eb0dd464dcfb",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "作品が観客に向けて映される",
           "gloss": "上映される",
           "status": "verified"
@@ -637,15 +609,15 @@
         {
           "key": "extra/screen calls",
           "fingerprint": "3624e1d0ef9f48507983d71b54782babc74e763d6649857410729e87710a401b",
-          "core": "c2",
-          "interpretation": "応じる電話を内容で選ぶ",
+          "core": "c1",
+          "interpretation": "内容をふるいにして応じる電話を選ぶ",
           "gloss": "選別する",
           "status": "verified"
         },
         {
           "key": "extra/on screen",
           "fingerprint": "1bb7d8faf33f110ac31c6b4ff8cbbe24babb5fa83771367cea454022e39b3424",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "映像作品の中で姿を見せる",
           "gloss": "画面上で",
           "status": "verified"

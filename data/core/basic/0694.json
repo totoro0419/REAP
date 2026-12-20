@@ -384,49 +384,7 @@
             ],
             "meaning": "引き伸ばされた"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "一つで通す",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 streht",
-                "meaning": "引き伸ばされた"
-              }
-            ],
-            "meaning": "引き伸ばされた"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "世間の型に沿う",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 streht",
-                "meaning": "引き伸ばされた"
-              }
-            ],
-            "meaning": "引き伸ばされた"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c4",
-          "image": "異性にひかれる",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 streht",
-                "meaning": "引き伸ばされた"
-              }
-            ],
-            "meaning": "引き伸ばされた"
-          },
-          "bridge": ""
+          "bridge": "方向だけでなく、素材や方針も一つで通せる。異性愛を指すのは慣用的な呼称で、性的指向に正誤の区別はない。"
         }
       ],
       "examples": [
@@ -481,7 +439,7 @@
         {
           "key": "mw/1/adjective/2d(2)/1",
           "fingerprint": "b95b037c9eecf490c64657b8a184b8713da67db2549f2dd24b979e2c6d8fff00",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "間に一日も休みを挟まない",
           "gloss": "連続の",
           "status": "verified"
@@ -529,15 +487,15 @@
         {
           "key": "mw/1/adjective/4/1",
           "fingerprint": "d53b1f9de5460c947a1bc60f528cea84dbee4e1ebdb195c831ad299938c99142",
-          "core": "c2",
-          "interpretation": "ほかの材料を混ぜない",
+          "core": "c1",
+          "interpretation": "ほかを混ぜず一つの材料で通す",
           "gloss": "純粋な",
           "status": "verified"
         },
         {
           "key": "mw/1/adjective/5/1",
           "fingerprint": "98b8e93ce4b674d46a1f28a2df08b269e0d80241913849e1050e34a807e01b83",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "投票先を一つの党で通す",
           "gloss": "一党だけの",
           "status": "verified"
@@ -545,7 +503,7 @@
         {
           "key": "mw/1/adjective/6/1",
           "fingerprint": "3ed9d25e46205deddbf89fedb9b3c5bac3c658bcad46cd0e0a84fdeb82f40e38",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "条件によらず同じ額で通す",
           "gloss": "一律の",
           "status": "verified"
@@ -553,7 +511,7 @@
         {
           "key": "mw/1/adjective/7a/1",
           "fingerprint": "4d2cac2f59d286ddce3b7285a78af266eeb114f417b404524a3f649dde41dd97",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一つの評価が全科目で並ぶ",
           "gloss": "すべて",
           "status": "verified"
@@ -561,7 +519,7 @@
         {
           "key": "mw/1/adjective/7b(1)/1",
           "fingerprint": "136e18dfa05918a55812eda7726217c70a0be012f3333ecfa12163f955ee6e57",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "世間で一般的とされる型に収まる",
           "gloss": "普通の",
           "status": "verified"
@@ -569,7 +527,7 @@
         {
           "key": "mw/1/adjective/7b(1).also/1",
           "fingerprint": "42e2bf6001085aba40fa4ef00bbe77d48200d34fff7adfa6fc5dffc7bb1b0f07",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "型を外すのを好まない",
           "gloss": "堅物すぎる",
           "status": "verified"
@@ -585,23 +543,23 @@
         {
           "key": "mw/1/adjective/8a/1",
           "fingerprint": "bac6ebd65388073ff2fd3e2e836c6780005fb68e7bc26fde7c62a39f90b86653",
-          "core": "c4",
-          "interpretation": "恋愛や性的な関心が異性に向く",
+          "core": "c1",
+          "interpretation": "異性にひかれることを指す慣用表現",
           "gloss": "異性愛の",
           "status": "verified"
         },
         {
           "key": "mw/1/adjective/8b/1",
           "fingerprint": "cc975510eca86fe2b41975043158233ec20c6d22cfd3ff078c78721e65e31aac",
-          "core": "c4",
-          "interpretation": "異性どうしの関係に着目する",
+          "core": "c1",
+          "interpretation": "異性どうしを指す慣用的な呼称",
           "gloss": "異性間の",
           "status": "verified"
         },
         {
           "key": "mw/1/adjective/9/1",
           "fingerprint": "e98cf9b7c68103ad996cadaa9616b60dba1fb99bde4f7d7dd4c57bf40774b218",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "ほかの報酬を足さず歩合だけで通す",
           "gloss": "完全な",
           "status": "verified"
@@ -649,7 +607,7 @@
         {
           "key": "mw/4/noun/2a/1",
           "fingerprint": "ec065fd261aed8963369a6da7c8d780ce3fe376fa6ca6903d81d5cb7d333bf23",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一度も外さず成功が続く",
           "gloss": "連続満点",
           "status": "verified"
@@ -657,7 +615,7 @@
         {
           "key": "mw/4/noun/3/1",
           "fingerprint": "6f1a11b2556756b62ec9ce4932eb0065f528556a47ad98317e8e712afa5bb0b8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "カードの数字が切れ目なく続く",
           "gloss": "ストレート",
           "status": "verified"
@@ -665,7 +623,7 @@
         {
           "key": "mw/4/noun/4/1",
           "fingerprint": "c58e82ac00be53defd23179de1cfbee170be6ccd7ad9816f2b4ab078d4083bcd",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "世間の型を守って暮らす人",
           "gloss": "堅物",
           "status": "verified"
@@ -705,7 +663,7 @@
         {
           "key": "extra/two days straight",
           "status": "verified",
-          "core": "c2",
+          "core": "c1",
           "gloss": "続けて",
           "interpretation": "時間が途切れずに続く",
           "fingerprint": "5eb20952971e4893c1ad9115e1e7d09c9ac9f8766571782d23b9486e5c2292ae"

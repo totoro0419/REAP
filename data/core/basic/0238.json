@@ -99,31 +99,21 @@
       "cores": [
         {
           "id": "c1",
-          "image": "後ろに連なる",
+          "image": "先から引いて後を従える",
           "origin": {
             "parts": [
               {
                 "form": "古仏語 train",
                 "meaning": "引きずる裾・行列"
-              }
-            ],
-            "meaning": "引きずる裾・行列"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "一定方向へ導く",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "古仏語 trainer",
                 "meaning": "引っ張る"
               }
             ],
-            "meaning": "引っ張る"
+            "meaning": "引きずる裾・行列"
           },
-          "bridge": "繰り返し導けば動きが身につく。"
+          "bridge": "引かれて続くものに目を向ければ列になる。先に立って繰り返し導けば、目標に合った動きが身につく。"
         }
       ],
       "examples": [
@@ -218,15 +208,15 @@
         {
           "key": "mw/2/vt/1a/1",
           "fingerprint": "d70298201de8c6e17934ed65fd83f3fcdc76bd8a0538c3b6beb392b4a01da41e",
-          "core": "c2",
-          "interpretation": "必要な動作を身につけさせる",
+          "core": "c1",
+          "interpretation": "繰り返し導いて動きを身につけさせる",
           "gloss": "訓練する",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/1b/1",
           "fingerprint": "bfca9fd500a984015161b6ebb42a179e90eea71e914160d85bffc38521dc6773",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "練習で感覚を鋭くする",
           "gloss": "鍛える",
           "status": "verified"
@@ -234,15 +224,15 @@
         {
           "key": "mw/2/vt/2/1",
           "fingerprint": "802f785b0b91e49e93a516638d98f5d33db31354c7581a2532d745cb54ed41ec",
-          "core": "c2",
-          "interpretation": "競走に向けて馬を仕上げる",
+          "core": "c1",
+          "interpretation": "競走に向けて馬の動きを導く",
           "gloss": "調教する",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/3/1",
           "fingerprint": "f5cf567a711f3fff82119ca85f6d3cfa72fb34b9f14d4cc086efaae314916abb",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "つるを伸ばす方向を整える",
           "gloss": "誘引する",
           "status": "verified"
@@ -250,8 +240,8 @@
         {
           "key": "mw/2/vt/4/1",
           "fingerprint": "ac59f02fabd67789bdbcdb4411130db61b6249e1432ba331129db125cde8a5cd",
-          "core": "c2",
-          "interpretation": "機器の先を目標に合わせる",
+          "core": "c1",
+          "interpretation": "機器の向きを目標まで導く",
           "gloss": "向ける",
           "status": "verified"
         },
@@ -266,7 +256,7 @@
         {
           "key": "mw/2/vi/1/1",
           "fingerprint": "6388478e71d770fa36f05b3c6fd029451bf0cc6abcd28b3b634611e1629382ef",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "目標に向け体を鍛える",
           "gloss": "練習する",
           "status": "verified"
@@ -282,7 +272,7 @@
         {
           "key": "extra/train as",
           "fingerprint": "946e58c327869cccb881c10af8151ed8639a0589916a25debf6110eb86e71a97",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "職業に必要な技能を習う",
           "gloss": "養成課程を受ける",
           "status": "verified"
@@ -290,7 +280,7 @@
         {
           "key": "extra/be trained in",
           "fingerprint": "deab7449352b9be5ebd711999639eb968e63fd40d1bc4ae677f0e24318a21cc3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "特定分野の技能を身につける",
           "gloss": "訓練を受ける",
           "status": "verified"
@@ -298,8 +288,8 @@
         {
           "key": "extra/train oneself to",
           "fingerprint": "c73b3883aa5b2a5bd2f1785277da270b8c552c5dd33df4c074abb286ffd83437",
-          "core": "c2",
-          "interpretation": "自分に習慣を定着させる",
+          "core": "c1",
+          "interpretation": "繰り返し自分を同じ行動に導く",
           "gloss": "習慣づける",
           "status": "verified"
         },

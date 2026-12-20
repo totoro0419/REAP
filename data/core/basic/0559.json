@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "細長く延びる棒",
+          "image": "細長く渡した棒",
           "origin": {
             "parts": [
               {
@@ -22,25 +22,11 @@
             ],
             "meaning": "棒・仕切り"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "行く手を遮る",
-          "origin": {
-            "parts": [
-              {
-                "form": "古フランス語 barre",
-                "meaning": "仕切り"
-              }
-            ],
-            "meaning": "仕切り"
-          },
-          "bridge": ""
+          "bridge": "棒の形に注目すれば細長い帯、通り道に渡せば先へ進むのを阻む仕切りになる。"
         },
         {
           "id": "c3",
-          "image": "重さによる圧力",
+          "image": "圧力の単位バール",
           "origin": {
             "parts": [
               {
@@ -89,7 +75,7 @@
         {
           "key": "mw/1/noun/2a/1",
           "fingerprint": "0602aa280e4976fcbfc48b71976cf632755259edfeacf0d702c949c06a8fc265",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "法律上それ以上進めなくする条件",
           "gloss": "妨げ",
           "status": "verified"
@@ -97,15 +83,15 @@
         {
           "key": "mw/1/noun/2b/1",
           "fingerprint": "e8a20c30038b1bd05fc1e82c61acecf5969d9bbfa790bf349d60e4573859d7f6",
-          "core": "c2",
-          "interpretation": "先へ進むのを阻む要因",
+          "core": "c1",
+          "interpretation": "行く手に横たわる障害物",
           "gloss": "障害",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/2c/1",
           "fingerprint": "dc5812748acf0a63a3d46f904415aededffec4c15de7f7d5f1f6e66fe13d679b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "水路をふさぐように積もった砂",
           "gloss": "砂州",
           "status": "verified"
@@ -146,7 +132,7 @@
           "key": "mw/1/noun/3b(2)/1",
           "fingerprint": "90c1f0ffd518a727a9511795619ccfe67fc2bbf666701df43923b173d74948e3",
           "core": "c1",
-          "interpretation": "弁護士として活動できる集団",
+          "interpretation": "法廷の柵の内側に立つ法律家の集団",
           "gloss": "弁護士会",
           "status": "verified"
         },
@@ -162,7 +148,7 @@
           "key": "mw/1/noun/3b(4)/1",
           "fingerprint": "e57e50562c5a4ca12ff5f6e396e947795275b9c229f0819f80d2aabce46ca7c1",
           "core": "c1",
-          "interpretation": "資格を得るための試験を略して呼ぶ",
+          "interpretation": "法廷に立つ資格を得る試験",
           "gloss": "司法試験",
           "status": "verified"
         },
@@ -210,7 +196,7 @@
           "key": "mw/1/noun/5c/1",
           "fingerprint": "0647e35113385db16238d9b47a43b93ad81b06005fddc475dbffbbdfc4b796c6",
           "core": "c1",
-          "interpretation": "特定の飲み物を出す売り場",
+          "interpretation": "カウンターで特定の飲み物を出す店",
           "gloss": "専門店",
           "status": "verified"
         },
@@ -249,7 +235,7 @@
         {
           "key": "mw/2/vt/1a/1",
           "fingerprint": "36d842d0050898dc83f4b039e3d04ed465965627a790214ace0de3bd861826a3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "横木で入口を開かなくする",
           "gloss": "かんぬきを掛ける",
           "status": "verified"
@@ -257,7 +243,7 @@
         {
           "key": "mw/2/vt/1b/1",
           "fingerprint": "d20901ed14975cdb0b4576a50c9fae414903b1e72bf050e4150c94a61744fc2f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "侵入を防ぐ棒を取り付ける",
           "gloss": "格子を付ける",
           "status": "verified"
@@ -273,7 +259,7 @@
         {
           "key": "mw/2/vt/3a/1",
           "fingerprint": "c934624e3b99750762763e851bac9845953062cf7baab082ff8757bd03d68ca3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "出口をふさいで中にとどめる",
           "gloss": "閉じ込める",
           "status": "verified"
@@ -281,7 +267,7 @@
         {
           "key": "mw/2/vt/3b/1",
           "fingerprint": "ae3dc1437ff940e91ca841613f425eac1446f8c87e2cf82285c51c81d3103bb9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "可能性の道を閉ざす",
           "gloss": "除外する",
           "status": "verified"
@@ -289,15 +275,15 @@
         {
           "key": "mw/2/vt/3c/1",
           "fingerprint": "9a9b5741af7fbea3634c135142135535a75f68814d0d60fca453f7022441a611",
-          "core": "c2",
-          "interpretation": "中に入る許可を与えない",
+          "core": "c1",
+          "interpretation": "入口をふさぐように入場を拒む",
           "gloss": "締め出す",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/4a/1",
           "fingerprint": "3ca71a8623bbcc7caf8948f72b2b769c7171ee2763f98752139db329486b944f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "期限を境に請求を認めない",
           "gloss": "認めない",
           "status": "verified"
@@ -305,7 +291,7 @@
         {
           "key": "mw/2/vt/4a/2",
           "fingerprint": "69528572e387d7e0eb844c9db334df9710b96db305e924ff9c2f556f5e311994",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "合意で特定の行動を封じる",
           "gloss": "禁じる",
           "status": "verified"
@@ -313,7 +299,7 @@
         {
           "key": "mw/2/vt/4b/1",
           "fingerprint": "49b31e5dc3332808f65d9af77ca148e9b77732646984c413928a79a0be875a84",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "規則で許される範囲から外す",
           "gloss": "禁止する",
           "status": "verified"
@@ -321,8 +307,8 @@
         {
           "key": "mw/3/preposition/—/1",
           "fingerprint": "e615d8088ccf4a5a28095ea89b3afe37f5ae254c0c44e0fb7194951e166d7993",
-          "core": "c2",
-          "interpretation": "全体から特定の一人を除く",
+          "core": "c1",
+          "interpretation": "一人を仕切りの外に置く",
           "gloss": "〜を除いて",
           "status": "verified"
         },
@@ -330,7 +316,7 @@
           "key": "mw/4/noun/—/1",
           "fingerprint": "96ef025ebf499b1747bb16813af0e02fd2f38412ef3e6010463fdb72e97c673d",
           "core": "c3",
-          "interpretation": "圧力の値を単位で数える",
+          "interpretation": "圧力の大きさをバールで表す",
           "gloss": "バール",
           "status": "verified"
         },
@@ -345,7 +331,7 @@
         {
           "key": "extra/behind bars",
           "fingerprint": "3be3b64d4886b61402475f7e7d3e4cb7b43ad644b4098370a58fb31563db2e83",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "鉄格子の向こうに閉じ込められる",
           "gloss": "服役して",
           "status": "verified"
@@ -353,7 +339,7 @@
         {
           "key": "extra/bar none",
           "fingerprint": "e211455987b0c2bed4d213fe508e7e5803513841c537d47d7d8fa2b59a31f51c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一つも例外として除かない",
           "gloss": "例外なく",
           "status": "verified"
@@ -361,7 +347,7 @@
         {
           "key": "extra/bar the way",
           "fingerprint": "1c9f9f60062fbcb72df67b00cd57443e4838da3b8b5a059000856ea39abb3ad5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "横たわって通れなくする",
           "gloss": "道をふさぐ",
           "status": "verified"

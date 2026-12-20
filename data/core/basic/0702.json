@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "熱が低い・引いていく",
+          "image": "熱のない涼しさ",
           "origin": {
             "parts": [
               {
@@ -22,49 +22,7 @@
             ],
             "meaning": "ほどよく冷たい・冷静な"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "熱くならずに構える",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 cōl",
-                "meaning": "ほどよく冷たい・冷静な"
-              }
-            ],
-            "meaning": "ほどよく冷たい・冷静な"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "好感を持てる",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 cōl",
-                "meaning": "ほどよく冷たい・冷静な"
-              }
-            ],
-            "meaning": "ほどよく冷たい・冷静な"
-          },
-          "bridge": "落ち着いた余裕を魅力と見る評価から、賛同にも。"
-        },
-        {
-          "id": "c4",
-          "image": "待ちぼうけを食う",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 cōl",
-                "meaning": "ほどよく冷たい・冷静な"
-              }
-            ],
-            "meaning": "ほどよく冷たい・冷静な"
-          },
-          "bridge": "cool one’s heels で、長く待たされること。"
+          "bridge": "気持ちが熱くならなければ冷静。その余裕を魅力と見ると、好意的な評価にもなる。"
         }
       ],
       "examples": [
@@ -79,7 +37,7 @@
         {
           "key": "mw/1/adjective/2a/1",
           "fingerprint": "5b9b228cf656f05778fc808e75886a3385b42373df96ba50508b34511c9326da",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "緊張の中でも判断が乱れない",
           "gloss": "冷静な",
           "status": "verified"
@@ -95,7 +53,7 @@
         {
           "key": "mw/1/adjective/2c/1",
           "fingerprint": "7ef4a3d9c74782ee9b69cd1eab58bf77758dc01330c3925ad559dbd1d9335521",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "音の勢いを抑えて繊細に聴かせる",
           "gloss": "クールな",
           "status": "verified"
@@ -103,7 +61,7 @@
         {
           "key": "mw/1/adjective/2d/1",
           "fingerprint": "6673907a15f247a7096d94bfb2902896053218e6ed032216145a52e3104ef785",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "互いの怒りが収まりわだかまりがない",
           "gloss": "仲直りしている",
           "status": "verified"
@@ -111,7 +69,7 @@
         {
           "key": "mw/1/adjective/3/1",
           "fingerprint": "39f6764c4c7bde1c6268d3851b32d63274b163a86885394bb0965705dc22afdb",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "大金をさらりと言って額を際立たせる",
           "gloss": "なんと〜も",
           "status": "verified"
@@ -119,7 +77,7 @@
         {
           "key": "mw/1/adjective/4/1",
           "fingerprint": "0351cba0a41bcdb8cb14eb6e9c997b28907e167638871c14c363dbddeb574caf",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "気がとがめる場面でも平然としている",
           "gloss": "ずうずうしい",
           "status": "verified"
@@ -159,24 +117,24 @@
         {
           "key": "mw/1/adjective/7a/1",
           "fingerprint": "afba5cbd245872698c116c249f5ce39ba68b3253b3bfcdb1239f87427b6083d1",
-          "core": "c3",
-          "interpretation": "発想のよさに感心する",
+          "core": "c1",
+          "interpretation": "格好いいという評価を発想にも向ける",
           "gloss": "すてきな",
           "status": "verified"
         },
         {
           "key": "mw/1/adjective/7a.also/1",
           "fingerprint": "595ab43baf7774ea5b916bae866524097e3666b406bdf226886cf966907e191a",
-          "core": "c3",
-          "interpretation": "提案を快く受け入れられる",
+          "core": "c1",
+          "interpretation": "心を乱されずに受け入れられる",
           "gloss": "構わない",
           "status": "verified"
         },
         {
           "key": "mw/1/adjective/7b/1",
           "fingerprint": "40f9529fc753eb4504a371ddb3262f569ac545ecd900218ffddc716bf2cf2822",
-          "core": "c3",
-          "interpretation": "見た目に人を引きつける魅力がある",
+          "core": "c1",
+          "interpretation": "力みのない格好よさが目を引く",
           "gloss": "かっこいい",
           "status": "verified"
         },
@@ -231,7 +189,7 @@
         {
           "key": "mw/3/noun/2a/1",
           "fingerprint": "653360aec783c766d036f639149a233676e116b928f18c2f0a1eff713d45a87b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "周囲に同調して興奮しない態度",
           "gloss": "冷めた態度",
           "status": "verified"
@@ -239,7 +197,7 @@
         {
           "key": "mw/3/noun/2b/1",
           "fingerprint": "29625682e5ca0e609431f84fa7f3747b414637ac94c8e55c1a80686f78abe74d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "動揺せず自分を保つ力",
           "gloss": "落ち着き",
           "status": "verified"
@@ -247,7 +205,7 @@
         {
           "key": "mw/3/noun/3/1",
           "fingerprint": "13da34d9d2067dfa86b9904be32cc496dcc9e24f7bb66d0466fd537752a706d4",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "力みのない余裕が生む魅力",
           "gloss": "格好よさ",
           "status": "verified"
@@ -255,7 +213,7 @@
         {
           "key": "mw/4/adverb/—/1",
           "fingerprint": "bfe360dcb2e8e4080c840552fb6b97d719de31455347afcd26f97bacf9280a5c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "興奮を顔に出さず振る舞う",
           "gloss": "平静を装う",
           "status": "verified"
@@ -279,7 +237,7 @@
         {
           "key": "extra/cool it",
           "fingerprint": "74b49c8298787563813afd20bc59c9e416aaa4f8251ab9ab788e847933c052ac",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "高ぶった勢いを抑えるよう促す",
           "gloss": "落ち着いて",
           "status": "verified"
@@ -287,8 +245,8 @@
         {
           "key": "extra/cool one's heels",
           "fingerprint": "fe7c6391e80c3015ce49dc17dda008c938b03e4e45ac2890dc186b9e161d663f",
-          "core": "c4",
-          "interpretation": "何もできず待つ時間が長引く",
+          "core": "c1",
+          "interpretation": "かかとが冷えるほど長く待たされる",
           "gloss": "待ちぼうけを食う",
           "status": "verified"
         }
@@ -305,7 +263,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "織り合わされた言葉",
+          "image": "言葉を織り上げたまとまり",
           "origin": {
             "parts": [
               {
@@ -315,35 +273,7 @@
             ],
             "meaning": "織り上げたもの"
           },
-          "bridge": "糸を織るように言葉を組んだ文章。"
-        },
-        {
-          "id": "c2",
-          "image": "意味を読み取る対象",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 textus",
-                "meaning": "織り上げたもの"
-              }
-            ],
-            "meaning": "織り上げたもの"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "文字で送る短い連絡",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 textus",
-                "meaning": "織り上げたもの"
-              }
-            ],
-            "meaning": "織り上げたもの"
-          },
-          "bridge": ""
+          "bridge": "文章のように意味を読み取る対象なら映像にも使える。文字で短くまとめて送れば携帯のメッセージになる。"
         }
       ],
       "examples": [
@@ -391,7 +321,7 @@
           "key": "mw/1/noun/2c/1",
           "fingerprint": "d4cf8d9a46646b4b2078df50ad09604365ddcfa470b5f9624cc5f74fa74d9f5b",
           "core": "c1",
-          "interpretation": "記号で書き留められた楽曲の内容",
+          "interpretation": "文章のように音符を並べて記した曲",
           "gloss": "楽譜",
           "status": "verified"
         },
@@ -454,15 +384,15 @@
         {
           "key": "mw/1/noun/8a/1",
           "fingerprint": "8096de94ab79080c31ec080d6bd6a51d0acf6d2b2855b9b529364d0c189532cd",
-          "core": "c2",
-          "interpretation": "映像に込められた文化を読み取る",
+          "core": "c1",
+          "interpretation": "映像を文章のように読み解く",
           "gloss": "分析対象",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/8b/1",
           "fingerprint": "2ab306f607fdc1f5c0afb185538dc5f704c74a0f682d6220b6a7d6877a8928da",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "街の姿を歴史が書き込まれたものと見る",
           "gloss": "読み解くべき書物",
           "status": "verified"
@@ -470,15 +400,15 @@
         {
           "key": "mw/1/noun/9/1",
           "fingerprint": "644855bb649b2d92030664fea3909739041b646a6909172b017c05ff83c6aef4",
-          "core": "c2",
-          "interpretation": "作品の意味を左右する政治的な背景",
+          "core": "c1",
+          "interpretation": "作品の意味に織り込まれた政治的背景",
           "gloss": "枠組み",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/10/1",
           "fingerprint": "1bd70e97c63ac2fff3c6f2814934aaabdcbd2df58c49934c8d82cd49b9b9c801",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "端末に届くひとまとまりの文面",
           "gloss": "メッセージ",
           "status": "verified"
@@ -486,7 +416,7 @@
         {
           "key": "mw/2/vt/—/1",
           "fingerprint": "74ec74e20bebc4bb3511ce9de0451faf8f56c48bc6e6d76dec9137128f630dbf",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "伝えたい内容を文字にして送る",
           "gloss": "メッセージで送る",
           "status": "verified"
@@ -494,7 +424,7 @@
         {
           "key": "mw/2/vi/—/1",
           "fingerprint": "606f6a8dbf6a4c818a14c56c4095f986598fa48e13ad038332e4db90d5209ee4",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "声を使わず文字を送り合う",
           "gloss": "メッセージし合う",
           "status": "verified"
@@ -502,7 +432,7 @@
         {
           "key": "extra/text back",
           "fingerprint": "084633ab42bb5cd498c907a0c3dcc83778c8d64264f7dfbdfb07703b91b0dbb5",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "届いた文面に文字で返事をする",
           "gloss": "返信する",
           "status": "verified"
@@ -518,7 +448,7 @@
         {
           "key": "extra/text B to A",
           "status": "verified",
-          "core": "c3",
+          "core": "c1",
           "gloss": "メッセージで送る",
           "interpretation": "用件を短い文字の連絡で届ける",
           "fingerprint": "c438098c6d48a6118f5ca3504aba198478ece4c82725101bd11edaaf0992de06"

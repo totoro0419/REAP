@@ -12,60 +12,29 @@
       "cores": [
         {
           "id": "c1",
-          "image": "照らし合わせて確かめる",
+          "image": "流れに待ったをかける",
           "origin": {
             "parts": [
               {
                 "form": "古仏語 eschec",
                 "meaning": "チェスの王手"
-              }
-            ],
-            "meaning": "王手で動きを封じる"
-          },
-          "bridge": "誤りを防ぐため記録と照らす。"
-        },
-        {
-          "id": "c2",
-          "image": "動きに待ったをかける",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "ペルシア語 shāh",
                 "meaning": "王"
-              }
-            ],
-            "meaning": "チェスの王手"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "盤のように並ぶます目",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "古仏語 eschequier",
                 "meaning": "チェス盤"
-              }
-            ],
-            "meaning": "チェス盤のように区切る"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c4",
-          "image": "木の表面の細い割れ目",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "中英語 chek",
                 "meaning": "王手・妨げ"
               }
             ],
-            "meaning": "王手・妨げ",
-            "detail": "王手・妨げ。木材の裂け目を指すまでの経緯は未確認"
+            "meaning": "王手で動きを封じる"
           },
-          "bridge": "裂け目を指す経緯は未確認。"
+          "bridge": "王手で進みを止めるように、誤りを防ぐために一度立ち止まって照合する。格子はチェス盤の模様。ひびも連続の切れ目と見られるが、由来は未確認。"
         }
       ],
       "examples": [
@@ -89,7 +58,7 @@
           "key": "mw/1/vt/1c/1",
           "fingerprint": "3c2f193075c1ee0794a5c41fd5d7d2a9910c5b0cbfd349be2bd05f7a40a55c0f",
           "core": "c1",
-          "interpretation": "文字盤の表示で今の時刻を知る",
+          "interpretation": "いったん時計に目をやり時刻を確かめる",
           "gloss": "時刻を見る",
           "status": "verified"
         },
@@ -120,7 +89,7 @@
         {
           "key": "mw/1/vt/2a/1",
           "fingerprint": "0b727bcb3a74f493e0ebac44d5d8b65f5b91cbad7dec79ca390e9544e5d12b23",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "進む先をふさいで止める",
           "gloss": "足止めする",
           "status": "verified"
@@ -128,7 +97,7 @@
         {
           "key": "mw/1/vt/2b/1",
           "fingerprint": "6e42876d36e63fc71d5760eda874dc75d464f1099c033163fee317c2f8840f4e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "体をぶつけて相手の動きを止める",
           "gloss": "体を当てて止める",
           "status": "verified"
@@ -145,7 +114,7 @@
           "key": "mw/1/vt/4a/1",
           "fingerprint": "10610107e0d0e298112463aae3f7b70547c9958156f0be12795e90070ab9fa9b",
           "core": "c1",
-          "interpretation": "荷札を付けて運送を任せる",
+          "interpretation": "照合用の荷札を付けて運送を任せる",
           "gloss": "預け荷物にする",
           "status": "verified"
         },
@@ -160,7 +129,7 @@
         {
           "key": "mw/1/vt/5a/1",
           "fingerprint": "7e932489cbe0009ce56453fcb21d763238f38240f264e027e4d662264345f20c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "湧き上がる感情に待ったをかける",
           "gloss": "抑える",
           "status": "verified"
@@ -168,15 +137,15 @@
         {
           "key": "mw/1/vt/6/1",
           "fingerprint": "519de21b0239e904044e2da89faa931f4fde77479046c4bdc7e211142335ba55",
-          "core": "c3",
-          "interpretation": "色を交互に配して格子を作る",
+          "core": "c1",
+          "interpretation": "盤のように交互に色を分ける",
           "gloss": "格子柄にする",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/7/1",
           "fingerprint": "8ba96b93f57f557aee896a65c8f507879045858050232383f001693d70fc8f45",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "王を攻めて次の動きを制限する",
           "gloss": "王手をかける",
           "status": "verified"
@@ -184,8 +153,8 @@
         {
           "key": "mw/1/vt/8/1",
           "fingerprint": "979961505712e38bc0c4302b1bf597c99159767cf6eedcfa65288dfc6db31414",
-          "core": "c4",
-          "interpretation": "表面に細い裂け目を作る",
+          "core": "c1",
+          "interpretation": "面のつながりを細く断つ",
           "gloss": "ひびを入れる",
           "status": "verified"
         },
@@ -216,7 +185,7 @@
         {
           "key": "mw/1/vi/2b/1",
           "fingerprint": "aa01263378fb4148ba1748d764aa83e90917ab7f2ef8cf243f0e207e8e84038b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "目の前の障害に足を止める",
           "gloss": "立ち止まる",
           "status": "verified"
@@ -224,8 +193,8 @@
         {
           "key": "mw/1/vi/5/1",
           "fingerprint": "df5f35fa56ac998466dd360380f249e1152d09b14eb3a39c82864ee47ea2cfaa",
-          "core": "c4",
-          "interpretation": "表面が細く裂ける",
+          "core": "c1",
+          "interpretation": "表面のつながりが細く切れる",
           "gloss": "ひび割れる",
           "status": "verified"
         },
@@ -273,14 +242,14 @@
           "key": "mw/2/noun/2/1",
           "fingerprint": "92e0b55ebc19ee3d02768e3fa53c9d5db11205ff3a7182a1557b374625e78f36",
           "core": "c1",
-          "interpretation": "金額などを記して支払いを指示する紙",
+          "interpretation": "照合できる形で支払いを指示する紙",
           "gloss": "小切手",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/3/1",
           "fingerprint": "7049d0fdbd14ea1e54d3c08c9bde4a4f8eaf3de5cb05f10a5bb9f739efd925ce",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "行き過ぎに待ったをかける力",
           "gloss": "歯止め",
           "status": "verified"
@@ -288,7 +257,7 @@
         {
           "key": "mw/2/noun/4a/1",
           "fingerprint": "963dd7a6f24237235c4e263b31273351b56651a4ebe3a991e03cc1bc01b863eb",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "進んでいたものを止める妨げ",
           "gloss": "足止め",
           "status": "verified"
@@ -296,7 +265,7 @@
         {
           "key": "mw/2/noun/4b/1",
           "fingerprint": "d2325fb25b701ff692e280b16783c6e16c7e6a1e42b49b0490c1692e3708b5d5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手の動きを止める体当たり",
           "gloss": "ボディーチェック",
           "status": "verified"
@@ -304,7 +273,7 @@
         {
           "key": "mw/2/noun/5/1",
           "fingerprint": "9992da21fe8c5944822f21466fce265711cc94c19bbc63b83ccec030456eee20",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "続いていた流れが一時止まること",
           "gloss": "途切れ",
           "status": "verified"
@@ -336,7 +305,7 @@
         {
           "key": "mw/2/noun/8/1",
           "fingerprint": "f9104ea281f31625abc2c2ab7d2ab5bbb7a7919c03fd38803527ed4162cfad20",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "王が攻撃を受けている状態",
           "gloss": "王手",
           "status": "verified"
@@ -344,15 +313,15 @@
         {
           "key": "mw/2/noun/9a/1",
           "fingerprint": "29614775bc0d84546e7ee2702dfcf6aaea51d38e0b78f82cc9910e5dbe02bea0",
-          "core": "c3",
-          "interpretation": "ます目を繰り返し並べた柄",
+          "core": "c1",
+          "interpretation": "チェス盤のように区切った柄",
           "gloss": "格子模様",
           "status": "verified"
         },
         {
           "key": "mw/2/noun/9b/1",
           "fingerprint": "c5427bac8e3bacc01913ac418706493f0ead900d927bf59ebecf26ead2fe768d",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "ます目の柄を織り込んだ布",
           "gloss": "格子柄の生地",
           "status": "verified"
@@ -360,8 +329,8 @@
         {
           "key": "mw/2/noun/10/1",
           "fingerprint": "9bbfc6b47f940f9534e1e2dc95f9605a5670a7cdf8ad98e029e046b7a5945765",
-          "core": "c4",
-          "interpretation": "表面に細く入った裂け目",
+          "core": "c1",
+          "interpretation": "滑らかな面を断つ細い筋",
           "gloss": "細いひび",
           "status": "verified"
         },
@@ -400,7 +369,7 @@
         {
           "key": "extra/keep in check",
           "fingerprint": "77abdd41b8daa8f5e04c8fe2e80bf7e57d1aadeff85e55a5ce0a03e20289436d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "勢いが過ぎない範囲にとどめる",
           "gloss": "抑えておく",
           "status": "verified"

@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "輪を作る",
+          "image": "ぐるりと囲む輪",
           "origin": {
             "parts": [
               {
@@ -140,7 +140,7 @@
           "key": "mw/1/noun/7b/1",
           "fingerprint": "e6a181296d62976c1068bcccef5150ae00da558ddcd89018b22ae2bb39db4a5b",
           "core": "c1",
-          "interpretation": "秘密裏に結びつく犯罪の仲間",
+          "interpretation": "内輪で結びつく犯罪仲間",
           "gloss": "組織",
           "status": "verified"
         },
@@ -148,7 +148,7 @@
           "key": "mw/1/noun/8/1",
           "fingerprint": "ad7290f351531e1a8d596dd65e66b9eb79dfb0a608abad2c8a5cbf41d3f50667",
           "core": "c1",
-          "interpretation": "勝負の場に参加する意思を示す",
+          "interpretation": "戦いの輪に入る意思を示す",
           "gloss": "立候補する",
           "status": "verified"
         },
@@ -180,7 +180,7 @@
           "key": "mw/1/noun/12b/1",
           "fingerprint": "c22849e4ed77cb02af87f4e245573deeb5b3b864854e80c6f8cea44d4a3e87ce",
           "core": "c1",
-          "interpretation": "器具の形で競技名を指す",
+          "interpretation": "両手でつかむ輪で競技を指す",
           "gloss": "つり輪競技",
           "status": "verified"
         },
@@ -428,7 +428,7 @@
           "key": "extra/ring up",
           "fingerprint": "d03607edd233d6575deb4f1599c2236c9b52f21ec6b305731153ef45e96dad1a",
           "core": "c2",
-          "interpretation": "レジに金額を打ち込んで精算する",
+          "interpretation": "レジを鳴らして金額を記録する",
           "gloss": "会計する",
           "status": "verified"
         },
@@ -453,7 +453,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "命や働きが止まる",
+          "image": "命の動きがぴたりと止まる",
           "origin": {
             "parts": [
               {
@@ -463,21 +463,7 @@
             ],
             "meaning": "命を失った・動かない"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "少しの余地もない",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 dēad",
-                "meaning": "命を失った・動かない"
-              }
-            ],
-            "meaning": "命を失った・動かない"
-          },
-          "bridge": "全く動かないことから、完全さや正確さを強める。"
+          "bridge": "何の動きも残らないところから、程度なら完全さ、位置なら少しもずれない正確さを強める。"
         }
       ],
       "examples": [
@@ -509,7 +495,7 @@
           "key": "mw/1/adjective/2b/1",
           "fingerprint": "51646e4940f17d12e2a74af43765dc3a6b8d232637c04ef444b60c86132e1613",
           "core": "c1",
-          "interpretation": "立っているのがやっとの疲れ",
+          "interpretation": "もう動けないほど疲れ切る",
           "gloss": "くたくたで",
           "status": "verified"
         },
@@ -660,7 +646,7 @@
         {
           "key": "mw/1/adjective/6a/1",
           "fingerprint": "8a35aa99f4077a0115d7cca807f6a211ac243e7a3e93fa04b237e29b33c3aca8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "高低の差が全くない",
           "gloss": "完全に水平な",
           "status": "verified"
@@ -668,7 +654,7 @@
         {
           "key": "mw/1/adjective/6b(1)/1",
           "fingerprint": "e335aee41759ec640fab8e2e75df8a7c0b7495ababdddcac5adac39dfb4bb7c6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "狙いに狂いがない人",
           "gloss": "射撃の名手",
           "status": "verified"
@@ -676,7 +662,7 @@
         {
           "key": "mw/1/adjective/6b(2)/1",
           "fingerprint": "863519e760dcc003cd5c44225445003f75c96164a17c714400d7b68f96887e83",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "中心から少しもずれない",
           "gloss": "ど真ん中",
           "status": "verified"
@@ -692,7 +678,7 @@
         {
           "key": "mw/1/adjective/6b(4)/1",
           "fingerprint": "03ddb39b7576f8e5ebd0f6fcb77f5111a34569adc5c86e5565143856862014b2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "取り戻せる分が全くない",
           "gloss": "丸損",
           "status": "verified"
@@ -700,7 +686,7 @@
         {
           "key": "mw/1/adjective/6c/1",
           "fingerprint": "d23af4b6b93ba6d0671700bb0a7ad67aa4048f9fbefd3c3583e75834f062a02a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "わずかな動きも残らない",
           "gloss": "完全な停止",
           "status": "verified"
@@ -708,7 +694,7 @@
         {
           "key": "mw/1/adjective/6d(1)/1",
           "fingerprint": "29ed7b2bc94e777fdaa6fc2f055f56b51b85048f66937dde85d0f16de907c24d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "わずかな音もしない",
           "gloss": "静まり返ること",
           "status": "verified"
@@ -716,7 +702,7 @@
         {
           "key": "mw/1/adjective/6d(2)/1",
           "fingerprint": "1ffd1c834d2f4e765d20b31797f3f1e28271bfa0e9ab0bb48399d7136add5f0e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "走る勢いを少しも落とさない",
           "gloss": "全速力で",
           "status": "verified"
@@ -756,7 +742,7 @@
         {
           "key": "mw/3/adverb/1/1",
           "fingerprint": "db43a8193fb2b42fdb92126f852cb8abbb582e21332e9676feaf243a515d03fa",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "確信に一切の迷いがない",
           "gloss": "絶対に",
           "status": "verified"
@@ -764,7 +750,7 @@
         {
           "key": "mw/3/adverb/2/1",
           "fingerprint": "a630cc71a05534dedd38b6dc23772cbba38f796418a906a6d971fd7b4e7e21c2",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "その場で動きがぴたりと止まる",
           "gloss": "ぴたりと",
           "status": "verified"
@@ -772,7 +758,7 @@
         {
           "key": "mw/3/adverb/3/1",
           "fingerprint": "50093c356c00c743adc2a7c7dd7ab9e32f3b936e1a6d2986906b6c3353aa0b26",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "進む方向から全くずれない",
           "gloss": "真正面に",
           "status": "verified"
@@ -796,7 +782,7 @@
         {
           "key": "extra/dead set against",
           "fingerprint": "b3708792ffb634dc9e4c953fca0759bfbea0c7f0bb8a5e0e829b3af65b7bfd72",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "意志が動く余地を残さない",
           "gloss": "断固として",
           "status": "verified"

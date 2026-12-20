@@ -12,35 +12,25 @@
       "cores": [
         {
           "id": "c1",
-          "image": "記録を一つに束ねる",
+          "image": "書きつけて一冊にまとめる",
           "origin": {
             "parts": [
               {
                 "form": "古英語 boc",
                 "meaning": "本、記録"
-              }
-            ],
-            "meaning": "書き物、書物"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "記録に残す",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "book",
                 "meaning": "記録簿"
               }
             ],
-            "meaning": "帳簿に書き込む"
+            "meaning": "書き物、書物"
           },
-          "bridge": "予定を記せば予約、違反を記せば取り締まりになる。"
+          "bridge": "まとめたものが本や帳簿で、そこに予定を書き込めば予約、違反を書き込めば取り締まりになる。"
         },
         {
           "id": "c3",
-          "image": "急いで立ち去る",
+          "image": "勢いよくその場を離れる",
           "origin": {
             "parts": [
               {
@@ -154,7 +144,7 @@
           "key": "mw/1/noun/5a/1",
           "fingerprint": "507656938da01b3c574eccd30836160a5622d1254f62baea8f0972c14390e3c6",
           "core": "c1",
-          "interpretation": "適用できる罰を全て科す勢いで臨む",
+          "interpretation": "規則の本にある罰を総動員する",
           "gloss": "厳罰に処す",
           "status": "verified"
         },
@@ -162,7 +152,7 @@
           "key": "mw/1/noun/5b/1",
           "fingerprint": "1db9ac13cbec48478c7beb5f8d2285411d73e581a497c75446a32e25ce23a19b",
           "core": "c1",
-          "interpretation": "不正について責任を取らせる",
+          "interpretation": "記録と照らすように責任を問う",
           "gloss": "責任を問う",
           "status": "verified"
         },
@@ -209,7 +199,7 @@
         {
           "key": "mw/3/vt/1a/1",
           "fingerprint": "d8e539b0d8039a61e3322c61cc1626b0af88ceb1b99db1c7fb1341a7756d55c1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "予定表の空きに人を登録する",
           "gloss": "予約を入れる",
           "status": "verified"
@@ -217,15 +207,15 @@
         {
           "key": "mw/3/vt/1b/1",
           "fingerprint": "0f3b3792364f96272ce9bc3614aed932cea65451c1a37d9e76445457c0543c7e",
-          "core": "c2",
-          "interpretation": "出演予定を正式に押さえる",
+          "core": "c1",
+          "interpretation": "出演者の予定を正式に登録する",
           "gloss": "出演を依頼する",
           "status": "verified"
         },
         {
           "key": "mw/3/vt/1c/1",
           "fingerprint": "13e84aae647f1dfd859858523854cd777a311475e634ce715785c6980e468720",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "予定のために時間枠を押さえる",
           "gloss": "確保する",
           "status": "verified"
@@ -233,15 +223,15 @@
         {
           "key": "mw/3/vt/1d/1",
           "fingerprint": "1f2528a37897351cdf4c9ba67645f4d8f3feb6c59bafdfe0e0b5fe45552e8440",
-          "core": "c2",
-          "interpretation": "利用する席を前もって押さえる",
+          "core": "c1",
+          "interpretation": "席を前もって予約簿に載せる",
           "gloss": "予約する",
           "status": "verified"
         },
         {
           "key": "mw/3/vt/2a/1",
           "fingerprint": "6dd93aaaace2807e646eddf5a6e0e1b18c9eb696c4badd8111b92c0fc3bc4a80",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "違反した人を警察の記録に載せる",
           "gloss": "立件する",
           "status": "verified"
@@ -249,7 +239,7 @@
         {
           "key": "mw/3/vt/2b/1",
           "fingerprint": "1c691206e5c4c3dcff9f6a1b00f5bc0f8fd8c2903a789f6c449b8fc3252e51cc",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "審判が違反者の名を手帳に控える",
           "gloss": "警告を出す",
           "status": "verified"
@@ -257,7 +247,7 @@
         {
           "key": "mw/3/vi/1/1",
           "fingerprint": "cab5c73fffe28ea29324e8ff5b9bc24e15946570297447fda02fe341a4d8a36a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "利用の予定を前もって登録する",
           "gloss": "予約する",
           "status": "verified"
@@ -265,7 +255,7 @@
         {
           "key": "mw/3/vi/2/1",
           "fingerprint": "1d03d965dbdb2fbb33c1faaf126c4e3736af01cc7efe82e1d936493ece82532b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "宿泊者として到着を登録する",
           "gloss": "チェックインする",
           "status": "verified"
@@ -289,7 +279,7 @@
         {
           "key": "extra/be fully booked",
           "fingerprint": "66cc1650b5faf436b111c47fb1895fb62ce025a975da7bcab3211f5bccca084c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "全ての枠に予約が入っている",
           "gloss": "満室の",
           "status": "verified"
@@ -314,7 +304,7 @@
           "key": "extra/in someone's good books",
           "fingerprint": "f3ec7ce11600a424d208d631cb9058df9353460e64fb4fa78b46561ea572d282",
           "core": "c1",
-          "interpretation": "自分への評価がよい側に戻る",
+          "interpretation": "評価の記録が再び良い側に移る",
           "gloss": "また気に入られる",
           "status": "verified"
         },

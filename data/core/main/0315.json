@@ -127,31 +127,21 @@
       "cores": [
         {
           "id": "c1",
-          "image": "中身をひとまとめにしたもの",
+          "image": "ひとまとめに詰めた中身",
           "origin": {
             "parts": [
               {
                 "form": "古フランス語 estoffe",
                 "meaning": "詰め物をした布・備品・物資"
-              }
-            ],
-            "meaning": "使うためにそろえた物や材料"
-          },
-          "bridge": "個々の名を挙げず、まとめて捉える。"
-        },
-        {
-          "id": "c2",
-          "image": "中へぎゅっと押し込む",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "古フランス語 estoffer",
                 "meaning": "備え付ける・蓄える"
               }
             ],
-            "meaning": "必要な物を入れて満たす"
+            "meaning": "使うためにそろえた物や材料"
           },
-          "bridge": ""
+          "bridge": "中身に注目すると個々の名を挙げずに物をまとめて指せる。入れる動作に注目すると、ぎゅっと押し込む感覚になる。"
         }
       ],
       "examples": [
@@ -199,7 +189,7 @@
           "key": "mw/1/noun/5a/1",
           "fingerprint": "478b0f036ee645b7d70708943e33c7024e4fc07fc4f419ec0ec03be38a214e54",
           "core": "c1",
-          "interpretation": "名の分からない物質を指す",
+          "interpretation": "正体の分からない中身をまとめて指す",
           "gloss": "もの",
           "status": "verified"
         },
@@ -239,7 +229,7 @@
           "key": "mw/1/noun/6a/1",
           "fingerprint": "d8d02db2145ccf35274798c595671259e0e8680179a49363b4dbea7fc644b394",
           "core": "c1",
-          "interpretation": "物語を生むもとになる",
+          "interpretation": "物語の中身になる材料",
           "gloss": "題材",
           "status": "verified"
         },
@@ -278,7 +268,7 @@
         {
           "key": "mw/1/noun/9/1",
           "fingerprint": "10c2e4827215ffd736d425e3750fc417ba8129db3694319a40ea52d7b664ad87",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "ボールを上から押し込む",
           "gloss": "ダンクシュート",
           "status": "verified"
@@ -286,7 +276,7 @@
         {
           "key": "mw/2/vt/1a/1",
           "fingerprint": "7157c86aabd935bb6aa0c1656f3c4b5a5237d6395cf599159b73110ffb8b4b7c",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "空きがないほど中に押し込む",
           "gloss": "ぎっしり詰める",
           "status": "verified"
@@ -294,7 +284,7 @@
         {
           "key": "mw/2/vt/1b/1",
           "fingerprint": "185f3874e051a974747d680aff1bd58c647fceeb9f77ca4e9b37e4f6a244a0d8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "自分の腹を中から満たす",
           "gloss": "腹いっぱい食べる",
           "status": "verified"
@@ -302,7 +292,7 @@
         {
           "key": "mw/2/vt/1c/1",
           "fingerprint": "d7a4da7c3e25bf602ecced2b8b486c9da795bfb35a15a53c6b7a5cdd61b6749b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "空洞を別の食材で満たす",
           "gloss": "詰める",
           "status": "verified"
@@ -310,7 +300,7 @@
         {
           "key": "mw/2/vt/1d/1",
           "fingerprint": "3bedef13957b3bec57b1726cd29139624c8b57d53b412352fa7dde769368a91a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "中に物を入れて形を保つ",
           "gloss": "詰めてある",
           "status": "verified"
@@ -318,7 +308,7 @@
         {
           "key": "mw/2/vt/1e/1",
           "fingerprint": "6c467ab38e2048f3882aa07d6eb2a0be21aa8eaf0d57b1a9c3b08b277f9865ca",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "詰め物で生きていた姿を再現する",
           "gloss": "剥製にする",
           "status": "verified"
@@ -326,7 +316,7 @@
         {
           "key": "mw/2/vt/2a/1",
           "fingerprint": "8686705eacf270ddeebd0a0a752ed2b733eb49d48b015cd464a838b79c959c71",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "頭を容器と見て知識を押し込む",
           "gloss": "詰め込む",
           "status": "verified"
@@ -334,7 +324,7 @@
         {
           "key": "mw/2/vt/2b/1",
           "fingerprint": "d87c5ceb79f5f490d67ccb242b271f6d8674992addd8267cd4b641c1aefc004f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "紙面に情報がぎっしり入る",
           "gloss": "満載だ",
           "status": "verified"
@@ -342,7 +332,7 @@
         {
           "key": "mw/2/vt/3/1",
           "fingerprint": "b40c4e82301ac4d902744fa10ba060014d4426431cad2fd7251649f51b5f32f7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "中がふさがって通らなくなる",
           "gloss": "詰まる",
           "status": "verified"
@@ -350,7 +340,7 @@
         {
           "key": "mw/2/vt/4a/1",
           "fingerprint": "448eb0927fa3125d108f4eddcda93bf01887ab24efa9fccd60e99ecdbcffe8cf",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "狭い所に無造作に押し込む",
           "gloss": "突っ込む",
           "status": "verified"
@@ -358,7 +348,7 @@
         {
           "key": "mw/2/vt/4b/1",
           "fingerprint": "a1482097e1570e6db728e0c2a30cac9a718a3bcc67438b9de356f408c8623869",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "力ずくで輪の中を通す",
           "gloss": "たたき込む",
           "status": "verified"
@@ -366,15 +356,15 @@
         {
           "key": "mw/2/vt/5/1",
           "fingerprint": "48137da09f4a6a4f1129f186b6a4e4c43d839a996058d35d4ed8a5a1729ccbc1",
-          "core": "c2",
-          "interpretation": "そっちでしまえと突き返す",
+          "core": "c1",
+          "interpretation": "そちらに押し込んでおけと突き返す",
           "gloss": "願い下げだ",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/6/1",
           "fingerprint": "36de89275c57a6aca776f894d21cd89fec71e13a39d5dbd7b436c20375309768",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "進む先をふさいで動きを止める",
           "gloss": "ぴたりと止める",
           "status": "verified"
@@ -382,7 +372,7 @@
         {
           "key": "extra/be stuffed",
           "fingerprint": "4fed177657951f20ab3d59c5675d77925a05e7317c103bd63919802cccbbb8d6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "腹にもう入る余地がない",
           "gloss": "もう満腹だ",
           "status": "verified"

@@ -14,59 +14,25 @@
       "cores": [
         {
           "id": "c1",
-          "image": "手元に備えた蓄えや元手",
+          "image": "全体を支える土台",
           "origin": {
             "parts": [
               {
                 "form": "中英語 stok",
                 "meaning": "備蓄、資産"
-              }
-            ],
-            "meaning": "先で使うための蓄え"
-          },
-          "bridge": "「幹」との関係は諸説あり。蓄えから資本や定番へ。"
-        },
-        {
-          "id": "c2",
-          "image": "枝分かれのもとになる幹",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "古英語 stocc",
-                "meaning": "生きた木の幹"
-              }
-            ],
-            "meaning": "枝の出る幹"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "動かない木の塊や支え",
-          "origin": {
-            "parts": [
-              {
-                "form": "古英語 stocc",
-                "meaning": "杭、丸太"
-              }
-            ],
-            "meaning": "木の塊"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c4",
-          "image": "首を囲む帯状の装身具",
-          "origin": {
-            "parts": [
+                "meaning": "生きた木の幹、杭、丸太"
+              },
               {
                 "form": "英語 stock",
                 "meaning": "首に巻いて留める帯"
               }
             ],
-            "meaning": "首に巻く服飾品"
+            "meaning": "先で使うための蓄え"
           },
-          "bridge": "服飾史上の名。他の語義との関係は不確か。"
+          "bridge": "木の幹や台は物を支え、蓄えや元手は活動を支える。首の帯は首元を支える形で覚える。語義間の歴史的なつながりには不明な点がある。"
         }
       ],
       "examples": [
@@ -90,7 +56,7 @@
           "key": "mw/1/noun/1b(2)/1",
           "fingerprint": "e5508b6c94ac83cfe2603394351dc93fbca0e27d085cbeb44642dbf693b28616",
           "core": "c1",
-          "interpretation": "農家が財産として飼う動物",
+          "interpretation": "農場経営の元手となる動物",
           "gloss": "家畜",
           "status": "verified"
         },
@@ -113,7 +79,7 @@
         {
           "key": "mw/1/noun/3a/1",
           "fingerprint": "25d394e9e16f4219e90b918a9030fbb06d9498c3569b3efca81df3806b77570b",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "木の枠で足を動けなくする台",
           "gloss": "足かせ台",
           "status": "verified"
@@ -121,7 +87,7 @@
         {
           "key": "mw/1/noun/3b(1)/1",
           "fingerprint": "2e8d1582075da9ef83a3f5657d16c549c220a1a0a21572490cccc96da3a0501c",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "銃を肩で支える部分",
           "gloss": "銃床",
           "status": "verified"
@@ -129,7 +95,7 @@
         {
           "key": "mw/1/noun/3d/1",
           "fingerprint": "f651fb6a626b7e205a8c6738f4176bef20f1a721e8e2dd2433d975fcecd88b7a",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "建造中の船体を支える台",
           "gloss": "船台",
           "status": "verified"
@@ -137,7 +103,7 @@
         {
           "key": "mw/1/noun/4a(1)/1",
           "fingerprint": "b2d54a8925e507961f99ae1fa39a608d486b1bef6a42ea7e8189834d82639311",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "家族をさかのぼると行き着く血筋",
           "gloss": "家系",
           "status": "verified"
@@ -145,7 +111,7 @@
         {
           "key": "mw/1/noun/4b/1",
           "fingerprint": "08c937890e4c18387014f621a188230e5063eb24645a8d31fb95e286a9b9314f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "二つの言葉が分かれたもと",
           "gloss": "共通の祖先",
           "status": "verified"
@@ -153,15 +119,15 @@
         {
           "key": "mw/1/noun/4c/1",
           "fingerprint": "84ddc63a8ee390a246a3bab2b88af457310b770b85c048b86fc5720181967bd7",
-          "core": "c2",
-          "interpretation": "同じ川で世代を重ねた集団",
+          "core": "c1",
+          "interpretation": "同じ川を基盤に世代を重ねた集団",
           "gloss": "系群",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/4d(1)/1",
           "fingerprint": "5936cac8a25489fe7be3ca95593e06a84f49d28a8de2d67b78a87d7f3be23375",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "語族を共通の起源でさらにまとめる",
           "gloss": "大系統",
           "status": "verified"
@@ -169,7 +135,7 @@
         {
           "key": "mw/1/noun/4d(2)/1",
           "fingerprint": "a00bd365255982eeb1221cea3a0f8a3dd840ecd266a218d58d492ec25502ba8d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "共通の祖語から枝分かれした言語群",
           "gloss": "語族",
           "status": "verified"
@@ -233,7 +199,7 @@
         {
           "key": "mw/1/noun/7a/1",
           "fingerprint": "ace310291c210e81c2422571d36787ec43a5864c95c28245876e1c4a7dc67c07",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "新芽が枝分かれする太い部分",
           "gloss": "幹",
           "status": "verified"
@@ -241,7 +207,7 @@
         {
           "key": "mw/1/noun/7b(1)/1",
           "fingerprint": "ff480321a3f36343770f18361292fec68a6bbdd374053e7410b1ad9a83a32034",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "接ぎ木で枝を支える根元",
           "gloss": "台木",
           "status": "verified"
@@ -249,7 +215,7 @@
         {
           "key": "mw/1/noun/7b(2)/1",
           "fingerprint": "495e8ce166a307f82c0a830fc1f9f3fbc233275020a5ad29482e8353022a79b7",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "挿し木のもとになる植物",
           "gloss": "親株",
           "status": "verified"
@@ -258,14 +224,14 @@
           "key": "mw/1/noun/8/1",
           "fingerprint": "5ffd446fc9341946c933d01134b6e36bed9ac2ce64478ad42ea88d237a9ba2c7",
           "core": "c1",
-          "interpretation": "同じ役者で複数の演目を上演する",
+          "interpretation": "同じ役者を軸に演目を替える",
           "gloss": "レパートリー劇団",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/12/1",
           "fingerprint": "5a6f9289f8716243f70301302bb2afddfb34c4531e6cab2225e924316f8b7965",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "木のような茎を持つ花",
           "gloss": "ストック",
           "status": "verified"
@@ -273,15 +239,15 @@
         {
           "key": "mw/1/noun/13/1",
           "fingerprint": "a5beafdf0f3d686d063e0f0d9e750ce73cce47b51b8de889e6028a9ec5f23f80",
-          "core": "c4",
-          "interpretation": "首を囲むように巻く帯",
+          "core": "c1",
+          "interpretation": "首元を支えるように巻く帯",
           "gloss": "ネッククロス",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/14a(1)/1",
           "fingerprint": "846b2ff28c46892097106f0e28992ee3f4ab1149d7c58a3fd4777f25f6ce207e",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "木の塊のように動かない姿",
           "gloss": "丸太",
           "status": "verified"
@@ -306,7 +272,7 @@
           "key": "mw/2/vt/4/1",
           "fingerprint": "fc7bf4a7278a5c1331fc2cfb4d8c1b0a1ef9912d06e4401a60ab3183fb3b9d84",
           "core": "c1",
-          "interpretation": "土地に家畜を入れて飼う",
+          "interpretation": "家畜を入れて飼育の場を整える",
           "gloss": "放牧する",
           "status": "verified"
         },
@@ -345,7 +311,7 @@
         {
           "key": "mw/3/adjective/3a/1",
           "fingerprint": "56b8ac1cc8952304634f6c1c095933f8c754c66b81ab988268e34015e8852c57",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "次の世代のもとになる種牛",
           "gloss": "繁殖用の",
           "status": "verified"
@@ -354,7 +320,7 @@
           "key": "mw/3/adjective/3b/1",
           "fingerprint": "c55d805670344e5406bcfa74302340197a73077aec2d640b0047bf67e0597f98",
           "core": "c1",
-          "interpretation": "農場で家畜を育てる",
+          "interpretation": "農場の財産となる家畜を育てる",
           "gloss": "畜産の",
           "status": "verified"
         },
@@ -378,7 +344,7 @@
           "key": "mw/3/adjective/4/1",
           "fingerprint": "78ee157621ec004ee1918a05394db69876a04b9cbeab3f4dbd45d46ab3f37361",
           "core": "c1",
-          "interpretation": "同じ顔ぶれで演目を替える団体",
+          "interpretation": "専属の俳優を土台に演目を替える",
           "gloss": "専属の俳優を抱える",
           "status": "verified"
         },

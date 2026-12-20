@@ -367,7 +367,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "「ない」「違う」と打ち消す",
+          "image": "肯定や正の反対側",
           "origin": {
             "parts": [
               {
@@ -377,39 +377,19 @@
               {
                 "form": "-ive",
                 "meaning": "〜する性質の"
-              }
-            ],
-            "meaning": "違う、認めないと示す"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "基準から見て逆・マイナスの側",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "ラテン語 negativus",
                 "meaning": "否定を表す"
-              }
-            ],
-            "meaning": "肯定と対になる側を示す"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "悪い方に傾く",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "ラテン語 negare",
                 "meaning": "否定する"
               }
             ],
-            "meaning": "肯定せずに退ける"
+            "meaning": "違う、認めないと示す"
           },
-          "bridge": ""
+          "bridge": "判断なら「違う」、評価なら好ましくない側、数値ならゼロを境に正と逆の側を指す。"
         }
       ],
       "examples": [
@@ -424,8 +404,8 @@
         {
           "key": "mw/1/adjective/1a.also/1",
           "fingerprint": "8fa49888cdc2cac2d3237d5b1cd1f800f611185dc896dea8a8b21a1e3a3db4ae",
-          "core": "c2",
-          "interpretation": "特権を取り去って行動を減らす",
+          "core": "c1",
+          "interpretation": "特権を与えるのとは逆に取り去る",
           "gloss": "負の",
           "status": "verified"
         },
@@ -456,7 +436,7 @@
         {
           "key": "mw/1/adjective/1c/1",
           "fingerprint": "ff15cc9a9c4390f7fa06dc22f8dcfb1d8d3fedb68a5041f2788e152c47387821",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "料理をよくないと評価する",
           "gloss": "否定的な",
           "status": "verified"
@@ -464,7 +444,7 @@
         {
           "key": "mw/1/adjective/2a/1",
           "fingerprint": "1de3b659a83393f48bf6a2083b43b68fc916894db87a3e03eaee27973297a673",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "魅力を感じさせない人柄",
           "gloss": "好感の持てない",
           "status": "verified"
@@ -472,7 +452,7 @@
         {
           "key": "mw/1/adjective/2b/1",
           "fingerprint": "674c3ed90ff1cc17489b9f3e1a61bb10474b2da0359246df54d7df344b458de2",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "改善に後ろ向きな姿勢",
           "gloss": "否定的な",
           "status": "verified"
@@ -480,7 +460,7 @@
         {
           "key": "mw/1/adjective/2c/1",
           "fingerprint": "e5b8d131ee085d659977fb40c4a7cb26e892d40217a25c09c7ac4fab03e4aed4",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "相手の評価を下げようとする広告",
           "gloss": "中傷する",
           "status": "verified"
@@ -488,7 +468,7 @@
         {
           "key": "mw/1/adjective/3a(1)/1",
           "fingerprint": "29d96e5114ceff50faf0dece3762917273c093b04ab9d7dec3e7129a8b0f513d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "摂氏ゼロ度を下回る",
           "gloss": "氷点下の",
           "status": "verified"
@@ -496,7 +476,7 @@
         {
           "key": "mw/1/adjective/3a(2)/1",
           "fingerprint": "2c7d4a347a2931fb6998b00a942c50a506777f24e5d590da8167755b0f8b0cdf",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "入る金額より出る方が多い",
           "gloss": "赤字の",
           "status": "verified"
@@ -504,7 +484,7 @@
         {
           "key": "mw/1/adjective/3b/1",
           "fingerprint": "cb04f7c0734b42f21abd5ae806122475824e697fc07bf2eff4e80c6aa55d1ab0",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "正と決めた向きの逆に進む",
           "gloss": "負の",
           "status": "verified"
@@ -512,15 +492,15 @@
         {
           "key": "mw/1/adjective/4a/1",
           "fingerprint": "c4ca1f8a8778226f63dec9b30795a82b2a87f538f934335f6cef094a15c14300",
-          "core": "c2",
-          "interpretation": "電子が帯びる側の電荷",
+          "core": "c1",
+          "interpretation": "正電荷と対をなす電子の電荷",
           "gloss": "負の",
           "status": "verified"
         },
         {
           "key": "mw/1/adjective/4b/1",
           "fingerprint": "b5a1b7478aac93850dcb0e59c6c652746d2fa4c5ef2dae2b1a81bcd3c971b856",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "電子が増えて負の電気が上回る",
           "gloss": "陰イオンの",
           "status": "verified"
@@ -528,7 +508,7 @@
         {
           "key": "mw/1/adjective/4c(1)/1",
           "fingerprint": "8d9b4a370988a08052585cd7ccc5a61821be03b46b9f3b87b884e8145452818f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "電位が低い側の端子",
           "gloss": "負極の",
           "status": "verified"
@@ -552,7 +532,7 @@
         {
           "key": "mw/1/adjective/5b/1",
           "fingerprint": "9f2699ae373a12652b309623b032361ab518444cf93fe22c6f45ccb4a89605d3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "刺激を受ける方向と逆に伸びる",
           "gloss": "負の",
           "status": "verified"
@@ -560,7 +540,7 @@
         {
           "key": "mw/1/adjective/5c/1",
           "fingerprint": "2888de0a29c83f1497ee302dc0998fdde52e9f0d7ba76adef75b27835f51a284",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "部屋の気圧が周囲より低い",
           "gloss": "陰圧の",
           "status": "verified"
@@ -568,7 +548,7 @@
         {
           "key": "mw/1/adjective/6/1",
           "fingerprint": "e0640616e880cb1fbf154941face4cd1b803eea84e355cf2005186a045c090a3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "元の明るい所が暗く写る",
           "gloss": "明暗が反転した",
           "status": "verified"
@@ -576,7 +556,7 @@
         {
           "key": "mw/1/adjective/7/1",
           "fingerprint": "4febfcf08ef8d03596f6405b998e644e7d96db0b6dd891ba8d200c9f09267eda",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "光を集めず広げる側のレンズ",
           "gloss": "負の",
           "status": "verified"
@@ -600,7 +580,7 @@
         {
           "key": "mw/2/noun/2a/1",
           "fingerprint": "0bcff9cbdeba1bb959a76c17292932f4a1612a9fb619f3ac5c3fa11e06f8ff47",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "あるものの正反対に当たるもの",
           "gloss": "対極",
           "status": "verified"
@@ -608,7 +588,7 @@
         {
           "key": "mw/2/noun/2b/1",
           "fingerprint": "902edafa3b703e5f7c702771ab595f49b89c2106df0a0e6f5016876993047a46",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "仕事の評価を下げる点",
           "gloss": "難点",
           "status": "verified"
@@ -624,7 +604,7 @@
         {
           "key": "mw/2/noun/3b/1",
           "fingerprint": "24d13a7730864c90c09f8384b11af12e69f48a937dada3209cc6b78a51250f89",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "数直線でゼロの左にある数",
           "gloss": "負の数",
           "status": "verified"
@@ -640,7 +620,7 @@
         {
           "key": "mw/2/noun/5/1",
           "fingerprint": "8588f4fb7a7e951695dd3e0987101c9252749f1964304d0995df6232af3152f9",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "明暗を逆に記録した原版",
           "gloss": "ネガ",
           "status": "verified"
@@ -648,7 +628,7 @@
         {
           "key": "mw/2/noun/5.also/1",
           "fingerprint": "b9456936ee50b19887b458e4116b166fcebc4ea547127b9697aee55bf6316b1a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "明暗が反転して写ったフィルム",
           "gloss": "ネガフィルム",
           "status": "verified"
@@ -656,7 +636,7 @@
         {
           "key": "mw/2/noun/6/1",
           "fingerprint": "bb19c8a0fefcda39abcb46d2806303dddee49fdcae4580940564057b4041333b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "出っ張りとくぼみを反転した型",
           "gloss": "雌型",
           "status": "verified"
@@ -728,7 +708,7 @@
         {
           "key": "extra/have a negative impact on",
           "fingerprint": "fedd15cea75b68792937b3d0e8b7bcaa74da82fb7cd3efc46dec7cddb78d18bd",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "意欲を低下させる方に働く",
           "gloss": "悪い",
           "status": "verified"

@@ -362,31 +362,21 @@
       "cores": [
         {
           "id": "c1",
-          "image": "求められた役目を果たす",
+          "image": "求めに応じて役目を果たす",
           "origin": {
             "parts": [
               {
                 "form": "ラテン語 servire",
                 "meaning": "人に仕える"
-              }
-            ],
-            "meaning": "主人のために働く"
-          },
-          "bridge": "人に仕えることから広く役立つことへ。"
-        },
-        {
-          "id": "c2",
-          "image": "相手に差し出す",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "古仏語 servir",
                 "meaning": "仕える・給仕する"
               }
             ],
-            "meaning": "食卓で人に食べ物を出す"
+            "meaning": "主人のために働く"
           },
-          "bridge": ""
+          "bridge": "人に仕える側が必要な働きをする。食卓では料理を、競技では最初の球を相手に差し出す役になる。"
         }
       ],
       "examples": [
@@ -434,7 +424,7 @@
           "key": "mw/1/vi/3c/1",
           "fingerprint": "f2a3762ce277fd1951c034068bc2c6a552717dd20d9ee56accf4ad68ca3f2055",
           "core": "c1",
-          "interpretation": "記憶が当てになるならば",
+          "interpretation": "記憶がきちんと役立つなら",
           "gloss": "記憶が正しければ",
           "status": "verified"
         },
@@ -457,7 +447,7 @@
         {
           "key": "mw/1/vi/5a/1",
           "fingerprint": "d5b4e0c995f16f94f58a8210a9b9d1544b525b21ee2c4858dd76807aa9b91e9a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "食卓で客に料理を届ける",
           "gloss": "給仕する",
           "status": "verified"
@@ -465,7 +455,7 @@
         {
           "key": "mw/1/vi/5b/1",
           "fingerprint": "01c4c0ff11cbc6feefa05c3a5f7f3b396a80a2ff1af3bbe7a5408e214443194b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "分けた料理を一人ずつに渡す",
           "gloss": "取り分けて出す",
           "status": "verified"
@@ -473,7 +463,7 @@
         {
           "key": "mw/1/vi/6/1",
           "fingerprint": "85e2f5cb8e3d704a1733d40c2d92aaceaec056163008dc139dbb6f126de7ec2f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "店の人が客の求めに応じる",
           "gloss": "応対する",
           "status": "verified"
@@ -481,7 +471,7 @@
         {
           "key": "mw/1/vi/7/1",
           "fingerprint": "e21092316a4d223feed4aba6f83df0eade2ab391940b0f8a1e4208605e742d5f",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "相手に最初の一球を送る",
           "gloss": "サーブする",
           "status": "verified"
@@ -553,7 +543,7 @@
         {
           "key": "mw/1/vt/5a/1",
           "fingerprint": "3ae7469968780dc1c135a10ccc3efd510fe6680279f224e349a11995d329d0fc",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "客の所に飲食物を運ぶ",
           "gloss": "給仕する",
           "status": "verified"
@@ -561,7 +551,7 @@
         {
           "key": "mw/1/vt/5b/1",
           "fingerprint": "995b8f0a1cf5fb00b7e6c33987a0b59c42fe8d59c59f2185578d48ffa7cd7fa8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "料理を取り分けて相手に出す",
           "gloss": "取り分けて出す",
           "status": "verified"
@@ -569,7 +559,7 @@
         {
           "key": "mw/1/vt/5c/1",
           "fingerprint": "90b98722ead8dceedee38123be2af56cd70a7ebc0fd1f9f4480bf2eda98ca7cf",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "客に飲食物を差し出す",
           "gloss": "出す",
           "status": "verified"
@@ -577,7 +567,7 @@
         {
           "key": "mw/1/vt/6a/1",
           "fingerprint": "f929492e8d7d06652b049ff1a1f5dc6577caa0c1202bf75d9db9ac051ab02277",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "必要な物を地域に送り届ける",
           "gloss": "供給する",
           "status": "verified"
@@ -585,7 +575,7 @@
         {
           "key": "mw/1/vt/6b/1",
           "fingerprint": "6a68c01443d19e1828fa38924376070503b4b9329ada9bc4c1e9f07cba2e00b4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "目の前の客の求めに応じる",
           "gloss": "接客する",
           "status": "verified"
@@ -609,7 +599,7 @@
         {
           "key": "mw/1/vt/7b/1",
           "fingerprint": "edd979756bda4287314123ed77b7a49ee7b90b4a1f91f0404b291d596316fef5",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "取り分けてその人数に行き渡る",
           "gloss": "六人分ある",
           "status": "verified"
@@ -633,7 +623,7 @@
         {
           "key": "mw/1/vt/9a/1",
           "fingerprint": "50da81cfc095389cddef97f9f1a42bc0817c851ccbaae87869741ac308399e17",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "正式な書面を相手に届ける",
           "gloss": "通知を送達する",
           "status": "verified"
@@ -641,7 +631,7 @@
         {
           "key": "mw/1/vt/9b/1",
           "fingerprint": "d729f165e4a15a6c33c96858d57a4a186e848a87d94c86b0eb9d8e6a7e5f4991",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "公的な書類を本人に届けられる",
           "gloss": "召喚状を送達される",
           "status": "verified"
@@ -657,7 +647,7 @@
         {
           "key": "mw/1/vt/13/1",
           "fingerprint": "73266c43f03f02fa490f3fba2a2149c2a00c307e697fe897b9b75771ada41364",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "プレーを始める球を相手に送る",
           "gloss": "サーブを打つ",
           "status": "verified"
@@ -665,7 +655,7 @@
         {
           "key": "mw/2/noun/—/1",
           "fingerprint": "2a3fb2f5a946925f953729c28bf1e6c62e3d8332885666ad2c7b8af82065294a",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "最初に相手へ打ち出した球",
           "gloss": "サーブの球",
           "status": "verified"
@@ -673,7 +663,7 @@
         {
           "key": "mw/2/noun/—.also/1",
           "fingerprint": "3c86c6fc45a1664e4737a10febc086cb0605d91d97c36b3c8ad02d91d4eb26be",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "最初の球を相手に送る権利",
           "gloss": "サーブの番",
           "status": "verified"
@@ -682,7 +672,7 @@
           "key": "extra/serve to",
           "fingerprint": "2baa82610cbfdfc904a47e67423b0ec9ab1e4ddf532fbb3637be0373dbea71d0",
           "core": "c1",
-          "interpretation": "役割を結果から見るとそうなった",
+          "interpretation": "結局その結果を生む役しか果たさない",
           "gloss": "〜するだけの結果になる",
           "status": "verified"
         },
@@ -690,7 +680,7 @@
           "key": "extra/serve someone right",
           "fingerprint": "409a194d2e7f648aa8ff715e3326e4f96e380fa6fce0def94eee44f5de50d260",
           "core": "c1",
-          "interpretation": "行いに見合った報いが返る",
+          "interpretation": "行いにふさわしい報いを受け取る",
           "gloss": "自業自得だ",
           "status": "verified"
         },

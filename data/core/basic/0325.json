@@ -12,7 +12,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "上から覆う",
+          "image": "全体を包むように覆う",
           "origin": {
             "parts": [
               {
@@ -26,76 +26,22 @@
             ],
             "meaning": "すっかり覆う"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "危険を遮る",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 co-",
-                "meaning": "強調か"
-              },
-              {
-                "form": "operīre",
-                "meaning": "覆う"
-              }
-            ],
-            "meaning": "すっかり覆う"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c3",
-          "image": "範囲に収める",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 co-",
-                "meaning": "強調か"
-              },
-              {
-                "form": "operīre",
-                "meaning": "覆う"
-              }
-            ],
-            "meaning": "すっかり覆う"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c4",
-          "image": "他の演奏を録り直す",
-          "origin": {
-            "parts": [
-              {
-                "form": "ラテン語 co-",
-                "meaning": "強調か"
-              },
-              {
-                "form": "operīre",
-                "meaning": "覆う"
-              }
-            ],
-            "meaning": "すっかり覆う"
-          },
-          "bridge": ""
+          "bridge": "覆えば中のものを守ったり隠したりできる。仕事なら手の届く範囲全体を受け持つ。曲は元の演奏に別の演奏を重ねて考える。"
         }
       ],
       "examples": [
         {
           "key": "mw/1/vt/1a/1",
           "fingerprint": "16ae3a3007fdc389bddc83ae57b5a78f73104e22c78daed850e80b266162fee9",
-          "core": "c2",
-          "interpretation": "退く味方が攻撃されないよう守る",
+          "core": "c1",
+          "interpretation": "攻撃を遮って退く味方を守る",
           "gloss": "援護する",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/1b(1)/1",
           "fingerprint": "52ec2f29e734f8ce20d697af7e37c03544cda48aa2adc01dd9c10e8c112387f3",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "敵の侵入を防ぐ位置から守る",
           "gloss": "防衛する",
           "status": "verified"
@@ -103,7 +49,7 @@
         {
           "key": "mw/1/vt/1b(2)/1",
           "fingerprint": "b9a06ed362c8a0b457bc2c55e3206d7d1894dd79f377edd0ae080e5099f09ec8",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "銃の狙いから外さず動きを封じる",
           "gloss": "銃を向けて見張る",
           "status": "verified"
@@ -111,7 +57,7 @@
         {
           "key": "mw/1/vt/1c(1)/1",
           "fingerprint": "bd78518bf5ec392bd90d469dd60f14acf45d2815cb31454f68cb809126b330bb",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "補償する人の範囲に含める",
           "gloss": "対象にする",
           "status": "verified"
@@ -119,7 +65,7 @@
         {
           "key": "mw/1/vt/1c(2)/1",
           "fingerprint": "b8d82b5008fbb77ce88b7d9339dde6fda7e27ee2ebe1ead2cac788bc8d53c39b",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "補償する損害の中に含める",
           "gloss": "補償する",
           "status": "verified"
@@ -127,15 +73,15 @@
         {
           "key": "mw/1/vt/1d(1)/1",
           "fingerprint": "aadeff5f17d5e3cc7888758fec779549d6dd96f76b53ea27650e4ea0a8d9b010",
-          "core": "c2",
-          "interpretation": "相手に自由な動きをさせない",
+          "core": "c1",
+          "interpretation": "相手を守備範囲から逃さない",
           "gloss": "マークする",
           "status": "verified"
         },
         {
           "key": "mw/1/vt/1d(2)/1",
           "fingerprint": "83a75d907acfb921c1c055cdac83586acb2ce726166806c328770ba3677fdd36",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "空いた守備位置を埋める",
           "gloss": "カバーに入る",
           "status": "verified"
@@ -143,7 +89,7 @@
         {
           "key": "mw/1/vt/1e(1)/1",
           "fingerprint": "793a328f492b94bc9c0d507df50383715abb863d4b13a9f214a2ff67659756ef",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "支出の全額に届く",
           "gloss": "賄う",
           "status": "verified"
@@ -151,7 +97,7 @@
         {
           "key": "mw/1/vt/1e(2)/1",
           "fingerprint": "a6b68244c4b08acb8294a4d44bc08f5b09705a2bdb385d279be4392207c84a16",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "巡回する区域を受け持つ",
           "gloss": "担当する",
           "status": "verified"
@@ -159,7 +105,7 @@
         {
           "key": "mw/1/vt/1e(3)/1",
           "fingerprint": "b22572263d902de7097f78b1523f0914d488e7d52e6b6a55d42a474c86c68cf1",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "問題が起きた時の不利益を防ぐ",
           "gloss": "自分を守る",
           "status": "verified"
@@ -231,7 +177,7 @@
         {
           "key": "mw/1/vt/9/1",
           "fingerprint": "84d01a8b481c27d936f2d296f2db955d697b4d7d6cefcaa01724d82ad0f01d32",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "利用できる場所を含む",
           "gloss": "共通で使える",
           "status": "verified"
@@ -239,7 +185,7 @@
         {
           "key": "mw/1/vt/10/1",
           "fingerprint": "2445e52864a3125dd63faebdd5403f5bc1ab925b92d0613c9c56261cb21b5d80",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "授業の範囲に取り入れる",
           "gloss": "取り上げる",
           "status": "verified"
@@ -247,7 +193,7 @@
         {
           "key": "mw/1/vt/11a/1",
           "fingerprint": "6d502baab1ef0173f37977ab8d3f58ceff56326a33fb0394b5cad9a4650ea190",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "業務の及ぶ地域を示す",
           "gloss": "管轄する",
           "status": "verified"
@@ -255,7 +201,7 @@
         {
           "key": "mw/1/vt/11b/1",
           "fingerprint": "68d2aca7fd2715f395d6a10ea80753b4ab6677894d3053b9b9ebfbf50eeccf82",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "報道の担当として経過を追う",
           "gloss": "取材する",
           "status": "verified"
@@ -263,7 +209,7 @@
         {
           "key": "mw/1/vt/12/1",
           "fingerprint": "d138738a30dca0688f588d38cac9dc250385336e5a22d19d44f5d3fbb51b049b",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "移動した範囲を距離で測る",
           "gloss": "踏破する",
           "status": "verified"
@@ -271,7 +217,7 @@
         {
           "key": "mw/1/vt/13/1",
           "fingerprint": "1a3779394c32656002e15944556b3f1ce49f13b0eef50c55887b389f2d261802",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "必要な費用の範囲まで支払う",
           "gloss": "負担する",
           "status": "verified"
@@ -279,15 +225,15 @@
         {
           "key": "mw/1/vt/16/1",
           "fingerprint": "14e73f4ebe8e1c95c4e3ba929dc75c61c6277c23675384952d8a08b55b42dfff",
-          "core": "c4",
-          "interpretation": "既発表の曲を自分たちで演奏する",
+          "core": "c1",
+          "interpretation": "元の曲に自分たちの演奏を重ねる",
           "gloss": "カバーする",
           "status": "verified"
         },
         {
           "key": "mw/1/vi/1/1",
           "fingerprint": "f7695e75aaad54da30f05fbc873b797ef2a25f924031831de327c460ae4a4081",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "他人に責めが及ばないよう隠す",
           "gloss": "かばう",
           "status": "verified"
@@ -295,7 +241,7 @@
         {
           "key": "mw/1/vi/2/1",
           "fingerprint": "b5bfd6c191aaba842593b9e1cbb9c1c53869bca845f12c0d850093e2d9682a24",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "不在の人の仕事まで受け持つ",
           "gloss": "代わりを務める",
           "status": "verified"
@@ -303,7 +249,7 @@
         {
           "key": "mw/2/noun/1a/1",
           "fingerprint": "def2254f98510ba42401b2c6d71ab3f0646830429ef18309fbf0514605e4727b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "姿を隠して身を守れる所",
           "gloss": "隠れ場所",
           "status": "verified"
@@ -311,7 +257,7 @@
         {
           "key": "mw/2/noun/1a.also/1",
           "fingerprint": "1351fc467e7b4b9809cdbfd0201d533c5ac1507d1a5b80bf05f379b7af17be1d",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "外から巣が見えないよう遮る物",
           "gloss": "隠れみの",
           "status": "verified"
@@ -319,7 +265,7 @@
         {
           "key": "mw/2/noun/1b(1)/1",
           "fingerprint": "47c8e43231d9ec26c25ee4b427bda79ccd261ab0f5223d59bb925c5a36439b78",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "攻撃を遮る物の陰に入る",
           "gloss": "身を隠す",
           "status": "verified"
@@ -327,7 +273,7 @@
         {
           "key": "mw/2/noun/1b(2)/1",
           "fingerprint": "6dcda5ec3b239fdbd498a439922cf958f34d6c0664708e7b9f0b165c469a3394",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "上空から味方の安全を守ること",
           "gloss": "航空援護",
           "status": "verified"
@@ -335,7 +281,7 @@
         {
           "key": "mw/2/noun/1c/1",
           "fingerprint": "c8b83ffeca5f0ce386ad852f1edbc1459281290097bdaa4a71987824bb448fa4",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "損害から加入者を守る仕組み",
           "gloss": "医療補償",
           "status": "verified"
@@ -376,7 +322,7 @@
           "key": "mw/2/noun/2d/1",
           "fingerprint": "c51ccfd837c2cc4a712437b9ea1699a35043b49da512e0b964a22cf21859264c",
           "core": "c1",
-          "interpretation": "食卓に一人分ずつ整える食器類",
+          "interpretation": "一人分の卓上を占める食器一式",
           "gloss": "一人分の食卓の用意",
           "status": "verified"
         },
@@ -384,7 +330,7 @@
           "key": "mw/2/noun/2e/1",
           "fingerprint": "3e08fc439e8f1084580dc356b245218f4821e767fad99e6eec65f27309722d49",
           "core": "c1",
-          "interpretation": "一人の客に対してかかる料金",
+          "interpretation": "客一人分の席に対する料金",
           "gloss": "入場料",
           "status": "verified"
         },
@@ -447,7 +393,7 @@
         {
           "key": "mw/2/noun/5/1",
           "fingerprint": "505cd55245811371b6c48f906bb275627169c97e205d7dcfec75ece0a48fcf97",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "一時的に他人の役目を埋める人",
           "gloss": "代役",
           "status": "verified"
@@ -455,8 +401,8 @@
         {
           "key": "mw/2/noun/6/1",
           "fingerprint": "5c307617d6efb379c1f293060da86cc45be801d0ddfcb14eb11fc9c871260f22",
-          "core": "c4",
-          "interpretation": "既存の曲を別の人が演奏した版",
+          "core": "c1",
+          "interpretation": "原曲に別の演奏を重ねた版",
           "gloss": "カバー曲",
           "status": "verified"
         },
@@ -487,7 +433,7 @@
         {
           "key": "extra/cover a lot of ground",
           "fingerprint": "18c52b3c2e33258d15519481d9bbba4644a8c8ae969146ebbe105f6af1d74c78",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "広い土地のように多くの話題を扱う",
           "gloss": "幅広く論じる",
           "status": "verified"
@@ -503,7 +449,7 @@
         {
           "key": "extra/have ... covered",
           "fingerprint": "1b71d0b82117e2a578a8f1bbc2f45e882e47b451fa01ad25a30efdfbf0bbb51b",
-          "core": "c3",
+          "core": "c1",
           "interpretation": "必要な準備を引き受けてある",
           "gloss": "手配済みだ",
           "status": "verified"

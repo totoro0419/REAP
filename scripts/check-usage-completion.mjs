@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import {execFileSync} from 'node:child_process';
-import {mkdtempSync,rmSync,readdirSync,readFileSync} from 'node:fs';
+import {mkdirSync,mkdtempSync,rmSync,readdirSync,readFileSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {read,books,patterns,examples} from './usage-source.mjs';
@@ -19,7 +19,14 @@ try{
  const archive=join(base,'base.tar');
  execFileSync('git',['archive','-o',archive,baseline,'data']);
  execFileSync('tar',['xf',archive,'-C',base]);
- const before=records(base),now=records('.');
+ // Audit the original gap-filling transaction before the subsequent idiom
+ // split and core edits. Current ranges are checked above and the reader
+ // baseline comparison in check-core-unification covers all current data.
+ const done=join(base,'completed');
+ mkdirSync(done);
+ execFileSync('git',['archive','-o',archive,'c79b012430850d34b7736635e831191ba1f19740','data']);
+ execFileSync('tar',['xf',archive,'-C',done]);
+ const before=records(base),now=records(done);
  const plan=new Set(),protectedKeys=new Set(),changes=new Map(),counts={};
  for(const g of read(base+'/data/usage-links/gaps.json')){
    const types=patterns.get(g.usageId).pattern.split(' / ');
@@ -39,7 +46,7 @@ try{
    for(const i of r.optional??[])assert(current.optional.includes(i));
  }
  assert.equal(links,6086);
- const log=read('data/usage-links/completion.json');
+ const log=read(done+'/data/usage-links/completion.json');
  for(const row of log){
    const {usageId,form,wordId,action,key:k}=row;
    assert(plan.delete(pair(usageId,form)),JSON.stringify(row));
@@ -61,14 +68,14 @@ try{
  for(const b of books){
    for(const f of ['','-index']) {
      const path='/data/usage/'+b+f+'.json';
-     assert(readFileSync(base+path).equals(readFileSync('.'+path)));
+     assert(readFileSync(base+path).equals(readFileSync(done+path)));
    }
    for(const type of ['examples','core']){
      const dir='/data/'+type+'/'+b+'/';
      const files=readdirSync(base+dir);
-     assert.deepEqual(files,readdirSync('.'+dir));
+     assert.deepEqual(files,readdirSync(done+dir));
      for(const file of files){
-       const prev=read(base+dir+file),current=read('.'+dir+file);
+       const prev=read(base+dir+file),current=read(done+dir+file);
        for(const [idx,w] of prev.words.entries()){
          const newWord=current.words[idx];
          const core=type==='core',field=core?'examples':'extra';
@@ -95,6 +102,6 @@ try{
    }
  }
  for(const ref of changes.keys())assert.equal(results[ref],2,ref);
- assert.equal(read('data/usage-links/summary.json').source.total,38823+counts.add);
+ assert.equal(read(done+'/data/usage-links/summary.json').source.total,38823+counts.add);
  console.log({protectedLinks:links,protectedExamples:protectedKeys.size,counts});
 }finally{rmSync(base,{recursive:true,force:true})}

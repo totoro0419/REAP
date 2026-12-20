@@ -12,63 +12,22 @@
       "cores": [
         {
           "id": "c1",
-          "image": "まとまりのある形",
+          "image": "まとまりに現れる形",
           "origin": {
             "parts": [
               {
                 "form": "ラテン語 forma",
                 "meaning": "形・型"
+              },
+              {
+                "form": "英語 form",
+                "meaning": "競技での出来、野ウサギの休む場所、長椅子"
               }
             ],
             "meaning": "輪郭・型",
             "detail": "輪郭や型（古仏語forme）。formaの先は不詳。語尾-formはラテン語-formisに由来"
           },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "競技で見せる調子",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 form",
-                "meaning": "競技での出来"
-              }
-            ],
-            "meaning": "競技での出来",
-            "detail": "形や状態を表すformの競技用法"
-          },
-          "bridge": "競技に表れる実力を見る"
-        },
-        {
-          "id": "c3",
-          "image": "野ウサギの寝床",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 form",
-                "meaning": "野ウサギの休む場所"
-              }
-            ],
-            "meaning": "野ウサギの寝床（転義の経緯不詳）",
-            "detail": "forma系の特殊用法。転義の経緯は不詳"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c4",
-          "image": "並んで座る腰掛け",
-          "origin": {
-            "parts": [
-              {
-                "form": "英語 form",
-                "meaning": "長椅子"
-              }
-            ],
-            "meaning": "長椅子（転義の経緯不詳）",
-            "detail": "forma系の家具の名。転義の経緯は不詳"
-          },
-          "bridge": ""
+          "bridge": "目に見える輪郭から、繰り返す型や実力の現れ方にも注目する。寝床は体に沿うくぼみ、長椅子は人が並ぶ形で覚える。転義の経緯は不詳。"
         }
       ],
       "examples": [
@@ -203,15 +162,15 @@
         {
           "key": "mw/1/noun/5c(2)/1",
           "fingerprint": "c1308634589cc36b5a20b55613746312a2eb7df953980d61fc9a0a57cace0e1c",
-          "core": "c2",
-          "interpretation": "実力を最もよく出せる状態",
+          "core": "c1",
+          "interpretation": "実力が最もよい形で表れる状態",
           "gloss": "絶好調",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/5c(3)/1",
           "fingerprint": "277a7675036e640247851364b9692e32005f7add9a7d094e1c952c96813abe0b",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "競技に表れた調子のよしあし",
           "gloss": "成績",
           "status": "verified"
@@ -219,16 +178,16 @@
         {
           "key": "mw/1/noun/6a/1",
           "fingerprint": "54ee995ff5b9045399e12ce168917dd2064a5854c130c0bf83338333dfc19d34",
-          "core": "c3",
-          "interpretation": "野ウサギが身を横たえるくぼみ",
+          "core": "c1",
+          "interpretation": "野ウサギの体に沿うくぼみ",
           "gloss": "寝床",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/6b/1",
           "fingerprint": "0659620c9cb4c8439c4250e43679fe5ffdeea3cc18f9e71f56ce765fb47898a0",
-          "core": "c4",
-          "interpretation": "何人も一列に座れる台",
+          "core": "c1",
+          "interpretation": "座る人が一列に並ぶ台",
           "gloss": "長椅子",
           "status": "verified"
         },
@@ -323,8 +282,8 @@
         {
           "key": "mw/1/noun/12a/1",
           "fingerprint": "1121a7bef1b5646e94df0619068d2e0dd3e291741910903677a2402b92e4bdf8",
-          "core": "c2",
-          "interpretation": "かつての力を発揮できる状態",
+          "core": "c1",
+          "interpretation": "以前の実力が再び表れる状態",
           "gloss": "調子",
           "status": "verified"
         },
@@ -453,7 +412,7 @@
       "cores": [
         {
           "id": "c1",
-          "image": "失わずに済ませる",
+          "image": "失わないよう取っておく",
           "origin": {
             "parts": [
               {
@@ -463,26 +422,16 @@
               {
                 "form": "-are",
                 "meaning": "動詞にする"
-              }
-            ],
-            "meaning": "無事にする",
-            "detail": "無事にする（salvare、古仏語sauver）"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "例外として取り分ける",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "英仏語 sauf",
                 "meaning": "無事な・別にして"
               }
             ],
-            "meaning": "無事な・除外して"
+            "meaning": "無事にする",
+            "detail": "無事にする（salvare、古仏語sauver）"
           },
-          "bridge": "一部だけを取り分ける"
+          "bridge": "命なら危険から守り、時間やお金なら使わずに残す。全体から一部だけ取り分けると例外になる。"
         }
       ],
       "examples": [
@@ -538,7 +487,7 @@
           "key": "mw/1/vt/3a/1",
           "fingerprint": "7c373487309b45dbc7fdd9c0563d9115008122c195105207c1aff2350a6a3a7e",
           "core": "c1",
-          "interpretation": "余計な行動をせずに済ませる",
+          "interpretation": "余計な手間をかけずに済ませる",
           "gloss": "手間を省く",
           "status": "verified"
         },
@@ -633,23 +582,23 @@
         {
           "key": "mw/3/preposition/—/1",
           "fingerprint": "22e3e4b53d0ba427e25502fa5f9ee64685bd3b02bd2be43625ade2c32dec5bf9",
-          "core": "c2",
-          "interpretation": "全体から一人だけを外す",
+          "core": "c1",
+          "interpretation": "一人を別に残して全体を述べる",
           "gloss": "〜を除いて",
           "status": "verified"
         },
         {
           "key": "mw/4/conjunction/1/1",
           "fingerprint": "21070228f4f4790c68b6a743f71fadd0bffee171821314d50d71196fce4f2add",
-          "core": "c2",
-          "interpretation": "一つの事実だけを例外にする",
+          "core": "c1",
+          "interpretation": "一つの事実を別に取り分ける",
           "gloss": "〜ということ以外は",
           "status": "verified"
         },
         {
           "key": "mw/4/conjunction/2/1",
           "fingerprint": "364a2a666c97868c43adcd5abfc0ee95a7a3cf2ebcb6109ee40163160b161524",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "例外の人だけを残して否定する",
           "gloss": "〜のほかは",
           "status": "verified"
@@ -657,7 +606,7 @@
         {
           "key": "extra/save for",
           "fingerprint": "efbdacaaff22a8ccea7eeaa31e94ef9f1ffe95aeecb8e0645d5744958951034e",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "一つだけを別枠に置いて述べる",
           "gloss": "〜を別にすれば",
           "status": "verified"
@@ -2601,33 +2550,22 @@
       "cores": [
         {
           "id": "c1",
-          "image": "基準となる線を引く",
+          "image": "従うべき線を引く",
           "origin": {
             "parts": [
               {
                 "form": "ラテン語 regula",
                 "meaning": "まっすぐな棒・手本"
-              }
-            ],
-            "meaning": "定規・従うべき型",
-            "detail": "定規、転じて従うべき型（古仏語riule）"
-          },
-          "bridge": ""
-        },
-        {
-          "id": "c2",
-          "image": "全体の動きを握る",
-          "origin": {
-            "parts": [
+              },
               {
                 "form": "ラテン語 regere",
                 "meaning": "導く・治める"
               }
             ],
-            "meaning": "導く・治める",
-            "detail": "regulaと同系。動詞は古仏語riulerなどを経て統制する意"
+            "meaning": "定規・従うべき型",
+            "detail": "定規、転じて従うべき型（古仏語riule）"
           },
-          "bridge": ""
+          "bridge": "線に沿って行動すれば規則となり、その線を決める側は人や国を支配する。"
         }
       ],
       "examples": [
@@ -2730,15 +2668,15 @@
         {
           "key": "mw/1/noun/3a/1",
           "fingerprint": "3e2b8bf9e4e0a89f5fcfb441926147d34474d8f38796ed768196d536699d3a77",
-          "core": "c2",
-          "interpretation": "他者が統治の実権を握ること",
+          "core": "c1",
+          "interpretation": "他者が行動の決定権を握ること",
           "gloss": "支配",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/3b/1",
           "fingerprint": "9cb784c31bf68a631443d8a03a9778bcda87b850d87f0b5934f9d5d0bf1d3628",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "統治者が国を治めた期間",
           "gloss": "治世",
           "status": "verified"
@@ -2762,15 +2700,15 @@
         {
           "key": "mw/2/vt/1a/1",
           "fingerprint": "e627c09640a28f0f0873011e58aead5e91d09ea869d7eaafd0528cc2de78850e",
-          "core": "c2",
-          "interpretation": "感情が行動全体を左右する",
+          "core": "c1",
+          "interpretation": "感情が行動の方向を決める",
           "gloss": "支配する",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/1b/1",
           "fingerprint": "9efe2d93fdbada9f81789047e856be073faba284410c44aaa2e54164f11c7bf6",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "感情の動きを自分で抑える",
           "gloss": "制御する",
           "status": "verified"
@@ -2778,16 +2716,16 @@
         {
           "key": "mw/2/vt/2a/1",
           "fingerprint": "32673f7b4211509f00b3426e4cc8677705437c6ef31ca7d6452bf24bd23ffc33",
-          "core": "c2",
-          "interpretation": "国を動かす権力を握る",
+          "core": "c1",
+          "interpretation": "国の進む道を決める",
           "gloss": "統治する",
           "status": "verified"
         },
         {
           "key": "mw/2/vt/2b/1",
           "fingerprint": "31a4111d04682cb2c1c8c2e6deb60d8e173b95c62fa100b7b573e6f59779aa3f",
-          "core": "c2",
-          "interpretation": "他を圧倒して頂点に立つ",
+          "core": "c1",
+          "interpretation": "一番の勢力として全体を動かす",
           "gloss": "席巻する",
           "status": "verified"
         },
@@ -2826,7 +2764,7 @@
         {
           "key": "mw/2/vi/1a/1",
           "fingerprint": "09880818b486e9b28da225b1e1b1c5f299ded65eb78e0bfa5004f63026433923",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "国を治める権限を持つ",
           "gloss": "統治する",
           "status": "verified"
@@ -2834,7 +2772,7 @@
         {
           "key": "mw/2/vi/1b/1",
           "fingerprint": "8ae356a65d51211b5b43936f5548bc56199b6eecd53269b19c158fb7c777dc95",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "他を押さえて決め手になる",
           "gloss": "優先される",
           "status": "verified"
@@ -2842,8 +2780,8 @@
         {
           "key": "mw/2/vi/2/1",
           "fingerprint": "5d95ea4243a29bd9d17845e5a60ee9ee12e43d8212380fc7b702e3ffef501256",
-          "core": "c2",
-          "interpretation": "一定の水準が市場を占める",
+          "core": "c1",
+          "interpretation": "市場で一定の価格が基準になる",
           "gloss": "推移する",
           "status": "verified"
         },
@@ -2858,7 +2796,7 @@
         {
           "key": "mw/2/vi/4/1",
           "fingerprint": "dafd80009399442b76bc5a125db604d351d91fe495af1fba63c7a118e0365f13",
-          "core": "c2",
+          "core": "c1",
           "interpretation": "他を圧倒するほどすばらしい",
           "gloss": "最高だ",
           "status": "verified"
