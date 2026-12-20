@@ -1,4 +1,4 @@
-import {catalog,lesson} from './catalog.js?v=638fc9eb9c0b';
+import {catalog,lesson} from './catalog.js?v=a642a2ada6de';
 const $=s=>document.querySelector(s);
 const list=$('#list'),article=$('article'),search=$('#search'),range=$('#range'),dialog=$('dialog');
 const wide=matchMedia('(min-width: 860px)');
@@ -97,7 +97,7 @@ function example(e,i){
  const content=(hint?'<div class="context">'+esc(hint)+'</div>':'')+
  (e.gloss?'<div class="meaning">'+esc(e.interpretation)+' <strong>→ '+esc(e.gloss)+'</strong></div>':'')+
  '<div class="sentence"><div lang="en">'+marked(e.en,e.derivedForm||current.headword,e)+'</div>'+sound(e.en)+'</div><div class="ja">'+esc(e.ja)+'</div>'+note;
- return '<section id="ex'+i+'" class="example">'+(e.exampleStatus==='draft'?'<details class="draft"><summary>確認中の例文を表示</summary>'+content+'</details>':content)+'</section>';
+ return '<section id="ex'+i+'" class="example">'+content+'</section>';
 }
 function toggleText(){
  article.classList.toggle('hide',!translations);
@@ -131,7 +131,7 @@ function sheet(jump){
  if(!jump&&!current)return;
  $('dialog strong').textContent=jump?'番号で移動':current.headword+' の索引';
  $('#sheet').innerHTML=jump?'<form><input aria-label="番号" type="number" inputmode="numeric" min="1" max="'+words().length+'" required placeholder="1〜'+words().length+'"><button>移動</button></form>':
- '<button data-link="top">先頭に戻る</button>'+current.examples.map((e,i)=>'<button data-link="ex'+i+'">'+esc(e.exampleStatus==='draft'?'確認中':e.gloss||e.en)+'</button>').join('');
+ '<button data-link="top">先頭に戻る</button>'+current.examples.map((e,i)=>'<button data-link="ex'+i+'">'+esc(e.gloss||e.en)+'</button>').join('');
  dialog.showModal();$('#sheet').scrollTop=0;
  if(jump){$('form input').focus();$('form').onsubmit=e=>{e.preventDefault();openWord(+$('form input').value)}}
 }
@@ -180,7 +180,7 @@ $('#next').insertAdjacentHTML('beforeend',icon('right'));
 async function init(){
  try{
   const [all,pack]=await catalog();
-  if(pack.build!=='638fc9eb9c0b')throw Error('version');
+  if(pack.build!=='a642a2ada6de')throw Error('version');
   index=pack.index;
   for(const w of all)books[w.book].push(w);
   parse();window.onpopstate=parse;wide.onchange=parse;
