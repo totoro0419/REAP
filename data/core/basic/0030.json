@@ -1,0 +1,945 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:30",
+      "headword": "go",
+      "status": "verified",
+      "sources": [
+        "https://www.cambridge.org/core/books/abs/wonders-of-light/gentle/C951FB47646FAED360BB93F8C393F7C3",
+        "https://www.etymonline.com/word/go",
+        "https://www.merriam-webster.com/dictionary/go"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "今いる所から進む",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 gān",
+                "meaning": "歩く、進む"
+              }
+            ],
+            "meaning": "進む、立ち去る"
+          },
+          "bridge": "場所を移る動きから、時間の経過や、物事がある結果に至る過程にも広がる。"
+        },
+        {
+          "id": "c2",
+          "image": "ある状態へ移る",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 gān",
+                "meaning": "進む、起こる"
+              }
+            ],
+            "meaning": "進む、起こる"
+          },
+          "bridge": "後に続く語が変化の行き先を示す。"
+        },
+        {
+          "id": "c3",
+          "image": "うまく通る",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 gān",
+                "meaning": "進む"
+              }
+            ],
+            "meaning": "進む"
+          },
+          "bridge": "物が無理なく入ったり、考えや規則が通用したりする。"
+        },
+        {
+          "id": "c4",
+          "image": "一度動いてみる",
+          "origin": {
+            "parts": [
+              {
+                "form": "英語 go",
+                "meaning": "動く"
+              }
+            ],
+            "meaning": "行く、進む"
+          },
+          "bridge": "動作を一まとまりとして数えると、順番や挑戦になる。"
+        },
+        {
+          "id": "c5",
+          "image": "碁",
+          "origin": {
+            "parts": [
+              {
+                "form": "日本語 碁",
+                "meaning": "囲碁"
+              }
+            ],
+            "meaning": "盤上で陣地を囲む遊び"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vi/1a/1",
+          "fingerprint": "7c0ed4949d8c167ba65197c9c622995d576e42089cfa1be248728326999b694f",
+          "core": "c1",
+          "interpretation": "示された方向へ足を進める",
+          "gloss": "進む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1a/2",
+          "fingerprint": "f6cd090a5f4a60f5f3dcd654012fe46e9524a952ccd2fb90c12714cb124200bb",
+          "core": "c1",
+          "interpretation": "能力で到達する先を遠い所に見立てる",
+          "gloss": "大成する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1b/1",
+          "fingerprint": "a88ba3ed153c4136ecb6cd33cd61d1c347c0b8d557c835a9b67fb6973a819c5b",
+          "core": "c1",
+          "interpretation": "目的地へと移動する",
+          "gloss": "行く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1c/1",
+          "fingerprint": "346295293193444aad047c51d809d53ea6780777c834b8550d532e82b85f1ae2",
+          "core": "c1",
+          "interpretation": "いつもの場所を離れて一定期間過ごす",
+          "gloss": "出かける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1d/1",
+          "fingerprint": "f4c26b70f478398dcb82e0b110643fd2c7d432e1678e51304aab19de4b1d313e",
+          "core": "c1",
+          "interpretation": "移動しながらする活動に出る",
+          "gloss": "～しに行く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2a/1",
+          "fingerprint": "90730c188553cd32f6f8e4a43aed7e91c7cae891582cf2bd1108c4571c2c80e0",
+          "core": "c1",
+          "interpretation": "今いる場所から離れる",
+          "gloss": "立ち去る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2b/1",
+          "fingerprint": "7d125e82f22d0b4ba294eb27e7cdb267705ecf5ff4a1d275f885034ba7484c49",
+          "core": "c1",
+          "interpretation": "組織を離れ役目を退く",
+          "gloss": "辞める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3a/1",
+          "fingerprint": "f20da2c3d2f8cf7ded64bb030e476b2a778f8971c53467128dacf55f0cb166dd",
+          "core": "c1",
+          "interpretation": "手続きが決まった経路を通る",
+          "gloss": "経由する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3b/1",
+          "fingerprint": "907d6e6f5346c64c51b9892a2dda86a9d8e4ab6a470e2b2de7cd82fb5b2d8a3e",
+          "core": "c1",
+          "interpretation": "送り手の所から外へ出る",
+          "gloss": "発送される",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3c/1",
+          "fingerprint": "7f12b7ebcca1a02792bebfcd5a180b5723ed08eb6826d31c10eb9f8c599ea3c7",
+          "core": "c1",
+          "interpretation": "余計な行動が結果を招いたと責める",
+          "gloss": "～してしまう",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3d(1)/1",
+          "fingerprint": "ee72737b7b344d8f8c8b61635c70d324ff1111be5a8106526a50e24f9f2ac5d6",
+          "core": "c1",
+          "interpretation": "線を目でたどると周囲に続く",
+          "gloss": "延びる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3d(2)/1",
+          "fingerprint": "1f7c6aa61dc9004596f67a4bb0bea3fb8b08c4b5035253f5f99aae5fbd1ca686",
+          "core": "c1",
+          "interpretation": "道筋の先がある場所に通じる",
+          "gloss": "～に通じる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/5/1",
+          "fingerprint": "ac915c4d82aa5a35a335cec44bc1744272052dd369a96e3154914d488581d59c",
+          "core": "c1",
+          "interpretation": "ある物がない状態で日々を送る",
+          "gloss": "～なしで過ごす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/6a/1",
+          "fingerprint": "2b4c749f1e72b818c01f01c7a44db63279608430c584eec707f20b6f68e5d9cb",
+          "core": "c1",
+          "interpretation": "手元から使われてなくなる",
+          "gloss": "なくなる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/6b/1",
+          "fingerprint": "0e4c2585ffd6356430ccbe7684b15b3bb2a41fa37b487bbd415fa4fee7ae3dd6",
+          "core": "c1",
+          "interpretation": "この世を去ると遠回しに言う",
+          "gloss": "亡くなる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/6c/1",
+          "fingerprint": "3d29455d83ff0e9aaa1af2cdc8740339fb655fdff8cad98672504e1da891cda9",
+          "core": "c1",
+          "interpretation": "時間が自分のもとを離れていく",
+          "gloss": "過ぎ去る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/6d/1",
+          "fingerprint": "a30eb90d6744f98c4cdb4c6ff2cb6cbe2f0ff174007cc4ce46c8a9ae463d1fb4",
+          "core": "c1",
+          "interpretation": "その場所から取り除く必要がある",
+          "gloss": "撤去する必要がある",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/6e(1)/1",
+          "fingerprint": "da9344405f62b0099f0c4d95c915499e7fb8b387ba8e83d632e5a8a68b165fd0",
+          "core": "c1",
+          "interpretation": "買い手の手にある値段で渡る",
+          "gloss": "～で売れる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/6e(2)/1",
+          "fingerprint": "9ffeb2a6acd36da99903a0b224af0ee0565eb2dba9cda980a651bec0f37c73d4",
+          "core": "c1",
+          "interpretation": "出せる金額の限界まで進む",
+          "gloss": "～まで出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/6f/1",
+          "fingerprint": "a0689eb46346e4f4d0a20a12620fe57953565b3ed717c0c0c899606d2271fddd",
+          "core": "c2",
+          "interpretation": "今までの機能が次第に失われる",
+          "gloss": "衰える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/6g/1",
+          "fingerprint": "ae102b7bb9a92f0019614ff3ad8b6714ee25ef99324435823fa69171642f97b8",
+          "core": "c2",
+          "interpretation": "張力に耐えられない所まで達する",
+          "gloss": "切れる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/7a/1",
+          "fingerprint": "3cf383cd8252ba0f3e7b6a317cb2ddbe57d12c30eeeecc3c26b66ba97514b481",
+          "core": "c1",
+          "interpretation": "出来事がどんな経過をたどったかを問う",
+          "gloss": "うまくいく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/7b/1",
+          "fingerprint": "54f8ad310926a6bec7ff61f6f5211835e525688ce689cb0d2ed80b79bc8f3535",
+          "core": "c1",
+          "interpretation": "同類の普通の様子を基準にする",
+          "gloss": "～としては",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/7c/1",
+          "fingerprint": "1aaa58164b37ee3324be1818f3aaf9a8575fea9ce3f2986339bca23ee89695de",
+          "core": "c1",
+          "interpretation": "結果が不利な方向に出る",
+          "gloss": "～に不利に出る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/7d/1",
+          "fingerprint": "5a54bd8a15f1dda4619928a483eef4f4f418c815663878ff108b2bed8210b29e",
+          "core": "c1",
+          "interpretation": "思い描いた筋道をたどる",
+          "gloss": "運ぶ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/8a/1",
+          "fingerprint": "6095c47db79a6b98238ce8d9401ba514969feb247c9483eb61a466a009b4dfc1",
+          "core": "c1",
+          "interpretation": "行動の開始にすぐ移る",
+          "gloss": "取りかかる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/8b/1",
+          "fingerprint": "9ba0268edbb76f049f9a8e2804a6d3a16ccb185747fcf28973b851ab0590b1da",
+          "core": "c1",
+          "interpretation": "わざわざ大きな手間をかける所まで行く",
+          "gloss": "苦労する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/9a/1",
+          "fingerprint": "36e74bb1682c0e295d014acc9103e6b0f294e1f4655a6a252194b59a8cd0a1b0",
+          "core": "c1",
+          "interpretation": "助けを求めて人の所へ向かう",
+          "gloss": "相談する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/9b/1",
+          "fingerprint": "93b8a1bbcad9159064cc6489b03e8264835fdafab301c3fb7943c3819b59058b",
+          "core": "c1",
+          "interpretation": "ほかの人と同じ方向に進む",
+          "gloss": "同意する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/10a/1",
+          "fingerprint": "d6238c88e0b5a64fd85097e625b40c0927c44981d9ccc43c148f92c43235a765",
+          "core": "c1",
+          "interpretation": "合図に合わせ動き始める",
+          "gloss": "スタートする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/10b/1",
+          "fingerprint": "aff307c9b11619ad29354d23ba8d25841e04828c7ff72dff6cd6de7be3a8d68a",
+          "core": "c1",
+          "interpretation": "止まらずに行動を進める",
+          "gloss": "続ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/10c/1",
+          "fingerprint": "24e85e29f9e0d8d6d350a41ec2d61f7316babb9dc25ac289417d874529309f1f",
+          "core": "c1",
+          "interpretation": "機械の動きが続く",
+          "gloss": "動く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/11a/1",
+          "fingerprint": "8636ec6b932305d375c21a0bbb6dbde9de9b1bff836078d658eff18a4a581fa2",
+          "core": "c1",
+          "interpretation": "基準に沿って物事が決まる",
+          "gloss": "～に基づく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/11b/1",
+          "fingerprint": "0f9ac78080eed1697f67830c744e5f046b89f1aa03d91a564ce2b3f4d0188dda",
+          "core": "c1",
+          "interpretation": "資金が目的の方へ流れる",
+          "gloss": "～に充てられる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/11c/1",
+          "fingerprint": "dc5150ef1fd7887ea0865e4b09c1ae697a4bc99f3a745a8d2e8a0a2df446e6a5",
+          "core": "c1",
+          "interpretation": "一つの枠が受け手に渡る",
+          "gloss": "～に与えられる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/11d(1)/1",
+          "fingerprint": "3b0dfe6881336afc7140b71a8e15029d359d800b9572abb587d63b739fce8cd7",
+          "core": "c1",
+          "interpretation": "いくつもの要素が結果につながる",
+          "gloss": "～するのに役立つ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/11d(2)/1",
+          "fingerprint": "7194230c706280e606697c4e1d85a4f656ed487dc58a7f8cd9e9c737eb47c7f1",
+          "core": "c1",
+          "interpretation": "有利に働く要素がある",
+          "gloss": "強みがある",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/12/1",
+          "fingerprint": "cce3ded822735fca9a33e60b723c8c41bbca74638c5bd2ee8cc2a8129217b00a",
+          "core": "c1",
+          "interpretation": "今の意図から先の行動を見通す",
+          "gloss": "～するつもりだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/13a/1",
+          "fingerprint": "145ab57d276a141c469bd2120bcc3e2b96d9be3ccda7ec2b35ca074faef1c420",
+          "core": "c1",
+          "interpretation": "知識の及ぶ先に限りがある",
+          "gloss": "～を超える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/13b/1",
+          "fingerprint": "13215103cb2d1d0c74322b0c9dd4c6018a3acae85987f63faefce91f0ae3256a",
+          "core": "c2",
+          "interpretation": "起きた状態から眠りへ移る",
+          "gloss": "眠りにつく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/13c/1",
+          "fingerprint": "a5b347651b713e65100d6c3dca088528c304f0977c4c45c5984de304e4156f08",
+          "core": "c2",
+          "interpretation": "品質が変わり酸味を帯びる",
+          "gloss": "酸っぱくなる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/13c/2",
+          "fingerprint": "e1e9ec6a1408f77ca2ae76c49b8f060e1cde3c23caca4035920c7c7049279b21",
+          "core": "c2",
+          "interpretation": "新しい方式へと切り替わる",
+          "gloss": "～に移行する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/13d/1",
+          "fingerprint": "394ff357b1f8a1cc9ecba406d4b5c34df19a829fffc5d38546b0694a6e1f2af4",
+          "core": "c2",
+          "interpretation": "ある状態から別の状態へ変わる",
+          "gloss": "変化する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/14a/1",
+          "fingerprint": "91452dbfcc0bf29610a9b43e8842753158a3b10fa86156072773550b1078caea",
+          "core": "c1",
+          "interpretation": "言葉がどんな順に続くかを問う",
+          "gloss": "何という",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/14b/1",
+          "fingerprint": "56c1bffecc63b6abf128db8c6bea9933ca3bd2a3414377f18f5428f01eceecbd",
+          "core": "c1",
+          "interpretation": "音がどんな流れで続くかを問う",
+          "gloss": "どんな曲調だ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/15/1",
+          "fingerprint": "a5ae2e1ad347bf0426b785cc0f5705532e949b301155391a2f29256e5e414a21",
+          "core": "c3",
+          "interpretation": "並べても違和感がない",
+          "gloss": "似合う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/16a/1",
+          "fingerprint": "8810a31c72bcfd6634a74ceb7e9d843c90464a8f57023a8ffbdf066feb7ba186",
+          "core": "c3",
+          "interpretation": "形や大きさが合って中に入る",
+          "gloss": "差し込める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/16b/1",
+          "fingerprint": "033e06ceb13d906596b4fc64306c25e67369d378fd0606e28b8fdf91561f651b",
+          "core": "c3",
+          "interpretation": "物が本来収まる場所を尋ねる",
+          "gloss": "しまう",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/17/1",
+          "fingerprint": "0cc39522200f1a463b6e2bb84fc6c1fe1e3d9103115952a1e4e6d0ac314b2eb3",
+          "core": "c1",
+          "interpretation": "結果がそのまま証拠になる",
+          "gloss": "～を示す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/18a/1",
+          "fingerprint": "cd50027097b5634cdc74f0dcbc7fa9277bc26aee5ce66c1783d46d2342c7590f",
+          "core": "c3",
+          "interpretation": "その人の言うことがそのまま通る",
+          "gloss": "絶対だ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/18b/1",
+          "fingerprint": "7574e4043f25740684c96d2f0c929166d8fcf818014c64044d104e96e4c037f9",
+          "core": "c3",
+          "interpretation": "どんなやり方でも通用する",
+          "gloss": "何でもありだ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/19/1",
+          "fingerprint": "aaedbdf3de919e568c2b265f2c14dda1041c3c13c4c28b6d2c3812bf86780afc",
+          "core": "c1",
+          "interpretation": "行き先を言わず用を足すと伝える",
+          "gloss": "トイレに行く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "9d95bd2d26f3cbe3f2057ee748db47f5f03619a84f2f2e59cf7198697ebd7a4b",
+          "core": "c1",
+          "interpretation": "進む道を自分で選んでたどる",
+          "gloss": "～の道を行く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "b3130bdebd02944c8a65264524c06734c95a1457206591dfa1e3a80aea0b720a",
+          "core": "c1",
+          "interpretation": "道筋を端から端まで進む",
+          "gloss": "踏破する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3a/1",
+          "fingerprint": "a1032e5e6d6cbcac7f0bb043953c56b398cdbb0e987194a32b4fcbce04dc4fee",
+          "core": "c1",
+          "interpretation": "勝敗に金を出したことを述べる",
+          "gloss": "賭ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3b/1",
+          "fingerprint": "8c8f4c5b63bdc5b87eaca6e53045e36f0de707ed2d48027b1cf5c223d3764804",
+          "core": "c1",
+          "interpretation": "その金額までなら支払う気がある",
+          "gloss": "～を出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4a/1",
+          "fingerprint": "0865b32a90563cd204df8500f3dbf08d3eddf0510e8f512ca3755d8a39b4f87b",
+          "core": "c1",
+          "interpretation": "本人に代わって保証を引き受ける",
+          "gloss": "保釈保証人になる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4b/1",
+          "fingerprint": "0cb5a221c21c78adf667161f8aed9849e6f62cc2c646c1958e83fdb1359569ce",
+          "core": "c1",
+          "interpretation": "費用の半分ずつを引き受ける",
+          "gloss": "折半する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5/1",
+          "fingerprint": "8d3384a830fcd9fffb8f9271188e99a072a96b9c11c0ff90ebabb306b5e5f863",
+          "core": "c1",
+          "interpretation": "量るとその重さまで達する",
+          "gloss": "～の重さがある",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6a/1",
+          "fingerprint": "ac20c02222c1a42492d3d854deb55f6e4eb57e858aae1064aef67d927bc229dd",
+          "core": "c1",
+          "interpretation": "つらい期間を最後まで過ごす",
+          "gloss": "耐え抜く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6b/1",
+          "fingerprint": "53a0a987cefd523b6be398418567c98ad7e7a90fe420ab86ebb6b367d2b6d3ac",
+          "core": "c1",
+          "interpretation": "支払いが求められた金額まで届く",
+          "gloss": "払える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6c/1",
+          "fingerprint": "5210275f24f30810be66610fe94a5d357ff8a55791ab4222861b57d7cbeb6f5d",
+          "core": "c1",
+          "interpretation": "今なら喜んで口にしたい",
+          "gloss": "いただきたい",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/7a/1",
+          "fingerprint": "5d83525d5fd529da6a9e66e5d50bcc6256366101bc6e5a6235941c810c3fbedf",
+          "core": "c1",
+          "interpretation": "音を表す語を続けて鳴り方を伝える",
+          "gloss": "～と音がする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/7b/1",
+          "fingerprint": "bf5c94856549e0e85b8616f06b29902ef6796237f8daac76f44af8ac600420f8",
+          "core": "c1",
+          "interpretation": "会話を再現し次のせりふを導く",
+          "gloss": "～と言う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/8/1",
+          "fingerprint": "9e511d19acfebc502988566f2189e90c139c6d658db2dfb7dbbce56857ccb56c",
+          "core": "c1",
+          "interpretation": "軽率な行動に出ないよう止める",
+          "gloss": "～したりする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/9/1",
+          "fingerprint": "111af5af4d14c95c0a41eff7fea598bd5fac78fab0602f5d858aaab777c4cce2",
+          "core": "c1",
+          "interpretation": "試合を重ねてその成績に至る",
+          "gloss": "～の成績を収める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "8deae0484739bcb94dc42f9c68db54e40dd21e0d46c969d783ec71a1ecb37d9b",
+          "core": "c4",
+          "interpretation": "静止と対になる動き出し",
+          "gloss": "発進",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "0ab0d087dd9c0e95538a72d772bcddf5599981d9ff87d24d1d78f5f8658ecbe1",
+          "core": "c1",
+          "interpretation": "勢いよく世間に広まっている",
+          "gloss": "大流行",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3/1",
+          "fingerprint": "b8de67a1da4cd8c46e513c4f7b0c43303cb04511fc2b723227f66841c4c3cad1",
+          "core": "c1",
+          "interpretation": "出来事の成り行きを皮肉に眺める",
+          "gloss": "困った事態",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4/1",
+          "fingerprint": "92203db77e08388a9ebac5f284811c75c38ec8db22e622573a399d672970322f",
+          "core": "c4",
+          "interpretation": "装置が一度動く分",
+          "gloss": "一回につき",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/5/1",
+          "fingerprint": "58f78d42dd9ac2a8ef415a50241c93ffe8bd876a9907e6202bac34d48ea30659",
+          "core": "c1",
+          "interpretation": "動き続けられるだけの元気",
+          "gloss": "活力",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/6a/1",
+          "fingerprint": "0313c9e6124deac0879f20b84cc1031e1d66a240a27766a9461b44c71463dcf9",
+          "core": "c4",
+          "interpretation": "次に一度使える機会",
+          "gloss": "順番",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/6b/1",
+          "fingerprint": "94e19da256442cbee96d9394d33f23b4f9cfba0f6b352a396a6ef7578675ab0b",
+          "core": "c4",
+          "interpretation": "試しに一度取り組んでみる",
+          "gloss": "やってみる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/7/1",
+          "fingerprint": "c0201f74d673a06349af7fbd080fa966d327337e377d80db79e73728a59d5f32",
+          "core": "c4",
+          "interpretation": "途中で区切らず一度で終える",
+          "gloss": "一気に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/8/1",
+          "fingerprint": "68bba5531c13888fe9d8791efd42d03adca9f59d9c7dccd079dee2e7ebfb60cc",
+          "core": "c3",
+          "interpretation": "事業を軌道に乗せて続ける",
+          "gloss": "成功させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/9/1",
+          "fingerprint": "f8a12aa139ea781348b4d770701aa78b3b1f27a7479eb782465a2120cabfc396",
+          "core": "c1",
+          "interpretation": "行動を始めてよいという合図",
+          "gloss": "開始許可",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/—/1",
+          "fingerprint": "835ac7d2971d2794e05330c836a52f20c9516d60aa4526b62e62d45f946ee0b0",
+          "core": "c1",
+          "interpretation": "すぐ動き出せる状態にある",
+          "gloss": "準備完了だ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/—/1",
+          "fingerprint": "83f2abb4fe9fed25d4fae0576b02ecfccac26abb827d1be1d6cc5861c16a0343",
+          "core": "c5",
+          "interpretation": "日本語のゲーム名をそのまま使う",
+          "gloss": "囲碁",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be going to 予測",
+          "fingerprint": "50a2bbc4b97fd7a26dbd0ca5789b54d1cd1f67fe4b3ebdc34e1fe797704b156d",
+          "core": "c1",
+          "interpretation": "今の勢いがそのまま結果に向かう",
+          "gloss": "～しそうだ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have gone to",
+          "fingerprint": "e7ca6aac23c95e1b8937e3cfa571545530bd8a8e2cef81d43686b08cf648984a",
+          "core": "c1",
+          "interpretation": "出かけた結果ここにいない",
+          "gloss": "～へ行っている",
+          "status": "verified"
+        },
+        {
+          "key": "extra/go for a walk",
+          "fingerprint": "e1e0684eb24f1acc19fab1f85fbe084188bfa5ed3ef8c334a1d9e0442d7fd5d6",
+          "core": "c1",
+          "interpretation": "活動を目的に外へ出る",
+          "gloss": "～に出かける",
+          "status": "verified"
+        },
+        {
+          "key": "extra/go on a trip",
+          "fingerprint": "8b963b0e4705a579cdfe2b321360f79a5e5dac0f872f2afcb518cf73aa3a838a",
+          "core": "c1",
+          "interpretation": "一定の行程をたどる活動に出る",
+          "gloss": "旅行に行く",
+          "status": "verified"
+        },
+        {
+          "key": "extra/go out 消える",
+          "fingerprint": "8fc3e9bdcae425f9c456b5fcb097f04f3fd17c561eeb0d7e16745b13157ab430",
+          "core": "c2",
+          "interpretation": "明かりがなくなる状態に移る",
+          "gloss": "消える",
+          "status": "verified"
+        },
+        {
+          "key": "extra/go out with",
+          "fingerprint": "c030a2b5f7b63e05928b96ce11baafb94773752527eccb9f0feb07a4da72b4b7",
+          "core": "c1",
+          "interpretation": "二人で出かける関係が続く",
+          "gloss": "付き合う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/go off 鳴る",
+          "fingerprint": "3a63210414a5b1aaa7b6129916c43776fac76bf444ff8be45861d3efe5f11d55",
+          "core": "c2",
+          "interpretation": "仕掛けが作動して音を出す",
+          "gloss": "鳴る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/go over",
+          "fingerprint": "2cc1c29f3fee7d0f09bd8fcaed5c50dd1753b4cecd5c1bfed9ab33fc33023078",
+          "core": "c1",
+          "interpretation": "全体をもう一度たどって確かめる",
+          "gloss": "見直す",
+          "status": "verified"
+        },
+        {
+          "key": "extra/go through 経験",
+          "fingerprint": "03e99fe4e7842436433bb1525e0c5dd47779f754440bc0f52237e95092a70cdf",
+          "core": "c1",
+          "interpretation": "困難な時期の中を通り抜ける",
+          "gloss": "経験する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/go through 調べる",
+          "fingerprint": "40aa8f5eb9e2d9eb741365f733a984ee8918c349b0b858b1c16846c12a962137",
+          "core": "c1",
+          "interpretation": "中を一つずつたどって調べる",
+          "gloss": "くまなく調べる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/go through with",
+          "fingerprint": "ab94da26f6b7e347c8649cf9800aa843259a36604ba37b3fc2334f15a1b2fbef",
+          "core": "c1",
+          "interpretation": "ためらいを越え予定どおり進む",
+          "gloss": "実行する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/go ahead",
+          "fingerprint": "5d5c107f5b501871ded8f4360776ec67fc49e17881550637ce72547bf11f5332",
+          "core": "c1",
+          "interpretation": "相手が次の行動へ進むのを認める",
+          "gloss": "どうぞ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/go up",
+          "fingerprint": "e21f4c768f3f3899dc95017015ba39ec35e4dbee72a3ef52541727ad7cc5a488",
+          "core": "c1",
+          "interpretation": "数値が高い方へ動く",
+          "gloss": "上がる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/go down",
+          "fingerprint": "bfbfb17358d57973dab924c745e9d885418bcd0c48c48db7e445b632593f8d7f",
+          "core": "c1",
+          "interpretation": "低い位置に移り見えなくなる",
+          "gloss": "沈む",
+          "status": "verified"
+        },
+        {
+          "key": "extra/go down in history",
+          "fingerprint": "c34e953b7fc0cf2730fe54d12960a0588c2386988126e11a933c790f529c45e9",
+          "core": "c1",
+          "interpretation": "後の世まで記録として伝わる",
+          "gloss": "歴史に残る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/go back on",
+          "fingerprint": "989575d9e68cca5537c690ed6c420aa10d2593fd27e49a22410b2d6b4d90586a",
+          "core": "c1",
+          "interpretation": "以前の約束を引っ込める",
+          "gloss": "約束を破る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/go back to",
+          "fingerprint": "eb1191df1863bb957ffa54b67964309d817ed75a986ad5edac39243b34f682f6",
+          "core": "c1",
+          "interpretation": "時間を逆にたどると起源に着く",
+          "gloss": "～にさかのぼる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/go into",
+          "fingerprint": "91ff2ac22978f1070852328fbd04f913076e1330c27cd0c271ea49756f6ed41c",
+          "core": "c1",
+          "interpretation": "話の中身に深く踏み込む",
+          "gloss": "詳しく述べる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/go against",
+          "fingerprint": "c5be0ab00301ed132f825f354ddd8e309c7280b5e69bb9b8c16b4e7d7cffd05c",
+          "core": "c1",
+          "interpretation": "信条とは逆の方向を取る",
+          "gloss": "～に反する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/go for 選ぶ",
+          "fingerprint": "2b4f1dd7a3e8fa8e241dca22815dc689d24ca860c0c86086e930ff873530187d",
+          "core": "c1",
+          "interpretation": "選択肢の一つに気持ちを向ける",
+          "gloss": "選ぶ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/go for 当てはまる",
+          "fingerprint": "c158ad66845a94a6e0b003b568bc16f77c7826c4c1742efc2ae4fe5171cdc51c",
+          "core": "c3",
+          "interpretation": "同じ話が別の人にも当てはまる",
+          "gloss": "～にも言える",
+          "status": "verified"
+        },
+        {
+          "key": "extra/go without",
+          "fingerprint": "663a456157b2fc9361c7ef9c866af941c9a6d73428094c416ccab737e1852dca",
+          "core": "c1",
+          "interpretation": "必要な物を欠いたまま過ごす",
+          "gloss": "～なしでしのぐ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/go wrong",
+          "fingerprint": "bd1d17a1bc3b433bb9b7c45e82ab9190fab4719c37cbf5ccb29f155e106121d8",
+          "core": "c2",
+          "interpretation": "予定した筋道から外れる",
+          "gloss": "うまくいかなくなる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/go unnoticed",
+          "fingerprint": "847b5379af9de2c1f58cf66ed47147adc82f2e1b75cdd1dbf19a824f100bbcbb",
+          "core": "c2",
+          "interpretation": "誰にも気づかれずに済むことはなかった",
+          "gloss": "ちゃんと注目された",
+          "status": "verified"
+        },
+        {
+          "key": "extra/let go of",
+          "fingerprint": "76cfbba94f03624d184d28c6c50e629fb6b4734d39f65d79c8194948c2f5e9d5",
+          "core": "c1",
+          "interpretation": "押さえている物を解放する",
+          "gloss": "手を離す",
+          "status": "verified"
+        },
+        {
+          "key": "extra/to go 残り",
+          "fingerprint": "cda0ac6b8e8473a9e138de5762815cb25eaa00f83fb33f49b913b133537a863d",
+          "core": "c1",
+          "interpretation": "終点までに残された時間",
+          "gloss": "あと～を残して",
+          "status": "verified"
+        },
+        {
+          "key": "extra/to go 持ち帰り",
+          "fingerprint": "a26074847a5c9a269c1c95b81357138269c025441de9cfd825d093e60d46f58b",
+          "core": "c1",
+          "interpretation": "店から持って出るための",
+          "gloss": "持ち帰りの",
+          "status": "verified"
+        },
+        {
+          "key": "extra/on the go",
+          "fingerprint": "4d34dd1c44da0309e11e9f5752c518c0ecfca5770debf0d851f0cfc75f0f6dab",
+          "core": "c1",
+          "interpretation": "休まず動き続けている",
+          "gloss": "動きづめで",
+          "status": "verified"
+        },
+        {
+          "key": "extra/go a long way toward doing",
+          "fingerprint": "5840780932cc7e76e0fbce3423a128060146d987724689edb7e815e51a84729a",
+          "core": "c1",
+          "interpretation": "目標に向かって大幅に前進させる",
+          "gloss": "大いに役立つ",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

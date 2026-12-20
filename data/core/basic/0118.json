@@ -1,0 +1,572 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:118",
+      "headword": "point",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/point",
+        "https://www.merriam-webster.com/dictionary/point"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "一点に絞る",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 punctum",
+                "meaning": "刺した跡、小さな点"
+              }
+            ],
+            "meaning": "突いてできた点"
+          },
+          "bridge": "場所や時を一点に定める。話を一点に絞れば要点になる。"
+        },
+        {
+          "id": "c2",
+          "image": "とがった先を向ける",
+          "origin": {
+            "parts": [
+              {
+                "form": "古仏語 pointe",
+                "meaning": "武器の先端"
+              }
+            ],
+            "meaning": "とがった先端"
+          },
+          "bridge": "先を向ければ方向を示せる。言葉で注意を向けることにも使う。"
+        },
+        {
+          "id": "c3",
+          "image": "目盛りの一つ",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 punctum",
+                "meaning": "点"
+              }
+            ],
+            "meaning": "小さな点"
+          },
+          "bridge": "点を並べて位置を区別し、間隔を数えて差を測る。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a(1)/1",
+          "fingerprint": "29fb45ff3478b1b057038b572cf1edfd58ae45fdab97abe16320543351328ffb",
+          "core": "c1",
+          "interpretation": "話し合う項目を一つずつ取り出す",
+          "gloss": "論点",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1a(2)/1",
+          "fingerprint": "182a0a86a367edaccb68d88c72adb6dd496a0757a17218e120be21ccc22055e9",
+          "core": "c1",
+          "interpretation": "魅力として特に注目させる特徴",
+          "gloss": "売り",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "82741b4af036a788c93c3e490ec23316a7da273b73b37767eeb91cc3e00f01e4",
+          "core": "c1",
+          "interpretation": "話を一つの中心に絞ったもの",
+          "gloss": "要点",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c/1",
+          "fingerprint": "e9126a53446e1e8e21e27d46ca225c17aca088423fc273c1389f67d42873734e",
+          "core": "c1",
+          "interpretation": "主張に納得できる核がある",
+          "gloss": "一理",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "41f8a355d59a31af4f1b558f4bbacb368f4301d1e47a3c829fbe907366cd5df6",
+          "core": "c1",
+          "interpretation": "行為が目指すだけの価値",
+          "gloss": "意味",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4a/1",
+          "fingerprint": "32be90e8a00072849d98a1f68bb1f7a104e5e06649499a17014678809c38c9fc",
+          "core": "c1",
+          "interpretation": "位置だけを示す幾何学上の印",
+          "gloss": "点",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4b(1)/1",
+          "fingerprint": "0427229ed7c108694a88dbcca274c1eca39d561cdd2a360f91a8e43b65ad1b2d",
+          "core": "c1",
+          "interpretation": "道の交わる位置を特定する",
+          "gloss": "地点",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4b(2)/1",
+          "fingerprint": "2f45965e9f8c4dafa02f888949bcedf2884a83454d3e5757a4cfa14d38fd79df",
+          "core": "c1",
+          "interpretation": "路線上で一つずつ示せる場所",
+          "gloss": "各地",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4c(1)/1",
+          "fingerprint": "067d5debda15f28b9a3abac6d3edfb468117e041eb0bcc701b1be37d86d2d43f",
+          "core": "c1",
+          "interpretation": "時間の流れを一か所で切る",
+          "gloss": "時点",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4c(2)/1",
+          "fingerprint": "4abcc7739e0f9c45b98df5223bb2f2459bcd254a7811710107f476f9eb7f3e2a",
+          "core": "c1",
+          "interpretation": "行動の始まりぎりぎりの時点",
+          "gloss": "～する直前",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4d(1)/1",
+          "fingerprint": "6a26d9018f475df1b6ddfc00c77cd6f935ef2e53c1c0cccaa355c566a3c4318e",
+          "core": "c1",
+          "interpretation": "進行の中で区切りとなる場所",
+          "gloss": "段階",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4d(2)/1",
+          "fingerprint": "3930d944efd4b287b99b487186fa41906c61defd4be484e5f101ec43dcad6e21",
+          "core": "c1",
+          "interpretation": "状態が変わる境目の温度",
+          "gloss": "凝固点",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5a/1",
+          "fingerprint": "d8c699d0271565bb47ccbe78e09fdffeb7cf45c2f695bb837e33165469058fc2",
+          "core": "c2",
+          "interpretation": "芯の中で最も細くとがる所",
+          "gloss": "芯の先",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5b(1)/1",
+          "fingerprint": "599ec00869a891bd9a72d253d77c277226aa63bcee4603a7c87d552bb03ada53",
+          "core": "c2",
+          "interpretation": "矢の先端で物を貫く部分",
+          "gloss": "矢じり",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5b(2)/1",
+          "fingerprint": "ab0f1451b91e85f683a0b77a180b56f170396fb5c8294ad1210ab3375b2bf175",
+          "core": "c2",
+          "interpretation": "やりの先に付けるとがった刃",
+          "gloss": "穂先",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/5c(2)/1",
+          "fingerprint": "bf3c832650ad2858aac19133b68025bff332707f5cfa66c2bc6a72b21754d2a4",
+          "core": "c1",
+          "interpretation": "電気を取り出す接続箇所",
+          "gloss": "コンセント",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6a/1",
+          "fingerprint": "08058e9f30000b2a8002928913d32646d67dec5c5d12070ccf349f4f1eab451f",
+          "core": "c2",
+          "interpretation": "陸地が海に突き出した所",
+          "gloss": "岬",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6b(1)/1",
+          "fingerprint": "5db8a52b5418a621318665462ba01a030cf40e562beed2a8d7ab64a8f8dda809",
+          "core": "c2",
+          "interpretation": "曲げた関節の突き出た端",
+          "gloss": "肘の先",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6b(2)/1",
+          "fingerprint": "c9757973d28e64d373e0fa4be37bf8f5f884869abfa493485904ced5ef021e5b",
+          "core": "c2",
+          "interpretation": "枝分かれした角の先端",
+          "gloss": "突起",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6b(3)/1",
+          "fingerprint": "0ca4aa218272fd33fe38edf420c89a50ead3d9d7f50044fe46c6450b1d3ab26e",
+          "core": "c2",
+          "interpretation": "耳や足など体の端の濃い部分",
+          "gloss": "末端の濃色部",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/6c/1",
+          "fingerprint": "f6ea542d606d014c10f6b4310c97dd1bd789110cff3384f48b3d3b33cd1c45c6",
+          "core": "c1",
+          "interpretation": "線路の進路が切り替わる所",
+          "gloss": "分岐器",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/8a/1",
+          "fingerprint": "c64f056cf28b881b5e8d63ec341f151a1a3556199e44fe06fea6fc4dc5140885",
+          "core": "c1",
+          "interpretation": "遠くで小さな点に見える光",
+          "gloss": "光点",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/8b(1)/1",
+          "fingerprint": "1baf769608476ba79f228c5f5dbc0f4098432e8e41ec33a4cdbea144ac850526",
+          "core": "c1",
+          "interpretation": "文を区切る小さな記号",
+          "gloss": "句読点",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/8b(1).especially/1",
+          "fingerprint": "ffbd2ed2b7be36db08b394ea219674fe83868deebe60033cda137ce3661ce60f",
+          "core": "c1",
+          "interpretation": "文末に置いて終わりを示す点",
+          "gloss": "終止符",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/8b(2)/1",
+          "fingerprint": "970ef746ba0bd2cd1c7d68caa5886a354691ff64a1a8a63c1dfb02dd547e7ddd",
+          "core": "c1",
+          "interpretation": "整数部と小数部を分ける点",
+          "gloss": "小数点",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/11a/1",
+          "fingerprint": "b20217fb5b3ff80158799cf119420760c5914f1ee435b3fd15d589e375686389",
+          "core": "c3",
+          "interpretation": "方角を等分した一つの目盛り",
+          "gloss": "方位",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/11c/1",
+          "fingerprint": "557cd7b333dbc093a8a654ea71e3734c08f0640b12be9e984873277b105fff72",
+          "core": "c3",
+          "interpretation": "方位図のあらゆる方向",
+          "gloss": "四方八方",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/15a(1)/1",
+          "fingerprint": "58f1201b923fb764d81ea02c999582833b4d6b31bcc6528763d948f14ff70fb3",
+          "core": "c3",
+          "interpretation": "勝敗を左右する得点の一単位",
+          "gloss": "点",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/15b/1",
+          "fingerprint": "fe436da60d17efc0a8c83210bd65087570210d4279d395d5af884cf743f27afb",
+          "core": "c3",
+          "interpretation": "学習量を数える基準",
+          "gloss": "単位",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/15c(1)/1",
+          "fingerprint": "48d18ca57e69affffbedd11539c85a7d0760e49dacc67dcbb54fc6474ab3e358",
+          "core": "c3",
+          "interpretation": "指数の変動幅を測る単位",
+          "gloss": "ポイント",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/15d/1",
+          "fingerprint": "5aedf6ebcd58667c19179abca2f481c6a7299e3bb2dc0075879b3f0e4c054a3c",
+          "core": "c3",
+          "interpretation": "活字の大きさを示す単位",
+          "gloss": "ポイント",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/16a/1",
+          "fingerprint": "84a22b3bfc696857d174b3ffd4a52fb55045d61096b820a4e82dcb6c9313773c",
+          "core": "c2",
+          "interpretation": "鼻先で獲物の方向を示す構え",
+          "gloss": "ポイントの姿勢",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/16b/1",
+          "fingerprint": "928bd5fc2d944c0f9b8a176dc933d53ba24f26f7954aade385f68eaee0771fef",
+          "core": "c2",
+          "interpretation": "足の先までまっすぐ伸ばす動き",
+          "gloss": "つま先を伸ばす動作",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/17/1",
+          "fingerprint": "c496783eae36d159c0eb67380d375792785152a46f24cb0b6c5b23c528fb2706",
+          "core": "c1",
+          "interpretation": "攻撃の起点を担う位置",
+          "gloss": "ポイントガード",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/17.also/1",
+          "fingerprint": "6665876cb39aca739868c18265bbd5551314c31436baf5496216d639b20c4dac",
+          "core": "c1",
+          "interpretation": "その位置で攻撃を組み立てる選手",
+          "gloss": "ポイントガード",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/19/1",
+          "fingerprint": "e6f9ed89bf30602278cbd52361978c32a2f4312b95b3c127e9aa47df36670bb4",
+          "core": "c3",
+          "interpretation": "よい行いを評価の得点に見立てる",
+          "gloss": "好感度",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1a/1",
+          "fingerprint": "2495217e89ee3fd51fdba5c60d235c0e1346379fda1f177e9100eb4be31c110f",
+          "core": "c2",
+          "interpretation": "棒の端を一点に細くする",
+          "gloss": "とがらせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1b/1",
+          "fingerprint": "6d78575900664e778596f5a07f3e72412afecdb7d101a36110e85eaf18f4fc56",
+          "core": "c2",
+          "interpretation": "注意を向けて特徴をくっきりさせる",
+          "gloss": "際立たせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2/1",
+          "fingerprint": "12f6d4a3a5bbfee7f94003c878ff58195148d73d91c9beb64a7be49c5696657a",
+          "core": "c1",
+          "interpretation": "れんがの継ぎ目を埋めて仕上げる",
+          "gloss": "目地を詰める",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/4a(1)/1",
+          "fingerprint": "f4b3ebac7cc187d30e7e5f75b0e3109e64179da9034cbeed68885ef0f285dec8",
+          "core": "c2",
+          "interpretation": "進みたい方向を目で分かるようにする",
+          "gloss": "指し示す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/4a(2)/1",
+          "fingerprint": "2859c2e98941c7ae6c3d2a0bed1bcf29069395c90b458106f9530b4f5a980457",
+          "core": "c2",
+          "interpretation": "見落とした点に注意を向ける",
+          "gloss": "指摘する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/4b/1",
+          "fingerprint": "63035e66ea3d32174557c61e50c7c3b1b020bd2f6fa19d78b5244ca4b0f2d93f",
+          "core": "c2",
+          "interpretation": "獲物の方へ体を向けて止まる",
+          "gloss": "獲物を示す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/5a/1",
+          "fingerprint": "6ac1f3da734952bc672319db9743d0ac03a4774289addeb76893fed5c0abfbfb",
+          "core": "c2",
+          "interpretation": "レンズの先を狙う対象へ向ける",
+          "gloss": "向ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/5b/1",
+          "fingerprint": "03ae8e4368d3ce7f5fad7cf50f894ece2c688e3367b8bb385c5c03fbd86c9dba",
+          "core": "c2",
+          "interpretation": "足の甲から指先まで伸ばす",
+          "gloss": "つま先を伸ばす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1a/1",
+          "fingerprint": "80ec4f83459ce20f67d6b1b86cbc836195a05365fb9cd1e5f1bddba1256d194e",
+          "core": "c2",
+          "interpretation": "手がかりが一つの結論へ導く",
+          "gloss": "示唆する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1b/1",
+          "fingerprint": "faf17e66c7bbe5aba225d7c01f2b2ee10d8d8f93aa32b8879d8fd2a238e8f5a3",
+          "core": "c2",
+          "interpretation": "指先を対象へ向ける",
+          "gloss": "指さす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1c/1",
+          "fingerprint": "fc127d6fa157c563a80370f54c20ad0a345e7274e5e8aeb247999c1bf5f939e0",
+          "core": "c2",
+          "interpretation": "根拠となる事柄に目を向けさせる",
+          "gloss": "注意を促す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/1d/1",
+          "fingerprint": "39e6525ba2b35219d73d388037036d1efd2f197463b111934d72c64d5956813f",
+          "core": "c2",
+          "interpretation": "獲物の位置を姿勢で知らせる",
+          "gloss": "ポイントする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/2a/1",
+          "fingerprint": "e58d59f10e93784fd93df36d6c8c28fb72d0d527a3257858973947abba6265af",
+          "core": "c2",
+          "interpretation": "針の先が方向を示す",
+          "gloss": "向く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/2b/1",
+          "fingerprint": "b5f8cdd3021cc1ddc63d9b85510de596afef89b936d0589b903d76dcdaeac3ff",
+          "core": "c2",
+          "interpretation": "足先を伸ばして細い線を作る",
+          "gloss": "つま先を伸ばす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/4/1",
+          "fingerprint": "2905641de88296308f18e97a1bab9f01934829539a56027bc1da0c2866473579",
+          "core": "c2",
+          "interpretation": "目標に向けて力を集中する",
+          "gloss": "～を目指す",
+          "status": "verified"
+        },
+        {
+          "key": "extra/point out that",
+          "fingerprint": "c6d9b8f26072f76a36c57b9fc5524e757329ca98dd782a964dc2aa816c8459cb",
+          "core": "c2",
+          "interpretation": "気づいてほしい事実を言葉で示す",
+          "gloss": "指摘する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/point something out to someone",
+          "fingerprint": "25fea8ebc51ea4602415c0ec709a834940dbd2303913583ebb26568f8bd43d0c",
+          "core": "c2",
+          "interpretation": "多くの中から位置を明示する",
+          "gloss": "指し示す",
+          "status": "verified"
+        },
+        {
+          "key": "extra/there is no point in doing",
+          "fingerprint": "b2e95487120a820daabd22b90a460e10a15c0624b8d46443de4bd10dc0f19dbe",
+          "core": "c1",
+          "interpretation": "行為をするだけの価値がない",
+          "gloss": "～しても無駄だ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/make a point of",
+          "fingerprint": "65b25b78da496fddcd195a82b9d5a2d22951ed3ed12704af1169de7c2aa33b49",
+          "core": "c1",
+          "interpretation": "重要なことと決めて必ず実行する",
+          "gloss": "必ず～する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/beside the point",
+          "fingerprint": "5a12dfeaa18fc0855c46044857ebbb60a3173394a82815b8635aed5463ebe4ab",
+          "core": "c1",
+          "interpretation": "話の中心から脇に外れている",
+          "gloss": "本題と無関係だ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/get to the point",
+          "fingerprint": "2726843626bc165318f53209ec537f8c3a017ae2d7539ff5ffe80b92137f7287",
+          "core": "c1",
+          "interpretation": "前置きを省き中心に進む",
+          "gloss": "本題",
+          "status": "verified"
+        },
+        {
+          "key": "extra/to the point",
+          "fingerprint": "d01254e1622449fbe7b9e23cde2d9cfc27b977ccbc4c7c3a9a77d9986e463f67",
+          "core": "c1",
+          "interpretation": "答えが質問の核心に届く",
+          "gloss": "的確な",
+          "status": "verified"
+        },
+        {
+          "key": "extra/up to a point",
+          "fingerprint": "47c19ba238fcc8c1536f729c3008692d7ffd911eb19d37771607ba4591d1ad94",
+          "core": "c1",
+          "interpretation": "認める範囲に境界を設ける",
+          "gloss": "ある程度まで",
+          "status": "verified"
+        },
+        {
+          "key": "extra/point of view",
+          "fingerprint": "a1611067c813fba15cf1629a9c646c8d15ad7eed0273d01dc81c6f4905c566ed",
+          "core": "c1",
+          "interpretation": "どこに立って物を見るか",
+          "gloss": "視点",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have a point",
+          "fingerprint": "ae98940c69633a3128cca33c858c30ef50b93a173f3917a45f094be9ed8e607a",
+          "core": "c1",
+          "interpretation": "発言に納得できる根拠がある",
+          "gloss": "一理ある",
+          "status": "verified"
+        },
+        {
+          "key": "extra/percentage point",
+          "fingerprint": "6049dce19b23f7994d5b4107ba3b890a2095aaba9f4f1add8a70462292d64896",
+          "core": "c3",
+          "interpretation": "百分率の値を引き算した差",
+          "gloss": "ポイント",
+          "status": "verified"
+        },
+        {
+          "key": "extra/at no point",
+          "fingerprint": "9a5030067268e399cefcee04d6d1fe37c8925aa6695cd88f51a6bf7e2b21d1e4",
+          "core": "c1",
+          "interpretation": "どの時点を取っても当てはまらない",
+          "gloss": "一度も～ない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/point the finger at",
+          "fingerprint": "510aac5eabb9b351505b7fc57925dd031dc5d75e5967e5859d61882c910066b9",
+          "core": "c2",
+          "interpretation": "指先を向けるように責任の所在を決める",
+          "gloss": "～を非難する",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}
