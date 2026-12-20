@@ -100,4 +100,8 @@ for kind,field in [('synonyms','contrast'),('antonyms','scope')]:
     stats[kind] = len(unique)
 assert used == set(external), set(external)-used
 stats.update(external=len(used), existingUnique=len(reused))
+for kind in ["forms", "derivatives"]:
+    stats[kind+"UniqueByPos"] = len({(f.get("to",e["id"]),f["pos"]) for e in rows for f in e[kind]})
+manifest = json.loads((root / "status.json").read_text(encoding="utf8"))
+assert manifest["counts"] == dict(stats), stats
 print(json.dumps(stats,sort_keys=True))
