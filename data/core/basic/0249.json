@@ -1,0 +1,805 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:249",
+      "headword": "concern",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/concern",
+        "https://www.merriam-webster.com/dictionary/concern"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "関わりがある",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 con",
+                "meaning": "一緒に"
+              },
+              {
+                "form": "cernere",
+                "meaning": "ふるう"
+              }
+            ],
+            "meaning": "一緒にふるって混ぜる"
+          },
+          "bridge": "中世ラテン語で物事に関係する意。"
+        },
+        {
+          "id": "c2",
+          "image": "心に引っかかる",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 con",
+                "meaning": "一緒に"
+              },
+              {
+                "form": "cernere",
+                "meaning": "ふるう"
+              }
+            ],
+            "meaning": "一緒にふるって混ぜる"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c3",
+          "image": "関わっている事業",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 con",
+                "meaning": "一緒に"
+              },
+              {
+                "form": "cernere",
+                "meaning": "ふるう"
+              }
+            ],
+            "meaning": "一緒にふるって混ぜる"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "b9e9622afcfe263055743f2007078a22662e9fa91a1bbe18620770e8528f3216",
+          "core": "c1",
+          "interpretation": "章が扱う題材を示す",
+          "gloss": "〜を扱う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "7991a24c3209a7d19434afd4ae572733d4b3c7bef743ffdf2cdbc095cc6d8aea",
+          "core": "c1",
+          "interpretation": "特定の事柄とつながる",
+          "gloss": "関係する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "04664e6b0ee8251b0a67d985de68954541705007fd4f5708553e5c742748ae28",
+          "core": "c1",
+          "interpretation": "変更の影響が人に及ぶ",
+          "gloss": "関係がある",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2.also/1",
+          "fingerprint": "cb2f71190de4d405b49b5636c8e1359d77cb74919d3e74884be10058e47d2c85",
+          "core": "c1",
+          "interpretation": "人が干渉する筋合いはない",
+          "gloss": "関係ない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "e7694a2b0fc74272cd293b9792d33e906a6524a32cd1baf68e480fcdab616f32",
+          "core": "c2",
+          "interpretation": "不安を人の心に生じさせる",
+          "gloss": "心配させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4/1",
+          "fingerprint": "4ee054131644445203b9923c0907b38279d48490c9b80062448ad47ba871c4eb",
+          "core": "c1",
+          "interpretation": "自ら関わる対象を定める",
+          "gloss": "取り組む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1a/1",
+          "fingerprint": "d49471b97e096742240ac055fa96a410b2076966ab82fbbff2278fa49d089390",
+          "core": "c2",
+          "interpretation": "相手の事情を心に留める",
+          "gloss": "気遣い",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b/1",
+          "fingerprint": "9fc5b51da6448a5aec2ae718dae71bcb043a15373a93564ff6e1c3cd425b2092",
+          "core": "c2",
+          "interpretation": "悪い事態が起きそうで気になる",
+          "gloss": "懸念",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2/1",
+          "fingerprint": "742591b850bc771660ff5dddcfe374859a78978f86a96249ff10856244f4e807",
+          "core": "c1",
+          "interpretation": "自分が責任を持つ範囲",
+          "gloss": "自分の問題",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3a/1",
+          "fingerprint": "e4fd620cd37790dc7e388bd3a013ae0be078679752405a833f7b7d2bc4cfc5c5",
+          "core": "c1",
+          "interpretation": "最初に取り組むべきこと",
+          "gloss": "最優先事項",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3b/1",
+          "fingerprint": "6c2accec6e2c6045d65d439b2eab99f106dc4ea58052f8f7ed5af9e8981be46d",
+          "core": "c2",
+          "interpretation": "気になっている問題",
+          "gloss": "懸案",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4/1",
+          "fingerprint": "2a2edaf7487d4529842fafc5405581320305aeb5d8149486152457f717ec5064",
+          "core": "c3",
+          "interpretation": "家族で営む事業の組織",
+          "gloss": "企業",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/5/1",
+          "fingerprint": "0653ae75ad24f1ce24f9b7a21a6f3bb5cae59ee80abb559d1a837ea67a44f09d",
+          "core": "c1",
+          "interpretation": "名前を知らない物を漠然と指す",
+          "gloss": "代物",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be concerned about",
+          "fingerprint": "cfb969bdc42acad7c89864ccdfd69b34d4ab4cfa6057c50c3a8c944a782e7127",
+          "core": "c2",
+          "interpretation": "気になることに不安を抱く",
+          "gloss": "心配している",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be concerned with",
+          "fingerprint": "dde2a8120003c2a9846dc7041106062b3a2f12879b421fa74494d683e7c605e7",
+          "core": "c1",
+          "interpretation": "授業が扱う対象を示す",
+          "gloss": "〜を扱う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/as far as ... is concerned",
+          "fingerprint": "8c0240d2c7f62132e1b1d45fcba8937cf0c1932fc61cb455e6b7dc0ebb1513e9",
+          "core": "c1",
+          "interpretation": "自分の立場の範囲で言う",
+          "gloss": "私としては",
+          "status": "verified"
+        },
+        {
+          "key": "extra/those concerned",
+          "fingerprint": "874baa8ab74f837b53877289e27e5d1ac375626d61abf5a094f27f5b13fab49c",
+          "core": "c1",
+          "interpretation": "その件に関わりのある人",
+          "gloss": "関係者",
+          "status": "verified"
+        },
+        {
+          "key": "extra/raise concerns about",
+          "fingerprint": "867dbe0f675e1a85e47de4514644f07d69a587313775d8a35d2cc947d0ffe028",
+          "core": "c2",
+          "interpretation": "不安な点を話題に出す",
+          "gloss": "懸念を示す",
+          "status": "verified"
+        },
+        {
+          "key": "extra/a going concern",
+          "fingerprint": "8d9d9d9d6ff4b8cd1845224c20576c1b1230c1135713653851e64a04b28592b8",
+          "core": "c3",
+          "interpretation": "活動が続いている事業体",
+          "gloss": "営業中の事業",
+          "status": "verified"
+        },
+        {
+          "key": "extra/to whom it may concern",
+          "fingerprint": "00253f017299d678c75757b49c273b94d9ca7403e62aa3f810dbd18c998e6796",
+          "core": "c1",
+          "interpretation": "宛先を関係のある人に広く取る",
+          "gloss": "関係者各位",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:250",
+      "headword": "product",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/product",
+        "https://www.merriam-webster.com/dictionary/product"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "生み出されたもの",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 pro",
+                "meaning": "前へ"
+              },
+              {
+                "form": "duct",
+                "meaning": "導く"
+              }
+            ],
+            "meaning": "外に生み出されたもの"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "7e58443e3a55d9e537fa7846d75746e845d4eaa411c8fc5a426ed9ea28b80403",
+          "core": "c1",
+          "interpretation": "掛け合わせて得た数",
+          "gloss": "積",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a(1)/1",
+          "fingerprint": "6a63549b9c2283a2bde9ce6e428a3cf2235922756a499e34f93a3f6661884cba",
+          "core": "c1",
+          "interpretation": "地域で作り出す品物",
+          "gloss": "産物",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a(1).especially/1",
+          "fingerprint": "e6e655a31c3929f5233a29007cd53d696c14d20a9df51358c8c6daddd1ac58b0",
+          "core": "c1",
+          "interpretation": "売るために作った品",
+          "gloss": "製品",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a(2)/1",
+          "fingerprint": "0661e46dc3e63a519d77ca1fbfc3ef4a9e0d8a6ea0bd94808b40fdf875d8d883",
+          "core": "c1",
+          "interpretation": "顧客向けに設計した仕組み",
+          "gloss": "金融商品",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "d62c416bb42e91f269c1b45ad6f3543d8a0cefe312dbd0c48a63c7f2295ef8c0",
+          "core": "c1",
+          "interpretation": "長い作業から生まれた結果",
+          "gloss": "成果",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "9b31fa3553bca67e1bb24efcbbf2031d7a89148ea13bee8980ea89524f2d68ed",
+          "core": "c1",
+          "interpretation": "一年間に生産したものの総体",
+          "gloss": "生産物",
+          "status": "verified"
+        },
+        {
+          "key": "extra/finished product",
+          "fingerprint": "f990bad47890c8d8de85a9fc8cafac019c6604bf349d4262b2ac7fd4d3db7f8d",
+          "core": "c1",
+          "interpretation": "制作の最後にできた形",
+          "gloss": "完成品",
+          "status": "verified"
+        },
+        {
+          "key": "extra/gross domestic product",
+          "fingerprint": "0646dd550e153021fbff1ad63639b7d61ab3772436792a5ff8e98fa4fadee519",
+          "core": "c1",
+          "interpretation": "国内で生み出された付加価値の総額",
+          "gloss": "国内総生産",
+          "status": "verified"
+        },
+        {
+          "key": "extra/product of one's time",
+          "fingerprint": "a58a509dc6fced3e1d73f9ba2b733761245d001d90f643461df05436087d2dbf",
+          "core": "c1",
+          "interpretation": "時代の影響で生まれた作品",
+          "gloss": "産物",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:251",
+      "headword": "lose",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/lose",
+        "https://www.merriam-webster.com/dictionary/lose"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "手元から離れる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 losian",
+                "meaning": "失われる・滅びる"
+              }
+            ],
+            "meaning": "失われる・滅びる"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "勝ちを逃す",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 losian",
+                "meaning": "失われる・滅びる"
+              }
+            ],
+            "meaning": "失われる・滅びる"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c3",
+          "image": "つながりが切れる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 losian",
+                "meaning": "失われる・滅びる"
+              }
+            ],
+            "meaning": "失われる・滅びる"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "af7bfa7f0e4f936e3f814d5c65f69d3fde37ad49979d072dbe37a1f2e49eb174",
+          "core": "c1",
+          "interpretation": "持ち物の所在が分からなくなる",
+          "gloss": "なくす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "b20d993c79e029e4e105b25dc100332e1f028154d01e3126a9158f8fef423fec",
+          "core": "c1",
+          "interpretation": "災害で暮らす場所を奪われる",
+          "gloss": "失う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3a/1",
+          "fingerprint": "e8e654b5e993f2d45e169ccb813f44f706d55d4cd15ab0f521baacc2b01dd268",
+          "core": "c1",
+          "interpretation": "大切な人が亡くなる",
+          "gloss": "亡くす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3b/1",
+          "fingerprint": "b736b3d58a9a225cd6f8ab131c6984f48691db54d3b889277d7ae05f3fe19049",
+          "core": "c1",
+          "interpretation": "支持していた人が離れる",
+          "gloss": "支持者を失う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4a/1",
+          "fingerprint": "6e784944c947138ef672bd435bc45e4ffe953dc86ec97d5d0aa97c6f443be02e",
+          "core": "c1",
+          "interpretation": "時間を有効に使えず終わる",
+          "gloss": "無駄にする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4b(1)/1",
+          "fingerprint": "38a6214698194167f0c6e3fd0a001e9634c45e3bffc060f2811bc6c3a5e3df89",
+          "core": "c2",
+          "interpretation": "狙っていた役が他人に渡る",
+          "gloss": "奪われる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4b(2)/1",
+          "fingerprint": "1f6123763fac6e2dfb586b337f1a7bc0336633a87cb8ccf8ca4023a8072a1a81",
+          "core": "c2",
+          "interpretation": "争った末に勝利を逃す",
+          "gloss": "負ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4c/1",
+          "fingerprint": "0cc47a53e77855dffaee8b64747dd51f350b25795ace93f81df3143394ac0753",
+          "core": "c3",
+          "interpretation": "音に遮られて言葉を追えない",
+          "gloss": "聞き逃す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5/1",
+          "fingerprint": "fd905686e1d99d5975cb62d5bf2ed0d4cf6a568a2dde6b31858b0597ad535007",
+          "core": "c1",
+          "interpretation": "発言が職を奪う原因になる",
+          "gloss": "失わせる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6/1",
+          "fingerprint": "58aaceba1695d3ccfa27364c72377bc41820061f5d13451a32add65500c4d57a",
+          "core": "c1",
+          "interpretation": "安定した姿勢を保てなくなる",
+          "gloss": "バランスを崩す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/7a/1",
+          "fingerprint": "b23217625fcaff25eaee4c24d33f99e5ae6f110bba274e14720eb4cabfd4be49",
+          "core": "c3",
+          "interpretation": "自分の位置が分からなくなる",
+          "gloss": "迷い込む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/7b/1",
+          "fingerprint": "f0a980326a540a92a315b0e1cf535a88160018d9083a23ffb7719e12f2dbf511",
+          "core": "c3",
+          "interpretation": "周囲への意識が消える",
+          "gloss": "没頭する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/8a/1",
+          "fingerprint": "f590cb9c10a92ca27c9817242ed950948c1570de1553407631792c270feecc52",
+          "core": "c3",
+          "interpretation": "進むべき道が分からなくなる",
+          "gloss": "道に迷う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/8b/1",
+          "fingerprint": "5f6653f5bcf6ca0588e69b5f7bfc7243683be204441e7afdbbbd3a56e9b2cf90",
+          "core": "c3",
+          "interpretation": "追手とのつながりを断つ",
+          "gloss": "まく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/9/1",
+          "fingerprint": "6dfca6dfd772d7348e8bbfe8c949106be8aa9daebf139b97252a44db73e26fac",
+          "core": "c3",
+          "interpretation": "視線で相手を追えなくなる",
+          "gloss": "見失う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/10/1",
+          "fingerprint": "f73ce6e480a2473d57f141a0c4e9e8cf2859b32cd385196c112f0cf502a80a6a",
+          "core": "c1",
+          "interpretation": "抱えていた恐怖が消える",
+          "gloss": "克服する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/11/1",
+          "fingerprint": "55148f9e15a4db756d0592cbb776e1b070437e01a0d38dca2de6ebfa4436aa4c",
+          "core": "c1",
+          "interpretation": "食べた物を戻す口語表現",
+          "gloss": "吐く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/12a/1",
+          "fingerprint": "a0130670937ae451b79db30363c034b1668519fdffb6a8f78ea637bf35fcd3dc",
+          "core": "c1",
+          "interpretation": "船が海上で失われる",
+          "gloss": "遭難する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/12b/1",
+          "fingerprint": "2cbdc2c321592131494df99f19be22d574195e895051c4ead9f6466e35af108f",
+          "core": "c1",
+          "interpretation": "代償として魂を手放す",
+          "gloss": "失う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "c3c41f5a8cce722a4ef8a141541c6d79a5d587516bfa7f9d195dbf097e1063ef",
+          "core": "c1",
+          "interpretation": "財産が大きく減る",
+          "gloss": "損失を被る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "c6298ed8e8345fd2ce2fd6bddba602bfb8980879a11a2410d77e673814749f9a",
+          "core": "c2",
+          "interpretation": "試合で相手に勝利を譲る",
+          "gloss": "負ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3/1",
+          "fingerprint": "616e7f7a2bf71e76ff331a43fc33466f539f7f9eb2568d728939099ee20c42ef",
+          "core": "c1",
+          "interpretation": "正しい時刻より後れを取る",
+          "gloss": "遅れる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/lose touch with",
+          "fingerprint": "402ee3778f07a1896b693a7ceadd2a01b70fd1d8c74d48e21621c1759aab70d0",
+          "core": "c3",
+          "interpretation": "やり取りが途絶える",
+          "gloss": "疎遠になる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/lose sight of",
+          "fingerprint": "50eca388e3e17ea16df689e2f3ebc54610e6b235a4165eaefc03b2d6e664197c",
+          "core": "c3",
+          "interpretation": "目標を意識しなくなる",
+          "gloss": "見失う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/lose track of",
+          "fingerprint": "fbb260024db9f6a99d204955e3f51a5526ad36527ae90156d609c70b199d53ad",
+          "core": "c3",
+          "interpretation": "経過を追えなくなる",
+          "gloss": "時間を忘れる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/lose one's temper",
+          "fingerprint": "7111aabd98830f07520c9963197058964a0ea958ba284bb30151294a4b9cf9cb",
+          "core": "c1",
+          "interpretation": "抑えていた感情があふれる",
+          "gloss": "腹を立てる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/lose heart",
+          "fingerprint": "8fb7386b6ed9e76848053d5d266d4c3e6446d18835280e627fe9cb494112769b",
+          "core": "c1",
+          "interpretation": "意欲を保てなくなる",
+          "gloss": "落胆する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/lose interest in",
+          "fingerprint": "7965823f06696c4e831ac2e166b914109fa92395aa6244190ab85b628fca3189",
+          "core": "c1",
+          "interpretation": "引かれていた気持ちが消える",
+          "gloss": "興味を失う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/lose out on",
+          "fingerprint": "53ea7fe72335595b5b3a464abaa59d1b5074f09dc6fdfea51a6816ec469a0d47",
+          "core": "c2",
+          "interpretation": "機会をつかみ損ねる",
+          "gloss": "逃す",
+          "status": "verified"
+        },
+        {
+          "key": "extra/lose ground to",
+          "fingerprint": "2f050452dae131a899df0ed5a1c3f23924dffc4f09ae1db2d5416e84d083e46f",
+          "core": "c2",
+          "interpretation": "競争で優位な位置を譲る",
+          "gloss": "劣勢になる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be lost on",
+          "fingerprint": "9e05f14791198b784aa71fe050bc9d6a625a1070a7081a0ba1ed9003795e2843",
+          "core": "c3",
+          "interpretation": "面白さが相手まで届かない",
+          "gloss": "通じない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be at risk of losing",
+          "fingerprint": "5ade98f252f27ea70877bc65b4e505635b250487e62af3a1936aa54478e98eb9",
+          "core": "c1",
+          "interpretation": "地域から施設がなくなる",
+          "gloss": "失う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have nothing to lose",
+          "fingerprint": "4285f19a814e16a5aad04d5540b77ca79dd880c391b795a43ecdbe96ba8e4e2f",
+          "core": "c1",
+          "interpretation": "危険にさらすものが何もない",
+          "gloss": "損はない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/lose it",
+          "fingerprint": "cae13964053c10bf7f4f8c53be2ffe2c42636b9b57667ae4990c4960c9e8f812",
+          "core": "c1",
+          "interpretation": "自制が利かなくなる",
+          "gloss": "取り乱す",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:252",
+      "headword": "continue",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/continue",
+        "https://www.merriam-webster.com/dictionary/continue"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "先へつながる",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 con",
+                "meaning": "一緒に"
+              },
+              {
+                "form": "tenēre",
+                "meaning": "保つ"
+              }
+            ],
+            "meaning": "ひとつながりに保つ"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "6d615f1cae92953265086e3245eed3311f19974eb54bc8fefd457eae5c0cbaa5",
+          "core": "c1",
+          "interpretation": "道が同じ方向に延びる",
+          "gloss": "続く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "d759ea6d1736459d7593033dc762efa74a2c422633d6cec600387b6a554344b9",
+          "core": "c1",
+          "interpretation": "習慣が今も途絶えない",
+          "gloss": "存続する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3/1",
+          "fingerprint": "35a810879a6fd344f71adbe7113c58a8d2697db6970119ab1d4fdc1fa24bec58",
+          "core": "c1",
+          "interpretation": "同じ役目にとどまる",
+          "gloss": "務め続ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/4/1",
+          "fingerprint": "c5f7d3c49d1b852223608e8d6e3d07d4236c813c25b87f628f28b8ca2a0fb4f3",
+          "core": "c1",
+          "interpretation": "中断した地点から話をつなぐ",
+          "gloss": "話を再開する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1a/1",
+          "fingerprint": "d9d899c888cbc802937302c4884e5a46bf19eb0abbca16b367855b53316d48a5",
+          "core": "c1",
+          "interpretation": "状況が変わっても行動を保つ",
+          "gloss": "〜し続ける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b/1",
+          "fingerprint": "87bf317a9787ecca82574b59967d1187d6f79f43e284f73b207962ca9fde4bf9",
+          "core": "c1",
+          "interpretation": "終了予定の先まで期間を伸ばす",
+          "gloss": "延長する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1b.also/1",
+          "fingerprint": "4123791e59c5b72dabf55d8e5aa77d2636ef410ddb28faa48cf3b44d3bd1ba3a",
+          "core": "c1",
+          "interpretation": "止めた議論の先に進む",
+          "gloss": "再開する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "4b5f962c9fcce68eb35a743ab3ec6f0a919efe8471f84255a9cf853ff989cfd8",
+          "core": "c1",
+          "interpretation": "今後も支出を維持する",
+          "gloss": "継続する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "acbceaffb8cf9a3244161d02c69f0f8d97cb4cd32951b6b9b6e63dd8c75f9079",
+          "core": "c1",
+          "interpretation": "次の任期も同じ人に任せる",
+          "gloss": "続投させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4/1",
+          "fingerprint": "cf4c040290d035df04d088852258da1b236f652a728262618ea065a0ced1f30d",
+          "core": "c1",
+          "interpretation": "続きの審理を後日に回す",
+          "gloss": "延期する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/continue to do",
+          "fingerprint": "a861f6cb67b44b385dd011cc782475975f4d610b10380044052a6863524d96e7",
+          "core": "c1",
+          "interpretation": "変化が同じ方向へ進む",
+          "gloss": "上がり続ける",
+          "status": "verified"
+        },
+        {
+          "key": "extra/continue with",
+          "fingerprint": "52f8474fa19072b587a8019bef9a4bc7746a3711af9df3f9118f00c57086a065",
+          "core": "c1",
+          "interpretation": "次の話題へ進行をつなぐ",
+          "gloss": "進む",
+          "status": "verified"
+        },
+        {
+          "key": "extra/continue on to",
+          "fingerprint": "519980e3cdacbc081d9a7b0224eb580553cc0e78fd5ff9a05fbd1b925ed0b0b1",
+          "core": "c1",
+          "interpretation": "途中の滞在後も旅を進める",
+          "gloss": "旅を続ける",
+          "status": "verified"
+        },
+        {
+          "key": "extra/to be continued",
+          "fingerprint": "49b9fb91f4ae2ab63253f56f7b561cf8250334f15f1a7de73282e70ad6121606",
+          "core": "c1",
+          "interpretation": "物語の先を次回へつなぐ",
+          "gloss": "続く",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}
