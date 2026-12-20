@@ -18,6 +18,7 @@ for(const e of entries){
   if(x.patterns.length)linked++;
   for(const p of x.patterns){assert(p.info?.pattern&&p.info.meaning&&p.info.explanation);links++}
   assert(x.en&&x.ja);count.examples++;
+  if(x.usage==="agree to disagree")assert.deepEqual(x.patterns.map(p=>p.info.pattern),["agree to disagree"]);
   assert.notEqual(x.exampleStatus,'draft');
   assert(x.gloss);
   if(x.gloss){assert(x.interpretation&&data.cores.some(c=>c.id===x.core));count.interpreted++}
