@@ -77,6 +77,14 @@
           "interpretation": "相手が確かめられる形で示す",
           "gloss": "納得できるよう示す",
           "status": "verified"
+        },
+        {
+          "key": "extra/demonstrate A to B",
+          "status": "verified",
+          "core": "c1",
+          "gloss": "実演する",
+          "interpretation": "実際にやって見せる",
+          "fingerprint": "4d9fee6d4e452462b778ed24fa18731e70a9f33610b69e3e07649b206dd22ac6"
         }
       ]
     },
@@ -132,6 +140,14 @@
           "interpretation": "声の強さで一語を目立たせる",
           "gloss": "強く発音する",
           "status": "verified"
+        },
+        {
+          "key": "extra/put emphasis on A",
+          "status": "verified",
+          "core": "c1",
+          "gloss": "重視する",
+          "interpretation": "特定の学習内容に重点を置く",
+          "fingerprint": "b3f89c440ac87cfa767b6cee92abaedf781592ee7d00dd6821ec5b11792f6465"
         }
       ]
     },
@@ -166,10 +182,10 @@
       "examples": [
         {
           "key": "mw/1/vt/1/1",
-          "fingerprint": "c2b6a3d3e9b267749c3fcdfe09605191f7e88f651b6ac0577989187bd395ba24",
+          "fingerprint": "35d469ff39a3fd5722b9422c1c6399759e4e3783cba8532c276971d1597e519f",
           "core": "c1",
-          "interpretation": "数を実際より多く見せる",
-          "gloss": "大げさに言う",
+          "interpretation": "大きく述べても実際を超えない",
+          "gloss": "誇張する",
           "status": "verified"
         },
         {
@@ -195,6 +211,14 @@
           "interpretation": "どれほど大きく言っても足りない",
           "gloss": "いくら強調してもしすぎではない",
           "status": "verified"
+        },
+        {
+          "key": "extra/it is no exaggeration to say that S V",
+          "status": "verified",
+          "core": "c1",
+          "gloss": "大げさに言う",
+          "interpretation": "実際以上に話を大きくする",
+          "fingerprint": "c151471e7f4cf3f74c18e4baa5089be3abd94f60e04d1655a0fedcda14634973"
         }
       ]
     },
@@ -407,9 +431,9 @@
         },
         {
           "key": "mw/1/vt/2/1",
-          "fingerprint": "ada16757ee3d3631aa6306c8ec8353f2e0c3542134e9ff4f7d5525170f362139",
+          "fingerprint": "ca484edff2cb3af2ea1aa2e2af81193fcd886dc40d6bce7ebc6f08a2d4c570ce",
           "core": "c1",
-          "interpretation": "耳元でそっと内容を伝える",
+          "interpretation": "相手だけに届く小声で伝える",
           "gloss": "ささやく",
           "status": "verified"
         },

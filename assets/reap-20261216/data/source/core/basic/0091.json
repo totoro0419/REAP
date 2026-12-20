@@ -28,9 +28,9 @@
       "examples": [
         {
           "key": "mw/1/adjective/1/1",
-          "fingerprint": "8847d11718905eeed9c29c065db1df7ac4ff3932101d39df7db685808a4228c5",
+          "fingerprint": "e26d9d651224eb26fe6840d7fc6a71b399623981742c06975ccbd834d8700ce5",
           "core": "c1",
-          "interpretation": "家族を一組ずつ数えて多数",
+          "interpretation": "数えられるものの多さを強調する",
           "gloss": "多くの",
           "status": "verified"
         },
@@ -129,6 +129,14 @@
           "interpretation": "多数のうちの一つにすぎない",
           "gloss": "数多くのもの",
           "status": "verified"
+        },
+        {
+          "key": "extra/as many as 数詞",
+          "status": "verified",
+          "core": "c1",
+          "gloss": "～もの数の",
+          "interpretation": "具体的な人数の多さに注目させる",
+          "fingerprint": "166191bc5d4b7077101d3b0b154fe5fb2bb2a106281036a2efd115a690502a05"
         }
       ]
     },
@@ -316,6 +324,14 @@
           "interpretation": "不十分でも今ある状態のままで",
           "gloss": "粗末なものだが",
           "status": "verified"
+        },
+        {
+          "key": "extra/such A as B",
+          "status": "verified",
+          "core": "c1",
+          "gloss": "～などの",
+          "interpretation": "種類を示して具体例を挙げる",
+          "fingerprint": "152bb65676d9f5a22a146d32fe30ac7e6dadb09800f1b24f0fa942cabf8b0648"
         }
       ]
     },
@@ -540,9 +556,9 @@
         },
         {
           "key": "mw/1/vt/5/1",
-          "fingerprint": "d4482f9cb376ceab1b82c0de0400a89abf7f58871d48d8eb6013c1933b3398c9",
+          "fingerprint": "e82b9760224cf64213145131a6d7557be973e0ae53caa979ce4f62a7f2157a58",
           "core": "c1",
-          "interpretation": "手がかりから状態を読み取る",
+          "interpretation": "手がかりを捉えて判断する",
           "gloss": "分かる",
           "status": "verified"
         },
@@ -705,6 +721,14 @@
           "interpretation": "先の展開を判断する手立てがない",
           "gloss": "予測できない",
           "status": "verified"
+        },
+        {
+          "key": "extra/tell A to do",
+          "status": "verified",
+          "core": "c1",
+          "gloss": "～するように言う",
+          "interpretation": "相手に取ってほしい行動を伝える",
+          "fingerprint": "abb88bdf70ff4d2f603c0a54d364849c419764ffb84cfb1dc9840fb0ebb2aca5"
         }
       ]
     }

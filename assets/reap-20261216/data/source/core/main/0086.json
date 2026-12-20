@@ -29,9 +29,9 @@
       "examples": [
         {
           "key": "mw/1/noun/1a/1",
-          "fingerprint": "d652900c662f53e706af3e59be1f7a252c855a88e79e40786e470f5734ae310d",
+          "fingerprint": "d417c75ba8cb422c44e1e073d4ee23debfcd4f1fc847b497a35e5b8107a0c327",
           "core": "c1",
-          "interpretation": "商品と引き換えに払う額",
+          "interpretation": "購入に必要な金額",
           "gloss": "値段",
           "status": "verified"
         },
@@ -106,6 +106,14 @@
           "interpretation": "過去の行動の代償を負う",
           "gloss": "つけを払う",
           "status": "verified"
+        },
+        {
+          "key": "extra/a rise in prices",
+          "status": "verified",
+          "core": "c1",
+          "gloss": "物価",
+          "interpretation": "さまざまな品物の値段",
+          "fingerprint": "7bf006d4d7c3fc3567ad58d553ca8f6163eff494fe6f7b512737f743320aeeb2"
         }
       ]
     },
@@ -751,9 +759,9 @@
         },
         {
           "key": "mw/4/noun/4a/1",
-          "fingerprint": "3ac9b9dd5f879e94bd41826f7e39380ccee122420d07c947728095be33a483a6",
+          "fingerprint": "253aeace0ef666daff0be34d26e223b5d8e350449422e85afcae8e19bd31c625",
           "core": "c3",
-          "interpretation": "支払うべき額と内訳を記した紙",
+          "interpretation": "支払うべき金額を記した書類",
           "gloss": "請求書",
           "status": "verified"
         },
@@ -767,10 +775,10 @@
         },
         {
           "key": "mw/4/noun/4c/1",
-          "fingerprint": "a2623764462af2ec2a2f1b0fc31c7b6611573854de4b2240f85c1530480e85bb",
+          "fingerprint": "142ca3cb50b1ddbba33d9a3fbbc3a02022e69d23f52155c15778bde9af4c002c",
           "core": "c3",
-          "interpretation": "飲食代の明細を記した伝票",
-          "gloss": "お会計",
+          "interpretation": "飲食代の明細に示された金額",
+          "gloss": "会計",
           "status": "verified"
         },
         {
@@ -791,9 +799,9 @@
         },
         {
           "key": "mw/4/noun/6/1",
-          "fingerprint": "8967984f76f1c913d4db11014bdc5f7a718c7b90c81c43fd75fa2d0fa430d0b6",
+          "fingerprint": "f59b0acf1e76b17eead6e1c49141769596e65105fce14b2730dbd0494e5ca552",
           "core": "c3",
-          "interpretation": "議会に提出する法律の原案",
+          "interpretation": "法律の案を文書にまとめたもの",
           "gloss": "法案",
           "status": "verified"
         },
@@ -1156,6 +1164,14 @@
           "interpretation": "信用を取引の元手のように使う",
           "gloss": "〜を利用する",
           "status": "verified"
+        },
+        {
+          "key": "extra/trade in A",
+          "status": "verified",
+          "core": "c1",
+          "gloss": "売買する",
+          "interpretation": "特定の商品を商売として売買する",
+          "fingerprint": "9e737352556881c431d10733165d1ddd53ec7fdfa3efc2ecce96270e1624e6d2"
         }
       ]
     },
@@ -1444,6 +1460,14 @@
           "interpretation": "一方を得る代わりに他方を失って",
           "gloss": "〜を犠牲にして",
           "status": "verified"
+        },
+        {
+          "key": "extra/cost B to do",
+          "status": "verified",
+          "core": "c1",
+          "gloss": "費用がかかる",
+          "interpretation": "ある行動に必要な金額がかかる",
+          "fingerprint": "1835e396399871ad0f155eb90bb112eab063fb1d62939431d69fd0f9bd648fdd"
         }
       ]
     },
@@ -1479,9 +1503,9 @@
       "examples": [
         {
           "key": "mw/1/noun/1a/1",
-          "fingerprint": "fd173be8702102bce54578b5365c9503356af0545dd2eaa5abad98e780546414",
+          "fingerprint": "82c6c5bd844428326f5252ee12a801bbef28c9d798631c68152cd2839308ae95",
           "core": "c1",
-          "interpretation": "誰かと時間を共にすること",
+          "interpretation": "仲間と時間を共にすること",
           "gloss": "一緒にいること",
           "status": "verified"
         },
@@ -1854,6 +1878,14 @@
           "interpretation": "やっても損にはならない",
           "gloss": "しても悪くない",
           "status": "verified"
+        },
+        {
+          "key": "extra/it hurts to do",
+          "status": "verified",
+          "core": "c1",
+          "gloss": "痛い",
+          "interpretation": "体を動かすと痛みを感じる",
+          "fingerprint": "8ff7401e29c3505fde878dff1407f177a4910e3321f86ffee7f9324f51b0c2bd"
         }
       ]
     },

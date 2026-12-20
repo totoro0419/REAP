@@ -178,10 +178,10 @@
       "examples": [
         {
           "key": "mw/1/vi/—/1",
-          "fingerprint": "322e625124289c3bcc8911ee733520aa68df320ea6ab4b37e194d9076b35bc68",
+          "fingerprint": "5a8561300ac35b039d3f126844d3448bef43f2073b07ff3047e676ac66e05438",
           "core": "c1",
-          "interpretation": "未知の場所に足を踏み入れる",
-          "gloss": "思い切って足を延ばす",
+          "interpretation": "危険を承知で足を踏み入れる",
+          "gloss": "あえて足を踏み入れる",
           "status": "verified"
         },
         {
@@ -297,17 +297,17 @@
       "examples": [
         {
           "key": "mw/1/noun/1/1",
-          "fingerprint": "2a6165b00cd0228f5247e5f7303b4330f3f9d7a99350a0b75aa009161a3a9c92",
+          "fingerprint": "d1d9fc48f0427f55fa7e8a86a39c8d7066fcf5a369e063de093cfa416e590a2c",
           "core": "c1",
-          "interpretation": "軍の指揮を執る拠点",
+          "interpretation": "部隊に指示を出す拠点",
           "gloss": "司令部",
           "status": "verified"
         },
         {
           "key": "mw/1/noun/2/1",
-          "fingerprint": "843daa40e18a81372eeefc331b5880ca4690a54482c273f7d44480d073e44da4",
+          "fingerprint": "6da15e98c12cfe9b8aa4ea2896499009d6c9e3b574b9b5ef5b7fe95f4ffd5e89",
           "core": "c1",
-          "interpretation": "会社全体を動かす拠点",
+          "interpretation": "会社全体を指揮する拠点",
           "gloss": "本社",
           "status": "verified"
         },
@@ -318,6 +318,14 @@
           "interpretation": "中心拠点で働く人々",
           "gloss": "本部",
           "status": "verified"
+        },
+        {
+          "key": "extra/headquarters are",
+          "status": "verified",
+          "core": "c1",
+          "gloss": "本部",
+          "interpretation": "地域の事業を統括する拠点",
+          "fingerprint": "62c81a47367e4995e95b5884b8c67d4beb78e6ad0d564793e75b863b8ae2f87d"
         }
       ]
     },
@@ -661,9 +669,9 @@
         },
         {
           "key": "mw/1/vt/2/1",
-          "fingerprint": "5673cab1c2240de6e703bff0101c5b1b8612b931ff8872a1482148e30158b9eb",
+          "fingerprint": "9f27594bb31398c76ffbe7abba7c95492a408447756f417353e82fbb11331092",
           "core": "c1",
-          "interpretation": "色の境を徐々に消す",
+          "interpretation": "色の境目をなくして一つにする",
           "gloss": "なじませる",
           "status": "verified"
         },

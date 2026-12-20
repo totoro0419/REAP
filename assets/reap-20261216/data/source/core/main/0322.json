@@ -29,10 +29,10 @@
       "examples": [
         {
           "key": "mw/1/noun/1a(1)/1",
-          "fingerprint": "69a4e8e67df231289161ef941d3ccd0cb5958fb0a331c87ae831e36a9cb07e73",
+          "fingerprint": "fdf27744a9b3999d51548abe1c8743fb3f8cac5e08decd75655dcba56727bad7",
           "core": "c1",
-          "interpretation": "道路を車が次々に通る",
-          "gloss": "車の流れ",
+          "interpretation": "道路を行き交う車の流れ",
+          "gloss": "交通量",
           "status": "verified"
         },
         {
@@ -437,6 +437,14 @@
           "interpretation": "案の価値をまだ認めていない",
           "gloss": "納得していない",
           "status": "verified"
+        },
+        {
+          "key": "extra/sell out of A",
+          "status": "verified",
+          "core": "c1",
+          "gloss": "売り切る",
+          "interpretation": "売れるうちに在庫が尽きる",
+          "fingerprint": "e725a138ebf2ad689d91104a1aaf90c468404d7f938b130701c33d1216530f73"
         }
       ]
     },
@@ -472,10 +480,10 @@
       "examples": [
         {
           "key": "mw/1/vt/1a/1",
-          "fingerprint": "e258d927d8655e3af468992b2df964ec6c174f55a349385bc90a04057fe66caf",
+          "fingerprint": "12fb3a15dc1b48d7ff8a581f432145ad8722cd1a9d6ad14fc0b5facc024a12b3",
           "core": "c1",
-          "interpretation": "働いてくれた人に代金を渡す",
-          "gloss": "料金を払う",
+          "interpretation": "受けたサービスの対価を渡す",
+          "gloss": "支払う",
           "status": "verified"
         },
         {
@@ -685,6 +693,14 @@
           "interpretation": "訪ねる行為を相手に向ける",
           "gloss": "訪問する",
           "status": "verified"
+        },
+        {
+          "key": "extra/pay B to A",
+          "status": "verified",
+          "core": "c1",
+          "gloss": "支払う",
+          "interpretation": "決まった金額を相手に渡す",
+          "fingerprint": "54cbf8624e05575ee5b3d334d0accc4c9d2d783a2e53174b03e1f4c2b017ceb9"
         }
       ]
     },
