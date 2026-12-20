@@ -206,3 +206,13 @@ Standard と Basic の原本全語を選定し、見出し語に固有の文型�
 - status の verified は執筆時の内容確認と構造検査を済ませた項目。未確認は draft として全件合格から除く。全件の辞書再調査や例文照合、公開を意味しない。
 - 品詞は v 動詞、aux 助動詞、n 名詞、adj 形容詞、adv 副詞、prep 前置詞、conj 接続詞、pron 代名詞、det 限定詞、num 数詞。pattern は表示用。A・B 等は文中の人、物、数値などの変項、S は主語、V は述語動詞、N は名詞、C は補語や性質・程度、do / doing / done は原形・ing形・過去分詞を表す。括弧は省略可能な部分、… は文脈による補完、空白付きの / は比較する代表形の区切り。同じ行にある形が常に置換可能とは限らない。活用や単純な態の違いではIDを分けない。
 - 検証はルートから node scripts/check-usage.mjs を実行。後続の例文検索と結合仕様は [語法制作記録](usage-patterns-v1.md) を参照。例文リンク、文字位置、表示機能は別工程。
+
+## 13. 既存例文と語法の対応（usage links v1）
+
+- 原本、コア、解説とは独立に data/usage-links/ に保存する。主解説の帳別に分割した main-NN.json、basic-NN.json を読み、usageId をキーに結合する。ファイル番号、配列順、表示順は識別子に使わない。共有解説では索引上の全参照元を探索する。未掲載の草稿は対象外。
+- links の各要素は wordId、key、fingerprint、forms、ranges を持つ。例文キーは core と同じく extra/ に usage を続けるか、mw/ に entry、pos、sense、definitionIndex（既定値1）を / でつなぐ。fingerprint は UTF-8 の JSON.stringify([en, ja, exampleStatus ?? null]) の SHA-256 小文字16進。変更時は該当箇所を再照合する。
+- ranges は未加工の en 上の UTF-16 コード単位による0始まりの半開区間 [start,end) の昇順配列。slice(start,end) で取り出す。同じ wordId・key・usageId は1件にまとめ、離れた語句を複数区間として残す。異なる解説の重なりを許す。表示側では境界で区切り、各区間に該当する全IDを保持する。
+- forms は解説の pattern を空白付きの「 / 」で分けた型の1始まり番号。複数型が同じ例で成立する場合は複数番号を保存し、強調範囲はその和集合とする。型番号は現行の解説に対してのみ有効。解説の変更は summary.json の usage で検出し、変更時は番号と意味を再確認する。
+- 各解説の optional は独立した追加例が不要な比較・異形の番号。incomplete は有用な対応があるが、その型の学習上必要な部分が実例に未登場の番号。いずれも省略時は空。未出の必須型と incomplete を gaps.json に usageId、wordIds、missing（具体的な型）で記録する。wordIds は探索先であり全員に同じ例を新設する指示ではない。
+- status は complete（必要な型が揃う）、partial（例あり・不足あり）、none（該当なし）、held（判断保留、reason 必須）。同義の語順、活用、任意要素を別々の不足にしない。状態は解説単位で算出する。
+- リポジトリ直下で bash scripts/with-usage-examples.sh を実行する。手順・対象版は [照合記録](usage-links-v1.md) を参照。候補抽出だけで結合を確定しない。実装・公開は別工程。
