@@ -1,0 +1,585 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:136",
+      "headword": "off",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/off",
+        "https://www.merriam-webster.com/dictionary/off"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "基点から離れる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 of",
+                "meaning": "～から、離れて"
+              }
+            ],
+            "meaning": "ある所から離れて"
+          },
+          "bridge": "場所を離れることから、接触の断絶や基準からのずれへ。"
+        },
+        {
+          "id": "c2",
+          "image": "つながりが切れる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 of",
+                "meaning": "離れて"
+              }
+            ],
+            "meaning": "離れて"
+          },
+          "bridge": "電気や活動の流れがそこで途切れる。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adverb/1a(1)/1",
+          "fingerprint": "e3d1c45c78b5b0823a9d551f48671dffd7b630b55d2e68c79e3aeb7d90c6b8e1",
+          "core": "c1",
+          "interpretation": "今いる所から走り去る",
+          "gloss": "走り去って",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/1a(1)/2",
+          "fingerprint": "a2cf9bba786dddf22d9cec39191400892e68364216e388416c017df7e1bf03e0",
+          "core": "c1",
+          "interpretation": "出発点を後にして進む",
+          "gloss": "出発して",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/1a(2)/1",
+          "fingerprint": "7f4d5f9802dd9f3f35ab0a0226101965700e64b3f500028a483fc83389d8f677",
+          "core": "c1",
+          "interpretation": "今から時間の隔たりがある",
+          "gloss": "～先で",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/1b/1",
+          "fingerprint": "9ac6e4a93ae90fa43467f2b700c7f287130413c7926282631b959d2e01de353e",
+          "core": "c1",
+          "interpretation": "進んできた道を外れる",
+          "gloss": "脇にそれて",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/1c/1",
+          "fingerprint": "873d3c781a49e5b4840aa1213ba5b877dd04e5eadd36e98302a4c027ba07a406",
+          "core": "c1",
+          "interpretation": "目覚めた状態から遠のく",
+          "gloss": "眠りに落ちて",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2a/1",
+          "fingerprint": "f1207c98ff70f74c9d20757b25b3a1db21bf6412c2d2af485a2d358d607eb2aa",
+          "core": "c1",
+          "interpretation": "結合していた部分が離れる",
+          "gloss": "外れて",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2a/2",
+          "fingerprint": "bd3c5f6817b154361da2bda133f128cc777ebd86c258e279c30656e50879f854",
+          "core": "c1",
+          "interpretation": "表面から引き離す",
+          "gloss": "はがして",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/2b/1",
+          "fingerprint": "2822f0778568f3367b2227b5f39bdf53e7b58f0ed97ec4c9a83253d45c8fd332",
+          "core": "c1",
+          "interpretation": "線を引いて隣と切り分ける",
+          "gloss": "区切って",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/3a/1",
+          "fingerprint": "e96c4ff0c0cc1d0344a96153d7dd8e4d836b91c05c50b3f3feb1058ff974adeb",
+          "core": "c2",
+          "interpretation": "電気の供給が途切れる",
+          "gloss": "切れて",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/3b/1",
+          "fingerprint": "af4f5de07f8341b0741e18d92adc49a8d661bfea275eb42d5f0c591e7b2e6b7f",
+          "core": "c2",
+          "interpretation": "最後まで済ませて残りをなくす",
+          "gloss": "すっかり",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/4/1",
+          "fingerprint": "84b1ed4d7d6ea65d0fab4cf53b34e214132ba510723e0b8cada3cf11f1861732",
+          "core": "c2",
+          "interpretation": "仕事の流れから一日外す",
+          "gloss": "休みにして",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adverb/5/1",
+          "fingerprint": "c27a9110d948ae71e3721cfae05af44153268f2a46034ffda57128264569fa05",
+          "core": "c1",
+          "interpretation": "舞台上から姿を消す",
+          "gloss": "退場して",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/preposition/1a/1",
+          "fingerprint": "7a23b789f81235913430c931612321888dddb097b20dad9445923934577004ca",
+          "core": "c1",
+          "interpretation": "もと付いていた所から落ちる",
+          "gloss": "～から外れて",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/preposition/1b/1",
+          "fingerprint": "b11f6267886fc4a4e74a34b9dc3d5fcb8472945be2a68f18da66ae3dbcf16c74",
+          "core": "c1",
+          "interpretation": "海岸を基点に海側へ離れた所に",
+          "gloss": "～の沖に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/preposition/2/1",
+          "fingerprint": "5bf0c342fd3f3a3f100791a8a926dbbfd0090247f00d346936584a44a08449d7",
+          "core": "c1",
+          "interpretation": "人の手から荷を離す",
+          "gloss": "～の手から",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/preposition/3/1",
+          "fingerprint": "5b480103fe3969f9a82698c45c69353acc2a5076763226d7915042d7c46ae502",
+          "core": "c1",
+          "interpretation": "持ち主を受け取りの起点とする",
+          "gloss": "～から",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/preposition/4a/1",
+          "fingerprint": "32b2542c358f24afc9e72bc41302f29f05f60a81b97bfedb92d23d9e42457cdb",
+          "core": "c2",
+          "interpretation": "勤務する時間から外れている",
+          "gloss": "勤務外で",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/preposition/4b/1",
+          "fingerprint": "6d366302897e49dacecacdb74b58c0362aae2cf0bfd4a687d9e8d16112372058",
+          "core": "c1",
+          "interpretation": "普段の出来から遠く離れている",
+          "gloss": "～に及ばず",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/1b/1",
+          "fingerprint": "266b5662d53d15a723c7164e9f7374e03ccaa47b0872c37774481976fb3bb7a3",
+          "core": "c1",
+          "interpretation": "馬の左から乗る人に遠い側の",
+          "gloss": "右の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/1c/1",
+          "fingerprint": "7de9e3ff124ebff1a2a3cdd60935bdd428a4823cec8d80ca188deb95ef7ee672",
+          "core": "c1",
+          "interpretation": "基準となる側から遠い方の",
+          "gloss": "向こう側の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/2a/1",
+          "fingerprint": "16af443baefe902630a7a83a58efe1de2a304a94afba1572cac71b5f4089391c",
+          "core": "c1",
+          "interpretation": "今いる所を離れて目的地に向かう",
+          "gloss": "出かける",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/2b/1",
+          "fingerprint": "9db2213b4f5eb80a4f6fa60b8ab37cbf41b153d78e30cd542145df97f6936717",
+          "core": "c2",
+          "interpretation": "予定の流れが断たれる",
+          "gloss": "中止だ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/2c/1",
+          "fingerprint": "a27e7ea914d36860dfb976af5a4bc1c16fe2cdcd9ec5bb87b3556feb7d3f3250",
+          "core": "c2",
+          "interpretation": "機器が働いていない",
+          "gloss": "止まっている",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/2d/1",
+          "fingerprint": "1ccf043ce3938c12a40071c8a6c43eae5050c6be65412233887214dbb12fe165",
+          "core": "c2",
+          "interpretation": "電気の流れを断つ位置の",
+          "gloss": "切の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/3a/1",
+          "fingerprint": "148b45ea94124ca7bd94867474c9b57ad2d95f785ea7b5e20894a5919d114cf9",
+          "core": "c1",
+          "interpretation": "正しい値との差がある",
+          "gloss": "ずれている",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/3b/1",
+          "fingerprint": "199a72dad9d4cc2d885a590d9d30d791170a8c0e4fb0468b85514dd4d70d3115",
+          "core": "c1",
+          "interpretation": "いつもの好調さから外れた",
+          "gloss": "不調の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/3c/1",
+          "fingerprint": "4515bbe8ef604145c95674d039100f21feedd5155a91fc9848a750d738d5a4e7",
+          "core": "c1",
+          "interpretation": "周りが普通と感じる範囲から外れた",
+          "gloss": "変わった",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/3d/1",
+          "fingerprint": "5a76872f7cb8ea59614f02d303b2416b73bcedbf689cbe69e739e8a6c42d252b",
+          "core": "c1",
+          "interpretation": "本命から外れるほど見込みの薄い",
+          "gloss": "万一の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/4a/1",
+          "fingerprint": "8e14aad9fcfaea7f3c1e7b67e38f1b3ab6f6e08e1735359ebbb864857ddd6ec6",
+          "core": "c2",
+          "interpretation": "勤務を離れている日の",
+          "gloss": "休みの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/4b/1",
+          "fingerprint": "0504b8c7a71f352b0692dba9f0f78d39ba4add728bf1b71369ebc37f1000b6fb",
+          "core": "c1",
+          "interpretation": "需要のピークを外れた",
+          "gloss": "閑散期の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/5a/1",
+          "fingerprint": "a17fc5c9841179a76a526f24b871b996cf843448a4804c559696d6259246dd65",
+          "core": "c1",
+          "interpretation": "適切な言動の範囲を外れた",
+          "gloss": "品のない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/5b/1",
+          "fingerprint": "177056ef2f10d2062f719b1074a135b614bfc0668bec4b47acabc04c9e4cafb8",
+          "core": "c1",
+          "interpretation": "標準の品質に達していない",
+          "gloss": "規格外の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/5b.also/1",
+          "fingerprint": "d67f6838a1765b206e59d9006d382c5e7296fec333509528a8eb1a5f4838eaf6",
+          "core": "c1",
+          "interpretation": "新鮮な状態から変質する",
+          "gloss": "傷む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/5c/1",
+          "fingerprint": "4391646f9c79d36d3447153c9157ea1b3f42edb79014b24dd690754627e9abaf",
+          "core": "c1",
+          "interpretation": "元の価格より下にずれる",
+          "gloss": "下落して",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adjective/6/1",
+          "fingerprint": "df959611bc4093de23498f049554bf2dd04649dfc4f624a7c8645f52d7b4ab92",
+          "core": "c1",
+          "interpretation": "以前より暮らし向きがよい",
+          "gloss": "裕福になった",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/vi/—/1",
+          "fingerprint": "795f57c07aad48c71da6af66b0270c3972696169c21d1af56b5d761040a93302",
+          "core": "c1",
+          "interpretation": "その場を離れろと促す",
+          "gloss": "行ってしまえ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/vt/—/1",
+          "fingerprint": "231f28bccf65f5cc28947b383e36566fd0c8164fcd7a3b0af802d8ac0a260700",
+          "core": "c1",
+          "interpretation": "人を消すという俗な言い方",
+          "gloss": "殺す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/6/noun combining form/—/1",
+          "fingerprint": "3ba4ed3e46a7e448519a86956378b8f87c6505841e5c2e36f63cde998aa0c42a",
+          "core": "c1",
+          "interpretation": "勝敗を決める競い合いを作る",
+          "gloss": "～対決",
+          "status": "verified"
+        },
+        {
+          "key": "extra/off the main street",
+          "fingerprint": "252a4134d998ec194c54282c119bb22610237680a82f4dbc2c2a74572a38b1ed",
+          "core": "c1",
+          "interpretation": "大通りを少しだけ外れた所に",
+          "gloss": "～から少し入って",
+          "status": "verified"
+        },
+        {
+          "key": "extra/off the top of one's head",
+          "fingerprint": "f417f5e059467b161802e0ab7797eec4e8a9a99fbe4787b29cd857c893250bb0",
+          "core": "c1",
+          "interpretation": "頭にすぐ浮かぶ範囲だけで",
+          "gloss": "即座には",
+          "status": "verified"
+        },
+        {
+          "key": "extra/off and on",
+          "fingerprint": "abbf2587de1641772929837e5d7bf10c72ddd59d9214fda16247448810adddf2",
+          "core": "c2",
+          "interpretation": "中断と再開を繰り返す",
+          "gloss": "降ったりやんだり",
+          "status": "verified"
+        },
+        {
+          "key": "extra/percent off",
+          "fingerprint": "c95f35d332619a48704427920de570a091dc8b76ecd9d06eef3a84cfd59f09a4",
+          "core": "c1",
+          "interpretation": "値札の金額から割合を引く",
+          "gloss": "～引き",
+          "status": "verified"
+        },
+        {
+          "key": "extra/get off",
+          "fingerprint": "42755bbc2d16d2f67d55b5bd2bc4f5f2c38d11a6689349f31d89dcdde42c4fc6",
+          "core": "c1",
+          "interpretation": "乗っていた場所を離れる",
+          "gloss": "降りる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be better off doing",
+          "fingerprint": "d1e797dd49744b40ae5a69c063e07e8e966c4c130c8a87965b5dbc306c7977e6",
+          "core": "c1",
+          "interpretation": "選んだ先の状態が今よりよい",
+          "gloss": "～した方がよい",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be off to a good start",
+          "fingerprint": "06b1a18522aa28a0575a209026cc231bbe40a561dea9614d3f28be3db4f02248",
+          "core": "c1",
+          "interpretation": "出発点を離れた直後の調子を示す",
+          "gloss": "好スタートを切る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be off food",
+          "fingerprint": "e3792d81c04c9e6bdcceb805caa156886e388c8d5238478f3d13b52e0ef9927e",
+          "core": "c1",
+          "interpretation": "ふだん食べる物に気が向かない",
+          "gloss": "食欲がない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/off the record",
+          "fingerprint": "b067b26e4e57503d260fc8c69f735017dbe02d9b59ecb051bfecf508c3c38fac",
+          "core": "c1",
+          "interpretation": "公に残す記録から外す",
+          "gloss": "非公表で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/off limits",
+          "fingerprint": "1eedde123612290b679084a94ec8c85d5390ebf9be0df0f21771080c26f9d582",
+          "core": "c1",
+          "interpretation": "許可された境界の外にある",
+          "gloss": "立入禁止の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/feel off",
+          "fingerprint": "e9655b5465ef07445387e01839e87296891ce62f7d7959ef94cc8ed85d543141",
+          "core": "c1",
+          "interpretation": "いつもの体調から少し外れる",
+          "gloss": "調子が悪い",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:137",
+      "headword": "next",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/next",
+        "https://www.merriam-webster.com/dictionary/next"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "すぐ隣に続く",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 niehsta",
+                "meaning": "近いという語の最上級"
+              }
+            ],
+            "meaning": "最も近い"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/adjective/1/1",
+          "fingerprint": "5b5e57dd7d33b0882cb29c4c26a9321d034bf692713c77b77ba892634a4efb15",
+          "core": "c1",
+          "interpretation": "位置が一つ横にある",
+          "gloss": "隣の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/adjective/2/1",
+          "fingerprint": "fee1a84c2aae495b44b42ab914fe2af9087866edc3167fc8e038a95c051e991c",
+          "core": "c1",
+          "interpretation": "隣の人を普通の誰かと見なす",
+          "gloss": "人並みに",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/preposition/—/1",
+          "fingerprint": "a4842dbd7866fa318300460a7de5491cedf79f5e71a24f8b17521b3a44be49af",
+          "core": "c1",
+          "interpretation": "人のすぐ横に位置する",
+          "gloss": "～の隣に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/1/1",
+          "fingerprint": "a482d469869d9e78503450d08d5d61d7962d15debbc7439da795568bef28f8e3",
+          "core": "c1",
+          "interpretation": "出来事の列で直後に",
+          "gloss": "次に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/2/1",
+          "fingerprint": "d361c12ea7e1d296bfaaf467b9add0760ef0e180a5843c77535d83260156ad39",
+          "core": "c1",
+          "interpretation": "会う機会のうち直後の回に",
+          "gloss": "次に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/noun/—/1",
+          "fingerprint": "80b13d637c69c346f6169b3910a9e66a1bc2b18e6d0ae0c94cbe98a42b68883a",
+          "core": "c1",
+          "interpretation": "一瞬のすぐ後の一瞬へ",
+          "gloss": "刻々と",
+          "status": "verified"
+        },
+        {
+          "key": "extra/next to",
+          "fingerprint": "7f34771f2e3648a2699b9f069416521a37d4fad8ddf98a383ada38212642bb04",
+          "core": "c1",
+          "interpretation": "間にほかの席を挟まない",
+          "gloss": "～の隣の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/next to nothing",
+          "fingerprint": "0df87b43ae01fb4c89b9f68c22c0b289883d1dc6705db926ec5ba32453b73db7",
+          "core": "c1",
+          "interpretation": "ゼロに限りなく近い",
+          "gloss": "ほとんど～ない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/next to impossible",
+          "fingerprint": "be7c588a3191908dadd56421622adc5ce96865933d3d8ffa78d20de01b20dd03",
+          "core": "c1",
+          "interpretation": "不可能と言える一歩手前",
+          "gloss": "ほぼ～だ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/next week",
+          "fingerprint": "c7f3e693f3c25b05f6f5788d3fe1206bfd69ec641eceda48454cbb2c3cf149f7",
+          "core": "c1",
+          "interpretation": "今の週のすぐ後に来る",
+          "gloss": "来週",
+          "status": "verified"
+        },
+        {
+          "key": "extra/the next week",
+          "fingerprint": "ea74dc6b23b8139a2face3b53ffc0df8468d606b898aa647a62ebef6e0430a94",
+          "core": "c1",
+          "interpretation": "話題の時点から続く一週間",
+          "gloss": "それに続く一週間",
+          "status": "verified"
+        },
+        {
+          "key": "extra/next time",
+          "fingerprint": "2ccc51ae40684f86d98ec445ef521d62fc19e4e50349aa34781355afd1eb757a",
+          "core": "c1",
+          "interpretation": "同じ機会がまた巡ってくる時",
+          "gloss": "次回",
+          "status": "verified"
+        },
+        {
+          "key": "extra/next door to",
+          "fingerprint": "267281cb83eb1aff3be0ac06819f002b158048c5f8f259e0727bd9e6958dc058",
+          "core": "c1",
+          "interpretation": "戸口一つ隣にある",
+          "gloss": "～の隣に",
+          "status": "verified"
+        },
+        {
+          "key": "extra/the next best thing",
+          "fingerprint": "1aa3bfcaf4f76fe6bff630279f8be6594424c1e1bc6fa6a449b15d0f3ecf2bb0",
+          "core": "c1",
+          "interpretation": "最善の案のすぐ下に並ぶ",
+          "gloss": "次善の",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be next in line",
+          "fingerprint": "7fbaa4d20c1d6702cf31c36f552d2657838fac985e216c8b8578045c367ac9f2",
+          "core": "c1",
+          "interpretation": "順番が最初に回ってくる",
+          "gloss": "次の人",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}
