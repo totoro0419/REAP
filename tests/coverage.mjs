@@ -27,3 +27,25 @@ for(const e of entries){
 assert.deepEqual(count,pack.stats);
 console.log(count);
 const expected=JSON.parse(await readFile('data/usage-links/summary.json'));assert.equal(links,expected.links);assert.equal(linked,expected.examples);console.log({links,linked});
+
+// Check the actual reader output, including occurrence selection and competing patterns.
+for (const [id,usage,marked,meaning] of [
+ ['basic:42','get going',['get going'],'出発'],
+ ['basic:400','up in the air',['up in the air'],'未定'],
+ ['basic:258','fall into place',['fell into place'],'つじつま'],
+ ['basic:417','pick up the pace',['pick up the pace'],'速度'],
+ ['basic:56','take off 急成長',['took off'],'急成長'],
+ ['basic:144','might as well ... as',['might as well talk','as try'],'同じ'],
+ ['main:629','lean on someone to do',['leaned on us to work'],'圧力'],
+ ['basic:76','find A doing',['found','asleep','sleeping'],'状態に気づく']
+]){
+ const data=await lesson(pack.index,entries.find(e=>e.id===id));
+ const x=data.examples.find(e=>e.usage===usage);
+ assert.equal(x.patterns.length,1,usage);
+ const [{info,ranges}]=x.patterns;
+ assert.deepEqual(ranges.map(([a,b])=>x.en.slice(a,b)),marked,usage);
+ assert(info.meaning.includes(meaning),usage);
+ if(usage==='find A doing')assert.match(info.explanation,/doing.*進行中/);
+}
+const matter=await lesson(pack.index,entries.find(e=>e.id==='main:243'));
+assert.equal(matter.examples.find(e=>e.usage==='no matter what').gloss,'何が〜しても');

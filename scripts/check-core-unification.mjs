@@ -19,16 +19,19 @@ for(const line of read('docs/core-unification-v1.md').split('\n')){
 const stats={targets:0,reviewed:0,changed:0,before:0,after:0,split:0};
 const temp=mkdtempSync(join(tmpdir(),'reap-core-'));
 try{
+  // Check the original unification transaction, before later usage edits.
+  // check-core above still validates the working tree.
+  const unified='4b36c6d904ed2475a48db6aaa2912dea6334e68f';
   // All other teaching data, including usage ranges, must be byte-identical.
-  git('diff','--exit-code','--quiet',base,'--','data',':(exclude)data/core');
+  git('diff','--exit-code','--quiet',base,unified,'--','data',':(exclude)data/core');
   assert.equal(git('ls-files','--others','--exclude-standard','data'),'');
-  git('diff','--exit-code','--quiet','--diff-filter=ACDRT',base,'--','data/core');
+  git('diff','--exit-code','--quiet','--diff-filter=ACDRT',base,unified,'--','data/core');
   const tar=join(temp,'old.tar');
   git('archive','-o',tar,base,'data/core');
   execFileSync('tar',['xf',tar,'-C',temp]);
   for(const path of git('ls-tree','-r','--name-only',base,'data/core').split('\n')){
     if(!path.endsWith('.json'))continue;
-    const old=JSON.parse(read(join(temp,path))),now=JSON.parse(read(path));
+    const old=JSON.parse(read(join(temp,path))),now=JSON.parse(git('show',unified+':'+path));
     for(const [i,w] of old.words.entries()){
       if(w.cores.length===1)continue;
       const a=now.words[i],r=rows.get(w.id);

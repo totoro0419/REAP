@@ -3,7 +3,7 @@ import {execFileSync} from 'node:child_process';
 import {mkdirSync,mkdtempSync,rmSync,readdirSync,readFileSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
-import {read,books,patterns,examples} from './usage-source.mjs';
+import {read,books,examples} from './usage-source.mjs';
 import './check-usage-links.mjs';
 
 const baseline='23aa954b536458a55167168231729df03b683096';
@@ -27,6 +27,7 @@ try{
  execFileSync('git',['archive','-o',archive,'c79b012430850d34b7736635e831191ba1f19740','data']);
  execFileSync('tar',['xf',archive,'-C',done]);
  const before=records(base),now=records(done);
+ const patterns=new Map(books.flatMap(b=>read(base+'/data/usage/'+b+'.json')).map(u=>[u.id,u]));
  const plan=new Set(),protectedKeys=new Set(),changes=new Map(),counts={};
  for(const g of read(base+'/data/usage-links/gaps.json')){
    const types=patterns.get(g.usageId).pattern.split(' / ');
