@@ -1,4 +1,4 @@
-import {catalog,lesson} from './catalog.js?v=5e9b327c66d1';
+import {catalog,lesson} from './catalog.js?v=37e46b521d96';
 const $=s=>document.querySelector(s);
 const list=$('#list'),article=$('article'),search=$('#search'),range=$('#range'),dialog=$('dialog');
 const wide=matchMedia('(min-width: 860px)');
@@ -203,7 +203,7 @@ $('#next').insertAdjacentHTML('beforeend',icon('right'));
 async function init(){
  try{
   const [all,pack]=await catalog();
-  if(pack.build!=='5e9b327c66d1')throw Error('version');
+  if(pack.build!=='37e46b521d96')throw Error('version');
   index=pack.index;
   for(const w of all)books[w.book].push(w);
   parse();window.onpopstate=parse;wide.onchange=parse;
