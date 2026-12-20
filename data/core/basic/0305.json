@@ -1,0 +1,842 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "basic:305",
+      "headword": "along",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/along",
+        "https://www.merriam-webster.com/dictionary/along"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "道筋をたどる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 and-",
+                "meaning": "向かい合って"
+              },
+              {
+                "form": "lang",
+                "meaning": "長い"
+              }
+            ],
+            "meaning": "長く延びている"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "歩調を合わせる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 and-",
+                "meaning": "向かい合って"
+              },
+              {
+                "form": "lang",
+                "meaning": "長い"
+              }
+            ],
+            "meaning": "長く延びている"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/preposition/1/1",
+          "fingerprint": "e8431fcd40c3111b18f8b0f3c63279acb5705af7180d44527a6f3c724a9c06fb",
+          "core": "c1",
+          "interpretation": "縁の形をなぞって進む",
+          "gloss": "〜沿いに",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/1.also/1",
+          "fingerprint": "c141958950085082ca779601150db3a1c28b595c1867e58165a47b660d4f0f00",
+          "core": "c1",
+          "interpretation": "道筋の上に点在する",
+          "gloss": "〜の途中に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/2/1",
+          "fingerprint": "aef419d3a6466b021e2b34a3c68e7eadb626cc501db1b6e7a037eb74ab2f8553",
+          "core": "c1",
+          "interpretation": "時間の流れを道に見立てる",
+          "gloss": "いつの間にか",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/preposition/3/1",
+          "fingerprint": "0c4ddc4ecb06b4734748bd3fbf651e3a1722abccd5f4fd6a29efacb67304ef7e",
+          "core": "c1",
+          "interpretation": "前例を進む方向の手本にする",
+          "gloss": "〜に沿った",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/1/1",
+          "fingerprint": "b621b7bd6119eb6b1533741778ffcb0ed4f58d3e1d840bd8edfa57201b224824",
+          "core": "c1",
+          "interpretation": "列が先へ進んでいく",
+          "gloss": "前へ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/2/1",
+          "fingerprint": "b0859a0a08cbfb3a71cd6aa6dd6b03523326acff4deafe09d84b3d4868415b78",
+          "core": "c1",
+          "interpretation": "順に次の人へ届ける",
+          "gloss": "伝える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/3a/1",
+          "fingerprint": "abd6dccf89cdbf4d98eefa017803b21ef561369c68f3d49166b9420efd216889",
+          "core": "c2",
+          "interpretation": "同じ道を連れ立って行く",
+          "gloss": "一緒に",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/3b/1",
+          "fingerprint": "a91b6a45ce7453c6b3b8d187befcb2e10cdb6c721b4c7fbb612488c40bb158d8",
+          "core": "c2",
+          "interpretation": "同じ目的に向かい力を合わせる",
+          "gloss": "協力して",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/4a/1",
+          "fingerprint": "1b960d662aaf50b2ea0437aa625d48fc909a3508b8e171fae35f024cab4dd3a4",
+          "core": "c1",
+          "interpretation": "時間の流れの大体の位置を示す",
+          "gloss": "〜ごろ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/4b/1",
+          "fingerprint": "3e0ea4abae6d4b4c02ccd7d1ff68aea7a95dafbba7a1f8586455c060318c77dc",
+          "core": "c1",
+          "interpretation": "進み具合を道のりで捉える",
+          "gloss": "どこまで進んで",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/5/1",
+          "fingerprint": "206be7e6251268055585c8c4b0431417e39a4578cceca5ea1378d1a4e3186975",
+          "core": "c2",
+          "interpretation": "主な物について一緒に来る",
+          "gloss": "付いてくる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/6/1",
+          "fingerprint": "67a40650488383815f2cc244757bf56537fe6dbf135ccde79e80d61db0c1fa74",
+          "core": "c2",
+          "interpretation": "移動する自分と一緒に運ぶ",
+          "gloss": "持っていく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/adverb/7/1",
+          "fingerprint": "dab881931a7abb884b40800e195f37f84c798ae17ff308cb5dd9996578bc282d",
+          "core": "c1",
+          "interpretation": "道を進んでこちらに来る",
+          "gloss": "やって来る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/get along with",
+          "fingerprint": "b79948219ccd530fb3dfc045f042f443169174667a4ee13970b3ffaccfc2d327",
+          "core": "c2",
+          "interpretation": "相手と調子を合わせて暮らす",
+          "gloss": "うまくやる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/come along（進捗）",
+          "fingerprint": "85f9b66a8aa1a870916e794de064dc88ed75f5e67a2f310844992c43e70070c1",
+          "core": "c1",
+          "interpretation": "完成に向かって進む",
+          "gloss": "順調に育つ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/go along with",
+          "fingerprint": "92647433a009e9fc66256b1e574a08e8a9e762f5ef615689d8bafb273f8ede7c",
+          "core": "c2",
+          "interpretation": "相手の考えに合わせて行動する",
+          "gloss": "従う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/all along",
+          "fingerprint": "e77e53e7c59f4872d1063e9e14015863aa7023bb6b9f88dcec178af6fa59e638",
+          "core": "c1",
+          "interpretation": "道のり全体を時間に重ねる",
+          "gloss": "初めからずっと",
+          "status": "verified"
+        },
+        {
+          "key": "extra/sing along to",
+          "fingerprint": "90a69fa067a897a55f5bddf79ce70425919e81c885583c2a2dfedba1c387a0a0",
+          "core": "c2",
+          "interpretation": "流れる音に声を合わせる",
+          "gloss": "合わせて歌う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/play along",
+          "fingerprint": "2318d2397f696637287112edf50a3518cdee16898890414faac59fbee5e00d4e",
+          "core": "c2",
+          "interpretation": "事情を知りつつ調子を合わせる",
+          "gloss": "話に乗る",
+          "status": "verified"
+        },
+        {
+          "key": "extra/along with（主語への付加）",
+          "fingerprint": "76327495610dc1c9dfae6bb6ea8cec60f74941073dbf43d5d9bd629287c4130a",
+          "core": "c2",
+          "interpretation": "主となる人に同行者を添える",
+          "gloss": "〜とともに",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:306",
+      "headword": "type",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/type",
+        "https://www.merriam-webster.com/dictionary/type"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "形を決める型",
+          "origin": {
+            "parts": [
+              {
+                "form": "ギリシャ語 typos",
+                "meaning": "打って残る跡"
+              }
+            ],
+            "meaning": "打って残る跡"
+          },
+          "bridge": "同じ型からは共通の特徴が生まれる。"
+        },
+        {
+          "id": "c2",
+          "image": "印刷する文字",
+          "origin": {
+            "parts": [
+              {
+                "form": "ギリシャ語 typos",
+                "meaning": "打って残る跡"
+              }
+            ],
+            "meaning": "打って残る跡"
+          },
+          "bridge": "押せば同じ文字を写せる型。"
+        },
+        {
+          "id": "c3",
+          "image": "鍵盤で文字を打つ",
+          "origin": {
+            "parts": [
+              {
+                "form": "ギリシャ語 typos",
+                "meaning": "打って残る跡"
+              }
+            ],
+            "meaning": "打って残る跡"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "e17003b4f2775b886d8fdb737b59cd6bb520809c7c7614eacb9dace7d42179b6",
+          "core": "c1",
+          "interpretation": "共通の特徴で分けたまとまり",
+          "gloss": "種類",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "5fd84a9fe1d6c5111d0b13ea49545e592fdd4d21e7ea5ff00d5cafd07efdbdaf",
+          "core": "c1",
+          "interpretation": "特徴を共有する音楽の一群",
+          "gloss": "ジャンル",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c(1)/1",
+          "fingerprint": "0bcbacae9b50ccffb20a262027f7cef9602c0de795480199900214a13d9da6f5",
+          "core": "c1",
+          "interpretation": "行動に表れる人の傾向",
+          "gloss": "タイプ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c(2)/1",
+          "fingerprint": "b63fa6794bd7c96ae3d38e744f1318484ecfb54a7bef4c65defe2457c19314f9",
+          "core": "c1",
+          "interpretation": "好みに合う人の特徴",
+          "gloss": "好みのタイプ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1d/1",
+          "fingerprint": "628b5ca8e153a4e73979924de7cdf3289cb7c58f76f397bb3849ffbdb185d300",
+          "core": "c1",
+          "interpretation": "品種らしさを形作る特徴",
+          "gloss": "品種の特徴",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1e(2)/1",
+          "fingerprint": "d4d573fef2f901b0ca4f240f986b5ad9e3f45701c8d90997a904df7ef248b11e",
+          "core": "c1",
+          "interpretation": "繰り返されても同じ語として数える",
+          "gloss": "異なり語",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "2c0cbd753641a82412ef58ba56c1f8ee01a3b533d0116196474a24f3ba0fcd4b",
+          "core": "c2",
+          "interpretation": "印刷面に並ぶ文字",
+          "gloss": "印字",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b(1)/1",
+          "fingerprint": "d263ddd54c5dd62f1172d6ffc35f4921ec11d8114a41f6b0bbb3f2f063c7cabe",
+          "core": "c2",
+          "interpretation": "文字を紙に写す金属の型",
+          "gloss": "金属活字",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b(2)/1",
+          "fingerprint": "d2f3ed1da387438822cb989dded314a099e03725bdf3a9c87d5614f8147f51e9",
+          "core": "c2",
+          "interpretation": "何度も使える木製の文字型",
+          "gloss": "木活字",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b(3)/1",
+          "fingerprint": "aa9b343f1ce1b2b05bb8b9a5481e37db06ccaf119ae7147313bde2db9e2d2d7d",
+          "core": "c2",
+          "interpretation": "印刷する文字を順に並べる",
+          "gloss": "活字を組む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2c/1",
+          "fingerprint": "44ec4cfaac68a2fe0cf0d67832277513001964744a36f03f2de3da6e80011a09",
+          "core": "c2",
+          "interpretation": "文字の形を統一する様式",
+          "gloss": "書体",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2d/1",
+          "fingerprint": "4d1463ef612d2f9b919407749f852c73fbdf05a6eca48ca184fbd4c769c4e9b0",
+          "core": "c2",
+          "interpretation": "印刷用に組まれた文字の列",
+          "gloss": "組み文字",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "ad5907ddd6ff2b9d34485c0d2af2a54f721821ff3ae1520ee916d0e78bde17dd",
+          "core": "c1",
+          "interpretation": "抽象的な力に目に見える形を与える",
+          "gloss": "象徴",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4b/1",
+          "fingerprint": "db1cd135ca42afbcc974130761202bf017bcca3dda49fec89184fd0ef865fca5",
+          "core": "c1",
+          "interpretation": "特徴がそろった代表的な人",
+          "gloss": "典型",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4c.also/1",
+          "fingerprint": "f7d7af68d54e67f9d32cd812ed473ac7395ec72682a2037461bc7b362c182183",
+          "core": "c1",
+          "interpretation": "種名を定める基準となる個体",
+          "gloss": "模式標本",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/—/1",
+          "fingerprint": "22db78d95a2dd0918983f410caa4d1c152fc3697f55f95587431b5f2d95e9cef",
+          "core": "c3",
+          "interpretation": "キー操作で文字を作る",
+          "gloss": "タイプする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1/1",
+          "fingerprint": "afe0d53befef5000c68b1c996eb7f0212dcd7b8da29d2c14c77c77693ec842e0",
+          "core": "c3",
+          "interpretation": "文章を一字ずつ端末に入れる",
+          "gloss": "打ち込む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1.also/1",
+          "fingerprint": "1c506e54d7df2b0b1ef3b9358950ca39ccdba02ec8a9a8965abbf59a416a6d8a",
+          "core": "c3",
+          "interpretation": "入力欄に文字を入れる",
+          "gloss": "入力する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2a/1",
+          "fingerprint": "8c8b955404a71d4862c3598bd6b563baf8f9fe6ca9e2c195c736af45ec8cbc3a",
+          "core": "c1",
+          "interpretation": "特徴を調べて型を判定する",
+          "gloss": "型を判定する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/2b/1",
+          "fingerprint": "b3b53c834b644681dd6b475ed6a1e7c82c3cee3e24e481b36496de6ff9dfc817",
+          "core": "c1",
+          "interpretation": "一つの役柄の枠に当てはめる",
+          "gloss": "役柄を固定する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3a/1",
+          "fingerprint": "1f50d313a60e573f77d5f91c4d3dd441cdc796723dd48123c850ffbb9bd0451a",
+          "core": "c3",
+          "interpretation": "手書きから打った文書に移す",
+          "gloss": "清書する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/3b/1",
+          "fingerprint": "d8e27ae9f913e665b53a8b2c6a41d4905ae75c6ff57344960c96f948da5b89b8",
+          "core": "c1",
+          "interpretation": "抽象的な性質を動物の姿で示す",
+          "gloss": "象徴する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/type in",
+          "fingerprint": "b1cb87e69a65a708b855194cd170c2bd3bdd0c548a8ba165e89177a4ef0db146",
+          "core": "c3",
+          "interpretation": "文字を機器の中へ入れる",
+          "gloss": "入力する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/type up",
+          "fingerprint": "2beb0fb0a8a5962e0a997158db540334ada89b7e6ed675931f22afc6b0690960",
+          "core": "c3",
+          "interpretation": "メモを打って文書に仕上げる",
+          "gloss": "打ち直す",
+          "status": "verified"
+        },
+        {
+          "key": "extra/be the type to",
+          "fingerprint": "7c3d20ef2d89f8d0b1ee2310c38e685e6f3fba317d3941184acda735a100e2b0",
+          "core": "c1",
+          "interpretation": "行動しがちな人物像を示す",
+          "gloss": "〜する人",
+          "status": "verified"
+        },
+        {
+          "key": "extra/blood type",
+          "fingerprint": "8bdb47578d7e786d18d6b47b779d62bc81acd93804239eaedf15faf621446c6e",
+          "core": "c1",
+          "interpretation": "血液を特徴別に分けた区分",
+          "gloss": "血液型",
+          "status": "verified"
+        },
+        {
+          "key": "extra/against type",
+          "fingerprint": "5f9562ac559f2efe2468cd102f2505d72baa9ade3f430a1ac5c05a46f619c268",
+          "core": "c1",
+          "interpretation": "いつもの役柄の枠を外れる",
+          "gloss": "柄にない役を演じる",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "basic:307",
+      "headword": "eye",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/eye",
+        "https://www.merriam-webster.com/dictionary/eye"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "見る器官",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 ēage",
+                "meaning": "目・穴"
+              }
+            ],
+            "meaning": "目・穴"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "注意を向ける",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 ēage",
+                "meaning": "目・穴"
+              }
+            ],
+            "meaning": "目・穴"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c3",
+          "image": "目に似た穴や印",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 ēage",
+                "meaning": "目・穴"
+              }
+            ],
+            "meaning": "目・穴"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c4",
+          "image": "中心の一点",
+          "origin": {
+            "parts": [
+              {
+                "form": "古英語 ēage",
+                "meaning": "目・穴"
+              }
+            ],
+            "meaning": "目・穴"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1a/1",
+          "fingerprint": "241c4c0c6ee9493134e884c6176fd8271762d7427f3789f0df10eecdac2d8b47",
+          "core": "c1",
+          "interpretation": "光を受け取る器官",
+          "gloss": "目",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1a.especially/1",
+          "fingerprint": "23e3ca03bedce24de69c3adc0f5d3440d73ee3ab9b466b8e903f5e7babf627ef",
+          "core": "c1",
+          "interpretation": "視覚情報を脳に送る器官",
+          "gloss": "目",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1b/1",
+          "fingerprint": "dd229535bc2270421a8ecaf9aaec6f24cfcea0c82704fbf566289ad710de0730",
+          "core": "c1",
+          "interpretation": "視覚器官とその周り",
+          "gloss": "目元",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c(1)/1",
+          "fingerprint": "7037955ec8e95b4043df0ea3f39146bd45193be869c424dc439458b3dfa4ea35",
+          "core": "c1",
+          "interpretation": "道具を介さず見る力",
+          "gloss": "肉眼",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c(2)/1",
+          "fingerprint": "c48cb218689daab032d1aca2eda7fbff2a903031dd9f504a3e84d75302b605b9",
+          "core": "c2",
+          "interpretation": "細部に気づく観察力",
+          "gloss": "目利き",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1c(3)/1",
+          "fingerprint": "b9c6af50c2d4551f7bc2673c80c1898acb9c34149ffa2dcc73ebe0dbe9ab61ff",
+          "core": "c2",
+          "interpretation": "打つべき球を見分ける力",
+          "gloss": "選球眼",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1d/1",
+          "fingerprint": "cfbdf76ca7636523bbdde3de032c455a238a9756b056c1f37a2cbae842d535d2",
+          "core": "c2",
+          "interpretation": "一瞬だけ視線を向ける",
+          "gloss": "ちらりと見る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1e(1)/1",
+          "fingerprint": "861b1fca5afaca538faaac8570f73a673b018f59be8fb4cf44754bde6ae1718a",
+          "core": "c2",
+          "interpretation": "目を離さず安全を確かめる",
+          "gloss": "見ておく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1e(2)/1",
+          "fingerprint": "a0f2378ee7d92ecd19ab791b7ea78c23c76dcd2c84a3de0e37e3be517235232c",
+          "core": "c2",
+          "interpretation": "自然に視線を引きつける",
+          "gloss": "目に留まる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1e(3)/1",
+          "fingerprint": "509b208f7420d605f5affceb523e88146b5c61591381162dd3d42d35652c5485",
+          "core": "c2",
+          "interpretation": "注意深く見守る人の視線",
+          "gloss": "監督",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/1f/1",
+          "fingerprint": "de6b53f9a59bcdb7231f2a44445ff07f54bca31f864ebd925f9a0b9e9d8a7640",
+          "core": "c2",
+          "interpretation": "自分の目を通した評価",
+          "gloss": "私から見ると",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2a/1",
+          "fingerprint": "b4fbc336adbacc786e314abd430d2078bccba15837f2581551eb46a506b944db",
+          "core": "c3",
+          "interpretation": "細い物を通す小さな穴",
+          "gloss": "針穴",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2b/1",
+          "fingerprint": "fd4b7e8a42ec76c1585049de8a400fd728e77061f5b52ab1e29481b64aa3cd6c",
+          "core": "c3",
+          "interpretation": "目のように丸く目立つ模様",
+          "gloss": "目玉模様",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2c/1",
+          "fingerprint": "8c15577207ae9952fd74bcf25ed0cfe30dc11def52b9117f7e6c607b475107be",
+          "core": "c3",
+          "interpretation": "先端に作った閉じた輪",
+          "gloss": "輪",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2c.especially/1",
+          "fingerprint": "409e06482575a6414af736d6fc86869d0af9acb810b1c7d9ded33bd24c4fa788",
+          "core": "c3",
+          "interpretation": "留め金を引っかける輪",
+          "gloss": "受け金",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2d/1",
+          "fingerprint": "a630ebe9746b61dec62dc4fdffb3b0344228ed6e0606da185ed3983aa479557e",
+          "core": "c3",
+          "interpretation": "表面のくぼみから伸びる部分",
+          "gloss": "芽",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2e/1",
+          "fingerprint": "9cfe3e3369b1aaf9730021392d5b0e5fa38dd186968bd0cb445c5b46367cb34f",
+          "core": "c4",
+          "interpretation": "渦の真ん中の風が弱い部分",
+          "gloss": "台風の目",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2f/1",
+          "fingerprint": "4b210a1977abe038b71719501d052a964e0916347c0195f34f15b690d51a7799",
+          "core": "c4",
+          "interpretation": "花の中心で色の異なる所",
+          "gloss": "花心",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2h/1",
+          "fingerprint": "3ed063167f3f63ff050fd98409dff6b88d137e6a28ffac317c2f04e474c1b703",
+          "core": "c1",
+          "interpretation": "光で人の接近を捉える装置",
+          "gloss": "光センサー",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "b38d0286d5420540249834081ebf149bc7e30ddbbf5b5920d5145d0c29b0a8c1",
+          "core": "c4",
+          "interpretation": "争いの中心にある問題",
+          "gloss": "核心",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/4/1",
+          "fingerprint": "3c8ce77951cdbd32f431e48f7b3c8e57175fdb80aa982c4ce4d46300f5f3f5e7",
+          "core": "c4",
+          "interpretation": "風が正面から来る向き",
+          "gloss": "風上",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1a(1)/1",
+          "fingerprint": "39bb3acafe5b7b7f01965942d08496edd3be939bd6f53c26de3792dbdee7a3a9",
+          "core": "c2",
+          "interpretation": "対象にじっと視線を置く",
+          "gloss": "見つめる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1a(2)/1",
+          "fingerprint": "ca8a0b2babdedb03d32f621682ac422644541e41ce6f4ff91869a4b9f296cd38",
+          "core": "c2",
+          "interpretation": "候補に目を向け実現を考える",
+          "gloss": "検討する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vt/1b/1",
+          "fingerprint": "8edc60e7096000c89bb265c2b01d2fbe7c2e9dadca572bf372a67a83c3ecc039",
+          "core": "c2",
+          "interpretation": "変化を見逃さず追う",
+          "gloss": "注視する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/see eye to eye",
+          "fingerprint": "9ed73b45305e493103c02fbd8dd525a6143ae52bc6dc44012f686aca7294ab7a",
+          "core": "c2",
+          "interpretation": "物事を見る視点が一致する",
+          "gloss": "意見が合う",
+          "status": "verified"
+        },
+        {
+          "key": "extra/turn a blind eye to",
+          "fingerprint": "e96f1f9b7fd5ea4e5a0d52a48213dcb1a497bb7685b6624dc07de516c9d72cb2",
+          "core": "c2",
+          "interpretation": "見えてもあえて注意を向けない",
+          "gloss": "見て見ぬふりをする",
+          "status": "verified"
+        },
+        {
+          "key": "extra/keep an eye out for",
+          "fingerprint": "6c21ee97fa3c048b1cc0b6ee78c5a5d82723f4123d2640d1554be53ac3dbc8af",
+          "core": "c2",
+          "interpretation": "見つけられるよう注意を保つ",
+          "gloss": "目を光らせる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/have one's eye on",
+          "fingerprint": "22d9ee124d72a2f596279ee7b1b28e5f2303d08e2d8efca48fe48d4c4e1933e1",
+          "core": "c2",
+          "interpretation": "欲しい物に前から注目する",
+          "gloss": "目をつけている",
+          "status": "verified"
+        },
+        {
+          "key": "extra/with an eye to doing",
+          "fingerprint": "3dba433bce33810f4fcf43913071b0792b6c5608bed332e79faaca827820e10b",
+          "core": "c2",
+          "interpretation": "先の目標に視線を向ける",
+          "gloss": "〜を目指して",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in the blink of an eye",
+          "fingerprint": "679cb7b69bbee0d00ee92abc15a8eb5994488ff8c581f709a3ae815cf8b9227b",
+          "core": "c1",
+          "interpretation": "まばたき一回ほどの短さ",
+          "gloss": "一瞬で",
+          "status": "verified"
+        },
+        {
+          "key": "extra/make eye contact",
+          "fingerprint": "e875dfe651389adbb096dec131ba5e47720bfb7d491cdb8a628ca54a6d609911",
+          "core": "c1",
+          "interpretation": "互いの視線を合わせる",
+          "gloss": "目を合わせる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/in the public eye",
+          "fingerprint": "824f6b7df67bf9e956e0b585bc64878d2416d8839cab55642b5c6130e71e8413",
+          "core": "c2",
+          "interpretation": "世間の関心が向けられる所",
+          "gloss": "人目にさらされて",
+          "status": "verified"
+        },
+        {
+          "key": "extra/can't take one's eyes off",
+          "fingerprint": "702643f6088d4fe0b688568334f902ad33b75d1e6dec4a3d5e29f12af5575054",
+          "core": "c2",
+          "interpretation": "強く引かれて視線が離れない",
+          "gloss": "目を離せない",
+          "status": "verified"
+        },
+        {
+          "key": "extra/open one's eyes to",
+          "fingerprint": "255b19223e46bf29eb419ef8df7474f5f32666a491e98177dafdbc13f4d2402f",
+          "core": "c2",
+          "interpretation": "見えていなかった事実に気づく",
+          "gloss": "目を開かせる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/more than meets the eye",
+          "fingerprint": "133e219e8eb65980bb788880a1f3a0cb24b21f5272e3982836cc8f537fcb414f",
+          "core": "c1",
+          "interpretation": "表面からすぐ分かる範囲",
+          "gloss": "見た目",
+          "status": "verified"
+        },
+        {
+          "key": "extra/before one's very eyes",
+          "fingerprint": "e4721a5d89372f91cec437515f5a4492963ab978054e2366152bc49c2b89b961",
+          "core": "c1",
+          "interpretation": "自分の目で直接確かめる位置",
+          "gloss": "目の前で",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}
