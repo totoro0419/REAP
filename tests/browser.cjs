@@ -13,7 +13,7 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict');
  await click('#jumpIndex');assert.equal(await p.locator('.meta,.sources,#sheet small,article a').count(),0);await click('[data-link=ex5]');assert(await p.locator('article').evaluate(e=>e.scrollTop)>0);
  await click('#next');await wait('.meaning');assert.equal(await p.textContent('h1'),'oppose');
  await click('#back');await p.fill('#search','0004');await click('[data-n="4"]');await wait('.meaning');await photo('tip');
- await click('#jump');await p.fill('form input','41');await click('form button');await wait('.draft');
+ await click('#jump');await p.fill('form input','41');await click('form button');await p.waitForFunction(()=>document.querySelector('h1')?.textContent==='manage');assert.equal(await p.locator('.draft').count(),0);assert(!(await p.textContent('article')).includes('The boat manages'));
  await click('#back');assert.equal(await p.inputValue('#search'),'0004');await p.fill('#search','');
  await p.locator('#list').evaluate(e=>e.scrollTop=6000);await click('[data-n="115"]');await wait('.example');
  await click('#next');await wait('.example');await click('#back');assert.equal(await p.locator('#list').evaluate(e=>e.scrollTop),6000);

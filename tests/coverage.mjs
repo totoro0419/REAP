@@ -15,8 +15,8 @@ for(const e of entries){
  count.cores+=data.cores.length;
  for(const x of data.examples){
   assert(x.en&&x.ja);count.examples++;
-  if(x.exampleStatus==='draft')count.drafts++;
-  if(!x.gloss)assert(x.status==='pending'&&x.reason&&x.exampleStatus==='draft');
+  assert.notEqual(x.exampleStatus,'draft');
+  assert(x.gloss);
   if(x.gloss){assert(x.interpretation&&data.cores.some(c=>c.id===x.core));count.interpreted++}
  }
 }

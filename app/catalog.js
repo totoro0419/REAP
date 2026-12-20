@@ -20,7 +20,7 @@ export async function lesson(index,{book,id,number:n}){
  const [w,d]=await Promise.all([word(index[book],id,n),word(index.core[book],id,n)]);
  if(d.headword!==w.headword||!d.cores.length)throw Error(id);
  const refs=new Map(d?.examples.map(e=>[e.key,e]));
- const examples=[...w.senses,...w.extra].filter(e=>e.en).map(e=>{
+ const examples=[...w.senses,...w.extra].filter(e=>e.en&&e.exampleStatus!=='draft').map(e=>{
   const key=e.usage?'extra/'+e.usage:'mw/'+[e.entry,e.pos,e.sense,e.definitionIndex??1].join('/');
   if(d&&!refs.has(key))throw Error(id+' '+key);
   return {...e,...refs.get(key)};

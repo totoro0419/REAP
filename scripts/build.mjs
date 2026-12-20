@@ -8,6 +8,7 @@ const files=p=>fs.readdirSync(p).filter(f=>/^\d+\.json$/.test(f)).sort().map(f=>
 run('scripts/check-examples.mjs',...files('data/examples/main'),...files('data/examples/basic'),'--complete');
 run('scripts/check-core.mjs');
 const index={},catalog=[],stats={words:0,examples:0,drafts:0,cores:0,interpreted:0};
+const hidden=new Set();
 for(const book of ['basic','main']){
  const names=read(book==='basic'?'data/basic_wordlist.txt':'data/wordlist.txt').trim().split(/\r?\n/).map(s=>s.split('\t').at(-1));
  index[book]=[];
@@ -19,7 +20,11 @@ for(const book of ['basic','main']){
    assert.equal(w.id,book+':'+w.number);
    catalog.push({id:w.id,book,number:w.number,headword:w.headword});
    stats.words++;
-   for(const e of [...w.senses,...w.extra])if(e.en){stats.examples++;if(e.exampleStatus==='draft')stats.drafts++}
+   for(const e of [...w.senses,...w.extra])if(e.en){
+    if(e.exampleStatus!=='draft'){stats.examples++;continue}
+    const key=e.usage?'extra/'+e.usage:'mw/'+[e.entry,e.pos,e.sense,e.definitionIndex??1].join('/');
+    hidden.add(w.id+'/'+key);
+   }
   }
  }
  assert.deepEqual(catalog.filter(x=>x.book===book).map(x=>x.number),names.map((_,i)=>i+1));
@@ -27,7 +32,7 @@ for(const book of ['basic','main']){
 index.core={};
 for(const book of ['main','basic'])index.core[book]=files('data/core/'+book).map(path=>{
  const {words}=JSON.parse(read(path));
- for(const w of words){stats.cores+=w.cores.length;stats.interpreted+=w.examples.filter(e=>e.gloss).length}
+ for(const w of words){stats.cores+=w.cores.length;stats.interpreted+=w.examples.filter(e=>e.gloss&&!hidden.has(w.id+'/'+e.key)).length}
  return [+words[0].id.split(':')[1],path.slice(5)];
 });
 const source=execFileSync('git',['rev-parse','HEAD:data'],{encoding:'utf8'}).trim();
