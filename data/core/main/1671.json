@@ -1,0 +1,762 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "main:1671",
+      "headword": "vanish",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/vanish",
+        "https://www.merriam-webster.com/dictionary/vanish"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "跡が見えなくなる",
+          "origin": {
+            "parts": [
+              {
+                "form": "古仏語 esvanir",
+                "meaning": "消える、消す"
+              }
+            ],
+            "meaning": "消え去る"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vi/1a/1",
+          "fingerprint": "eb5a6b915a92f64650b110a46592dee851e160a2b1240f0270d69f12d398a6c7",
+          "core": "c1",
+          "interpretation": "視界にあった姿が見えなくなる",
+          "gloss": "姿を消す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1b/1",
+          "fingerprint": "fe019ded977210a8e14c5535033b36cb2aac08b2fcff256a97d4a175d8f310bc",
+          "core": "c1",
+          "interpretation": "受け継がれず存在自体がなくなる",
+          "gloss": "途絶える",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "199fb231c852f5e3846d4d2d2c0c370cdd7d328f6752a35af856644b2058d175",
+          "core": "c1",
+          "interpretation": "量として何も残らなくなる",
+          "gloss": "ゼロになる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/—/1",
+          "fingerprint": "931e7f125604328079d20abb625d46606f9ee76c40abb1c9159b316b1b756e30",
+          "core": "c1",
+          "interpretation": "見えていたものを見えなくする",
+          "gloss": "消してみせる",
+          "status": "verified"
+        },
+        {
+          "key": "extra/vanish into thin air",
+          "fingerprint": "099c899c8669009a89e80111c6a7953226e15939b658bac6a42d470d722d1add",
+          "core": "c1",
+          "interpretation": "あったはずの物が見当たらなくなる",
+          "gloss": "なくなる",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1672",
+      "headword": "snap",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/snap",
+        "https://www.merriam-webster.com/dictionary/snap"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "パッと鋭く動く",
+          "origin": {
+            "parts": [
+              {
+                "form": "オランダ語 snappen",
+                "meaning": "ぱくっとかむ（同系の語）"
+              }
+            ],
+            "meaning": "急にかみつく"
+          },
+          "bridge": ""
+        },
+        {
+          "id": "c2",
+          "image": "ぱちんと弾ける",
+          "origin": {
+            "parts": [
+              {
+                "form": "英語 snap",
+                "meaning": "急にかむ、パチッと鳴る"
+              }
+            ],
+            "meaning": "鋭い音を立てる"
+          },
+          "bridge": "一瞬の動きに伴う音や、張り詰めたものが切れる瞬間に注目。"
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vi/1a/1",
+          "fingerprint": "8d14f0a304cbf3e5b5623f38dccf806e55a4cace32100b696c7e0a1af140027c",
+          "core": "c1",
+          "interpretation": "口を急に閉じて捕らえようとする",
+          "gloss": "かみつこうとする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1b/1",
+          "fingerprint": "5e2592b762f51dd64fe7a9de27169f6ee9f1b12eba3ab534ff6e2c744b615477",
+          "core": "c1",
+          "interpretation": "好機を逃すまいとすぐに動く",
+          "gloss": "飛びつく",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "401dad0a707de502ef8502eb9fa443422e7b99511d05437fb237fa6a66e94e63",
+          "core": "c1",
+          "interpretation": "かみつくような口調で答える",
+          "gloss": "きつく言う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3a/1",
+          "fingerprint": "9b4db9982a03ab507d02d59abe272dc4a8c9ef80e8813d28ef18ea103e66ae77",
+          "core": "c2",
+          "interpretation": "張力に耐えきれず一気に切れる",
+          "gloss": "ぷつんと切れる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3b/1",
+          "fingerprint": "4112ddafbab7c2853ef2da916db4920375192a3a02e1ed7346e3c9d4935d313d",
+          "core": "c2",
+          "interpretation": "張り詰めていた我慢の糸が切れる",
+          "gloss": "かっとなる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/4a/1",
+          "fingerprint": "7d20b466a39f6b3c1e77564984f78924d70e3bb937bb702a7cf8eacac96f307e",
+          "core": "c2",
+          "interpretation": "熱で弾ける短い音が続く",
+          "gloss": "ぱちぱち鳴る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/4b/1",
+          "fingerprint": "729ad54aa45dfef0ae1b492f1c6acf4a7caab095fbe8f876327f2e9c0f2930fb",
+          "core": "c2",
+          "interpretation": "指を弾いて鋭い音を出す",
+          "gloss": "指を鳴らす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/5/1",
+          "fingerprint": "c33ba744f69139d031fcd2a8cd55a72e17bc84fba1af11b2fa3b753417a04105",
+          "core": "c2",
+          "interpretation": "勢いよく閉じて音がする",
+          "gloss": "パチンと閉まる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/6a/1",
+          "fingerprint": "f4c9cbc114302ba5670045f13e666060b93e7975f026b8f21294e31d099506de",
+          "core": "c1",
+          "interpretation": "反射的に向きを変える",
+          "gloss": "さっと振り向く",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/6b/1",
+          "fingerprint": "caac491f1db9cba58b30e120d3aac29f21166c7b23919a4b5a9a0c91027f577d",
+          "core": "c1",
+          "interpretation": "意識が急に元の状態へ戻る",
+          "gloss": "はっと我に返る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/7/1",
+          "fingerprint": "44c036baf541705b4ab35eb75ce56b90239bcf6e52f4c9cba93f1eb8eaeb56e5",
+          "core": "c1",
+          "interpretation": "視線が一瞬鋭さを帯びる",
+          "gloss": "ぎらりと光る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "df8ea2b1043933e9d1b137583c32d7715b900d5bd01cc8322e86f1a71ecd4a58",
+          "core": "c1",
+          "interpretation": "口をすばやく閉じて獲物を取る",
+          "gloss": "ぱくりと捕らえる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "94350627aea71b08876e98b93dafef02adfa4ddba62243456861672b9b13b173",
+          "core": "c1",
+          "interpretation": "人より先に残らず手に入れる",
+          "gloss": "先を争って買う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3a/1",
+          "fingerprint": "e26e3728b7b9692ab312de60ad9e8df8a721a1f218ac66415ea0c9e47b51b728",
+          "core": "c1",
+          "interpretation": "反発を鋭いひと言で返す",
+          "gloss": "言い返す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3b/1",
+          "fingerprint": "d1674bc2361c7e284577d424dcacbe3fd4b2e7b7cb44b4395816ec70530fed2a",
+          "core": "c1",
+          "interpretation": "短く強い調子で言葉を放つ",
+          "gloss": "鋭く命じる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4/1",
+          "fingerprint": "7e0971c461fe309557cb2dfdea676271ffa8bbcae468e1426042f41d32500abe",
+          "core": "c2",
+          "interpretation": "力を加えて一気に割る",
+          "gloss": "パキッと折る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5a/1",
+          "fingerprint": "dfb86e9da16cd7b16706a7779068fccfbb2a2eb511788a0303a5979b4a196f7a",
+          "core": "c2",
+          "interpretation": "勢いよく当たって音を出す",
+          "gloss": "パシッと鳴る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5b/1",
+          "fingerprint": "ceb2244d91fe30c82cbacd9de67d0868186c9eb157d919f9471e703548256187",
+          "core": "c2",
+          "interpretation": "指先を勢いよく弾く",
+          "gloss": "鳴らす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/5c/1",
+          "fingerprint": "c03c4136fa5e7df435c80967b082fd34a22e15ea5f2c1a6523854bd803a712b5",
+          "core": "c2",
+          "interpretation": "留め具が音を立ててかみ合う",
+          "gloss": "はめ込む",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6a/1",
+          "fingerprint": "6fffef1635a67b251901f21910471dfc1287a827902c306708569872972d89dd",
+          "core": "c1",
+          "interpretation": "短い動作で勢いをつけて送る",
+          "gloss": "鋭いパスを出す",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6b/1",
+          "fingerprint": "622cf720a001ea3ae90956628453c8f0199f57b2f0b13b441bc07beb040bb596",
+          "core": "c1",
+          "interpretation": "プレー開始時に球を後方に送る",
+          "gloss": "スナップする",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6c(1)/1",
+          "fingerprint": "13cfb8ab1741fa675c7602bcc221b989580eca05a9dda0503ca316c6ca61f068",
+          "core": "c1",
+          "interpretation": "一瞬の光景をカメラで捉える",
+          "gloss": "さっと撮る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/6c(2)/1",
+          "fingerprint": "a8eec7835728e85364ad6fa27e93111a7849196f5685b939e92397afb71c3579",
+          "core": "c1",
+          "interpretation": "一瞬の姿を写真に収める",
+          "gloss": "写真に撮る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1/1",
+          "fingerprint": "abc65f3d9ff54c8e346b1ca8f10b2eb5c20c1f623e58c7d4444342ebd5cf5eec",
+          "core": "c1",
+          "interpretation": "あごを瞬時に閉じる動き",
+          "gloss": "ひとかみ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2a/1",
+          "fingerprint": "9655998096d13d9f7e8094e575540f4ff1c4be13b04b48e8c2fb068b4344beef",
+          "core": "c1",
+          "interpretation": "一瞬で済むほどたやすい作業",
+          "gloss": "朝飯前",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2c/1",
+          "fingerprint": "5366fe1a14e3cfd1ac890dafc9d43ed04475e4a622df193b91575aee413048f9",
+          "core": "c1",
+          "interpretation": "苦労なく利益を得られる機会",
+          "gloss": "うまい話",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3/1",
+          "fingerprint": "fa724eac9a5bc956f9197cdec1f1aa8de3a2f6da2156e6b68d71db456a69eac9",
+          "core": "c2",
+          "interpretation": "指を一度鳴らすほどのわずかな量",
+          "gloss": "少しも～ない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4a/1",
+          "fingerprint": "4cafda9e78b5c8dfeccab46cec04ba1f409d183f61ada6e60c1c15e7cd781437",
+          "core": "c1",
+          "interpretation": "口をさっと閉じてかむしぐさ",
+          "gloss": "甘がみのしぐさ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4b/1",
+          "fingerprint": "77043385390cb9acb92399f4862ed4a52418cc51b7b3308bc03392ea8fe41818",
+          "core": "c1",
+          "interpretation": "手首を鋭く返す短い動作",
+          "gloss": "ひと振り",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/4c/1",
+          "fingerprint": "9a750f5ae56e7f3ad972d1bdcf01cbd837c9547f4cdd09bb29ee971d353f5c50",
+          "core": "c2",
+          "interpretation": "張っていたものが急に切れること",
+          "gloss": "破断",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/5a/1",
+          "fingerprint": "37fa27f9488fbcb739c851fe85369c1b6593ae0cfe86df0e15406db39e9f9948",
+          "core": "c2",
+          "interpretation": "硬いものが折れる鋭い音",
+          "gloss": "パキッという音",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/5b/1",
+          "fingerprint": "b754178d8c2cbe6d95bd826c8adcdf4604e78b0f6eb653ac9510bfe44d27c1d5",
+          "core": "c1",
+          "interpretation": "口から飛び出す短くとげのある返事",
+          "gloss": "きつい返事",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/6/1",
+          "fingerprint": "74f6a18a7430ac1b76e60666421513d4698be24d4c8f0db4ae5794243676c79f",
+          "core": "c1",
+          "interpretation": "急に訪れて短期間続く寒さ",
+          "gloss": "寒の戻り",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/7/1",
+          "fingerprint": "21dcf3a227ae15aebdeea6223d43671d8d9afcb203bf7ed2a16b3ec5b5d38718",
+          "core": "c2",
+          "interpretation": "押すとパチンとかみ合う留め具",
+          "gloss": "スナップボタン",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/8/1",
+          "fingerprint": "c450c2c6ad90b15595ef79309e84f6b0c441a7e80f7848430605ade305aad52f",
+          "core": "c2",
+          "interpretation": "かむとパリッと割れる焼き菓子",
+          "gloss": "薄焼きクッキー",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/9/1",
+          "fingerprint": "37fdcb2da0e90380faeabd6b8f3224bfa7855e69e770f3ed99615cd6269f1003",
+          "core": "c1",
+          "interpretation": "気軽に一瞬を写した写真",
+          "gloss": "スナップ写真",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/10a/1",
+          "fingerprint": "05c1ba84c99c53cb30bda5b413e7b2b2106eb895a1e78a826f75886bb7a84143",
+          "core": "c1",
+          "interpretation": "弾むような動きの切れ",
+          "gloss": "軽快さ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/10b/1",
+          "fingerprint": "b317dd32f2a41a54465655b6b6815316fac26c054c111d4a24e62a7242c64546",
+          "core": "c1",
+          "interpretation": "舌をぴりっと刺激する味の切れ",
+          "gloss": "風味のアクセント",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/11/1",
+          "fingerprint": "e8537751941690eb9e23a21a48b119675d59bc70874adfe6049656e238315bb6",
+          "core": "c1",
+          "interpretation": "プレー開始の合図となる後方への送球",
+          "gloss": "スナップ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/3/adverb/—/1",
+          "fingerprint": "ecc591f7cc329a7577a9cee4a036f75a589cef345d74f24ce56c7e8409e606c2",
+          "core": "c2",
+          "interpretation": "留め具が閉まる一瞬の音",
+          "gloss": "パチン",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/1/1",
+          "fingerprint": "2443695aa39f2b27965979322e599f47bcb1553ca1e4ca1189edb8ef1ad56193",
+          "core": "c1",
+          "interpretation": "考える間を置かずに下す",
+          "gloss": "即座の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/2/1",
+          "fingerprint": "6f1bc9d904b6207b715eb48f52ff80f9d6ddd390fbbb55983a2df96d065d10cd",
+          "core": "c1",
+          "interpretation": "予定を待たず急に実施される",
+          "gloss": "抜き打ちの",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/3/1",
+          "fingerprint": "422ecc9bcd41d5a1d2b50eafe0634747ab885c7ce96714ea67450c75dd3a8076",
+          "core": "c2",
+          "interpretation": "パチンと押して固定する方式の",
+          "gloss": "スナップ式の",
+          "status": "verified"
+        },
+        {
+          "key": "mw/4/adjective/4/1",
+          "fingerprint": "9ac1c0ae6878ba6bbee383ca636880f33c799b60582c4c1f4f6d031c8fa18ea1",
+          "core": "c1",
+          "interpretation": "手間がかからず楽に済む",
+          "gloss": "楽な",
+          "status": "verified"
+        },
+        {
+          "key": "extra/snap out of",
+          "fingerprint": "e9414c5c3e295f581306d209ef81204248a24382f7dbea8825707ca4ca653d28",
+          "core": "c1",
+          "interpretation": "outで今の状態をさっと抜け出す",
+          "gloss": "気分を切り替える",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1673",
+      "headword": "rattle",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/rattle",
+        "https://www.merriam-webster.com/dictionary/rattle"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "細かく揺れて鳴る",
+          "origin": {
+            "parts": [
+              {
+                "form": "中オランダ語 ratelen",
+                "meaning": "がらがら鳴る（借用説）"
+              }
+            ],
+            "meaning": "短い音を続けて立てる"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vi/1/1",
+          "fingerprint": "7acfa71a9a26e12dd76a87810017ce04ecda1d09c4050e1f9c0d815941d46656",
+          "core": "c1",
+          "interpretation": "振動で枠に何度も当たる",
+          "gloss": "がたがた鳴る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/2/1",
+          "fingerprint": "06e6ea69235c8b19e0f43396089aa7e890b87b3877d7cb0ac0ddd3e218f91666",
+          "core": "c1",
+          "interpretation": "言葉が立て続けに出てくる",
+          "gloss": "ぺらぺらしゃべる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3/1",
+          "fingerprint": "bcea8432a4d7a6f35c287ce555bd02a882b2da623ff4bcf2cb49d271a308d1d7",
+          "core": "c1",
+          "interpretation": "揺れて音を立てながら進む",
+          "gloss": "がたごと走る",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/3.also/1",
+          "fingerprint": "7d3098b7818d914f6642323e232549fc0680e3e9b9a7caca4c36ec43919b2a68",
+          "core": "c1",
+          "interpretation": "箱の中の小物のように空間を持て余す",
+          "gloss": "広すぎて落ち着かない",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/1/1",
+          "fingerprint": "ea9e3f550b3f3492b4c701a6ea58e0eb1e90d5019c4d1baf2edae053e4705237",
+          "core": "c1",
+          "interpretation": "言葉を途切れず繰り出す",
+          "gloss": "すらすら言う",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/2/1",
+          "fingerprint": "7a8b30a6a8f97df8b06d198a7fdf8eb0a7693439e7ca57402b26c9929a8baa27",
+          "core": "c1",
+          "interpretation": "繰り返し揺らして音を立てる",
+          "gloss": "がちゃがちゃ動かす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/3/1",
+          "fingerprint": "87e9e4b09ae3b81a0c876cc8468bd3880158b8a96212456c7fb6499bdea05996",
+          "core": "c1",
+          "interpretation": "急な刺激が眠りを揺さぶる",
+          "gloss": "びくっと起こす",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vt/4/1",
+          "fingerprint": "b68b4b8aa653bb7594b174946553a55a4cd7934b919812319bc2eaebbb30d435",
+          "core": "c1",
+          "interpretation": "心を揺さぶり落ち着きを奪う",
+          "gloss": "動揺させる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1a/1",
+          "fingerprint": "89f8332b48a68c7eba07694eb159211ddee247cac72ea62ac076db136ccbcaef",
+          "core": "c1",
+          "interpretation": "振ると連続音を出す道具",
+          "gloss": "鳴り物",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1a/2",
+          "fingerprint": "125fa66a459ce9e131b3e7648b3f2e682c4c206ba442efd9512fe5d83a1ed778",
+          "core": "c1",
+          "interpretation": "振って音を楽しむ幼児用玩具",
+          "gloss": "がらがら",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/1b/1",
+          "fingerprint": "3ef68cedf576d6062394a926c72d8215cce717853ea03d75a71f861208a0dd0f",
+          "core": "c1",
+          "interpretation": "振動で音を出す尾の先の器官",
+          "gloss": "尾の発音器官",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2a/1",
+          "fingerprint": "7d6f9f6f0967b2070d07bf505ba41f03c7e5c412ecb1c5c3a6e8d2cb8af6e059",
+          "core": "c1",
+          "interpretation": "金属が細かくぶつかり合う音",
+          "gloss": "かたかたいう音",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/2b/1",
+          "fingerprint": "beed87806b34e642ed8b5844be81b215aed8b001272acd9019f230b505de094b",
+          "core": "c1",
+          "interpretation": "車が続けて立てる騒がしい響き",
+          "gloss": "騒音",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/3/1",
+          "fingerprint": "66d865790c8afd951b2108c1e7b9fe40726c49dec9545b26e795fd31da158b25",
+          "core": "c1",
+          "interpretation": "呼吸に混じる喉の震える音",
+          "gloss": "喉のごろごろいう音",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1674",
+      "headword": "cease",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/cease",
+        "https://www.merriam-webster.com/dictionary/cease"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "続いていたものが止む",
+          "origin": {
+            "parts": [
+              {
+                "form": "ラテン語 cessare",
+                "meaning": "休む、止む"
+              }
+            ],
+            "meaning": "活動をやめる"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/vt/—/1",
+          "fingerprint": "acde44336052d80a71e92087915e0e5fe46a8e3304de6682b9113f1600689a79",
+          "core": "c1",
+          "interpretation": "続けていた行為に終止符を打つ",
+          "gloss": "やめる",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1a/1",
+          "fingerprint": "d63f3012588cdf7601323017d24a139e40feae1bf5efd1596dfb69febb89f90a",
+          "core": "c1",
+          "interpretation": "続いていた現象が自然に終わる",
+          "gloss": "やむ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/vi/1b/1",
+          "fingerprint": "264513c0b7862121e06171bd3d2f74ec1175a2e5d5dab66b1505ccfb024a85e2",
+          "core": "c1",
+          "interpretation": "稼働を続けるのをやめる",
+          "gloss": "操業を停止する",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/noun/—/1",
+          "fingerprint": "aedc4da1bf561f9ad411f4a8cc41145d88aea7015becb3f5d13da2098f617dd6",
+          "core": "c1",
+          "interpretation": "withoutで途中に切れ目がない",
+          "gloss": "絶え間なく",
+          "status": "verified"
+        },
+        {
+          "key": "extra/cease to do",
+          "fingerprint": "0113b977798d9b6215c7176933e922b3b260a3c0c18ea0ab1b5ac9b4e64d3ba2",
+          "core": "c1",
+          "interpretation": "存在し続ける状態が終わる",
+          "gloss": "消滅する",
+          "status": "verified"
+        },
+        {
+          "key": "extra/never cease to amaze",
+          "fingerprint": "707f1f2f7151bb2c844b0478b37a75a51079baff30659b77308f1cf13c1b7016",
+          "core": "c1",
+          "interpretation": "neverで驚きが尽きない",
+          "gloss": "いつも驚かせる",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "main:1675",
+      "headword": "haste",
+      "status": "verified",
+      "sources": [
+        "https://www.etymonline.com/word/haste",
+        "https://www.merriam-webster.com/dictionary/haste"
+      ],
+      "cores": [
+        {
+          "id": "c1",
+          "image": "先を急ぐ",
+          "origin": {
+            "parts": [
+              {
+                "form": "古仏語 haste",
+                "meaning": "急ぎ、切迫"
+              }
+            ],
+            "meaning": "急ぐこと"
+          },
+          "bridge": ""
+        }
+      ],
+      "examples": [
+        {
+          "key": "mw/1/noun/1/1",
+          "fingerprint": "17bff6c1ef37a032c7d97d792daac0d5aa14402443e5ed14e5b183221a478126",
+          "core": "c1",
+          "interpretation": "時間を置かず行動に移る速さ",
+          "gloss": "迅速さ",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/2/1",
+          "fingerprint": "09060f45e78f27b1b7dc902189ae3fd472bd1c329f5edc859e03aa0fe9e5bd18",
+          "core": "c1",
+          "interpretation": "先を急いで注意が抜けること",
+          "gloss": "慌てて",
+          "status": "verified"
+        },
+        {
+          "key": "mw/1/noun/3/1",
+          "fingerprint": "b751ec3ed4cbe093ffcc902605c9d7cf033c0e036baa38707fdf4cc719e45a5c",
+          "core": "c1",
+          "interpretation": "早く達成したい気持ちが先に立つこと",
+          "gloss": "急ぐあまり",
+          "status": "verified"
+        },
+        {
+          "key": "mw/2/vi/—/1",
+          "fingerprint": "b3ca67dff265ff78fab596cb3687516bd539b84bd99da4908a315506018154d8",
+          "core": "c1",
+          "interpretation": "早く着こうと足を速める",
+          "gloss": "急いで向かう",
+          "status": "verified"
+        },
+        {
+          "key": "extra/make haste",
+          "fingerprint": "a6e5c173ae3e787a31b4984a25e1ec2f95cdaf5fb787075ceb500d380e83ab10",
+          "core": "c1",
+          "interpretation": "makeと組んで行動を速める",
+          "gloss": "急ぐ",
+          "status": "verified"
+        },
+        {
+          "key": "extra/more haste, less speed",
+          "fingerprint": "b2b0fabafffb2888d63bea2c45ff3a7092f01238f6c32e73bc5bc2353b9a95d0",
+          "core": "c1",
+          "interpretation": "焦って進めるとかえって遅れること",
+          "gloss": "焦り",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}
