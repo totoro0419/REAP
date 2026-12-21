@@ -1,7 +1,7 @@
-import {initQuiz} from './quiz.js?v=b3a49d8420a4';
-import {settings,startPWA} from './offline.js?v=b3a49d8420a4';
-import {renderRelated} from './related.js?v=b3a49d8420a4';
-import {catalog,readLesson,readRelated,focusPage} from './catalog.js?v=b3a49d8420a4';
+import {initQuiz} from './quiz.js?v=0d1814d1244b';
+import {settings,startPWA} from './offline.js?v=0d1814d1244b';
+import {renderRelated} from './related.js?v=0d1814d1244b';
+import {catalog,readLesson,readRelated,focusPage} from './catalog.js?v=0d1814d1244b';
 const $=s=>document.querySelector(s);
 const list=$('#list'),article=$('article'),search=$('#search'),range=$('#range'),dialog=$('dialog');
 const wide=matchMedia('(min-width: 860px)');
@@ -105,7 +105,8 @@ function openWord(n){
 let quiz;
 function tab(active,save=true){
  dialog.close();window.speechSynthesis?.cancel();
- $('#quiz').hidden=$('#configure').hidden=!active;
+ $('#quiz').hidden=!active;
+ $('#configure').hidden=!active||!$('#setup').hidden;
  $('#reader').hidden=active;
  $('#readerTab').setAttribute('aria-pressed',!active);
  $('#quizTab').setAttribute('aria-pressed',active);
@@ -247,7 +248,7 @@ function sheet(jump){
  $('#sheet').innerHTML=jump?'<form><input aria-label="番号" type="number" inputmode="numeric" min="1" max="'+words().length+'" required placeholder="1〜'+words().length+'"><button>移動</button></form>':
  '<button data-link="top">先頭に戻る</button>'+current.examples.map((e,i)=>'<button data-link="ex'+i+'">'+esc(e.gloss||e.en)+'</button>').join('')+[...document.querySelectorAll('.group')].map(el=>'<button data-link="'+el.id+'">'+esc(el.querySelector('h2').textContent)+'</button>').join('');
  dialog.showModal();$('#sheet').scrollTop=0;
- if(jump){$('form input').focus();$('form').onsubmit=e=>{e.preventDefault();openWord(+$('form input').value)}}
+ if(jump){$('#sheet form input').focus();$('#sheet form').onsubmit=e=>{e.preventDefault();openWord(+$('#sheet form input').value)}}
 }
 function slider(preview){
  range.style.setProperty('--fill',100*(range.value-1)/(range.max-1)+'%');
@@ -325,7 +326,7 @@ $('#next').insertAdjacentHTML('beforeend',icon('right'));
 async function init(){
  try{
   const [all,pack]=await catalog();
-  if(pack.build!=='b3a49d8420a4')throw Error('version');
+  if(pack.build!=='0d1814d1244b')throw Error('version');
   index=pack.index;
   for(const w of all)books[w.book].push(w);
   startPWA(index,books,toast);

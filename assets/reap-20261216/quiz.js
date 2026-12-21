@@ -1,11 +1,11 @@
-import {lesson} from './catalog.js?v=b3a49d8420a4';
-import {eligible} from './eligible.js?v=b3a49d8420a4';
-import {mask} from './mask.js?v=b3a49d8420a4';
-import {openDraw} from './draw.js?v=b3a49d8420a4';
+import {lesson} from './catalog.js?v=0d1814d1244b';
+import {eligible} from './eligible.js?v=0d1814d1244b';
+import {mask} from './mask.js?v=0d1814d1244b';
+import {openDraw} from './draw.js?v=0d1814d1244b';
 
 const $=s=>document.querySelector(s);
 const modes={both:'単語＋語法',word:'単語のみ',usage:'語法のみ'};
-export function initQuiz({books,index,esc,sound,icon,visit,dialog,storage,toast,reduced}){
+export function initQuiz({books,index,esc,sound,icon,visit,storage,toast,reduced}){
  const stage=$('#stage'),card=$('#card'),undo=$('#undo'),hit=$('#hit'),miss=$('#miss');
  const defaults={book:'main',lo:1,hi:books.main.length,initial:true,ja:true,mode:'both'};
  let cfg=defaults;
@@ -44,7 +44,7 @@ export function initQuiz({books,index,esc,sound,icon,visit,dialog,storage,toast,
  async function available(){
   const paths=new Set();
   try{
-   const cache=await caches.open('reap-reader:'+new URL('./',document.baseURI).href+'b3a49d8420a4');
+   const cache=await caches.open('reap-reader:'+new URL('./',document.baseURI).href+'0d1814d1244b');
    for(const req of await cache.keys())paths.add(new URL(req.url).pathname.split('/data/source/')[1]);
   }catch{}
   return pool.filter(w=>{
@@ -78,16 +78,54 @@ export function initQuiz({books,index,esc,sound,icon,visit,dialog,storage,toast,
     'この範囲に出題できる例文がありません。<button id="qEdit">出題設定を変更</button>');
   }finally{clearTimeout(timer)}
  }
- function reset(){
+ const setup=$('#setup');
+ let paused;
+ try{paused=JSON.parse(storage.get('quiz-pause'))}catch{}
+ function start(){
+  if(!setup.hidden&&!setup.firstChild)configure();
+ }
+ function screen(setting){
+  setup.hidden=!setting;
+  stage.hidden=$('#grades').hidden=setting;
+  $('#configure').hidden=setting||$('#quiz').hidden;
+ }
+ function pause(){
+  cancel();window.speechSynthesis?.cancel();serial++;
+  if(current){
+   const {w,e,shown}=current;
+   paused={id:w.id,key:e.key,en:e.en,shown,scroll:stage.scrollTop};
+   storage.set('quiz-pause',JSON.stringify(paused));
+  }
+  configure();
+ }
+ async function play(changed){
+  if(changed){
+   previous=current=paused=null;undo.disabled=true;
+   storage.set('quiz-pause','null');
+  }
+  screen(false);
+  if(current){
+   render(paused?.scroll||0);
+   return;
+  }
+  const token=++serial;
+  message('読み込み中…');
+  opening??=openDraw(toast);
+  draw=await opening;
+  if(token!==serial)return;
   const ids=new Set(eligible[cfg.book]);
   pool=books[cfg.book].slice(cfg.lo-1,cfg.hi).filter(w=>cfg.mode!=='usage'||ids.has(w.number));
-  next();
- }
- function start(){
-  if(!opening){
-   message('読み込み中…');
-   opening=openDraw(toast).then(d=>{draw=d;reset()});
+  const item=pool.find(w=>w.id===paused?.id);
+  if(item){
+   const w=await Promise.race([load(item),new Promise(resolve=>setTimeout(resolve,6000,null))]);
+   if(token!==serial)return;
+   if(!w)return message('中断した問題を読み込めません。<button id="qRetry">再読み込み</button>');
+   const e=w.examples.find(e=>e.key===paused.key&&e.en===paused.en);
+   if(e&&(cfg.mode!=='usage'||e.holes.usage.length)){
+    current={w,e,shown:paused.shown};render(paused.scroll);prepare();return;
+   }
   }
+  next();
  }
  function sentence(e,shown){
   const word=e.holes.word;
@@ -133,6 +171,7 @@ export function initQuiz({books,index,esc,sound,icon,visit,dialog,storage,toast,
   if(!current?.shown||hit.disabled)return;
   const {w,e}=current;
   lock();window.speechSynthesis?.cancel();
+  if(paused){paused=null;storage.set('quiz-pause','null')}
   previous={current,scroll:stage.scrollTop,revert:draw.grade(w,e,cfg.mode,ok)};
   undo.disabled=false;
   ignoreUntil=performance.now()+230;
@@ -149,7 +188,7 @@ export function initQuiz({books,index,esc,sound,icon,visit,dialog,storage,toast,
    ev.preventDefault();if(current?.shown&&(ev.target.closest('.term')||performance.now()>=ignoreUntil))visit(current.w,current.e.key);return;
   }
   if(ev.target.closest('#qEdit'))return configure();
-  if(ev.target.closest('#qRetry'))return reset();
+  if(ev.target.closest('#qRetry'))return play(false);
   if(!ev.target.closest('button,a'))reveal();
  };
  stage.onkeydown=ev=>{
@@ -193,34 +232,39 @@ export function initQuiz({books,index,esc,sound,icon,visit,dialog,storage,toast,
   if(drag.horizontal)ignoreUntil=performance.now()+150;
   cancel();if(done)grade(x>0);
  };
- $('#configure').innerHTML=icon('settings');
- $('#configure').onclick=configure;
+ $('#configure').onclick=pause;
  function configure(){
-  $('dialog strong').textContent='出題設定';
-  $('#sheet').innerHTML=`<form id="options">
+  screen(true);
+  setup.innerHTML=`<form id="options">
+   <h2>出題設定</h2>
    <label>単語帳<select name="book"><option value="main">Standard</option><option value="basic">Basic</option></select></label>
-   <div class="bounds"><input name="lo" type="number" inputmode="numeric" required min="1" aria-label="開始番号">〜<input name="hi" type="number" inputmode="numeric" required min="1" aria-label="終了番号"><button type="button" id="all">全範囲</button></div>
+   <div class="rangeTitle">出題範囲<button type="button" id="all">全範囲</button></div>
+   <div class="bounds"><input name="lo" type="number" inputmode="numeric" required min="1" aria-label="開始番号">〜<input name="hi" type="number" inputmode="numeric" required min="1" aria-label="終了番号"></div>
    <label>穴埋め<select name="mode">${Object.entries(modes).map(([v,t])=>'<option value="'+v+'">'+t+'</option>').join('')}</select></label>
    <label>頭文字を表示<input type="checkbox" name="initial"></label>
    <label>和訳を表示<input type="checkbox" name="ja"></label>
-   <button type="submit">適用</button></form>`;
+   <button type="submit"></button></form>`;
   const form=$('#options'),{book,mode,lo,hi,initial,ja}=form.elements;
+  const changed=()=>cfg.book!==book.value||cfg.mode!==mode.value||cfg.lo!==+lo.value||cfg.hi!==+hi.value;
+  function update(){
+   hi.setCustomValidity('');
+   initial.disabled=mode.value==='usage';
+   form.querySelector('[type=submit]').textContent=paused&&!changed()?'続きから再開':'クイズを始める';
+  }
   book.value=cfg.book;mode.value=cfg.mode;initial.checked=cfg.initial;ja.checked=cfg.ja;
-  const full=()=>{lo.max=hi.max=hi.value=books[book.value].length;lo.value=1;hi.setCustomValidity('')};
-  full();lo.value=cfg.lo;hi.value=cfg.hi;
+  const full=()=>{lo.max=hi.max=hi.value=books[book.value].length;lo.value=1;update()};
+  full();lo.value=cfg.lo;hi.value=cfg.hi;update();
   $('#all').onclick=book.onchange=full;
-  form.oninput=()=>hi.setCustomValidity('');
-  (mode.onchange=()=>initial.disabled=mode.value==='usage')();
+  form.oninput=update;
   form.onsubmit=ev=>{
    ev.preventDefault();
    if(+lo.value>+hi.value){hi.setCustomValidity('終了番号は開始番号以上にしてください');hi.reportValidity();return}
-   const changed=cfg.book!==book.value||cfg.mode!==mode.value||cfg.lo!==+lo.value||cfg.hi!==+hi.value;
+   const restart=changed();
    cfg={book:book.value,mode:mode.value,lo:+lo.value,hi:+hi.value,initial:initial.checked,ja:ja.checked};
-   storage.set('quiz',JSON.stringify(cfg));dialog.close();
-   if(changed){previous=null;undo.disabled=true;if(draw)reset()}
-   else if(current)render(stage.scrollTop);
+   storage.set('quiz',JSON.stringify(cfg));
+   play(restart);
   };
-  dialog.showModal();$('#sheet').scrollTop=0;
+  setup.scrollTop=0;
  }
  return {start};
 }
