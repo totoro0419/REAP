@@ -174,3 +174,51 @@ article{scroll-padding-top:10px}
 #themes input:checked+span{background:var(--pale);color:var(--green);font-weight:700}
 #themes input:checked+span:before{content:'✓'}
 #themes input:focus-visible+span{outline:2px solid var(--green);outline-offset:-2px}
+
+body{flex-direction:column}
+#reader:not([hidden]),#quiz:not([hidden]){display:flex;flex:1;min-height:0}
+#tabs{position:relative;display:flex;justify-content:center;align-items:center;gap:14px;border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
+#tabs [aria-pressed]{padding:0 12px;border-radius:0;color:var(--dim);font-size:15px;border-bottom:3px solid transparent;padding-top:3px}
+#tabs [aria-pressed=true]{color:var(--green);border-color:currentColor}
+#configure{position:absolute;right:max(12px,calc(50% - 360px));width:44px}
+#quiz{flex-direction:column}
+#stage{flex:1;overflow:hidden auto;touch-action:pan-y pinch-zoom;overscroll-behavior:contain;overflow-anchor:none}
+#card{min-height:100%;margin:auto;max-width:750px;padding:clamp(36px,24dvh,270px) max(24px,5%) 36px;overflow-wrap:anywhere;transition:transform .14s ease-out}
+#card.moving{transition:none;user-select:none}
+#card:not(.answer){cursor:pointer;user-select:none}
+#english{font:clamp(26px,6.9vw,36px)/1.55 Georgia,"Times New Roman",serif;letter-spacing:-.012em}
+#english a{color:var(--green);text-decoration:none}
+.blank{display:inline-block;max-width:100%;height:1.32em;line-height:1.28;vertical-align:baseline;border-bottom:2px solid currentColor;font-weight:600;color:var(--green);text-align:center}
+.blank:after{content:"\200b"}
+#card:not(.answer) .blank{text-align:left}
+#question .ja{font-size:clamp(15px,3.8vw,17px);line-height:1.85;margin-top:18px}
+.tap,.qMessage{text-align:center;color:var(--dim);font-size:13px;margin-top:clamp(38px,9vh,94px)}
+.qMessage button{margin:16px auto}
+#question>.sound{margin:0 -6px 0 auto}
+#explain{border-top:1px solid var(--line);padding-top:12px}
+#explain .termline{margin-bottom:9px}
+#explain .term{font-size:27px}
+#explain .core h2{font-size:18px;line-height:1.6}
+#explain .usage{margin-top:20px}
+#grades{display:flex;align-items:center;gap:12px;max-width:560px;width:100%;margin:auto;padding:12px 22px calc(14px + env(safe-area-inset-bottom))}
+#grades button:not(#undo){flex:1;min-height:58px;border-radius:20px}
+#grades svg{width:26px;height:26px;stroke-width:2.2}
+#grades #miss{background:#fceeed;color:#b33638}
+#grades #hit{background:#def6e9;color:#087446}
+#grades #undo{width:48px;color:var(--dim)}
+#grades #undo svg{width:21px;stroke-width:1.8}
+#grades button:active:not(:disabled){transform:scale(.96)}
+#options{display:grid;gap:8px;padding-bottom:6px;font-size:15px}
+#options label,.bounds{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:48px}
+#options select{font:inherit;border:0;background:var(--pale);color:var(--green);border-radius:10px;height:44px;padding:0 10px}
+#options input[type=checkbox]{width:22px;height:22px;accent-color:var(--green);flex:none;cursor:pointer}
+#options input[type=number]{text-align:center;width:0;padding:12px 3px}
+#options #all{background:none;color:var(--green);padding:0 4px}
+#options button[type=submit]{margin-top:8px;min-height:50px;font-size:16px}
+@media(max-height:610px){#card{padding-top:10dvh}#grades{padding-block:6px}}
+@media(min-width:750px){#card{padding-inline:42px}}
+@media(prefers-reduced-motion:no-preference){
+ #reader:not([hidden]),#quiz:not([hidden]),.answer .blank{animation:q-in .13s ease-out}
+ @keyframes q-in{from{opacity:.55}to{opacity:1}}
+}
+@media(prefers-reduced-motion:reduce){#card{transition:none}}

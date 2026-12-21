@@ -6,6 +6,10 @@
 <link rel="stylesheet" href="./assets/reap-20261216/styles.css?v=__BUILD__">
 <script type="module" src="./assets/reap-20261216/main.js?v=__BUILD__"></script>
 </head><body>
+<div id="tabs" aria-label="学習モード">
+<button id="readerTab" aria-pressed="true">単語帳</button><button id="quizTab" aria-pressed="false" disabled>クイズ</button>
+<button hidden id="configure" aria-label="出題設定" title="出題設定"></button></div>
+<div id="reader">
 <aside>
 <header><div class="logo"><svg viewBox="0 0 34 34" fill="currentColor"><path d="M3 4Q16 4 16 17Q3 17 3 4M31 1Q31 17 18 17Q18 1 31 1M3 17Q16 17 16 31Q3 31 3 17M31 17Q31 31 18 31Q18 17 31 17"/></svg>REAP</div><button id="resume" hidden></button><button class="settings" aria-label="設定" title="設定"></button></header>
 <div id="books"><button data-book="main">Standard <small>2,300</small></button><button data-book="basic">Basic <small>716</small></button></div>
@@ -17,7 +21,14 @@
 <article tabindex="-1"></article>
 <nav><div><button id="prev">前へ</button><button id="jump"></button><button id="next">次へ</button></div>
 <input type="range" id="range" min="1" aria-label="単語番号"><output hidden></output></nav>
-</main>
+</main></div>
+<div id="quiz" hidden>
+<div id="stage"><div id="card"></div></div>
+<div id="grades">
+<button id="miss" disabled aria-label="不正解" title="不正解"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+<button id="undo" disabled aria-label="判定を取り消す" title="判定を取り消す"><svg viewBox="0 0 24 24"><path d="M8 4 3 9l5 5M4 9h10a6 6 0 0 1 0 12h-3"/></svg></button>
+<button id="hit" disabled aria-label="正解" title="正解"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/></svg></button>
+</div></div>
 <dialog><header><strong></strong><button id="close" aria-label="閉じる">✕</button></header><div id="sheet"></div></dialog>
 <div id="toast" role="status" hidden></div>
 </body></html>

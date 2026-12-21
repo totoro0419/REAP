@@ -23,7 +23,7 @@ async function usages(id,files=[]){
    for(const link of row.links){
     if(link.wordId!==id)continue;
     if(!refs.has(link.key))refs.set(link.key,[]);
-    refs.get(link.key).push({info:byId.get(row.usageId),ranges:link.ranges});
+    refs.get(link.key).push({info:byId.get(row.usageId),ranges:link.ranges,forms:link.forms});
    }
   }
  }));
