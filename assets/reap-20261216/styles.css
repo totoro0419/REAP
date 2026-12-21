@@ -53,7 +53,7 @@ h3 small{color:var(--green);font-size:14px;margin-left:4px}
 .translation{margin:1px 0 0 -6px;min-width:66px;font-size:13px;font-weight:500;gap:4px;color:#536d61}
 .translation svg{width:15px;height:15px}
 .translation[aria-expanded=true] svg{transform:rotate(180deg)}
-.example .ja{margin:0 0 15px}
+.example .ja{overflow:hidden;margin:0 0 15px}
 .meaning,.ja,.note{font-size:15px;line-height:1.75}
 .meaning{margin:10px 0 0}
 .meaning strong,mark{color:var(--green);font-weight:700;background:none}
@@ -144,3 +144,13 @@ article{scroll-padding-top:10px}
 #offline button:disabled{background:var(--pale);color:var(--green);opacity:1}
 @media(max-width:859px){#back,#jumpIndex{font-size:0;gap:0}#bar{padding:0 8px}#resume{max-width:48%}}
 @media(min-width:860px){#bar .settings{display:none}}
+
+@keyframes sheet-in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes shade-in{from{opacity:0}to{opacity:1}}
+@media(prefers-reduced-motion:no-preference){
+ dialog[open]{animation:sheet-in .18s cubic-bezier(.2,.75,.25,1)}
+ dialog[open]::backdrop{animation:shade-in .15s ease-out}
+ .translation svg{transition:transform .15s ease-out}
+ nav button,#bar button,.settings,.translation{transition:transform .11s ease-out,background-color .12s}
+ nav button:active,#bar button:active,.settings:active,.translation:active{transform:scale(.96);background:var(--pale)}
+}
