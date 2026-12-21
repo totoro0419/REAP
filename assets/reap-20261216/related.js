@@ -14,9 +14,6 @@ function order(rows){
 export function renderRelated(data,{esc,sound,icon}){
  const sections={family:order([...data.forms,...data.derivatives]),synonyms:data.synonyms,antonyms:data.antonyms};
  const keys=Object.keys(categories).filter(k=>sections[k].length);
- function comparison(text){
-  return text.split(/([A-Za-z]+(?:[’' -][A-Za-z]+)*)/g).map((s,i)=>i%2?'<b lang="en">'+esc(s)+'</b>':esc(s)).join('');
- }
  function item(r,k){
   const term='<span lang="en">'+esc(r.word)+'</span>';
   const label=r.to?'<button class="term" data-to="'+esc(r.to)+'">'+term+icon('right')+'</button>':'<strong class="term">'+term+'</strong>';
@@ -24,7 +21,7 @@ export function renderRelated(data,{esc,sound,icon}){
   const pos=form?'<small>'+esc(r.pos)+'</small>':'';
   const gloss=form?' <span class="gloss">→&nbsp;'+esc(r.gloss.join('、'))+'</span>':'';
   const cue=r.sourceImage?'<div class="cue">見出し語の意味 · '+esc(r.sourceImage)+'</div>':'';
-  const contrast=r.contrast?'<p class="contrast">'+comparison(r.contrast)+'</p>':'';
+  const contrast=r.contrast?'<p class="contrast">'+esc(r.contrast)+'</p>':'';
   return '<div class="relative">'+cue+'<div class="termline">'+label+pos+sound(r.word)+'</div><p class="image">'+esc(r.image)+gloss+'</p>'+contrast+'</div>';
  }
  return keys.map(k=>{

@@ -1,5 +1,5 @@
-import {renderRelated} from './related.js?v=9fdd59947898';
-import {catalog,lesson,related} from './catalog.js?v=9fdd59947898';
+import {renderRelated} from './related.js?v=45cc4edb2da8';
+import {catalog,lesson,related} from './catalog.js?v=45cc4edb2da8';
 const $=s=>document.querySelector(s);
 const list=$('#list'),article=$('article'),search=$('#search'),range=$('#range'),dialog=$('dialog');
 const wide=matchMedia('(min-width: 860px)');
@@ -165,7 +165,8 @@ async function show(w,id,scroll){
   if(epoch!==id)return;
   current=data;storage.set('last-'+book,number);resume();
   $('#body').innerHTML=current.cores.map(coreHTML).join('')+
-   '<div id="examples">'+current.examples.map(example).join('')+'</div><div id="related"></div>';
+   (current.examples.length?'<section id="examples"><h2>例文 <small>'+current.examples.length+'</small></h2>'+current.examples.map(example).join('')+'</section>':'')+
+   '<div id="related"></div>';
   $('#jumpIndex').disabled=false;
   await appendRelated(w,id,scroll);
  }catch(err){
@@ -230,7 +231,7 @@ $('#next').insertAdjacentHTML('beforeend',icon('right'));
 async function init(){
  try{
   const [all,pack]=await catalog();
-  if(pack.build!=='9fdd59947898')throw Error('version');
+  if(pack.build!=='45cc4edb2da8')throw Error('version');
   index=pack.index;
   for(const w of all)books[w.book].push(w);
   parse();window.onpopstate=parse;wide.onchange=()=>{if(!number&&wide.matches)parse()};
