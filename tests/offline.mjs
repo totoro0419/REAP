@@ -40,7 +40,7 @@ const partial=store.get('reap-reader:'+root+version).size;
 assert(partial>0&&partial<urls.length);
 fail=false;
 await ui['#offline button'].onclick();
-assert.equal(ui.button.textContent,'ダウンロード済み');
+assert.equal(ui['#offline'].hidden,true);
 async function offline(url,mode){
  let response;
  listeners.fetch({request:{url,method:'GET',mode},respondWith:r=>response=r});

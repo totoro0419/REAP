@@ -16,16 +16,18 @@ let running=false,progress=0,message='',saved=false;
 function paint(){
  const el=document.querySelector('#offline');
  if(!el)return;
+ el.hidden=saved;
+ if(saved)return;
  el.querySelector('p[role]').textContent=message;
  const meter=el.querySelector('progress');
  meter.hidden=!running;meter.value=progress;
  const button=el.querySelector('button');
  button.disabled=running||saved;
- button.textContent=running?'保存中…':saved?'ダウンロード済み':progress?'続きからダウンロード':'教材をダウンロード';
+ button.textContent=running?'保存中…':progress?'続きからダウンロード':'教材をダウンロード';
 }
 export async function settings(dialog,index,books){
  dialog.querySelector('strong').textContent='設定';
- dialog.querySelector('#sheet').innerHTML='<div id="offline"><h3>オフライン教材</h3><p>Standard・Basic 全3,016語の例文、語源、語法、関連語をこの端末に保存します。約30 MB。読み上げは端末の音声環境によります。</p><progress max="100" hidden></progress><p role="status"></p><button></button></div>';
+ dialog.querySelector('#sheet').innerHTML='<div id="offline" hidden><h3>オフライン教材</h3><p>Standard・Basic 全3,016語の例文、語源、語法、関連語をこの端末に保存します。約30 MB。読み上げは端末の音声環境によります。</p><progress max="100" hidden></progress><p role="status"></p><button></button></div>';
  if(installEvent){
   const install=document.createElement('button');
   install.textContent='アプリをインストール';
@@ -34,7 +36,8 @@ export async function settings(dialog,index,books){
  }
  dialog.showModal();
  const button=dialog.querySelector('#offline button');
- paint();button.disabled=true;
+ button.disabled=true;
+ if(running)paint();
  if(!index||!navigator.serviceWorker||!window.caches){
   message='この環境では保存できません。HTTPSで開いてください。';paint();button.disabled=true;return;
  }
