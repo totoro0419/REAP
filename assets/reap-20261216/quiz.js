@@ -1,7 +1,7 @@
-import {lesson} from './catalog.js?v=0e28e25e6500';
-import {eligible} from './eligible.js?v=0e28e25e6500';
-import {mask} from './mask.js?v=0e28e25e6500';
-import {openDraw} from './draw.js?v=0e28e25e6500';
+import {lesson} from './catalog.js?v=64ca67dcadc8';
+import {eligible} from './eligible.js?v=64ca67dcadc8';
+import {mask} from './mask.js?v=64ca67dcadc8';
+import {openDraw} from './draw.js?v=64ca67dcadc8';
 
 const $=s=>document.querySelector(s);
 const modes={both:'単語＋語法',word:'単語のみ',usage:'語法のみ'};
@@ -44,7 +44,7 @@ export function initQuiz({books,index,esc,sound,icon,visit,dialog,storage,toast,
  async function available(){
   const paths=new Set();
   try{
-   const cache=await caches.open('reap-reader:'+new URL('./',document.baseURI).href+'0e28e25e6500');
+   const cache=await caches.open('reap-reader:'+new URL('./',document.baseURI).href+'64ca67dcadc8');
    for(const req of await cache.keys())paths.add(new URL(req.url).pathname.split('/data/source/')[1]);
   }catch{}
   return pool.filter(w=>{
