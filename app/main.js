@@ -1,4 +1,5 @@
-import {catalog,lesson} from './catalog.js?v=__BUILD__';
+import {renderRelated} from './related.js?v=__BUILD__';
+import {catalog,lesson,related} from './catalog.js?v=__BUILD__';
 const $=s=>document.querySelector(s);
 const list=$('#list'),article=$('article'),search=$('#search'),range=$('#range'),dialog=$('dialog');
 const wide=matchMedia('(min-width: 860px)');
@@ -35,13 +36,21 @@ function highlight(){
  $('.active')?.classList.remove('active');
  $('#r'+number)?.classList.add('active');
 }
-function route(b,n,mode='pushState'){
+let pane='examples',positions={},originBook,request=0;
+function snapshot(){
+ if(number&&current)positions[pane]=article.scrollTop;
+ return {pane,positions,originBook};
+}
+function route(b,n,mode='pushState',state={}){
  if(!books[b])return;
+ request++;
  const changed=book!==b;
- if(book&&changed)views[book]={q:search.value,y:list.scrollTop};
+ if(book&&changed&&(!number||wide.matches))views[book]={q:search.value,y:list.scrollTop};
+ pane=state.pane||'examples';positions=state.positions||{};
+ originBook=state.originBook||b;
  book=b;
  number=n?Math.max(1,Math.min(words().length,n)):null;
- if(mode)history[mode]({},'','#/'+b+(number?'/'+number:''));
+ if(mode)history[mode]({pane,positions,originBook},'','#/'+b+(number?'/'+number:''));
  if(!number&&wide.matches)number=words()[last()-1]?last():1;
  storage.set('book',b);
  document.body.classList.toggle('reading',!!number);
@@ -60,16 +69,17 @@ function route(b,n,mode='pushState'){
  }
 }
 function openWord(n){
- if(!number||wide.matches)views[book].y=list.scrollTop;
- search.blur();route(book,n,number?'replaceState':'pushState');
+ if(!number||wide.matches)views[book]={q:search.value,y:list.scrollTop};
+ const fromList=!number||$('aside').matches(':focus-within');
+ search.blur();route(book,n,number?'replaceState':'pushState',fromList?{}:{pane,originBook});
 }
 function parse(){
  const m=location.hash.match(/^#\/(main|basic)(?:\/(\d+))?/);
- route(m?.[1]||(storage.get('book')==='basic'?'basic':'main'),+m?.[2],null);
+ route(m?.[1]||(storage.get('book')==='basic'?'basic':'main'),+m?.[2],null,history.state||{});
 }
 function back(){
  if(wide.matches){search.focus();return}
- route(book,null,'replaceState');
+ route(originBook,null,'replaceState');
 }
 function marked(text,head,e,i){
  const h=head.toLowerCase(),forms=new Set([h,h+'s',h+'ed',h+'ing',h+'es',h+'d']);
@@ -111,7 +121,7 @@ function coreHTML(c,i){
  const parts=c.origin.parts.map(p=>'<b>'+esc(p.form)+'</b>（'+esc(p.meaning)+'）').join(' ＋ ');
  const origin='<div>'+parts+'<br>→ '+esc(c.origin.meaning)+'</div>';
  const detail=c.origin.detail?'<p class="history">'+esc(c.origin.detail)+'</p>':'';
- return '<section class="core"><div class="origin">'+origin+(c.bridge?'<p>'+esc(c.bridge)+'</p>':'')+'</div>'+detail+'<h2>'+esc(c.image)+'</h2></section>';
+ return '<section class="core"><h2>'+esc(c.image)+'</h2><div class="origin">'+origin+(c.bridge?'<p>'+esc(c.bridge)+'</p>':'')+'</div>'+detail+'</section>';
 }
 function example(e,i){
  const c=current.cores.find(c=>c.id===e.core);
@@ -121,8 +131,45 @@ function example(e,i){
  (e.patterns.length?'<div hidden class="usage" id="usage'+i+'"></div>':'')+
  (hint?'<div class="context">'+esc(hint)+'</div>':'')+
  (e.gloss?'<div class="meaning">'+esc(e.interpretation)+' <strong>→ '+esc(e.gloss)+'</strong></div>':'')+
- note+'<details class="translation"><summary>和訳'+icon('down')+'</summary><div class="ja">'+esc(e.ja)+'</div></details>';
+ note+'<div class="ja">'+esc(e.ja)+'</div>';
  return '<section id="ex'+i+'" class="example">'+content+'</section>';
+}
+function follow(to){
+ history.replaceState(snapshot(),'');
+ const [b,n]=to.split(':');
+ route(b,+n,'pushState',{originBook});
+}
+async function selectPane(next){
+ if(!current||next===pane&&$("#"+pane)?.dataset.ready)return;
+ const ticket=++request;
+ if(next!==pane){
+  positions[pane]=article.scrollTop;
+  pane=next;
+  history.replaceState({pane,positions,originBook},'');
+ }
+ const rel=pane==='related',panel=$('#'+pane);
+ for(const button of document.querySelectorAll('[data-pane]'))
+  button.setAttribute('aria-pressed',button.dataset.pane===pane);
+ $('#examples').hidden=rel;$('#related').hidden=!rel;
+ $('#jumpIndex').disabled=true;
+ if(!panel.dataset.ready){
+  if(rel){
+   panel.textContent='読み込み中…';
+   try{
+    const data=await related(words()[number-1]);
+    if(ticket!==request)return;
+    panel.innerHTML=renderRelated(data,{esc,sound,icon});
+   }catch{
+    if(ticket===request)panel.innerHTML='<button data-pane="related">関連語を再読み込み</button>';
+    return;
+   }
+  }else panel.innerHTML=current.examples.map(example).join('');
+  panel.dataset.ready='1';
+ }
+ article.scrollTop=positions[pane]||0;
+ $('#jumpIndex').disabled=false;
+ if(!matchMedia('(prefers-reduced-motion: reduce)').matches)
+  panel.animate([{opacity:.6},{opacity:1}],{duration:115});
 }
 async function show(w,id){
  current=null;article.scrollTop=0;
@@ -140,9 +187,10 @@ async function show(w,id){
   if(epoch!==id)return;
   current=data;storage.set('last-'+book,number);resume();
   $('#body').innerHTML=current.cores.map(coreHTML).join('')+
-   '<div class="sub"><h3>'+(data.cores.length?'意味と例文':'例文')+' <small>'+data.examples.length+'</small></h3></div>'+
-   data.examples.map(example).join('');
-  $('#jumpIndex').disabled=false;
+   '<div class="tabs" role="group" aria-label="教材"><button data-pane="examples">例文 <small>'+data.examples.length+'</small></button><button data-pane="related">関連語</button></div>'+
+   '<div id="examples" hidden></div><div id="related" hidden></div>';
+  if(data.cores.length>1)$("#body").prepend($(".tabs"));
+  await selectPane(pane);
  }catch(err){
   if(epoch===id)$('#body').innerHTML='教材を読み込めませんでした。<button id="retry">再読み込み</button>';
   console.error(err);
@@ -152,7 +200,7 @@ function sheet(jump){
  if(!jump&&!current)return;
  $('dialog strong').textContent=jump?'番号で移動':current.headword+' の索引';
  $('#sheet').innerHTML=jump?'<form><input aria-label="番号" type="number" inputmode="numeric" min="1" max="'+words().length+'" required placeholder="1〜'+words().length+'"><button>移動</button></form>':
- '<button data-link="top">先頭に戻る</button>'+current.examples.map((e,i)=>'<button data-link="ex'+i+'">'+esc(e.gloss||e.en)+'</button>').join('');
+ '<button data-link="top">先頭に戻る</button>'+(pane==='related'?[...document.querySelectorAll('.group')].map(el=>'<button data-link="'+el.id+'">'+esc(el.querySelector('h3').textContent)+'</button>'):current.examples.map((e,i)=>'<button data-link="ex'+i+'">'+esc(e.gloss||e.en)+'</button>')).join('');
  dialog.showModal();$('#sheet').scrollTop=0;
  if(jump){$('form input').focus();$('form').onsubmit=e=>{e.preventDefault();openWord(+$('form input').value)}}
 }
@@ -175,6 +223,8 @@ document.onclick=e=>{
  if(!b){if(e.target===dialog)dialog.close();return}
  const {say,n,book:dest,link}=b.dataset;
  if(say)speak(say);
+ else if(b.dataset.to)follow(b.dataset.to);
+ else if(b.dataset.pane)selectPane(b.dataset.pane);
  else if(n)openWord(+n);
  else if(dest&&dest!==book&&index)route(dest,null);
  else if(link){dialog.close();if(link==='top')article.scrollTop=0;else $('#'+link).scrollIntoView({block:'start'})}
@@ -206,7 +256,7 @@ async function init(){
   if(pack.build!=='__BUILD__')throw Error('version');
   index=pack.index;
   for(const w of all)books[w.book].push(w);
-  parse();window.onpopstate=parse;wide.onchange=parse;
+  parse();window.onpopstate=parse;wide.onchange=()=>{if(!number&&wide.matches)parse()};
  }catch{list.innerHTML='<p>単語帳を読み込めませんでした。</p><button id="reload">再読み込み</button>';$('#reload').onclick=()=>location.reload()}
 }
 init();

@@ -1,3 +1,4 @@
+import {buildRelated} from './related.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {execFileSync} from 'node:child_process';
@@ -8,7 +9,7 @@ const files=p=>fs.readdirSync(p).filter(f=>/^\d+\.json$/.test(f)).sort().map(f=>
 run('scripts/check-examples.mjs',...files('data/examples/main'),...files('data/examples/basic'),'--complete');
 run('scripts/check-core.mjs');
 const index={},catalog=[],stats={words:0,examples:0,drafts:0,cores:0,interpreted:0};
-const hidden=new Set();
+const hidden=new Set(),canonical=new Map();
 for(const book of ['basic','main']){
  const names=read(book==='basic'?'data/basic_wordlist.txt':'data/wordlist.txt').trim().split(/\r?\n/).map(s=>s.split('\t').at(-1));
  index[book]=[];
@@ -32,7 +33,7 @@ for(const book of ['basic','main']){
 index.core={};
 for(const book of ['main','basic'])index.core[book]=files('data/core/'+book).map(path=>{
  const {words}=JSON.parse(read(path));
- for(const w of words){stats.cores+=w.cores.length;stats.interpreted+=w.examples.filter(e=>e.gloss&&!hidden.has(w.id+'/'+e.key)).length}
+ for(const w of words){canonical.set(w.id,{word:w.headword,cores:w.cores});stats.cores+=w.cores.length;stats.interpreted+=w.examples.filter(e=>e.gloss&&!hidden.has(w.id+'/'+e.key)).length}
  return [+words[0].id.split(':')[1],path.slice(5)];
 });
 run('scripts/check-usage.mjs');
@@ -48,14 +49,15 @@ for(const file of fs.readdirSync('data/usage-links').filter(f=>/^(main|basic)-[0
 }
 const source=execFileSync('git',['rev-parse','HEAD:data'],{encoding:'utf8'}).trim();
 execFileSync('git',['diff','--exit-code','HEAD','--','data']);
-const build=createHash('sha256').update(source+read('app/main.js')+read('app/styles.css')+read('app/catalog.js')+read('app/index.html')+JSON.stringify(index)).digest('hex').slice(0,12);
+const build=createHash('sha256').update(source+read('scripts/related.mjs')+read('app/related.js')+read('app/main.js')+read('app/styles.css')+read('app/catalog.js')+read('app/index.html')+JSON.stringify(index)).digest('hex').slice(0,12);
 const out=process.argv[2]||'dist',base=out+'/assets/reap-20261216';
 fs.mkdirSync(base+'/data',{recursive:true});
 const save=(path,obj)=>fs.writeFileSync(path,JSON.stringify(obj));
 fs.cpSync('data',base+'/data/source',{recursive:true});
-for(const f of ['styles.css','main.js','catalog.js','index.html','manifest.webmanifest'])
+for(const f of ['styles.css','main.js','catalog.js','related.js','index.html','manifest.webmanifest'])
  fs.writeFileSync((f==='index.html'||f.endsWith('webmanifest')?out:base)+'/'+f,read('app/'+f).replaceAll('__BUILD__',build));
 save(base+'/data/catalog.json',catalog);
 save(base+'/data/lessons.json',{build,index,stats});
-save(out+'/release.json',{build,source, ...stats});
+const related=buildRelated(base+'/data/related',canonical);
+save(out+'/release.json',{build,source,...stats,related});
 console.log({build,source,...stats});

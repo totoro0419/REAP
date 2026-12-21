@@ -46,3 +46,8 @@ export async function lesson(index,{book,id,number:n}){
  });
  return {...w,examples,cores:d?.cores||[],sources:d?.sources||[w.url]};
 }
+export async function related({book,id,number}){
+ const pack=await packed('related/'+book+'-'+Math.floor((number-1)/250)+'.json');
+ if(!pack[id])throw Error('related '+id);
+ return pack[id];
+}
