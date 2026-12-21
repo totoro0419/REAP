@@ -1,5 +1,5 @@
 import {initQuiz} from './quiz.js?v=__BUILD__';
-import {settings} from './offline.js?v=__BUILD__';
+import {settings,startPWA} from './offline.js?v=__BUILD__';
 import {renderRelated} from './related.js?v=__BUILD__';
 import {catalog,readLesson,readRelated,focusPage} from './catalog.js?v=__BUILD__';
 const $=s=>document.querySelector(s);
@@ -328,6 +328,7 @@ async function init(){
   if(pack.build!=='__BUILD__')throw Error('version');
   index=pack.index;
   for(const w of all)books[w.book].push(w);
+  startPWA(index,books,toast);
   quiz=initQuiz({books,index,esc,sound,icon,visit,dialog,storage,toast,reduced});
   $('#readerTab').onclick=()=>tab(false);
   $('#quizTab').disabled=false;

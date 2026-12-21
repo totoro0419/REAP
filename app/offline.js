@@ -2,7 +2,7 @@ const root=new URL('./',document.baseURI).href,build='__BUILD__';
 const prefix='reap-reader:'+root,version=prefix+build,home=prefix+'home';
 const base='assets/reap-20261216/';
 export function resources(index,books){
- const paths=new Set(['manifest.webmanifest',...['quiz.js','mask.js','eligible.js','draw.js','main.js','offline.js','related.js','catalog.js','styles.css','data/catalog.json','data/lessons.json'].map(f=>base+f)]);
+ const paths=new Set(['manifest.webmanifest',...['icon-32','icon-180','icon-192','icon-512','maskable'].map(f=>'icons/'+f+'.png'),...['quiz.js','mask.js','eligible.js','draw.js','main.js','offline.js','related.js','catalog.js','styles.css','data/catalog.json','data/lessons.json'].map(f=>base+f)]);
  const data=f=>paths.add(base+'data/'+f);
  for(const book of ['main','basic']){
   for(const [,file] of [...index[book],...index.core[book]])data('source/'+file);
@@ -26,6 +26,12 @@ function paint(){
 export async function settings(dialog,index,books){
  dialog.querySelector('strong').textContent='設定';
  dialog.querySelector('#sheet').innerHTML='<div id="offline"><h3>オフライン教材</h3><p>Standard・Basic 全3,016語の例文、語源、語法、関連語をこの端末に保存します。約30 MB。読み上げは端末の音声環境によります。</p><progress max="100" hidden></progress><p role="status"></p><button></button></div>';
+ if(installEvent){
+  const install=document.createElement('button');
+  install.textContent='アプリをインストール';
+  install.onclick=async()=>{const e=installEvent;installEvent=null;install.remove();await e?.prompt()};
+  dialog.querySelector('#sheet').prepend(install);
+ }
  dialog.showModal();
  const button=dialog.querySelector('#offline button');
  paint();button.disabled=true;
@@ -85,4 +91,34 @@ async function download(urls){
  }catch(e){
   message=e.name==='QuotaExceededError'?'端末の空き容量が不足しています。':e.message==='version'?'更新を確認して再読み込みしてください。':'保存できませんでした。接続を確認して再試行してください。';
  }finally{running=false;paint()}
+}
+
+let installEvent;
+if(typeof window.addEventListener==='function'){
+ window.addEventListener('beforeinstallprompt',e=>{installEvent=e});
+}
+export function startPWA(index,books,toast){
+ if(!navigator.serviceWorker||!window.caches)return;
+ navigator.serviceWorker.register(root+'sw.js',{scope:root,updateViaCache:'none'}).catch(()=>{});
+ const urls=resources(index,books);
+ async function sync(){
+  if(running||saved||!navigator.onLine)return;
+  try{
+   const shell=await caches.match(root,{cacheName:home});
+   if(shell&&(await shell.text()).includes('main.js?v='+build)){
+    const keys=new Set((await (await caches.open(version)).keys()).map(k=>k.url));
+    if(urls.every(u=>keys.has(u)))return;
+   }
+   if(running)return;
+   toast('オフライン教材を保存します。完了まで開いたままにしてください。');
+   await download(urls);
+   toast(message);
+  }catch{toast('設定から教材の保存を再試行してください。')}
+ }
+ function auto(){
+  window.addEventListener('online',sync);
+  sync();
+ }
+ window.addEventListener('appinstalled',()=>{installEvent=null;auto()});
+ if(matchMedia('(display-mode: standalone)').matches||navigator.standalone)auto();
 }
