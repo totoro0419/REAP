@@ -165,7 +165,8 @@ async function show(w,id,scroll){
   if(epoch!==id)return;
   current=data;storage.set('last-'+book,number);resume();
   $('#body').innerHTML=current.cores.map(coreHTML).join('')+
-   '<div id="examples">'+current.examples.map(example).join('')+'</div><div id="related"></div>';
+   (current.examples.length?'<section id="examples"><h2>例文 <small>'+current.examples.length+'</small></h2>'+current.examples.map(example).join('')+'</section>':'')+
+   '<div id="related"></div>';
   $('#jumpIndex').disabled=false;
   await appendRelated(w,id,scroll);
  }catch(err){
