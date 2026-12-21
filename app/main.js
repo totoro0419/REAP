@@ -20,6 +20,26 @@ const pad=n=>String(n).padStart(4,'0');
 const name=b=>b==='basic'?'Basic':'Standard';
 const sound=t=>'<button class="sound" data-say="'+esc(t)+'" aria-label="読み上げ '+esc(t)+'">'+icon('sound')+'</button>';
 const storage={get(k){try{return localStorage.getItem('reap-'+k)}catch{}},set(k,v){try{localStorage.setItem('reap-'+k,v)}catch{}}};
+const themes=[
+ ['green','緑','#086849'],['blue','青','#235eac'],['purple','紫','#7241a6'],
+ ['rose','ローズ','#ad365e'],['amber','琥珀','#94500b'],['slate','グレー','#475569']
+];
+function applyTheme(id){
+ const [key,,color]=themes.find(t=>t[0]===id)||themes[0];
+ const root=document.documentElement;
+ root.dataset.theme=key;
+ root.style.setProperty('--green',color);
+}
+applyTheme(storage.get('theme'));
+function openSettings(){
+ settings(dialog,index,books);
+ const choices=themes.map(([id,label,color])=>
+  '<label><input type="radio" name="theme" value="'+id+'"'+(document.documentElement.dataset.theme===id?' checked':'')+'><span style="--sample:'+color+'">'+label+'</span></label>'
+ ).join('');
+ $('#sheet').insertAdjacentHTML('afterbegin','<fieldset id="themes"><legend>テーマ色</legend>'+choices+'</fieldset>');
+ $('#themes').onchange=e=>{applyTheme(e.target.value);storage.set('theme',e.target.value)};
+ $('#sheet').scrollTop=0;
+}
 const books={main:[],basic:[]},views={main:{q:'',y:0},basic:{q:'',y:0}};
 let book,number,index,current,filtered=[],epoch=0,timer;
 const words=()=>books[book];
@@ -240,7 +260,7 @@ document.onclick=e=>{
   motion.onfinish=()=>{if(b.getAttribute('aria-expanded')==='false')translation.hidden=true};
   return;
  }
- if(b.matches('.settings'))return settings(dialog,index,books);
+ if(b.matches('.settings'))return openSettings();
  if(say)speak(say);
  else if(b.dataset.to)follow(b.dataset.to);
  else if(b.id==='retryRelated')appendRelated(words()[number-1],epoch);
