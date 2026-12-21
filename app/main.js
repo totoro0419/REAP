@@ -36,21 +36,18 @@ function highlight(){
  $('.active')?.classList.remove('active');
  $('#r'+number)?.classList.add('active');
 }
-let pane='examples',positions={},originBook,request=0;
+let originBook;
 function snapshot(){
- if(number&&current)positions[pane]=article.scrollTop;
- return {pane,positions,originBook};
+ return {scroll:article.scrollTop,originBook};
 }
 function route(b,n,mode='pushState',state={}){
  if(!books[b])return;
- request++;
  const changed=book!==b;
  if(book&&changed&&(!number||wide.matches))views[book]={q:search.value,y:list.scrollTop};
- pane=state.pane||'examples';positions=state.positions||{};
  originBook=state.originBook||b;
  book=b;
  number=n?Math.max(1,Math.min(words().length,n)):null;
- if(mode)history[mode]({pane,positions,originBook},'','#/'+b+(number?'/'+number:''));
+ if(mode)history[mode]({originBook},'','#/'+b+(number?'/'+number:''));
  if(!number&&wide.matches)number=words()[last()-1]?last():1;
  storage.set('book',b);
  document.body.classList.toggle('reading',!!number);
@@ -62,7 +59,7 @@ function route(b,n,mode='pushState',state={}){
  highlight();resume();dialog.close();window.speechSynthesis?.cancel();epoch++;
  if(number){
   if(wide.matches)$('#r'+number)?.scrollIntoView({block:'nearest'});
-  show(words()[number-1],epoch);
+  show(words()[number-1],epoch,state.scroll);
  }else{
   document.title='REAP｜'+name(book);
   if(!changed)list.scrollTop=views[b].y;
@@ -71,7 +68,7 @@ function route(b,n,mode='pushState',state={}){
 function openWord(n){
  if(!number||wide.matches)views[book]={q:search.value,y:list.scrollTop};
  const fromList=!number||$('aside').matches(':focus-within');
- search.blur();route(book,n,number?'replaceState':'pushState',fromList?{}:{pane,originBook});
+ search.blur();route(book,n,number?'replaceState':'pushState',fromList?{}:{originBook});
 }
 function parse(){
  const m=location.hash.match(/^#\/(main|basic)(?:\/(\d+))?/);
@@ -139,39 +136,20 @@ function follow(to){
  const [b,n]=to.split(':');
  route(b,+n,'pushState',{originBook});
 }
-async function selectPane(next){
- if(!current||next===pane&&$("#"+pane)?.dataset.ready)return;
- const ticket=++request;
- if(next!==pane){
-  positions[pane]=article.scrollTop;
-  pane=next;
-  history.replaceState({pane,positions,originBook},'');
- }
- const rel=pane==='related',panel=$('#'+pane);
- for(const button of document.querySelectorAll('[data-pane]'))
-  button.setAttribute('aria-pressed',button.dataset.pane===pane);
- $('#examples').hidden=rel;$('#related').hidden=!rel;
- $('#jumpIndex').disabled=true;
- if(!panel.dataset.ready){
-  if(rel){
-   panel.textContent='読み込み中…';
-   try{
-    const data=await related(words()[number-1]);
-    if(ticket!==request)return;
-    panel.innerHTML=renderRelated(data,{esc,sound,icon});
-   }catch{
-    if(ticket===request)panel.innerHTML='<button data-pane="related">関連語を再読み込み</button>';
-    return;
-   }
-  }else panel.innerHTML=current.examples.map(example).join('');
+async function appendRelated(w,id,scroll=0){
+ const panel=$('#related');
+ panel.textContent='読み込み中…';
+ try{
+  const data=await related(w);
+  if(epoch!==id)return;
+  panel.innerHTML=renderRelated(data,{esc,sound,icon});
   panel.dataset.ready='1';
+  if(scroll)article.scrollTop=scroll;
+ }catch{
+  if(epoch===id)panel.innerHTML='<button id="retryRelated">関連語を再読み込み</button>';
  }
- article.scrollTop=positions[pane]||0;
- $('#jumpIndex').disabled=false;
- if(!matchMedia('(prefers-reduced-motion: reduce)').matches)
-  panel.animate([{opacity:.6},{opacity:1}],{duration:115});
 }
-async function show(w,id){
+async function show(w,id,scroll){
  current=null;article.scrollTop=0;
  const heading=name(book)+'   /   '+pad(number);
  $('#location').textContent=heading;
@@ -187,10 +165,9 @@ async function show(w,id){
   if(epoch!==id)return;
   current=data;storage.set('last-'+book,number);resume();
   $('#body').innerHTML=current.cores.map(coreHTML).join('')+
-   '<div class="tabs" role="group" aria-label="教材"><button data-pane="examples">例文 <small>'+data.examples.length+'</small></button><button data-pane="related">関連語</button></div>'+
-   '<div id="examples" hidden></div><div id="related" hidden></div>';
-  if(data.cores.length>1)$("#body").prepend($(".tabs"));
-  await selectPane(pane);
+   '<div id="examples">'+current.examples.map(example).join('')+'</div><div id="related"></div>';
+  $('#jumpIndex').disabled=false;
+  await appendRelated(w,id,scroll);
  }catch(err){
   if(epoch===id)$('#body').innerHTML='教材を読み込めませんでした。<button id="retry">再読み込み</button>';
   console.error(err);
@@ -200,7 +177,7 @@ function sheet(jump){
  if(!jump&&!current)return;
  $('dialog strong').textContent=jump?'番号で移動':current.headword+' の索引';
  $('#sheet').innerHTML=jump?'<form><input aria-label="番号" type="number" inputmode="numeric" min="1" max="'+words().length+'" required placeholder="1〜'+words().length+'"><button>移動</button></form>':
- '<button data-link="top">先頭に戻る</button>'+(pane==='related'?[...document.querySelectorAll('.group')].map(el=>'<button data-link="'+el.id+'">'+esc(el.querySelector('h3').textContent)+'</button>'):current.examples.map((e,i)=>'<button data-link="ex'+i+'">'+esc(e.gloss||e.en)+'</button>')).join('');
+ '<button data-link="top">先頭に戻る</button>'+current.examples.map((e,i)=>'<button data-link="ex'+i+'">'+esc(e.gloss||e.en)+'</button>').join('')+[...document.querySelectorAll('.group')].map(el=>'<button data-link="'+el.id+'">'+esc(el.querySelector('h2').textContent)+'</button>').join('');
  dialog.showModal();$('#sheet').scrollTop=0;
  if(jump){$('form input').focus();$('form').onsubmit=e=>{e.preventDefault();openWord(+$('form input').value)}}
 }
@@ -224,7 +201,7 @@ document.onclick=e=>{
  const {say,n,book:dest,link}=b.dataset;
  if(say)speak(say);
  else if(b.dataset.to)follow(b.dataset.to);
- else if(b.dataset.pane)selectPane(b.dataset.pane);
+ else if(b.id==='retryRelated')appendRelated(words()[number-1],epoch);
  else if(n)openWord(+n);
  else if(dest&&dest!==book&&index)route(dest,null);
  else if(link){dialog.close();if(link==='top')article.scrollTop=0;else $('#'+link).scrollIntoView({block:'start'})}

@@ -6,34 +6,34 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict');
  const errors=[];p.on('pageerror',e=>errors.push(String(e)));
  const base=process.argv[2]||'http://127.0.0.1:8123/';
  const wait=s=>p.waitForSelector(s),click=s=>p.locator(s).first().click(),y=()=>p.locator('article').evaluate(a=>a.scrollTop);
- const tab=async name=>{const box=await p.locator('[data-pane='+name+']').boundingBox();await p.touchscreen.tap(box.x+30,box.y+20)};
  const photo=async name=>{await p.waitForTimeout(160);await p.screenshot({path:'/tmp/'+name+'.png'})};
  await p.goto(base);await wait('#r1');await p.fill('#search','agree');await click('#r1 button');await wait('.example');
- await p.locator('article').evaluate(a=>a.scrollTop=517);
- await tab('related');await wait('.group');await photo('family');
- await click('[data-link=synonyms]');await photo('compare');
- const top=await y();assert(top>0);
- await tab('examples');assert.equal(await y(),517);
- await tab('related');assert.equal(await y(),top);
+ await wait('#family');
+ assert.equal(await p.locator('[data-pane],.tabs').count(),0);
+ assert.deepEqual(await p.locator('.group h2').evaluateAll(xs=>xs.map(x=>x.firstChild.textContent.trim())),['関連語','類義語','対義語']);
+ assert(await p.locator('#family').evaluate(el=>el.offsetTop>=document.querySelector('.example:last-child').offsetTop));
+ await click('#jumpIndex');await click('[data-link=family]');await photo('family');
+ await click('#jumpIndex');await click('[data-link=synonyms]');await photo('compare');
+ assert(await y()>0);
  await p.evaluate(()=>{window.spoken=[];speechSynthesis.speak=u=>spoken.push(u.text)});
- await click('#forms .sound');assert.deepEqual(await p.evaluate(()=>spoken),['agreement']);
+ await click('#family .sound');assert.deepEqual(await p.evaluate(()=>spoken),['agreement']);
  const follow=async selector=>{
   const btn=p.locator(selector).first(),head=await btn.innerText();
   await btn.click();await wait('.example');assert.equal(await p.textContent('h1'),head.trim());
  };
- await p.locator('article').evaluate(a=>a.scrollTop=290);await follow('[data-to="basic:530"]');assert(p.url().endsWith('basic/530'));
- await tab('related');await wait('.group');
+ await click('#jumpIndex');await click('[data-link=family]');const position=await y();await follow('[data-to="basic:530"]');assert(p.url().endsWith('basic/530'));
+ await wait('.group');
  await follow('.term[data-to]');await p.goBack();await wait('.group');
  assert.equal(await p.textContent('h1'),'agreement');
- await p.goBack();await wait('.group');assert.equal(await p.textContent('h1'),'agree');assert.equal(await y(),290);
+ await p.goBack();await wait('.group');assert.equal(await p.textContent('h1'),'agree');assert.equal(await y(),position);
  await click('#next');await wait('.group');assert.equal(await p.textContent('h1'),'oppose');
  await click('#back');assert.equal(await p.inputValue('#search'),'agree');
  if(!process.env.SMOKE){
  for(const route of ['main/44','main/60','main/99','main/100','main/176','main/1017','basic/1','basic/4','basic/5','basic/52','basic/65','basic/278','basic/416','basic/446','basic/533']){
-  await p.goto(base+'#/'+route);await wait('.example');await click('[data-pane=related]');await wait('#related[data-ready]');
+  await p.goto(base+'#/'+route);await wait('.example');await p.waitForSelector('#related[data-ready]',{state:'attached'});
   const n=await p.locator('.relative').count();
   console.log(route,await p.textContent('h1'),n);
-  assert.equal(await p.locator('.empty').count(),n?0:1);
+  if(!n)assert.equal(await p.innerText('#related'),'');
   assert(await p.locator('article').evaluate(a=>a.scrollWidth<=a.clientWidth));
   if(route==='basic/65'){
    assert.equal(n,23);
