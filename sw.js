@@ -23,6 +23,6 @@ self.addEventListener('fetch',event=>{
  if(req.method!=='GET'||!url.href.startsWith(root))return;
  const path=url.href.slice(root.length).split('?')[0];
  if(req.mode==='navigate'?['','index.html'].includes(path):
-   (path.startsWith('assets/reap-20261216/')||path==='manifest.webmanifest')&&/^[a-f0-9]{12}$/.test(url.searchParams.get('v')))
+   (path.startsWith('assets/reap-20261216/')||path.startsWith('icons/')||path==='manifest.webmanifest')&&/^[a-f0-9]{12}$/.test(url.searchParams.get('v')))
   event.respondWith(serve(req,url));
 });
