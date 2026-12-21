@@ -10,7 +10,7 @@
 </head><body>
 <div id="tabs" aria-label="学習モード">
 <button id="readerTab" aria-pressed="true">単語帳</button><button id="quizTab" aria-pressed="false" disabled>クイズ</button>
-<button hidden id="configure" aria-label="出題設定" title="出題設定"></button></div>
+<button hidden id="configure" aria-label="クイズを中断" title="中断して出題設定へ"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="4"/></svg>中断</button></div>
 <div id="reader">
 <aside>
 <header><div class="logo"><svg aria-hidden="true" viewBox="0 0 388 388"><path fill="white" d="M88 318V211C88 121 133 80 224 80Q278 80 306 59C303 138 284 211 212 231C239 246 260 304 301 316Q305 318 301 320C217 353 212 233 139 244V318Q139 327 130 327H97Q88 327 88 318Z M106 248C129 168 208 197 249 123C194 185 119 133 106 248Z" fill-rule="evenodd"/></svg>REAP</div><button id="resume" hidden></button><button class="settings" aria-label="設定" title="設定"></button></header>
@@ -25,8 +25,9 @@
 <input type="range" id="range" min="1" aria-label="単語番号"><output hidden></output></nav>
 </main></div>
 <div id="quiz" hidden>
-<div id="stage"><div id="card"></div></div>
-<div id="grades">
+<div id="setup"></div>
+<div id="stage" hidden><div id="card"></div></div>
+<div id="grades" hidden>
 <button id="miss" disabled aria-label="不正解" title="不正解"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
 <button id="undo" disabled aria-label="判定を取り消す" title="判定を取り消す"><svg viewBox="0 0 24 24"><path d="M8 4 3 9l5 5M4 9h10a6 6 0 0 1 0 12h-3"/></svg></button>
 <button id="hit" disabled aria-label="正解" title="正解"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/></svg></button>

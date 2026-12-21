@@ -180,7 +180,21 @@ body{flex-direction:column}
 #tabs{position:relative;display:flex;justify-content:center;align-items:center;gap:14px;border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
 #tabs [aria-pressed]{padding:0 12px;border-radius:0;color:var(--dim);font-size:15px;border-bottom:3px solid transparent;padding-top:3px}
 #tabs [aria-pressed=true]{color:var(--green);border-color:currentColor}
-#configure{position:absolute;right:max(12px,calc(50% - 360px));width:44px}
+#configure{position:absolute;right:max(6px,calc(50% - 360px));gap:3px;font-size:13px}
+#configure svg{width:16px}
+#setup{flex:1;overflow:auto;padding:clamp(18px,6dvh,64px) 24px calc(24px + env(safe-area-inset-bottom))}
+#setup #options{max-width:460px;margin:auto;gap:0;font-size:16px}
+#options h2{margin:0 0 14px;font-size:24px;letter-spacing:.03em}
+#setup #options label{min-height:64px;border-bottom:1px solid var(--line);cursor:pointer}
+#options .rangeTitle{display:flex;justify-content:space-between;align-items:center;margin-top:8px}
+#options .bounds{padding:4px 0 20px;border-bottom:1px solid var(--line)}
+#setup #options input[type=number]{background:var(--surface,#f5f8f6);font-size:18px}
+#setup #options input[type=checkbox]{appearance:none;background:#a0aaa6;border:0;border-radius:24px;width:46px;height:27px;padding:3px;margin:0;transition:background .13s}
+#options input[type=checkbox]:before{content:"";display:block;width:21px;height:21px;border-radius:50%;background:white;transition:transform .13s}
+#setup #options input:checked{background:var(--green)}
+#options input:checked:before{transform:translateX(19px)}
+#options label:has(input:disabled){opacity:.48}
+#setup #options button[type=submit]{margin-top:28px;border-radius:14px}
 #quiz{flex-direction:column}
 #stage{flex:1;overflow:hidden auto;touch-action:pan-y pinch-zoom;overscroll-behavior:contain;overflow-anchor:none}
 #card{min-height:100%;margin:auto;max-width:750px;padding:clamp(36px,24dvh,270px) max(24px,5%) 36px;overflow-wrap:anywhere;transition:transform .14s ease-out}
@@ -200,7 +214,7 @@ body{flex-direction:column}
 #explain .term{font-size:27px}
 #explain .core h2{font-size:18px;line-height:1.6}
 #explain .usage{margin-top:20px}
-#grades{display:flex;align-items:center;gap:12px;max-width:560px;width:100%;margin:auto;padding:12px 22px calc(14px + env(safe-area-inset-bottom))}
+#grades:not([hidden]){display:flex;align-items:center;gap:12px;max-width:560px;width:100%;margin:auto;padding:12px 22px calc(14px + env(safe-area-inset-bottom))}
 #grades button:not(#undo){flex:1;min-height:58px;border-radius:20px}
 #grades svg{width:26px;height:26px;stroke-width:2.2}
 #grades #miss{background:#fceeed;color:#b33638}
