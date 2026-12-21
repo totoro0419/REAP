@@ -140,7 +140,8 @@ function example(e,i){
  (e.patterns.length?'<div hidden class="usage" id="usage'+i+'"></div>':'')+
  (hint?'<div class="context">'+esc(hint)+'</div>':'')+
  (e.gloss?'<div class="meaning">'+esc(e.interpretation)+' <strong>→ '+esc(e.gloss)+'</strong></div>':'')+
- note+'<div class="ja">'+esc(e.ja)+'</div>';
+ note+'<button class="translation" aria-expanded="false" aria-controls="ja'+i+'">和訳'+icon('down')+'</button>'+
+ '<div hidden class="ja" id="ja'+i+'">'+esc(e.ja)+'</div>';
  return '<section id="ex'+i+'" class="example">'+content+'</section>';
 }
 function follow(to){
@@ -211,6 +212,12 @@ document.onclick=e=>{
  const b=e.target.closest('button');
  if(!b){if(e.target===dialog)dialog.close();return}
  const {say,n,book:dest,link}=b.dataset;
+ if(b.matches('.translation')){
+  const translation=document.getElementById(b.getAttribute('aria-controls'));
+  translation.hidden=!translation.hidden;
+  b.setAttribute('aria-expanded',String(!translation.hidden));
+  return;
+ }
  if(b.matches('.settings'))return settings(dialog,index,books);
  if(say)speak(say);
  else if(b.dataset.to)follow(b.dataset.to);
