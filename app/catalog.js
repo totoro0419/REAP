@@ -51,3 +51,31 @@ export async function related({book,id,number}){
  if(!pack[id])throw Error('related '+id);
  return pack[id];
 }
+
+// Share both in-flight requests and parsed lessons with the foreground reader.
+const pages=new Map();
+function cachedPart(w,key,load){
+ let page=pages.get(w.id);
+ if(!page){page={};pages.set(w.id,page)}
+ return page[key]??=load().catch(error=>{delete page[key];throw error});
+}
+export const readLesson=(index,w)=>cachedPart(w,'lesson',()=>lesson(index,w));
+export const readRelated=w=>cachedPart(w,'related',()=>related(w));
+let generation=0,delay;
+export function focusPage(index,words,n){
+ clearTimeout(delay);
+ const ticket=++generation;
+ const nearby=n?[0,1,-1,2,-2].map(d=>words[n-1+d]).filter(Boolean):[];
+ const keep=new Set(nearby.map(w=>w.id));
+ for(const id of pages.keys())if(!keep.has(id))pages.delete(id);
+ if(!n)return;
+ return function schedule(){
+  if(ticket!==generation)return;
+  delay=setTimeout(async()=>{
+   for(const w of nearby.slice(1)){
+    if(ticket!==generation)return;
+    await Promise.allSettled([readLesson(index,w),readRelated(w)]);
+   }
+  },90);
+ };
+}

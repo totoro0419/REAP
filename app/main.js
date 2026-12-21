@@ -1,6 +1,6 @@
 import {settings} from './offline.js?v=__BUILD__';
 import {renderRelated} from './related.js?v=__BUILD__';
-import {catalog,lesson,related} from './catalog.js?v=__BUILD__';
+import {catalog,readLesson,readRelated,focusPage} from './catalog.js?v=__BUILD__';
 const $=s=>document.querySelector(s);
 const list=$('#list'),article=$('article'),search=$('#search'),range=$('#range'),dialog=$('dialog');
 const wide=matchMedia('(min-width: 860px)');
@@ -47,6 +47,7 @@ function snapshot(){
 function route(b,n,mode='pushState',state={}){
  if(!books[b])return;
  if(mode==='pushState')history.replaceState(snapshot(),'',number?'#/'+book+'/'+number:'#/'+book);
+ const previous=number;
  const changed=book!==b;
  if(book&&changed&&(!number||wide.matches))views[book]={q:search.value,y:list.scrollTop};
  originBook=state.originBook||b;
@@ -68,8 +69,9 @@ function route(b,n,mode='pushState',state={}){
  highlight();resume();dialog.close();window.speechSynthesis?.cancel();epoch++;
  if(number){
   if(wide.matches)$('#r'+number)?.scrollIntoView({block:'nearest'});
-  show(words()[number-1],epoch,state.scroll);
+  show(words()[number-1],epoch,state.scroll,changed||!previous?0:Math.sign(number-previous));
  }else{
+  focusPage(index,words(),null);
   document.title='REAP｜'+name(book);
   if(!changed)list.scrollTop=views[b].y;
  }
@@ -152,7 +154,7 @@ async function appendRelated(w,id,scroll=0){
  const panel=$('#related');
  panel.textContent='読み込み中…';
  try{
-  const data=await related(w);
+  const data=await readRelated(w);
   if(epoch!==id)return;
   panel.innerHTML=renderRelated(data,{esc,sound,icon});
   panel.dataset.ready='1';
@@ -161,7 +163,11 @@ async function appendRelated(w,id,scroll=0){
   if(epoch===id)panel.innerHTML='<button id="retryRelated">関連語を再読み込み</button>';
  }
 }
-async function show(w,id,scroll){
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+let pageMotion;
+async function show(w,id,scroll,direction){
+ pageMotion?.cancel();
+ const preload=focusPage(index,words(),number);
  current=null;article.scrollTop=0;
  const heading=name(book)+'   /   '+pad(number);
  $('#location').textContent=heading;
@@ -173,13 +179,20 @@ async function show(w,id,scroll){
  document.title=w.headword+' · REAP';
  article.innerHTML='<div class="title"><h1 lang="en">'+esc(w.headword)+'</h1>'+sound(w.headword)+'</div><div id="body">読み込み中…</div>';
  try{
-  const data=await lesson(index,w);
+  const data=await readLesson(index,w);
   if(epoch!==id)return;
   current=data;storage.set('last-'+book,number);resume();
   $('#body').innerHTML=current.cores.map(coreHTML).join('')+
    (current.examples.length?'<section id="examples"><h2>例文 <small>'+current.examples.length+'</small></h2>'+current.examples.map(example).join('')+'</section>':'')+
    '<div id="related"></div>';
   $('#jumpIndex').disabled=false;
+  if(!reduced.matches&&scroll==null){
+   pageMotion=article.animate([
+    {opacity:.72,transform:direction?'translateX('+direction*14+'px)':'translateY(6px)'},
+    {opacity:1,transform:'none'}
+   ],{duration:165,easing:'cubic-bezier(.2,.75,.25,1)'});
+  }
+  preload();
   await appendRelated(w,id,scroll);
  }catch(err){
   if(epoch===id)$('#body').innerHTML='教材を読み込めませんでした。<button id="retry">再読み込み</button>';
@@ -214,8 +227,17 @@ document.onclick=e=>{
  const {say,n,book:dest,link}=b.dataset;
  if(b.matches('.translation')){
   const translation=document.getElementById(b.getAttribute('aria-controls'));
-  translation.hidden=!translation.hidden;
-  b.setAttribute('aria-expanded',String(!translation.hidden));
+  const open=b.getAttribute('aria-expanded')!=='true';
+  b.setAttribute('aria-expanded',String(open));
+  const start=translation.getBoundingClientRect().height;
+  translation.getAnimations().forEach(a=>a.cancel());
+  translation.hidden=false;
+  if(reduced.matches){translation.hidden=!open;return}
+  const motion=translation.animate([
+   {height:start+'px',opacity:open?0:1,marginBottom:open?'0px':'15px'},
+   {height:open?translation.scrollHeight+'px':'0px',opacity:open?1:0,marginBottom:open?'15px':'0px'}
+  ],{duration:open?170:125,easing:'cubic-bezier(.2,.75,.25,1)'});
+  motion.onfinish=()=>{if(b.getAttribute('aria-expanded')==='false')translation.hidden=true};
   return;
  }
  if(b.matches('.settings'))return settings(dialog,index,books);
