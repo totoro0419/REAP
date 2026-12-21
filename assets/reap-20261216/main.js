@@ -1,6 +1,6 @@
-import {settings} from './offline.js?v=db5dee37ce61';
-import {renderRelated} from './related.js?v=db5dee37ce61';
-import {catalog,lesson,related} from './catalog.js?v=db5dee37ce61';
+import {settings} from './offline.js?v=412f03c53f50';
+import {renderRelated} from './related.js?v=412f03c53f50';
+import {catalog,lesson,related} from './catalog.js?v=412f03c53f50';
 const $=s=>document.querySelector(s);
 const list=$('#list'),article=$('article'),search=$('#search'),range=$('#range'),dialog=$('dialog');
 const wide=matchMedia('(min-width: 860px)');
@@ -140,7 +140,8 @@ function example(e,i){
  (e.patterns.length?'<div hidden class="usage" id="usage'+i+'"></div>':'')+
  (hint?'<div class="context">'+esc(hint)+'</div>':'')+
  (e.gloss?'<div class="meaning">'+esc(e.interpretation)+' <strong>→ '+esc(e.gloss)+'</strong></div>':'')+
- note+'<div class="ja">'+esc(e.ja)+'</div>';
+ note+'<button class="translation" aria-expanded="false" aria-controls="ja'+i+'">和訳'+icon('down')+'</button>'+
+ '<div hidden class="ja" id="ja'+i+'">'+esc(e.ja)+'</div>';
  return '<section id="ex'+i+'" class="example">'+content+'</section>';
 }
 function follow(to){
@@ -211,6 +212,12 @@ document.onclick=e=>{
  const b=e.target.closest('button');
  if(!b){if(e.target===dialog)dialog.close();return}
  const {say,n,book:dest,link}=b.dataset;
+ if(b.matches('.translation')){
+  const translation=document.getElementById(b.getAttribute('aria-controls'));
+  translation.hidden=!translation.hidden;
+  b.setAttribute('aria-expanded',String(!translation.hidden));
+  return;
+ }
  if(b.matches('.settings'))return settings(dialog,index,books);
  if(say)speak(say);
  else if(b.dataset.to)follow(b.dataset.to);
@@ -254,7 +261,7 @@ $('#next').insertAdjacentHTML('beforeend',icon('right'));
 async function init(){
  try{
   const [all,pack]=await catalog();
-  if(pack.build!=='db5dee37ce61')throw Error('version');
+  if(pack.build!=='412f03c53f50')throw Error('version');
   index=pack.index;
   for(const w of all)books[w.book].push(w);
   parse();window.onpopstate=parse;wide.onchange=()=>{if(!number&&wide.matches)parse()};
