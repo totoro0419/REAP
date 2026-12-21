@@ -15,7 +15,7 @@ aside{padding:0 18px}
 header,#bar,.sub,nav div{justify-content:space-between}
 header{height:70px;flex:none}
 .logo{font-size:23px;gap:8px;font-weight:800;letter-spacing:.06em;color:var(--green)}
-.logo svg{fill:currentColor;stroke:none;width:30px;height:30px}
+.logo svg{background:var(--green);background-image:linear-gradient(145deg,#ffffff18,transparent 45%,#0004);border-radius:7px;fill:white;stroke:none;width:30px;height:30px}
 #resume{font-size:12px;max-width:56%;overflow-wrap:anywhere}
 #resume svg{width:15px}
 #books{background:var(--surface,#f1f5f3);border-radius:13px;padding:4px;gap:4px}
