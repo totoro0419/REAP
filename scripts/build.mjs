@@ -49,13 +49,14 @@ for(const file of fs.readdirSync('data/usage-links').filter(f=>/^(main|basic)-[0
 }
 const source=execFileSync('git',['rev-parse','HEAD:data'],{encoding:'utf8'}).trim();
 execFileSync('git',['diff','--exit-code','HEAD','--','data']);
-const build=createHash('sha256').update(source+read('scripts/related.mjs')+read('app/related.js')+read('app/main.js')+read('app/styles.css')+read('app/catalog.js')+read('app/index.html')+JSON.stringify(index)).digest('hex').slice(0,12);
+const build=createHash('sha256').update(source+read('app/offline.js')+read('app/sw.js')+read('scripts/related.mjs')+read('app/related.js')+read('app/main.js')+read('app/styles.css')+read('app/catalog.js')+read('app/index.html')+JSON.stringify(index)).digest('hex').slice(0,12);
 const out=process.argv[2]||'dist',base=out+'/assets/reap-20261216';
 fs.mkdirSync(base+'/data',{recursive:true});
 const save=(path,obj)=>fs.writeFileSync(path,JSON.stringify(obj));
 fs.cpSync('data',base+'/data/source',{recursive:true});
-for(const f of ['styles.css','main.js','catalog.js','related.js','index.html','manifest.webmanifest'])
+for(const f of ['styles.css','offline.js','main.js','catalog.js','related.js','index.html','manifest.webmanifest'])
  fs.writeFileSync((f==='index.html'||f.endsWith('webmanifest')?out:base)+'/'+f,read('app/'+f).replaceAll('__BUILD__',build));
+fs.copyFileSync('app/sw.js',out+'/sw.js');
 save(base+'/data/catalog.json',catalog);
 save(base+'/data/lessons.json',{build,index,stats});
 const related=buildRelated(base+'/data/related',canonical);

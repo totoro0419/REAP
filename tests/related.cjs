@@ -26,9 +26,9 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict');
  };
  await click('#jumpIndex');await click('[data-link=family]');const position=await y();await follow('[data-to="basic:530"]');assert(p.url().endsWith('basic/530'));
  await wait('.group');
- await follow('.term[data-to]');await p.goBack();await wait('.group');
+ await follow('.term[data-to]');await click("#return");await wait('.group');
  assert.equal(await p.textContent('h1'),'agreement');
- await p.goBack();await wait('.group');assert.equal(await p.textContent('h1'),'agree');assert.equal(await y(),position);
+ await click("#return");await wait('.group');assert.equal(await p.textContent('h1'),'agree');assert.equal(await y(),position);
  await click('#next');await wait('.group');assert.equal(await p.textContent('h1'),'oppose');
  await click('#back');assert.equal(await p.inputValue('#search'),'agree');
  if(!process.env.SMOKE){
