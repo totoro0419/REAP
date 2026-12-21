@@ -129,3 +129,14 @@ article{scroll-padding-top:10px}
  .sound{transition:transform .1s}
  .sound:active{transform:scale(.9);background:var(--pale)}
 }
+#bar button,.settings{flex:none;min-width:44px}
+#bar #return{margin-left:-6px}
+#location{flex:1;text-align:center}
+#offline{padding:12px 0 6px}
+#offline p{font-size:14px;line-height:1.75;color:var(--dim);margin:10px 0 16px}
+#offline p[role]{color:var(--green)}
+#offline progress{width:100%;accent-color:var(--green)}
+#offline button{width:100%;background:var(--green);color:white;min-height:48px}
+#offline button:disabled{background:var(--pale);color:var(--green);opacity:1}
+@media(max-width:859px){#back,#jumpIndex{font-size:0;gap:0}#bar{padding:0 8px}#resume{max-width:48%}}
+@media(min-width:860px){#bar .settings{display:none}}

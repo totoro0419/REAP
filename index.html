@@ -2,18 +2,18 @@
 <html lang="ja"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#ffffff"><title>REAP｜英単語帳</title>
-<link rel="manifest" href="./manifest.webmanifest?v=45cc4edb2da8">
-<link rel="stylesheet" href="./assets/reap-20261216/styles.css?v=45cc4edb2da8">
-<script type="module" src="./assets/reap-20261216/main.js?v=45cc4edb2da8"></script>
+<link rel="manifest" href="./manifest.webmanifest?v=db5dee37ce61">
+<link rel="stylesheet" href="./assets/reap-20261216/styles.css?v=db5dee37ce61">
+<script type="module" src="./assets/reap-20261216/main.js?v=db5dee37ce61"></script>
 </head><body>
 <aside>
-<header><div class="logo"><svg viewBox="0 0 34 34" fill="currentColor"><path d="M3 4Q16 4 16 17Q3 17 3 4M31 1Q31 17 18 17Q18 1 31 1M3 17Q16 17 16 31Q3 31 3 17M31 17Q31 31 18 31Q18 17 31 17"/></svg>REAP</div><button id="resume" hidden></button></header>
+<header><div class="logo"><svg viewBox="0 0 34 34" fill="currentColor"><path d="M3 4Q16 4 16 17Q3 17 3 4M31 1Q31 17 18 17Q18 1 31 1M3 17Q16 17 16 31Q3 31 3 17M31 17Q31 31 18 31Q18 17 31 17"/></svg>REAP</div><button id="resume" hidden></button><button class="settings" aria-label="設定" title="設定"></button></header>
 <div id="books"><button data-book="main">Standard <small>2,300</small></button><button data-book="basic">Basic <small>716</small></button></div>
 <label id="find"><input type="search" id="search" autocomplete="off" placeholder="英単語・番号で検索" aria-label="英単語・番号で検索"></label>
 <div id="list" tabindex="0">読み込み中…</div>
 </aside>
 <main>
-<div id="bar"><button id="back">一覧</button><span id="location"></span><button id="jumpIndex">索引</button></div>
+<div id="bar"><button id="return" aria-label="戻る" title="戻る" disabled></button><button id="back">一覧</button><span id="location"></span><button id="jumpIndex">索引</button><button class="settings" aria-label="設定" title="設定"></button></div>
 <article tabindex="-1"></article>
 <nav><div><button id="prev">前へ</button><button id="jump"></button><button id="next">次へ</button></div>
 <input type="range" id="range" min="1" aria-label="単語番号"><output hidden></output></nav>
