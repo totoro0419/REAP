@@ -1,6 +1,7 @@
-import {settings} from './offline.js?v=84f84ef91652';
-import {renderRelated} from './related.js?v=84f84ef91652';
-import {catalog,readLesson,readRelated,focusPage} from './catalog.js?v=84f84ef91652';
+import {initQuiz} from './quiz.js?v=9cadbafd78a4';
+import {settings} from './offline.js?v=9cadbafd78a4';
+import {renderRelated} from './related.js?v=9cadbafd78a4';
+import {catalog,readLesson,readRelated,focusPage} from './catalog.js?v=9cadbafd78a4';
 const $=s=>document.querySelector(s);
 const list=$('#list'),article=$('article'),search=$('#search'),range=$('#range'),dialog=$('dialog');
 const wide=matchMedia('(min-width: 860px)');
@@ -89,7 +90,7 @@ function route(b,n,mode='pushState',state={}){
  highlight();resume();dialog.close();window.speechSynthesis?.cancel();epoch++;
  if(number){
   if(wide.matches)$('#r'+number)?.scrollIntoView({block:'nearest'});
-  show(words()[number-1],epoch,state.scroll,changed||!previous?0:Math.sign(number-previous));
+  show(words()[number-1],epoch,state.scroll,changed||!previous?0:Math.sign(number-previous),state.exampleKey);
  }else{
   focusPage(index,words(),null);
   document.title='REAP｜'+name(book);
@@ -101,7 +102,23 @@ function openWord(n){
  const fromList=!number||$('aside').matches(':focus-within');
  search.blur();route(book,n,number===n?'replaceState':'pushState',fromList?{}:{originBook});
 }
+let quiz;
+function tab(active,save=true){
+ dialog.close();window.speechSynthesis?.cancel();
+ $('#quiz').hidden=$('#configure').hidden=!active;
+ $('#reader').hidden=active;
+ $('#readerTab').setAttribute('aria-pressed',!active);
+ $('#quizTab').setAttribute('aria-pressed',active);
+ if(save)history.replaceState({...history.state,quiz:active},'');
+ if(active)quiz.start();
+}
+function visit(w,key){
+ tab(false,false);
+ route(w.book,w.number,'pushState',{exampleKey:key});
+}
 function parse(){
+ tab(false,false);
+ if(history.state?.quiz)queueMicrotask(()=>tab(true,false));
  const m=location.hash.match(/^#\/(main|basic)(?:\/(\d+))?/);
  if(m&&+m[2]===number&&m[1]===book&&current&&history.state?.scroll!=null){
   dialog.close();article.scrollTop=history.state.scroll;$('#return').disabled=!history.state.canReturn;return;
@@ -185,7 +202,7 @@ async function appendRelated(w,id,scroll=0){
 }
 const reduced=matchMedia('(prefers-reduced-motion: reduce)');
 let pageMotion;
-async function show(w,id,scroll,direction){
+async function show(w,id,scroll,direction,exampleKey){
  pageMotion?.cancel();
  const preload=focusPage(index,words(),number);
  current=null;article.scrollTop=0;
@@ -211,6 +228,11 @@ async function show(w,id,scroll,direction){
     {opacity:.72,transform:direction?'translateX('+direction*14+'px)':'translateY(6px)'},
     {opacity:1,transform:'none'}
    ],{duration:165,easing:'cubic-bezier(.2,.75,.25,1)'});
+  }
+  if(exampleKey){
+   const target=$('#ex'+current.examples.findIndex(e=>e.key===exampleKey));
+   target?.scrollIntoView({block:'center'});
+   if(target&&!reduced.matches)target.animate([{background:'var(--pale)'},{background:'var(--pale)'},{background:'transparent'}],{duration:1550});
   }
   preload();
   await appendRelated(w,id,scroll);
@@ -283,7 +305,7 @@ search.onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing&&filtered.length)openWor
 range.oninput=()=>slider(true);range.onchange=()=>openWord(+range.value);
 range.onpointerup=()=>slider(false);range.onpointercancel=()=>{range.value=number;slider(false)};
 document.onkeydown=e=>{
- if(!number||dialog.open||e.target.matches('input')||e.altKey||e.ctrlKey||e.metaKey)return;
+ if(!$('#quiz').hidden||!number||dialog.open||e.target.matches('input')||e.altKey||e.ctrlKey||e.metaKey)return;
  if(e.key==='ArrowLeft'||e.key==='ArrowRight')openWord(number+(e.key==='ArrowLeft'?-1:1));
  if(e.key==='Escape')back();
 };
@@ -303,9 +325,13 @@ $('#next').insertAdjacentHTML('beforeend',icon('right'));
 async function init(){
  try{
   const [all,pack]=await catalog();
-  if(pack.build!=='84f84ef91652')throw Error('version');
+  if(pack.build!=='9cadbafd78a4')throw Error('version');
   index=pack.index;
   for(const w of all)books[w.book].push(w);
+  quiz=initQuiz({books,index,esc,sound,icon,visit,dialog,storage,toast,reduced});
+  $('#readerTab').onclick=()=>tab(false);
+  $('#quizTab').disabled=false;
+  $('#quizTab').onclick=()=>tab(true);
   parse();window.onpopstate=parse;wide.onchange=()=>{if(!number&&wide.matches)parse()};
  }catch{list.innerHTML='<p>単語帳を読み込めませんでした。</p><button id="reload">再読み込み</button>';$('#reload').onclick=()=>location.reload()}
 }
