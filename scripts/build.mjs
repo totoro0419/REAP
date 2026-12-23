@@ -57,7 +57,7 @@ fs.cpSync('data',base+'/data/source',{recursive:true});
 for(const f of ['quiz.js','mask.js','eligible.js','draw.js','styles.css','offline.js','main.js','catalog.js','related.js','index.html','manifest.webmanifest'])
  fs.writeFileSync((f==='index.html'||f.endsWith('webmanifest')?out:base)+'/'+f,read('app/'+f).replaceAll('__BUILD__',build));
 fs.cpSync('app/icons',out+'/icons',{recursive:true});
-fs.copyFileSync('app/sw.js',out+'/sw.js');
+fs.writeFileSync(out+'/sw.js',read('app/sw.js').replaceAll('__BUILD__',build));
 save(base+'/data/catalog.json',catalog);
 save(base+'/data/lessons.json',{build,index,stats});
 const related=buildRelated(base+'/data/related',canonical);

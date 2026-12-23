@@ -4,16 +4,17 @@ self.addEventListener('install',event=>event.waitUntil(self.skipWaiting()));
 self.addEventListener('activate',event=>event.waitUntil(self.clients.claim()));
 async function serve(request,url){
  if(request.mode==='navigate'){
+  const copy=await caches.match(root,{cacheName:prefix+'home'}).catch(()=>null);
+  if(!copy)return fetch(request);
+  // A new worker carries the deployed version. Never block a current install on HTTP.
   try{
-   const response=await fetch(request);
-   if(response.ok)return response;
-   const copy=await caches.match(root,{cacheName:prefix+'home'});
-   return copy||response;
-  }catch(err){
-   const copy=await caches.match(root,{cacheName:prefix+'home'});
-   if(copy)return copy;
-   throw err;
-  }
+   if((await copy.clone().text()).includes('main.js?v=__BUILD__'))return copy;
+  }catch{return fetch(request)}
+  try{
+   const response=await fetch(request,{cache:'no-cache',signal:AbortSignal.timeout(1800)});
+   if(response.ok&&(await response.clone().text()).includes('main.js?v=__BUILD__'))return response;
+  }catch{}
+  return copy;
  }
  const name=prefix+url.searchParams.get('v');
  return await caches.match(request,{cacheName:name})||fetch(request);

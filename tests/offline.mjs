@@ -20,7 +20,8 @@ globalThis.caches={
 };
 Object.defineProperty(navigator,'serviceWorker',{value:{async register(){},ready:Promise.resolve()}});
 const self={registration:{scope:root},addEventListener:(k,f)=>listeners[k]=f};
-vm.runInNewContext(read('dist/sw.js'),{self,URL,caches,fetch:()=>Promise.reject(Error('offline'))});
+let requests=0;
+vm.runInNewContext(read('dist/sw.js'),{self,URL,caches,AbortSignal,fetch:()=>{requests++;return Promise.reject(Error('offline'))}});
 const mod=await import('data:text/javascript;base64,'+Buffer.from(read(base+'offline.js')).toString('base64'));
 const {index}=JSON.parse(read(base+'data/lessons.json'));
 const books={main:[],basic:[]};
@@ -47,6 +48,7 @@ async function offline(url,mode){
  return await response;
 }
 assert((await (await offline(root+'?launch=1','navigate')).text()).includes('main.js?v='+version));
+assert.equal(requests,0);
 for(const url of urls)assert((await offline(url,'cors'))?.ok,url);
 console.log({version,files:urls.length,partial,bytes});
 // Exercise the reader's own URL construction against the disconnected worker.
