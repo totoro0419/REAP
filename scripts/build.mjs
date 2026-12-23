@@ -49,7 +49,7 @@ for(const file of fs.readdirSync('data/usage-links').filter(f=>/^(main|basic)-[0
 }
 const source=execFileSync('git',['rev-parse','HEAD:data'],{encoding:'utf8'}).trim();
 execFileSync('git',['diff','--exit-code','HEAD','--','data']);
-const build=createHash('sha256').update(read('app/manifest.webmanifest')).update(fs.readdirSync('app/icons').sort().map(f=>fs.readFileSync('app/icons/'+f,'base64')).join()).update(source+['quiz.js','mask.js','eligible.js','draw.js',].map(f=>read('app/'+f)).join('')+read('app/offline.js')+read('app/sw.js')+read('scripts/related.mjs')+read('app/related.js')+read('app/main.js')+read('app/styles.css')+read('app/catalog.js')+read('app/index.html')+JSON.stringify(index)).digest('hex').slice(0,12);
+const build=createHash('sha256').update(read('app/manifest.webmanifest')).update(fs.readdirSync('app/icons').sort().map(f=>fs.readFileSync('app/icons/'+f,'base64')).join()).update(read('scripts/build.mjs')+source+['quiz.js','mask.js','eligible.js','draw.js',].map(f=>read('app/'+f)).join('')+read('app/offline.js')+read('app/sw.js')+read('scripts/related.mjs')+read('app/related.js')+read('app/main.js')+read('app/styles.css')+read('app/catalog.js')+read('app/index.html')+JSON.stringify(index)).digest('hex').slice(0,12);
 const out=process.argv[2]||'dist',base=out+'/assets/reap-20261216';
 fs.mkdirSync(base+'/data',{recursive:true});
 const save=(path,obj)=>fs.writeFileSync(path,JSON.stringify(obj));
@@ -59,7 +59,35 @@ for(const f of ['quiz.js','mask.js','eligible.js','draw.js','styles.css','offlin
 fs.cpSync('app/icons',out+'/icons',{recursive:true});
 fs.writeFileSync(out+'/sw.js',read('app/sw.js').replaceAll('__BUILD__',build));
 save(base+'/data/catalog.json',catalog);
-save(base+'/data/lessons.json',{build,index,stats});
 const related=buildRelated(base+'/data/related',canonical);
 save(out+'/release.json',{build,source,...stats,related});
 console.log({build,source,...stats});
+
+// Group small source files for transport. Keep the reader's individual cache keys.
+import {gzipSync} from 'node:zlib';
+const paths=new Set();
+for(const book of ['main','basic']){
+ paths.add('source/usage/'+book+'.json');
+ for(const [,f] of [...index[book],...index.core[book]])paths.add('source/'+f);
+ for(let i=0;i<Math.ceil(catalog.filter(w=>w.book===book).length/250);i++)paths.add('related/'+book+'-'+i+'.json');
+}
+for(const f of Object.values(index.usage).flat())paths.add('source/usage-links/'+f);
+const packs=[];
+fs.mkdirSync(base+'/packs',{recursive:true});
+let group=[],size=0;
+function flush(){
+ if(!group.length)return;
+ const body=JSON.stringify(group.map(f=>read(base+'/data/'+f)));
+ const hash=createHash('sha256').update(body).digest('hex');
+ fs.writeFileSync(base+'/packs/'+hash+'.bin',gzipSync(body));
+ packs.push([hash,group]);
+ group=[];size=0;
+}
+for(const file of paths){
+ const bytes=fs.statSync(base+'/data/'+file).size;
+ if(size+bytes>1100000)flush();
+ group.push(file);size+=bytes;
+}
+flush();
+index.packs=packs;
+save(base+'/data/lessons.json',{build,index,stats});
