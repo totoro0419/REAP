@@ -1,4 +1,4 @@
-const root=new URL('./',document.baseURI).href,build='a8ce54a8c291';
+const root=new URL('./',document.baseURI).href,build='1fcb6b3a6ffe';
 const prefix='reap-reader:'+root,version=prefix+build,home=prefix+'home';
 const base='assets/reap-20261216/';
 export function resources(index,books){
@@ -42,7 +42,10 @@ export async function settings(dialog,index,books){
   message='この環境では保存できません。HTTPSで開いてください。';paint();button.disabled=true;return;
  }
  const urls=resources(index,books);
- button.onclick=()=>download(urls);
+ button.onclick=()=>{
+  try{localStorage.setItem('reap-resume','1')}catch{}
+  return download(urls,index);
+ };
  if(running)return;
  try{
   const shell=await caches.match(root,{cacheName:home});
@@ -55,42 +58,89 @@ export async function settings(dialog,index,books){
   if(!running)paint();
  }catch{message='端末の保存領域を利用できません。';paint()}
 }
-async function download(urls){
+async function retry(job){
+ for(let i=0;;i++){
+  try{return await job()}
+  catch(e){
+   if(i>=2||e.name==='QuotaExceededError'||!navigator.onLine)throw e;
+   await new Promise(resolve=>setTimeout(resolve,500*3**i));
+  }
+ }
+}
+async function digest(text){
+ const hash=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(text));
+ return Array.from(new Uint8Array(hash),x=>x.toString(16).padStart(2,'0')).join('');
+}
+async function unpack(hash,urls,old){
+ if(old){
+  try{
+   const rows=await Promise.all(urls.map(async u=>(await caches.match(u.replace(build,old),{cacheName:prefix+old})).text()));
+   if(await digest(JSON.stringify(rows))===hash)return rows;
+  }catch{}
+ }
+ return retry(async()=>{
+  const r=await fetch(root+base+'packs/'+hash+'.bin',{signal:AbortSignal.timeout(30000)});
+  if(!r.ok)throw Error('pack');
+  const text=await new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).text();
+  if(await digest(text)!==hash)throw Error('digest');
+  return JSON.parse(text);
+ });
+}
+async function download(urls,index){
  if(running)return;
  running=true;message='準備中…';paint();
  try{
   await navigator.serviceWorker.register(root+'sw.js',{scope:root,updateViaCache:'none'});
-  await navigator.serviceWorker.ready;
-  const shell=await fetch(root,{cache:'no-store'});
-  if(!shell.ok||!(await shell.clone().text()).includes('main.js?v='+build))throw Error('version');
+  await Promise.race([navigator.serviceWorker.ready,new Promise((_,reject)=>setTimeout(()=>reject(Error('worker')),30000))]);
   const cache=await caches.open(version);
+  const shell=await caches.match(root,{cacheName:version});
+  if(!shell||!(await shell.clone().text()).includes('main.js?v='+build))throw Error('version');
+  const previous=await caches.match(root,{cacheName:home});
+  const old=previous&&(await previous.text()).match(/main\.js\?v=([a-f0-9]{12})/)?.[1];
   const present=new Set((await cache.keys()).map(k=>k.url));
-  const pending=urls.filter(u=>!present.has(u));
-  let done=urls.length-pending.length,error;
-  async function worker(){
-   while(pending.length&&!error){
-    const url=pending.shift();
-    try{
-     const r=await fetch(url,{cache:'no-cache'});
-     if(!r.ok||r.headers.get('Content-Type')?.includes('text/html'))throw Error('resource');
-     if(url.includes('.json?')){
-      const data=await r.clone().json();
-      if(url.includes('/lessons.json?')&&data.build!==build)throw Error('version');
-     }
-     await cache.put(url,r);
-     progress=Math.floor(++done*100/urls.length);
-     message='保存中 '+progress+'%　'+done+' / '+urls.length;
-     paint();
-    }catch(e){error=e}
+  let done=urls.filter(u=>present.has(u)).length,error;
+  const jobs=[];
+  async function put(url,r){
+   await cache.put(url,r);
+   progress=Math.floor(++done*100/urls.length);
+   message='保存中 '+progress+'%　'+done+' / '+urls.length;
+   if(done%10===0||done===urls.length)paint();
+  }
+  const grouped=new Set();
+  if(typeof DecompressionStream==='function'){
+   for(const [hash,files] of index.packs){
+    const keys=files.map(f=>root+base+'data/'+f+'?v='+build);
+    keys.forEach(k=>grouped.add(k));
+    if(keys.every(k=>present.has(k)))continue;
+    jobs.push(async()=>{
+     const rows=await unpack(hash,keys,old!==build&&old);
+     for(let i=0;i<keys.length;i++)if(!present.has(keys[i]))
+      await put(keys[i],new Response(rows[i],{headers:{'Content-Type':'application/json'}}));
+    });
    }
   }
-  await Promise.all(Array.from({length:6},worker));
+  for(const u of urls)if(!grouped.has(u)&&!present.has(u))jobs.push(()=>retry(async()=>{
+   const r=await fetch(u,{cache:'no-cache',signal:AbortSignal.timeout(30000)});
+   if(!r.ok||r.headers.get('Content-Type')?.includes('text/html'))throw Error('resource');
+   if(u.includes('.json?'))await r.clone().json();
+   await put(u,r);
+  }));
+  async function worker(){
+   while(jobs.length){
+    try{await jobs.shift()()}catch(e){error=e;if(!navigator.onLine||e.name==='QuotaExceededError')break}
+   }
+  }
+  await Promise.all(Array.from({length:4},worker));
   if(error)throw error;
   const keys=new Set((await cache.keys()).map(k=>k.url));
   if(!urls.every(u=>keys.has(u)))throw Error('incomplete');
+  const latest=await caches.match(root,{cacheName:home});
+  const active=latest&&(await latest.text()).match(/main\.js\?v=([a-f0-9]{12})/)?.[1];
+  if(active&&active!==old&&active!==build)throw Error('version');
   await (await caches.open(home)).put(root,shell);
   saved=true;message='保存完了。オフラインで使えます。';
-  for(const key of await caches.keys())if(key.startsWith(prefix)&&key!==home&&key!==version)await caches.delete(key);
+  try{localStorage.removeItem('reap-resume')}catch{}
+  if(old&&old!==build)await caches.delete(prefix+old).catch(()=>{});
  }catch(e){
   message=e.name==='QuotaExceededError'?'端末の空き容量が不足しています。':e.message==='version'?'更新を確認して再読み込みしてください。':'保存できませんでした。接続を確認して再試行してください。';
  }finally{running=false;paint()}
@@ -114,7 +164,7 @@ export function startPWA(index,books,toast){
    }
    if(running)return;
    toast('オフライン教材を保存します。完了まで開いたままにしてください。');
-   await download(urls);
+   await download(urls,index);
    toast(message);
   }catch{toast('設定から教材の保存を再試行してください。')}
  }
@@ -123,5 +173,10 @@ export function startPWA(index,books,toast){
   sync();
  }
  window.addEventListener('appinstalled',()=>{installEvent=null;auto()});
- if(matchMedia('(display-mode: standalone)').matches||navigator.standalone)auto();
+ let resume=false;
+ try{resume=!!localStorage.getItem('reap-resume')}catch{}
+ if(resume||matchMedia('(display-mode: standalone)').matches||navigator.standalone)auto();
+ else caches.match(root,{cacheName:home}).then(r=>{if(r)auto();else window.addEventListener('online',()=>{
+  try{if(localStorage.getItem('reap-resume'))sync()}catch{}
+ })}).catch(()=>{});
 }

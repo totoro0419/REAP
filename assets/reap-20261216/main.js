@@ -1,7 +1,7 @@
-import {initQuiz} from './quiz.js?v=a8ce54a8c291';
-import {settings,startPWA} from './offline.js?v=a8ce54a8c291';
-import {renderRelated} from './related.js?v=a8ce54a8c291';
-import {catalog,readLesson,readRelated,focusPage} from './catalog.js?v=a8ce54a8c291';
+import {initQuiz} from './quiz.js?v=1fcb6b3a6ffe';
+import {settings,startPWA} from './offline.js?v=1fcb6b3a6ffe';
+import {renderRelated} from './related.js?v=1fcb6b3a6ffe';
+import {catalog,readLesson,readRelated,focusPage} from './catalog.js?v=1fcb6b3a6ffe';
 const $=s=>document.querySelector(s);
 const list=$('#list'),article=$('article'),search=$('#search'),range=$('#range'),dialog=$('dialog');
 const wide=matchMedia('(min-width: 860px)');
@@ -451,7 +451,7 @@ $('#next').insertAdjacentHTML('beforeend',icon('right'));
 async function init(){
  try{
   const [all,pack]=await catalog();
-  if(pack.build!=='a8ce54a8c291')throw Error('version');
+  if(pack.build!=='1fcb6b3a6ffe')throw Error('version');
   index=pack.index;
   for(const w of all)books[w.book].push(w);
   loadMarks();
