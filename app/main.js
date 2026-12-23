@@ -45,7 +45,131 @@ const books={main:[],basic:[]},views={main:{q:'',y:0},basic:{q:'',y:0}};
 let book,number,index,current,filtered=[],epoch=0,timer;
 const words=()=>books[book];
 const last=()=>Number(storage.get('last-'+book))||1;
-function toast(t){clearTimeout(timer);$('#toast').textContent=t;$('#toast').hidden=false;timer=setTimeout(()=>$('#toast').hidden=true,2100)}
+const notice=$('#toast');
+let drag;
+function dismiss(){
+ clearTimeout(timer);drag=null;notice.hidden=true;notice.style.translate='';
+ notice.replaceChildren();
+}
+function toast(text,undo){
+ dismiss();
+ const label=document.createElement('span');
+ label.textContent=text;
+ notice.append(label);
+ function control(title,action){
+  const b=document.createElement('button');
+  b.textContent=title;
+  b.onclick=()=>{dismiss();action?.()};
+  notice.append(b);
+  return b;
+ }
+ if(undo)control('元に戻す',undo);
+ control('×').setAttribute('aria-label','通知を閉じる');
+ notice.hidden=false;
+ timer=setTimeout(dismiss,undo?6000:3500);
+}
+notice.onpointerdown=e=>{
+ if(!e.isPrimary||e.button!==0)return;
+ clearTimeout(timer);
+ drag={id:e.pointerId,x:e.clientX,y:e.clientY};
+ e.target.setPointerCapture(e.pointerId);
+};
+notice.onpointermove=e=>{
+ if(e.pointerId!==drag?.id)return;
+ const dx=e.clientX-drag.x;
+ if(Math.abs(dx)>8)drag.moved=true;
+ notice.style.translate=dx+'px';
+};
+notice.onpointerup=notice.onpointercancel=e=>{
+ if(e.pointerId!==drag?.id)return;
+ const dx=Math.abs(e.clientX-drag.x);
+ if(e.type==='pointerup'&&dx>=42&&dx>Math.abs(e.clientY-drag.y))return dismiss();
+ // A short drag ending on Undo must not activate the button.
+ if(drag.moved||dx>8){
+  const block=ev=>ev.stopImmediatePropagation();
+  notice.addEventListener('click',block,true);
+  setTimeout(()=>notice.removeEventListener('click',block,true),300);
+ }
+ drag=null;notice.style.translate='';timer=setTimeout(dismiss,3500);
+};
+
+const colors={red:'赤',blue:'青',yellow:'黄'};
+const keys=Object.keys(colors);
+const marks={};
+function loadMarks(){
+ let saved;
+ try{saved=JSON.parse(storage.get('bookmarks'))}catch{}
+ for(const c of keys){
+  const id=saved?.[c];
+  marks[c]=typeof id==='string'&&/^(main|basic):[1-9]\d*$/.test(id)&&markedWord(id)?id:null;
+ }
+}
+function markedWord(id){
+ if(!id)return;
+ const [b,n]=id.split(':');
+ return books[b][n-1];
+}
+function ribbon(c){
+ return '<svg class="ribbon '+(c||'')+'" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4Q5 2 7 2H17Q19 2 19 4V22L12 17L5 22Z"/></svg>';
+}
+function refreshMarks(){
+ const here=keys.filter(c=>marks[c]===book+':'+number);
+ const btn=$('#bar .marks');
+ btn.innerHTML=here.map(ribbon).join('')||ribbon();
+ btn.setAttribute('aria-label','しおり'+here.map(c=>' '+colors[c]).join(''));
+ list.querySelectorAll('.flags').forEach(el=>el.remove());
+ const ticks=$('#ticks');
+ ticks.replaceChildren();
+ const points=[];
+ for(const c of keys){
+  const w=markedWord(marks[c]);
+  if(!w||w.book!==book)continue;
+  const row=$('#r'+w.number+' button');
+  if(row){
+   if(!row.querySelector('.flags'))row.insertAdjacentHTML('beforeend','<span class="flags"></span>');
+   row.querySelector('.flags').insertAdjacentHTML('beforeend',ribbon(c));
+  }
+  const p=(w.number-1)/(words().length-1);
+  const level=points.filter(x=>Math.abs(x-p)<.05).length;
+  points.push(p);
+  ticks.insertAdjacentHTML('beforeend','<i class="'+c+'" style="left:'+100*p+'%;bottom:'+level*4+'px"></i>');
+ }
+}
+function saveMark(c,id){
+ marks[c]=id;
+ const json=JSON.stringify(marks);
+ storage.set('bookmarks',json);
+ refreshMarks();
+ if(storage.get('bookmarks')!==json){
+  toast('端末に保存できません。今回のみ反映します');
+  return false;
+ }
+ return true;
+}
+function openMarks(detail){
+ const here=detail&&number?book+':'+number:null;
+ $('dialog strong').textContent='しおり';
+ $('#sheet').innerHTML='<div class="markSheet">'+keys.map(c=>{
+  const w=markedWord(marks[c]);
+  const same=w&&here===marks[c];
+  const remove=!here||same;
+  const action=remove?'外す':w?'ここに移す':'ここに挟む';
+  return '<div class="markRow"><button class="destination" data-go="'+c+'" '+(w?'':'disabled')+'>'+ribbon(c)+
+   '<span><b>'+esc(w?.headword||'未設定')+'</b><small>'+colors[c]+(w?' · '+name(w.book)+' '+w.number:'')+(same?' · 現在地':'')+'</small></span></button>'+
+   (w||here?'<button class="place" data-place="'+c+'" aria-label="'+colors[c]+'のしおりを'+action+'">'+action+'</button>':'')+'</div>';
+ }).join('')+'</div>';
+ for(const b of dialog.querySelectorAll('[data-go]'))b.onclick=()=>{
+  const w=markedWord(marks[b.dataset.go]);
+  dialog.close();
+  if(w&&!(w.book===book&&w.number===number))route(w.book,w.number);
+ };
+ for(const b of dialog.querySelectorAll('[data-place]'))b.onclick=()=>{
+  const c=b.dataset.place,old=marks[c],next=here===old?null:here;
+  dialog.close();
+  if(saveMark(c,next))toast(colors[c]+'のしおりを'+(!next?'外しました':old?'移動しました':'挟みました'),()=>saveMark(c,old));
+ };
+ dialog.showModal();$('#sheet').scrollTop=0;
+}
 function resume(){
  const w=words()[last()-1];
  $('#resume').hidden=!w||!storage.get('last-'+book);
@@ -55,7 +179,7 @@ function rows(){
  const q=search.value.trim().toLowerCase();
  filtered=words().filter(w=>/^\d+$/.test(q)?w.number===+q:w.headword.toLowerCase().includes(q));
  list.innerHTML=filtered.map(w=>'<div class="row" id="r'+w.number+'"><button data-n="'+w.number+'"><small>'+pad(w.number)+'</small><b lang="en">'+esc(w.headword)+'</b></button>'+sound(w.headword)+'</div>').join('')||'<p>該当する単語がありません</p>';
- highlight();
+ highlight();refreshMarks();
 }
 function highlight(){
  $('.active')?.classList.remove('active');
@@ -87,6 +211,7 @@ function route(b,n,mode='pushState',state={}){
   document.querySelectorAll('[data-book]').forEach(el=>el.setAttribute('aria-pressed',el.dataset.book===b));
   rows();list.scrollTop=views[b].y;
  }
+ if(!changed)refreshMarks();
  highlight();resume();dialog.close();window.speechSynthesis?.cancel();epoch++;
  if(number){
   if(wide.matches)$('#r'+number)?.scrollIntoView({block:'nearest'});
@@ -329,6 +454,17 @@ async function init(){
   if(pack.build!=='__BUILD__')throw Error('version');
   index=pack.index;
   for(const w of all)books[w.book].push(w);
+  loadMarks();
+  window.addEventListener('storage',e=>{
+   if(e.key==='reap-bookmarks'||!e.key){
+    dismiss();loadMarks();refreshMarks();
+    if(dialog.open&&dialog.querySelector('.markSheet'))dialog.close();
+   }
+  });
+  for(const b of document.querySelectorAll('.marks')){
+   b.innerHTML=ribbon();
+   b.onclick=()=>openMarks(!!b.closest('#bar'));
+  }
   startPWA(index,books,toast);
   quiz=initQuiz({books,index,esc,sound,icon,visit,dialog,storage,toast,reduced});
   $('#readerTab').onclick=()=>tab(false);
