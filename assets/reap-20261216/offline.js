@@ -1,4 +1,4 @@
-const root=new URL('./',document.baseURI).href,build='0d1814d1244b';
+const root=new URL('./',document.baseURI).href,build='a8ce54a8c291';
 const prefix='reap-reader:'+root,version=prefix+build,home=prefix+'home';
 const base='assets/reap-20261216/';
 export function resources(index,books){

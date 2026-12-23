@@ -236,3 +236,33 @@ body{flex-direction:column}
  @keyframes q-in{from{opacity:.55}to{opacity:1}}
 }
 @media(prefers-reduced-motion:reduce){#card{transition:none}}
+
+/* Three shared bookmarks */
+.marks{min-width:44px;gap:0;flex:none}
+.ribbon.red,.red{--flag:#d4384c}
+.ribbon.blue,.blue{--flag:#276bce}
+.ribbon.yellow,.yellow{--flag:#f4c12b}
+.ribbon{fill:var(--flag,none);stroke:var(--flag,currentColor)}
+.ribbon.yellow{stroke:#b88608}
+.ribbon+.ribbon{margin-left:-12px}
+.flags{display:flex;margin-left:auto}
+.flags .ribbon{width:16px;height:16px}
+.flags .ribbon+.ribbon{margin-left:-7px}
+nav .track{position:relative;display:block}
+#ticks{position:absolute;inset:0 8px 50%;pointer-events:none;transform:translateY(-6px)}
+#ticks i{position:absolute;width:8px;height:4px;border-radius:2px;background:var(--flag);transform:translateX(-50%)}
+dialog:has(.markSheet){margin:auto auto 0;border-radius:22px 22px 0 0;padding-bottom:calc(14px + env(safe-area-inset-bottom))}
+.markRow{display:flex;align-items:center;border-top:1px solid var(--line);gap:6px;padding:7px 0}
+.destination{flex:1;min-width:0;justify-content:start;text-align:left;gap:12px;overflow-wrap:anywhere;color:var(--ink);min-height:58px}
+.destination b{font-size:17px}
+.destination small{display:block;color:var(--dim);margin-top:3px;font-weight:500}
+.place{flex:none;background:var(--pale);padding:0 12px;font-size:13px}
+#toast:not([hidden]){display:flex;align-items:center;gap:4px;padding:4px 4px 4px 14px;touch-action:none;user-select:none;z-index:20;text-align:left;max-width:96vw}
+#toast button{color:white;flex:none;min-width:44px;font-size:13px}
+#toast button:hover{background:#ffffff20}
+#toast button:last-child{font-size:21px}
+@media(max-width:390px){
+ #location{font-size:11px;white-space:normal}
+ #toast span{font-size:12px}
+ #resume{min-width:0;font-size:11px}
+}

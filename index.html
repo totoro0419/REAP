@@ -2,27 +2,27 @@
 <html lang="ja"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#ffffff"><title>REAP｜英単語帳</title>
-<link rel="icon" href="./icons/icon-32.png?v=0d1814d1244b">
-<link rel="apple-touch-icon" href="./icons/icon-180.png?v=0d1814d1244b">
-<link rel="manifest" href="./manifest.webmanifest?v=0d1814d1244b">
-<link rel="stylesheet" href="./assets/reap-20261216/styles.css?v=0d1814d1244b">
-<script type="module" src="./assets/reap-20261216/main.js?v=0d1814d1244b"></script>
+<link rel="icon" href="./icons/icon-32.png?v=a8ce54a8c291">
+<link rel="apple-touch-icon" href="./icons/icon-180.png?v=a8ce54a8c291">
+<link rel="manifest" href="./manifest.webmanifest?v=a8ce54a8c291">
+<link rel="stylesheet" href="./assets/reap-20261216/styles.css?v=a8ce54a8c291">
+<script type="module" src="./assets/reap-20261216/main.js?v=a8ce54a8c291"></script>
 </head><body>
 <div id="tabs" aria-label="学習モード">
 <button id="readerTab" aria-pressed="true">単語帳</button><button id="quizTab" aria-pressed="false" disabled>クイズ</button>
 <button hidden id="configure" aria-label="クイズを中断" title="中断して出題設定へ"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="4"/></svg>中断</button></div>
 <div id="reader">
 <aside>
-<header><div class="logo"><svg aria-hidden="true" viewBox="0 0 388 388"><path fill="white" d="M88 318V211C88 121 133 80 224 80Q278 80 306 59C303 138 284 211 212 231C239 246 260 304 301 316Q305 318 301 320C217 353 212 233 139 244V318Q139 327 130 327H97Q88 327 88 318Z M106 248C129 168 208 197 249 123C194 185 119 133 106 248Z" fill-rule="evenodd"/></svg>REAP</div><button id="resume" hidden></button><button class="settings" aria-label="設定" title="設定"></button></header>
+<header><div class="logo"><svg aria-hidden="true" viewBox="0 0 388 388"><path fill="white" d="M88 318V211C88 121 133 80 224 80Q278 80 306 59C303 138 284 211 212 231C239 246 260 304 301 316Q305 318 301 320C217 353 212 233 139 244V318Q139 327 130 327H97Q88 327 88 318Z M106 248C129 168 208 197 249 123C194 185 119 133 106 248Z" fill-rule="evenodd"/></svg>REAP</div><button id="resume" hidden></button><button class="marks" aria-label="しおり" title="しおり"></button><button class="settings" aria-label="設定" title="設定"></button></header>
 <div id="books"><button data-book="main">Standard <small>2,300</small></button><button data-book="basic">Basic <small>716</small></button></div>
 <label id="find"><input type="search" id="search" autocomplete="off" placeholder="英単語・番号で検索" aria-label="英単語・番号で検索"></label>
 <div id="list" tabindex="0">読み込み中…</div>
 </aside>
 <main>
-<div id="bar"><button id="return" aria-label="戻る" title="戻る" disabled></button><button id="back">一覧</button><span id="location"></span><button id="jumpIndex">索引</button><button class="settings" aria-label="設定" title="設定"></button></div>
+<div id="bar"><button id="return" aria-label="戻る" title="戻る" disabled></button><button id="back">一覧</button><span id="location"></span><button id="jumpIndex">索引</button><button class="marks" aria-label="しおり" title="しおり"></button><button class="settings" aria-label="設定" title="設定"></button></div>
 <article tabindex="-1"></article>
 <nav><div><button id="prev">前へ</button><button id="jump"></button><button id="next">次へ</button></div>
-<input type="range" id="range" min="1" aria-label="単語番号"><output hidden></output></nav>
+<div class="track"><span id="ticks"></span><input type="range" id="range" min="1" aria-label="単語番号"></div><output hidden></output></nav>
 </main></div>
 <div id="quiz" hidden>
 <div id="setup"></div>
