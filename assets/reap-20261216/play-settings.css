@@ -1,0 +1,46 @@
+#playSettings{--ps-pad:clamp(14px,5vw,24px);width:min(100vw,510px);max-width:100vw;max-height:min(92dvh,800px);margin:auto auto 0;padding:0;overflow:hidden;border-radius:18px 18px 0 0;color:var(--ink);font-size:15px;font-variant-numeric:tabular-nums}
+#playSettings[open]{display:flex;flex-direction:column}
+#playSettings header{padding:7px 8px 0 var(--ps-pad);position:relative;border-bottom:1px solid var(--line);font-size:18px;touch-action:none;user-select:none}
+#playSettings header:before{content:"";position:absolute;width:38px;height:4px;left:calc(50% - 19px);top:7px;border-radius:4px;background:var(--edge,#c8d9d0)}
+#ps-close{width:44px;font-size:17px;color:var(--dim)}
+#ps-title{outline:none}
+#playSettings .ps-body{padding:0 var(--ps-pad) 10px;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin}
+#ps-resume{width:100%;justify-content:space-between;padding:0;min-height:52px;border-bottom:1px solid var(--line);border-radius:0}
+#ps-resume span,#ps-more summary span{flex:1;text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:13px;color:var(--dim);font-weight:400}
+#ps-resume svg{width:16px}
+#playSettings .ps-between,#playSettings .ps-bounds,#playSettings .ps-checks{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:46px}
+#playSettings .ps-bounds{color:var(--dim)}
+#playSettings input[type=number]{width:0;flex:1;height:44px;border:1px solid var(--line);border-radius:8px;background:var(--surface,#f6f9f8);text-align:center;font-size:16px;color:var(--ink);appearance:textfield}
+#playSettings input::placeholder{color:var(--dim);opacity:1;font-size:14px}
+#playSettings input::-webkit-inner-spin-button{appearance:none}
+#ps-reset{font-size:13px;padding:0}
+#playSettings .ps-body>b{display:block;margin:17px 0 6px}
+#playSettings label{display:flex;align-items:center;min-height:44px;gap:8px;cursor:pointer;touch-action:manipulation}
+#playSettings input[type=checkbox],#playSettings details details input{appearance:none;width:21px;height:21px;margin:0;border:1.5px solid var(--dim);border-radius:5px;cursor:pointer;flex:none}
+#playSettings input[type=checkbox]:checked{border-color:var(--green);background:var(--green)}
+#playSettings input[type=checkbox]:checked:after{content:"";display:block;margin:2px 6px;width:5px;height:10px;border:solid white;border-width:0 2px 2px 0;transform:rotate(45deg)}
+#playSettings .ps-choice{display:flex;border-radius:8px;background:var(--surface,#eff5f2)}
+#playSettings .ps-between .ps-choice{width:min(74%,270px);flex-shrink:0}
+#playSettings .ps-choice label{position:relative;flex:1}
+#playSettings .ps-choice input{position:absolute;inset:0;margin:0;width:100%;height:100%;opacity:0;cursor:pointer}
+#playSettings .ps-choice span{display:flex;align-items:center;justify-content:center;width:100%;min-height:44px;font-size:14px;border-radius:8px}
+#playSettings .ps-choice input:focus-visible+span{outline:2px solid var(--green);outline-offset:1px}
+#playSettings .ps-choice input:checked+span,#ps-play{background:var(--green);color:white;font-weight:700}
+#ps-more{margin-top:10px;border-top:1px solid var(--line)}
+#ps-more summary{min-height:48px;display:flex;align-items:center;justify-content:space-between;gap:12px;color:var(--green);font-weight:600}
+#ps-more summary:after{content:"";width:7px;height:7px;border:solid currentColor;border-width:0 1.8px 1.8px 0;transform:translateY(-2px) rotate(45deg);margin-right:4px}
+#ps-more details{border-top:1px solid var(--line)}
+#playSettings #ps-more details input{border-radius:50%}
+#playSettings #ps-more details input:checked{border:6px solid var(--green)}
+#ps-more details label{overflow-wrap:anywhere;line-height:1.45;font-size:14px}
+#playSettings #ps-more[open]>summary:after,#ps-more details[open] summary:after{transform:translateY(2px) rotate(225deg)}
+#playSettings #ps-more .ps-between{min-height:54px}
+#playSettings #ps-more .ps-choice{width:min(54%,210px)}
+#playSettings footer{display:flex;align-items:center;padding:10px var(--ps-pad) calc(10px + env(safe-area-inset-bottom));border-top:1px solid var(--line);gap:8px;font-size:14px}
+#playSettings footer p{flex:1;line-height:1.5;overflow-wrap:anywhere;text-wrap:balance;word-break:keep-all}
+#playSettings footer .ps-error{font-size:13px;color:#aa3028}
+#ps-save{min-width:50px}
+#ps-play{width:clamp(76px,23vw,112px);font-size:16px}
+@media(max-width:359px){#playSettings .ps-choice span,#playSettings footer p{font-size:13px}#playSettings label{gap:6px}#playSettings{font-size:14px}}
+@media(max-height:610px){#playSettings{max-height:98dvh}#playSettings .ps-body>b{margin:10px 0 3px}#playSettings header{height:50px}#ps-resume{min-height:44px}#ps-more{margin-top:4px}}
+@media(max-height:480px){#playSettings{max-height:99dvh}#playSettings header{height:48px}#playSettings footer{padding-block:4px}}

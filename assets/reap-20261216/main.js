@@ -1,7 +1,8 @@
-import {initQuiz} from './quiz.js?v=1fcb6b3a6ffe';
-import {settings,startPWA} from './offline.js?v=1fcb6b3a6ffe';
-import {renderRelated} from './related.js?v=1fcb6b3a6ffe';
-import {catalog,readLesson,readRelated,focusPage} from './catalog.js?v=1fcb6b3a6ffe';
+import {initPlayback} from './playback.js?v=7c43286115df';
+import {initQuiz} from './quiz.js?v=7c43286115df';
+import {settings,startPWA} from './offline.js?v=7c43286115df';
+import {renderRelated} from './related.js?v=7c43286115df';
+import {catalog,readLesson,readRelated,focusPage} from './catalog.js?v=7c43286115df';
 const $=s=>document.querySelector(s);
 const list=$('#list'),article=$('article'),search=$('#search'),range=$('#range'),dialog=$('dialog');
 const wide=matchMedia('(min-width: 860px)');
@@ -13,7 +14,7 @@ const paths={
  search:'M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15 15l6 6',
  left:'M15 5l-7 7 7 7',right:'M9 5l7 7-7 7',
  list:'M8 5h13M8 12h13M8 19h13M3 5h.5M3 12h.5M3 19h.5',
- down:'M5 9l7 7 7-7',edit:'M4 20l4-1L21 6l-3-3L5 16zM15 6l3 3'
+ edit:'M4 20l4-1L21 6l-3-3L5 16zM15 6l3 3'
 };
 const icon=k=>'<svg aria-hidden="true" viewBox="0 0 24 24"><path d="'+paths[k]+'"/></svg>';
 const esc=x=>String(x??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -33,16 +34,23 @@ function applyTheme(id){
 }
 applyTheme(storage.get('theme'));
 function openSettings(){
+ player?.pause();
  settings(dialog,index,books);
  const choices=themes.map(([id,label,color])=>
   '<label><input type="radio" name="theme" value="'+id+'"'+(document.documentElement.dataset.theme===id?' checked':'')+'><span style="--sample:'+color+'">'+label+'</span></label>'
  ).join('');
  $('#sheet').insertAdjacentHTML('afterbegin','<fieldset id="themes"><legend>テーマ色</legend>'+choices+'</fieldset>');
  $('#themes').onchange=e=>{applyTheme(e.target.value);storage.set('theme',e.target.value)};
+ if(number){
+  const play=document.createElement('button');
+  play.textContent='連続再生の設定';
+  play.onclick=()=>{dialog.close();player.settings()};
+  $('#sheet').prepend(play);
+ }
  $('#sheet').scrollTop=0;
 }
 const books={main:[],basic:[]},views={main:{q:'',y:0},basic:{q:'',y:0}};
-let book,number,index,current,filtered=[],epoch=0,timer;
+let player,book,number,index,current,filtered=[],epoch=0,timer;
 const words=()=>books[book];
 const last=()=>Number(storage.get('last-'+book))||1;
 const notice=$('#toast');
@@ -147,6 +155,7 @@ function saveMark(c,id){
  return true;
 }
 function openMarks(detail){
+ player?.pause();
  const here=detail&&number?book+':'+number:null;
  $('dialog strong').textContent='しおり';
  $('#sheet').innerHTML='<div class="markSheet">'+keys.map(c=>{
@@ -191,6 +200,7 @@ function snapshot(){
 }
 function route(b,n,mode='pushState',state={}){
  if(!books[b])return;
+ if(!state.playback)player?.stop();
  if(mode==='pushState')history.replaceState(snapshot(),'',number?'#/'+book+'/'+number:'#/'+book);
  const previous=number;
  const changed=book!==b;
@@ -212,10 +222,12 @@ function route(b,n,mode='pushState',state={}){
   rows();list.scrollTop=views[b].y;
  }
  if(!changed)refreshMarks();
- highlight();resume();dialog.close();window.speechSynthesis?.cancel();epoch++;
+ highlight();resume();
+ if(!state.playback){dialog.close();window.speechSynthesis?.cancel()}
+ epoch++;
  if(number){
   if(wide.matches)$('#r'+number)?.scrollIntoView({block:'nearest'});
-  show(words()[number-1],epoch,state.scroll,changed||!previous?0:Math.sign(number-previous),state.exampleKey);
+  return show(words()[number-1],epoch,state.scroll,changed||!previous?0:Math.sign(number-previous),state.exampleKey);
  }else{
   focusPage(index,words(),null);
   document.title='REAP｜'+name(book);
@@ -229,6 +241,7 @@ function openWord(n){
 }
 let quiz;
 function tab(active,save=true){
+ player?.pause();
  dialog.close();window.speechSynthesis?.cancel();
  $('#quiz').hidden=!active;
  $('#configure').hidden=!active||!$('#setup').hidden;
@@ -243,6 +256,7 @@ function visit(w,key){
  route(w.book,w.number,'pushState',{exampleKey:key});
 }
 function parse(){
+ player?.stop();
  tab(false,false);
  if(history.state?.quiz)queueMicrotask(()=>tab(true,false));
  const m=location.hash.match(/^#\/(main|basic)(?:\/(\d+))?/);
@@ -305,8 +319,7 @@ function example(e,i){
  (e.patterns.length?'<div hidden class="usage" id="usage'+i+'"></div>':'')+
  (hint?'<div class="context">'+esc(hint)+'</div>':'')+
  (e.gloss?'<div class="meaning">'+esc(e.interpretation)+' <strong>→ '+esc(e.gloss)+'</strong></div>':'')+
- note+'<button class="translation" aria-expanded="false" aria-controls="ja'+i+'">和訳'+icon('down')+'</button>'+
- '<div hidden class="ja" id="ja'+i+'">'+esc(e.ja)+'</div>';
+ note+'<div class="ja" lang="ja" id="ja'+i+'">'+esc(e.ja)+'</div>';
  return '<section id="ex'+i+'" class="example">'+content+'</section>';
 }
 function follow(to){
@@ -321,6 +334,7 @@ async function appendRelated(w,id,scroll=0){
   if(epoch!==id)return;
   panel.innerHTML=renderRelated(data,{esc,sound,icon});
   panel.dataset.ready='1';
+  player?.rendered();
   if(scroll)article.scrollTop=scroll;
  }catch{
   if(epoch===id)panel.innerHTML='<button id="retryRelated">関連語を再読み込み</button>';
@@ -360,6 +374,7 @@ async function show(w,id,scroll,direction,exampleKey){
    target?.scrollIntoView({block:'center'});
    if(target&&!reduced.matches)target.animate([{background:'var(--pale)'},{background:'var(--pale)'},{background:'transparent'}],{duration:1550});
   }
+  player?.rendered();
   preload();
   await appendRelated(w,id,scroll);
  }catch(err){
@@ -368,6 +383,7 @@ async function show(w,id,scroll,direction,exampleKey){
  }
 }
 function sheet(jump){
+ player?.pause();
  if(!jump&&!current)return;
  $('dialog strong').textContent=jump?'番号で移動':current.headword+' の索引';
  $('#sheet').innerHTML=jump?'<form><input aria-label="番号" type="number" inputmode="numeric" min="1" max="'+words().length+'" required placeholder="1〜'+words().length+'"><button>移動</button></form>':
@@ -393,29 +409,15 @@ document.onclick=e=>{
  const b=e.target.closest('button');
  if(!b){if(e.target===dialog)dialog.close();return}
  const {say,n,book:dest,link}=b.dataset;
- if(b.matches('.translation')){
-  const translation=document.getElementById(b.getAttribute('aria-controls'));
-  const open=b.getAttribute('aria-expanded')!=='true';
-  b.setAttribute('aria-expanded',String(open));
-  const start=translation.getBoundingClientRect().height;
-  translation.getAnimations().forEach(a=>a.cancel());
-  translation.hidden=false;
-  if(reduced.matches){translation.hidden=!open;return}
-  const motion=translation.animate([
-   {height:start+'px',opacity:open?0:1,marginBottom:open?'0px':'15px'},
-   {height:open?translation.scrollHeight+'px':'0px',opacity:open?1:0,marginBottom:open?'15px':'0px'}
-  ],{duration:open?170:125,easing:'cubic-bezier(.2,.75,.25,1)'});
-  motion.onfinish=()=>{if(b.getAttribute('aria-expanded')==='false')translation.hidden=true};
-  return;
- }
  if(b.matches('.settings'))return openSettings();
- if(say)speak(say);
+ if(say){player?.pause();speak(say)}
  else if(b.dataset.to)follow(b.dataset.to);
  else if(b.id==='retryRelated')appendRelated(words()[number-1],epoch);
  else if(n)openWord(+n);
  else if(dest&&dest!==book&&index)route(dest,null);
  else if(link){
   dialog.close();
+  player?.detach();
   const previous=snapshot();
   if(link==='top')article.scrollTop=0;else $('#'+link).scrollIntoView({block:'start'});
   if(previous.scroll!==article.scrollTop){
@@ -431,7 +433,8 @@ search.onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing&&filtered.length)openWor
 range.oninput=()=>slider(true);range.onchange=()=>openWord(+range.value);
 range.onpointerup=()=>slider(false);range.onpointercancel=()=>{range.value=number;slider(false)};
 document.onkeydown=e=>{
- if(!$('#quiz').hidden||!number||dialog.open||e.target.matches('input')||e.altKey||e.ctrlKey||e.metaKey)return;
+ if(!$('#quiz').hidden||!number||document.querySelector('dialog[open]')||e.target.matches('input')||e.altKey||e.ctrlKey||e.metaKey)return;
+ if(player?.key(e))return;
  if(e.key==='ArrowLeft'||e.key==='ArrowRight')openWord(number+(e.key==='ArrowLeft'?-1:1));
  if(e.key==='Escape')back();
 };
@@ -441,7 +444,10 @@ article.ontouchcancel=()=>start=null;
 article.ontouchend=e=>{
  if(!start||getSelection().toString())return;
  const t=e.changedTouches[0],x=t.clientX-start[0],y=t.clientY-start[1];
- if(Math.abs(x)>85&&Math.abs(x)>3*Math.abs(y)&&Date.now()-start[2]<550)openWord(number+(x<0?1:-1));
+ if(Math.abs(x)>85&&Math.abs(x)>3*Math.abs(y)&&Date.now()-start[2]<550){
+  if(player?.active)player.skip(x<0?1:-1);
+  else openWord(number+(x<0?1:-1));
+ }
  start=null;
 };
 for(const [id,k] of [['#prev','left'],['#return','left'],['#back','list'],['#jumpIndex','index'],['#find','search']])$(id).insertAdjacentHTML('afterbegin',icon(k));
@@ -451,9 +457,12 @@ $('#next').insertAdjacentHTML('beforeend',icon('right'));
 async function init(){
  try{
   const [all,pack]=await catalog();
-  if(pack.build!=='1fcb6b3a6ffe')throw Error('version');
+  if(pack.build!=='7c43286115df')throw Error('version');
   index=pack.index;
   for(const w of all)books[w.book].push(w);
+  player=initPlayback({article,storage,toast,icon,reduced,index,books,stats:pack.stats,
+   here:()=>words()[number-1],current:()=>current,
+   navigate:w=>route(w.book,w.number,'replaceState',{playback:true,originBook})});
   loadMarks();
   window.addEventListener('storage',e=>{
    if(e.key==='reap-bookmarks'||!e.key){
