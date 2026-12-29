@@ -11,8 +11,11 @@ function order(rows){
  const compare=(a,b)=>rank(a.pos)-rank(b.pos);
  return [...groups.values()].map(g=>g.sort(compare)).sort((a,b)=>compare(a[0],b[0])).flat();
 }
+export function relatedSections(data){
+ return {family:order([...data.forms,...data.derivatives]),synonyms:data.synonyms,antonyms:data.antonyms};
+}
 export function renderRelated(data,{esc,sound,icon}){
- const sections={family:order([...data.forms,...data.derivatives]),synonyms:data.synonyms,antonyms:data.antonyms};
+ const sections=relatedSections(data);
  const keys=Object.keys(categories).filter(k=>sections[k].length);
  function item(r,k){
   const term='<span lang="en">'+esc(r.word)+'</span>';

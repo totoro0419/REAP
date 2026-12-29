@@ -1,3 +1,4 @@
+import {buildReader} from './build-reader.mjs';
 import {buildRelated} from './related.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
@@ -49,15 +50,12 @@ for(const file of fs.readdirSync('data/usage-links').filter(f=>/^(main|basic)-[0
 }
 const source=execFileSync('git',['rev-parse','HEAD:data'],{encoding:'utf8'}).trim();
 execFileSync('git',['diff','--exit-code','HEAD','--','data']);
-const build=createHash('sha256').update(read('app/manifest.webmanifest')).update(fs.readdirSync('app/icons').sort().map(f=>fs.readFileSync('app/icons/'+f,'base64')).join()).update(read('scripts/build.mjs')+source+['quiz.js','mask.js','eligible.js','draw.js',].map(f=>read('app/'+f)).join('')+read('app/offline.js')+read('app/sw.js')+read('scripts/related.mjs')+read('app/related.js')+read('app/main.js')+read('app/styles.css')+read('app/catalog.js')+read('app/index.html')+JSON.stringify(index)).digest('hex').slice(0,12);
 const out=process.argv[2]||'dist',base=out+'/assets/reap-20261216';
-fs.mkdirSync(base+'/data',{recursive:true});
+const icons=fs.readdirSync('app/icons').sort().map(f=>fs.readFileSync('app/icons/'+f,'base64'));
+const build=buildReader(out,JSON.stringify({source,index,icons,scripts:['build','build-reader','related'].map(f=>read('scripts/'+f+'.mjs'))}));
 const save=(path,obj)=>fs.writeFileSync(path,JSON.stringify(obj));
 fs.cpSync('data',base+'/data/source',{recursive:true});
-for(const f of ['quiz.js','mask.js','eligible.js','draw.js','styles.css','offline.js','main.js','catalog.js','related.js','index.html','manifest.webmanifest'])
- fs.writeFileSync((f==='index.html'||f.endsWith('webmanifest')?out:base)+'/'+f,read('app/'+f).replaceAll('__BUILD__',build));
 fs.cpSync('app/icons',out+'/icons',{recursive:true});
-fs.writeFileSync(out+'/sw.js',read('app/sw.js').replaceAll('__BUILD__',build));
 save(base+'/data/catalog.json',catalog);
 const related=buildRelated(base+'/data/related',canonical);
 save(out+'/release.json',{build,source,...stats,related});

@@ -3,7 +3,7 @@ const prefix='reap-reader:'+root,build='__BUILD__',version=prefix+build;
 async function install(){
  const cache=await caches.open(version);
  const base='assets/reap-20261216/';
- const files=['main.js','catalog.js','related.js','quiz.js','draw.js','eligible.js','mask.js','offline.js','styles.css','data/catalog.json','data/lessons.json'];
+ const files=['main.js','catalog.js','related.js','quiz.js','draw.js','eligible.js','mask.js','offline.js','styles.css','playback.js','playback.css','play-settings.js','play-settings.css','speech.js','data/catalog.json','data/lessons.json'];
  // Commit the entry point only after all required imports and indexes are usable.
  const page=await fetch(root,{cache:'no-store'});
  if(!page.ok||!(await page.clone().text()).includes('main.js?v='+build))throw Error('stale page');

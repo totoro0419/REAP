@@ -1,0 +1,39 @@
+#browse>div:first-child{display:grid;grid-template-columns:1fr minmax(100px,1.35fr) 46px 1fr;gap:6px}
+#browse button,#browse #jump{width:100%;max-width:none;white-space:nowrap}
+#browse #play{border-radius:50%;width:44px;justify-self:center;user-select:none;-webkit-touch-callout:none}
+#play svg,#togglePlay svg{fill:currentColor}
+#player{padding-top:0;padding-bottom:calc(8px + env(safe-area-inset-bottom));background:white;z-index:2}
+#player button{background:none;width:44px;flex:none;min-height:44px}
+#player button:hover:not(:disabled){background:var(--pale)}
+#player button:active:not(:disabled){background:var(--band,#e1f2e9)}
+#player svg{width:22px;height:22px}
+#player #speed{width:auto;min-width:50px;font-variant-numeric:tabular-nums;letter-spacing:.02em}
+#progress{display:flex;justify-content:center;align-items:baseline;min-width:0;gap:9px;margin-inline:5px;flex:auto}
+#progress b{font:600 18px Georgia,serif;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#progress span{font-size:12px;color:var(--muted,#526b60);white-space:nowrap;font-variant-numeric:tabular-nums}
+#player .transport{max-width:430px;margin:auto;justify-content:space-between}
+#player .transport button{width:17%;height:46px;border-radius:24px}
+#player .transport #togglePlay{width:58px;background:var(--green);color:white}
+#player #catchUp{position:absolute;bottom:calc(100% + 10px);left:50%;transform:translateX(-50%);width:max-content;background:var(--green);color:white;border-radius:24px;min-height:42px;padding:0 18px;box-shadow:0 1px 6px #0002}
+#rates:not([hidden]){display:grid;grid-template-columns:repeat(6,1fr);position:absolute;bottom:100%;left:0;right:0;background:white;border-block:1px solid var(--line);padding:4px;max-width:450px;margin:auto;box-shadow:0 -4px 14px #0001}
+#player #rates button{padding:0;font-size:13px;width:100%}
+#player #rates [aria-pressed=true]{background:var(--green);color:white}
+#player #stop svg,#player #playOptions svg{width:19px;height:19px}
+main:has(#player:not([hidden])) :is(h1,.core h2,.sentence [lang=en]){cursor:pointer}
+article .speaking{background:var(--pale);box-shadow:0 0 0 6px var(--pale);border-radius:3px}
+article .core h2.speaking{background:var(--band,#d8eee2);box-shadow:0 0 0 5px var(--band,#d8eee2)}
+@media(max-width:359px){
+ #browse,#player{padding-inline:8px}
+ #browse>div:first-child{gap:3px}
+ #browse button{font-size:13px;gap:1px;padding:0 2px}
+ #progress{gap:6px}
+}
+@media(max-height:460px) and (min-width:560px){
+ #player:not([hidden]){display:flex;align-items:center;padding:3px 12px calc(3px + env(safe-area-inset-bottom));gap:10px}
+ #player .play-info{flex:1;min-width:0}
+ #player .transport{width:46%}
+}
+@media(prefers-reduced-motion:no-preference){
+ #player:not([hidden]){animation:controls-in .14s ease-out}
+ @keyframes controls-in{from{opacity:.5;transform:translateY(5px)}}
+}
