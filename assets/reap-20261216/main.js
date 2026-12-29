@@ -1,8 +1,8 @@
-import {initPlayback} from './playback.js?v=7c43286115df';
-import {initQuiz} from './quiz.js?v=7c43286115df';
-import {settings,startPWA} from './offline.js?v=7c43286115df';
-import {renderRelated} from './related.js?v=7c43286115df';
-import {catalog,readLesson,readRelated,focusPage} from './catalog.js?v=7c43286115df';
+import {initPlayback} from './playback.js?v=0dc1b99e0497';
+import {initQuiz} from './quiz.js?v=0dc1b99e0497';
+import {settings,startPWA} from './offline.js?v=0dc1b99e0497';
+import {renderRelated} from './related.js?v=0dc1b99e0497';
+import {catalog,readLesson,readRelated,focusPage} from './catalog.js?v=0dc1b99e0497';
 const $=s=>document.querySelector(s);
 const list=$('#list'),article=$('article'),search=$('#search'),range=$('#range'),dialog=$('dialog');
 const wide=matchMedia('(min-width: 860px)');
@@ -457,7 +457,7 @@ $('#next').insertAdjacentHTML('beforeend',icon('right'));
 async function init(){
  try{
   const [all,pack]=await catalog();
-  if(pack.build!=='7c43286115df')throw Error('version');
+  if(pack.build!=='0dc1b99e0497')throw Error('version');
   index=pack.index;
   for(const w of all)books[w.book].push(w);
   player=initPlayback({article,storage,toast,icon,reduced,index,books,stats:pack.stats,
