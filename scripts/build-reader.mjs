@@ -11,7 +11,7 @@ const base='assets/reap-20261216';
 const rootFiles=['index.html','manifest.webmanifest','sw.js'];
 const assets=[
  'main.js','catalog.js','related.js','offline.js','styles.css',
- 'quiz.js','mask.js','eligible.js','draw.js',
+ 'word-quiz.js','rounds.js','word-glosses.js','quiz.js','mask.js','eligible.js','draw.js',
  'playback.js','playback.css','play-settings.js','play-settings.css','speech.js'
 ];
 const read=file=>fs.readFileSync(file,'utf8');

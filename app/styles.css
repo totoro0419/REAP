@@ -178,7 +178,7 @@ body{flex-direction:column}
 #tabs [aria-pressed=true]{color:var(--green);border-color:currentColor}
 #configure{position:absolute;right:max(6px,calc(50% - 360px));gap:3px;font-size:13px}
 #configure svg{width:16px}
-#setup{flex:1;overflow:auto;padding:clamp(18px,6dvh,64px) 24px calc(24px + env(safe-area-inset-bottom))}
+#setup{flex:1;overflow:auto}
 #setup #options{max-width:460px;margin:auto;gap:0;font-size:16px}
 #options h2{margin:0 0 14px;font-size:24px;letter-spacing:.03em}
 #setup #options label{min-height:64px;border-bottom:1px solid var(--line);cursor:pointer}
@@ -261,4 +261,65 @@ dialog:has(.markSheet){margin:auto auto 0;border-radius:22px 22px 0 0;padding-bo
  #location{font-size:11px;white-space:normal}
  #toast span{font-size:12px}
  #resume{min-width:0;font-size:11px}
+}
+
+/* Quiz setup and short recall rounds */
+#setup{padding:clamp(14px,3.6dvh,42px) clamp(16px,5vw,28px) calc(18px + env(safe-area-inset-bottom))}
+#quizKinds,#quizOptions{max-width:460px;margin:auto}
+#quizKinds,.directions{display:flex;gap:4px}
+#quizKinds{padding:4px;background:var(--surface,#f1f5f3);border-radius:12px;margin-bottom:clamp(16px,3dvh,28px)}
+#quizKinds button,.directions button{flex:1;min-height:44px;border-radius:8px;font-size:15px;color:var(--dim);padding-inline:3px}
+#quizKinds [aria-pressed=true],#wordOptions [type=submit],#freeReview{background:var(--green);color:#fff}
+#wordOptions{display:block;font-variant-numeric:tabular-nums}
+.wordRow,.wordCounts,.wordCounts span,.wordBar,.wordActions{display:flex;align-items:center}
+.wordRow{justify-content:space-between;gap:8px;flex-wrap:wrap}
+#wordStats{min-height:175px}
+#wordStats h2{font-size:20px;margin:0}
+#wordStats .wordRow>span,#wordRule,.wordRow small,#lap{color:var(--dim);font-size:13px}
+#wordStats .wordRow b{font-size:16px;color:var(--ink)}
+.wordBar,.lapTrack{height:12px;overflow:hidden;border-radius:4px;background:var(--line)}
+.wordBar{margin:17px 0 14px}
+.wordBar i,.lapTrack i{display:block;height:100%}
+#wordStats .passed,.lapTrack i{background:var(--green)}
+#wordStats .unsure{background:#edae35}
+#wordStats .new{background:#dce4e2}
+.wordCounts{margin-bottom:16px}
+.wordCounts>div{flex:1;display:grid;justify-content:center;gap:3px;text-align:center}
+.wordCounts>div+div{border-left:1px solid var(--line)}
+.wordCounts span{gap:6px;font-size:13px}
+.wordCounts span i{width:9px;height:9px;border-radius:50%}
+.wordCounts b{font-size:22px}
+.wordLap{font-size:14px;border-block:1px solid var(--line);padding:12px 0}
+#wordOptions .directions{margin:clamp(18px,3dvh,30px) 0 14px;gap:10px}
+.directions button{background:white;border:1px solid var(--line)}
+.directions [aria-pressed=true]{color:var(--green);border-color:currentColor;background:var(--pale)}
+.wordRow small{font-weight:500;margin-left:4px}
+#wordAll{background:none;color:var(--green);padding:0 4px}
+#wordOptions input{width:0;text-align:center;background:var(--surface,#f5f8f6);font-size:18px}
+#wordRule{margin:16px 0;line-height:1.7}
+#wordOptions [type=submit],#freeReview{width:100%;font-size:16px;min-height:52px}
+#lap{margin:0 auto;max-width:570px;width:100%;padding:16px 20px 0;font-variant-numeric:tabular-nums}
+.lapTrack{height:3px;margin-top:10px}
+.wordStage #card{display:flex;flex-direction:column;align-items:center;text-align:center;padding:clamp(20px,15dvh,180px) clamp(20px,5vw,46px) 22px;max-width:650px}
+#wordFace{width:100%;padding:10px 0;outline:none}
+#wordFace:focus-visible{outline:2px solid var(--green);outline-offset:5px;border-radius:6px}
+.wordPrompt,.wordAnswer{line-height:1.6;word-break:normal;overflow-wrap:anywhere;text-wrap:pretty}
+.wordPrompt{font-size:clamp(22px,6.3vw,31px);font-weight:600}
+.wordPrompt[lang=en],.wordAnswer[lang=en]{font:600 clamp(36px,9.6vw,54px)/1.25 Georgia,serif;letter-spacing:-.018em}
+.wordAnswer{margin-top:26px;border-top:1px solid var(--line);padding-top:22px;color:var(--green);font-size:clamp(18px,4.8vw,22px);font-weight:600}
+.wordCue{display:inline-block;font-size:.8em;font-weight:500;color:var(--dim);margin-right:3px}
+.wordAnswer>div+div{margin-top:8px}
+.wordActions{justify-content:center;margin:18px auto;gap:16px}
+.wordActions button{font-size:13px;color:var(--dim)}
+.wordActions svg{width:16px}
+.wordActions .sound{color:var(--green);background:var(--pale)}
+.wordActions .sound svg{width:20px}
+.bonus,.wordHint{font-size:15px;color:var(--dim);margin:12px 0}
+#wordComplete p{line-height:1.8;margin:12px 0 24px}
+#wordComplete button{width:100%;margin-top:8px}
+@media(max-height:660px){
+ .wordStage #card{padding-top:4dvh}
+ #setup #options label{min-height:52px}
+ #wordOptions .directions{margin:10px 0 4px}
+ #wordRule{margin:10px 0}
 }

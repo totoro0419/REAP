@@ -44,7 +44,13 @@
 </nav>
 </main></div>
 <div id="quiz" hidden>
-<div id="setup"></div>
+<div id="setup">
+<div id="quizKinds" role="group" aria-label="クイズの種類">
+<button id="wordKind" aria-pressed="false">単語クイズ</button><button id="exampleKind" aria-pressed="true">例文クイズ</button>
+</div>
+<div id="quizOptions"></div>
+</div>
+<div id="lap" hidden></div>
 <div id="stage" hidden><div id="card"></div></div>
 <div id="grades" hidden>
 <button id="miss" disabled aria-label="不正解" title="不正解"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></svg></button>

@@ -1,3 +1,4 @@
+import {initWordQuiz} from './word-quiz.js?v=__BUILD__';
 import {lesson} from './catalog.js?v=__BUILD__';
 import {eligible} from './eligible.js?v=__BUILD__';
 import {mask} from './mask.js?v=__BUILD__';
@@ -78,19 +79,33 @@ export function initQuiz({books,index,esc,sound,icon,visit,storage,toast,reduced
     'この範囲に出題できる例文がありません。<button id="qEdit">出題設定を変更</button>');
   }finally{clearTimeout(timer)}
  }
- const setup=$('#setup');
+ const setup=$('#setup'),options=$('#quizOptions');
+ const words=initWordQuiz({books,esc,sound,icon,visit,storage,toast,screen,options});
+ let wordMode=storage.get('quiz-kind')==='word';
+ const active=()=>wordMode?words.current():current;
+ function choose(isWord){
+  wordMode=isWord;
+  storage.set('quiz-kind',isWord?'word':'example');
+  configure();
+ }
+ $('#wordKind').onclick=()=>choose(true);
+ $('#exampleKind').onclick=()=>choose(false);
  let paused;
  try{paused=JSON.parse(storage.get('quiz-pause'))}catch{}
  function start(){
-  if(!setup.hidden&&!setup.firstChild)configure();
+  if(!setup.hidden&&!options.firstChild)configure();
  }
  function screen(setting){
   setup.hidden=!setting;
+  $('#lap').hidden=setting||!wordMode;
+  stage.classList.toggle('wordStage',!setting&&wordMode);
+  if(!setting&&!wordMode)undo.disabled=!previous;
   stage.hidden=$('#grades').hidden=setting;
   $('#configure').hidden=setting||$('#quiz').hidden;
  }
  function pause(){
   cancel();window.speechSynthesis?.cancel();serial++;
+  if(wordMode)return configure();
   if(current){
    const {w,e,shown}=current;
    paused={id:w.id,key:e.key,en:e.en,shown,scroll:stage.scrollTop};
@@ -164,10 +179,12 @@ export function initQuiz({books,index,esc,sound,icon,visit,storage,toast,reduced
   if(!reduced.matches)(shown?$('#explain'):card).animate([{opacity:.25,transform:'translateY(5px)'},{opacity:1,transform:'none'}],{duration:130});
  }
  function reveal(){
+  if(wordMode){words.reveal();return}
   if(!current||current.shown||performance.now()<ignoreUntil)return;
   current.shown=true;render(stage.scrollTop);
  }
  function grade(ok){
+  if(wordMode)return words.grade(ok);
   if(!current?.shown||hit.disabled)return;
   const {w,e}=current;
   lock();window.speechSynthesis?.cancel();
@@ -179,11 +196,32 @@ export function initQuiz({books,index,esc,sound,icon,visit,storage,toast,reduced
  }
  hit.onclick=()=>grade(true);miss.onclick=()=>grade(false);
  undo.onclick=()=>{
+  if(wordMode)return words.undo();
   if(!previous)return;
   serial++;previous.revert();current=previous.current;
   render(previous.scroll);prepare();previous=null;undo.disabled=true;
  };
+ // On touchscreens the first tap after a fast swipe can lose its click.
+ // Each of these actions disables its own button before a native click can follow.
+ for(const button of [undo,hit,miss,$('#configure')]){
+  let press;
+  button.addEventListener('pointerdown',ev=>{
+   press=wordMode&&ev.isPrimary&&ev.pointerType==='touch'&&!button.disabled?ev:null;
+  });
+  button.addEventListener('pointercancel',()=>press=null);
+  button.addEventListener('pointerup',ev=>{
+   const start=press;press=null;
+   if(start?.pointerId===ev.pointerId&&Math.hypot(ev.clientX-start.clientX,ev.clientY-start.clientY)<10){
+    button.click();
+   }
+  });
+ }
  stage.onclick=ev=>{
+  if(wordMode&&performance.now()<ignoreUntil&&!ev.target.closest('button'))return;
+  if(wordMode&&ev.target.closest('button')){
+   if(ev.target.closest('[data-visit]'))words.visitWord();
+   return;
+  }
   if(ev.target.closest('[data-visit]')){
    ev.preventDefault();if(current?.shown&&(ev.target.closest('.term')||performance.now()>=ignoreUntil))visit(current.w,current.e.key);return;
   }
@@ -191,7 +229,18 @@ export function initQuiz({books,index,esc,sound,icon,visit,storage,toast,reduced
   if(ev.target.closest('#qRetry'))return play(false);
   if(!ev.target.closest('button,a'))reveal();
  };
+ $('#quiz').addEventListener('keydown',ev=>{
+  if(!wordMode||!setup.hidden||ev.altKey||ev.ctrlKey||ev.metaKey||ev.isComposing)return;
+  if(ev.key==='Escape'){pause();return}
+  if(ev.key==='ArrowRight'||ev.key==='ArrowLeft'){
+   ev.preventDefault();if(!ev.repeat)grade(ev.key==='ArrowRight');
+  }
+  if(['Enter',' '].includes(ev.key)&&!ev.target.closest('button')){
+   ev.preventDefault();if(!ev.repeat)reveal();
+  }
+ });
  stage.onkeydown=ev=>{
+  if(wordMode)return;
   if(ev.target.id==='question'&&['Enter',' '].includes(ev.key)){ev.preventDefault();reveal()}
  };
  let drag,tap;
@@ -200,6 +249,9 @@ export function initQuiz({books,index,esc,sound,icon,visit,storage,toast,reduced
  }
  stage.onpointerdown=ev=>{
   if(!ev.isPrimary||ev.button!==0)return cancel();
+  const current=active();
+  if(wordMode)ignoreUntil=0;
+  if(wordMode&&ev.target.closest('button'))return;
   if(current&&!current.shown&&ev.pointerType==='touch'){
    tap={id:ev.pointerId,x:ev.clientX,y:ev.clientY,current};return;
   }
@@ -221,21 +273,26 @@ export function initQuiz({books,index,esc,sound,icon,visit,storage,toast,reduced
  stage.onlostpointercapture=ev=>{if(ev.target===stage)cancel()};
  stage.onpointerup=ev=>{
   if(tap?.id===ev.pointerId){
-   if(tap.current===current&&Math.hypot(ev.clientX-tap.x,ev.clientY-tap.y)<10){
+   if(tap.current===active()&&Math.hypot(ev.clientX-tap.x,ev.clientY-tap.y)<10){
     reveal();ignoreUntil=performance.now()+140;
    }
    tap=null;return;
   }
   if(drag?.id!==ev.pointerId)return;
   const x=ev.clientX-drag.x,dx=Math.abs(x),speed=dx/Math.max(1,ev.timeStamp-drag.t);
-  const done=drag.horizontal&&drag.current===current&&(dx>=Math.min(106,innerWidth*.23)||dx>38&&speed>.58);
+  const done=drag.horizontal&&drag.current===active()&&(dx>=Math.min(106,innerWidth*.23)||dx>38&&speed>.58);
   if(drag.horizontal)ignoreUntil=performance.now()+150;
   cancel();if(done)grade(x>0);
  };
  $('#configure').onclick=pause;
  function configure(){
   screen(true);
-  setup.innerHTML=`<form id="options">
+  $('#wordKind').setAttribute('aria-pressed',wordMode);
+  $('#exampleKind').setAttribute('aria-pressed',!wordMode);
+  setup.scrollTop=0;
+  ignoreUntil=0;
+  if(wordMode)return words.configure();
+  options.innerHTML=`<form id="options">
    <h2>出題設定</h2>
    <label>単語帳<select name="book"><option value="main">Standard</option><option value="basic">Basic</option></select></label>
    <div class="rangeTitle">出題範囲<button type="button" id="all">全範囲</button></div>
