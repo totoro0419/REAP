@@ -10,7 +10,7 @@ import {pathToFileURL} from 'node:url';
 const base='assets/reap-20261216';
 const rootFiles=['index.html','manifest.webmanifest','sw.js'];
 const assets=[
- 'main.js','catalog.js','related.js','offline.js','styles.css',
+ 'main.js','catalog.js','core-view.js','core-notes.js','core-view.css','related.js','offline.js','styles.css',
  'word-quiz.js','rounds.js','word-glosses.js','quiz.js','mask.js','eligible.js','draw.js',
  'playback.js','playback.css','play-settings.js','play-settings.css','speech.js'
 ];
@@ -39,6 +39,7 @@ function overlay(snapshot,out){
  assert.equal(pack.build,release.build,'Mismatched release and lesson index');
  assert.match(release.source,/^[a-f0-9]{40}$/);
  assert(pack.index.packs.length>0);
+ assert(Array.isArray(pack.index.hiddenExamples),'Use a full build to generate the published example index');
  for(const [key,value] of Object.entries(pack.stats))assert.equal(release[key],value,key);
  const build=buildReader(out,JSON.stringify({release,pack}));
  fs.writeFileSync(path.join(out,lessons),JSON.stringify({...pack,build}));

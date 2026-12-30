@@ -31,6 +31,8 @@ for(const book of ['basic','main']){
  }
  assert.deepEqual(catalog.filter(x=>x.book===book).map(x=>x.number),names.map((_,i)=>i+1));
 }
+// Allow the core feed to skip unpublished rows without fetching full examples.
+index.hiddenExamples=[...hidden];
 index.core={};
 for(const book of ['main','basic'])index.core[book]=files('data/core/'+book).map(path=>{
  const {words}=JSON.parse(read(path));

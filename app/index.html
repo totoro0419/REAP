@@ -8,10 +8,11 @@
 <link rel="stylesheet" href="./assets/reap-20261216/styles.css?v=__BUILD__">
 <link rel="stylesheet" href="./assets/reap-20261216/playback.css?v=__BUILD__">
 <link rel="stylesheet" href="./assets/reap-20261216/play-settings.css?v=__BUILD__">
+<link rel="stylesheet" href="./assets/reap-20261216/core-view.css?v=__BUILD__">
 <script type="module" src="./assets/reap-20261216/main.js?v=__BUILD__"></script>
 </head><body>
 <div id="tabs" aria-label="学習モード">
-<button id="readerTab" aria-pressed="true">単語帳</button><button id="quizTab" aria-pressed="false" disabled>クイズ</button>
+<button id="readerTab" aria-pressed="true">単語帳</button><button id="coreTab" aria-pressed="false" disabled>コア</button><button id="quizTab" aria-pressed="false" disabled>クイズ</button>
 <button hidden id="configure" aria-label="クイズを中断" title="中断して出題設定へ"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="4"/></svg>中断</button></div>
 <div id="reader">
 <aside>
@@ -43,6 +44,14 @@
 </div>
 </nav>
 </main></div>
+<div id="coreView" hidden>
+<div class="coreTools">
+<div role="group" aria-label="コアの単語帳"><button data-volume="main">Standard</button><button data-volume="basic">Basic</button></div>
+<button id="coreFind" aria-label="英単語・番号で移動" title="英単語・番号で移動"></button>
+<button id="coreGloss"></button>
+</div>
+<div id="coreList" tabindex="0" role="region" aria-label="コアイメージと意味の広がり"></div>
+</div>
 <div id="quiz" hidden>
 <div id="setup">
 <div id="quizKinds" role="group" aria-label="クイズの種類">

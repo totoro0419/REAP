@@ -1,0 +1,58 @@
+/* Use the reader type and theme, with one continuous, compact text column. */
+#coreView:not([hidden]){display:flex;flex-direction:column;min-height:0;flex:1;--inset:max(clamp(14px,4.6vw,36px),calc((100% - 720px)/2))}
+.coreTools,.coreTools>div{display:flex;align-items:center}
+.coreTools{padding:5px var(--inset);gap:6px;border-bottom:1px solid var(--line)}
+.coreTools>div{margin-right:auto;gap:2px}
+.coreTools button{padding:0 11px;font-size:14px;font-weight:600}
+.coreTools [data-volume]{position:relative;isolation:isolate;color:var(--muted,#536961)}
+.coreTools [data-volume][aria-pressed=true]{color:var(--green)}
+.coreTools [data-volume][aria-pressed=true]:before{content:"";background:var(--pale);position:absolute;inset:4px 0;border-radius:8px;z-index:-1}
+#coreFind{width:44px}
+#coreGloss{padding:0 0 0 6px;gap:7px;font-size:13px;white-space:nowrap}
+#coreGloss svg{width:18px}
+#coreList{position:relative;flex:1;overflow:auto;overscroll-behavior:contain;overflow-anchor:none;scroll-padding-top:88px;padding:0 var(--inset) calc(26px + env(safe-area-inset-bottom));scrollbar-width:thin;overflow-wrap:anywhere}
+.coreEdge{height:50px;color:var(--dim);font-size:14px;line-height:50px;text-align:center}
+.coreEdge button{margin:auto}
+.coreGroup h2{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;column-gap:14px;position:sticky;top:0;z-index:1;padding:10px 0 9px;margin:0;border-bottom:2px solid var(--green);background:white}
+.coreHead{padding:0;text-align:left;letter-spacing:-.025em;gap:9px;color:var(--ink);font:600 clamp(28px,4vw,34px)/1.18 Georgia,"Times New Roman",serif}
+.coreHead small,.coreImage small{font:500 12px/1.4 Arial,sans-serif;letter-spacing:.025em;color:var(--muted,#576961);font-variant-numeric:tabular-nums}
+.coreHead svg{width:15px;height:15px;color:var(--green);margin-left:-5px}
+.coreImage{color:var(--green);font-size:clamp(17px,2.5vw,20px);font-weight:700;line-height:1.5}
+.coreImage small{margin-left:8px;white-space:nowrap}
+.corePage:has(+.coreEdge){min-height:calc(100dvh - 122px)}
+.coreWord+.coreWord,.corePage+.corePage{margin-top:17px}
+.coreLine{border-bottom:1px solid var(--line)}
+#coreList .coreMeaning{width:100%;display:grid;grid-template-columns:minmax(0,1.65fr) 18px minmax(0,1fr) 16px;gap:clamp(6px,1.6vw,17px);padding:8px 0;min-height:46px;color:var(--ink);font:400 16px/1.55 Arial,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;text-align:left;text-wrap:balance;border-radius:0}
+.coreMeaning svg{width:100%;color:var(--dim)}
+.coreMeaning[aria-expanded=true] svg:last-child{transform:rotate(180deg);color:var(--green)}
+.coreAnswer{position:relative;font-size:.93em;color:var(--green)}
+.masked .coreMeaning[aria-expanded=false] strong{visibility:hidden}
+.masked .coreMeaning[aria-expanded=false] .coreAnswer:before{content:"";position:absolute;width:min(100%,5em);top:50%;border-bottom:2px dotted var(--dim)}
+.coreExamples{background:var(--surface,#f3f8f5);padding:12px 15px 14px;line-height:1.6}
+.coreExamples p[lang=en]{font:19px/1.45 Georgia,"Times New Roman",serif}
+.coreExamples p[lang=ja]{font-size:14px;margin-top:5px;color:var(--muted,#4c6058)}
+.coreExamples p+p[lang=en]{padding-top:12px;margin-top:12px;border-top:1px solid var(--line)}
+#coreForm{gap:8px}
+#coreResults{overflow:auto;max-height:40dvh;margin-top:10px}
+#coreResults button{justify-content:flex-start;text-align:left;width:100%;color:var(--ink);font-size:17px;gap:16px;border-top:1px solid var(--line);border-radius:0;overflow-wrap:anywhere}
+#coreResults small,#coreResults p{color:var(--dim)}
+#coreResults p{padding:14px 0;font-size:14px}
+@media(max-width:530px){
+ #coreList .coreMeaning{font-size:15px;grid-template-columns:minmax(0,1.66fr) 15px minmax(0,1fr) 14px;min-height:44px}
+ .coreTools{gap:1px}
+ .coreTools button{padding:0 8px}
+}
+@media(max-width:410px){
+ #tabs{gap:4px}
+ #tabs [aria-pressed]{padding-inline:10px}
+ #tabs:has(#configure:not([hidden])){padding-right:56px}
+}
+@media(max-width:359px){
+ #tabs [aria-pressed]{padding-inline:8px}
+ .coreTools button{font-size:13px;padding:0 6px}
+ #coreList .coreMeaning{font-size:14px;gap:4px}
+}
+@media(max-height:480px){
+ .coreGroup h2{padding-block:0 4px}
+ .coreTools{padding-block:0}
+}
