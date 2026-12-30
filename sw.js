@@ -1,5 +1,5 @@
 const root=self.registration.scope;
-const prefix='reap-reader:'+root,build='823ef96db58e',version=prefix+build;
+const prefix='reap-reader:'+root,build='c75d752818aa',version=prefix+build;
 async function install(){
  const cache=await caches.open(version);
  const base='assets/reap-20261216/';

@@ -1,5 +1,5 @@
-import {readCore,readExamples,published,exampleKey} from './catalog.js?v=823ef96db58e';
-import {coreNotes} from './core-notes.js?v=823ef96db58e';
+import {readCore,readExamples,published,exampleKey} from './catalog.js?v=c75d752818aa';
+import {coreNotes} from './core-notes.js?v=c75d752818aa';
 
 // A gloss alone is not a sense ID. Never lose the keys behind a shared row.
 export function groupMeanings(data,hidden){

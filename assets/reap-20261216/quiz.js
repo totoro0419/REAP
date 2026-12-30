@@ -1,8 +1,8 @@
-import {initWordQuiz} from './word-quiz.js?v=823ef96db58e';
-import {lesson} from './catalog.js?v=823ef96db58e';
-import {eligible} from './eligible.js?v=823ef96db58e';
-import {mask} from './mask.js?v=823ef96db58e';
-import {openDraw} from './draw.js?v=823ef96db58e';
+import {initWordQuiz} from './word-quiz.js?v=c75d752818aa';
+import {lesson} from './catalog.js?v=c75d752818aa';
+import {eligible} from './eligible.js?v=c75d752818aa';
+import {mask} from './mask.js?v=c75d752818aa';
+import {openDraw} from './draw.js?v=c75d752818aa';
 
 const $=s=>document.querySelector(s);
 const modes={both:'単語＋語法',word:'単語のみ',usage:'語法のみ'};
@@ -45,7 +45,7 @@ export function initQuiz({books,index,esc,sound,icon,visit,storage,toast,reduced
  async function available(){
   const paths=new Set();
   try{
-   const cache=await caches.open('reap-reader:'+new URL('./',document.baseURI).href+'823ef96db58e');
+   const cache=await caches.open('reap-reader:'+new URL('./',document.baseURI).href+'c75d752818aa');
    for(const req of await cache.keys())paths.add(new URL(req.url).pathname.split('/data/source/')[1]);
   }catch{}
   return pool.filter(w=>{

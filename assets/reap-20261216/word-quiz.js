@@ -1,4 +1,4 @@
-import {counts,createRound,nextId,gradeRound} from './rounds.js?v=823ef96db58e';
+import {counts,createRound,nextId,gradeRound} from './rounds.js?v=c75d752818aa';
 
 const $=q=>document.querySelector(q);
 const fmt=new Intl.NumberFormat('ja-JP').format;
@@ -84,7 +84,7 @@ export function initWordQuiz({books,esc,sound,icon,visit,storage,toast,screen,op
   if(glosses)return setup();
   options.innerHTML='<p class="qMessage" role="status">単語を読み込み中…</p>';
   const loading=options.firstChild;
-  import('./word-glosses.js?v=823ef96db58e').then(module=>{
+  import('./word-glosses.js?v=c75d752818aa').then(module=>{
    glosses=module.default;
    if(loading.isConnected)setup();
   }).catch(()=>{

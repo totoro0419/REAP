@@ -1,7 +1,7 @@
-import {createSpeech} from './speech.js?v=823ef96db58e';
-import {openPlaybackSettings} from './play-settings.js?v=823ef96db58e';
-import {relatedSections} from './related.js?v=823ef96db58e';
-import {readLesson,readRelated,focusPage} from './catalog.js?v=823ef96db58e';
+import {createSpeech} from './speech.js?v=c75d752818aa';
+import {openPlaybackSettings} from './play-settings.js?v=c75d752818aa';
+import {relatedSections} from './related.js?v=c75d752818aa';
+import {readLesson,readRelated,focusPage} from './catalog.js?v=c75d752818aa';
 
 const defaults={head:true,core:true,examples:'all',family:true,synonyms:false,antonyms:false,
  rate:1.2,gap:'normal',repeat:1,loop:false,wake:false,en:'',ja:'',from:null,to:null};
