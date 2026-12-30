@@ -35,12 +35,17 @@ async function word(index,id,n){
  if(!w)throw Error(id);
  return w;
 }
+// These reads share the reader's pack cache, without usage and related-word data.
+export const readCore=(index,{book,id,number})=>word(index.core[book],id,number);
+export const readExamples=(index,{book,id,number})=>word(index[book],id,number);
+export const exampleKey=e=>e.usage?'extra/'+e.usage:'mw/'+[e.entry,e.pos,e.sense,e.definitionIndex??1].join('/');
+export const published=w=>[...w.senses,...w.extra].filter(e=>e.en&&e.exampleStatus!=='draft');
 export async function lesson(index,{book,id,number:n}){
  const [w,d,links]=await Promise.all([word(index[book],id,n),word(index.core[book],id,n),usages(id,index.usage[id])]);
  if(d.headword!==w.headword||!d.cores.length)throw Error(id);
  const refs=new Map(d?.examples.map(e=>[e.key,e]));
- const examples=[...w.senses,...w.extra].filter(e=>e.en&&e.exampleStatus!=='draft').map(e=>{
-  const key=e.usage?'extra/'+e.usage:'mw/'+[e.entry,e.pos,e.sense,e.definitionIndex??1].join('/');
+ const examples=published(w).map(e=>{
+  const key=exampleKey(e);
   if(d&&!refs.has(key))throw Error(id+' '+key);
   return {...e,...refs.get(key),patterns:links.get(key)||[]};
  });

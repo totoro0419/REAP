@@ -1,8 +1,8 @@
-const root=new URL('./',document.baseURI).href,build='0dc1b99e0497';
+const root=new URL('./',document.baseURI).href,build='823ef96db58e';
 const prefix='reap-reader:'+root,version=prefix+build,home=prefix+'home';
 const base='assets/reap-20261216/';
 export function resources(index,books){
- const paths=new Set(['manifest.webmanifest',...['icon-32','icon-180','icon-192','icon-512','maskable'].map(f=>'icons/'+f+'.png'),...['word-quiz.js','rounds.js','word-glosses.js','quiz.js','mask.js','eligible.js','draw.js','main.js','offline.js','related.js','catalog.js','styles.css','playback.js','playback.css','play-settings.js','play-settings.css','speech.js','data/catalog.json','data/lessons.json'].map(f=>base+f)]);
+ const paths=new Set(['manifest.webmanifest',...['icon-32','icon-180','icon-192','icon-512','maskable'].map(f=>'icons/'+f+'.png'),...['word-quiz.js','rounds.js','word-glosses.js','quiz.js','mask.js','eligible.js','draw.js','main.js','offline.js','related.js','catalog.js','core-view.js','core-notes.js','core-view.css','styles.css','playback.js','playback.css','play-settings.js','play-settings.css','speech.js','data/catalog.json','data/lessons.json'].map(f=>base+f)]);
  const data=f=>paths.add(base+'data/'+f);
  for(const book of ['main','basic']){
   for(const [,file] of [...index[book],...index.core[book]])data('source/'+file);

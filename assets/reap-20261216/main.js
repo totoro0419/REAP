@@ -1,8 +1,9 @@
-import {initPlayback} from './playback.js?v=0dc1b99e0497';
-import {initQuiz} from './quiz.js?v=0dc1b99e0497';
-import {settings,startPWA} from './offline.js?v=0dc1b99e0497';
-import {renderRelated} from './related.js?v=0dc1b99e0497';
-import {catalog,readLesson,readRelated,focusPage} from './catalog.js?v=0dc1b99e0497';
+import {initCoreView} from './core-view.js?v=823ef96db58e';
+import {initPlayback} from './playback.js?v=823ef96db58e';
+import {initQuiz} from './quiz.js?v=823ef96db58e';
+import {settings,startPWA} from './offline.js?v=823ef96db58e';
+import {renderRelated} from './related.js?v=823ef96db58e';
+import {catalog,readLesson,readRelated,focusPage} from './catalog.js?v=823ef96db58e';
 const $=s=>document.querySelector(s);
 const list=$('#list'),article=$('article'),search=$('#search'),range=$('#range'),dialog=$('dialog');
 const wide=matchMedia('(min-width: 860px)');
@@ -239,26 +240,29 @@ function openWord(n){
  const fromList=!number||$('aside').matches(':focus-within');
  search.blur();route(book,n,number===n?'replaceState':'pushState',fromList?{}:{originBook});
 }
-let quiz;
-function tab(active,save=true){
+let quiz,core;
+function tab(mode,save=true){
  player?.pause();
  dialog.close();window.speechSynthesis?.cancel();
- $('#quiz').hidden=!active;
- $('#configure').hidden=!active||!$('#setup').hidden;
- $('#reader').hidden=active;
- $('#readerTab').setAttribute('aria-pressed',!active);
- $('#quizTab').setAttribute('aria-pressed',active);
- if(save)history.replaceState({...history.state,quiz:active},'');
- if(active)quiz.start();
+ if(!$('#coreView').hidden&&mode!=='core')core.leave();
+ for(const [key,selector] of [['reader','#reader'],['quiz','#quiz'],['core','#coreView']]){
+  $(selector).hidden=key!==mode;
+  $('#'+key+'Tab').setAttribute('aria-pressed',key===mode);
+ }
+ $('#configure').hidden=mode!=='quiz'||!$('#setup').hidden;
+ if(save)history.replaceState({...history.state,quiz:mode==='quiz',core:mode==='core'},'');
+ if(mode==='quiz')quiz.start();
+ if(mode==='core')core.start(book,number,!save);
 }
 function visit(w,key){
- tab(false,false);
+ tab('reader',false);
  route(w.book,w.number,'pushState',{exampleKey:key});
 }
 function parse(){
  player?.stop();
- tab(false,false);
- if(history.state?.quiz)queueMicrotask(()=>tab(true,false));
+ const mode=history.state?.core?'core':history.state?.quiz?'quiz':'reader';
+ tab('reader',false);
+ if(mode!=='reader')queueMicrotask(()=>tab(mode,false));
  const m=location.hash.match(/^#\/(main|basic)(?:\/(\d+))?/);
  if(m&&+m[2]===number&&m[1]===book&&current&&history.state?.scroll!=null){
   dialog.close();article.scrollTop=history.state.scroll;$('#return').disabled=!history.state.canReturn;return;
@@ -315,7 +319,8 @@ function example(e,i){
  const c=current.cores.find(c=>c.id===e.core);
  const note=[e.usageNote].filter(Boolean).map(t=>'<p class="note">'+esc(t)+'</p>').join('');
  const hint=[current.cores.length>1&&c?.image,e.usage].filter(Boolean).join(' · ');
- const content='<div class="sentence"><div lang="en">'+marked(e.en,e.derivedForm||current.headword,e,i)+'</div>'+sound(e.en)+'</div>'+
+ const head=typeof e.derivedForm==='string'&&e.derivedForm||current.headword;
+ const content='<div class="sentence"><div lang="en">'+marked(e.en,head,e,i)+'</div>'+sound(e.en)+'</div>'+
  (e.patterns.length?'<div hidden class="usage" id="usage'+i+'"></div>':'')+
  (hint?'<div class="context">'+esc(hint)+'</div>':'')+
  (e.gloss?'<div class="meaning">'+esc(e.interpretation)+' <strong>→ '+esc(e.gloss)+'</strong></div>':'')+
@@ -433,7 +438,7 @@ search.onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing&&filtered.length)openWor
 range.oninput=()=>slider(true);range.onchange=()=>openWord(+range.value);
 range.onpointerup=()=>slider(false);range.onpointercancel=()=>{range.value=number;slider(false)};
 document.onkeydown=e=>{
- if(!$('#quiz').hidden||!number||document.querySelector('dialog[open]')||e.target.matches('input')||e.altKey||e.ctrlKey||e.metaKey)return;
+ if($('#reader').hidden||!number||document.querySelector('dialog[open]')||e.target.matches('input')||e.altKey||e.ctrlKey||e.metaKey)return;
  if(player?.key(e))return;
  if(e.key==='ArrowLeft'||e.key==='ArrowRight')openWord(number+(e.key==='ArrowLeft'?-1:1));
  if(e.key==='Escape')back();
@@ -457,7 +462,7 @@ $('#next').insertAdjacentHTML('beforeend',icon('right'));
 async function init(){
  try{
   const [all,pack]=await catalog();
-  if(pack.build!=='0dc1b99e0497')throw Error('version');
+  if(pack.build!=='823ef96db58e')throw Error('version');
   index=pack.index;
   for(const w of all)books[w.book].push(w);
   player=initPlayback({article,storage,toast,icon,reduced,index,books,stats:pack.stats,
@@ -476,9 +481,12 @@ async function init(){
   }
   startPWA(index,books,toast);
   quiz=initQuiz({books,index,esc,sound,icon,visit,dialog,storage,toast,reduced});
-  $('#readerTab').onclick=()=>tab(false);
-  $('#quizTab').disabled=false;
-  $('#quizTab').onclick=()=>tab(true);
+  core=initCoreView({books,index,esc,icon,visit,dialog,storage});
+  for(const key of ['reader','core','quiz']){
+   const button=$('#'+key+'Tab');
+   button.disabled=false;
+   button.onclick=()=>tab(key);
+  }
   parse();window.onpopstate=parse;wide.onchange=()=>{if(!number&&wide.matches)parse()};
  }catch{list.innerHTML='<p>単語帳を読み込めませんでした。</p><button id="reload">再読み込み</button>';$('#reload').onclick=()=>location.reload()}
 }
