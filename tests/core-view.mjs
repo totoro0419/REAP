@@ -1,10 +1,27 @@
 // Run after node scripts/build.mjs. Check every displayed group against the reader.
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {fileURLToPath} from 'node:url';
-import {groupMeanings} from '../dist/assets/reap-20261216/core-view.js';
-import {coreNotes} from '../dist/assets/reap-20261216/core-notes.js';
-import {catalog,readCore,readExamples,lesson,exampleKey,published} from '../dist/assets/reap-20261216/catalog.js';
+import {fileURLToPath,pathToFileURL} from 'node:url';
+import {resolve} from 'node:path';
+
+// Check the exact directory that will be published, not just build output.
+// node tests/core-view.mjs [path-to-pages]
+const root=pathToFileURL(resolve(process.argv[2]||'dist')+'/');
+const base=new URL('assets/reap-20261216/',root);
+const read=file=>fs.readFileSync(new URL(file,root),'utf8');
+const release=JSON.parse(read('release.json'));
+const {build}=release;
+assert.match(build,/^[a-f0-9]{12}$/);
+assert.equal(JSON.parse(read(new URL('data/lessons.json',base))).build,build,'Lesson index and release differ');
+assert(read('index.html').includes('main.js?v='+build));
+assert(read('sw.js').includes("build='"+build+"'"));
+assert(read(new URL('main.js',base)).includes("pack.build!=='"+build+"'"));
+for(const file of ['index.html',...fs.readdirSync(base).filter(f=>f.endsWith('.js')).map(f=>new URL(f,base))]){
+ for(const [,id] of read(file).matchAll(/[?]v=([a-f0-9]{12})/g))assert.equal(id,build,String(file));
+}
+const {groupMeanings}=await import(new URL('core-view.js',base));
+const {coreNotes}=await import(new URL('core-notes.js',base));
+const {catalog,readCore,readExamples,lesson,exampleKey,published}=await import(new URL('catalog.js',base));
 globalThis.fetch=async url=>({ok:true,json:async()=>JSON.parse(fs.readFileSync(fileURLToPath(url),'utf8'))});
 const [words,{index,stats}]=await catalog();
 const hidden=new Set(index.hiddenExamples);
@@ -48,4 +65,4 @@ assert.equal(notes,Object.values(coreNotes).flatMap(Object.keys).length);
 assert.equal(cores,stats.cores);
 assert.equal(examples,stats.examples);
 assert.equal(words.length,stats.words);
-console.log({words:words.length,cores,rows,examples,excluded:hidden.size,notes,editedWords:touched.size});
+console.log({build,words:words.length,cores,rows,examples,excluded:hidden.size,notes,editedWords:touched.size});
